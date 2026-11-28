@@ -1,14 +1,14 @@
 {
   "schema_version": 1,
-  "generated_at": "2026-11-27T22:54:49.191337+00:00",
+  "generated_at": "2026-11-28T15:20:00Z",
   "summary": {
-    "species": 1042,
+    "species": 1111,
     "verified": {
-      "cites": 5,
-      "cms": 5,
-      "iucn": 922
+      "cites": 223,
+      "cms": 23,
+      "iucn": 999
     },
-    "complete": 5,
+    "complete": 16,
     "sources": {
       "iucn": {
         "matched": 922,
@@ -18,6 +18,11 @@
     "errors": {
       "cms": "403 Client Error: Forbidden for url: https://www.cms.int/legalinstrument/cms",
       "cites": "403 Client Error: Forbidden for url: https://cites.org/eng/app/appendices.php"
+    },
+    "documentary_audit_2026_11_28": {
+      "cites": 222,
+      "cms": 22,
+      "iucn": 81
     }
   },
   "records": {
@@ -37,6 +42,14 @@
         "value": "LC",
         "source": "https://doi.org/10.15468/0qnb58",
         "version": "GBIF IUCN Red List archive"
+      },
+      "cites": {
+        "values": [
+          "II"
+        ],
+        "source": "https://cites.org/eng/app/appendices.php",
+        "reference": "CITES Appendices(1).pdf, p. 60",
+        "verification": "Confirmed in official appendices supplied for audit"
       }
     },
     "acanthochelys macrocephala": {
@@ -104,6 +117,22 @@
         "value": "CR",
         "source": "https://doi.org/10.15468/0qnb58",
         "version": "GBIF IUCN Red List archive"
+      },
+      "cites": {
+        "values": [
+          "II"
+        ],
+        "source": "https://cites.org/eng/app/appendices.php",
+        "reference": "CITES Appendices(1).pdf, p. 54",
+        "verification": "Confirmed in official appendices supplied for audit"
+      },
+      "cms": {
+        "values": [
+          "II"
+        ],
+        "source": "https://www.cms.int/en/species/appendix-i-ii-cms",
+        "reference": "CMS Appendices(1).pdf, p. 16",
+        "verification": "Confirmed in official appendices supplied for audit"
       }
     },
     "acipenser gueldenstaedtii": {
@@ -113,6 +142,22 @@
         "value": "CR",
         "source": "https://doi.org/10.15468/0qnb58",
         "version": "GBIF IUCN Red List archive"
+      },
+      "cites": {
+        "values": [
+          "II"
+        ],
+        "source": "https://cites.org/eng/app/appendices.php",
+        "reference": "CITES Appendices(1).pdf, p. 54",
+        "verification": "Confirmed in official appendices supplied for audit"
+      },
+      "cms": {
+        "values": [
+          "II"
+        ],
+        "source": "https://www.cms.int/en/species/appendix-i-ii-cms",
+        "reference": "CMS Appendices(1).pdf, p. 16",
+        "verification": "Confirmed in official appendices supplied for audit"
       }
     },
     "acropora millepora": {
@@ -122,6 +167,14 @@
         "value": "EN",
         "source": "https://doi.org/10.15468/0qnb58",
         "version": "GBIF IUCN Red List archive"
+      },
+      "cites": {
+        "values": [
+          "II"
+        ],
+        "source": "https://cites.org/eng/app/appendices.php",
+        "reference": "CITES Appendices(1).pdf, p. 60",
+        "verification": "Confirmed in official appendices supplied for audit"
       }
     },
     "acropora nasuta": {
@@ -131,6 +184,14 @@
         "value": "EN",
         "source": "https://doi.org/10.15468/0qnb58",
         "version": "GBIF IUCN Red List archive"
+      },
+      "cites": {
+        "values": [
+          "II"
+        ],
+        "source": "https://cites.org/eng/app/appendices.php",
+        "reference": "CITES Appendices(1).pdf, p. 60",
+        "verification": "Confirmed in official appendices supplied for audit"
       }
     },
     "acropora solitaryensis": {
@@ -140,6 +201,14 @@
         "value": "EN",
         "source": "https://doi.org/10.15468/0qnb58",
         "version": "GBIF IUCN Red List archive"
+      },
+      "cites": {
+        "values": [
+          "II"
+        ],
+        "source": "https://cites.org/eng/app/appendices.php",
+        "reference": "CITES Appendices(1).pdf, p. 60",
+        "verification": "Confirmed in official appendices supplied for audit"
       }
     },
     "acryllium vulturinum": {
@@ -194,6 +263,14 @@
         "value": "LC",
         "source": "https://doi.org/10.15468/0qnb58",
         "version": "GBIF IUCN Red List archive"
+      },
+      "cites": {
+        "values": [
+          "II"
+        ],
+        "source": "https://cites.org/eng/app/appendices.php",
+        "reference": "CITES Appendices(1).pdf, p. 32",
+        "verification": "Confirmed in official appendices supplied for audit"
       }
     },
     "agapornis roseicollis": {
@@ -266,6 +343,14 @@
         "value": "LC",
         "source": "https://doi.org/10.15468/0qnb58",
         "version": "GBIF IUCN Red List archive"
+      },
+      "cites": {
+        "values": [
+          "II"
+        ],
+        "source": "https://cites.org/eng/app/appendices.php",
+        "reference": "CITES Appendices(1).pdf, p. 35",
+        "verification": "Confirmed in official appendices supplied for audit"
       }
     },
     "alopias pelagicus": {
@@ -307,6 +392,14 @@
         "value": "VU",
         "source": "https://doi.org/10.15468/0qnb58",
         "version": "GBIF IUCN Red List archive"
+      },
+      "cites": {
+        "values": [
+          "II"
+        ],
+        "source": "https://cites.org/eng/app/appendices.php",
+        "reference": "CITES Appendices(1).pdf, p. 18",
+        "verification": "Confirmed in official appendices supplied for audit"
       }
     },
     "alouatta caraya": {
@@ -316,6 +409,14 @@
         "value": "NT",
         "source": "https://doi.org/10.15468/0qnb58",
         "version": "GBIF IUCN Red List archive"
+      },
+      "cites": {
+        "values": [
+          "II"
+        ],
+        "source": "https://cites.org/eng/app/appendices.php",
+        "reference": "CITES Appendices(1).pdf, p. 18",
+        "verification": "Confirmed in official appendices supplied for audit"
       }
     },
     "alouatta macconnelli": {
@@ -334,6 +435,14 @@
         "value": "LC",
         "source": "https://doi.org/10.15468/0qnb58",
         "version": "GBIF IUCN Red List archive"
+      },
+      "cites": {
+        "values": [
+          "II"
+        ],
+        "source": "https://cites.org/eng/app/appendices.php",
+        "reference": "CITES Appendices(1).pdf, p. 18",
+        "verification": "Confirmed in official appendices supplied for audit"
       }
     },
     "alveopora allingi": {
@@ -343,6 +452,14 @@
         "value": "EN",
         "source": "https://doi.org/10.15468/0qnb58",
         "version": "GBIF IUCN Red List archive"
+      },
+      "cites": {
+        "values": [
+          "II"
+        ],
+        "source": "https://cites.org/eng/app/appendices.php",
+        "reference": "CITES Appendices(1).pdf, p. 60",
+        "verification": "Confirmed in official appendices supplied for audit"
       }
     },
     "alveopora spongiosa": {
@@ -352,6 +469,14 @@
         "value": "VU",
         "source": "https://doi.org/10.15468/0qnb58",
         "version": "GBIF IUCN Red List archive"
+      },
+      "cites": {
+        "values": [
+          "II"
+        ],
+        "source": "https://cites.org/eng/app/appendices.php",
+        "reference": "CITES Appendices(1).pdf, p. 60",
+        "verification": "Confirmed in official appendices supplied for audit"
       }
     },
     "amaurornis phoenicurus": {
@@ -370,6 +495,14 @@
         "value": "NT",
         "source": "https://doi.org/10.15468/0qnb58",
         "version": "GBIF IUCN Red List archive"
+      },
+      "cites": {
+        "values": [
+          "II"
+        ],
+        "source": "https://cites.org/eng/app/appendices.php",
+        "reference": "CITES Appendices(1).pdf, p. 32",
+        "verification": "Confirmed in official appendices supplied for audit"
       }
     },
     "amazona agilis": {
@@ -379,6 +512,14 @@
         "value": "EN",
         "source": "https://doi.org/10.15468/0qnb58",
         "version": "GBIF IUCN Red List archive"
+      },
+      "cites": {
+        "values": [
+          "II"
+        ],
+        "source": "https://cites.org/eng/app/appendices.php",
+        "reference": "CITES Appendices(1).pdf, p. 32",
+        "verification": "Confirmed in official appendices supplied for audit"
       }
     },
     "amazona albifrons": {
@@ -397,6 +538,14 @@
         "value": "LC",
         "source": "https://doi.org/10.15468/0qnb58",
         "version": "GBIF IUCN Red List archive"
+      },
+      "cites": {
+        "values": [
+          "II"
+        ],
+        "source": "https://cites.org/eng/app/appendices.php",
+        "reference": "CITES Appendices(1).pdf, p. 32",
+        "verification": "Confirmed in official appendices supplied for audit"
       }
     },
     "amazona auropalliata": {
@@ -415,6 +564,14 @@
         "value": "LC",
         "source": "https://doi.org/10.15468/0qnb58",
         "version": "GBIF IUCN Red List archive"
+      },
+      "cites": {
+        "values": [
+          "II"
+        ],
+        "source": "https://cites.org/eng/app/appendices.php",
+        "reference": "CITES Appendices(1).pdf, p. 32",
+        "verification": "Confirmed in official appendices supplied for audit"
       }
     },
     "amazona brasiliensis": {
@@ -433,6 +590,14 @@
         "value": "LC",
         "source": "https://doi.org/10.15468/0qnb58",
         "version": "GBIF IUCN Red List archive"
+      },
+      "cites": {
+        "values": [
+          "II"
+        ],
+        "source": "https://cites.org/eng/app/appendices.php",
+        "reference": "CITES Appendices(1).pdf, p. 32",
+        "verification": "Confirmed in official appendices supplied for audit"
       }
     },
     "amazona festiva": {
@@ -442,6 +607,14 @@
         "value": "LC",
         "source": "https://doi.org/10.15468/0qnb58",
         "version": "GBIF IUCN Red List archive"
+      },
+      "cites": {
+        "values": [
+          "II"
+        ],
+        "source": "https://cites.org/eng/app/appendices.php",
+        "reference": "CITES Appendices(1).pdf, p. 32",
+        "verification": "Confirmed in official appendices supplied for audit"
       }
     },
     "amazona finschi": {
@@ -460,6 +633,14 @@
         "value": "LC",
         "source": "https://doi.org/10.15468/0qnb58",
         "version": "GBIF IUCN Red List archive"
+      },
+      "cites": {
+        "values": [
+          "II"
+        ],
+        "source": "https://cites.org/eng/app/appendices.php",
+        "reference": "CITES Appendices(1).pdf, p. 32",
+        "verification": "Confirmed in official appendices supplied for audit"
       }
     },
     "amazona oratrix": {
@@ -487,6 +668,14 @@
         "value": "VU",
         "source": "https://doi.org/10.15468/0qnb58",
         "version": "GBIF IUCN Red List archive"
+      },
+      "cites": {
+        "values": [
+          "I"
+        ],
+        "source": "https://cites.org/eng/app/appendices.php",
+        "reference": "CITES Appendices(1).pdf, p. 33",
+        "verification": "Confirmed in official appendices supplied for audit"
       }
     },
     "amazona vinacea": {
@@ -496,11 +685,33 @@
         "value": "EN",
         "source": "https://doi.org/10.15468/0qnb58",
         "version": "GBIF IUCN Red List archive"
+      },
+      "cites": {
+        "values": [
+          "I"
+        ],
+        "source": "https://cites.org/eng/app/appendices.php",
+        "reference": "CITES Appendices(1).pdf, p. 33",
+        "verification": "Confirmed in official appendices supplied for audit"
       }
     },
     "amazona xanthops": {
       "name": "Amazona xanthops",
-      "common": "Papagaio-galego"
+      "common": "Papagaio-galego",
+      "cites": {
+        "values": [
+          "II"
+        ],
+        "source": "https://cites.org/eng/app/appendices.php",
+        "reference": "CITES Appendices(1).pdf, p. 32",
+        "verification": "Confirmed in official appendices supplied for audit"
+      },
+      "iucn": {
+        "value": "NT",
+        "source": "https://www.gbif.org/taxon/C3MD7",
+        "reference": "Categoria IUCN indicada pelo GBIF para Alipiopsitta xanthops, com sinonímia explícita; ano da avaliação não confirmado. Consulta: 2026-11-28.",
+        "verification": "Documentary audit 2026-11-28"
+      }
     },
     "amazonetta brasiliensis": {
       "name": "Amazonetta brasiliensis",
@@ -531,6 +742,14 @@
         "value": "CR",
         "source": "https://doi.org/10.15468/0qnb58",
         "version": "GBIF IUCN Red List archive"
+      },
+      "cites": {
+        "values": [
+          "II"
+        ],
+        "source": "https://cites.org/eng/app/appendices.php",
+        "reference": "CITES Appendices(1).pdf, p. 51",
+        "verification": "Confirmed in official appendices supplied for audit"
       }
     },
     "ammodramus aurifrons": {
@@ -567,6 +786,14 @@
         "value": "EN",
         "source": "https://doi.org/10.15468/0qnb58",
         "version": "GBIF IUCN Red List archive"
+      },
+      "cites": {
+        "values": [
+          "II"
+        ],
+        "source": "https://cites.org/eng/app/appendices.php",
+        "reference": "CITES Appendices(1).pdf, p. 60",
+        "verification": "Confirmed in official appendices supplied for audit"
       }
     },
     "anas bahamensis": {
@@ -630,6 +857,15 @@
         "value": "VU",
         "source": "https://doi.org/10.15468/0qnb58",
         "version": "GBIF IUCN Red List archive"
+      },
+      "cites": {
+        "values": [
+          "I",
+          "II"
+        ],
+        "source": "https://cites.org/eng/app/appendices.php",
+        "reference": "CITES Appendices(1).pdf, p. 32, 33",
+        "verification": "Confirmed in official appendices supplied for audit"
       }
     },
     "anodorhynchus leari": {
@@ -711,19 +947,50 @@
         "value": "LC",
         "source": "https://doi.org/10.15468/0qnb58",
         "version": "GBIF IUCN Red List archive"
+      },
+      "cites": {
+        "values": [
+          "II"
+        ],
+        "source": "https://cites.org/eng/app/appendices.php",
+        "reference": "CITES Appendices(1).pdf, p. 32",
+        "verification": "Confirmed in official appendices supplied for audit"
       }
     },
     "ara chloroptera": {
       "name": "Ara chloroptera",
-      "common": "Arara-vermelha"
+      "common": "Arara-vermelha",
+      "cites": {
+        "values": [
+          "II"
+        ],
+        "source": "https://cites.org/eng/app/appendices.php",
+        "reference": "CITES Appendices(1).pdf, p. 32",
+        "verification": "Confirmed in official appendices supplied for audit"
+      },
+      "iucn": {
+        "value": "LC",
+        "source": "https://datazone.birdlife.org/species/factsheet/red-and-green-macaw-ara-chloropterus",
+        "reference": "Variante de Ara chloropterus; avaliação 2021. https://www.gbif.org/taxon/G229 Consulta: 2026-11-28.",
+        "verification": "Documentary audit 2026-11-28"
+      }
     },
     "ara chloropterus": {
       "name": "Ara chloropterus",
       "common": "",
       "iucn": {
         "value": "LC",
-        "source": "https://doi.org/10.15468/0qnb58",
-        "version": "GBIF IUCN Red List archive"
+        "source": "https://datazone.birdlife.org/species/factsheet/red-and-green-macaw-ara-chloropterus",
+        "reference": "Avaliação global BirdLife 2021. Consulta: 2026-11-28.",
+        "verification": "Documentary audit 2026-11-28"
+      },
+      "cites": {
+        "values": [
+          "II"
+        ],
+        "source": "https://cites.org/eng/app/appendices.php",
+        "reference": "CITES Appendices(1).pdf, p. 32",
+        "verification": "Confirmed in official appendices supplied for audit"
       }
     },
     "ara glaucogularis": {
@@ -733,6 +1000,14 @@
         "value": "CR",
         "source": "https://doi.org/10.15468/0qnb58",
         "version": "GBIF IUCN Red List archive"
+      },
+      "cites": {
+        "values": [
+          "I"
+        ],
+        "source": "https://cites.org/eng/app/appendices.php",
+        "reference": "CITES Appendices(1).pdf, p. 33",
+        "verification": "Confirmed in official appendices supplied for audit"
       }
     },
     "ara macao": {
@@ -742,6 +1017,14 @@
         "value": "LC",
         "source": "https://doi.org/10.15468/0qnb58",
         "version": "GBIF IUCN Red List archive"
+      },
+      "cites": {
+        "values": [
+          "I"
+        ],
+        "source": "https://cites.org/eng/app/appendices.php",
+        "reference": "CITES Appendices(1).pdf, p. 33",
+        "verification": "Confirmed in official appendices supplied for audit"
       }
     },
     "ara militaris": {
@@ -760,6 +1043,14 @@
         "value": "LC",
         "source": "https://doi.org/10.15468/0qnb58",
         "version": "GBIF IUCN Red List archive"
+      },
+      "cites": {
+        "values": [
+          "II"
+        ],
+        "source": "https://cites.org/eng/app/appendices.php",
+        "reference": "CITES Appendices(1).pdf, p. 32",
+        "verification": "Confirmed in official appendices supplied for audit"
       }
     },
     "aramides saracura": {
@@ -778,6 +1069,14 @@
         "value": "DD",
         "source": "https://doi.org/10.15468/0qnb58",
         "version": "GBIF IUCN Red List archive"
+      },
+      "cites": {
+        "values": [
+          "II"
+        ],
+        "source": "https://cites.org/eng/app/appendices.php",
+        "reference": "CITES Appendices(1).pdf, p. 55",
+        "verification": "Confirmed in official appendices supplied for audit"
       }
     },
     "arapaima leptosoma": {
@@ -796,11 +1095,33 @@
         "value": "LC",
         "source": "https://doi.org/10.15468/0qnb58",
         "version": "GBIF IUCN Red List archive"
+      },
+      "cites": {
+        "values": [
+          "II"
+        ],
+        "source": "https://cites.org/eng/app/appendices.php",
+        "reference": "CITES Appendices(1).pdf, p. 32",
+        "verification": "Confirmed in official appendices supplied for audit"
       }
     },
     "aratinga cactorum": {
       "name": "Aratinga cactorum",
-      "common": "Caatinga-parakeet"
+      "common": "Caatinga-parakeet",
+      "cites": {
+        "values": [
+          "II"
+        ],
+        "source": "https://cites.org/eng/app/appendices.php",
+        "reference": "CITES Appendices(1).pdf, p. 32",
+        "verification": "Confirmed in official appendices supplied for audit"
+      },
+      "iucn": {
+        "value": "LC",
+        "source": "https://datazone.birdlife.org/species/factsheet/cactus-parakeet-eupsittula-cactorum",
+        "reference": "Sinônimo de Eupsittula cactorum; avaliação 2024. https://www.gbif.org/taxon/C4C9N Consulta: 2026-11-28.",
+        "verification": "Documentary audit 2026-11-28"
+      }
     },
     "aratinga canicularis": {
       "name": "Aratinga canicularis",
@@ -813,7 +1134,15 @@
     },
     "aratinga chloroptera": {
       "name": "Aratinga chloroptera",
-      "common": "Hispaniolan-conure"
+      "common": "Hispaniolan-conure",
+      "cites": {
+        "values": [
+          "II"
+        ],
+        "source": "https://cites.org/eng/app/appendices.php",
+        "reference": "CITES Appendices(1).pdf, p. 32",
+        "verification": "Confirmed in official appendices supplied for audit"
+      }
     },
     "aratinga erythrogenys": {
       "name": "Aratinga erythrogenys",
@@ -826,7 +1155,15 @@
     },
     "aratinga holochlora": {
       "name": "Aratinga holochlora",
-      "common": "Green-parakeet"
+      "common": "Green-parakeet",
+      "cites": {
+        "values": [
+          "II"
+        ],
+        "source": "https://cites.org/eng/app/appendices.php",
+        "reference": "CITES Appendices(1).pdf, p. 32",
+        "verification": "Confirmed in official appendices supplied for audit"
+      }
     },
     "aratinga jandaya": {
       "name": "Aratinga jandaya",
@@ -835,6 +1172,14 @@
         "value": "LC",
         "source": "https://doi.org/10.15468/0qnb58",
         "version": "GBIF IUCN Red List archive"
+      },
+      "cites": {
+        "values": [
+          "II"
+        ],
+        "source": "https://cites.org/eng/app/appendices.php",
+        "reference": "CITES Appendices(1).pdf, p. 32",
+        "verification": "Confirmed in official appendices supplied for audit"
       }
     },
     "aratinga leucophthalma": {
@@ -844,15 +1189,45 @@
         "value": "LC",
         "source": "https://doi.org/10.15468/0qnb58",
         "version": "GBIF IUCN Red List archive"
+      },
+      "cites": {
+        "values": [
+          "II"
+        ],
+        "source": "https://cites.org/eng/app/appendices.php",
+        "reference": "CITES Appendices(1).pdf, p. 32",
+        "verification": "Confirmed in official appendices supplied for audit"
       }
     },
     "aratinga leucophthalmus": {
       "name": "Aratinga leucophthalmus",
-      "common": "Periquito-do-olho-branco"
+      "common": "Periquito-do-olho-branco",
+      "cites": {
+        "values": [
+          "II"
+        ],
+        "source": "https://cites.org/eng/app/appendices.php",
+        "reference": "CITES Appendices(1).pdf, p. 32",
+        "verification": "Confirmed in official appendices supplied for audit"
+      },
+      "iucn": {
+        "value": "LC",
+        "source": "https://www.gbif.org/taxon/C3KSJ",
+        "reference": "Sinônimo de Psittacara leucophthalmus; categoria IUCN exibida no GBIF. Avaliação de 2016 não é a mais recente; ano atual não confirmado. Consulta: 2026-11-28.",
+        "verification": "Documentary audit 2026-11-28"
+      }
     },
     "aratinga mitrata": {
       "name": "Aratinga mitrata",
-      "common": "Jandaia-de-cabeça-vermelha"
+      "common": "Jandaia-de-cabeça-vermelha",
+      "cites": {
+        "values": [
+          "II"
+        ],
+        "source": "https://cites.org/eng/app/appendices.php",
+        "reference": "CITES Appendices(1).pdf, p. 32",
+        "verification": "Confirmed in official appendices supplied for audit"
+      }
     },
     "aratinga nana": {
       "name": "Aratinga nana",
@@ -870,6 +1245,14 @@
         "value": "EN",
         "source": "https://doi.org/10.15468/0qnb58",
         "version": "GBIF IUCN Red List archive"
+      },
+      "cites": {
+        "values": [
+          "II"
+        ],
+        "source": "https://cites.org/eng/app/appendices.php",
+        "reference": "CITES Appendices(1).pdf, p. 32",
+        "verification": "Confirmed in official appendices supplied for audit"
       }
     },
     "aratinga weddellii": {
@@ -909,6 +1292,14 @@
         "value": "LC",
         "source": "https://doi.org/10.15468/0qnb58",
         "version": "GBIF IUCN Red List archive"
+      },
+      "cites": {
+        "values": [
+          "II"
+        ],
+        "source": "https://cites.org/eng/app/appendices.php",
+        "reference": "CITES Appendices(1).pdf, p. 34",
+        "verification": "Confirmed in official appendices supplied for audit"
       }
     },
     "asterias rubens": {
@@ -922,6 +1313,14 @@
         "value": "LC",
         "source": "https://doi.org/10.15468/0qnb58",
         "version": "GBIF IUCN Red List archive"
+      },
+      "cites": {
+        "values": [
+          "II"
+        ],
+        "source": "https://cites.org/eng/app/appendices.php",
+        "reference": "CITES Appendices(1).pdf, p. 60",
+        "verification": "Confirmed in official appendices supplied for audit"
       }
     },
     "astrochelys radiata": {
@@ -980,6 +1379,14 @@
         "value": "VU",
         "source": "https://doi.org/10.15468/0qnb58",
         "version": "GBIF IUCN Red List archive"
+      },
+      "cites": {
+        "values": [
+          "II"
+        ],
+        "source": "https://cites.org/eng/app/appendices.php",
+        "reference": "CITES Appendices(1).pdf, p. 18",
+        "verification": "Confirmed in official appendices supplied for audit"
       }
     },
     "atractosteus spatula": {
@@ -1065,6 +1472,14 @@
         "value": "VU",
         "source": "https://doi.org/10.15468/0qnb58",
         "version": "GBIF IUCN Red List archive"
+      },
+      "cites": {
+        "values": [
+          "I"
+        ],
+        "source": "https://cites.org/eng/app/appendices.php",
+        "reference": "CITES Appendices(1).pdf, p. 7",
+        "verification": "Confirmed in official appendices supplied for audit"
       }
     },
     "blastomussa wellsi": {
@@ -1074,6 +1489,14 @@
         "value": "LC",
         "source": "https://doi.org/10.15468/0qnb58",
         "version": "GBIF IUCN Red List archive"
+      },
+      "cites": {
+        "values": [
+          "II"
+        ],
+        "source": "https://cites.org/eng/app/appendices.php",
+        "reference": "CITES Appendices(1).pdf, p. 60",
+        "verification": "Confirmed in official appendices supplied for audit"
       }
     },
     "boa constrictor": {
@@ -1150,6 +1573,14 @@
         "value": "LC",
         "source": "https://doi.org/10.15468/0qnb58",
         "version": "GBIF IUCN Red List archive"
+      },
+      "cms": {
+        "values": [
+          "II"
+        ],
+        "source": "https://www.cms.int/en/species/appendix-i-ii-cms",
+        "reference": "CMS Appendices(1).pdf, p. 16",
+        "verification": "Confirmed in official appendices supplied for audit"
       }
     },
     "brotogeris chiriri": {
@@ -1159,6 +1590,14 @@
         "value": "LC",
         "source": "https://doi.org/10.15468/0qnb58",
         "version": "GBIF IUCN Red List archive"
+      },
+      "cites": {
+        "values": [
+          "II"
+        ],
+        "source": "https://cites.org/eng/app/appendices.php",
+        "reference": "CITES Appendices(1).pdf, p. 32",
+        "verification": "Confirmed in official appendices supplied for audit"
       }
     },
     "brotogeris sanctithomae": {
@@ -1168,6 +1607,14 @@
         "value": "LC",
         "source": "https://doi.org/10.15468/0qnb58",
         "version": "GBIF IUCN Red List archive"
+      },
+      "cites": {
+        "values": [
+          "II"
+        ],
+        "source": "https://cites.org/eng/app/appendices.php",
+        "reference": "CITES Appendices(1).pdf, p. 32",
+        "verification": "Confirmed in official appendices supplied for audit"
       }
     },
     "brotogeris tirica": {
@@ -1177,6 +1624,14 @@
         "value": "LC",
         "source": "https://doi.org/10.15468/0qnb58",
         "version": "GBIF IUCN Red List archive"
+      },
+      "cites": {
+        "values": [
+          "II"
+        ],
+        "source": "https://cites.org/eng/app/appendices.php",
+        "reference": "CITES Appendices(1).pdf, p. 32",
+        "verification": "Confirmed in official appendices supplied for audit"
       }
     },
     "brotogeris versicolurus": {
@@ -1186,6 +1641,14 @@
         "value": "LC",
         "source": "https://doi.org/10.15468/0qnb58",
         "version": "GBIF IUCN Red List archive"
+      },
+      "cites": {
+        "values": [
+          "II"
+        ],
+        "source": "https://cites.org/eng/app/appendices.php",
+        "reference": "CITES Appendices(1).pdf, p. 32",
+        "verification": "Confirmed in official appendices supplied for audit"
       }
     },
     "brycon cephalus": {
@@ -1248,6 +1711,14 @@
         "value": "LC",
         "source": "https://doi.org/10.15468/0qnb58",
         "version": "GBIF IUCN Red List archive"
+      },
+      "cites": {
+        "values": [
+          "II"
+        ],
+        "source": "https://cites.org/eng/app/appendices.php",
+        "reference": "CITES Appendices(1).pdf, p. 34",
+        "verification": "Confirmed in official appendices supplied for audit"
       }
     },
     "buceros rhinoceros": {
@@ -1302,6 +1773,14 @@
         "value": "EN",
         "source": "https://doi.org/10.15468/0qnb58",
         "version": "GBIF IUCN Red List archive"
+      },
+      "cites": {
+        "values": [
+          "I"
+        ],
+        "source": "https://cites.org/eng/app/appendices.php",
+        "reference": "CITES Appendices(1).pdf, p. 32",
+        "verification": "Confirmed in official appendices supplied for audit"
       }
     },
     "cacatua sulphurea": {
@@ -1356,6 +1835,14 @@
         "value": "LC",
         "source": "https://doi.org/10.15468/0qnb58",
         "version": "GBIF IUCN Red List archive"
+      },
+      "cites": {
+        "values": [
+          "II"
+        ],
+        "source": "https://cites.org/eng/app/appendices.php",
+        "reference": "CITES Appendices(1).pdf, p. 35",
+        "verification": "Confirmed in official appendices supplied for audit"
       }
     },
     "cairina moschata": {
@@ -1404,6 +1891,14 @@
         "value": "LC",
         "source": "https://doi.org/10.15468/0qnb58",
         "version": "GBIF IUCN Red List archive"
+      },
+      "cites": {
+        "values": [
+          "II"
+        ],
+        "source": "https://cites.org/eng/app/appendices.php",
+        "reference": "CITES Appendices(1).pdf, p. 18",
+        "verification": "Confirmed in official appendices supplied for audit"
       }
     },
     "callithrix penicillata": {
@@ -1413,6 +1908,14 @@
         "value": "LC",
         "source": "https://doi.org/10.15468/0qnb58",
         "version": "GBIF IUCN Red List archive"
+      },
+      "cites": {
+        "values": [
+          "II"
+        ],
+        "source": "https://cites.org/eng/app/appendices.php",
+        "reference": "CITES Appendices(1).pdf, p. 18",
+        "verification": "Confirmed in official appendices supplied for audit"
       }
     },
     "callonetta leucophrys": {
@@ -1520,6 +2023,14 @@
         "value": "LC",
         "source": "https://doi.org/10.15468/0qnb58",
         "version": "GBIF IUCN Red List archive"
+      },
+      "cites": {
+        "values": [
+          "II"
+        ],
+        "source": "https://cites.org/eng/app/appendices.php",
+        "reference": "CITES Appendices(1).pdf, p. 24",
+        "verification": "Confirmed in official appendices supplied for audit"
       }
     },
     "caranx crysos": {
@@ -1574,14 +2085,18 @@
         "values": [
           "II"
         ],
-        "source": "https://cites.org/eng/app/appendices.php"
+        "source": "https://cites.org/eng/app/appendices.php",
+        "reference": "CITES Appendices(1).pdf, p. 52",
+        "verification": "Confirmed in official appendices supplied for audit"
       },
       "cms": {
         "values": [
           "II"
         ],
-        "source": "https://www.cms.int/species/appendix-i-ii-cms",
-        "annotation": ""
+        "source": "https://www.cms.int/en/species/appendix-i-ii-cms",
+        "annotation": "",
+        "reference": "CMS Appendices(1).pdf, p. 15",
+        "verification": "Confirmed in official appendices supplied for audit"
       },
       "iucn": {
         "value": "VU",
@@ -1596,6 +2111,22 @@
         "value": "CR",
         "source": "https://doi.org/10.15468/0qnb58",
         "version": "GBIF IUCN Red List archive"
+      },
+      "cites": {
+        "values": [
+          "I"
+        ],
+        "source": "https://cites.org/eng/app/appendices.php",
+        "reference": "CITES Appendices(1).pdf, p. 52",
+        "verification": "Confirmed in official appendices supplied for audit"
+      },
+      "cms": {
+        "values": [
+          "I"
+        ],
+        "source": "https://www.cms.int/en/species/appendix-i-ii-cms",
+        "reference": "CMS Appendices(1).pdf, p. 5",
+        "verification": "Confirmed in official appendices supplied for audit"
       }
     },
     "carcharias taurus": {
@@ -1605,6 +2136,15 @@
         "value": "CR",
         "source": "https://doi.org/10.15468/0qnb58",
         "version": "GBIF IUCN Red List archive"
+      },
+      "cms": {
+        "values": [
+          "I",
+          "II"
+        ],
+        "source": "https://www.cms.int/en/species/appendix-i-ii-cms",
+        "reference": "CMS Appendices(1).pdf, p. 5, 14",
+        "verification": "Confirmed in official appendices supplied for audit"
       }
     },
     "cardinalis cardinalis": {
@@ -1640,11 +2180,31 @@
     },
     "carduelis magellanicus": {
       "name": "Carduelis magellanicus",
-      "common": "Pintassilgo"
+      "common": "Pintassilgo",
+      "iucn": {
+        "value": "LC",
+        "source": "https://www.gbif.org/taxon/4Z65R",
+        "reference": "Sinônimo de Spinus magellanicus; categoria IUCN exibida no GBIF, corroborada pelo SIB. https://www.ncbi.nlm.nih.gov/Taxonomy/Browser/wwwtax.cgi?id=54768&mode=Info ; https://sib.gob.ar/especies/spinus-magellanicus Consulta: 2026-11-28.",
+        "verification": "Documentary audit 2026-11-28"
+      }
     },
     "carduelis yarellii": {
       "name": "Carduelis yarellii",
-      "common": "Coroinha"
+      "common": "Coroinha",
+      "cites": {
+        "values": [
+          "II"
+        ],
+        "source": "https://cites.org/eng/app/appendices.php",
+        "reference": "CITES Appendices(1).pdf, p. 29",
+        "verification": "Confirmed in official appendices supplied for audit"
+      },
+      "iucn": {
+        "value": "VU",
+        "source": "https://doi.org/10.2305/IUCN.UK.2018-2.RLTS.T22720368A132137806.en",
+        "reference": "Grafia variante de Carduelis yarrellii = Spinus yarrellii; avaliação 2018 A2d. https://itis.gov/servlet/SingleRpt/SingleRpt?search_topic=TSN&search_value=559058 Consulta: 2026-11-28.",
+        "verification": "Documentary audit 2026-11-28"
+      }
     },
     "caretta caretta": {
       "name": "Caretta caretta",
@@ -1653,6 +2213,23 @@
         "value": "VU",
         "source": "https://doi.org/10.15468/0qnb58",
         "version": "GBIF IUCN Red List archive"
+      },
+      "cites": {
+        "values": [
+          "I"
+        ],
+        "source": "https://cites.org/eng/app/appendices.php",
+        "reference": "CITES Appendices(1).pdf, p. 45",
+        "verification": "Confirmed in official appendices supplied for audit"
+      },
+      "cms": {
+        "values": [
+          "I",
+          "II"
+        ],
+        "source": "https://www.cms.int/en/species/appendix-i-ii-cms",
+        "reference": "CMS Appendices(1).pdf, p. 5, 14",
+        "verification": "Confirmed in official appendices supplied for audit"
       }
     },
     "carettochelys insculpta": {
@@ -1716,6 +2293,14 @@
         "value": "LC",
         "source": "https://doi.org/10.15468/0qnb58",
         "version": "GBIF IUCN Red List archive"
+      },
+      "cites": {
+        "values": [
+          "II"
+        ],
+        "source": "https://cites.org/eng/app/appendices.php",
+        "reference": "CITES Appendices(1).pdf, p. 18",
+        "verification": "Confirmed in official appendices supplied for audit"
       }
     },
     "cebus capucinus": {
@@ -1725,6 +2310,14 @@
         "value": "VU",
         "source": "https://doi.org/10.15468/0qnb58",
         "version": "GBIF IUCN Red List archive"
+      },
+      "cites": {
+        "values": [
+          "II"
+        ],
+        "source": "https://cites.org/eng/app/appendices.php",
+        "reference": "CITES Appendices(1).pdf, p. 18",
+        "verification": "Confirmed in official appendices supplied for audit"
       }
     },
     "cebus kaapori": {
@@ -1734,6 +2327,14 @@
         "value": "CR",
         "source": "https://doi.org/10.15468/0qnb58",
         "version": "GBIF IUCN Red List archive"
+      },
+      "cites": {
+        "values": [
+          "II"
+        ],
+        "source": "https://cites.org/eng/app/appendices.php",
+        "reference": "CITES Appendices(1).pdf, p. 18",
+        "verification": "Confirmed in official appendices supplied for audit"
       }
     },
     "centrochelys sulcata": {
@@ -1788,6 +2389,14 @@
         "value": "LC",
         "source": "https://doi.org/10.15468/0qnb58",
         "version": "GBIF IUCN Red List archive"
+      },
+      "cites": {
+        "values": [
+          "II"
+        ],
+        "source": "https://cites.org/eng/app/appendices.php",
+        "reference": "CITES Appendices(1).pdf, p. 18",
+        "verification": "Confirmed in official appendices supplied for audit"
       }
     },
     "cervus elaphus": {
@@ -1869,19 +2478,66 @@
         "value": "LC",
         "source": "https://doi.org/10.15468/0qnb58",
         "version": "GBIF IUCN Red List archive"
+      },
+      "cites": {
+        "values": [
+          "I"
+        ],
+        "source": "https://cites.org/eng/app/appendices.php",
+        "reference": "CITES Appendices(1).pdf, p. 45",
+        "verification": "Confirmed in official appendices supplied for audit"
+      },
+      "cms": {
+        "values": [
+          "I",
+          "II"
+        ],
+        "source": "https://www.cms.int/en/species/appendix-i-ii-cms",
+        "reference": "CMS Appendices(1).pdf, p. 5, 14",
+        "verification": "Confirmed in official appendices supplied for audit"
       }
     },
     "chelonoidis carbonaria": {
       "name": "Chelonoidis carbonaria",
-      "common": "Jabuti-piranga"
+      "common": "Jabuti-piranga",
+      "cites": {
+        "values": [
+          "II"
+        ],
+        "source": "https://cites.org/eng/app/appendices.php",
+        "reference": "CITES Appendices(1).pdf, p. 48",
+        "verification": "Confirmed in official appendices supplied for audit"
+      }
     },
     "chelonoidis carbonarius": {
       "name": "Chelonoidis carbonarius",
-      "common": "Jabuti-piranga"
+      "common": "Jabuti-piranga",
+      "cites": {
+        "values": [
+          "II"
+        ],
+        "source": "https://cites.org/eng/app/appendices.php",
+        "reference": "CITES Appendices(1).pdf, p. 48",
+        "verification": "Confirmed in official appendices supplied for audit"
+      }
     },
     "chelonoidis denticulata": {
       "name": "Chelonoidis denticulata",
-      "common": "Jabuti-tinga"
+      "common": "Jabuti-tinga",
+      "cites": {
+        "values": [
+          "II"
+        ],
+        "source": "https://cites.org/eng/app/appendices.php",
+        "reference": "CITES Appendices(1).pdf, p. 48",
+        "verification": "Confirmed in official appendices supplied for audit"
+      },
+      "iucn": {
+        "value": "VU",
+        "source": "https://doi.org/10.2305/IUCN.UK.1996.RLTS.T9008A12949796.en",
+        "reference": "Avaliação global 1996 (A1cd+2cd; critérios históricos). Sinonímia explícita: https://www.gbif.org/dataset/19491596-35ae-4a91-9a98-85cf505f1bd3/taxon/9008 ; categoria corroborada: https://itis.gov/servlet/SingleRpt/SingleRpt?search_topic=TSN&search_value=1233211 Consulta: 2026-11-28.",
+        "verification": "Documentary audit 2026-11-28"
+      }
     },
     "chelonoidis denticulatus": {
       "name": "Chelonoidis denticulatus",
@@ -1890,6 +2546,14 @@
         "value": "VU",
         "source": "https://doi.org/10.15468/0qnb58",
         "version": "GBIF IUCN Red List archive"
+      },
+      "cites": {
+        "values": [
+          "II"
+        ],
+        "source": "https://cites.org/eng/app/appendices.php",
+        "reference": "CITES Appendices(1).pdf, p. 48",
+        "verification": "Confirmed in official appendices supplied for audit"
       }
     },
     "chelonoidis niger": {
@@ -1921,6 +2585,14 @@
         "value": "LC",
         "source": "https://doi.org/10.15468/0qnb58",
         "version": "GBIF IUCN Red List archive"
+      },
+      "cites": {
+        "values": [
+          "II"
+        ],
+        "source": "https://cites.org/eng/app/appendices.php",
+        "reference": "CITES Appendices(1).pdf, p. 45",
+        "verification": "Confirmed in official appendices supplied for audit"
       }
     },
     "chlorocebus tantalus": {
@@ -2164,6 +2836,14 @@
         "value": "LC",
         "source": "https://doi.org/10.15468/0qnb58",
         "version": "GBIF IUCN Red List archive"
+      },
+      "cites": {
+        "values": [
+          "II"
+        ],
+        "source": "https://cites.org/eng/app/appendices.php",
+        "reference": "CITES Appendices(1).pdf, p. 43",
+        "verification": "Confirmed in official appendices supplied for audit"
       }
     },
     "corallus cropanii": {
@@ -2384,6 +3064,14 @@
         "value": "EN",
         "source": "https://doi.org/10.15468/0qnb58",
         "version": "GBIF IUCN Red List archive"
+      },
+      "cites": {
+        "values": [
+          "III"
+        ],
+        "source": "https://cites.org/eng/app/appendices.php",
+        "reference": "CITES Appendices(1).pdf, p. 25",
+        "verification": "Confirmed in official appendices supplied for audit"
       }
     },
     "crematogaster schmidti": {
@@ -2468,6 +3156,14 @@
         "value": "LC",
         "source": "https://doi.org/10.15468/0qnb58",
         "version": "GBIF IUCN Red List archive"
+      },
+      "cites": {
+        "values": [
+          "III"
+        ],
+        "source": "https://cites.org/eng/app/appendices.php",
+        "reference": "CITES Appendices(1).pdf, p. 44",
+        "verification": "Confirmed in official appendices supplied for audit"
       }
     },
     "crypturellus parvirostris": {
@@ -2495,6 +3191,14 @@
         "value": "LC",
         "source": "https://doi.org/10.15468/0qnb58",
         "version": "GBIF IUCN Red List archive"
+      },
+      "cites": {
+        "values": [
+          "III"
+        ],
+        "source": "https://cites.org/eng/app/appendices.php",
+        "reference": "CITES Appendices(1).pdf, p. 21",
+        "verification": "Confirmed in official appendices supplied for audit"
       }
     },
     "cuniculus taczanowskii": {
@@ -2593,7 +3297,13 @@
     },
     "cyanocompsa brissonii": {
       "name": "Cyanocompsa brissonii",
-      "common": "azulão"
+      "common": "azulão",
+      "iucn": {
+        "value": "LC",
+        "source": "https://datazone.birdlife.org/species/factsheet/ultramarine-grosbeak-cyanoloxia-brissonii",
+        "reference": "Sinônimo de Cyanoloxia brissonii; avaliação 2024. https://www.gbif.org/dataset/19491596-35ae-4a91-9a98-85cf505f1bd3/taxon/22723932 Consulta: 2026-11-28.",
+        "verification": "Documentary audit 2026-11-28"
+      }
     },
     "cyanocompsa cyanoides": {
       "name": "Cyanocompsa cyanoides",
@@ -2622,8 +3332,9 @@
       "common": "",
       "iucn": {
         "value": "LC",
-        "source": "https://doi.org/10.15468/0qnb58",
-        "version": "GBIF IUCN Red List archive"
+        "source": "https://datazone.birdlife.org/species/factsheet/ultramarine-grosbeak-cyanoloxia-brissonii",
+        "reference": "Avaliação global BirdLife 2024; DOI https://doi.org/10.2305/IUCN.UK.2024-2.RLTS.T22723932A263287300.en Consulta: 2026-11-28.",
+        "verification": "Documentary audit 2026-11-28"
       }
     },
     "cyanoloxia glaucocaerulea": {
@@ -2642,6 +3353,14 @@
         "value": "LC",
         "source": "https://doi.org/10.15468/0qnb58",
         "version": "GBIF IUCN Red List archive"
+      },
+      "cites": {
+        "values": [
+          "I"
+        ],
+        "source": "https://cites.org/eng/app/appendices.php",
+        "reference": "CITES Appendices(1).pdf, p. 33",
+        "verification": "Confirmed in official appendices supplied for audit"
       }
     },
     "cynoscion acoupa": {
@@ -2700,6 +3419,14 @@
         "value": "LC",
         "source": "https://doi.org/10.15468/0qnb58",
         "version": "GBIF IUCN Red List archive"
+      },
+      "cites": {
+        "values": [
+          "II"
+        ],
+        "source": "https://cites.org/eng/app/appendices.php",
+        "reference": "CITES Appendices(1).pdf, p. 60",
+        "verification": "Confirmed in official appendices supplied for audit"
       }
     },
     "cyprinus carpio": {
@@ -2835,6 +3562,14 @@
         "value": "LC",
         "source": "https://doi.org/10.15468/0qnb58",
         "version": "GBIF IUCN Red List archive"
+      },
+      "cites": {
+        "values": [
+          "III"
+        ],
+        "source": "https://cites.org/eng/app/appendices.php",
+        "reference": "CITES Appendices(1).pdf, p. 22",
+        "verification": "Confirmed in official appendices supplied for audit"
       }
     },
     "dendrocygna javanica": {
@@ -2880,6 +3615,14 @@
         "value": "LC",
         "source": "https://doi.org/10.15468/0qnb58",
         "version": "GBIF IUCN Red List archive"
+      },
+      "cites": {
+        "values": [
+          "II"
+        ],
+        "source": "https://cites.org/eng/app/appendices.php",
+        "reference": "CITES Appendices(1).pdf, p. 32",
+        "verification": "Confirmed in official appendices supplied for audit"
       }
     },
     "diceros bicornis": {
@@ -2925,6 +3668,14 @@
         "value": "LC",
         "source": "https://doi.org/10.15468/0qnb58",
         "version": "GBIF IUCN Red List archive"
+      },
+      "cites": {
+        "values": [
+          "II"
+        ],
+        "source": "https://cites.org/eng/app/appendices.php",
+        "reference": "CITES Appendices(1).pdf, p. 32",
+        "verification": "Confirmed in official appendices supplied for audit"
       }
     },
     "diploria labyrinthiformis": {
@@ -2934,6 +3685,14 @@
         "value": "CR",
         "source": "https://doi.org/10.15468/0qnb58",
         "version": "GBIF IUCN Red List archive"
+      },
+      "cites": {
+        "values": [
+          "II"
+        ],
+        "source": "https://cites.org/eng/app/appendices.php",
+        "reference": "CITES Appendices(1).pdf, p. 60",
+        "verification": "Confirmed in official appendices supplied for audit"
       }
     },
     "doryteuthis roperi": {
@@ -3051,6 +3810,14 @@
         "value": "LC",
         "source": "https://doi.org/10.15468/0qnb58",
         "version": "GBIF IUCN Red List archive"
+      },
+      "cites": {
+        "values": [
+          "II"
+        ],
+        "source": "https://cites.org/eng/app/appendices.php",
+        "reference": "CITES Appendices(1).pdf, p. 43",
+        "verification": "Confirmed in official appendices supplied for audit"
       }
     },
     "epicrates maurus": {
@@ -3060,6 +3827,14 @@
         "value": "LC",
         "source": "https://doi.org/10.15468/0qnb58",
         "version": "GBIF IUCN Red List archive"
+      },
+      "cites": {
+        "values": [
+          "II"
+        ],
+        "source": "https://cites.org/eng/app/appendices.php",
+        "reference": "CITES Appendices(1).pdf, p. 43",
+        "verification": "Confirmed in official appendices supplied for audit"
       }
     },
     "epinephelus chlorostigma": {
@@ -3158,6 +3933,23 @@
         "value": "LC",
         "source": "https://doi.org/10.15468/0qnb58",
         "version": "GBIF IUCN Red List archive"
+      },
+      "cites": {
+        "values": [
+          "I",
+          "II"
+        ],
+        "source": "https://cites.org/eng/app/appendices.php",
+        "reference": "CITES Appendices(1).pdf, p. 13",
+        "verification": "Confirmed in official appendices supplied for audit"
+      },
+      "cms": {
+        "values": [
+          "I"
+        ],
+        "source": "https://www.cms.int/en/species/appendix-i-ii-cms",
+        "reference": "CMS Appendices(1).pdf, p. 2",
+        "verification": "Confirmed in official appendices supplied for audit"
       }
     },
     "eublepharis macularius": {
@@ -3176,6 +3968,14 @@
         "value": "LC",
         "source": "https://doi.org/10.15468/0qnb58",
         "version": "GBIF IUCN Red List archive"
+      },
+      "cites": {
+        "values": [
+          "II"
+        ],
+        "source": "https://cites.org/eng/app/appendices.php",
+        "reference": "CITES Appendices(1).pdf, p. 43",
+        "verification": "Confirmed in official appendices supplied for audit"
       }
     },
     "euphonia chlorotica": {
@@ -3230,6 +4030,14 @@
         "value": "LC",
         "source": "https://doi.org/10.15468/0qnb58",
         "version": "GBIF IUCN Red List archive"
+      },
+      "cites": {
+        "values": [
+          "II"
+        ],
+        "source": "https://cites.org/eng/app/appendices.php",
+        "reference": "CITES Appendices(1).pdf, p. 60",
+        "verification": "Confirmed in official appendices supplied for audit"
       }
     },
     "euthynnus alletteratus": {
@@ -3261,6 +4069,14 @@
         "value": "LC",
         "source": "https://doi.org/10.15468/0qnb58",
         "version": "GBIF IUCN Red List archive"
+      },
+      "cites": {
+        "values": [
+          "II"
+        ],
+        "source": "https://cites.org/eng/app/appendices.php",
+        "reference": "CITES Appendices(1).pdf, p. 24",
+        "verification": "Confirmed in official appendices supplied for audit"
       }
     },
     "falco peregrinus": {
@@ -3279,6 +4095,14 @@
         "value": "LC",
         "source": "https://doi.org/10.15468/0qnb58",
         "version": "GBIF IUCN Red List archive"
+      },
+      "cites": {
+        "values": [
+          "II"
+        ],
+        "source": "https://cites.org/eng/app/appendices.php",
+        "reference": "CITES Appendices(1).pdf, p. 60",
+        "verification": "Confirmed in official appendices supplied for audit"
       }
     },
     "favites pentagona": {
@@ -3288,6 +4112,14 @@
         "value": "LC",
         "source": "https://doi.org/10.15468/0qnb58",
         "version": "GBIF IUCN Red List archive"
+      },
+      "cites": {
+        "values": [
+          "II"
+        ],
+        "source": "https://cites.org/eng/app/appendices.php",
+        "reference": "CITES Appendices(1).pdf, p. 60",
+        "verification": "Confirmed in official appendices supplied for audit"
       }
     },
     "felis catus": {
@@ -3301,6 +4133,14 @@
         "value": "LC",
         "source": "https://doi.org/10.15468/0qnb58",
         "version": "GBIF IUCN Red List archive"
+      },
+      "cites": {
+        "values": [
+          "II"
+        ],
+        "source": "https://cites.org/eng/app/appendices.php",
+        "reference": "CITES Appendices(1).pdf, p. 60",
+        "verification": "Confirmed in official appendices supplied for audit"
       }
     },
     "fimbriaphyllia divisa": {
@@ -3310,6 +4150,14 @@
         "value": "LC",
         "source": "https://doi.org/10.15468/0qnb58",
         "version": "GBIF IUCN Red List archive"
+      },
+      "cites": {
+        "values": [
+          "II"
+        ],
+        "source": "https://cites.org/eng/app/appendices.php",
+        "reference": "CITES Appendices(1).pdf, p. 60",
+        "verification": "Confirmed in official appendices supplied for audit"
       }
     },
     "forpus coelestis": {
@@ -3328,6 +4176,14 @@
         "value": "NT",
         "source": "https://doi.org/10.15468/0qnb58",
         "version": "GBIF IUCN Red List archive"
+      },
+      "cites": {
+        "values": [
+          "II"
+        ],
+        "source": "https://cites.org/eng/app/appendices.php",
+        "reference": "CITES Appendices(1).pdf, p. 32",
+        "verification": "Confirmed in official appendices supplied for audit"
       }
     },
     "forpus xanthopterygius": {
@@ -3337,6 +4193,14 @@
         "value": "LC",
         "source": "https://doi.org/10.15468/0qnb58",
         "version": "GBIF IUCN Red List archive"
+      },
+      "cites": {
+        "values": [
+          "II"
+        ],
+        "source": "https://cites.org/eng/app/appendices.php",
+        "reference": "CITES Appendices(1).pdf, p. 32",
+        "verification": "Confirmed in official appendices supplied for audit"
       }
     },
     "franciscodoras marmoratus": {
@@ -3382,6 +4246,14 @@
         "value": "NT",
         "source": "https://doi.org/10.15468/0qnb58",
         "version": "GBIF IUCN Red List archive"
+      },
+      "cites": {
+        "values": [
+          "II"
+        ],
+        "source": "https://cites.org/eng/app/appendices.php",
+        "reference": "CITES Appendices(1).pdf, p. 52",
+        "verification": "Confirmed in official appendices supplied for audit"
       }
     },
     "galictis cuja": {
@@ -3503,6 +4375,14 @@
         "value": "LC",
         "source": "https://doi.org/10.15468/0qnb58",
         "version": "GBIF IUCN Red List archive"
+      },
+      "cites": {
+        "values": [
+          "II"
+        ],
+        "source": "https://cites.org/eng/app/appendices.php",
+        "reference": "CITES Appendices(1).pdf, p. 24",
+        "verification": "Confirmed in official appendices supplied for audit"
       }
     },
     "ginglymostoma cirratum": {
@@ -3521,6 +4401,22 @@
         "value": "VU",
         "source": "https://doi.org/10.15468/0qnb58",
         "version": "GBIF IUCN Red List archive"
+      },
+      "cites": {
+        "values": [
+          "II"
+        ],
+        "source": "https://cites.org/eng/app/appendices.php",
+        "reference": "CITES Appendices(1).pdf, p. 7",
+        "verification": "Confirmed in official appendices supplied for audit"
+      },
+      "cms": {
+        "values": [
+          "II"
+        ],
+        "source": "https://www.cms.int/en/species/appendix-i-ii-cms",
+        "reference": "CMS Appendices(1).pdf, p. 8",
+        "verification": "Confirmed in official appendices supplied for audit"
       }
     },
     "glyptemys insculpta": {
@@ -3548,6 +4444,14 @@
         "value": "LC",
         "source": "https://doi.org/10.15468/0qnb58",
         "version": "GBIF IUCN Red List archive"
+      },
+      "cites": {
+        "values": [
+          "II"
+        ],
+        "source": "https://cites.org/eng/app/appendices.php",
+        "reference": "CITES Appendices(1).pdf, p. 60",
+        "verification": "Confirmed in official appendices supplied for audit"
       }
     },
     "goura victoria": {
@@ -3592,6 +4496,14 @@
         "value": "LC",
         "source": "https://doi.org/10.15468/0qnb58",
         "version": "GBIF IUCN Red List archive"
+      },
+      "cites": {
+        "values": [
+          "II"
+        ],
+        "source": "https://cites.org/eng/app/appendices.php",
+        "reference": "CITES Appendices(1).pdf, p. 32",
+        "verification": "Confirmed in official appendices supplied for audit"
       }
     },
     "guaruba guarouba": {
@@ -3601,6 +4513,14 @@
         "value": "VU",
         "source": "https://doi.org/10.15468/0qnb58",
         "version": "GBIF IUCN Red List archive"
+      },
+      "cites": {
+        "values": [
+          "II"
+        ],
+        "source": "https://cites.org/eng/app/appendices.php",
+        "reference": "CITES Appendices(1).pdf, p. 32",
+        "verification": "Confirmed in official appendices supplied for audit"
       }
     },
     "gubernatrix cristata": {
@@ -3610,6 +4530,14 @@
         "value": "EN",
         "source": "https://doi.org/10.15468/0qnb58",
         "version": "GBIF IUCN Red List archive"
+      },
+      "cites": {
+        "values": [
+          "II"
+        ],
+        "source": "https://cites.org/eng/app/appendices.php",
+        "reference": "CITES Appendices(1).pdf, p. 28",
+        "verification": "Confirmed in official appendices supplied for audit"
       }
     },
     "gymnocorymbus ternetzi": {
@@ -3691,6 +4619,14 @@
         "value": "VU",
         "source": "https://doi.org/10.15468/0qnb58",
         "version": "GBIF IUCN Red List archive"
+      },
+      "cites": {
+        "values": [
+          "I"
+        ],
+        "source": "https://cites.org/eng/app/appendices.php",
+        "reference": "CITES Appendices(1).pdf, p. 24",
+        "verification": "Confirmed in official appendices supplied for audit"
       }
     },
     "helminthoglypta tejonis": {
@@ -3753,6 +4689,14 @@
         "value": "NT",
         "source": "https://doi.org/10.15468/0qnb58",
         "version": "GBIF IUCN Red List archive"
+      },
+      "cites": {
+        "values": [
+          "II"
+        ],
+        "source": "https://cites.org/eng/app/appendices.php",
+        "reference": "CITES Appendices(1).pdf, p. 55",
+        "verification": "Confirmed in official appendices supplied for audit"
       }
     },
     "hippopotamus amphibius": {
@@ -3762,6 +4706,14 @@
         "value": "VU",
         "source": "https://doi.org/10.15468/0qnb58",
         "version": "GBIF IUCN Red List archive"
+      },
+      "cites": {
+        "values": [
+          "II"
+        ],
+        "source": "https://cites.org/eng/app/appendices.php",
+        "reference": "CITES Appendices(1).pdf, p. 7",
+        "verification": "Confirmed in official appendices supplied for audit"
       }
     },
     "hippotragus niger": {
@@ -4031,6 +4983,14 @@
         "value": "NT",
         "source": "https://doi.org/10.15468/0qnb58",
         "version": "GBIF IUCN Red List archive"
+      },
+      "cites": {
+        "values": [
+          "II"
+        ],
+        "source": "https://cites.org/eng/app/appendices.php",
+        "reference": "CITES Appendices(1).pdf, p. 24",
+        "verification": "Confirmed in official appendices supplied for audit"
       }
     },
     "iguana iguana": {
@@ -4040,6 +5000,14 @@
         "value": "LC",
         "source": "https://doi.org/10.15468/0qnb58",
         "version": "GBIF IUCN Red List archive"
+      },
+      "cites": {
+        "values": [
+          "II"
+        ],
+        "source": "https://cites.org/eng/app/appendices.php",
+        "reference": "CITES Appendices(1).pdf, p. 41",
+        "verification": "Confirmed in official appendices supplied for audit"
       }
     },
     "inpaichthys kerri": {
@@ -4093,6 +5061,22 @@
         "value": "EN",
         "source": "https://doi.org/10.15468/0qnb58",
         "version": "GBIF IUCN Red List archive"
+      },
+      "cites": {
+        "values": [
+          "II"
+        ],
+        "source": "https://cites.org/eng/app/appendices.php",
+        "reference": "CITES Appendices(1).pdf, p. 53",
+        "verification": "Confirmed in official appendices supplied for audit"
+      },
+      "cms": {
+        "values": [
+          "II"
+        ],
+        "source": "https://www.cms.int/en/species/appendix-i-ii-cms",
+        "reference": "CMS Appendices(1).pdf, p. 15",
+        "verification": "Confirmed in official appendices supplied for audit"
       }
     },
     "jacana jacana": {
@@ -4178,6 +5162,14 @@
         "value": "LC",
         "source": "https://doi.org/10.15468/0qnb58",
         "version": "GBIF IUCN Red List archive"
+      },
+      "cites": {
+        "values": [
+          "II"
+        ],
+        "source": "https://cites.org/eng/app/appendices.php",
+        "reference": "CITES Appendices(1).pdf, p. 47",
+        "verification": "Confirmed in official appendices supplied for audit"
       }
     },
     "knipolegus lophotes": {
@@ -4259,6 +5251,14 @@
         "value": "VU",
         "source": "https://doi.org/10.15468/0qnb58",
         "version": "GBIF IUCN Red List archive"
+      },
+      "cites": {
+        "values": [
+          "II"
+        ],
+        "source": "https://cites.org/eng/app/appendices.php",
+        "reference": "CITES Appendices(1).pdf, p. 18",
+        "verification": "Confirmed in official appendices supplied for audit"
       }
     },
     "lama glama": {
@@ -4313,6 +5313,15 @@
         "value": "EN",
         "source": "https://doi.org/10.15468/0qnb58",
         "version": "GBIF IUCN Red List archive"
+      },
+      "cites": {
+        "values": [
+          "I",
+          "II"
+        ],
+        "source": "https://cites.org/eng/app/appendices.php",
+        "reference": "CITES Appendices(1).pdf, p. 18",
+        "verification": "Confirmed in official appendices supplied for audit"
       }
     },
     "leopardus garleppi": {
@@ -4326,6 +5335,14 @@
         "value": "LC",
         "source": "https://doi.org/10.15468/0qnb58",
         "version": "GBIF IUCN Red List archive"
+      },
+      "cites": {
+        "values": [
+          "I"
+        ],
+        "source": "https://cites.org/eng/app/appendices.php",
+        "reference": "CITES Appendices(1).pdf, p. 9",
+        "verification": "Confirmed in official appendices supplied for audit"
       }
     },
     "leopardus wiedii": {
@@ -4446,6 +5463,14 @@
         "value": "VU",
         "source": "https://doi.org/10.15468/0qnb58",
         "version": "GBIF IUCN Red List archive"
+      },
+      "cites": {
+        "values": [
+          "II"
+        ],
+        "source": "https://cites.org/eng/app/appendices.php",
+        "reference": "CITES Appendices(1).pdf, p. 60",
+        "verification": "Confirmed in official appendices supplied for audit"
       }
     },
     "lonchura oryzivora": {
@@ -4513,6 +5538,14 @@
         "value": "LC",
         "source": "https://doi.org/10.15468/0qnb58",
         "version": "GBIF IUCN Red List archive"
+      },
+      "cites": {
+        "values": [
+          "II"
+        ],
+        "source": "https://cites.org/eng/app/appendices.php",
+        "reference": "CITES Appendices(1).pdf, p. 32",
+        "verification": "Confirmed in official appendices supplied for audit"
       }
     },
     "loxodonta africana": {
@@ -4687,6 +5720,14 @@
         "value": "LC",
         "source": "https://doi.org/10.15468/0qnb58",
         "version": "GBIF IUCN Red List archive"
+      },
+      "cites": {
+        "values": [
+          "II"
+        ],
+        "source": "https://cites.org/eng/app/appendices.php",
+        "reference": "CITES Appendices(1).pdf, p. 44",
+        "verification": "Confirmed in official appendices supplied for audit"
       }
     },
     "mandrillus sphinx": {
@@ -4723,6 +5764,14 @@
         "value": "EN",
         "source": "https://doi.org/10.15468/0qnb58",
         "version": "GBIF IUCN Red List archive"
+      },
+      "cites": {
+        "values": [
+          "II"
+        ],
+        "source": "https://cites.org/eng/app/appendices.php",
+        "reference": "CITES Appendices(1).pdf, p. 50",
+        "verification": "Confirmed in official appendices supplied for audit"
       }
     },
     "mareca sibilatrix": {
@@ -4777,6 +5826,14 @@
         "value": "CR",
         "source": "https://doi.org/10.15468/0qnb58",
         "version": "GBIF IUCN Red List archive"
+      },
+      "cites": {
+        "values": [
+          "II"
+        ],
+        "source": "https://cites.org/eng/app/appendices.php",
+        "reference": "CITES Appendices(1).pdf, p. 60",
+        "verification": "Confirmed in official appendices supplied for audit"
       }
     },
     "megalops atlanticus": {
@@ -4795,6 +5852,14 @@
         "value": "LC",
         "source": "https://doi.org/10.15468/0qnb58",
         "version": "GBIF IUCN Red List archive"
+      },
+      "cites": {
+        "values": [
+          "II"
+        ],
+        "source": "https://cites.org/eng/app/appendices.php",
+        "reference": "CITES Appendices(1).pdf, p. 34",
+        "verification": "Confirmed in official appendices supplied for audit"
       }
     },
     "meiacanthus grammistes": {
@@ -4955,6 +6020,14 @@
         "value": "EN",
         "source": "https://doi.org/10.15468/0qnb58",
         "version": "GBIF IUCN Red List archive"
+      },
+      "cites": {
+        "values": [
+          "II"
+        ],
+        "source": "https://cites.org/eng/app/appendices.php",
+        "reference": "CITES Appendices(1).pdf, p. 60",
+        "verification": "Confirmed in official appendices supplied for audit"
       }
     },
     "morelia viridis": {
@@ -5090,6 +6163,14 @@
         "value": "LC",
         "source": "https://doi.org/10.15468/0qnb58",
         "version": "GBIF IUCN Red List archive"
+      },
+      "cites": {
+        "values": [
+          "II"
+        ],
+        "source": "https://cites.org/eng/app/appendices.php",
+        "reference": "CITES Appendices(1).pdf, p. 32",
+        "verification": "Confirmed in official appendices supplied for audit"
       }
     },
     "myiothlypis flaveola": {
@@ -5162,11 +6243,27 @@
         "value": "LC",
         "source": "https://doi.org/10.15468/0qnb58",
         "version": "GBIF IUCN Red List archive"
+      },
+      "cites": {
+        "values": [
+          "II"
+        ],
+        "source": "https://cites.org/eng/app/appendices.php",
+        "reference": "CITES Appendices(1).pdf, p. 43",
+        "verification": "Confirmed in official appendices supplied for audit"
       }
     },
     "nandayus nenday": {
       "name": "Nandayus nenday",
-      "common": "Black-headed-conure"
+      "common": "Black-headed-conure",
+      "cites": {
+        "values": [
+          "II"
+        ],
+        "source": "https://cites.org/eng/app/appendices.php",
+        "reference": "CITES Appendices(1).pdf, p. 32",
+        "verification": "Confirmed in official appendices supplied for audit"
+      }
     },
     "nannopsittaca dachilleae": {
       "name": "Nannopsittaca dachilleae",
@@ -5175,6 +6272,14 @@
         "value": "LC",
         "source": "https://doi.org/10.15468/0qnb58",
         "version": "GBIF IUCN Red List archive"
+      },
+      "cites": {
+        "values": [
+          "II"
+        ],
+        "source": "https://cites.org/eng/app/appendices.php",
+        "reference": "CITES Appendices(1).pdf, p. 32",
+        "verification": "Confirmed in official appendices supplied for audit"
       }
     },
     "nasua nasua": {
@@ -5211,6 +6316,14 @@
         "value": "LC",
         "source": "https://doi.org/10.15468/0qnb58",
         "version": "GBIF IUCN Red List archive"
+      },
+      "cites": {
+        "values": [
+          "II"
+        ],
+        "source": "https://cites.org/eng/app/appendices.php",
+        "reference": "CITES Appendices(1).pdf, p. 32",
+        "verification": "Confirmed in official appendices supplied for audit"
       }
     },
     "nigrita canicapilla": {
@@ -5385,6 +6498,14 @@
         "value": "VU",
         "source": "https://doi.org/10.15468/0qnb58",
         "version": "GBIF IUCN Red List archive"
+      },
+      "cites": {
+        "values": [
+          "II"
+        ],
+        "source": "https://cites.org/eng/app/appendices.php",
+        "reference": "CITES Appendices(1).pdf, p. 44",
+        "verification": "Confirmed in official appendices supplied for audit"
       }
     },
     "opisthonema oglinum": {
@@ -5478,7 +6599,21 @@
     },
     "orthopsittaca manilata": {
       "name": "Orthopsittaca manilata",
-      "common": "Maracanã-de-cara-amarela"
+      "common": "Maracanã-de-cara-amarela",
+      "cites": {
+        "values": [
+          "II"
+        ],
+        "source": "https://cites.org/eng/app/appendices.php",
+        "reference": "CITES Appendices(1).pdf, p. 32",
+        "verification": "Confirmed in official appendices supplied for audit"
+      },
+      "iucn": {
+        "value": "LC",
+        "source": "https://datazone.birdlife.org/country/factsheet/Peru",
+        "reference": "Grafia alternativa Orthopsittaca manilatus; categoria confirmada pela autoridade BirdLife; referência avaliação 2024: https://doi.org/10.2305/IUCN.UK.2024-2.RLTS.T22685585A263693267.en Consulta: 2026-11-28.",
+        "verification": "Documentary audit 2026-11-28"
+      }
     },
     "orthopsittaca manilatus": {
       "name": "Orthopsittaca manilatus",
@@ -5532,6 +6667,14 @@
         "value": "LC",
         "source": "https://doi.org/10.15468/0qnb58",
         "version": "GBIF IUCN Red List archive"
+      },
+      "cms": {
+        "values": [
+          "II"
+        ],
+        "source": "https://www.cms.int/en/species/appendix-i-ii-cms",
+        "reference": "CMS Appendices(1).pdf, p. 8",
+        "verification": "Confirmed in official appendices supplied for audit"
       }
     },
     "otocyon megalotis": {
@@ -5568,6 +6711,14 @@
         "value": "NT",
         "source": "https://doi.org/10.15468/0qnb58",
         "version": "GBIF IUCN Red List archive"
+      },
+      "cites": {
+        "values": [
+          "I"
+        ],
+        "source": "https://cites.org/eng/app/appendices.php",
+        "reference": "CITES Appendices(1).pdf, p. 7",
+        "verification": "Confirmed in official appendices supplied for audit"
       }
     },
     "pachliopta mariae": {
@@ -5595,6 +6746,14 @@
         "value": "LC",
         "source": "https://doi.org/10.15468/0qnb58",
         "version": "GBIF IUCN Red List archive"
+      },
+      "cites": {
+        "values": [
+          "II"
+        ],
+        "source": "https://cites.org/eng/app/appendices.php",
+        "reference": "CITES Appendices(1).pdf, p. 35",
+        "verification": "Confirmed in official appendices supplied for audit"
       }
     },
     "pan troglodytes": {
@@ -5644,6 +6803,14 @@
         "value": "VU",
         "source": "https://doi.org/10.15468/0qnb58",
         "version": "GBIF IUCN Red List archive"
+      },
+      "cms": {
+        "values": [
+          "II"
+        ],
+        "source": "https://www.cms.int/en/species/appendix-i-ii-cms",
+        "reference": "CMS Appendices(1).pdf, p. 8",
+        "verification": "Confirmed in official appendices supplied for audit"
       }
     },
     "panthera onca": {
@@ -5653,14 +6820,18 @@
         "values": [
           "I"
         ],
-        "source": "https://www.cms.int/sites/default/files/document/2026-01/cms_cop15_doc.27.4_rev.1_jaguar_e.pdf"
+        "source": "https://cites.org/eng/app/appendices.php",
+        "reference": "CITES Appendices(1).pdf, p. 10",
+        "verification": "Confirmed in official appendices supplied for audit"
       },
       "cms": {
         "values": [
           "I",
           "II"
         ],
-        "source": "https://www.cms.int/species"
+        "source": "https://www.cms.int/en/species/appendix-i-ii-cms",
+        "reference": "CMS Appendices(1).pdf, p. 1, 8",
+        "verification": "Confirmed in official appendices supplied for audit"
       },
       "iucn": {
         "value": "NT",
@@ -5844,6 +7015,14 @@
         "value": "LC",
         "source": "https://doi.org/10.15468/0qnb58",
         "version": "GBIF IUCN Red List archive"
+      },
+      "cites": {
+        "values": [
+          "II"
+        ],
+        "source": "https://cites.org/eng/app/appendices.php",
+        "reference": "CITES Appendices(1).pdf, p. 28",
+        "verification": "Confirmed in official appendices supplied for audit"
       }
     },
     "paroaria coronata": {
@@ -5853,6 +7032,14 @@
         "value": "LC",
         "source": "https://doi.org/10.15468/0qnb58",
         "version": "GBIF IUCN Red List archive"
+      },
+      "cites": {
+        "values": [
+          "II"
+        ],
+        "source": "https://cites.org/eng/app/appendices.php",
+        "reference": "CITES Appendices(1).pdf, p. 28",
+        "verification": "Confirmed in official appendices supplied for audit"
       }
     },
     "paroaria dominicana": {
@@ -5925,6 +7112,14 @@
         "value": "VU",
         "source": "https://doi.org/10.15468/0qnb58",
         "version": "GBIF IUCN Red List archive"
+      },
+      "cites": {
+        "values": [
+          "III"
+        ],
+        "source": "https://cites.org/eng/app/appendices.php",
+        "reference": "CITES Appendices(1).pdf, p. 25",
+        "verification": "Confirmed in official appendices supplied for audit"
       }
     },
     "pecari tajacu": {
@@ -5999,6 +7194,14 @@
         "value": "EN",
         "source": "https://doi.org/10.15468/0qnb58",
         "version": "GBIF IUCN Red List archive"
+      },
+      "cites": {
+        "values": [
+          "I"
+        ],
+        "source": "https://cites.org/eng/app/appendices.php",
+        "reference": "CITES Appendices(1).pdf, p. 25",
+        "verification": "Confirmed in official appendices supplied for audit"
       }
     },
     "penelope pileata": {
@@ -6021,7 +7224,15 @@
     },
     "peponocyathus dawsoni": {
       "name": "Peponocyathus dawsoni",
-      "common": "Coral"
+      "common": "Coral",
+      "cites": {
+        "values": [
+          "II"
+        ],
+        "source": "https://cites.org/eng/app/appendices.php",
+        "reference": "CITES Appendices(1).pdf, p. 60",
+        "verification": "Confirmed in official appendices supplied for audit"
+      }
     },
     "petilipinnis grunniens": {
       "name": "Petilipinnis grunniens",
@@ -6039,6 +7250,14 @@
         "value": "LC",
         "source": "https://doi.org/10.15468/0qnb58",
         "version": "GBIF IUCN Red List archive"
+      },
+      "cites": {
+        "values": [
+          "I"
+        ],
+        "source": "https://cites.org/eng/app/appendices.php",
+        "reference": "CITES Appendices(1).pdf, p. 34",
+        "verification": "Confirmed in official appendices supplied for audit"
       }
     },
     "phacochoerus africanus": {
@@ -6168,7 +7387,15 @@
     },
     "pionopsitta pulchra": {
       "name": "Pionopsitta pulchra",
-      "common": "Beautiful-parrot"
+      "common": "Beautiful-parrot",
+      "cites": {
+        "values": [
+          "II"
+        ],
+        "source": "https://cites.org/eng/app/appendices.php",
+        "reference": "CITES Appendices(1).pdf, p. 32",
+        "verification": "Confirmed in official appendices supplied for audit"
+      }
     },
     "pionus fuscus": {
       "name": "Pionus fuscus",
@@ -6177,6 +7404,14 @@
         "value": "LC",
         "source": "https://doi.org/10.15468/0qnb58",
         "version": "GBIF IUCN Red List archive"
+      },
+      "cites": {
+        "values": [
+          "II"
+        ],
+        "source": "https://cites.org/eng/app/appendices.php",
+        "reference": "CITES Appendices(1).pdf, p. 32",
+        "verification": "Confirmed in official appendices supplied for audit"
       }
     },
     "pionus maximiliani": {
@@ -6186,6 +7421,14 @@
         "value": "LC",
         "source": "https://doi.org/10.15468/0qnb58",
         "version": "GBIF IUCN Red List archive"
+      },
+      "cites": {
+        "values": [
+          "II"
+        ],
+        "source": "https://cites.org/eng/app/appendices.php",
+        "reference": "CITES Appendices(1).pdf, p. 32",
+        "verification": "Confirmed in official appendices supplied for audit"
       }
     },
     "pionus menstruus": {
@@ -6195,6 +7438,14 @@
         "value": "LC",
         "source": "https://doi.org/10.15468/0qnb58",
         "version": "GBIF IUCN Red List archive"
+      },
+      "cites": {
+        "values": [
+          "II"
+        ],
+        "source": "https://cites.org/eng/app/appendices.php",
+        "reference": "CITES Appendices(1).pdf, p. 32",
+        "verification": "Confirmed in official appendices supplied for audit"
       }
     },
     "piranga flava": {
@@ -6240,6 +7491,14 @@
         "value": "LC",
         "source": "https://doi.org/10.15468/0qnb58",
         "version": "GBIF IUCN Red List archive"
+      },
+      "cites": {
+        "values": [
+          "II"
+        ],
+        "source": "https://cites.org/eng/app/appendices.php",
+        "reference": "CITES Appendices(1).pdf, p. 32",
+        "verification": "Confirmed in official appendices supplied for audit"
       }
     },
     "platynematichthys notatus": {
@@ -6289,11 +7548,33 @@
         "value": "VU",
         "source": "https://doi.org/10.15468/0qnb58",
         "version": "GBIF IUCN Red List archive"
+      },
+      "cites": {
+        "values": [
+          "II"
+        ],
+        "source": "https://cites.org/eng/app/appendices.php",
+        "reference": "CITES Appendices(1).pdf, p. 48",
+        "verification": "Confirmed in official appendices supplied for audit"
       }
     },
     "podocnemis expansa": {
       "name": "Podocnemis expansa",
-      "common": "Giant-south-american-turtle"
+      "common": "Giant-south-american-turtle",
+      "cites": {
+        "values": [
+          "II"
+        ],
+        "source": "https://cites.org/eng/app/appendices.php",
+        "reference": "CITES Appendices(1).pdf, p. 48",
+        "verification": "Confirmed in official appendices supplied for audit"
+      },
+      "iucn": {
+        "value": "LR/cd",
+        "source": "https://doi.org/10.2305/IUCN.UK.1996.RLTS.T17822A7500662.en",
+        "reference": "Avaliação global de 1996 (errata de 2016), critérios v2.3; precisa de atualização. Não converter para categoria v3.1. Consulta: 2026-11-28.",
+        "verification": "Documentary audit 2026-11-28"
+      }
     },
     "podocnemis sextuberculata": {
       "name": "Podocnemis sextuberculata",
@@ -6302,6 +7583,14 @@
         "value": "VU",
         "source": "https://doi.org/10.15468/0qnb58",
         "version": "GBIF IUCN Red List archive"
+      },
+      "cites": {
+        "values": [
+          "II"
+        ],
+        "source": "https://cites.org/eng/app/appendices.php",
+        "reference": "CITES Appendices(1).pdf, p. 48",
+        "verification": "Confirmed in official appendices supplied for audit"
       }
     },
     "podocnemis unifilis": {
@@ -6311,6 +7600,14 @@
         "value": "VU",
         "source": "https://doi.org/10.15468/0qnb58",
         "version": "GBIF IUCN Red List archive"
+      },
+      "cites": {
+        "values": [
+          "II"
+        ],
+        "source": "https://cites.org/eng/app/appendices.php",
+        "reference": "CITES Appendices(1).pdf, p. 48",
+        "verification": "Confirmed in official appendices supplied for audit"
       }
     },
     "poecilia reticulata": {
@@ -6405,6 +7702,14 @@
         "value": "VU",
         "source": "https://doi.org/10.15468/0qnb58",
         "version": "GBIF IUCN Red List archive"
+      },
+      "cites": {
+        "values": [
+          "II"
+        ],
+        "source": "https://cites.org/eng/app/appendices.php",
+        "reference": "CITES Appendices(1).pdf, p. 53",
+        "verification": "Confirmed in official appendices supplied for audit"
       }
     },
     "potamotrygon orbignyi": {
@@ -6423,6 +7728,14 @@
         "value": "VU",
         "source": "https://doi.org/10.15468/0qnb58",
         "version": "GBIF IUCN Red List archive"
+      },
+      "cites": {
+        "values": [
+          "II"
+        ],
+        "source": "https://cites.org/eng/app/appendices.php",
+        "reference": "CITES Appendices(1).pdf, p. 53",
+        "verification": "Confirmed in official appendices supplied for audit"
       }
     },
     "potos flavus": {
@@ -6445,6 +7758,14 @@
         "value": "VU",
         "source": "https://doi.org/10.15468/0qnb58",
         "version": "GBIF IUCN Red List archive"
+      },
+      "cites": {
+        "values": [
+          "I"
+        ],
+        "source": "https://cites.org/eng/app/appendices.php",
+        "reference": "CITES Appendices(1).pdf, p. 34",
+        "verification": "Confirmed in official appendices supplied for audit"
       }
     },
     "primolius macanana": {
@@ -6458,6 +7779,14 @@
         "value": "LC",
         "source": "https://doi.org/10.15468/0qnb58",
         "version": "GBIF IUCN Red List archive"
+      },
+      "cites": {
+        "values": [
+          "I"
+        ],
+        "source": "https://cites.org/eng/app/appendices.php",
+        "reference": "CITES Appendices(1).pdf, p. 34",
+        "verification": "Confirmed in official appendices supplied for audit"
       }
     },
     "prionace glauca": {
@@ -6467,13 +7796,17 @@
         "values": [
           "II"
         ],
-        "source": "https://cites.org/sites/default/files/ndf_material/NewZealand_NDF%20for%20blue%20shark_0.pdf"
+        "source": "https://cites.org/eng/app/appendices.php",
+        "reference": "CITES Appendices(1).pdf, p. 52",
+        "verification": "Confirmed in official appendices supplied for audit"
       },
       "cms": {
         "values": [
           "II"
         ],
-        "source": "https://www.cms.int/species/prionace-glauca"
+        "source": "https://www.cms.int/en/species/appendix-i-ii-cms",
+        "reference": "CMS Appendices(1).pdf, p. 15",
+        "verification": "Confirmed in official appendices supplied for audit"
       },
       "iucn": {
         "value": "NT",
@@ -6605,6 +7938,14 @@
         "value": "LC",
         "source": "https://doi.org/10.15468/0qnb58",
         "version": "GBIF IUCN Red List archive"
+      },
+      "cites": {
+        "values": [
+          "II"
+        ],
+        "source": "https://cites.org/eng/app/appendices.php",
+        "reference": "CITES Appendices(1).pdf, p. 32",
+        "verification": "Confirmed in official appendices supplied for audit"
       }
     },
     "pseudacanthicus leopardus": {
@@ -6677,6 +8018,14 @@
         "value": "NT",
         "source": "https://doi.org/10.15468/0qnb58",
         "version": "GBIF IUCN Red List archive"
+      },
+      "cms": {
+        "values": [
+          "II"
+        ],
+        "source": "https://www.cms.int/en/species/appendix-i-ii-cms",
+        "reference": "CMS Appendices(1).pdf, p. 16",
+        "verification": "Confirmed in official appendices supplied for audit"
       }
     },
     "pseudoplatystoma fasciatum": {
@@ -6731,6 +8080,14 @@
         "value": "NT",
         "source": "https://doi.org/10.15468/0qnb58",
         "version": "GBIF IUCN Red List archive"
+      },
+      "cites": {
+        "values": [
+          "II"
+        ],
+        "source": "https://cites.org/eng/app/appendices.php",
+        "reference": "CITES Appendices(1).pdf, p. 32",
+        "verification": "Confirmed in official appendices supplied for audit"
       }
     },
     "psittacula echo": {
@@ -6739,11 +8096,31 @@
     },
     "psittacula eupatria": {
       "name": "Psittacula eupatria",
-      "common": "Alexandrine-parakeet"
+      "common": "Alexandrine-parakeet",
+      "cites": {
+        "values": [
+          "II"
+        ],
+        "source": "https://cites.org/eng/app/appendices.php",
+        "reference": "CITES Appendices(1).pdf, p. 32",
+        "verification": "Confirmed in official appendices supplied for audit"
+      },
+      "iucn": {
+        "value": "NT",
+        "source": "https://avifauna.hkbws.org.hk/species/0220/030200",
+        "reference": "Categoria corroborada por https://www.birdtaxonomy.in/Psittaculidae.html ; avaliação citada de 2017: https://doi.org/10.2305/IUCN.UK.2017-1.RLTS.T22685434A110985466.en ; ano da avaliação atual não confirmado. Consulta: 2026-11-28.",
+        "verification": "Documentary audit 2026-11-28"
+      }
     },
     "psittacula krameri": {
       "name": "Psittacula krameri",
-      "common": "Periquito-de-colar"
+      "common": "Periquito-de-colar",
+      "iucn": {
+        "value": "LC",
+        "source": "https://www.allaboutbirds.org/guide/Rose-ringed_Parakeet",
+        "reference": "Categoria corroborada por Cornell Lab; referência IUCN de 2018: https://doi.org/10.2305/IUCN.UK.2018-2.RLTS.T22685441A132057695.en ; ano da avaliação atual não confirmado. Consulta: 2026-11-28.",
+        "verification": "Documentary audit 2026-11-28"
+      }
     },
     "psittacus erithacus": {
       "name": "Psittacus erithacus",
@@ -6752,6 +8129,14 @@
         "value": "EN",
         "source": "https://doi.org/10.15468/0qnb58",
         "version": "GBIF IUCN Red List archive"
+      },
+      "cites": {
+        "values": [
+          "I"
+        ],
+        "source": "https://cites.org/eng/app/appendices.php",
+        "reference": "CITES Appendices(1).pdf, p. 34",
+        "verification": "Confirmed in official appendices supplied for audit"
       }
     },
     "pteroglossus aracari": {
@@ -6761,6 +8146,14 @@
         "value": "LC",
         "source": "https://doi.org/10.15468/0qnb58",
         "version": "GBIF IUCN Red List archive"
+      },
+      "cites": {
+        "values": [
+          "II"
+        ],
+        "source": "https://cites.org/eng/app/appendices.php",
+        "reference": "CITES Appendices(1).pdf, p. 32",
+        "verification": "Confirmed in official appendices supplied for audit"
       }
     },
     "pteroglossus bailloni": {
@@ -6770,6 +8163,14 @@
         "value": "NT",
         "source": "https://doi.org/10.15468/0qnb58",
         "version": "GBIF IUCN Red List archive"
+      },
+      "cites": {
+        "values": [
+          "III"
+        ],
+        "source": "https://cites.org/eng/app/appendices.php",
+        "reference": "CITES Appendices(1).pdf, p. 32",
+        "verification": "Confirmed in official appendices supplied for audit"
       }
     },
     "pteroglossus inscriptus": {
@@ -6864,6 +8265,14 @@
         "value": "VU",
         "source": "https://doi.org/10.15468/0qnb58",
         "version": "GBIF IUCN Red List archive"
+      },
+      "cites": {
+        "values": [
+          "I"
+        ],
+        "source": "https://cites.org/eng/app/appendices.php",
+        "reference": "CITES Appendices(1).pdf, p. 34",
+        "verification": "Confirmed in official appendices supplied for audit"
       }
     },
     "python bivittatus": {
@@ -6873,6 +8282,14 @@
         "value": "VU",
         "source": "https://doi.org/10.15468/0qnb58",
         "version": "GBIF IUCN Red List archive"
+      },
+      "cites": {
+        "values": [
+          "II"
+        ],
+        "source": "https://cites.org/eng/app/appendices.php",
+        "reference": "CITES Appendices(1).pdf, p. 44",
+        "verification": "Confirmed in official appendices supplied for audit"
       }
     },
     "python molurus": {
@@ -6882,6 +8299,14 @@
         "value": "NT",
         "source": "https://doi.org/10.15468/0qnb58",
         "version": "GBIF IUCN Red List archive"
+      },
+      "cites": {
+        "values": [
+          "I"
+        ],
+        "source": "https://cites.org/eng/app/appendices.php",
+        "reference": "CITES Appendices(1).pdf, p. 44",
+        "verification": "Confirmed in official appendices supplied for audit"
       }
     },
     "python regius": {
@@ -6891,6 +8316,14 @@
         "value": "NT",
         "source": "https://doi.org/10.15468/0qnb58",
         "version": "GBIF IUCN Red List archive"
+      },
+      "cites": {
+        "values": [
+          "II"
+        ],
+        "source": "https://cites.org/eng/app/appendices.php",
+        "reference": "CITES Appendices(1).pdf, p. 44",
+        "verification": "Confirmed in official appendices supplied for audit"
       }
     },
     "pyxis arachnoides": {
@@ -6918,6 +8351,14 @@
         "value": "LC",
         "source": "https://doi.org/10.15468/0qnb58",
         "version": "GBIF IUCN Red List archive"
+      },
+      "cites": {
+        "values": [
+          "III"
+        ],
+        "source": "https://cites.org/eng/app/appendices.php",
+        "reference": "CITES Appendices(1).pdf, p. 32",
+        "verification": "Confirmed in official appendices supplied for audit"
       }
     },
     "ramphastos sulfuratus": {
@@ -6936,6 +8377,14 @@
         "value": "LC",
         "source": "https://doi.org/10.15468/0qnb58",
         "version": "GBIF IUCN Red List archive"
+      },
+      "cites": {
+        "values": [
+          "II"
+        ],
+        "source": "https://cites.org/eng/app/appendices.php",
+        "reference": "CITES Appendices(1).pdf, p. 32",
+        "verification": "Confirmed in official appendices supplied for audit"
       }
     },
     "ramphastos tucanus": {
@@ -6945,6 +8394,14 @@
         "value": "LC",
         "source": "https://doi.org/10.15468/0qnb58",
         "version": "GBIF IUCN Red List archive"
+      },
+      "cites": {
+        "values": [
+          "II"
+        ],
+        "source": "https://cites.org/eng/app/appendices.php",
+        "reference": "CITES Appendices(1).pdf, p. 32",
+        "verification": "Confirmed in official appendices supplied for audit"
       }
     },
     "ramphastos vitellinus": {
@@ -6954,6 +8411,14 @@
         "value": "LC",
         "source": "https://doi.org/10.15468/0qnb58",
         "version": "GBIF IUCN Red List archive"
+      },
+      "cites": {
+        "values": [
+          "II"
+        ],
+        "source": "https://cites.org/eng/app/appendices.php",
+        "reference": "CITES Appendices(1).pdf, p. 32",
+        "verification": "Confirmed in official appendices supplied for audit"
       }
     },
     "ramphocelus bresilius": {
@@ -6999,6 +8464,14 @@
         "value": "NT",
         "source": "https://doi.org/10.15468/0qnb58",
         "version": "GBIF IUCN Red List archive"
+      },
+      "cites": {
+        "values": [
+          "II"
+        ],
+        "source": "https://cites.org/eng/app/appendices.php",
+        "reference": "CITES Appendices(1).pdf, p. 34",
+        "verification": "Confirmed in official appendices supplied for audit"
       }
     },
     "rhea pennata": {
@@ -7017,6 +8490,14 @@
         "value": "NT",
         "source": "https://doi.org/10.15468/0qnb58",
         "version": "GBIF IUCN Red List archive"
+      },
+      "cites": {
+        "values": [
+          "II"
+        ],
+        "source": "https://cites.org/eng/app/appendices.php",
+        "reference": "CITES Appendices(1).pdf, p. 47",
+        "verification": "Confirmed in official appendices supplied for audit"
       }
     },
     "rhinodrilus alatus": {
@@ -7071,6 +8552,14 @@
         "value": "LC",
         "source": "https://doi.org/10.15468/0qnb58",
         "version": "GBIF IUCN Red List archive"
+      },
+      "cites": {
+        "values": [
+          "II"
+        ],
+        "source": "https://cites.org/eng/app/appendices.php",
+        "reference": "CITES Appendices(1).pdf, p. 28",
+        "verification": "Confirmed in official appendices supplied for audit"
       }
     },
     "rusa unicolor": {
@@ -7093,7 +8582,15 @@
     },
     "saguinus labiatus": {
       "name": "Saguinus labiatus",
-      "common": ""
+      "common": "",
+      "cites": {
+        "values": [
+          "II"
+        ],
+        "source": "https://cites.org/eng/app/appendices.php",
+        "reference": "CITES Appendices(1).pdf, p. 18",
+        "verification": "Confirmed in official appendices supplied for audit"
+      }
     },
     "saguinus midas": {
       "name": "Saguinus midas",
@@ -7111,11 +8608,27 @@
         "value": "VU",
         "source": "https://doi.org/10.15468/0qnb58",
         "version": "GBIF IUCN Red List archive"
+      },
+      "cites": {
+        "values": [
+          "II"
+        ],
+        "source": "https://cites.org/eng/app/appendices.php",
+        "reference": "CITES Appendices(1).pdf, p. 18",
+        "verification": "Confirmed in official appendices supplied for audit"
       }
     },
     "saguinus oedipus": {
       "name": "Saguinus oedipus",
-      "common": "Cotton-headed-tamarin"
+      "common": "Cotton-headed-tamarin",
+      "cites": {
+        "values": [
+          "I"
+        ],
+        "source": "https://cites.org/eng/app/appendices.php",
+        "reference": "CITES Appendices(1).pdf, p. 18",
+        "verification": "Confirmed in official appendices supplied for audit"
+      }
     },
     "saiga tatarica": {
       "name": "Saiga tatarica",
@@ -7205,6 +8718,14 @@
         "value": "LC",
         "source": "https://doi.org/10.15468/0qnb58",
         "version": "GBIF IUCN Red List archive"
+      },
+      "cites": {
+        "values": [
+          "II"
+        ],
+        "source": "https://cites.org/eng/app/appendices.php",
+        "reference": "CITES Appendices(1).pdf, p. 42",
+        "verification": "Confirmed in official appendices supplied for audit"
       }
     },
     "salvator rufescens": {
@@ -7214,6 +8735,14 @@
         "value": "LC",
         "source": "https://doi.org/10.15468/0qnb58",
         "version": "GBIF IUCN Red List archive"
+      },
+      "cites": {
+        "values": [
+          "II"
+        ],
+        "source": "https://cites.org/eng/app/appendices.php",
+        "reference": "CITES Appendices(1).pdf, p. 42",
+        "verification": "Confirmed in official appendices supplied for audit"
       }
     },
     "sapajus apella": {
@@ -7223,6 +8752,14 @@
         "value": "LC",
         "source": "https://doi.org/10.15468/0qnb58",
         "version": "GBIF IUCN Red List archive"
+      },
+      "cites": {
+        "values": [
+          "II"
+        ],
+        "source": "https://cites.org/eng/app/appendices.php",
+        "reference": "CITES Appendices(1).pdf, p. 18",
+        "verification": "Confirmed in official appendices supplied for audit"
       }
     },
     "sapajus libidinosus": {
@@ -7232,6 +8769,14 @@
         "value": "NT",
         "source": "https://doi.org/10.15468/0qnb58",
         "version": "GBIF IUCN Red List archive"
+      },
+      "cites": {
+        "values": [
+          "II"
+        ],
+        "source": "https://cites.org/eng/app/appendices.php",
+        "reference": "CITES Appendices(1).pdf, p. 18",
+        "verification": "Confirmed in official appendices supplied for audit"
       }
     },
     "sapajus nigritus": {
@@ -7241,6 +8786,14 @@
         "value": "NT",
         "source": "https://doi.org/10.15468/0qnb58",
         "version": "GBIF IUCN Red List archive"
+      },
+      "cites": {
+        "values": [
+          "II"
+        ],
+        "source": "https://cites.org/eng/app/appendices.php",
+        "reference": "CITES Appendices(1).pdf, p. 18",
+        "verification": "Confirmed in official appendices supplied for audit"
       }
     },
     "sapajus xanthosternos": {
@@ -7250,6 +8803,14 @@
         "value": "CR",
         "source": "https://doi.org/10.15468/0qnb58",
         "version": "GBIF IUCN Red List archive"
+      },
+      "cites": {
+        "values": [
+          "II"
+        ],
+        "source": "https://cites.org/eng/app/appendices.php",
+        "reference": "CITES Appendices(1).pdf, p. 18",
+        "verification": "Confirmed in official appendices supplied for audit"
       }
     },
     "sarda sarda": {
@@ -7277,6 +8838,14 @@
         "value": "LC",
         "source": "https://doi.org/10.15468/0qnb58",
         "version": "GBIF IUCN Red List archive"
+      },
+      "cites": {
+        "values": [
+          "II"
+        ],
+        "source": "https://cites.org/eng/app/appendices.php",
+        "reference": "CITES Appendices(1).pdf, p. 22",
+        "verification": "Confirmed in official appendices supplied for audit"
       }
     },
     "satanoperca jurupari": {
@@ -7389,6 +8958,14 @@
         "value": "LC",
         "source": "https://doi.org/10.15468/0qnb58",
         "version": "GBIF IUCN Red List archive"
+      },
+      "cites": {
+        "values": [
+          "III"
+        ],
+        "source": "https://cites.org/eng/app/appendices.php",
+        "reference": "CITES Appendices(1).pdf, p. 32",
+        "verification": "Confirmed in official appendices supplied for audit"
       }
     },
     "seriola lalandi": {
@@ -7497,6 +9074,14 @@
         "value": "LC",
         "source": "https://doi.org/10.15468/0qnb58",
         "version": "GBIF IUCN Red List archive"
+      },
+      "cites": {
+        "values": [
+          "III"
+        ],
+        "source": "https://cites.org/eng/app/appendices.php",
+        "reference": "CITES Appendices(1).pdf, p. 21",
+        "verification": "Confirmed in official appendices supplied for audit"
       }
     },
     "sphyraena barracuda": {
@@ -7524,6 +9109,23 @@
         "value": "CR",
         "source": "https://doi.org/10.15468/0qnb58",
         "version": "GBIF IUCN Red List archive"
+      },
+      "cites": {
+        "values": [
+          "II"
+        ],
+        "source": "https://cites.org/eng/app/appendices.php",
+        "reference": "CITES Appendices(1).pdf, p. 52",
+        "verification": "Confirmed in official appendices supplied for audit"
+      },
+      "cms": {
+        "values": [
+          "I",
+          "II"
+        ],
+        "source": "https://www.cms.int/en/species/appendix-i-ii-cms",
+        "reference": "CMS Appendices(1).pdf, p. 5, 15",
+        "verification": "Confirmed in official appendices supplied for audit"
       }
     },
     "sphyrna media": {
@@ -7533,6 +9135,14 @@
         "value": "CR",
         "source": "https://doi.org/10.15468/0qnb58",
         "version": "GBIF IUCN Red List archive"
+      },
+      "cites": {
+        "values": [
+          "II"
+        ],
+        "source": "https://cites.org/eng/app/appendices.php",
+        "reference": "CITES Appendices(1).pdf, p. 52",
+        "verification": "Confirmed in official appendices supplied for audit"
       }
     },
     "sphyrna mokarran": {
@@ -7542,15 +9152,19 @@
         "values": [
           "II"
         ],
-        "source": "https://cites.org/eng/app/appendices.php"
+        "source": "https://cites.org/eng/app/appendices.php",
+        "reference": "CITES Appendices(1).pdf, p. 52",
+        "verification": "Confirmed in official appendices supplied for audit"
       },
       "cms": {
         "values": [
           "I",
           "II"
         ],
-        "source": "https://www.cms.int/species/appendix-i-ii-cms",
-        "annotation": "COP15: Appendix I effective 27 June 2026; Appendix II retained."
+        "source": "https://www.cms.int/en/species/appendix-i-ii-cms",
+        "annotation": "COP15: Appendix I effective 27 June 2026; Appendix II retained.",
+        "reference": "CMS Appendices(1).pdf, p. 5, 15",
+        "verification": "Confirmed in official appendices supplied for audit"
       },
       "iucn": {
         "value": "CR",
@@ -7565,6 +9179,22 @@
         "value": "VU",
         "source": "https://doi.org/10.15468/0qnb58",
         "version": "GBIF IUCN Red List archive"
+      },
+      "cites": {
+        "values": [
+          "II"
+        ],
+        "source": "https://cites.org/eng/app/appendices.php",
+        "reference": "CITES Appendices(1).pdf, p. 52",
+        "verification": "Confirmed in official appendices supplied for audit"
+      },
+      "cms": {
+        "values": [
+          "II"
+        ],
+        "source": "https://www.cms.int/en/species/appendix-i-ii-cms",
+        "reference": "CMS Appendices(1).pdf, p. 15",
+        "verification": "Confirmed in official appendices supplied for audit"
       }
     },
     "spinus cucullatus": {
@@ -7574,6 +9204,14 @@
         "value": "EN",
         "source": "https://doi.org/10.15468/0qnb58",
         "version": "GBIF IUCN Red List archive"
+      },
+      "cites": {
+        "values": [
+          "I"
+        ],
+        "source": "https://cites.org/eng/app/appendices.php",
+        "reference": "CITES Appendices(1).pdf, p. 29",
+        "verification": "Confirmed in official appendices supplied for audit"
       }
     },
     "spinus magellanicus": {
@@ -7592,6 +9230,14 @@
         "value": "VU",
         "source": "https://doi.org/10.15468/0qnb58",
         "version": "GBIF IUCN Red List archive"
+      },
+      "cites": {
+        "values": [
+          "II"
+        ],
+        "source": "https://cites.org/eng/app/appendices.php",
+        "reference": "CITES Appendices(1).pdf, p. 29",
+        "verification": "Confirmed in official appendices supplied for audit"
       }
     },
     "spizaetus tyrannus": {
@@ -7601,6 +9247,14 @@
         "value": "LC",
         "source": "https://doi.org/10.15468/0qnb58",
         "version": "GBIF IUCN Red List archive"
+      },
+      "cites": {
+        "values": [
+          "II"
+        ],
+        "source": "https://cites.org/eng/app/appendices.php",
+        "reference": "CITES Appendices(1).pdf, p. 24",
+        "verification": "Confirmed in official appendices supplied for audit"
       }
     },
     "spondylus tenuis": {
@@ -7630,8 +9284,17 @@
       "common": "Curió",
       "iucn": {
         "value": "LC",
-        "source": "https://doi.org/10.15468/0qnb58",
-        "version": "GBIF IUCN Red List archive"
+        "source": "https://doi.org/10.2305/IUCN.UK.2018-2.RLTS.T22723542A132167022.en",
+        "reference": "Avaliação global de 09/08/2018; versão 2026-1; sinônimo Oryzoborus angolensis confirmado.",
+        "verification": "Documentary audit 2026-11-28"
+      },
+      "cites": {
+        "values": [
+          "II"
+        ],
+        "source": "https://cites.org/eng/app/appendices.php",
+        "reference": "CITES Appendices(1).pdf, p. 28",
+        "verification": "Confirmed in official appendices supplied for audit"
       }
     },
     "sporophila bouvreuil": {
@@ -7648,8 +9311,9 @@
       "common": "Coleirinho",
       "iucn": {
         "value": "LC",
-        "source": "https://doi.org/10.15468/0qnb58",
-        "version": "GBIF IUCN Red List archive"
+        "source": "https://doi.org/10.2305/IUCN.UK.2018-2.RLTS.T22723451A132164817.en",
+        "reference": "Avaliação global de 09/08/2018; versão 2026-1.",
+        "verification": "Documentary audit 2026-11-28"
       }
     },
     "sporophila castaneiventris": {
@@ -7749,6 +9413,14 @@
         "value": "EN",
         "source": "https://doi.org/10.15468/0qnb58",
         "version": "GBIF IUCN Red List archive"
+      },
+      "cites": {
+        "values": [
+          "I"
+        ],
+        "source": "https://cites.org/eng/app/appendices.php",
+        "reference": "CITES Appendices(1).pdf, p. 28",
+        "verification": "Confirmed in official appendices supplied for audit"
       }
     },
     "sporophila minuta": {
@@ -7794,6 +9466,14 @@
         "value": "NT",
         "source": "https://doi.org/10.15468/0qnb58",
         "version": "GBIF IUCN Red List archive"
+      },
+      "cms": {
+        "values": [
+          "II"
+        ],
+        "source": "https://www.cms.int/en/species/appendix-i-ii-cms",
+        "reference": "CMS Appendices(1).pdf, p. 14",
+        "verification": "Confirmed in official appendices supplied for audit"
       }
     },
     "sporophila schistacea": {
@@ -8027,6 +9707,14 @@
         "value": "EN",
         "source": "https://doi.org/10.15468/0qnb58",
         "version": "GBIF IUCN Red List archive"
+      },
+      "cites": {
+        "values": [
+          "I"
+        ],
+        "source": "https://cites.org/eng/app/appendices.php",
+        "reference": "CITES Appendices(1).pdf, p. 17",
+        "verification": "Confirmed in official appendices supplied for audit"
       }
     },
     "tapirus terrestris": {
@@ -8036,6 +9724,14 @@
         "value": "VU",
         "source": "https://doi.org/10.15468/0qnb58",
         "version": "GBIF IUCN Red List archive"
+      },
+      "cites": {
+        "values": [
+          "II"
+        ],
+        "source": "https://cites.org/eng/app/appendices.php",
+        "reference": "CITES Appendices(1).pdf, p. 17",
+        "verification": "Confirmed in official appendices supplied for audit"
       }
     },
     "tautoga onitis": {
@@ -8054,6 +9750,14 @@
         "value": "VU",
         "source": "https://doi.org/10.15468/0qnb58",
         "version": "GBIF IUCN Red List archive"
+      },
+      "cites": {
+        "values": [
+          "II"
+        ],
+        "source": "https://cites.org/eng/app/appendices.php",
+        "reference": "CITES Appendices(1).pdf, p. 8",
+        "verification": "Confirmed in official appendices supplied for audit"
       }
     },
     "telmatobius culeus": {
@@ -8178,19 +9882,43 @@
     },
     "thraupis cyanoptera": {
       "name": "Thraupis cyanoptera",
-      "common": "Sanhaço-de-encontro-azul"
+      "common": "Sanhaço-de-encontro-azul",
+      "iucn": {
+        "value": "LC",
+        "source": "https://doi.org/10.2305/IUCN.UK.2024-2.RLTS.T22722537A246114518.en",
+        "reference": "Tangara cyanoptera; avaliação global 2024. Sinonímia verificada: https://itis.gov/servlet/SingleRpt/SingleRpt?search_topic=TSN&search_value=563424 Consulta: 2026-11-28.",
+        "verification": "Documentary audit 2026-11-28"
+      }
     },
     "thraupis episcopus": {
       "name": "Thraupis episcopus",
-      "common": "Sanhaço-da-amazônia"
+      "common": "Sanhaço-da-amazônia",
+      "iucn": {
+        "value": "LC",
+        "source": "https://doi.org/10.2305/IUCN.UK.2021-3.RLTS.T22722527A167302828.en",
+        "reference": "Sinônimo explicitado: Tangara episcopus; avaliação global de 2020, publicação 2021. Consulta: 2026-11-28.",
+        "verification": "Documentary audit 2026-11-28"
+      }
     },
     "thraupis ornata": {
       "name": "Thraupis ornata",
-      "common": "Sanhaço-de-encontro-amarelo"
+      "common": "Sanhaço-de-encontro-amarelo",
+      "iucn": {
+        "value": "LC",
+        "source": "https://doi.org/10.2305/IUCN.UK.2024-2.RLTS.T22722540A264309396.en",
+        "reference": "Sinônimo explicitado: Tangara ornata; avaliação global 2024. Consulta: 2026-11-28.",
+        "verification": "Documentary audit 2026-11-28"
+      }
     },
     "thraupis palmarum": {
       "name": "Thraupis palmarum",
-      "common": "Sanhaço-do-coqueiro"
+      "common": "Sanhaço-do-coqueiro",
+      "iucn": {
+        "value": "LC",
+        "source": "https://doi.org/10.2305/IUCN.UK.2018-2.RLTS.T22722546A132155296.en",
+        "reference": "Sinônimo explicitado: Tangara palmarum; avaliação global 2018. Consulta: 2026-11-28.",
+        "verification": "Documentary audit 2026-11-28"
+      }
     },
     "thraupis sayaca": {
       "name": "Thraupis sayaca",
@@ -8376,6 +10104,22 @@
         "value": "VU",
         "source": "https://doi.org/10.15468/0qnb58",
         "version": "GBIF IUCN Red List archive"
+      },
+      "cites": {
+        "values": [
+          "I"
+        ],
+        "source": "https://cites.org/eng/app/appendices.php",
+        "reference": "CITES Appendices(1).pdf, p. 21",
+        "verification": "Confirmed in official appendices supplied for audit"
+      },
+      "cms": {
+        "values": [
+          "II"
+        ],
+        "source": "https://www.cms.int/en/species/appendix-i-ii-cms",
+        "reference": "CMS Appendices(1).pdf, p. 7",
+        "verification": "Confirmed in official appendices supplied for audit"
       }
     },
     "trichogaster chuna": {
@@ -8403,6 +10147,14 @@
         "value": "LC",
         "source": "https://doi.org/10.15468/0qnb58",
         "version": "GBIF IUCN Red List archive"
+      },
+      "cites": {
+        "values": [
+          "II"
+        ],
+        "source": "https://cites.org/eng/app/appendices.php",
+        "reference": "CITES Appendices(1).pdf, p. 32",
+        "verification": "Confirmed in official appendices supplied for audit"
       }
     },
     "trichoglossus ornatus": {
@@ -8479,7 +10231,15 @@
     },
     "tubastraea tagusensis": {
       "name": "Tubastraea tagusensis",
-      "common": "Coral"
+      "common": "Coral",
+      "cites": {
+        "values": [
+          "II"
+        ],
+        "source": "https://cites.org/eng/app/appendices.php",
+        "reference": "CITES Appendices(1).pdf, p. 60",
+        "verification": "Confirmed in official appendices supplied for audit"
+      }
     },
     "tubipora musica": {
       "name": "Tubipora musica",
@@ -8506,6 +10266,14 @@
         "value": "LC",
         "source": "https://doi.org/10.15468/0qnb58",
         "version": "GBIF IUCN Red List archive"
+      },
+      "cites": {
+        "values": [
+          "II"
+        ],
+        "source": "https://cites.org/eng/app/appendices.php",
+        "reference": "CITES Appendices(1).pdf, p. 42",
+        "verification": "Confirmed in official appendices supplied for audit"
       }
     },
     "turdus albicollis": {
@@ -8623,6 +10391,14 @@
         "value": "LC",
         "source": "https://doi.org/10.15468/0qnb58",
         "version": "GBIF IUCN Red List archive"
+      },
+      "cites": {
+        "values": [
+          "II"
+        ],
+        "source": "https://cites.org/eng/app/appendices.php",
+        "reference": "CITES Appendices(1).pdf, p. 34",
+        "verification": "Confirmed in official appendices supplied for audit"
       }
     },
     "ucides cordatus": {
@@ -8671,6 +10447,14 @@
         "value": "LC",
         "source": "https://doi.org/10.15468/0qnb58",
         "version": "GBIF IUCN Red List archive"
+      },
+      "cites": {
+        "values": [
+          "II"
+        ],
+        "source": "https://cites.org/eng/app/appendices.php",
+        "reference": "CITES Appendices(1).pdf, p. 12",
+        "verification": "Confirmed in official appendices supplied for audit"
       }
     },
     "ursus arctos": {
@@ -8725,6 +10509,14 @@
         "value": "LC",
         "source": "https://doi.org/10.15468/0qnb58",
         "version": "GBIF IUCN Red List archive"
+      },
+      "cites": {
+        "values": [
+          "II"
+        ],
+        "source": "https://cites.org/eng/app/appendices.php",
+        "reference": "CITES Appendices(1).pdf, p. 42",
+        "verification": "Confirmed in official appendices supplied for audit"
       }
     },
     "varanus yuwonoi": {
@@ -8863,6 +10655,803 @@
         "value": "LC",
         "source": "https://doi.org/10.15468/0qnb58",
         "version": "GBIF IUCN Red List archive"
+      }
+    },
+    "agelaius icterocephalus": {
+      "name": "Agelaius icterocephalus",
+      "iucn": {
+        "value": "LC",
+        "source": "https://doi.org/10.15468/0qnb58",
+        "reference": "Nome consultado: chrysomus icterocephalus. Correspondência no registro taxonômico GBIF e extração IUCN global de 2026-1 (cache do Observatório, gerado 27/11/2026). Não é consulta individual ao site IUCN.",
+        "verification": "Documentary audit 2026-11-28"
+      }
+    },
+    "agelaius ruficapillus": {
+      "name": "Agelaius ruficapillus",
+      "iucn": {
+        "value": "LC",
+        "source": "https://doi.org/10.15468/0qnb58",
+        "reference": "Nome consultado: chrysomus ruficapillus. Correspondência no registro taxonômico GBIF e extração IUCN global de 2026-1 (cache do Observatório, gerado 27/11/2026). Não é consulta individual ao site IUCN.",
+        "verification": "Documentary audit 2026-11-28"
+      }
+    },
+    "ageneiosus atronasus": {
+      "name": "Ageneiosus atronasus",
+      "iucn": {
+        "value": "LC",
+        "source": "https://doi.org/10.15468/0qnb58",
+        "reference": "Nome consultado: tympanopleura atronasus. Correspondência no registro taxonômico GBIF e extração IUCN global de 2026-1 (cache do Observatório, gerado 27/11/2026). Não é consulta individual ao site IUCN.",
+        "verification": "Documentary audit 2026-11-28"
+      }
+    },
+    "agouti paca": {
+      "name": "Agouti paca",
+      "cites": {
+        "values": [
+          "III"
+        ],
+        "source": "https://cites.org/eng/app/appendices.php",
+        "reference": "CITES Appendices(1).pdf, p. 21",
+        "verification": "Confirmed in official appendices supplied for audit"
+      },
+      "iucn": {
+        "value": "LC",
+        "source": "https://doi.org/10.15468/0qnb58",
+        "reference": "Nome consultado: cuniculus paca. Correspondência no registro taxonômico GBIF e extração IUCN global de 2026-1 (cache do Observatório, gerado 27/11/2026). Não é consulta individual ao site IUCN.",
+        "verification": "Documentary audit 2026-11-28"
+      }
+    },
+    "agouti taczanowskii": {
+      "name": "Agouti taczanowskii",
+      "iucn": {
+        "value": "NT",
+        "source": "https://doi.org/10.15468/0qnb58",
+        "reference": "Nome consultado: cuniculus taczanowskii. Correspondência no registro taxonômico GBIF e extração IUCN global de 2026-1 (cache do Observatório, gerado 27/11/2026). Não é consulta individual ao site IUCN.",
+        "verification": "Documentary audit 2026-11-28"
+      }
+    },
+    "anas sibilatrix": {
+      "name": "Anas sibilatrix",
+      "iucn": {
+        "value": "LC",
+        "source": "https://doi.org/10.15468/0qnb58",
+        "reference": "Nome consultado: mareca sibilatrix. Correspondência no registro taxonômico GBIF e extração IUCN global de 2026-1 (cache do Observatório, gerado 27/11/2026). Não é consulta individual ao site IUCN.",
+        "verification": "Documentary audit 2026-11-28"
+      }
+    },
+    "baillonius bailloni": {
+      "name": "Baillonius bailloni",
+      "cites": {
+        "values": [
+          "III"
+        ],
+        "source": "https://cites.org/eng/app/appendices.php",
+        "reference": "CITES Appendices(1).pdf, p. 32",
+        "verification": "Confirmed in official appendices supplied for audit"
+      },
+      "iucn": {
+        "value": "NT",
+        "source": "https://doi.org/10.15468/0qnb58",
+        "reference": "Nome consultado: pteroglossus bailloni. Correspondência no registro taxonômico GBIF e extração IUCN global de 2026-1 (cache do Observatório, gerado 27/11/2026). Não é consulta individual ao site IUCN.",
+        "verification": "Documentary audit 2026-11-28"
+      }
+    },
+    "basileuterus flaveolus": {
+      "name": "Basileuterus flaveolus",
+      "iucn": {
+        "value": "LC",
+        "source": "https://doi.org/10.15468/0qnb58",
+        "reference": "Nome consultado: myiothlypis flaveola. Correspondência no registro taxonômico GBIF e extração IUCN global de 2026-1 (cache do Observatório, gerado 27/11/2026). Não é consulta individual ao site IUCN.",
+        "verification": "Documentary audit 2026-11-28"
+      }
+    },
+    "caiman crocodilus subsp. fuscus": {
+      "name": "Caiman crocodilus subsp. fuscus",
+      "cites": {
+        "values": [
+          "II"
+        ],
+        "source": "https://cites.org/eng/app/appendices.php",
+        "reference": "CITES Appendices(1).pdf, p. 35",
+        "verification": "Confirmed in official appendices supplied for audit"
+      }
+    },
+    "carduelis cucullata": {
+      "name": "Carduelis cucullata",
+      "cites": {
+        "values": [
+          "I"
+        ],
+        "source": "https://cites.org/eng/app/appendices.php",
+        "reference": "CITES Appendices(1).pdf, p. 29",
+        "verification": "Confirmed in official appendices supplied for audit"
+      },
+      "iucn": {
+        "value": "EN",
+        "source": "https://doi.org/10.15468/0qnb58",
+        "reference": "Nome consultado: spinus cucullatus. Correspondência no registro taxonômico GBIF e extração IUCN global de 2026-1 (cache do Observatório, gerado 27/11/2026). Não é consulta individual ao site IUCN.",
+        "verification": "Documentary audit 2026-11-28"
+      }
+    },
+    "caryothraustes humeralis": {
+      "name": "Caryothraustes humeralis",
+      "iucn": {
+        "value": "LC",
+        "source": "https://doi.org/10.15468/0qnb58",
+        "reference": "Nome consultado: parkerthraustes humeralis. Correspondência no registro taxonômico GBIF e extração IUCN global de 2026-1 (cache do Observatório, gerado 27/11/2026). Não é consulta individual ao site IUCN.",
+        "verification": "Documentary audit 2026-11-28"
+      }
+    },
+    "caulastraea curvata": {
+      "name": "Caulastraea curvata",
+      "cites": {
+        "values": [
+          "II"
+        ],
+        "source": "https://cites.org/eng/app/appendices.php",
+        "reference": "CITES Appendices(1).pdf, p. 60",
+        "verification": "Confirmed in official appendices supplied for audit"
+      },
+      "iucn": {
+        "value": "LC",
+        "source": "https://doi.org/10.15468/0qnb58",
+        "reference": "Nome consultado: astraeosmilia curvata. Correspondência no registro taxonômico GBIF e extração IUCN global de 2026-1 (cache do Observatório, gerado 27/11/2026). Não é consulta individual ao site IUCN.",
+        "verification": "Documentary audit 2026-11-28"
+      }
+    },
+    "cebus apella": {
+      "name": "Cebus apella",
+      "cites": {
+        "values": [
+          "II"
+        ],
+        "source": "https://cites.org/eng/app/appendices.php",
+        "reference": "CITES Appendices(1).pdf, p. 18",
+        "verification": "Confirmed in official appendices supplied for audit"
+      },
+      "iucn": {
+        "value": "LC",
+        "source": "https://doi.org/10.15468/0qnb58",
+        "reference": "Nome consultado: sapajus apella. Correspondência no registro taxonômico GBIF e extração IUCN global de 2026-1 (cache do Observatório, gerado 27/11/2026). Não é consulta individual ao site IUCN.",
+        "verification": "Documentary audit 2026-11-28"
+      }
+    },
+    "cebus libidinosus": {
+      "name": "Cebus libidinosus",
+      "cites": {
+        "values": [
+          "II"
+        ],
+        "source": "https://cites.org/eng/app/appendices.php",
+        "reference": "CITES Appendices(1).pdf, p. 18",
+        "verification": "Confirmed in official appendices supplied for audit"
+      },
+      "iucn": {
+        "value": "NT",
+        "source": "https://doi.org/10.15468/0qnb58",
+        "reference": "Nome consultado: sapajus libidinosus. Correspondência no registro taxonômico GBIF e extração IUCN global de 2026-1 (cache do Observatório, gerado 27/11/2026). Não é consulta individual ao site IUCN.",
+        "verification": "Documentary audit 2026-11-28"
+      }
+    },
+    "cebus xanthosternos": {
+      "name": "Cebus xanthosternos",
+      "cites": {
+        "values": [
+          "II"
+        ],
+        "source": "https://cites.org/eng/app/appendices.php",
+        "reference": "CITES Appendices(1).pdf, p. 18",
+        "verification": "Confirmed in official appendices supplied for audit"
+      },
+      "iucn": {
+        "value": "CR",
+        "source": "https://doi.org/10.15468/0qnb58",
+        "reference": "Nome consultado: sapajus xanthosternos. Correspondência no registro taxonômico GBIF e extração IUCN global de 2026-1 (cache do Observatório, gerado 27/11/2026). Não é consulta individual ao site IUCN.",
+        "verification": "Documentary audit 2026-11-28"
+      }
+    },
+    "coendou spinosus": {
+      "name": "Coendou spinosus",
+      "cites": {
+        "values": [
+          "III"
+        ],
+        "source": "https://cites.org/eng/app/appendices.php",
+        "reference": "CITES Appendices(1).pdf, p. 21",
+        "verification": "Confirmed in official appendices supplied for audit"
+      },
+      "iucn": {
+        "value": "LC",
+        "source": "https://doi.org/10.15468/0qnb58",
+        "reference": "Nome consultado: sphiggurus spinosus. Correspondência no registro taxonômico GBIF e extração IUCN global de 2026-1 (cache do Observatório, gerado 27/11/2026). Não é consulta individual ao site IUCN.",
+        "verification": "Documentary audit 2026-11-28"
+      }
+    },
+    "colisa lalia": {
+      "name": "Colisa lalia",
+      "iucn": {
+        "value": "LC",
+        "source": "https://doi.org/10.15468/0qnb58",
+        "reference": "Nome consultado: trichogaster lalius. Correspondência no registro taxonômico GBIF e extração IUCN global de 2026-1 (cache do Observatório, gerado 27/11/2026). Não é consulta individual ao site IUCN.",
+        "verification": "Documentary audit 2026-11-28"
+      }
+    },
+    "columba fasciata": {
+      "name": "Columba fasciata",
+      "iucn": {
+        "value": "LC",
+        "source": "https://doi.org/10.15468/0qnb58",
+        "reference": "Nome consultado: patagioenas fasciata. Correspondência no registro taxonômico GBIF e extração IUCN global de 2026-1 (cache do Observatório, gerado 27/11/2026). Não é consulta individual ao site IUCN.",
+        "verification": "Documentary audit 2026-11-28"
+      }
+    },
+    "columba picazuro": {
+      "name": "Columba picazuro",
+      "iucn": {
+        "value": "LC",
+        "source": "https://doi.org/10.15468/0qnb58",
+        "reference": "Nome consultado: patagioenas picazuro. Correspondência no registro taxonômico GBIF e extração IUCN global de 2026-1 (cache do Observatório, gerado 27/11/2026). Não é consulta individual ao site IUCN.",
+        "verification": "Documentary audit 2026-11-28"
+      }
+    },
+    "crotalus terrificus": {
+      "name": "Crotalus terrificus",
+      "cites": {
+        "values": [
+          "III"
+        ],
+        "source": "https://cites.org/eng/app/appendices.php",
+        "reference": "CITES Appendices(1).pdf, p. 44",
+        "verification": "Confirmed in official appendices supplied for audit"
+      },
+      "iucn": {
+        "value": "LC",
+        "source": "https://doi.org/10.15468/0qnb58",
+        "reference": "Nome consultado: crotalus durissus. Correspondência no registro taxonômico GBIF e extração IUCN global de 2026-1 (cache do Observatório, gerado 27/11/2026). Não é consulta individual ao site IUCN.",
+        "verification": "Documentary audit 2026-11-28"
+      }
+    },
+    "dolospingus fringilloides": {
+      "name": "Dolospingus fringilloides",
+      "iucn": {
+        "value": "LC",
+        "source": "https://doi.org/10.15468/0qnb58",
+        "reference": "Nome consultado: sporophila fringilloides. Correspondência no registro taxonômico GBIF e extração IUCN global de 2026-1 (cache do Observatório, gerado 27/11/2026). Não é consulta individual ao site IUCN.",
+        "verification": "Documentary audit 2026-11-28"
+      }
+    },
+    "elaphe guttata": {
+      "name": "Elaphe guttata",
+      "iucn": {
+        "value": "LC",
+        "source": "https://doi.org/10.15468/0qnb58",
+        "reference": "Nome consultado: pantherophis guttatus. Correspondência no registro taxonômico GBIF e extração IUCN global de 2026-1 (cache do Observatório, gerado 27/11/2026). Não é consulta individual ao site IUCN.",
+        "verification": "Documentary audit 2026-11-28"
+      }
+    },
+    "elaphe obsoleta": {
+      "name": "Elaphe obsoleta",
+      "iucn": {
+        "value": "LC",
+        "source": "https://doi.org/10.15468/0qnb58",
+        "reference": "Nome consultado: pantherophis obsoletus. Correspondência no registro taxonômico GBIF e extração IUCN global de 2026-1 (cache do Observatório, gerado 27/11/2026). Não é consulta individual ao site IUCN.",
+        "verification": "Documentary audit 2026-11-28"
+      }
+    },
+    "euphyllia ancora": {
+      "name": "Euphyllia ancora",
+      "cites": {
+        "values": [
+          "II"
+        ],
+        "source": "https://cites.org/eng/app/appendices.php",
+        "reference": "CITES Appendices(1).pdf, p. 60",
+        "verification": "Confirmed in official appendices supplied for audit"
+      },
+      "iucn": {
+        "value": "LC",
+        "source": "https://doi.org/10.15468/0qnb58",
+        "reference": "Nome consultado: fimbriaphyllia ancora. Correspondência no registro taxonômico GBIF e extração IUCN global de 2026-1 (cache do Observatório, gerado 27/11/2026). Não é consulta individual ao site IUCN.",
+        "verification": "Documentary audit 2026-11-28"
+      }
+    },
+    "euphyllia divisa": {
+      "name": "Euphyllia divisa",
+      "cites": {
+        "values": [
+          "II"
+        ],
+        "source": "https://cites.org/eng/app/appendices.php",
+        "reference": "CITES Appendices(1).pdf, p. 60",
+        "verification": "Confirmed in official appendices supplied for audit"
+      },
+      "iucn": {
+        "value": "LC",
+        "source": "https://doi.org/10.15468/0qnb58",
+        "reference": "Nome consultado: fimbriaphyllia divisa. Correspondência no registro taxonômico GBIF e extração IUCN global de 2026-1 (cache do Observatório, gerado 27/11/2026). Não é consulta individual ao site IUCN.",
+        "verification": "Documentary audit 2026-11-28"
+      }
+    },
+    "geochelone carbonaria": {
+      "name": "Geochelone carbonaria",
+      "cites": {
+        "values": [
+          "II"
+        ],
+        "source": "https://cites.org/eng/app/appendices.php",
+        "reference": "CITES Appendices(1).pdf, p. 48",
+        "verification": "Confirmed in official appendices supplied for audit"
+      }
+    },
+    "geochelone denticulata": {
+      "name": "Geochelone denticulata",
+      "cites": {
+        "values": [
+          "II"
+        ],
+        "source": "https://cites.org/eng/app/appendices.php",
+        "reference": "CITES Appendices(1).pdf, p. 48",
+        "verification": "Confirmed in official appendices supplied for audit"
+      },
+      "iucn": {
+        "value": "VU",
+        "source": "https://doi.org/10.15468/0qnb58",
+        "reference": "Nome consultado: chelonoidis denticulatus. Correspondência no registro taxonômico GBIF e extração IUCN global de 2026-1 (cache do Observatório, gerado 27/11/2026). Não é consulta individual ao site IUCN.",
+        "verification": "Documentary audit 2026-11-28"
+      }
+    },
+    "hydrochaeris hydrochaeris": {
+      "name": "Hydrochaeris hydrochaeris",
+      "iucn": {
+        "value": "LC",
+        "source": "https://doi.org/10.15468/0qnb58",
+        "reference": "Nome consultado: hydrochoerus hydrochaeris. Correspondência no registro taxonômico GBIF e extração IUCN global de 2026-1 (cache do Observatório, gerado 27/11/2026). Não é consulta individual ao site IUCN.",
+        "verification": "Documentary audit 2026-11-28"
+      }
+    },
+    "ichthyophaga ichthyaetus": {
+      "name": "Ichthyophaga ichthyaetus",
+      "cites": {
+        "values": [
+          "II"
+        ],
+        "source": "https://cites.org/eng/app/appendices.php",
+        "reference": "CITES Appendices(1).pdf, p. 24",
+        "verification": "Confirmed in official appendices supplied for audit"
+      },
+      "iucn": {
+        "value": "NT",
+        "source": "https://doi.org/10.15468/0qnb58",
+        "reference": "Nome consultado: icthyophaga ichthyaetus. Correspondência no registro taxonômico GBIF e extração IUCN global de 2026-1 (cache do Observatório, gerado 27/11/2026). Não é consulta individual ao site IUCN.",
+        "verification": "Documentary audit 2026-11-28"
+      }
+    },
+    "icterus jamacaii": {
+      "name": "Icterus jamacaii",
+      "iucn": {
+        "value": "LC",
+        "source": "https://doi.org/10.15468/0qnb58",
+        "reference": "Nome consultado: icterus icterus. Correspondência no registro taxonômico GBIF e extração IUCN global de 2026-1 (cache do Observatório, gerado 27/11/2026). Não é consulta individual ao site IUCN.",
+        "verification": "Documentary audit 2026-11-28"
+      }
+    },
+    "iguana spp.": {
+      "name": "Iguana spp.",
+      "cites": {
+        "values": [
+          "II"
+        ],
+        "source": "https://cites.org/eng/app/appendices.php",
+        "reference": "CITES Appendices(1).pdf, p. 41",
+        "verification": "Confirmed in official appendices supplied for audit"
+      }
+    },
+    "lagothrix lugens": {
+      "name": "Lagothrix lugens",
+      "cites": {
+        "values": [
+          "II"
+        ],
+        "source": "https://cites.org/eng/app/appendices.php",
+        "reference": "CITES Appendices(1).pdf, p. 18",
+        "verification": "Confirmed in official appendices supplied for audit"
+      }
+    },
+    "leistes militaris": {
+      "name": "Leistes militaris",
+      "iucn": {
+        "value": "LC",
+        "source": "https://doi.org/10.15468/0qnb58",
+        "reference": "Nome consultado: sturnella militaris. Correspondência no registro taxonômico GBIF e extração IUCN global de 2026-1 (cache do Observatório, gerado 27/11/2026). Não é consulta individual ao site IUCN.",
+        "verification": "Documentary audit 2026-11-28"
+      }
+    },
+    "leporinus despaxi": {
+      "name": "Leporinus despaxi",
+      "iucn": {
+        "value": "LC",
+        "source": "https://doi.org/10.15468/0qnb58",
+        "reference": "Nome consultado: hypomasticus despaxi. Correspondência no registro taxonômico GBIF e extração IUCN global de 2026-1 (cache do Observatório, gerado 27/11/2026). Não é consulta individual ao site IUCN.",
+        "verification": "Documentary audit 2026-11-28"
+      }
+    },
+    "loligo roperi": {
+      "name": "Loligo roperi",
+      "iucn": {
+        "value": "DD",
+        "source": "https://doi.org/10.15468/0qnb58",
+        "reference": "Nome consultado: doryteuthis roperi. Correspondência no registro taxonômico GBIF e extração IUCN global de 2026-1 (cache do Observatório, gerado 27/11/2026). Não é consulta individual ao site IUCN.",
+        "verification": "Documentary audit 2026-11-28"
+      }
+    },
+    "mazama gouazoupira": {
+      "name": "Mazama gouazoupira",
+      "iucn": {
+        "value": "LC",
+        "source": "https://doi.org/10.15468/0qnb58",
+        "reference": "Nome consultado: mazama gouazoubira. Correspondência no registro taxonômico GBIF e extração IUCN global de 2026-1 (cache do Observatório, gerado 27/11/2026). Não é consulta individual ao site IUCN.",
+        "verification": "Documentary audit 2026-11-28"
+      }
+    },
+    "mugil platanus": {
+      "name": "Mugil platanus",
+      "iucn": {
+        "value": "DD",
+        "source": "https://doi.org/10.15468/0qnb58",
+        "reference": "Nome consultado: mugil liza. Correspondência no registro taxonômico GBIF e extração IUCN global de 2026-1 (cache do Observatório, gerado 27/11/2026). Não é consulta individual ao site IUCN.",
+        "verification": "Documentary audit 2026-11-28"
+      }
+    },
+    "nemadoras trimaculatus": {
+      "name": "Nemadoras trimaculatus",
+      "iucn": {
+        "value": "LC",
+        "source": "https://doi.org/10.15468/0qnb58",
+        "reference": "Nome consultado: tenellus trimaculatus. Correspondência no registro taxonômico GBIF e extração IUCN global de 2026-1 (cache do Observatório, gerado 27/11/2026). Não é consulta individual ao site IUCN.",
+        "verification": "Documentary audit 2026-11-28"
+      }
+    },
+    "oryzoborus angolensis": {
+      "name": "Oryzoborus angolensis",
+      "cites": {
+        "values": [
+          "II"
+        ],
+        "source": "https://cites.org/eng/app/appendices.php",
+        "reference": "CITES Appendices(1).pdf, p. 28",
+        "verification": "Confirmed in official appendices supplied for audit"
+      },
+      "iucn": {
+        "value": "LC",
+        "source": "https://doi.org/10.2305/IUCN.UK.2018-2.RLTS.T22723542A132167022.en",
+        "reference": "Sinônimo explicitamente informado na avaliação de Sporophila angolensis; classificação global LC.",
+        "verification": "Documentary audit 2026-11-28"
+      }
+    },
+    "oryzoborus maximiliani": {
+      "name": "Oryzoborus maximiliani",
+      "cites": {
+        "values": [
+          "I"
+        ],
+        "source": "https://cites.org/eng/app/appendices.php",
+        "reference": "CITES Appendices(1).pdf, p. 28",
+        "verification": "Confirmed in official appendices supplied for audit"
+      },
+      "iucn": {
+        "value": "EN",
+        "source": "https://doi.org/10.15468/0qnb58",
+        "reference": "Nome consultado: sporophila maximiliani. Correspondência no registro taxonômico GBIF e extração IUCN global de 2026-1 (cache do Observatório, gerado 27/11/2026). Não é consulta individual ao site IUCN.",
+        "verification": "Documentary audit 2026-11-28"
+      }
+    },
+    "otaria flavescens": {
+      "name": "Otaria flavescens",
+      "cms": {
+        "values": [
+          "II"
+        ],
+        "source": "https://www.cms.int/en/species/appendix-i-ii-cms",
+        "reference": "CMS Appendices(1).pdf, p. 8",
+        "verification": "Confirmed in official appendices supplied for audit"
+      },
+      "iucn": {
+        "value": "LC",
+        "source": "https://doi.org/10.15468/0qnb58",
+        "reference": "Nome consultado: otaria byronia. Correspondência no registro taxonômico GBIF e extração IUCN global de 2026-1 (cache do Observatório, gerado 27/11/2026). Não é consulta individual ao site IUCN.",
+        "verification": "Documentary audit 2026-11-28"
+      }
+    },
+    "otus choliba": {
+      "name": "Otus choliba",
+      "cites": {
+        "values": [
+          "II"
+        ],
+        "source": "https://cites.org/eng/app/appendices.php",
+        "reference": "CITES Appendices(1).pdf, p. 34",
+        "verification": "Confirmed in official appendices supplied for audit"
+      },
+      "iucn": {
+        "value": "LC",
+        "source": "https://doi.org/10.15468/0qnb58",
+        "reference": "Nome consultado: megascops choliba. Correspondência no registro taxonômico GBIF e extração IUCN global de 2026-1 (cache do Observatório, gerado 27/11/2026). Não é consulta individual ao site IUCN.",
+        "verification": "Documentary audit 2026-11-28"
+      }
+    },
+    "pangasius hypophthalmus": {
+      "name": "Pangasius hypophthalmus",
+      "iucn": {
+        "value": "EN",
+        "source": "https://doi.org/10.15468/0qnb58",
+        "reference": "Nome consultado: pangasianodon hypophthalmus. Correspondência no registro taxonômico GBIF e extração IUCN global de 2026-1 (cache do Observatório, gerado 27/11/2026). Não é consulta individual ao site IUCN.",
+        "verification": "Documentary audit 2026-11-28"
+      }
+    },
+    "passerina brissonii": {
+      "name": "Passerina brissonii",
+      "iucn": {
+        "value": "LC",
+        "source": "https://datazone.birdlife.org/species/factsheet/ultramarine-grosbeak-cyanoloxia-brissonii",
+        "reference": "Sinônimo de Cyanoloxia brissonii; avaliação 2024. https://www.gbif.org/dataset/19491596-35ae-4a91-9a98-85cf505f1bd3/taxon/22723932 Consulta: 2026-11-28.",
+        "verification": "Documentary audit 2026-11-28"
+      }
+    },
+    "passerina glaucocaerulea": {
+      "name": "Passerina glaucocaerulea",
+      "iucn": {
+        "value": "LC",
+        "source": "https://doi.org/10.15468/0qnb58",
+        "reference": "Nome consultado: cyanoloxia glaucocaerulea. Correspondência no registro taxonômico GBIF e extração IUCN global de 2026-1 (cache do Observatório, gerado 27/11/2026). Não é consulta individual ao site IUCN.",
+        "verification": "Documentary audit 2026-11-28"
+      }
+    },
+    "peltocephalus dumeriliana": {
+      "name": "Peltocephalus dumeriliana",
+      "cites": {
+        "values": [
+          "II"
+        ],
+        "source": "https://cites.org/eng/app/appendices.php",
+        "reference": "CITES Appendices(1).pdf, p. 48",
+        "verification": "Confirmed in official appendices supplied for audit"
+      }
+    },
+    "pitylus fuliginosus": {
+      "name": "Pitylus fuliginosus",
+      "iucn": {
+        "value": "LC",
+        "source": "https://doi.org/10.15468/0qnb58",
+        "reference": "Nome consultado: saltator fuliginosus. Correspondência no registro taxonômico GBIF e extração IUCN global de 2026-1 (cache do Observatório, gerado 27/11/2026). Não é consulta individual ao site IUCN.",
+        "verification": "Documentary audit 2026-11-28"
+      }
+    },
+    "platycichla flavipes": {
+      "name": "Platycichla flavipes",
+      "iucn": {
+        "value": "LC",
+        "source": "https://doi.org/10.15468/0qnb58",
+        "reference": "Nome consultado: turdus flavipes. Correspondência no registro taxonômico GBIF e extração IUCN global de 2026-1 (cache do Observatório, gerado 27/11/2026). Não é consulta individual ao site IUCN.",
+        "verification": "Documentary audit 2026-11-28"
+      }
+    },
+    "platycichla leucops": {
+      "name": "Platycichla leucops",
+      "iucn": {
+        "value": "LC",
+        "source": "https://doi.org/10.15468/0qnb58",
+        "reference": "Nome consultado: turdus leucops. Correspondência no registro taxonômico GBIF e extração IUCN global de 2026-1 (cache do Observatório, gerado 27/11/2026). Não é consulta individual ao site IUCN.",
+        "verification": "Documentary audit 2026-11-28"
+      }
+    },
+    "pseudochromis porphyreus": {
+      "name": "Pseudochromis porphyreus",
+      "iucn": {
+        "value": "LC",
+        "source": "https://doi.org/10.15468/0qnb58",
+        "reference": "Nome consultado: pictichromis porphyrea. Correspondência no registro taxonômico GBIF e extração IUCN global de 2026-1 (cache do Observatório, gerado 27/11/2026). Não é consulta individual ao site IUCN.",
+        "verification": "Documentary audit 2026-11-28"
+      }
+    },
+    "puntius tetrazona": {
+      "name": "Puntius tetrazona",
+      "iucn": {
+        "value": "LC",
+        "source": "https://doi.org/10.15468/0qnb58",
+        "reference": "Nome consultado: puntigrus tetrazona. Correspondência no registro taxonômico GBIF e extração IUCN global de 2026-1 (cache do Observatório, gerado 27/11/2026). Não é consulta individual ao site IUCN.",
+        "verification": "Documentary audit 2026-11-28"
+      }
+    },
+    "python molurus subsp. bivittatus": {
+      "name": "Python molurus subsp. bivittatus",
+      "cites": {
+        "values": [
+          "II"
+        ],
+        "source": "https://cites.org/eng/app/appendices.php",
+        "reference": "CITES Appendices(1).pdf, p. 44",
+        "verification": "Confirmed in official appendices supplied for audit"
+      }
+    },
+    "python molurus subsp. molorus": {
+      "name": "Python molurus subsp. molorus",
+      "cites": {
+        "values": [
+          "I"
+        ],
+        "source": "https://cites.org/eng/app/appendices.php",
+        "reference": "CITES Appendices(1).pdf, p. 44",
+        "verification": "Confirmed in official appendices supplied for audit"
+      }
+    },
+    "python reticulatus": {
+      "name": "Python reticulatus",
+      "cites": {
+        "values": [
+          "II"
+        ],
+        "source": "https://cites.org/eng/app/appendices.php",
+        "reference": "CITES Appendices(1).pdf, p. 44",
+        "verification": "Confirmed in official appendices supplied for audit"
+      },
+      "iucn": {
+        "value": "LC",
+        "source": "https://doi.org/10.15468/0qnb58",
+        "reference": "Nome consultado: malayopython reticulatus. Correspondência no registro taxonômico GBIF e extração IUCN global de 2026-1 (cache do Observatório, gerado 27/11/2026). Não é consulta individual ao site IUCN.",
+        "verification": "Documentary audit 2026-11-28"
+      }
+    },
+    "rhynchopsitta spp.": {
+      "name": "Rhynchopsitta spp.",
+      "cites": {
+        "values": [
+          "I"
+        ],
+        "source": "https://cites.org/eng/app/appendices.php",
+        "reference": "CITES Appendices(1).pdf, p. 34",
+        "verification": "Confirmed in official appendices supplied for audit"
+      }
+    },
+    "saltator atricollis": {
+      "name": "Saltator atricollis",
+      "iucn": {
+        "value": "LC",
+        "source": "https://doi.org/10.15468/0qnb58",
+        "reference": "Nome consultado: saltatricula atricollis. Correspondência no registro taxonômico GBIF e extração IUCN global de 2026-1 (cache do Observatório, gerado 27/11/2026). Não é consulta individual ao site IUCN.",
+        "verification": "Documentary audit 2026-11-28"
+      }
+    },
+    "sardinella janeiro": {
+      "name": "Sardinella janeiro",
+      "iucn": {
+        "value": "DD",
+        "source": "https://doi.org/10.15468/0qnb58",
+        "reference": "Nome consultado: sardinella brasiliensis. Correspondência no registro taxonômico GBIF e extração IUCN global de 2026-1 (cache do Observatório, gerado 27/11/2026). Não é consulta individual ao site IUCN.",
+        "verification": "Documentary audit 2026-11-28"
+      }
+    },
+    "scaphidura oryzivora": {
+      "name": "Scaphidura oryzivora",
+      "iucn": {
+        "value": "LC",
+        "source": "https://doi.org/10.15468/0qnb58",
+        "reference": "Nome consultado: molothrus oryzivorus. Correspondência no registro taxonômico GBIF e extração IUCN global de 2026-1 (cache do Observatório, gerado 27/11/2026). Não é consulta individual ao site IUCN.",
+        "verification": "Documentary audit 2026-11-28"
+      }
+    },
+    "scardafella squammata": {
+      "name": "Scardafella squammata",
+      "iucn": {
+        "value": "LC",
+        "source": "https://doi.org/10.15468/0qnb58",
+        "reference": "Nome consultado: columbina squammata. Correspondência no registro taxonômico GBIF e extração IUCN global de 2026-1 (cache do Observatório, gerado 27/11/2026). Não é consulta individual ao site IUCN.",
+        "verification": "Documentary audit 2026-11-28"
+      }
+    },
+    "serinus canicapillus": {
+      "name": "Serinus canicapillus",
+      "iucn": {
+        "value": "LC",
+        "source": "https://doi.org/10.15468/0qnb58",
+        "reference": "Nome consultado: crithagra canicapilla. Correspondência no registro taxonômico GBIF e extração IUCN global de 2026-1 (cache do Observatório, gerado 27/11/2026). Não é consulta individual ao site IUCN.",
+        "verification": "Documentary audit 2026-11-28"
+      }
+    },
+    "tangara cayana": {
+      "name": "Tangara cayana",
+      "iucn": {
+        "value": "LC",
+        "source": "https://doi.org/10.15468/0qnb58",
+        "reference": "Nome consultado: stilpnia cayana. Correspondência no registro taxonômico GBIF e extração IUCN global de 2026-1 (cache do Observatório, gerado 27/11/2026). Não é consulta individual ao site IUCN.",
+        "verification": "Documentary audit 2026-11-28"
+      }
+    },
+    "tayassu tajacu": {
+      "name": "Tayassu tajacu",
+      "iucn": {
+        "value": "LC",
+        "source": "https://doi.org/10.15468/0qnb58",
+        "reference": "Nome consultado: pecari tajacu. Correspondência no registro taxonômico GBIF e extração IUCN global de 2026-1 (cache do Observatório, gerado 27/11/2026). Não é consulta individual ao site IUCN.",
+        "verification": "Documentary audit 2026-11-28"
+      }
+    },
+    "tetrapturus albidus": {
+      "name": "Tetrapturus albidus",
+      "iucn": {
+        "value": "LC",
+        "source": "https://doi.org/10.15468/0qnb58",
+        "reference": "Nome consultado: kajikia albida. Correspondência no registro taxonômico GBIF e extração IUCN global de 2026-1 (cache do Observatório, gerado 27/11/2026). Não é consulta individual ao site IUCN.",
+        "verification": "Documentary audit 2026-11-28"
+      }
+    },
+    "tilapia rendalli": {
+      "name": "Tilapia rendalli",
+      "iucn": {
+        "value": "LC",
+        "source": "https://doi.org/10.15468/0qnb58",
+        "reference": "Nome consultado: coptodon rendalli. Correspondência no registro taxonômico GBIF e extração IUCN global de 2026-1 (cache do Observatório, gerado 27/11/2026). Não é consulta individual ao site IUCN.",
+        "verification": "Documentary audit 2026-11-28"
+      }
+    },
+    "trachinocephalus myops": {
+      "name": "Trachinocephalus myops",
+      "iucn": {
+        "value": "LC",
+        "source": "https://doi.org/10.15468/0qnb58",
+        "reference": "Nome consultado: synodus myops. Correspondência no registro taxonômico GBIF e extração IUCN global de 2026-1 (cache do Observatório, gerado 27/11/2026). Não é consulta individual ao site IUCN.",
+        "verification": "Documentary audit 2026-11-28"
+      }
+    },
+    "trichogaster microlepis": {
+      "name": "Trichogaster microlepis",
+      "iucn": {
+        "value": "LC",
+        "source": "https://doi.org/10.15468/0qnb58",
+        "reference": "Nome consultado: trichopodus microlepis. Correspondência no registro taxonômico GBIF e extração IUCN global de 2026-1 (cache do Observatório, gerado 27/11/2026). Não é consulta individual ao site IUCN.",
+        "verification": "Documentary audit 2026-11-28"
+      }
+    },
+    "trichogaster trichopterus": {
+      "name": "Trichogaster trichopterus",
+      "iucn": {
+        "value": "LC",
+        "source": "https://doi.org/10.15468/0qnb58",
+        "reference": "Nome consultado: trichopodus trichopterus. Correspondência no registro taxonômico GBIF e extração IUCN global de 2026-1 (cache do Observatório, gerado 27/11/2026). Não é consulta individual ao site IUCN.",
+        "verification": "Documentary audit 2026-11-28"
+      }
+    },
+    "tupinambis merianae": {
+      "name": "Tupinambis merianae",
+      "cites": {
+        "values": [
+          "II"
+        ],
+        "source": "https://cites.org/eng/app/appendices.php",
+        "reference": "CITES Appendices(1).pdf, p. 42",
+        "verification": "Confirmed in official appendices supplied for audit"
+      },
+      "iucn": {
+        "value": "LC",
+        "source": "https://doi.org/10.15468/0qnb58",
+        "reference": "Nome consultado: salvator merianae. Correspondência no registro taxonômico GBIF e extração IUCN global de 2026-1 (cache do Observatório, gerado 27/11/2026). Não é consulta individual ao site IUCN.",
+        "verification": "Documentary audit 2026-11-28"
+      }
+    },
+    "tupinambis rufescens": {
+      "name": "Tupinambis rufescens",
+      "cites": {
+        "values": [
+          "II"
+        ],
+        "source": "https://cites.org/eng/app/appendices.php",
+        "reference": "CITES Appendices(1).pdf, p. 42",
+        "verification": "Confirmed in official appendices supplied for audit"
+      },
+      "iucn": {
+        "value": "LC",
+        "source": "https://doi.org/10.15468/0qnb58",
+        "reference": "Nome consultado: salvator rufescens. Correspondência no registro taxonômico GBIF e extração IUCN global de 2026-1 (cache do Observatório, gerado 27/11/2026). Não é consulta individual ao site IUCN.",
+        "verification": "Documentary audit 2026-11-28"
       }
     }
   }
