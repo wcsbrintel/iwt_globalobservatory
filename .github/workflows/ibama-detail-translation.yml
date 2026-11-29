@@ -1,0 +1,71 @@
+name: Translate public IBAMA notice details (EN and ES)
+on:
+  push:
+    branches: [main]
+    paths: ['scripts/translate_ibama_details.py', '.github/workflows/ibama-detail-translation.yml']
+  workflow_dispatch:
+permissions:
+  contents: read
+concurrency:
+  group: ibama-detail-translation
+  cancel-in-progress: false
+jobs:
+  translate:
+    runs-on: ubuntu-latest
+    timeout-minutes: 350
+    strategy:
+      fail-fast: false
+      matrix:
+        year: [2020, 2021, 2022, 2023, 2024, 2025]
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.11'
+      - name: Install local translation engine
+        run: |
+          pip install torch --index-url https://download.pytorch.org/whl/cpu
+          pip install 'transformers>=4.48,<5' 'ctranslate2>=4.5,<5' sentencepiece
+          ct2-transformers-converter --model facebook/m2m100_418M --output_dir /tmp/m2m100 --quantization int8
+      - name: Translate official public text
+        run: |
+          git fetch --depth=1 origin ibama-data
+          git show FETCH_HEAD:ibama-fauna/ibama-${{ matrix.year }}.json > /tmp/ibama.json
+          python scripts/translate_ibama_details.py --year ${{ matrix.year }} --source /tmp/ibama.json --output translated/details-${{ matrix.year }}.json --model /tmp/m2m100
+      - uses: actions/upload-artifact@v4
+        with:
+          name: ibama-details-${{ matrix.year }}
+          path: translated/details-${{ matrix.year }}.json
+          retention-days: 7
+  publish:
+    runs-on: ubuntu-latest
+    needs: translate
+    if: ${{ always() && !cancelled() }}
+    permissions:
+      contents: write
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/download-artifact@v4
+        with:
+          pattern: ibama-details-*
+          merge-multiple: true
+          path: /tmp/translations
+      - name: Publish completed years only to translation data branch
+        run: |
+          test -d /tmp/translations
+          ls /tmp/translations/details-*.json
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          if git ls-remote --exit-code --heads origin ibama-translation-data >/dev/null 2>&1; then
+            git fetch --depth=1 origin ibama-translation-data
+            git checkout -B ibama-translation-data FETCH_HEAD
+          else
+            git checkout --orphan ibama-translation-data
+            git rm -rf .
+          fi
+          cp /tmp/translations/details-*.json .
+          git add details-*.json
+          if ! git diff --cached --quiet; then
+            git commit -m "Publish unofficial IBAMA EN/ES detail translations"
+            git push origin HEAD:ibama-translation-data
+          fi

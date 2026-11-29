@@ -13,7 +13,7 @@ window.ScientificText = (() => {
       const start = match.index + match[1].length;
       add(text.slice(last, start));
       // Taxonomic qualifiers remain roman even if an editor included them inside a pair.
-      const qualifier = /\b(?:spp?|cf)\./g;
+      const qualifier = /\b(?:spp?|cf|aff|subsp|ssp)\./gi;
       let from = 0, q;
       while ((q = qualifier.exec(body))) {
         add(body.slice(from, q.index), true); add(q[0]); from = qualifier.lastIndex;
@@ -26,10 +26,10 @@ window.ScientificText = (() => {
   }
   // Every text token is escaped; the sole generated element is a literal <em>.
   function knownTokens(value,names=[]){
-    const unique=[...new Set(names.filter(n=>typeof n==='string'&&/^[A-Z][a-z]+(?: [a-z][a-z-]+){0,2}$/.test(n)))].sort((a,b)=>b.length-a.length);
+    const unique=[...new Set(names.filter(n=>typeof n==='string'&&/^[a-z]+(?:\s+(?:[a-z][a-z-]+|(?:spp?|cf|aff|subsp|ssp)\.)){0,3}$/i.test(n)))].sort((a,b)=>b.length-a.length);
     if(!unique.length)return tokens(value);
-    const pattern=new RegExp('(^|[^\\p{L}\\p{N}_])('+unique.join('|')+')(?![\\p{L}\\p{N}_])','gu');
-    return tokens(value).flatMap(part=>{if(part.italic)return [part];const out=[];let last=0;pattern.lastIndex=0;for(const m of part.text.matchAll(pattern)){const i=m.index+m[1].length;if(i>last)out.push({text:part.text.slice(last,i),italic:false});out.push({text:m[2],italic:true});last=i+m[2].length;}if(last<part.text.length)out.push({text:part.text.slice(last),italic:false});return out;});
+    const literal=x=>x.replace(/[.*+?^$\u007b\u007d()|[\]\\]/g,'\\$&');const pattern=new RegExp('(^|[^\\p{L}\\p{N}_])('+unique.map(literal).join('|')+')(?![\\p{L}\\p{N}_])','giu');
+    return tokens(value).flatMap(part=>{if(part.italic)return [part];const out=[];let last=0;pattern.lastIndex=0;for(const m of part.text.matchAll(pattern)){const i=m.index+m[1].length;if(i>last)out.push({text:part.text.slice(last,i),italic:false});const raw=m[2],q=/\b(?:spp?|cf|aff|subsp|ssp)\./gi;let from=0;for(const qualifier of raw.matchAll(q)){if(qualifier.index>from)out.push({text:raw.slice(from,qualifier.index),italic:true});out.push({text:qualifier[0],italic:false});from=qualifier.index+qualifier[0].length;}if(from<raw.length)out.push({text:raw.slice(from),italic:true});last=i+m[2].length;}if(last<part.text.length)out.push({text:part.text.slice(last),italic:false});return out;});
   }
   const html = (value,names=[]) => knownTokens(value,Array.isArray(names)?names:[]).map(part => part.italic ? '<em>'+escape(part.text)+'</em>' : escape(part.text)).join('');
   // Native title/alt/ARIA attributes cannot contain emphasis elements.
