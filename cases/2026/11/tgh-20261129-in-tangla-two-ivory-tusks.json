@@ -1,0 +1,127 @@
+{
+  "id": "tgh-20261129-in-tangla-two-ivory-tusks",
+  "tgh_record_id": "TG-H-20261129-AS-IN-ASSAM-IVORY-004",
+  "status": "VALIDATED",
+  "country": "Índia",
+  "country_code": "IN",
+  "region": "Ásia",
+  "event_date": "2026-11-29",
+  "event_end_date": null,
+  "event_date_precision": "day",
+  "publication_date": "2026-11-29",
+  "publication_date_precision": "day",
+  "date_role": "event",
+  "coordinates": {
+    "lat": 26.65,
+    "lon": 91.92
+  },
+  "coordinate_precision": "municipality_reference_generalized",
+  "georeference_method": "conservative_reference_coordinates",
+  "is_exact_seizure_position": false,
+  "fauna_groups_aggregated": [
+    "Mamíferos"
+  ],
+  "modal_primary": "Não informado",
+  "quantity_count": 2,
+  "quantity_kind": "wildlife_items",
+  "quantity_qualifier": "exact",
+  "quantity_by_group": {
+    "Mamíferos": 2
+  },
+  "quantity_unassigned": 0,
+  "aggregate_operation": false,
+  "exclude_from_totals": false,
+  "trafficking_evidence_level": "DIRECT_OR_INVESTIGATED_COMMERCIAL_INTENT",
+  "route_audit_status": "NO_DOCUMENTED_ROUTE",
+  "source_label": "www.sentinelassam.com",
+  "source_url": "https://www.sentinelassam.com/north-east-india-news/assam-news/suspected-ivory-smuggler-arrested-with-elephant-tusks-in-tangla-crackdown",
+  "taxon_text": "Marfim de elefante; espécie não individualizada nas fontes.",
+  "localization_schema_version": 1,
+  "case_context_status": "PT_EN_ES_OSINT_REVIEWED",
+  "source_reconciliation_status": "TG_H_REVIEW_2026_11_30",
+  "ingestion_batch": "TG-H-2026-11-30-FOLLOWUP",
+  "image_url": null,
+  "image_source_url": null,
+  "image_status": "NOT_VALIDATED",
+  "species_conservation_review": {
+    "review_date": "2026-11-30",
+    "records": [],
+    "policy": "Only source-attributed statuses; no inferred species or absence."
+  },
+  "context_references": [
+    {
+      "id": "O",
+      "type": "case_source",
+      "label": "Fonte da ocorrência / Incident source",
+      "url": "https://www.sentinelassam.com/north-east-india-news/assam-news/suspected-ivory-smuggler-arrested-with-elephant-tusks-in-tangla-crackdown"
+    },
+    {
+      "id": "O",
+      "type": "case_source",
+      "label": "Fonte da ocorrência / Incident source",
+      "url": "https://www.rediff.com/news/report/four-suspected-poachers-held-with-firearm-ivory-tusks-in-assam/20261130.htm"
+    },
+    {
+      "id": "O",
+      "type": "case_source",
+      "label": "Fonte da ocorrência / Incident source",
+      "url": "https://www.nationpress.com/national/three-poachers-arrested-in-assams-national-park-ivory-seized-in-separate-operation"
+    },
+    {
+      "id": "O",
+      "type": "case_source",
+      "label": "Fonte da ocorrência / Incident source",
+      "url": "https://dainikagradoot.in/blog/2026/11/30/tangla%E0%A6%9F%E0%A6%82%E0%A6%B2%E0%A6%BE%E0%A6%A4-%E0%A6%A8%E0%A6%B6-%E0%A6%97%E0%A7%8D%E0%A7%B0%E0%A6%BE%E0%A6%AE-%E0%A6%93%E0%A6%9C%E0%A6%A8%E0%A7%B0-%E0%A6%A6%E0%A7%81%E0%A6%9F%E0%A6%BE/"
+    }
+  ],
+  "context_evidence_audit": {
+    "review_date": "2026-11-30",
+    "categories_present": [
+      "O"
+    ],
+    "no_forced_references": true,
+    "no_route_inference": true,
+    "trade_not_proven": false,
+    "source_case_notes": "Revisão das fontes de ocorrência e deduplicação nominal no manifesto. Fontes locais e declaração ministerial reproduzida pela PTI confirmam o mesmo episódio de domingo 29/11, uma tentativa de venda e duas presas. Notícia de 30/11 que atribui segunda-feira refere-se à mesma apreensão. Não inferir número de elefantes ou espécie."
+  },
+  "quantity_mass_kg": {
+    "value": 0.899,
+    "qualifier": "approximate"
+  },
+  "title_pt": "Autoridades florestais apreendem duas presas de elefante em Tangla",
+  "location_label_pt": "Tangla, Udalguri, Assam, Índia",
+  "fauna_label_pt": "Marfim de elefante; espécie não individualizada nas fontes.",
+  "taxon_text_pt": "Marfim de elefante; espécie não individualizada nas fontes.",
+  "modal_label_pt": "Não informado",
+  "quantity_label_pt": "2 presas, cerca de 899 g no total",
+  "quantity_note_pt": "Fontes locais e declaração ministerial reproduzida pela PTI confirmam o mesmo episódio de domingo 29/11, uma tentativa de venda e duas presas. Notícia de 30/11 que atribui segunda-feira refere-se à mesma apreensão. Não inferir número de elefantes ou espécie.",
+  "geographic_note_pt": "Referência geográfica aproximada, não local exato da apreensão.",
+  "card_text_pt": "Autoridades florestais apreendem duas presas de elefante em Tangla. Fontes locais e declaração ministerial reproduzida pela PTI confirmam o mesmo episódio de domingo 29/11, uma tentativa de venda e duas presas. Notícia de 30/11 que atribui segunda-feira refere-se à mesma apreensão. Não inferir número de elefantes ou espécie.",
+  "context_pt": "[O] Autoridades florestais apreendem duas presas de elefante em Tangla. Fontes locais e declaração ministerial reproduzida pela PTI confirmam o mesmo episódio de domingo 29/11, uma tentativa de venda e duas presas. Notícia de 30/11 que atribui segunda-feira refere-se à mesma apreensão. Não inferir número de elefantes ou espécie.",
+  "route_audit_note_pt": "Não há rota de tráfico documentada.",
+  "references_text_pt": "[O] https://www.sentinelassam.com/north-east-india-news/assam-news/suspected-ivory-smuggler-arrested-with-elephant-tusks-in-tangla-crackdown ; [O] https://www.rediff.com/news/report/four-suspected-poachers-held-with-firearm-ivory-tusks-in-assam/20261130.htm ; [O] https://www.nationpress.com/national/three-poachers-arrested-in-assams-national-park-ivory-seized-in-separate-operation ; [O] https://dainikagradoot.in/blog/2026/11/30/tangla%E0%A6%9F%E0%A6%82%E0%A6%B2%E0%A6%BE%E0%A6%A4-%E0%A6%A8%E0%A6%B6-%E0%A6%97%E0%A7%8D%E0%A7%B0%E0%A6%BE%E0%A6%AE-%E0%A6%93%E0%A6%9C%E0%A6%A8%E0%A7%B0-%E0%A6%A6%E0%A7%81%E0%A6%9F%E0%A6%BE/",
+  "title_en": "Forest authorities seize two elephant tusks in Tangla",
+  "location_label_en": "Tangla, Udalguri, Assam, India",
+  "fauna_label_en": "Elephant ivory; species not identified in the sources.",
+  "taxon_text_en": "Elephant ivory; species not identified in the sources.",
+  "modal_label_en": "Not reported",
+  "quantity_label_en": "2 tusks, approximately 899 g combined",
+  "quantity_note_en": "Local sources and a ministerial statement reported by PTI confirm the same Sunday 29 November incident, an alleged attempted sale and two tusks. A 30 November report assigning Monday describes the same seizure. Do not infer elephant count or species.",
+  "geographic_note_en": "Approximate geographic reference, not exact seizure site.",
+  "card_text_en": "Forest authorities seize two elephant tusks in Tangla. Local sources and a ministerial statement reported by PTI confirm the same Sunday 29 November incident, an alleged attempted sale and two tusks. A 30 November report assigning Monday describes the same seizure. Do not infer elephant count or species.",
+  "context_en": "[O] Forest authorities seize two elephant tusks in Tangla. Local sources and a ministerial statement reported by PTI confirm the same Sunday 29 November incident, an alleged attempted sale and two tusks. A 30 November report assigning Monday describes the same seizure. Do not infer elephant count or species.",
+  "route_audit_note_en": "No documented trafficking route.",
+  "references_text_en": "[O] https://www.sentinelassam.com/north-east-india-news/assam-news/suspected-ivory-smuggler-arrested-with-elephant-tusks-in-tangla-crackdown ; [O] https://www.rediff.com/news/report/four-suspected-poachers-held-with-firearm-ivory-tusks-in-assam/20261130.htm ; [O] https://www.nationpress.com/national/three-poachers-arrested-in-assams-national-park-ivory-seized-in-separate-operation ; [O] https://dainikagradoot.in/blog/2026/11/30/tangla%E0%A6%9F%E0%A6%82%E0%A6%B2%E0%A6%BE%E0%A6%A4-%E0%A6%A8%E0%A6%B6-%E0%A6%97%E0%A7%8D%E0%A7%B0%E0%A6%BE%E0%A6%AE-%E0%A6%93%E0%A6%9C%E0%A6%A8%E0%A7%B0-%E0%A6%A6%E0%A7%81%E0%A6%9F%E0%A6%BE/",
+  "title_es": "Autoridades forestales decomisan dos colmillos de elefante en Tangla",
+  "location_label_es": "Tangla, Udalguri, Assam, India",
+  "fauna_label_es": "Marfil de elefante; especie no individualizada en las fuentes.",
+  "taxon_text_es": "Marfil de elefante; especie no individualizada en las fuentes.",
+  "modal_label_es": "No informado",
+  "quantity_label_es": "2 colmillos, unos 899 g en total",
+  "quantity_note_es": "Fuentes locales y una declaración ministerial reproducida por PTI confirman el mismo episodio del domingo 29/11, una presunta tentativa de venta y dos colmillos. La noticia del 30/11 que atribuye lunes describe el mismo decomiso. No inferir número de elefantes ni especie.",
+  "geographic_note_es": "Referencia geográfica aproximada, no lugar exacto del decomiso.",
+  "card_text_es": "Autoridades forestales decomisan dos colmillos de elefante en Tangla. Fuentes locales y una declaración ministerial reproducida por PTI confirman el mismo episodio del domingo 29/11, una presunta tentativa de venta y dos colmillos. La noticia del 30/11 que atribuye lunes describe el mismo decomiso. No inferir número de elefantes ni especie.",
+  "context_es": "[O] Autoridades forestales decomisan dos colmillos de elefante en Tangla. Fuentes locales y una declaración ministerial reproducida por PTI confirman el mismo episodio del domingo 29/11, una presunta tentativa de venta y dos colmillos. La noticia del 30/11 que atribuye lunes describe el mismo decomiso. No inferir número de elefantes ni especie.",
+  "route_audit_note_es": "Sin ruta de tráfico documentada.",
+  "references_text_es": "[O] https://www.sentinelassam.com/north-east-india-news/assam-news/suspected-ivory-smuggler-arrested-with-elephant-tusks-in-tangla-crackdown ; [O] https://www.rediff.com/news/report/four-suspected-poachers-held-with-firearm-ivory-tusks-in-assam/20261130.htm ; [O] https://www.nationpress.com/national/three-poachers-arrested-in-assams-national-park-ivory-seized-in-separate-operation ; [O] https://dainikagradoot.in/blog/2026/11/30/tangla%E0%A6%9F%E0%A6%82%E0%A6%B2%E0%A6%BE%E0%A6%A4-%E0%A6%A8%E0%A6%B6-%E0%A6%97%E0%A7%8D%E0%A7%B0%E0%A6%BE%E0%A6%AE-%E0%A6%93%E0%A6%9C%E0%A6%A8%E0%A7%B0-%E0%A6%A6%E0%A7%81%E0%A6%9F%E0%A6%BE/"
+}

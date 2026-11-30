@@ -1,0 +1,123 @@
+{
+  "id": "tgh-20261128-in-anekal-seven-ivory-tusks",
+  "tgh_record_id": "TG-H-20261128-29-AS-IN-KA-ANEKAL-005",
+  "status": "VALIDATED",
+  "country": "Índia",
+  "country_code": "IN",
+  "region": "Ásia",
+  "event_date": null,
+  "event_end_date": null,
+  "event_date_precision": "unknown",
+  "publication_date": "2026-11-28",
+  "publication_date_precision": "day",
+  "date_role": "publication_only",
+  "coordinates": {
+    "lat": 12.71,
+    "lon": 77.7
+  },
+  "coordinate_precision": "municipality_reference_generalized",
+  "georeference_method": "conservative_reference_coordinates",
+  "is_exact_seizure_position": false,
+  "fauna_groups_aggregated": [
+    "Mamíferos"
+  ],
+  "modal_primary": "Terrestre",
+  "quantity_count": 7,
+  "quantity_kind": "wildlife_items",
+  "quantity_qualifier": "exact",
+  "quantity_by_group": {
+    "Mamíferos": 7
+  },
+  "quantity_unassigned": 0,
+  "aggregate_operation": false,
+  "exclude_from_totals": false,
+  "trafficking_evidence_level": "DIRECT_OR_INVESTIGATED_COMMERCIAL_INTENT",
+  "route_audit_status": "DOCUMENTED_INTENDED_DESTINATION",
+  "source_label": "www.countryandpolitics.in",
+  "source_url": "https://www.countryandpolitics.in/2026/11/29/three-arrested-with-seven-elephant-tusks-near-muthyalamaduvu-in-anekal/",
+  "taxon_text": "Marfim de elefante; espécie não confirmada.",
+  "localization_schema_version": 1,
+  "case_context_status": "PT_EN_ES_OSINT_REVIEWED",
+  "source_reconciliation_status": "TG_H_REVIEW_2026_11_30",
+  "ingestion_batch": "TG-H-2026-11-30-FOLLOWUP",
+  "image_url": null,
+  "image_source_url": null,
+  "image_status": "NOT_VALIDATED",
+  "species_conservation_review": {
+    "review_date": "2026-11-30",
+    "records": [],
+    "policy": "Only source-attributed statuses; no inferred species or absence."
+  },
+  "context_references": [
+    {
+      "id": "O",
+      "type": "case_source",
+      "label": "Fonte da ocorrência / Incident source",
+      "url": "https://www.countryandpolitics.in/2026/11/29/three-arrested-with-seven-elephant-tusks-near-muthyalamaduvu-in-anekal/"
+    },
+    {
+      "id": "O",
+      "type": "case_source",
+      "label": "Fonte da ocorrência / Incident source",
+      "url": "https://vijayachronicle.com/story/anekal-police-bust-inter-state-wildlife-poaching-racket-three-arrested-seven-ele"
+    },
+    {
+      "id": "O",
+      "type": "case_source",
+      "label": "Fonte da ocorrência / Incident source",
+      "url": "https://www.siasat.com/three-arrested-near-muthyala-maduvu-with-seven-elephant-tusks-3590128/"
+    },
+    {
+      "id": "O",
+      "type": "case_source",
+      "label": "Fonte da ocorrência / Incident source",
+      "url": "https://tv9kannada.com/videos/anekal-police-bust-ivory-smuggling-racket-near-muthyalamaduvu-seven-elephant-tusks-seized-and-three-accused-from-tamil-nadu-arrested-1267602.html"
+    }
+  ],
+  "context_evidence_audit": {
+    "review_date": "2026-11-30",
+    "categories_present": [
+      "O"
+    ],
+    "no_forced_references": true,
+    "no_route_inference": true,
+    "trade_not_proven": false,
+    "source_case_notes": "Revisão das fontes de ocorrência e deduplicação nominal no manifesto. Cobertura publicada em 28/11 já descreve a apreensão e custódia judicial; data de 29/11 de notícia posterior é incompatível. Dia operacional desconhecido. Sete peças corroboradas; não usar 16 kg como massa confirmada nem inferir indivíduos. Origem declarada do deslocamento em Tamil Nadu e destino pretendido Bengaluru; local de captura desconhecido."
+  },
+  "title_pt": "Polícia de Anekal apreende sete presas de elefante destinadas a venda ilegal",
+  "location_label_pt": "Anekal, Karnataka, Índia",
+  "fauna_label_pt": "Marfim de elefante; espécie não confirmada.",
+  "taxon_text_pt": "Marfim de elefante; espécie não confirmada.",
+  "modal_label_pt": "Terrestre",
+  "quantity_label_pt": "7 presas; massa não conciliada",
+  "quantity_note_pt": "Cobertura publicada em 28/11 já descreve a apreensão e custódia judicial; data de 29/11 de notícia posterior é incompatível. Dia operacional desconhecido. Sete peças corroboradas; não usar 16 kg como massa confirmada nem inferir indivíduos. Origem declarada do deslocamento em Tamil Nadu e destino pretendido Bengaluru; local de captura desconhecido.",
+  "geographic_note_pt": "Referência geográfica aproximada, não local exato da apreensão.",
+  "card_text_pt": "Polícia de Anekal apreende sete presas de elefante destinadas a venda ilegal. Cobertura publicada em 28/11 já descreve a apreensão e custódia judicial; data de 29/11 de notícia posterior é incompatível. Dia operacional desconhecido. Sete peças corroboradas; não usar 16 kg como massa confirmada nem inferir indivíduos. Origem declarada do deslocamento em Tamil Nadu e destino pretendido Bengaluru; local de captura desconhecido.",
+  "context_pt": "[O] Polícia de Anekal apreende sete presas de elefante destinadas a venda ilegal. Cobertura publicada em 28/11 já descreve a apreensão e custódia judicial; data de 29/11 de notícia posterior é incompatível. Dia operacional desconhecido. Sete peças corroboradas; não usar 16 kg como massa confirmada nem inferir indivíduos. Origem declarada do deslocamento em Tamil Nadu e destino pretendido Bengaluru; local de captura desconhecido.",
+  "route_audit_note_pt": "Tamil Nadu → Bengaluru (destino pretendido); ponto de partida específico não informado e viagem interrompida em Anekal.",
+  "references_text_pt": "[O] https://www.countryandpolitics.in/2026/11/29/three-arrested-with-seven-elephant-tusks-near-muthyalamaduvu-in-anekal/ ; [O] https://vijayachronicle.com/story/anekal-police-bust-inter-state-wildlife-poaching-racket-three-arrested-seven-ele ; [O] https://www.siasat.com/three-arrested-near-muthyala-maduvu-with-seven-elephant-tusks-3590128/ ; [O] https://tv9kannada.com/videos/anekal-police-bust-ivory-smuggling-racket-near-muthyalamaduvu-seven-elephant-tusks-seized-and-three-accused-from-tamil-nadu-arrested-1267602.html",
+  "title_en": "Anekal police seize seven elephant tusks allegedly intended for illegal sale",
+  "location_label_en": "Anekal, Karnataka, India",
+  "fauna_label_en": "Elephant ivory; species unconfirmed.",
+  "taxon_text_en": "Elephant ivory; species unconfirmed.",
+  "modal_label_en": "Road",
+  "quantity_label_en": "7 tusks; weight unresolved",
+  "quantity_note_en": "Reporting dated 28 November already describes the seizure and judicial custody; a later report's 29 November date is incompatible. Exact operation day unknown. Seven pieces corroborated; do not use 16 kg as confirmed weight or infer animal count. Reported departure from Tamil Nadu and intended destination Bengaluru; capture site unknown.",
+  "geographic_note_en": "Approximate geographic reference, not exact seizure site.",
+  "card_text_en": "Anekal police seize seven elephant tusks allegedly intended for illegal sale. Reporting dated 28 November already describes the seizure and judicial custody; a later report's 29 November date is incompatible. Exact operation day unknown. Seven pieces corroborated; do not use 16 kg as confirmed weight or infer animal count. Reported departure from Tamil Nadu and intended destination Bengaluru; capture site unknown.",
+  "context_en": "[O] Anekal police seize seven elephant tusks allegedly intended for illegal sale. Reporting dated 28 November already describes the seizure and judicial custody; a later report's 29 November date is incompatible. Exact operation day unknown. Seven pieces corroborated; do not use 16 kg as confirmed weight or infer animal count. Reported departure from Tamil Nadu and intended destination Bengaluru; capture site unknown.",
+  "route_audit_note_en": "Tamil Nadu → Bengaluru (intended destination); precise departure location unknown and journey interrupted in Anekal.",
+  "references_text_en": "[O] https://www.countryandpolitics.in/2026/11/29/three-arrested-with-seven-elephant-tusks-near-muthyalamaduvu-in-anekal/ ; [O] https://vijayachronicle.com/story/anekal-police-bust-inter-state-wildlife-poaching-racket-three-arrested-seven-ele ; [O] https://www.siasat.com/three-arrested-near-muthyala-maduvu-with-seven-elephant-tusks-3590128/ ; [O] https://tv9kannada.com/videos/anekal-police-bust-ivory-smuggling-racket-near-muthyalamaduvu-seven-elephant-tusks-seized-and-three-accused-from-tamil-nadu-arrested-1267602.html",
+  "title_es": "Policía de Anekal decomisa siete colmillos de elefante destinados presuntamente a venta ilegal",
+  "location_label_es": "Anekal, Karnataka, India",
+  "fauna_label_es": "Marfil de elefante; especie no confirmada.",
+  "taxon_text_es": "Marfil de elefante; especie no confirmada.",
+  "modal_label_es": "Terrestre",
+  "quantity_label_es": "7 colmillos; peso no conciliado",
+  "quantity_note_es": "La cobertura del 28/11 ya describe el decomiso y la custodia judicial; la fecha 29/11 de una noticia posterior es incompatible. Día operativo desconocido. Siete piezas corroboradas; no usar 16 kg como peso confirmado ni inferir individuos. Salida informada de Tamil Nadu y destino previsto Bengaluru; sitio de captura desconocido.",
+  "geographic_note_es": "Referencia geográfica aproximada, no lugar exacto del decomiso.",
+  "card_text_es": "Policía de Anekal decomisa siete colmillos de elefante destinados presuntamente a venta ilegal. La cobertura del 28/11 ya describe el decomiso y la custodia judicial; la fecha 29/11 de una noticia posterior es incompatible. Día operativo desconocido. Siete piezas corroboradas; no usar 16 kg como peso confirmado ni inferir individuos. Salida informada de Tamil Nadu y destino previsto Bengaluru; sitio de captura desconocido.",
+  "context_es": "[O] Policía de Anekal decomisa siete colmillos de elefante destinados presuntamente a venta ilegal. La cobertura del 28/11 ya describe el decomiso y la custodia judicial; la fecha 29/11 de una noticia posterior es incompatible. Día operativo desconocido. Siete piezas corroboradas; no usar 16 kg como peso confirmado ni inferir individuos. Salida informada de Tamil Nadu y destino previsto Bengaluru; sitio de captura desconocido.",
+  "route_audit_note_es": "Tamil Nadu → Bengaluru (destino previsto); origen específico desconocido y viaje interrumpido en Anekal.",
+  "references_text_es": "[O] https://www.countryandpolitics.in/2026/11/29/three-arrested-with-seven-elephant-tusks-near-muthyalamaduvu-in-anekal/ ; [O] https://vijayachronicle.com/story/anekal-police-bust-inter-state-wildlife-poaching-racket-three-arrested-seven-ele ; [O] https://www.siasat.com/three-arrested-near-muthyala-maduvu-with-seven-elephant-tusks-3590128/ ; [O] https://tv9kannada.com/videos/anekal-police-bust-ivory-smuggling-racket-near-muthyalamaduvu-seven-elephant-tusks-seized-and-three-accused-from-tamil-nadu-arrested-1267602.html"
+}

@@ -1,0 +1,174 @@
+{
+  "id": "tgh-20260309-13-br-mg-volatus-175-birds",
+  "tgh_record_id": "TG-H-20260309-13-BR-MG-VOLATUS-003",
+  "status": "VALIDATED",
+  "country": "Brasil",
+  "country_code": "BR",
+  "region": "Américas",
+  "event_date": "2026-03-09",
+  "event_end_date": "2026-03-13",
+  "event_date_precision": "range",
+  "publication_date": "2026-03-14",
+  "publication_date_precision": "day",
+  "date_role": "event",
+  "coordinates": {
+    "lat": -19.92,
+    "lon": -43.94
+  },
+  "coordinate_precision": "metropolitan_reference_generalized",
+  "georeference_method": "conservative_reference_coordinates",
+  "is_exact_seizure_position": false,
+  "fauna_groups_aggregated": [
+    "Aves"
+  ],
+  "modal_primary": "Não informado",
+  "quantity_count": 175,
+  "quantity_kind": "animals",
+  "quantity_qualifier": "exact",
+  "quantity_by_group": {
+    "Aves": 175
+  },
+  "quantity_unassigned": 0,
+  "aggregate_operation": true,
+  "exclude_from_totals": false,
+  "trafficking_evidence_level": "DIRECT_OR_INVESTIGATED_COMMERCIAL_INTENT",
+  "route_audit_status": "NO_DOCUMENTED_ROUTE",
+  "source_label": "www.metropoles.com",
+  "source_url": "https://www.metropoles.com/minas-gerais/bh-13-presos-trafico-animais",
+  "taxon_text": "Papagaio-verdadeiro (*Amazona aestiva*), canário-da-terra (*Sicalis flaveola*), trinca-ferro (*Saltator similis*), curió (*Sporophila angolensis*) e tiziu (*Volatinia jacarina*), entre outras aves de identificação indeterminada; correspondências por nomes populares divulgados, sem laudo ou contagem por espécie.",
+  "localization_schema_version": 1,
+  "case_context_status": "PT_EN_ES_OSINT_REVIEWED",
+  "source_reconciliation_status": "TG_H_REVIEW_2026_11_30",
+  "ingestion_batch": "TG-H-2026-11-30-FOLLOWUP",
+  "image_url": null,
+  "image_source_url": null,
+  "image_status": "NOT_VALIDATED",
+  "species_conservation_review": {
+    "review_date": "2026-11-30",
+    "records": [
+      {
+        "name": "Amazona aestiva",
+        "identity_basis": "reported vernacular name, not forensic confirmation",
+        "iucn": {
+          "value": "NT",
+          "source": "https://doi.org/10.15468/0qnb58",
+          "version": "GBIF IUCN Red List archive"
+        },
+        "cites": {
+          "values": [
+            "II"
+          ],
+          "source": "https://cites.org/eng/app/appendices.php",
+          "reference": "CITES Appendices(1).pdf, p. 32",
+          "verification": "Confirmed in official appendices supplied for audit"
+        }
+      },
+      {
+        "name": "Sicalis flaveola",
+        "identity_basis": "reported vernacular name, not forensic confirmation",
+        "iucn": {
+          "value": "LC",
+          "source": "https://doi.org/10.15468/0qnb58",
+          "version": "GBIF IUCN Red List archive"
+        }
+      },
+      {
+        "name": "Saltator similis",
+        "identity_basis": "reported vernacular name, not forensic confirmation",
+        "iucn": {
+          "value": "LC",
+          "source": "https://doi.org/10.15468/0qnb58",
+          "version": "GBIF IUCN Red List archive"
+        }
+      },
+      {
+        "name": "Sporophila angolensis",
+        "identity_basis": "reported vernacular name, not forensic confirmation",
+        "iucn": {
+          "value": "LC",
+          "source": "https://doi.org/10.2305/IUCN.UK.2018-2.RLTS.T22723542A132167022.en",
+          "reference": "Avaliação global de 09/08/2018; versão 2026-1; sinônimo Oryzoborus angolensis confirmado.",
+          "verification": "Documentary audit 2026-11-28"
+        },
+        "cites": {
+          "values": [
+            "II"
+          ],
+          "source": "https://cites.org/eng/app/appendices.php",
+          "reference": "CITES Appendices(1).pdf, p. 28",
+          "verification": "Confirmed in official appendices supplied for audit"
+        }
+      },
+      {
+        "name": "Volatinia jacarina",
+        "identity_basis": "reported vernacular name, not forensic confirmation",
+        "iucn": {
+          "value": "LC",
+          "source": "https://doi.org/10.15468/0qnb58",
+          "version": "GBIF IUCN Red List archive"
+        }
+      }
+    ],
+    "policy": "Only source-attributed statuses; no inferred species or absence."
+  },
+  "context_references": [
+    {
+      "id": "O",
+      "type": "case_source",
+      "label": "Fonte da ocorrência / Incident source",
+      "url": "https://www.metropoles.com/minas-gerais/bh-13-presos-trafico-animais"
+    },
+    {
+      "id": "O",
+      "type": "case_source",
+      "label": "Fonte da ocorrência / Incident source",
+      "url": "https://www.hojeemdia.com.br/minas/video-operac-o-contra-o-trafico-de-animais-resgata-175-aves-e-prende-13-pessoas-na-grande-bh-1.1108343"
+    }
+  ],
+  "context_evidence_audit": {
+    "review_date": "2026-11-30",
+    "categories_present": [
+      "O"
+    ],
+    "no_forced_references": true,
+    "no_route_inference": true,
+    "trade_not_proven": false,
+    "source_case_notes": "Revisão das fontes de ocorrência e deduplicação nominal no manifesto. A ação de 09–13/03 abrangeu quatro municípios e pontos de venda clandestina; não atribuir venda a cada ave nem repartir o total por município. O status global do curió é LC, não presumir ameaça global a partir de classificação regional."
+  },
+  "title_pt": "Operação Volatus resgata 175 aves em repressão ao comércio clandestino na Grande BH",
+  "location_label_pt": "Grande Belo Horizonte, Minas Gerais, Brasil",
+  "fauna_label_pt": "Papagaio-verdadeiro (*Amazona aestiva*), canário-da-terra (*Sicalis flaveola*), trinca-ferro (*Saltator similis*), curió (*Sporophila angolensis*) e tiziu (*Volatinia jacarina*), entre outras aves de identificação indeterminada; correspondências por nomes populares divulgados, sem laudo ou contagem por espécie.",
+  "taxon_text_pt": "Papagaio-verdadeiro (*Amazona aestiva*), canário-da-terra (*Sicalis flaveola*), trinca-ferro (*Saltator similis*), curió (*Sporophila angolensis*) e tiziu (*Volatinia jacarina*), entre outras aves de identificação indeterminada; correspondências por nomes populares divulgados, sem laudo ou contagem por espécie.",
+  "modal_label_pt": "Não informado",
+  "quantity_label_pt": "175 aves (balanço único de cinco dias)",
+  "quantity_note_pt": "A ação de 09–13/03 abrangeu quatro municípios e pontos de venda clandestina; não atribuir venda a cada ave nem repartir o total por município. O status global do curió é LC, não presumir ameaça global a partir de classificação regional.",
+  "geographic_note_pt": "Referência geográfica aproximada, não local exato da apreensão.",
+  "card_text_pt": "Operação Volatus resgata 175 aves em repressão ao comércio clandestino na Grande BH. A ação de 09–13/03 abrangeu quatro municípios e pontos de venda clandestina; não atribuir venda a cada ave nem repartir o total por município. O status global do curió é LC, não presumir ameaça global a partir de classificação regional.",
+  "context_pt": "[O] Operação Volatus resgata 175 aves em repressão ao comércio clandestino na Grande BH. A ação de 09–13/03 abrangeu quatro municípios e pontos de venda clandestina; não atribuir venda a cada ave nem repartir o total por município. O status global do curió é LC, não presumir ameaça global a partir de classificação regional. Fiscalização em Belo Horizonte, Contagem, Ibirité e Ribeirão das Neves; 13 detidos segundo a PMMG citada pela imprensa.",
+  "route_audit_note_pt": "Não há rota de tráfico documentada.",
+  "references_text_pt": "[O] https://www.metropoles.com/minas-gerais/bh-13-presos-trafico-animais ; [O] https://www.hojeemdia.com.br/minas/video-operac-o-contra-o-trafico-de-animais-resgata-175-aves-e-prende-13-pessoas-na-grande-bh-1.1108343",
+  "title_en": "Operation Volatus rescues 175 birds in crackdown on illegal trade in Greater Belo Horizonte",
+  "location_label_en": "Greater Belo Horizonte, Minas Gerais, Brazil",
+  "fauna_label_en": "Blue-fronted Amazon (*Amazona aestiva*), saffron finch (*Sicalis flaveola*), green-winged saltator (*Saltator similis*), chestnut-bellied seed-finch (*Sporophila angolensis*) and blue-black grassquit (*Volatinia jacarina*), among other unidentified birds; identifications based on reported vernacular names, no forensic report or species counts.",
+  "taxon_text_en": "Blue-fronted Amazon (*Amazona aestiva*), saffron finch (*Sicalis flaveola*), green-winged saltator (*Saltator similis*), chestnut-bellied seed-finch (*Sporophila angolensis*) and blue-black grassquit (*Volatinia jacarina*), among other unidentified birds; identifications based on reported vernacular names, no forensic report or species counts.",
+  "modal_label_en": "Not reported",
+  "quantity_label_en": "175 birds (single five-day total)",
+  "quantity_note_en": "The 9–13 March operation covered four municipalities and illegal sales locations; no sale of every bird or city-level counts established. The global status of the seed-finch is LC; regional threat status is not a global assessment.",
+  "geographic_note_en": "Approximate geographic reference, not exact seizure site.",
+  "card_text_en": "Operation Volatus rescues 175 birds in crackdown on illegal trade in Greater Belo Horizonte. The 9–13 March operation covered four municipalities and illegal sales locations; no sale of every bird or city-level counts established. The global status of the seed-finch is LC; regional threat status is not a global assessment.",
+  "context_en": "[O] Operation Volatus rescues 175 birds in crackdown on illegal trade in Greater Belo Horizonte. The 9–13 March operation covered four municipalities and illegal sales locations; no sale of every bird or city-level counts established. The global status of the seed-finch is LC; regional threat status is not a global assessment. Inspections in Belo Horizonte, Contagem, Ibirité and Ribeirão das Neves; 13 detained according to PMMG cited by the press.",
+  "route_audit_note_en": "No documented trafficking route.",
+  "references_text_en": "[O] https://www.metropoles.com/minas-gerais/bh-13-presos-trafico-animais ; [O] https://www.hojeemdia.com.br/minas/video-operac-o-contra-o-trafico-de-animais-resgata-175-aves-e-prende-13-pessoas-na-grande-bh-1.1108343",
+  "title_es": "Operación Volatus rescata 175 aves en represión del comercio clandestino en Gran Belo Horizonte",
+  "location_label_es": "Gran Belo Horizonte, Minas Gerais, Brasil",
+  "fauna_label_es": "Loro de frente azul (*Amazona aestiva*), jilguero dorado (*Sicalis flaveola*), pepitero verdoso (*Saltator similis*), semillero curió (*Sporophila angolensis*) y semillero negriazul (*Volatinia jacarina*), entre otras aves no identificadas; correspondencias por nombres comunes publicados, sin peritaje ni conteo por especie.",
+  "taxon_text_es": "Loro de frente azul (*Amazona aestiva*), jilguero dorado (*Sicalis flaveola*), pepitero verdoso (*Saltator similis*), semillero curió (*Sporophila angolensis*) y semillero negriazul (*Volatinia jacarina*), entre otras aves no identificadas; correspondencias por nombres comunes publicados, sin peritaje ni conteo por especie.",
+  "modal_label_es": "No informado",
+  "quantity_label_es": "175 aves (balance único de cinco días)",
+  "quantity_note_es": "La operación del 9 al 13/03 abarcó cuatro municipios y puntos de venta clandestina; no atribuir venta a cada ave ni repartir el total por municipio. El estado global del curió es LC; una evaluación regional no implica amenaza global.",
+  "geographic_note_es": "Referencia geográfica aproximada, no lugar exacto del decomiso.",
+  "card_text_es": "Operación Volatus rescata 175 aves en represión del comercio clandestino en Gran Belo Horizonte. La operación del 9 al 13/03 abarcó cuatro municipios y puntos de venta clandestina; no atribuir venta a cada ave ni repartir el total por municipio. El estado global del curió es LC; una evaluación regional no implica amenaza global.",
+  "context_es": "[O] Operación Volatus rescata 175 aves en represión del comercio clandestino en Gran Belo Horizonte. La operación del 9 al 13/03 abarcó cuatro municipios y puntos de venta clandestina; no atribuir venta a cada ave ni repartir el total por municipio. El estado global del curió es LC; una evaluación regional no implica amenaza global. Fiscalización en Belo Horizonte, Contagem, Ibirité y Ribeirão das Neves; 13 detenidos según PMMG citada por la prensa.",
+  "route_audit_note_es": "Sin ruta de tráfico documentada.",
+  "references_text_es": "[O] https://www.metropoles.com/minas-gerais/bh-13-presos-trafico-animais ; [O] https://www.hojeemdia.com.br/minas/video-operac-o-contra-o-trafico-de-animais-resgata-175-aves-e-prende-13-pessoas-na-grande-bh-1.1108343"
+}

@@ -15420,6 +15420,44 @@
       "source_url": "https://caracol.com.co/2026/11/28/operativo-policial-permitio-rescate-de-2106-babillas-en-bolivar-hay-cuatro-capturas/",
       "geometry_is_schematic": true,
       "route_scope": "intended_destination_only"
+    },
+    {
+      "id": "tgh-20261128-in-anekal-seven-ivory-tusks-r01",
+      "event_match": {
+        "event_id": "tgh-20261128-in-anekal-seven-ivory-tusks"
+      },
+      "status": "DOCUMENTED",
+      "route_type": "planned_movement",
+      "direction": "forward",
+      "line_style": "solid",
+      "label_pt": "Tamil Nadu → Bengaluru (destino pretendido)",
+      "label_en": "Tamil Nadu → Bengaluru (intended destination)",
+      "label_es": "Tamil Nadu → Bengaluru (destino previsto)",
+      "segments": [
+        {
+          "from": {
+            "name": "Tamil Nadu (referência estadual, não origem exata)",
+            "country": "Índia",
+            "lat": 11.13,
+            "lon": 78.66,
+            "precision": "state_reference_generalized"
+          },
+          "to": {
+            "name": "Bengaluru (destino pretendido)",
+            "country": "Índia",
+            "lat": 12.97,
+            "lon": 77.59,
+            "precision": "municipality_reference_generalized"
+          }
+        }
+      ],
+      "evidence_pt": "Tamil Nadu → Bengaluru (destino pretendido); ponto de partida específico não informado e viagem interrompida em Anekal.",
+      "evidence_en": "Tamil Nadu → Bengaluru (intended destination); precise departure location unknown and journey interrupted in Anekal.",
+      "evidence_es": "Tamil Nadu → Bengaluru (destino previsto); origen específico desconocido y viaje interrumpido en Anekal.",
+      "source_label": "Country and Politics / police report",
+      "source_url": "https://www.countryandpolitics.in/2026/11/29/three-arrested-with-seven-elephant-tusks-near-muthyalamaduvu-in-anekal/",
+      "geometry_is_schematic": true,
+      "route_scope": "intended_destination_only"
     }
   ],
   "network_context": [
