@@ -20,7 +20,7 @@ window.ObservatoryGlobe=(()=>{
  Object.assign(text.pt,{cleanEnter:'Apenas o mapa',cleanExit:'Explorar outros recursos',cleanEnterHint:'Ocultar controles para mostrar apenas o mapa',cleanExitHint:'Mostrar os demais recursos do Observatório'});
  Object.assign(text.en,{cleanEnter:'Map only',cleanExit:'Explore other resources',cleanEnterHint:'Hide controls and show only the map',cleanExitHint:'Show the other Observatory resources'});
  Object.assign(text.es,{cleanEnter:'Solo el mapa',cleanExit:'Explorar otros recursos',cleanEnterHint:'Ocultar controles y mostrar solo el mapa',cleanExitHint:'Mostrar los demás recursos del Observatorio'});
- try{minicardsEnabled=localStorage.getItem('observatory-minicards')!=='off';}catch{}
+ // Minicards start enabled on every page load; manual changes apply to this session only.
  const get=id=>document.getElementById(id),t=()=>text[api.lang()],safe=s=>api.escape(s),duration=()=>matchMedia('(prefers-reduced-motion: reduce)').matches?0:450;
  function button(id,label,fn){get(id).textContent=label;get(id).onclick=fn;}
  // Move the MapLibre GLOBE camera around Earth's longitude; never modify
@@ -262,7 +262,7 @@ window.ObservatoryGlobe=(()=>{
   get('globeZoomIn').onclick=()=>zoomBy(.75);get('globeZoomOut').onclick=()=>zoomBy(1.3);get('globeHome').onclick=()=>{suspendRotation(4500);globe?.pointOfView({lat:14,lng:5,altitude:2.4},duration());};
   get('globeRotate').onclick=toggleRotation;
   get('cleanRotate').onclick=toggleRotation;
-  get('cleanMinicards').onclick=()=>{minicardsEnabled=!minicardsEnabled;try{localStorage.setItem('observatory-minicards',minicardsEnabled?'on':'off');}catch{}localize();syncStory();};
+  get('cleanMinicards').onclick=()=>{minicardsEnabled=!minicardsEnabled;localize();syncStory();};
   window.addEventListener('observatory:ibama-detail',syncStory);
   get('globeTilt').onclick=()=>{suspendRotation(3500);if(globe)globe.pointOfView({...globe.pointOfView(),lat:globe.pointOfView().lat>60?-30:globe.pointOfView().lat+20},duration());};
   get('globe').addEventListener('pointerdown',()=>suspendRotation(4500),{passive:true});
