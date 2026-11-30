@@ -1,4 +1,36 @@
 /* MAP keeps Maptoolkit Community Dark; GLOBE restores CARTO Dark Matter. CARTO Positron remains LIGHT. */
+/* First-order administrative borders: reuse each provider's vector tiles.
+   CARTO does not supply all state boundaries at overview zooms; the local Brazil
+   mesh ensures the 27 UFs remain visible in the overview without a new tile service. */
+function bindObservatoryAdminBoundaries(map,getTheme,getProvider){
+ const layerId='observatory-admin1-boundaries',brazilId='observatory-brazil-admin1-overview';
+ function apply(){
+  const style=map.getStyle?.();if(!style?.layers||!style.sources)return;
+  const dark=getTheme()==='dark',color=dark?'#8696a9':'#718296';
+  const width=['interpolate',['linear'],['zoom'],0,0.55,2,0.8,4,0.95,7,1.25,12,1.6];
+  const opacity=['interpolate',['linear'],['zoom'],0,0.52,3,0.76,7,0.84];
+  const vector=style.layers.find(l=>l.type==='line'&&['boundary','admin'].includes(l['source-layer'])&&style.sources[l.source]?.type==='vector');
+  const before=style.layers.find(l=>l.type==='symbol')?.id;
+  if(vector&&!map.getLayer(layerId)){
+   map.addLayer({id:layerId,type:'line',source:vector.source,'source-layer':vector['source-layer'],minzoom:0,filter:['all',['==',['to-number',['get','admin_level'],0],4],['!=',['to-number',['get','maritime'],0],1],['!=',['to-number',['get','disputed'],0],1]],layout:{'line-join':'round','line-cap':'round'},paint:{'line-color':color,'line-width':width,'line-opacity':opacity}},before);
+  }
+  if(map.getLayer(layerId)){
+   map.setPaintProperty(layerId,'line-color',color);
+   map.setPaintProperty(layerId,'line-width',width);
+   map.setPaintProperty(layerId,'line-opacity',opacity);
+  }
+  // Only the CARTO style needs an independent low-zoom Brazil supplement;
+  // Maptoolkit's admin source already carries first-order divisions at overview zooms.
+  if(getProvider()==='carto'){
+   if(!map.getSource(brazilId))map.addSource(brazilId,{type:'geojson',data:new URL('assets/geography/brazil-admin1-lines.geojson',document.baseURI).href,attribution:'<a href="https://wcsbrintel.github.io/iwt_globalobservatory/">Observatory — existing Brazil ADM1 mesh</a>'});
+   if(!map.getLayer(brazilId))map.addLayer({id:brazilId,type:'line',source:brazilId,minzoom:0,maxzoom:4,layout:{'line-join':'round','line-cap':'round'},paint:{'line-color':color,'line-width':width,'line-opacity':['interpolate',['linear'],['zoom'],0,0.52,2,0.76,3.7,0.8,4,0]}},before);
+   map.setPaintProperty(brazilId,'line-color',color);
+  }
+ }
+ // Run again after any provider fallback, theme change or style reload.
+ map.on('style.load',apply);
+ if(map.isStyleLoaded?.())apply();
+}
 window.ObservatoryBasemap=(()=>{
  const carto=theme=>'https://basemaps.cartocdn.com/gl/'+(theme==='light'?'positron':'dark-matter')+'-gl-style/style.json';
  const dark='https://styles.maptoolkit.org/dark.json';
@@ -9,11 +41,11 @@ window.ObservatoryBasemap=(()=>{
  let notice;
  const credit=provider=>'<a href="https://maplibre.org/" target="_blank" rel="noopener">MapLibre</a> | © '+(provider==='maptoolkit'?'<a href="https://www.maptoolkit.com/copyright/" target="_blank" rel="noopener">Maptoolkit</a>':'<a href="https://carto.com/attributions" target="_blank" rel="noopener">CARTO</a>')+', © <a href="https://www.openstreetmap.org/copyright" target="_blank" rel="noopener">OpenStreetMap contributors</a>';
  function showProvider(mode,provider){const shell=document.getElementById('mapViewCard');if(shell)shell.dataset[mode==='map'?'mapProvider':'globeProvider']=provider;}
- let shownCredit='';function updateCredit(provider){showProvider('map',provider);if(!leafMap)return;if(shownCredit)leafMap.attributionControl.removeAttribution(shownCredit);shownCredit=credit(provider);leafMap.attributionControl.addAttribution(shownCredit);}
+ let shownCredit='',activeProvider='carto';function updateCredit(provider){activeProvider=provider;showProvider('map',provider);if(!leafMap)return;if(shownCredit)leafMap.attributionControl.removeAttribution(shownCredit);shownCredit=credit(provider);leafMap.attributionControl.addAttribution(shownCredit);}
  function localizeNotice(){if(notice)notice.textContent=({pt:'MapLibre requer WebGL. Ative a aceleração gráfica do navegador para visualizar o mapa. Os registros continuam disponíveis na lista.',en:'MapLibre requires WebGL. Enable browser graphics acceleration to view the map. Records remain available in the list.',es:'MapLibre requiere WebGL. Active la aceleración gráfica del navegador para ver el mapa. Los registros siguen disponibles en la lista.'})[document.getElementById('language').value]||'';}
  function init(map){
   leafMap=map;
-  try {layer=L.maplibreGL({style:style(theme),interactive:false});layer.addTo(map);const surface=layer.getMaplibreMap();updateCredit(theme==='dark'?'maptoolkit':'carto');resetFallback=protect(surface,()=>theme,()=>updateCredit('carto'));window.SeizureHotspots?.bindMap(surface);}
+  try {layer=L.maplibreGL({style:style(theme),interactive:false});layer.addTo(map);const surface=layer.getMaplibreMap();updateCredit(theme==='dark'?'maptoolkit':'carto');resetFallback=protect(surface,()=>theme,()=>updateCredit('carto'));bindObservatoryAdminBoundaries(surface,()=>theme,()=>activeProvider);window.SeizureHotspots?.bindMap(surface);}
   catch(error){if(layer){try{map.removeLayer(layer);}catch{}}layer=null;notice=document.createElement('div');notice.className='map-engine-notice';notice.setAttribute('role','status');map.getContainer().append(notice);localizeNotice();console.warn('MapLibre could not initialize WebGL.',error);}
   map.attributionControl.setPrefix(false);
  }
@@ -72,6 +104,7 @@ window.Globe=function(host){
  map.addControl(new M.AttributionControl({compact:false}));
  window.ObservatoryBasemap.showProvider('globe','carto');
  const space=createObservatoryGlobeSpace(host,map);
+ bindObservatoryAdminBoundaries(map,()=>theme,()=> 'carto');
  window.SeizureHotspots?.bindMap(map);
  const clear=list=>{for(const marker of list)marker.remove();list.length=0;};
  const updateRoutes=()=>{
