@@ -1,4 +1,4 @@
-/* MAP/GLOBE share Maptoolkit Community Dark; CARTO Positron remains LIGHT. */
+/* MAP keeps Maptoolkit Community Dark; GLOBE restores CARTO Dark Matter. CARTO Positron remains LIGHT. */
 window.ObservatoryBasemap=(()=>{
  const carto=theme=>'https://basemaps.cartocdn.com/gl/'+(theme==='light'?'positron':'dark-matter')+'-gl-style/style.json';
  const dark='https://styles.maptoolkit.org/dark.json';
@@ -18,7 +18,7 @@ window.ObservatoryBasemap=(()=>{
   map.attributionControl.setPrefix(false);
  }
  function setTheme(next){localizeNotice();if(next===theme)return;theme=next;if(layer){resetFallback();updateCredit(theme==='dark'?'maptoolkit':'carto');layer.getMaplibreMap().setStyle(style(theme));}}
- return {init,setTheme,style,protect,showProvider};
+ return {init,setTheme,style,globeStyle:carto,protect,showProvider};
 })();
 /* A stable 3D star sphere projected into a decorative background; no map data. */
 function createObservatoryGlobeSpace(host,map){
@@ -68,10 +68,9 @@ function createObservatoryGlobeSpace(host,map){
 window.Globe=function(host){
  const M=window.maplibregl,props={},markers=[],decorations=[];
  let theme='dark',routes=[],queued=false;
- const map=new M.Map({container:host,style:window.ObservatoryBasemap.style(theme),center:[5,14],zoom:1,projection:{type:'globe'},attributionControl:false});
+ const map=new M.Map({container:host,style:window.ObservatoryBasemap.globeStyle(theme),center:[5,14],zoom:1,projection:{type:'globe'},attributionControl:false});
  map.addControl(new M.AttributionControl({compact:false}));
- window.ObservatoryBasemap.showProvider('globe','maptoolkit');
- const resetFallback=window.ObservatoryBasemap.protect(map,()=>theme,()=>window.ObservatoryBasemap.showProvider('globe','carto'));
+ window.ObservatoryBasemap.showProvider('globe','carto');
  const space=createObservatoryGlobeSpace(host,map);
  window.SeizureHotspots?.bindMap(map);
  const clear=list=>{for(const marker of list)marker.remove();list.length=0;};
@@ -94,7 +93,7 @@ window.Globe=function(host){
   pointOfView(next,ms=0){if(!next){const c=map.getCenter();return {lat:c.lat,lng:c.lng,altitude:2.4/Math.pow(2,map.getZoom()-1)};}map.easeTo({center:[next.lng,next.lat],zoom:Math.max(0,Math.min(19,1+Math.log2(2.4/next.altitude))),duration:ms});return api;},
   htmlElementsData(data){props.htmlElementsData=data;clear(markers);clear(decorations);for(const d of data){const element=props.htmlElement(d);const marker=new M.Marker({element,anchor:'center',opacityWhenCovered:'0'}).setLngLat([d.lng,d.lat]).addTo(map);(d.routeAdornment?decorations:markers).push(marker);}orient();return api;},
   pathsData(data){routes=data;props.pathsData=data;updateRoutes();return api;},
-  setTheme(next){space.setTheme(next);if(next!==theme){theme=next;resetFallback();window.ObservatoryBasemap.showProvider('globe',theme==='dark'?'maptoolkit':'carto');map.setStyle(window.ObservatoryBasemap.style(theme));}return api;},
+  setTheme(next){space.setTheme(next);if(next!==theme){theme=next;window.ObservatoryBasemap.showProvider('globe','carto');map.setStyle(window.ObservatoryBasemap.globeStyle(theme));}return api;},
   getScreenCoords(lat,lng){return map.project([lng,lat]);},
   width(){map.resize();return api;},height(){map.resize();return api;},
   pauseAnimation(){return api;},resumeAnimation(){map.resize();return api;},
