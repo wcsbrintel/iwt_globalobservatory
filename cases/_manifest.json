@@ -2,7 +2,7 @@
   "store_schema": 1,
   "source_file": "cases.json",
   "source_sha256": "a55bb9b4069ee6071a859cc47f4ee410a4c8325eac53ba5937b24af433f1d349",
-  "record_count": 1720,
+  "record_count": 1734,
   "top_level": "object",
   "records_key": "cases",
   "passthrough": {
@@ -2260,7 +2260,21 @@
     "2026/02/tgh-20260219-br-camocim-redfish-1500kg.json",
     "2026/02/tgh-20260222-br-alagoas-feira-livre-277-birds.json",
     "2026/02/tgh-20260223-br-mucajai-350-canaries-bus-station.json",
-    "2026/02/tgh-20260226-br-porto-alegre-ave-de-rapina-28.json"
+    "2026/02/tgh-20260226-br-porto-alegre-ave-de-rapina-28.json",
+    "2026/02/tgh-20260228-br-simoes-filho-28-animals.json",
+    "2026/03/tgh-20260303-br-curitiba-aruana-five-animals.json",
+    "2026/03/tgh-20260303-br-indaiatuba-aruana-137-animals.json",
+    "2026/03/tgh-20260315-br-sao-vicente-feira-rolo-116-animals.json",
+    "2026/03/tgh-20260318-br-matriz-camaragibe-21-birds.json",
+    "2026/03/tgh-20260325-br-formiga-626-exotic-birds.json",
+    "2026/03/tgh-20260327-br-acre-700kg-fish.json",
+    "2026/11/tgh-20261125-cl-el-loa-12-amazona-aestiva.json",
+    "2026/11/tgh-20261126-in-navi-mumbai-feline-vigil-three-skins.json",
+    "2026/11/tgh-20261126-pe-callao-677-wildlife-china.json",
+    "2026/11/tgh-20261127-it-genova-10-reptile-skin-bags.json",
+    "2026/11/tgh-20261128-br-garanhuns-160-birds.json",
+    "2026/11/tgh-20261128-co-magangue-2106-caimans.json",
+    "2026/11/tgh-20261129-br-pium-podocnemis-expansa.json"
   ],
-  "compiled_sha256": "f27c57e7ab018edbafc49b89d544356631cd265b835bd43deea1321a76ffdc6d"
+  "compiled_sha256": "c73dfaae5c108a15dbf89b54fd3fd95ba4df5e9800a0c70901a7b67e58f7aaac"
 }

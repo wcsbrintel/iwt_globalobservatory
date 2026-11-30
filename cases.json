@@ -1,6 +1,6 @@
 {
   "schema_version": "1.2",
-  "migration_status": "LIVE_GITHUB_DATA_1720_CASES",
+  "migration_status": "LIVE_GITHUB_DATA_1734_CASES",
   "source_site": {
     "name": "Observatório Global de Tráfico de Animais",
     "live_url": "https://wildlife-trafficking-dashboard.wcs-associa-6434.chatgpt.site",
@@ -10,7 +10,7 @@
   },
   "extracted_from_site_projection_at": "2026-09-22T00:00:00Z",
   "warning": "All 376 records use validated/source-reconciled case structures. PT/EN/ES fields, geodata, structured quantities and route safeguards are maintained. The 2026 sparse-country North Africa/Horn/Levant batch was ingested after full-base deduplication; source quantity discrepancies are preserved explicitly and routes are only rendered where documentary evidence supports them.",
-  "count": 1720,
+  "count": 1734,
   "reconstructed_at": "2026-09-22T08:12:00Z",
   "reconstruction_batches": [
     {
@@ -368,7 +368,7 @@
     "aggregate_flags_reviewed": true,
     "structured_quantities": true,
     "image_source_linkage_new_batch": true,
-    "updated_at": "2026-11-27T15:21:50Z",
+    "updated_at": "2026-11-30T19:07:30Z",
     "latest_ingestion_audit": "audits/2026-10-10-resume-59fd17b.json",
     "note": "Historical audit coverage remains 383 records; the linked latest ingestion audit covers the 28 additions, duplicate merge, date correction and whole-feed structural/UI validation.",
     "last_full_audit_at": "2026-10-10T11:32:58Z"
@@ -532,8 +532,8 @@
       "added_at": "2026-10-10T11:32:58Z"
     }
   ],
-  "updated_at": "2026-11-27T15:21:50Z",
-  "feed_updated_at": "2026-11-27T15:21:50Z",
+  "updated_at": "2026-11-30T19:07:30Z",
+  "feed_updated_at": "2026-11-30T19:07:30Z",
   "cases": [
     {
       "id": "2026-09-13__malkangiri-odisha",
@@ -139342,6 +139342,1762 @@
       "image_source_url": null,
       "image_status": "NOT_VALIDATED",
       "occurred_at": "2026-02-26T00:00:00Z",
+      "occurred_at_precision": "day"
+    },
+    {
+      "id": "tgh-20260228-br-simoes-filho-28-animals",
+      "tgh_record_id": "TG-H-20260228-0301-BR-BA-SIMOESFILHO-002",
+      "status": "VALIDATED",
+      "country": "Brasil",
+      "country_code": "BR",
+      "region": "Américas",
+      "event_date": "2026-02-28",
+      "event_end_date": "2026-03-01",
+      "event_date_precision": "range",
+      "publication_date": "2026-03-02",
+      "publication_date_precision": "day",
+      "date_role": "event",
+      "coordinates": {
+        "lat": -12.78,
+        "lon": -38.4
+      },
+      "coordinate_precision": "municipality_reference_generalized",
+      "georeference_method": "conservative_reference_coordinates",
+      "is_exact_seizure_position": false,
+      "fauna_groups_aggregated": [
+        "Aves",
+        "Répteis"
+      ],
+      "modal_primary": "Não informado",
+      "quantity_count": 28,
+      "quantity_kind": "animals",
+      "quantity_qualifier": "exact",
+      "quantity_by_group": {
+        "Aves": 26,
+        "Répteis": 2
+      },
+      "quantity_unassigned": 0,
+      "aggregate_operation": true,
+      "exclude_from_totals": false,
+      "trafficking_evidence_level": "DIRECT_OR_INVESTIGATED_COMMERCIAL_INTENT",
+      "route_audit_status": "NO_DOCUMENTED_ROUTE",
+      "source_label": "aratuon.com.br",
+      "source_url": "https://aratuon.com.br/seguranca/video-operacao-policial-resgata-28-animais-silvestres-em-simoes-filho-/",
+      "taxon_text": "26 aves silvestres e 2 jabutis; espécies não divulgadas",
+      "localization_schema_version": 1,
+      "case_context_status": "PT_EN_ES_OSINT_REVIEWED",
+      "source_reconciliation_status": "TG_H_NOMINAL_CANONICAL_REVIEW_2026_11_30",
+      "ingestion_batch": "TG-H-2026-11-30-COORDINATOR-APPROVED",
+      "image_url": null,
+      "image_source_url": null,
+      "image_status": "NOT_VALIDATED",
+      "species_conservation_review": {
+        "review_date": "2026-11-30",
+        "records": [],
+        "policy": "Only source-attributed status for identified taxa; no inferred absence or unconfirmed identity."
+      },
+      "context_references": [
+        {
+          "id": "O",
+          "type": "case_source",
+          "label": "Incident source",
+          "url": "https://aratuon.com.br/seguranca/video-operacao-policial-resgata-28-animais-silvestres-em-simoes-filho-/"
+        },
+        {
+          "id": "O",
+          "type": "case_source",
+          "label": "Incident source",
+          "url": "https://www.correio24horas.com.br/bahia/homem-e-preso-com-26-aves-silvestres-e-dois-jabutis-em-gaiolas-na-bahia-0326"
+        }
+      ],
+      "context_evidence_audit": {
+        "review_date": "2026-11-30",
+        "categories_present": [
+          "O"
+        ],
+        "no_forced_references": true,
+        "no_route_inference": true,
+        "trade_not_proven": false,
+        "source_case_notes": "Auditoria 29/11/2026: 28=26+2; operação 28/02–01/03, sem lote por dia. Oito entregas voluntárias excluídas do denominador comercial. Não criar falsa rota; verificar eventual registro de fevereiro na deduplicação integral. Deduplicação nominal, sem comparação semântica integral."
+      },
+      "title_pt": "Fiscalização flagra comércio irregular de 28 animais em Simões Filho",
+      "location_label_pt": "Simões Filho, Bahia, Brasil",
+      "fauna_label_pt": "26 aves silvestres e 2 jabutis; espécies não divulgadas",
+      "taxon_text_pt": "26 aves silvestres e 2 jabutis; espécies não divulgadas",
+      "modal_label_pt": "Não informado",
+      "quantity_label_pt": "28 animais",
+      "quantity_note_pt": "Intervalo de 28/02 a 01/03; excluir oito entregas voluntárias.",
+      "geographic_note_pt": "Referência aproximada da localidade; não ponto exato do fato.",
+      "card_text_pt": "Fiscalização flagra comércio irregular de 28 animais em Simões Filho. Intervalo de 28/02 a 01/03; excluir oito entregas voluntárias.",
+      "context_pt": "[O] A Coppa/PMBA fiscalizou o centro de Simões Filho em uma ação descrita pela imprensa como realizada no sábado 28/02 e domingo 01/03/2026. Segundo a cobertura baseada em informações da corporação, houve flagrante de comercialização sem licença e apreensão de 26 aves e dois jabutis, totalizando 28 animais. Um homem foi conduzido à Polícia Civil e houve lavratura de TCO. As espécies das aves, vendedores/consumidores individuais, origem da captura e fluxos logísticos não foram divulgados. [N] As matérias publicadas em 02/03 descrevem o MESMO lote, não duas apreensões. Uma atualização menciona oito aves entregues voluntariamente por moradores depois da notícia; essa entrega não comprova transação ilegal e não se soma aos 28 apreendidos. Como a fiscalização abrangeu 28/02–01/03 sem data por lote, a atribuição integral a março é incerta; manter caso condicional para evitar duplicação intermensal. Intervalo de 28/02 a 01/03; excluir oito entregas voluntárias.",
+      "route_audit_note_pt": "Sem rota documentada.",
+      "references_text_pt": "[O] https://aratuon.com.br/seguranca/video-operacao-policial-resgata-28-animais-silvestres-em-simoes-filho-/ ; [O] https://www.correio24horas.com.br/bahia/homem-e-preso-com-26-aves-silvestres-e-dois-jabutis-em-gaiolas-na-bahia-0326",
+      "title_en": "Inspection detects illegal trade in 28 animals in Simões Filho",
+      "location_label_en": "Simões Filho, Bahia, Brazil",
+      "fauna_label_en": "26 wild birds and 2 tortoises; species not reported",
+      "taxon_text_en": "26 wild birds and 2 tortoises; species not reported",
+      "modal_label_en": "Not reported",
+      "quantity_label_en": "28 animals",
+      "quantity_note_en": "Interval 28 February–1 March; exclude eight voluntary surrenders.",
+      "geographic_note_en": "Approximate locality reference; not exact event site.",
+      "card_text_en": "Inspection detects illegal trade in 28 animals in Simões Filho. Interval 28 February–1 March; exclude eight voluntary surrenders.",
+      "context_en": "[O] Bahia Environmental Military Police (Coppa) inspected central Simões Filho in an operation reported as taking place on Saturday 28 February and Sunday 1 March 2026. According to media reports citing police, officers observed unauthorized wildlife sales and seized 26 wild birds and two tortoises, 28 animals in total. One man was taken to Civil Police and a summary police report was filed. Bird species, individual sellers/buyers, capture sites and transport links were not reported. [N] Reports published on 2 March cover the SAME seizure, not separate batches. A later mention of eight birds voluntarily handed over by residents after the news is not evidence of commercial trafficking and must not be added to the 28. Because the operation crossed the month boundary and lacks dates by seized lot, allocation of all 28 to March is uncertain; the candidate remains conditional. Interval 28 February–1 March; exclude eight voluntary surrenders.",
+      "route_audit_note_en": "No documented route.",
+      "references_text_en": "[O] https://aratuon.com.br/seguranca/video-operacao-policial-resgata-28-animais-silvestres-em-simoes-filho-/ ; [O] https://www.correio24horas.com.br/bahia/homem-e-preso-com-26-aves-silvestres-e-dois-jabutis-em-gaiolas-na-bahia-0326",
+      "title_es": "Fiscalización detecta comercio ilegal de 28 animales en Simões Filho",
+      "location_label_es": "Simões Filho, Bahia, Brasil",
+      "fauna_label_es": "26 aves silvestres y 2 tortugas terrestres; especies no divulgadas",
+      "taxon_text_es": "26 aves silvestres y 2 tortugas terrestres; especies no divulgadas",
+      "modal_label_es": "No informado",
+      "quantity_label_es": "28 animales",
+      "quantity_note_es": "Intervalo del 28/02 al 01/03; excluir ocho entregas voluntarias.",
+      "geographic_note_es": "Referencia aproximada de localidad; no punto exacto del hecho.",
+      "card_text_es": "Fiscalización detecta comercio ilegal de 28 animales en Simões Filho. Intervalo del 28/02 al 01/03; excluir ocho entregas voluntarias.",
+      "context_es": "[O] La Policía Militar Ambiental de Bahía (Coppa) inspeccionó el centro de Simões Filho durante una operación descrita como realizada el sábado 28 de febrero y el domingo 1 de marzo de 2026. Según reportajes basados en la policía, se constató venta ilegal y se decomisaron 26 aves silvestres y dos tortugas terrestres: 28 animales. Un hombre fue llevado a la Policía Civil y se registró el procedimiento correspondiente. No se informaron especies individuales de aves, vendedores o compradores, lugares de captura ni transporte. [N] Las noticias del 2 de marzo narran el MISMO decomiso. Otras ocho aves entregadas voluntariamente por vecinos después de la difusión no prueban tráfico ni se suman a las 28. Como la fiscalización abarcó el cambio de mes sin fecha por lote, no puede atribuirse todo a marzo; clasificación condicional por riesgo de doble conteo. Intervalo del 28/02 al 01/03; excluir ocho entregas voluntarias.",
+      "route_audit_note_es": "Sin ruta documentada.",
+      "references_text_es": "[O] https://aratuon.com.br/seguranca/video-operacao-policial-resgata-28-animais-silvestres-em-simoes-filho-/ ; [O] https://www.correio24horas.com.br/bahia/homem-e-preso-com-26-aves-silvestres-e-dois-jabutis-em-gaiolas-na-bahia-0326",
+      "occurred_at": "2026-02-28T00:00:00Z",
+      "occurred_at_precision": "range"
+    },
+    {
+      "id": "tgh-20260303-br-curitiba-aruana-five-animals",
+      "tgh_record_id": "TG-H-20260303-BR-PR-ARUANA-002",
+      "status": "VALIDATED",
+      "country": "Brasil",
+      "country_code": "BR",
+      "region": "Américas",
+      "event_date": "2026-03-03",
+      "event_end_date": null,
+      "event_date_precision": "day",
+      "publication_date": "2026-03-03",
+      "publication_date_precision": "day",
+      "date_role": "event",
+      "coordinates": {
+        "lat": -25.43,
+        "lon": -49.27
+      },
+      "coordinate_precision": "municipality_reference_generalized",
+      "georeference_method": "conservative_reference_coordinates",
+      "is_exact_seizure_position": false,
+      "fauna_groups_aggregated": [
+        "Aves",
+        "Mamíferos"
+      ],
+      "modal_primary": "Cativeiro irregular",
+      "quantity_count": 5,
+      "quantity_kind": "animals",
+      "quantity_qualifier": "exact",
+      "quantity_by_group": {
+        "Aves": 4,
+        "Mamíferos": 1
+      },
+      "quantity_unassigned": 0,
+      "aggregate_operation": true,
+      "exclude_from_totals": false,
+      "trafficking_evidence_level": "DIRECT_OR_INVESTIGATED_COMMERCIAL_INTENT",
+      "route_audit_status": "NO_DOCUMENTED_ROUTE",
+      "source_label": "www.mpsc.mp.br",
+      "source_url": "https://www.mpsc.mp.br/w/gaeco-deflagra-opera%C3%A7%C3%A3o-aruana-contra-rede-de-tr%C3%A1fico-de-animais-em-cinco-estados",
+      "taxon_text": "Um primata e quatro aves; espécies não divulgadas",
+      "localization_schema_version": 1,
+      "case_context_status": "PT_EN_ES_OSINT_REVIEWED",
+      "source_reconciliation_status": "TG_H_NOMINAL_CANONICAL_REVIEW_2026_11_30",
+      "ingestion_batch": "TG-H-2026-11-30-COORDINATOR-APPROVED",
+      "image_url": null,
+      "image_source_url": null,
+      "image_status": "NOT_VALIDATED",
+      "species_conservation_review": {
+        "review_date": "2026-11-30",
+        "records": [],
+        "policy": "Only source-attributed status for identified taxa; no inferred absence or unconfirmed identity."
+      },
+      "context_references": [
+        {
+          "id": "O",
+          "type": "case_source",
+          "label": "Incident source",
+          "url": "https://www.mpsc.mp.br/w/gaeco-deflagra-opera%C3%A7%C3%A3o-aruana-contra-rede-de-tr%C3%A1fico-de-animais-em-cinco-estados"
+        },
+        {
+          "id": "O",
+          "type": "case_source",
+          "label": "Incident source",
+          "url": "https://pm.sc.gov.br/noticias/policia-militar-ambiental-apoia-operacao-aruana-contra-rede-de-trafico-de-animais"
+        }
+      ],
+      "context_evidence_audit": {
+        "review_date": "2026-11-30",
+        "categories_present": [
+          "O"
+        ],
+        "no_forced_references": true,
+        "no_route_inference": true,
+        "trade_not_proven": false,
+        "source_case_notes": "Auditoria 27/11/2026: MPSC detalha 1 macaco + 4 aves, três mandados em Curitiba. Subregistro por estado da ação de 03/03; rastreabilidade cruzada com TG-H-20260303-BR-SC-ARUANA-001, uma só operação nacional. Não há espécie exata, rota ou transação consumada. Fonte prioritária: MPSC. Deduplicação nominal, sem comparação semântica integral."
+      },
+      "operation_group_id": "aruana-20260303",
+      "title_pt": "Operação Aruana: cinco animais apreendidos em Curitiba",
+      "location_label_pt": "Curitiba, Paraná, Brasil",
+      "fauna_label_pt": "Um primata e quatro aves; espécies não divulgadas",
+      "taxon_text_pt": "Um primata e quatro aves; espécies não divulgadas",
+      "modal_label_pt": "Cativeiro irregular",
+      "quantity_label_pt": "5 animais",
+      "quantity_note_pt": "Parcela da Operação Aruana; não contar como operação nacional independente.",
+      "geographic_note_pt": "Referência aproximada da localidade; não ponto exato do fato.",
+      "card_text_pt": "Operação Aruana: cinco animais apreendidos em Curitiba. Parcela da Operação Aruana; não contar como operação nacional independente.",
+      "context_pt": "[O] Na Operação Aruana, deflagrada em 03/03/2026 pelo GAECO/MPSC contra suspeita de tráfico de fauna e falsificação documental, foram cumpridos três mandados de busca em Curitiba (PR). O balanço institucional identifica um macaco e quatro aves na parcela paranaense da apreensão, totalizando cinco animais sem espécies individualizadas, compradores ou valores divulgados. A operação foi simultânea em cinco estados, com investigação de possíveis canais digitais de comércio. [I] Esses cinco exemplares são um sublote estadual da mesma operação, não outro flagrante de organização independente. Não há prova de venda concluída nem de transporte efetivo entre Curitiba e Santa Catarina, Rio Grande do Sul ou os demais estados. Municípios com ordens judiciais não devem ser ligados por rotas de fauna sem evidência. Parcela da Operação Aruana; não contar como operação nacional independente.",
+      "route_audit_note_pt": "Sem rota documentada.",
+      "references_text_pt": "[O] https://www.mpsc.mp.br/w/gaeco-deflagra-opera%C3%A7%C3%A3o-aruana-contra-rede-de-tr%C3%A1fico-de-animais-em-cinco-estados ; [O] https://pm.sc.gov.br/noticias/policia-militar-ambiental-apoia-operacao-aruana-contra-rede-de-trafico-de-animais",
+      "title_en": "Operation Aruana: five animals seized in Curitiba",
+      "location_label_en": "Curitiba, Paraná, Brazil",
+      "fauna_label_en": "One primate and four birds; species not reported",
+      "taxon_text_en": "One primate and four birds; species not reported",
+      "modal_label_en": "Illegal captivity",
+      "quantity_label_en": "5 animals",
+      "quantity_note_en": "Component of Operation Aruana; not an independent national operation.",
+      "geographic_note_en": "Approximate locality reference; not exact event site.",
+      "card_text_en": "Operation Aruana: five animals seized in Curitiba. Component of Operation Aruana; not an independent national operation.",
+      "context_en": "[O] During Operation Aruana, launched by Santa Catarina prosecutors' organized-crime unit on 3 March 2026 to investigate suspected wildlife trafficking and document forgery, three search warrants were executed in Curitiba, Paraná. The official state-level breakdown records one monkey and four birds, five animals in total, with no individual species identifications, buyers or sale values. The operation took place across five states and addressed suspected online trading channels. [I] The Paraná animals form a geographically distinct subset of the same nationwide operation, not a second independent criminal scheme. No completed sale or animal transport from Curitiba to Santa Catarina, Rio Grande do Sul or other participating states was demonstrated. Locations of judicial searches must not be linked into wildlife routes without evidence. Component of Operation Aruana; not an independent national operation.",
+      "route_audit_note_en": "No documented route.",
+      "references_text_en": "[O] https://www.mpsc.mp.br/w/gaeco-deflagra-opera%C3%A7%C3%A3o-aruana-contra-rede-de-tr%C3%A1fico-de-animais-em-cinco-estados ; [O] https://pm.sc.gov.br/noticias/policia-militar-ambiental-apoia-operacao-aruana-contra-rede-de-trafico-de-animais",
+      "title_es": "Operación Aruana: cinco animales decomisados en Curitiba",
+      "location_label_es": "Curitiba, Paraná, Brasil",
+      "fauna_label_es": "Un primate y cuatro aves; especies no divulgadas",
+      "taxon_text_es": "Un primate y cuatro aves; especies no divulgadas",
+      "modal_label_es": "Cautiverio irregular",
+      "quantity_label_es": "5 animales",
+      "quantity_note_es": "Componente de Operación Aruana; no es una operación nacional independiente.",
+      "geographic_note_es": "Referencia aproximada de localidad; no punto exacto del hecho.",
+      "card_text_es": "Operación Aruana: cinco animales decomisados en Curitiba. Componente de Operación Aruana; no es una operación nacional independiente.",
+      "context_es": "[O] Durante la Operación Aruana, iniciada el 03/03/2026 por la fiscalía especializada de Santa Catarina contra presunto tráfico de fauna y falsificación documental, se cumplieron tres órdenes de registro en Curitiba (Paraná). El balance oficial informa un mono y cuatro aves, cinco animales en total, sin identificación específica individual, compradores ni valores de venta comunicados. La operación fue simultánea en cinco estados e investigó posibles canales digitales de venta. [I] El grupo incautado en Paraná forma un subconjunto territorial de la misma operación nacional, no otra organización delictiva independiente. No se acreditaron ventas consumadas ni traslado efectivo de animales entre Curitiba y Santa Catarina, Rio Grande do Sul u otros estados. Las ciudades de registro no deben unirse mediante rutas de fauna sin pruebas. Componente de Operación Aruana; no es una operación nacional independiente.",
+      "route_audit_note_es": "Sin ruta documentada.",
+      "references_text_es": "[O] https://www.mpsc.mp.br/w/gaeco-deflagra-opera%C3%A7%C3%A3o-aruana-contra-rede-de-tr%C3%A1fico-de-animais-em-cinco-estados ; [O] https://pm.sc.gov.br/noticias/policia-militar-ambiental-apoia-operacao-aruana-contra-rede-de-trafico-de-animais",
+      "occurred_at": "2026-03-03T00:00:00Z",
+      "occurred_at_precision": "day"
+    },
+    {
+      "id": "tgh-20260303-br-indaiatuba-aruana-137-animals",
+      "tgh_record_id": "TG-H-20260303-BR-SP-ARUANA-001",
+      "status": "VALIDATED",
+      "country": "Brasil",
+      "country_code": "BR",
+      "region": "Américas",
+      "event_date": "2026-03-03",
+      "event_end_date": null,
+      "event_date_precision": "day",
+      "publication_date": "2026-03-03",
+      "publication_date_precision": "day",
+      "date_role": "event",
+      "coordinates": {
+        "lat": -23.09,
+        "lon": -47.22
+      },
+      "coordinate_precision": "municipality_reference_generalized",
+      "georeference_method": "conservative_reference_coordinates",
+      "is_exact_seizure_position": false,
+      "fauna_groups_aggregated": [
+        "Aves",
+        "Mamíferos"
+      ],
+      "modal_primary": "Cativeiro irregular",
+      "quantity_count": 137,
+      "quantity_kind": "animals",
+      "quantity_qualifier": "exact",
+      "quantity_by_group": {},
+      "quantity_unassigned": 137,
+      "aggregate_operation": true,
+      "exclude_from_totals": false,
+      "trafficking_evidence_level": "DIRECT_OR_INVESTIGATED_COMMERCIAL_INTENT",
+      "route_audit_status": "NO_DOCUMENTED_ROUTE",
+      "source_label": "www.ssp.sp.gov.br",
+      "source_url": "https://www.ssp.sp.gov.br/noticia/60014",
+      "taxon_text": "Aves, macaco-prego, ouriços-africanos e outros; sem identificação individual",
+      "localization_schema_version": 1,
+      "case_context_status": "PT_EN_ES_OSINT_REVIEWED",
+      "source_reconciliation_status": "TG_H_NOMINAL_CANONICAL_REVIEW_2026_11_30",
+      "ingestion_batch": "TG-H-2026-11-30-COORDINATOR-APPROVED",
+      "image_url": null,
+      "image_source_url": null,
+      "image_status": "NOT_VALIDATED",
+      "species_conservation_review": {
+        "review_date": "2026-11-30",
+        "records": [],
+        "policy": "Only source-attributed status for identified taxa; no inferred absence or unconfirmed identity."
+      },
+      "context_references": [
+        {
+          "id": "O",
+          "type": "case_source",
+          "label": "Incident source",
+          "url": "https://www.ssp.sp.gov.br/noticia/60014"
+        },
+        {
+          "id": "O",
+          "type": "case_source",
+          "label": "Incident source",
+          "url": "https://www.mpsc.mp.br/w/gaeco-deflagra-opera%C3%A7%C3%A3o-aruana-contra-rede-de-tr%C3%A1fico-de-animais-em-cinco-estados"
+        },
+        {
+          "id": "O",
+          "type": "case_source",
+          "label": "Incident source",
+          "url": "https://www.itatiaia.com.br/brasil/sudeste/sp/policia-apreende-56-animais-silvestres-no-interior-de-sp-durante-acao-em-5-estados/"
+        }
+      ],
+      "context_evidence_audit": {
+        "review_date": "2026-11-30",
+        "categories_present": [
+          "O"
+        ],
+        "no_forced_references": true,
+        "no_route_inference": true,
+        "trade_not_proven": false,
+        "source_case_notes": "Auditoria 27/11/2026: fonte primária SSP reporta 137 em Indaiatuba. Notícia 56 aves é parcial e não deve somar. Conferir taxonomia e espécie de ouriços antes de totais de fauna brasileira. Vincular mesma operação SP/SC/PR; RS e BA tiveram buscas sem quantidades neste balanço. Sem rotas, compradores ou valores de venda provados; sem atualização de GitHub. Deduplicação nominal, sem comparação semântica integral."
+      },
+      "operation_group_id": "aruana-20260303",
+      "title_pt": "Operação Aruana: 137 animais resgatados em Indaiatuba",
+      "location_label_pt": "Indaiatuba, São Paulo, Brasil",
+      "fauna_label_pt": "Aves, macaco-prego, ouriços-africanos e outros; sem identificação individual",
+      "taxon_text_pt": "Aves, macaco-prego, ouriços-africanos e outros; sem identificação individual",
+      "modal_label_pt": "Cativeiro irregular",
+      "quantity_label_pt": "137 animais",
+      "quantity_note_pt": "Parcela de Indaiatuba; 56 é balanço preliminar, não lote adicional.",
+      "geographic_note_pt": "Referência aproximada da localidade; não ponto exato do fato.",
+      "card_text_pt": "Operação Aruana: 137 animais resgatados em Indaiatuba. Parcela de Indaiatuba; 56 é balanço preliminar, não lote adicional.",
+      "context_pt": "[O] Em 03/03/2026, a Polícia Militar Ambiental de São Paulo e o Ministério Público de Santa Catarina atuaram conjuntamente na Operação Aruana, investigação de uma suposta organização ligada ao tráfico de fauna e falsificação documental em cinco estados. A SSP-SP informou 137 animais resgatados em três endereços de Indaiatuba, incluindo aves, macaco-prego e ouriços-africanos; houve três prisões em flagrante no estado e multas administrativas de R$ 468 mil. Outras diligências ocorreram em Diadema, Guarulhos, São Bernardo do Campo, São Paulo, Ribeirão Preto e Sorocaba, sem lotes de fauna quantitativamente individualizados nesses municípios. Relato jornalístico inicial mencionou ao menos 56 aves, além de mamíferos; esse número é preliminar e não uma carga somável aos 137. [I] A natureza interestadual da investigação não comprova deslocamento efetivo dos animais entre os estados. A existência de indícios de comércio não demonstra comprador, valor de transação ou venda dos 137 espécimes. As parcelas já registradas de Santa Catarina e Paraná são recortes territoriais da MESMA operação. Parcela de Indaiatuba; 56 é balanço preliminar, não lote adicional.",
+      "route_audit_note_pt": "Sem rota documentada.",
+      "references_text_pt": "[O] https://www.ssp.sp.gov.br/noticia/60014 ; [O] https://www.mpsc.mp.br/w/gaeco-deflagra-opera%C3%A7%C3%A3o-aruana-contra-rede-de-tr%C3%A1fico-de-animais-em-cinco-estados ; [O] https://www.itatiaia.com.br/brasil/sudeste/sp/policia-apreende-56-animais-silvestres-no-interior-de-sp-durante-acao-em-5-estados/",
+      "title_en": "Operation Aruana: 137 animals rescued in Indaiatuba",
+      "location_label_en": "Indaiatuba, São Paulo, Brazil",
+      "fauna_label_en": "Birds, capuchin monkey, African hedgehogs and others; no individual species identification",
+      "taxon_text_en": "Birds, capuchin monkey, African hedgehogs and others; no individual species identification",
+      "modal_label_en": "Illegal captivity",
+      "quantity_label_en": "137 animals",
+      "quantity_note_en": "Indaiatuba component; 56 is a preliminary count, not another lot.",
+      "geographic_note_en": "Approximate locality reference; not exact event site.",
+      "card_text_en": "Operation Aruana: 137 animals rescued in Indaiatuba. Indaiatuba component; 56 is a preliminary count, not another lot.",
+      "context_en": "[O] On 3 March 2026, São Paulo's Environmental Military Police joined Santa Catarina prosecutors in Operation Aruana, investigating an alleged five-state wildlife-trade and document-fraud organization. São Paulo's official security department reported 137 animals recovered from three addresses in Indaiatuba, including wild birds, a capuchin monkey and African hedgehogs. Three arrests were made in São Paulo and administrative fines totalled BRL 468,000. Other searches occurred in Diadema, Guarulhos, São Bernardo do Campo, São Paulo city, Ribeirão Preto and Sorocaba, with no separately quantified wildlife batches reported at those sites. An early news item mentioned at least 56 birds plus mammals; that is a partial report, not an additional seizure to add to 137. [I] A multistate investigation does not establish physical trafficking movements between states. Buyers, transaction prices and completed sales of individual seized animals remain unconfirmed. Santa Catarina and Paraná records are regional components of the SAME operation. Indaiatuba component; 56 is a preliminary count, not another lot.",
+      "route_audit_note_en": "No documented route.",
+      "references_text_en": "[O] https://www.ssp.sp.gov.br/noticia/60014 ; [O] https://www.mpsc.mp.br/w/gaeco-deflagra-opera%C3%A7%C3%A3o-aruana-contra-rede-de-tr%C3%A1fico-de-animais-em-cinco-estados ; [O] https://www.itatiaia.com.br/brasil/sudeste/sp/policia-apreende-56-animais-silvestres-no-interior-de-sp-durante-acao-em-5-estados/",
+      "title_es": "Operación Aruana: 137 animales rescatados en Indaiatuba",
+      "location_label_es": "Indaiatuba, São Paulo, Brasil",
+      "fauna_label_es": "Aves, mono capuchino, erizos africanos y otros; sin identificación individual",
+      "taxon_text_es": "Aves, mono capuchino, erizos africanos y otros; sin identificación individual",
+      "modal_label_es": "Cautiverio irregular",
+      "quantity_label_es": "137 animales",
+      "quantity_note_es": "Componente de Indaiatuba; 56 es balance preliminar, no lote adicional.",
+      "geographic_note_es": "Referencia aproximada de localidad; no punto exacto del hecho.",
+      "card_text_es": "Operación Aruana: 137 animales rescatados en Indaiatuba. Componente de Indaiatuba; 56 es balance preliminar, no lote adicional.",
+      "context_es": "[O] El 03/03/2026, la Policía Militar Ambiental de São Paulo participó con la fiscalía de Santa Catarina en la Operación Aruana, una investigación sobre una supuesta red de tráfico de fauna y falsificación documental en cinco estados. La Secretaría de Seguridad de São Paulo informó el rescate de 137 animales en tres domicilios de Indaiatuba, entre ellos aves, un mono capuchino y erizos africanos. Hubo tres detenciones en flagrancia en el estado y multas administrativas por R$ 468.000. Se ejecutaron registros también en Diadema, Guarulhos, São Bernardo do Campo, ciudad de São Paulo, Ribeirão Preto y Sorocaba, sin lotes adicionales cuantificados por municipio. Una noticia inicial citaba al menos 56 aves y algunos mamíferos; es una cifra parcial, no un decomiso sumable a 137. [I] La investigación interestatal no demuestra traslado de animales entre los estados, compradores, pagos ni ventas consumadas de los ejemplares. Santa Catarina y Paraná son partes territoriales de la MISMA operación. Componente de Indaiatuba; 56 es balance preliminar, no lote adicional.",
+      "route_audit_note_es": "Sin ruta documentada.",
+      "references_text_es": "[O] https://www.ssp.sp.gov.br/noticia/60014 ; [O] https://www.mpsc.mp.br/w/gaeco-deflagra-opera%C3%A7%C3%A3o-aruana-contra-rede-de-tr%C3%A1fico-de-animais-em-cinco-estados ; [O] https://www.itatiaia.com.br/brasil/sudeste/sp/policia-apreende-56-animais-silvestres-no-interior-de-sp-durante-acao-em-5-estados/",
+      "occurred_at": "2026-03-03T00:00:00Z",
+      "occurred_at_precision": "day"
+    },
+    {
+      "id": "tgh-20260315-br-sao-vicente-feira-rolo-116-animals",
+      "tgh_record_id": "TG-H-20260315-BR-SP-SVICENTE-002",
+      "status": "VALIDATED",
+      "country": "Brasil",
+      "country_code": "BR",
+      "region": "Américas",
+      "event_date": "2026-03-15",
+      "event_end_date": null,
+      "event_date_precision": "day",
+      "publication_date": "2026-03-15",
+      "publication_date_precision": "day",
+      "date_role": "event",
+      "coordinates": {
+        "lat": -23.96,
+        "lon": -46.39
+      },
+      "coordinate_precision": "municipality_reference_generalized",
+      "georeference_method": "conservative_reference_coordinates",
+      "is_exact_seizure_position": false,
+      "fauna_groups_aggregated": [],
+      "modal_primary": "Não informado",
+      "quantity_count": 116,
+      "quantity_kind": "animals",
+      "quantity_qualifier": "exact",
+      "quantity_by_group": {},
+      "quantity_unassigned": 116,
+      "aggregate_operation": false,
+      "exclude_from_totals": false,
+      "trafficking_evidence_level": "DIRECT_OR_INVESTIGATED_COMMERCIAL_INTENT",
+      "route_audit_status": "NO_DOCUMENTED_ROUTE",
+      "source_label": "portaldenoticias.policiamilitar.sp.gov.br",
+      "source_url": "https://portaldenoticias.policiamilitar.sp.gov.br/policia-militar-ambiental-resgata-116-animais-silvestres-e-prende-quatro-pessoas-em-operacao-em-sao-vicente-sp/",
+      "taxon_text": "Fauna silvestre; espécies e grupos não individualizados",
+      "localization_schema_version": 1,
+      "case_context_status": "PT_EN_ES_OSINT_REVIEWED",
+      "source_reconciliation_status": "TG_H_NOMINAL_CANONICAL_REVIEW_2026_11_30",
+      "ingestion_batch": "TG-H-2026-11-30-COORDINATOR-APPROVED",
+      "image_url": null,
+      "image_source_url": null,
+      "image_status": "NOT_VALIDATED",
+      "species_conservation_review": {
+        "review_date": "2026-11-30",
+        "records": [],
+        "policy": "Only source-attributed status for identified taxa; no inferred absence or unconfirmed identity."
+      },
+      "context_references": [
+        {
+          "id": "O",
+          "type": "case_source",
+          "label": "Incident source",
+          "url": "https://portaldenoticias.policiamilitar.sp.gov.br/policia-militar-ambiental-resgata-116-animais-silvestres-e-prende-quatro-pessoas-em-operacao-em-sao-vicente-sp/"
+        }
+      ],
+      "context_evidence_audit": {
+        "review_date": "2026-11-30",
+        "categories_present": [
+          "O"
+        ],
+        "no_forced_references": true,
+        "no_route_inference": true,
+        "trade_not_proven": false,
+        "source_case_notes": "Auditoria 27/11/2026. Venda/oferta diretamente constatada pela fonte primária. 116 animais; 43 'espécies ameaçadas' é formulação ambígua e não contagem adicional. Quatro pessoas e dois veículos, sem rota comprovada. Caso RJ feira 15/03 é distinto. Contexto PT/EN/ES equivalente. Deduplicação nominal, sem comparação semântica integral."
+      },
+      "title_pt": "Polícia flagra comércio ilegal e resgata 116 animais em São Vicente",
+      "location_label_pt": "Feira do Rolo, São Vicente, São Paulo, Brasil",
+      "fauna_label_pt": "Fauna silvestre; espécies e grupos não individualizados",
+      "taxon_text_pt": "Fauna silvestre; espécies e grupos não individualizados",
+      "modal_label_pt": "Não informado",
+      "quantity_label_pt": "116 animais",
+      "quantity_note_pt": "116 é o total; a menção ambígua a 43 ameaçados não é um lote adicional.",
+      "geographic_note_pt": "Referência aproximada da localidade; não ponto exato do fato.",
+      "card_text_pt": "Polícia flagra comércio ilegal e resgata 116 animais em São Vicente. 116 é o total; a menção ambígua a 43 ameaçados não é um lote adicional.",
+      "context_pt": "[O] Na manhã de 15/03/2026, a Polícia Militar Ambiental de São Paulo realizou a operação Feira do Rolo, em São Vicente, na Baixada Santista. A PMESP informou que agentes flagraram comercialização irregular de fauna silvestre e resgataram 116 animais mantidos em condições inadequadas, com exposição ao sol, ferimentos e maus-tratos. Quatro pessoas foram presas e dois veículos utilizados no transporte de animais foram apreendidos; multas ambientais totalizaram R$ 702 mil. O boletim emprega a expressão '43 espécies ameaçadas de extinção' sem lista taxonômica ou desagregação que permita validá-la; esse número não pode ser somado ao total de 116 nem interpretado com segurança como indivíduos ameaçados. [I] Não foram divulgados locais de captura, rotas de suprimento, compradores ou pagamentos concluídos. São Vicente/SP é uma ocorrência distinta da fiscalização de Duque de Caxias/RJ no mesmo dia. 116 é o total; a menção ambígua a 43 ameaçados não é um lote adicional.",
+      "route_audit_note_pt": "Sem rota documentada.",
+      "references_text_pt": "[O] https://portaldenoticias.policiamilitar.sp.gov.br/policia-militar-ambiental-resgata-116-animais-silvestres-e-prende-quatro-pessoas-em-operacao-em-sao-vicente-sp/",
+      "title_en": "Police rescue 116 animals from illegal wildlife trade in São Vicente",
+      "location_label_en": "Feira do Rolo, São Vicente, São Paulo, Brazil",
+      "fauna_label_en": "Wildlife; species and groups not specified",
+      "taxon_text_en": "Wildlife; species and groups not specified",
+      "modal_label_en": "Not reported",
+      "quantity_label_en": "116 animals",
+      "quantity_note_en": "116 is the total; the ambiguous reference to 43 threatened specimens is not an additional lot.",
+      "geographic_note_en": "Approximate locality reference; not exact event site.",
+      "card_text_en": "Police rescue 116 animals from illegal wildlife trade in São Vicente. 116 is the total; the ambiguous reference to 43 threatened specimens is not an additional lot.",
+      "context_en": "[O] On the morning of 15 March 2026, São Paulo's Environmental Military Police carried out Operation Feira do Rolo at a street market in São Vicente, in the Baixada Santista. Officers directly observed unauthorized wildlife trading and recovered 116 animals kept in poor conditions, exposed to the sun and some injured. Four people were arrested and two vehicles containing transported animals were seized; environmental fines totalled BRL 702,000. The official report uses the ambiguous wording '43 endangered species' without a species list or breakdown, so 43 must neither be added to 116 nor treated confidently as a count of threatened individual animals. [I] Capture sources, supply routes, buyers and completed payments were not disclosed. This São Vicente/SP event is distinct from a separate Duque de Caxias/RJ market enforcement action on the same date. 116 is the total; the ambiguous reference to 43 threatened specimens is not an additional lot.",
+      "route_audit_note_en": "No documented route.",
+      "references_text_en": "[O] https://portaldenoticias.policiamilitar.sp.gov.br/policia-militar-ambiental-resgata-116-animais-silvestres-e-prende-quatro-pessoas-em-operacao-em-sao-vicente-sp/",
+      "title_es": "Policía rescata 116 animales del comercio ilegal en São Vicente",
+      "location_label_es": "Feira do Rolo, São Vicente, São Paulo, Brasil",
+      "fauna_label_es": "Fauna silvestre; especies y grupos no individualizados",
+      "taxon_text_es": "Fauna silvestre; especies y grupos no individualizados",
+      "modal_label_es": "No informado",
+      "quantity_label_es": "116 animales",
+      "quantity_note_es": "116 es el total; la referencia ambigua a 43 amenazados no es un lote adicional.",
+      "geographic_note_es": "Referencia aproximada de localidad; no punto exacto del hecho.",
+      "card_text_es": "Policía rescata 116 animales del comercio ilegal en São Vicente. 116 es el total; la referencia ambigua a 43 amenazados no es un lote adicional.",
+      "context_es": "[O] En la mañana del 15/03/2026, la Policía Militar Ambiental de São Paulo realizó la Operación Feira do Rolo en un mercado de São Vicente, Baixada Santista. Los agentes observaron directamente comercio irregular de fauna y recuperaron 116 animales en malas condiciones, expuestos al sol y algunos heridos. Cuatro personas fueron detenidas y se incautaron dos vehículos que transportaban animales; las multas ambientales sumaron R$ 702.000. El boletín usa la expresión ambigua '43 especies amenazadas' sin lista taxonómica ni desglose, por lo cual 43 no debe sumarse a 116 ni considerarse una cantidad segura de individuos amenazados. [I] No se conocen procedencia de captura, ruta de abastecimiento, compradores ni pagos concluidos. São Vicente/SP es un hecho diferente de la intervención en la feria de Duque de Caxias/RJ del mismo día. 116 es el total; la referencia ambigua a 43 amenazados no es un lote adicional.",
+      "route_audit_note_es": "Sin ruta documentada.",
+      "references_text_es": "[O] https://portaldenoticias.policiamilitar.sp.gov.br/policia-militar-ambiental-resgata-116-animais-silvestres-e-prende-quatro-pessoas-em-operacao-em-sao-vicente-sp/",
+      "occurred_at": "2026-03-15T00:00:00Z",
+      "occurred_at_precision": "day"
+    },
+    {
+      "id": "tgh-20260318-br-matriz-camaragibe-21-birds",
+      "tgh_record_id": "TG-H-20260318-BR-AL-MATRIZ-003",
+      "status": "VALIDATED",
+      "country": "Brasil",
+      "country_code": "BR",
+      "region": "Américas",
+      "event_date": "2026-03-18",
+      "event_end_date": null,
+      "event_date_precision": "day",
+      "publication_date": "2026-03-19",
+      "publication_date_precision": "day",
+      "date_role": "event",
+      "coordinates": {
+        "lat": -9.15,
+        "lon": -35.53
+      },
+      "coordinate_precision": "municipality_reference_generalized",
+      "georeference_method": "conservative_reference_coordinates",
+      "is_exact_seizure_position": false,
+      "fauna_groups_aggregated": [
+        "Aves"
+      ],
+      "modal_primary": "Não informado",
+      "quantity_count": 21,
+      "quantity_kind": "animals",
+      "quantity_qualifier": "exact",
+      "quantity_by_group": {
+        "Aves": 21
+      },
+      "quantity_unassigned": 0,
+      "aggregate_operation": false,
+      "exclude_from_totals": false,
+      "trafficking_evidence_level": "DIRECT_OR_INVESTIGATED_COMMERCIAL_INTENT",
+      "route_audit_status": "NO_DOCUMENTED_ROUTE",
+      "source_label": "ojornalextra.com.br",
+      "source_url": "https://ojornalextra.com.br/noticias/alagoas/2026/03/124750-pm-resgata-aves-silvestres-e-desarticula-pontos-de-venda-ilegal-no-interior",
+      "taxon_text": "Aves silvestres; espécies do estabelecimento não divulgadas",
+      "localization_schema_version": 1,
+      "case_context_status": "PT_EN_ES_OSINT_REVIEWED",
+      "source_reconciliation_status": "TG_H_NOMINAL_CANONICAL_REVIEW_2026_11_30",
+      "ingestion_batch": "TG-H-2026-11-30-COORDINATOR-APPROVED",
+      "image_url": null,
+      "image_source_url": null,
+      "image_status": "NOT_VALIDATED",
+      "species_conservation_review": {
+        "review_date": "2026-11-30",
+        "records": [],
+        "policy": "Only source-attributed status for identified taxa; no inferred absence or unconfirmed identity."
+      },
+      "context_references": [
+        {
+          "id": "O",
+          "type": "case_source",
+          "label": "Incident source",
+          "url": "https://ojornalextra.com.br/noticias/alagoas/2026/03/124750-pm-resgata-aves-silvestres-e-desarticula-pontos-de-venda-ilegal-no-interior"
+        },
+        {
+          "id": "O",
+          "type": "case_source",
+          "label": "Incident source",
+          "url": "https://www.cadaminuto.com.br/noticia/2026/03/19/operacao-apreende-aves-silvestres-e-desarticula-comercio-ilegal-no-interior-de-alagoas"
+        }
+      ],
+      "context_evidence_audit": {
+        "review_date": "2026-11-30",
+        "categories_present": [
+          "O"
+        ],
+        "no_forced_references": true,
+        "no_route_inference": true,
+        "trade_not_proven": false,
+        "source_case_notes": "Auditoria 29/11/2026: desagregação 21 comércio / 27 sem venda direta (1+13+13). Ação de 18/03 com múltiplos pontos; mesmas fontes, evitar sete ocorrências artificialmente separadas. Taxonomia e rotas não inferidas. Deduplicação nominal, sem comparação semântica integral."
+      },
+      "title_pt": "Polícia Ambiental flagra 21 aves expostas à venda em Matriz de Camaragibe",
+      "location_label_pt": "Matriz de Camaragibe, Alagoas, Brasil",
+      "fauna_label_pt": "Aves silvestres; espécies do estabelecimento não divulgadas",
+      "taxon_text_pt": "Aves silvestres; espécies do estabelecimento não divulgadas",
+      "modal_label_pt": "Não informado",
+      "quantity_label_pt": "21 aves",
+      "quantity_note_pt": "Somente lote de 21 aves ofertadas; não somar as outras 27.",
+      "geographic_note_pt": "Referência aproximada da localidade; não ponto exato do fato.",
+      "card_text_pt": "Polícia Ambiental flagra 21 aves expostas à venda em Matriz de Camaragibe. Somente lote de 21 aves ofertadas; não somar as outras 27.",
+      "context_pt": "[O] Em 18/03/2026, equipes do Batalhão de Polícia Ambiental de Alagoas, durante a Operação Onda Verde, localizaram 21 aves silvestres expostas à venda em estabelecimento agropecuário de Matriz de Camaragibe. A responsável presente informou ausência de licença ambiental para comercialização; o proprietário não estava no local. A comunicação policial reproduzida por jornais locais informa encaminhamento das aves ao Cetas/Ibama e procedimentos previstos na legislação ambiental. [N] Na mesma data, mas em outros locais, agentes recolheram um papa-capim no povoado Camorim e 13 aves no povoado Paraíso (São Luís do Quitunde), enquanto moradores de duas residências em Matriz entregaram voluntariamente outras 13 aves sem licença: são 27 exemplares SEM oferta individual comprovada, separados do lote comercial. Não somar 48 como aves comprovadamente vendidas. A documentação pública não traz preço, compradores, origem da captura, espécies por indivíduo ou rota de abastecimento. Somente lote de 21 aves ofertadas; não somar as outras 27.",
+      "route_audit_note_pt": "Sem rota documentada.",
+      "references_text_pt": "[O] https://ojornalextra.com.br/noticias/alagoas/2026/03/124750-pm-resgata-aves-silvestres-e-desarticula-pontos-de-venda-ilegal-no-interior ; [O] https://www.cadaminuto.com.br/noticia/2026/03/19/operacao-apreende-aves-silvestres-e-desarticula-comercio-ilegal-no-interior-de-alagoas",
+      "title_en": "Environmental police find 21 birds offered for sale in Matriz de Camaragibe",
+      "location_label_en": "Matriz de Camaragibe, Alagoas, Brazil",
+      "fauna_label_en": "Wild birds; species at establishment not reported",
+      "taxon_text_en": "Wild birds; species at establishment not reported",
+      "modal_label_en": "Not reported",
+      "quantity_label_en": "21 birds",
+      "quantity_note_en": "Only the 21 birds offered; do not add the other 27.",
+      "geographic_note_en": "Approximate locality reference; not exact event site.",
+      "card_text_en": "Environmental police find 21 birds offered for sale in Matriz de Camaragibe. Only the 21 birds offered; do not add the other 27.",
+      "context_en": "[O] On 18 March 2026, Alagoas Environmental Military Police, under Operation Onda Verde, found 21 wild birds displayed for sale at an agricultural-supply shop in Matriz de Camaragibe. The employee present said the business lacked an environmental permit to trade the animals; the owner was absent. Local reports reproducing the police account state that the birds were transferred to Ibama's wildlife rehabilitation system and police reports were filed. [N] During the same day at OTHER locations, officers collected one bird in Camorim and 13 in Paraíso (São Luís do Quitunde), and residents of two Matriz homes voluntarily surrendered a further 13 birds: these 27 were NOT individually documented as offered for sale and are kept separate from the shop's 21 birds. Do not describe all 48 as commercially sold. No transaction price, buyer, capture origin, specimen-level species or supply route was reported. Only the 21 birds offered; do not add the other 27.",
+      "route_audit_note_en": "No documented route.",
+      "references_text_en": "[O] https://ojornalextra.com.br/noticias/alagoas/2026/03/124750-pm-resgata-aves-silvestres-e-desarticula-pontos-de-venda-ilegal-no-interior ; [O] https://www.cadaminuto.com.br/noticia/2026/03/19/operacao-apreende-aves-silvestres-e-desarticula-comercio-ilegal-no-interior-de-alagoas",
+      "title_es": "Policía Ambiental detecta 21 aves ofrecidas a la venta en Matriz de Camaragibe",
+      "location_label_es": "Matriz de Camaragibe, Alagoas, Brasil",
+      "fauna_label_es": "Aves silvestres; especies del establecimiento no divulgadas",
+      "taxon_text_es": "Aves silvestres; especies del establecimiento no divulgadas",
+      "modal_label_es": "No informado",
+      "quantity_label_es": "21 aves",
+      "quantity_note_es": "Solo el lote de 21 aves ofrecidas; no sumar las otras 27.",
+      "geographic_note_es": "Referencia aproximada de localidad; no punto exacto del hecho.",
+      "card_text_es": "Policía Ambiental detecta 21 aves ofrecidas a la venta en Matriz de Camaragibe. Solo el lote de 21 aves ofrecidas; no sumar las otras 27.",
+      "context_es": "[O] El 18/03/2026, la Policía Militar Ambiental de Alagoas, en la Operación Onda Verde, encontró 21 aves silvestres expuestas a la venta en un comercio agropecuario de Matriz de Camaragibe. La encargada presente informó que el negocio carecía de autorización ambiental; el propietario estaba ausente. Los periódicos que reproducen el comunicado policial indican el envío de los animales al centro de fauna del Ibama y las actuaciones correspondientes. [N] Ese mismo día, pero en OTROS puntos, se recogió un ave en Camorim y 13 en Paraíso (São Luís do Quitunde), y residentes de dos viviendas de Matriz entregaron voluntariamente otras 13: estos 27 ejemplares NO fueron documentados individualmente en oferta comercial y se mantienen separados de las 21 aves del negocio. No afirmar que las 48 fueron vendidas. No se publicaron precios, compradores, orígenes de captura, taxones por ejemplar ni rutas de suministro. Solo el lote de 21 aves ofrecidas; no sumar las otras 27.",
+      "route_audit_note_es": "Sin ruta documentada.",
+      "references_text_es": "[O] https://ojornalextra.com.br/noticias/alagoas/2026/03/124750-pm-resgata-aves-silvestres-e-desarticula-pontos-de-venda-ilegal-no-interior ; [O] https://www.cadaminuto.com.br/noticia/2026/03/19/operacao-apreende-aves-silvestres-e-desarticula-comercio-ilegal-no-interior-de-alagoas",
+      "occurred_at": "2026-03-18T00:00:00Z",
+      "occurred_at_precision": "day"
+    },
+    {
+      "id": "tgh-20260325-br-formiga-626-exotic-birds",
+      "tgh_record_id": "TG-H-202603-BR-MG-FORMIGA-004",
+      "status": "VALIDATED",
+      "country": "Brasil",
+      "country_code": "BR",
+      "region": "Américas",
+      "event_date": null,
+      "event_end_date": null,
+      "event_date_precision": "month",
+      "publication_date": "2026-03-25",
+      "publication_date_precision": "day",
+      "date_role": "publication_only",
+      "coordinates": {
+        "lat": -20.46,
+        "lon": -45.43
+      },
+      "coordinate_precision": "municipality_reference_generalized",
+      "georeference_method": "conservative_reference_coordinates",
+      "is_exact_seizure_position": false,
+      "fauna_groups_aggregated": [
+        "Aves"
+      ],
+      "modal_primary": "Cativeiro irregular",
+      "quantity_count": 626,
+      "quantity_kind": "animals",
+      "quantity_qualifier": "exact",
+      "quantity_by_group": {
+        "Aves": 626
+      },
+      "quantity_unassigned": 0,
+      "aggregate_operation": false,
+      "exclude_from_totals": false,
+      "trafficking_evidence_level": "DIRECT_OR_INVESTIGATED_COMMERCIAL_INTENT",
+      "route_audit_status": "NO_DOCUMENTED_ROUTE",
+      "source_label": "ultimasnoticias.inf.br",
+      "source_url": "https://ultimasnoticias.inf.br/noticia/megaoperacao-ambiental-pm-apreende-626-aves-e-aplica-multa-milionaria-em-formiga/",
+      "taxon_text": "Aves silvestres exóticas; espécies não individualizadas",
+      "localization_schema_version": 1,
+      "case_context_status": "PT_EN_ES_OSINT_REVIEWED",
+      "source_reconciliation_status": "TG_H_NOMINAL_CANONICAL_REVIEW_2026_11_30",
+      "ingestion_batch": "TG-H-2026-11-30-COORDINATOR-APPROVED",
+      "image_url": null,
+      "image_source_url": null,
+      "image_status": "NOT_VALIDATED",
+      "species_conservation_review": {
+        "review_date": "2026-11-30",
+        "records": [],
+        "policy": "Only source-attributed status for identified taxa; no inferred absence or unconfirmed identity."
+      },
+      "context_references": [
+        {
+          "id": "O",
+          "type": "case_source",
+          "label": "Incident source",
+          "url": "https://ultimasnoticias.inf.br/noticia/megaoperacao-ambiental-pm-apreende-626-aves-e-aplica-multa-milionaria-em-formiga/"
+        },
+        {
+          "id": "O",
+          "type": "case_source",
+          "label": "Incident source",
+          "url": "https://agoracomvoce.com.br/noticia/policia-apreende-626-aves-exoticas-e-aplica-multa-de-r-41-milhoes-em-formiga"
+        },
+        {
+          "id": "O",
+          "type": "case_source",
+          "label": "Incident source",
+          "url": "https://folharegionaljornal.com.br/tag/multa/"
+        },
+        {
+          "id": "N",
+          "type": "context_source",
+          "label": "TG-H contextual source",
+          "url": "https://www.correio24horas.com.br/brasil/mais-de-600-aves-sao-encontradas-em-cativeiro-ilegal-e-multa-ultrapassa-r-4-milhoes-0326"
+        }
+      ],
+      "context_evidence_audit": {
+        "review_date": "2026-11-30",
+        "categories_present": [
+          "O",
+          "N"
+        ],
+        "no_forced_references": true,
+        "no_route_inference": true,
+        "trade_not_proven": false,
+        "source_case_notes": "Segunda rebusca 27/11/2026. Necessário obter release original da PMMG/BO antes de fixar dia do fato e lista taxonômica. Sem evidência de importação/exportação, compradores, transações individuais ou rota. Não converter menção genérica a CITES em status de ameaça de todos os exemplares. Fonte primária não localizada em domínio oficial. Deduplicação nominal, sem comparação semântica integral."
+      },
+      "title_pt": "Fiscalização apreende 626 aves em empreendimento comercial irregular em Formiga",
+      "location_label_pt": "Formiga, Minas Gerais, Brasil",
+      "fauna_label_pt": "Aves silvestres exóticas; espécies não individualizadas",
+      "taxon_text_pt": "Aves silvestres exóticas; espécies não individualizadas",
+      "modal_label_pt": "Cativeiro irregular",
+      "quantity_label_pt": "626 aves",
+      "quantity_note_pt": "Dia exato divergente; 25/03 é publicação.",
+      "geographic_note_pt": "Referência aproximada da localidade; não ponto exato do fato.",
+      "card_text_pt": "Fiscalização apreende 626 aves em empreendimento comercial irregular em Formiga. Dia exato divergente; 25/03 é publicação.",
+      "context_pt": "[O] Reportagens de 25/03/2026, atribuindo os dados à Polícia Militar de Meio Ambiente de Minas Gerais, informam a apreensão de 626 aves em um empreendimento no bairro São Luiz, Formiga/MG. A fiscalização identificou manutenção de aves para fins comerciais sem autorização ambiental e sem comprovação de origem; as atividades foram suspensas e foi imposta multa administrativa de R$ 4.159.058,86. [N] A data operacional não está conciliada: Últimas Notícias informa ações em 13 e 18/03, enquanto Jornal Agora e Folha Regional descrevem apreensão na terça-feira 24/03. Tratar como uma única ocorrência de março, sem duplicar os 626 indivíduos. [I] Fontes secundárias afirmam que algumas aves pertenceriam a espécies abrangidas pela CITES; não fornecem a lista taxonômica, o respectivo apêndice para cada ave, licenças de comércio internacional ou deslocamento transfronteiriço. A finalidade comercial não comprova transações de cada espécime, valores de venda, clientes, fornecedores ou rotas de captura. A cifra monetária corresponde a penalidade administrativa e não a valor de mercado. Dia exato divergente; 25/03 é publicação.",
+      "route_audit_note_pt": "Sem rota documentada.",
+      "references_text_pt": "[O] https://ultimasnoticias.inf.br/noticia/megaoperacao-ambiental-pm-apreende-626-aves-e-aplica-multa-milionaria-em-formiga/ ; [O] https://agoracomvoce.com.br/noticia/policia-apreende-626-aves-exoticas-e-aplica-multa-de-r-41-milhoes-em-formiga ; [O] https://folharegionaljornal.com.br/tag/multa/ ; [N] https://www.correio24horas.com.br/brasil/mais-de-600-aves-sao-encontradas-em-cativeiro-ilegal-e-multa-ultrapassa-r-4-milhoes-0326",
+      "title_en": "Inspection seizes 626 birds at an irregular commercial establishment in Formiga",
+      "location_label_en": "Formiga, Minas Gerais, Brazil",
+      "fauna_label_en": "Exotic wild birds; species not specified",
+      "taxon_text_en": "Exotic wild birds; species not specified",
+      "modal_label_en": "Illegal captivity",
+      "quantity_label_en": "626 birds",
+      "quantity_note_en": "Exact day disputed; 25 March is publication date.",
+      "geographic_note_en": "Approximate locality reference; not exact event site.",
+      "card_text_en": "Inspection seizes 626 birds at an irregular commercial establishment in Formiga. Exact day disputed; 25 March is publication date.",
+      "context_en": "[O] Local reports dated 25 March 2026, attributing the findings to Minas Gerais Environmental Military Police, describe the seizure of 626 birds at a business in the São Luiz neighbourhood of Formiga, Minas Gerais. Officers identified birds kept for commercial purposes without the required environmental authorisations or proof of lawful origin; operations were suspended and an administrative fine of BRL 4,159,058.86 was assessed. [N] The operational dates conflict: Últimas Notícias reports inspections on 13 and 18 March, whereas Jornal Agora and Folha Regional describe a seizure on Tuesday 24 March. Treat these accounts as one March event and do not double-count the 626 birds. [I] Secondary reporting says some birds belonged to CITES-listed species, but does not identify the individual taxa, their listing categories, trade permits or any international movement. Commercial purpose does not establish actual sales of each specimen, prices, customers, suppliers or capture routes. The amount reported is an administrative penalty, not a wildlife transaction value. Exact day disputed; 25 March is publication date.",
+      "route_audit_note_en": "No documented route.",
+      "references_text_en": "[O] https://ultimasnoticias.inf.br/noticia/megaoperacao-ambiental-pm-apreende-626-aves-e-aplica-multa-milionaria-em-formiga/ ; [O] https://agoracomvoce.com.br/noticia/policia-apreende-626-aves-exoticas-e-aplica-multa-de-r-41-milhoes-em-formiga ; [O] https://folharegionaljornal.com.br/tag/multa/ ; [N] https://www.correio24horas.com.br/brasil/mais-de-600-aves-sao-encontradas-em-cativeiro-ilegal-e-multa-ultrapassa-r-4-milhoes-0326",
+      "title_es": "Fiscalización decomisa 626 aves en establecimiento comercial irregular en Formiga",
+      "location_label_es": "Formiga, Minas Gerais, Brasil",
+      "fauna_label_es": "Aves silvestres exóticas; especies no individualizadas",
+      "taxon_text_es": "Aves silvestres exóticas; especies no individualizadas",
+      "modal_label_es": "Cautiverio irregular",
+      "quantity_label_es": "626 aves",
+      "quantity_note_es": "Día exacto divergente; 25/03 es publicación.",
+      "geographic_note_es": "Referencia aproximada de localidad; no punto exacto del hecho.",
+      "card_text_es": "Fiscalización decomisa 626 aves en establecimiento comercial irregular en Formiga. Día exacto divergente; 25/03 es publicación.",
+      "context_es": "[O] Reportajes del 25/03/2026, que atribuyen la información a la Policía Militar Ambiental de Minas Gerais, registran el decomiso de 626 aves en un establecimiento del barrio São Luiz, Formiga/MG. Los agentes detectaron aves mantenidas con fines comerciales sin autorizaciones ambientales ni documentación de procedencia legal; se suspendieron las actividades y se impuso una multa administrativa de R$ 4.159.058,86. [N] Las fechas operativas discrepan: Últimas Notícias informa actuaciones el 13 y 18 de marzo, mientras Jornal Agora y Folha Regional describen un decomiso el martes 24 de marzo. Son relatos del mismo caso de marzo; no se deben contar dos veces las 626 aves. [I] La prensa afirma que algunas aves pertenecen a especies incluidas en la CITES, pero no identifica taxones, categoría de listado de cada ejemplar, permisos ni movimientos internacionales. La finalidad comercial no confirma ventas individuales, precios, compradores, proveedores ni rutas de captura. El monto divulgado es una sanción administrativa y no el valor comercial de los animales. Día exacto divergente; 25/03 es publicación.",
+      "route_audit_note_es": "Sin ruta documentada.",
+      "references_text_es": "[O] https://ultimasnoticias.inf.br/noticia/megaoperacao-ambiental-pm-apreende-626-aves-e-aplica-multa-milionaria-em-formiga/ ; [O] https://agoracomvoce.com.br/noticia/policia-apreende-626-aves-exoticas-e-aplica-multa-de-r-41-milhoes-em-formiga ; [O] https://folharegionaljornal.com.br/tag/multa/ ; [N] https://www.correio24horas.com.br/brasil/mais-de-600-aves-sao-encontradas-em-cativeiro-ilegal-e-multa-ultrapassa-r-4-milhoes-0326",
+      "occurred_at": null,
+      "occurred_at_precision": "month"
+    },
+    {
+      "id": "tgh-20260327-br-acre-700kg-fish",
+      "tgh_record_id": "TG-H-20260327-BR-AC-PESCADO700-001",
+      "status": "VALIDATED",
+      "country": "Brasil",
+      "country_code": "BR",
+      "region": "Américas",
+      "event_date": "2026-03-27",
+      "event_end_date": null,
+      "event_date_precision": "day",
+      "publication_date": "2026-03-30",
+      "publication_date_precision": "day",
+      "date_role": "event",
+      "coordinates": {
+        "lat": -9.07,
+        "lon": -70.52
+      },
+      "coordinate_precision": "state_reference_generalized",
+      "georeference_method": "conservative_reference_coordinates",
+      "is_exact_seizure_position": false,
+      "fauna_groups_aggregated": [
+        "Peixes"
+      ],
+      "modal_primary": "Terrestre",
+      "quantity_count": null,
+      "quantity_kind": "unknown",
+      "quantity_qualifier": "unknown",
+      "quantity_by_group": {},
+      "quantity_unassigned": 0,
+      "aggregate_operation": false,
+      "exclude_from_totals": true,
+      "trafficking_evidence_level": "ILLEGAL_TRANSPORT_NO_COMPLETED_TRADE",
+      "route_audit_status": "NO_DOCUMENTED_ROUTE",
+      "source_label": "www.gov.br",
+      "source_url": "https://www.gov.br/ibama/pt-br/assuntos/noticias/2026/apreensao-de-700-kg-de-pescado-ilegal-no-acre-reforca-fiscalizacao-ambiental",
+      "taxon_text": "*Colossoma macropomum*, *Pseudoplatystoma* spp. e *Pseudoplatystoma tigrinum*",
+      "localization_schema_version": 1,
+      "case_context_status": "PT_EN_ES_OSINT_REVIEWED",
+      "source_reconciliation_status": "TG_H_NOMINAL_CANONICAL_REVIEW_2026_11_30",
+      "ingestion_batch": "TG-H-2026-11-30-COORDINATOR-APPROVED",
+      "image_url": null,
+      "image_source_url": null,
+      "image_status": "NOT_VALIDATED",
+      "species_conservation_review": {
+        "review_date": "2026-11-30",
+        "records": [
+          {
+            "name": "Colossoma macropomum",
+            "iucn": {
+              "value": "NT",
+              "source": "https://doi.org/10.15468/0qnb58",
+              "version": "GBIF IUCN Red List archive"
+            }
+          },
+          {
+            "name": "Pseudoplatystoma tigrinum",
+            "iucn": {
+              "value": "LC",
+              "source": "https://doi.org/10.15468/0qnb58",
+              "version": "GBIF IUCN Red List archive"
+            }
+          }
+        ],
+        "policy": "Only source-attributed status for identified taxa; no inferred absence or unconfirmed identity."
+      },
+      "context_references": [
+        {
+          "id": "O",
+          "type": "case_source",
+          "label": "Incident source",
+          "url": "https://www.gov.br/ibama/pt-br/assuntos/noticias/2026/apreensao-de-700-kg-de-pescado-ilegal-no-acre-reforca-fiscalizacao-ambiental"
+        },
+        {
+          "id": "O",
+          "type": "case_source",
+          "label": "Incident source",
+          "url": "https://folhadoacre.com.br/policia/cerca-de-700-kg-de-pescado-sao-apreendidos-por-ibama-e-prf-no-acre/"
+        },
+        {
+          "id": "N",
+          "type": "context_source",
+          "label": "TG-H contextual source",
+          "url": "https://agazetadoacre.com/2026/03/noticias/policia/carga-de-700-kg-de-pescado-irregular-e-apreendida-em-rodovias-do-acre/"
+        }
+      ],
+      "context_evidence_audit": {
+        "review_date": "2026-11-30",
+        "categories_present": [
+          "O",
+          "N"
+        ],
+        "no_forced_references": true,
+        "no_route_inference": true,
+        "trade_not_proven": true,
+        "source_case_notes": "Auditoria TG-H 29/11/2026: média comercial inferida apenas da escala da carga, não afirmar venda. Evitar atribuir municípios, rotas, totais taxonômicos ou infração de tamanho mínimo sem laudo. Aproximadamente 700 kg, data do fato 27/03 e publicação 30/03. Deduplicação nominal, sem comparação semântica integral."
+      },
+      "quantity_mass_kg": {
+        "value": 700,
+        "qualifier": "approximate"
+      },
+      "title_pt": "Ibama e PRF apreendem cerca de 700 kg de pescado sem documentação no Acre",
+      "location_label_pt": "Acre, Brasil (referência estadual; município não divulgado)",
+      "fauna_label_pt": "*Colossoma macropomum*, *Pseudoplatystoma* spp. e *Pseudoplatystoma tigrinum*",
+      "taxon_text_pt": "*Colossoma macropomum*, *Pseudoplatystoma* spp. e *Pseudoplatystoma tigrinum*",
+      "modal_label_pt": "Terrestre",
+      "quantity_label_pt": "Cerca de 700 kg de pescado",
+      "quantity_note_pt": "Massa aproximada; indivíduos desconhecidos; venda não demonstrada.",
+      "geographic_note_pt": "Referência estadual aproximada; não local de apreensão.",
+      "card_text_pt": "Ibama e PRF apreendem cerca de 700 kg de pescado sem documentação no Acre. Massa aproximada; indivíduos desconhecidos; venda não demonstrada.",
+      "context_pt": "[O] Na manhã de 27/03/2026, equipes do Ibama e da Polícia Rodoviária Federal apreenderam cerca de 700 kg de pescado transportado em rodovias do Acre sem documentação de procedência exigida. O carregamento incluía tambaqui, surubim e caparari; não se divulgou a distribuição do peso entre as espécies. O pescado foi destinado ao programa Mesa Brasil. [I] A documentação ambiental e fiscal é relevante para a rastreabilidade do pescado e para controle de captura, transporte e comercialização. A notícia cita parâmetros de tamanho mínimo das espécies, mas não demonstra que cada exemplar deste lote desrespeitava essas medidas. A apreensão confirma transporte irregular em provável contexto de abastecimento, mas não identifica origem, município da abordagem, compradores, preços, destino ou transação efetivada. Não converter 700 kg em 700 peixes nem projetar rota interestadual. Massa aproximada; indivíduos desconhecidos; venda não demonstrada.",
+      "route_audit_note_pt": "Sem rota documentada.",
+      "references_text_pt": "[O] https://www.gov.br/ibama/pt-br/assuntos/noticias/2026/apreensao-de-700-kg-de-pescado-ilegal-no-acre-reforca-fiscalizacao-ambiental ; [O] https://folhadoacre.com.br/policia/cerca-de-700-kg-de-pescado-sao-apreendidos-por-ibama-e-prf-no-acre/ ; [N] https://agazetadoacre.com/2026/03/noticias/policia/carga-de-700-kg-de-pescado-irregular-e-apreendida-em-rodovias-do-acre/",
+      "title_en": "Ibama and highway police seize around 700 kg of undocumented fish in Acre",
+      "location_label_en": "Acre, Brazil (state reference; municipality unreported)",
+      "fauna_label_en": "*Colossoma macropomum*, *Pseudoplatystoma* spp. and *Pseudoplatystoma tigrinum*",
+      "taxon_text_en": "*Colossoma macropomum*, *Pseudoplatystoma* spp. and *Pseudoplatystoma tigrinum*",
+      "modal_label_en": "Road",
+      "quantity_label_en": "About 700 kg of fish",
+      "quantity_note_en": "Approximate mass; individuals unknown; sale not established.",
+      "geographic_note_en": "Approximate state reference; not seizure site.",
+      "card_text_en": "Ibama and highway police seize around 700 kg of undocumented fish in Acre. Approximate mass; individuals unknown; sale not established.",
+      "context_en": "[O] On the morning of 27 March 2026, Ibama and Brazil's Federal Highway Police seized approximately 700 kg of fish being transported on roads in Acre without the required proof of lawful origin. Tambaqui, surubim catfish and caparari were reported, but the weight of each taxon was not given. The fish were donated through the Mesa Brasil food assistance programme. [I] Transport and origin documents help trace the fisheries supply chain and support controls on capture and trade. The report mentions legal minimum sizes but does not establish that fish in this particular consignment were undersized. Unlawful movement of a commercial-scale fish cargo was documented, but no exact seizure municipality, capture origin, buyer, sale, price or destination was reported. The approximate 700 kg is mass, not a count of individual fish; no inter-state route should be inferred. Approximate mass; individuals unknown; sale not established.",
+      "route_audit_note_en": "No documented route.",
+      "references_text_en": "[O] https://www.gov.br/ibama/pt-br/assuntos/noticias/2026/apreensao-de-700-kg-de-pescado-ilegal-no-acre-reforca-fiscalizacao-ambiental ; [O] https://folhadoacre.com.br/policia/cerca-de-700-kg-de-pescado-sao-apreendidos-por-ibama-e-prf-no-acre/ ; [N] https://agazetadoacre.com/2026/03/noticias/policia/carga-de-700-kg-de-pescado-irregular-e-apreendida-em-rodovias-do-acre/",
+      "title_es": "Ibama y policía vial decomisan unos 700 kg de pescado sin documentación en Acre",
+      "location_label_es": "Acre, Brasil (referencia estatal; municipio no divulgado)",
+      "fauna_label_es": "*Colossoma macropomum*, *Pseudoplatystoma* spp. y *Pseudoplatystoma tigrinum*",
+      "taxon_text_es": "*Colossoma macropomum*, *Pseudoplatystoma* spp. y *Pseudoplatystoma tigrinum*",
+      "modal_label_es": "Terrestre",
+      "quantity_label_es": "Unos 700 kg de pescado",
+      "quantity_note_es": "Masa aproximada; individuos desconocidos; venta no acreditada.",
+      "geographic_note_es": "Referencia estatal aproximada; no lugar de decomiso.",
+      "card_text_es": "Ibama y policía vial decomisan unos 700 kg de pescado sin documentación en Acre. Masa aproximada; individuos desconocidos; venta no acreditada.",
+      "context_es": "[O] La mañana del 27 de marzo de 2026, el Ibama y la Policía Federal de Carreteras decomisaron aproximadamente 700 kg de pescado transportado por carreteras de Acre sin documentación de procedencia legal. Se mencionaron tambaquí, surubí y caparari, sin desglose de masa por especie. El pescado se destinó al programa de asistencia alimentaria Mesa Brasil. [I] La documentación de origen y transporte es importante para la trazabilidad y el control de captura y comercio. Las noticias explican tamaños mínimos legales, pero no prueban que los ejemplares decomisados fueran demasiado pequeños. El movimiento irregular de una carga de posible uso comercial está documentado, aunque no se identificaron municipio exacto, origen de captura, compradores, precio, venta ni destino. Los 700 kg son una masa aproximada, no 700 peces; no se infiere ruta interestatal. Masa aproximada; individuos desconocidos; venta no acreditada.",
+      "route_audit_note_es": "Sin ruta documentada.",
+      "references_text_es": "[O] https://www.gov.br/ibama/pt-br/assuntos/noticias/2026/apreensao-de-700-kg-de-pescado-ilegal-no-acre-reforca-fiscalizacao-ambiental ; [O] https://folhadoacre.com.br/policia/cerca-de-700-kg-de-pescado-sao-apreendidos-por-ibama-e-prf-no-acre/ ; [N] https://agazetadoacre.com/2026/03/noticias/policia/carga-de-700-kg-de-pescado-irregular-e-apreendida-em-rodovias-do-acre/",
+      "occurred_at": "2026-03-27T00:00:00Z",
+      "occurred_at_precision": "day"
+    },
+    {
+      "id": "tgh-20261125-cl-el-loa-12-amazona-aestiva",
+      "tgh_record_id": "TG-H-20261125-AM-CL-ELLOA12-002",
+      "status": "VALIDATED",
+      "country": "Chile",
+      "country_code": "CL",
+      "region": "Américas",
+      "event_date": "2026-11-25",
+      "event_end_date": null,
+      "event_date_precision": "day",
+      "publication_date": "2026-11-27",
+      "publication_date_precision": "day",
+      "date_role": "event",
+      "coordinates": {
+        "lat": -21.43,
+        "lon": -70.06
+      },
+      "coordinate_precision": "checkpoint_region_generalized",
+      "georeference_method": "conservative_reference_coordinates",
+      "is_exact_seizure_position": false,
+      "fauna_groups_aggregated": [
+        "Aves"
+      ],
+      "modal_primary": "Terrestre",
+      "quantity_count": 12,
+      "quantity_kind": "animals",
+      "quantity_qualifier": "exact",
+      "quantity_by_group": {
+        "Aves": 12
+      },
+      "quantity_unassigned": 0,
+      "aggregate_operation": false,
+      "exclude_from_totals": false,
+      "trafficking_evidence_level": "DIRECT_OR_INVESTIGATED_COMMERCIAL_INTENT",
+      "route_audit_status": "DOCUMENTED_ATTRIBUTED_MOVEMENT_WITH_LIMITS",
+      "source_label": "www.sag.cl",
+      "source_url": "https://www.sag.cl/noticias/diez-polluelos-de-loro-de-frente-azul-regresan-bolivia-tras-gestion-del-sag-tarapaca",
+      "taxon_text": "*Amazona aestiva*",
+      "localization_schema_version": 1,
+      "case_context_status": "PT_EN_ES_OSINT_REVIEWED",
+      "source_reconciliation_status": "TG_H_NOMINAL_CANONICAL_REVIEW_2026_11_30",
+      "ingestion_batch": "TG-H-2026-11-30-COORDINATOR-APPROVED",
+      "image_url": null,
+      "image_source_url": null,
+      "image_status": "NOT_VALIDATED",
+      "species_conservation_review": {
+        "review_date": "2026-11-30",
+        "records": [
+          {
+            "name": "Amazona aestiva",
+            "iucn": {
+              "value": "NT",
+              "source": "https://doi.org/10.15468/0qnb58",
+              "version": "GBIF IUCN Red List archive"
+            },
+            "cites": {
+              "values": [
+                "II"
+              ],
+              "source": "https://cites.org/eng/app/appendices.php",
+              "reference": "CITES Appendices(1).pdf, p. 32",
+              "verification": "Confirmed in official appendices supplied for audit"
+            }
+          }
+        ],
+        "policy": "Only source-attributed status for identified taxa; no inferred absence or unconfirmed identity."
+      },
+      "context_references": [
+        {
+          "id": "O",
+          "type": "case_source",
+          "label": "Incident source",
+          "url": "https://www.sag.cl/noticias/diez-polluelos-de-loro-de-frente-azul-regresan-bolivia-tras-gestion-del-sag-tarapaca"
+        },
+        {
+          "id": "O",
+          "type": "case_source",
+          "label": "Incident source",
+          "url": "https://www.biobiochile.cl/noticias/nacional/region-de-tarapaca/2026/11/28/aduanas-rescata-a-12-loros-amazonicos-en-control-fronterizo-de-tarapaca-los-transportaban-en-mochilas.shtml"
+        },
+        {
+          "id": "O",
+          "type": "case_source",
+          "label": "Incident source",
+          "url": "https://corresponsaliquique.cl/aduanas-rescata-12-loros-amazonicos-en-la-avanzada-el-loa/"
+        },
+        {
+          "id": "O",
+          "type": "case_source",
+          "label": "Incident source",
+          "url": "https://www.t13.cl/noticia/nacional/incautan-12-loros-amazonicos-eran-transportados-mochilas-durante-control-fronte-28-11-2026"
+        },
+        {
+          "id": "O",
+          "type": "case_source",
+          "label": "Incident source",
+          "url": "https://www.emol.com/noticias/Nacional/2026/11/30/1218603/loros-amazonicos-aduanas-rescata-aves.html"
+        }
+      ],
+      "context_evidence_audit": {
+        "review_date": "2026-11-30",
+        "categories_present": [
+          "O"
+        ],
+        "no_forced_references": true,
+        "no_route_inference": true,
+        "trade_not_proven": false,
+        "source_case_notes": "12 aves vivas, 2 passageiros investigados, sem laudo de sedação. Data 25/11 condicionada à reconstrução cronológica a partir da imprensa; conferir comunicado aduaneiro original. Não inferir origem boliviana, porque o material institucional apenas suspeita de internamento ilegal, nem somar casos por passageiros. Deduplicação nominal, sem comparação semântica integral."
+      },
+      "title_pt": "Aduanas intercepta 12 filhotes de papagaio-verdadeiro em El Loa",
+      "location_label_pt": "Avanzada Aduanera El Loa, Tarapacá, Chile",
+      "fauna_label_pt": "*Amazona aestiva*",
+      "taxon_text_pt": "*Amazona aestiva*",
+      "modal_label_pt": "Terrestre",
+      "quantity_label_pt": "12 filhotes; 10 sobreviventes repatriados",
+      "quantity_note_pt": "SAG confirma 12 apreendidos e 10 sobreviventes repatriados à Bolívia; repatriação não é tráfico.",
+      "geographic_note_pt": "Referência aproximada da localidade; não ponto exato do fato.",
+      "card_text_pt": "Aduanas intercepta 12 filhotes de papagaio-verdadeiro em El Loa. SAG confirma 12 apreendidos e 10 sobreviventes repatriados à Bolívia; repatriação não é tráfico.",
+      "context_pt": "[O/N] Em fiscalização rodoviária na quarta-feira 25/11/2026, agentes do Serviço Nacional de Aduanas do Chile localizaram 12 papagaios Amazona aestiva (seis em cada mochila) em bagagens de dois passageiros de um ônibus interurbano na Avanzada El Loa, região de Tarapacá. As aves estavam vivas, desidratadas e aparentemente estressadas; os fiscais suspeitaram de sedação, sem laudo conclusivo divulgado. Os passageiros informaram ter adquirido os animais na área industrial da Zona Franca de Iquique, mas não apresentaram documentação de origem, licenças ou regularidade de eventual internamento. Ambos foram detidos e denunciados por contrabando; em audiência na quinta-feira 26/11, receberam medida cautelar de proibição de deixar o Chile e prazo investigativo de 60 dias. [I] A declaração de aquisição estabelece INDÍCIO de comércio doméstico e a fiscalização prova ocultação e transporte irregular, não preço, vendedor, origem de captura ou transposição de fronteira. Iquique é local de partida informado; Tocopilla e Coquimbo eram destinos do ônibus, não trajetos individualizados de cada ave. A espécie consta no Apêndice II da CITES, mas sua presença não demonstra por si só tráfico internacional. [N] A data 25/11 é compatível com a referência 'quarta-feira' de notícias de 28/11 e audiência judicial do dia 26; uma republicação de 29/11 cita 28/11 como data do flagrante, contradizendo a audiência. SAG confirma 12 apreendidos e 10 sobreviventes repatriados à Bolívia; repatriação não é tráfico.",
+      "route_audit_note_pt": "Iquique é origem do ônibus; destinos individuais das aves desconhecidos.",
+      "references_text_pt": "[O] https://www.sag.cl/noticias/diez-polluelos-de-loro-de-frente-azul-regresan-bolivia-tras-gestion-del-sag-tarapaca ; [O] https://www.biobiochile.cl/noticias/nacional/region-de-tarapaca/2026/11/28/aduanas-rescata-a-12-loros-amazonicos-en-control-fronterizo-de-tarapaca-los-transportaban-en-mochilas.shtml ; [O] https://corresponsaliquique.cl/aduanas-rescata-12-loros-amazonicos-en-la-avanzada-el-loa/ ; [O] https://www.t13.cl/noticia/nacional/incautan-12-loros-amazonicos-eran-transportados-mochilas-durante-control-fronte-28-11-2026 ; [O] https://www.emol.com/noticias/Nacional/2026/11/30/1218603/loros-amazonicos-aduanas-rescata-aves.html",
+      "title_en": "Customs intercept 12 blue-fronted Amazon parrot chicks at El Loa",
+      "location_label_en": "Avanzada Aduanera El Loa, Tarapacá, Chile",
+      "fauna_label_en": "*Amazona aestiva*",
+      "taxon_text_en": "*Amazona aestiva*",
+      "modal_label_en": "Road",
+      "quantity_label_en": "12 chicks; 10 survivors repatriated",
+      "quantity_note_en": "SAG confirms 12 seized and 10 survivors repatriated to Bolivia; repatriation is not trafficking.",
+      "geographic_note_en": "Approximate locality reference; not exact event site.",
+      "card_text_en": "Customs intercept 12 blue-fronted Amazon parrot chicks at El Loa. SAG confirms 12 seized and 10 survivors repatriated to Bolivia; repatriation is not trafficking.",
+      "context_en": "[O/N] During a road inspection on Wednesday, 25 November 2026, Chilean Customs officers found 12 live blue-fronted Amazon parrots (Amazona aestiva), six hidden in each of two passengers' backpacks, aboard an intercity bus at the El Loa checkpoint south of Iquique. The birds were dehydrated and stressed, and officers suspected sedation without a published laboratory confirmation. The passengers stated that they had bought the birds in the industrial area of Iquique's Free Trade Zone but produced no origin documents or relevant permits. Both were arrested and reported for suspected smuggling; at a court hearing on Thursday, 26 November, they were ordered not to leave Chile during a 60-day investigation period. [I] The declared purchase indicates a domestic commercial link, while concealment and unlawful transport were documented; no seller, price, capture area or international border crossing was established. Iquique was the bus's point of departure, and Tocopilla/Coquimbo were advertised bus destinations, not individually proven destinations for the birds. CITES Appendix II listing does not prove cross-border trafficking in this incident. [N] The November 25 date follows the Wednesday reference in 28 November reports and the Thursday court hearing, whereas a later republication mistakenly claims a November 28 seizure, inconsistent with the prior hearing. SAG confirms 12 seized and 10 survivors repatriated to Bolivia; repatriation is not trafficking.",
+      "route_audit_note_en": "Iquique is the bus departure; individual destinations of birds unknown.",
+      "references_text_en": "[O] https://www.sag.cl/noticias/diez-polluelos-de-loro-de-frente-azul-regresan-bolivia-tras-gestion-del-sag-tarapaca ; [O] https://www.biobiochile.cl/noticias/nacional/region-de-tarapaca/2026/11/28/aduanas-rescata-a-12-loros-amazonicos-en-control-fronterizo-de-tarapaca-los-transportaban-en-mochilas.shtml ; [O] https://corresponsaliquique.cl/aduanas-rescata-12-loros-amazonicos-en-la-avanzada-el-loa/ ; [O] https://www.t13.cl/noticia/nacional/incautan-12-loros-amazonicos-eran-transportados-mochilas-durante-control-fronte-28-11-2026 ; [O] https://www.emol.com/noticias/Nacional/2026/11/30/1218603/loros-amazonicos-aduanas-rescata-aves.html",
+      "title_es": "Aduanas intercepta 12 polluelos de loro de frente azul en El Loa",
+      "location_label_es": "Avanzada Aduanera El Loa, Tarapacá, Chile",
+      "fauna_label_es": "*Amazona aestiva*",
+      "taxon_text_es": "*Amazona aestiva*",
+      "modal_label_es": "Terrestre",
+      "quantity_label_es": "12 polluelos; 10 supervivientes repatriados",
+      "quantity_note_es": "SAG confirma 12 decomisados y 10 supervivientes repatriados a Bolivia; la repatriación no es tráfico.",
+      "geographic_note_es": "Referencia aproximada de localidad; no punto exacto del hecho.",
+      "card_text_es": "Aduanas intercepta 12 polluelos de loro de frente azul en El Loa. SAG confirma 12 decomisados y 10 supervivientes repatriados a Bolivia; la repatriación no es tráfico.",
+      "context_es": "[O/N] En un control por carretera el miércoles 25/11/2026, funcionarios de Aduanas de Chile encontraron 12 loros Amazona aestiva vivos, seis ocultos en cada mochila de dos pasajeros, a bordo de un autobús interurbano en la Avanzada El Loa, al sur de Iquique. Las aves estaban deshidratadas y estresadas; los agentes sospecharon sedación sin confirmación pericial publicada. Los pasajeros declararon haber comprado los ejemplares en el barrio industrial de la Zona Franca de Iquique, pero no presentaron documentos de origen ni permisos. Ambos fueron detenidos y denunciados por presunto contrabando; en audiencia del jueves 26/11 quedaron sujetos a prohibición de salida del país durante una investigación de 60 días. [I] La compra declarada señala un nexo comercial nacional, y el ocultamiento y traslado irregular están probados, pero no se conocen vendedores, precios, sitios de captura ni cruces de fronteras. Iquique es punto de partida del autobús; Tocopilla y Coquimbo son destinos de la ruta comercial del vehículo, no destinos individuales de las aves. La especie figura en el Apéndice II de CITES, lo cual no demuestra por sí solo tráfico transfronterizo. [N] La fecha 25/11 se sustenta en la referencia al miércoles en noticias del 28/11 y audiencia del jueves 26; una republicación posterior asigna el 28/11 al decomiso, contradiciendo la secuencia judicial. SAG confirma 12 decomisados y 10 supervivientes repatriados a Bolivia; la repatriación no es tráfico.",
+      "route_audit_note_es": "Iquique es la salida del autobús; destinos individuales de las aves desconocidos.",
+      "references_text_es": "[O] https://www.sag.cl/noticias/diez-polluelos-de-loro-de-frente-azul-regresan-bolivia-tras-gestion-del-sag-tarapaca ; [O] https://www.biobiochile.cl/noticias/nacional/region-de-tarapaca/2026/11/28/aduanas-rescata-a-12-loros-amazonicos-en-control-fronterizo-de-tarapaca-los-transportaban-en-mochilas.shtml ; [O] https://corresponsaliquique.cl/aduanas-rescata-12-loros-amazonicos-en-la-avanzada-el-loa/ ; [O] https://www.t13.cl/noticia/nacional/incautan-12-loros-amazonicos-eran-transportados-mochilas-durante-control-fronte-28-11-2026 ; [O] https://www.emol.com/noticias/Nacional/2026/11/30/1218603/loros-amazonicos-aduanas-rescata-aves.html",
+      "occurred_at": "2026-11-25T00:00:00Z",
+      "occurred_at_precision": "day"
+    },
+    {
+      "id": "tgh-20261126-in-navi-mumbai-feline-vigil-three-skins",
+      "tgh_record_id": "TG-H-20261126-AS-IN-MH-FELINE-002",
+      "status": "VALIDATED",
+      "country": "Índia",
+      "country_code": "IN",
+      "region": "Ásia",
+      "event_date": "2026-11-26",
+      "event_end_date": null,
+      "event_date_precision": "day",
+      "publication_date": "2026-11-28",
+      "publication_date_precision": "day",
+      "date_role": "event",
+      "coordinates": {
+        "lat": 19.03,
+        "lon": 73.06
+      },
+      "coordinate_precision": "municipality_reference_generalized",
+      "georeference_method": "conservative_reference_coordinates",
+      "is_exact_seizure_position": false,
+      "fauna_groups_aggregated": [
+        "Mamíferos"
+      ],
+      "modal_primary": "Não informado",
+      "quantity_count": 3,
+      "quantity_kind": "wildlife_items",
+      "quantity_qualifier": "exact",
+      "quantity_by_group": {
+        "Mamíferos": 3
+      },
+      "quantity_unassigned": 0,
+      "aggregate_operation": false,
+      "exclude_from_totals": false,
+      "trafficking_evidence_level": "DIRECT_OR_INVESTIGATED_COMMERCIAL_INTENT",
+      "route_audit_status": "NO_DOCUMENTED_ROUTE",
+      "source_label": "www.pib.gov.in",
+      "source_url": "https://www.pib.gov.in/PressReleaseIframePage.aspx?PRID=2343015&lang=2&reg=48",
+      "taxon_text": "Felidae; atribuição preliminar a tigre, leopardo e guepardo, pendente de perícia",
+      "localization_schema_version": 1,
+      "case_context_status": "PT_EN_ES_OSINT_REVIEWED",
+      "source_reconciliation_status": "TG_H_NOMINAL_CANONICAL_REVIEW_2026_11_30",
+      "ingestion_batch": "TG-H-2026-11-30-COORDINATOR-APPROVED",
+      "image_url": null,
+      "image_source_url": null,
+      "image_status": "NOT_VALIDATED",
+      "species_conservation_review": {
+        "review_date": "2026-11-30",
+        "records": [],
+        "policy": "Only source-attributed status for identified taxa; no inferred absence or unconfirmed identity."
+      },
+      "context_references": [
+        {
+          "id": "O",
+          "type": "case_source",
+          "label": "Incident source",
+          "url": "https://www.pib.gov.in/PressReleaseIframePage.aspx?PRID=2343015&lang=2&reg=48"
+        },
+        {
+          "id": "O",
+          "type": "case_source",
+          "label": "Incident source",
+          "url": "https://www.pib.gov.in/PressReleasePage.aspx?PRID=2343015&lang=1&reg=48"
+        },
+        {
+          "id": "O",
+          "type": "case_source",
+          "label": "Incident source",
+          "url": "https://timesofindia.indiatimes.com/city/bhopal/madhya-pradesh-on-alert-after-dri-seizes-suspected-cheetah-skin-in-navi-mumbai-state-seeks-ntca-probe-to-verify-if-it-belonged-to-a-cheetah-brought-to-india-under-project-cheetah/amp_articleshow/136260615.cms"
+        },
+        {
+          "id": "O",
+          "type": "case_source",
+          "label": "Incident source",
+          "url": "https://www.indiatoday.in/india/story/dri-maharashtra-raids-two-litres-of-suspected-king-cobra-venom-tiger-leopard-and-cheetah-skins-seized-3049275-2026-11-28"
+        }
+      ],
+      "context_evidence_audit": {
+        "review_date": "2026-11-30",
+        "categories_present": [
+          "O"
+        ],
+        "no_forced_references": true,
+        "no_route_inference": true,
+        "trade_not_proven": false,
+        "source_case_notes": "Auditoria 29/11: 3 peles (2 Panvel + 1 Navi Mumbai), 3 detidos; mesmo PIB que Venom Shield, mas dois eventos, separados por data, locais, produtos e suspeitos. Teste de identificação pendente, nenhum vínculo provado com Projeto Cheetah; não classificar como tráfico internacional ou atribuir rota sem evidência. Deduplicação nominal, sem comparação semântica integral."
+      },
+      "title_pt": "Operação Feline Vigil apreende três peles suspeitas de grandes felinos",
+      "location_label_pt": "Panvel / Navi Mumbai, Maharashtra, Índia",
+      "fauna_label_pt": "Felidae; atribuição preliminar a tigre, leopardo e guepardo, pendente de perícia",
+      "taxon_text_pt": "Felidae; atribuição preliminar a tigre, leopardo e guepardo, pendente de perícia",
+      "modal_label_pt": "Não informado",
+      "quantity_label_pt": "3 peles, não animais vivos",
+      "quantity_note_pt": "Identificações preliminares; não indexar como espécies confirmadas.",
+      "geographic_note_pt": "Referência aproximada da localidade; não ponto exato do fato.",
+      "card_text_pt": "Operação Feline Vigil apreende três peles suspeitas de grandes felinos. Identificações preliminares; não indexar como espécies confirmadas.",
+      "context_pt": "[O] Em 26/11/2026, agentes da DRI da Índia conduziram a Operação Feline Vigil em Maharashtra, a partir de informações sobre tentativa de vender peles de animais protegidos pelas redes sociais. Na região de Panvel, interceptaram um investigado com duas peles aparentemente de tigre (*Panthera tigris*) e leopardo (*Panthera pardus*); buscas posteriores em um conjunto residencial de Navi Mumbai resultaram na apreensão de uma terceira pele SUSPEITA de guepardo (*Acinonyx jubatus*) e de uma carabina de pressão calibre .177. Três pessoas foram detidas e transferidas com os produtos ao Departamento Florestal de Maharashtra. [I] As identidades das três peles ainda são avaliações preliminares do DRI; não foram divulgados resultados genéticos, compradores, preços, vendas concluídas ou localidades de captura. Uma lesão na pele atribuída ao leopardo foi considerada possivelmente causada por disparo, sem prova definitiva. [N] Autoridades examinam se a pele atribuída ao guepardo tem alguma ligação com programas de reintrodução na Índia, hipótese ainda NÃO estabelecida. Não somar a operação aos dois litros apreendidos em Pune, pois são casos distintos. Identificações preliminares; não indexar como espécies confirmadas.",
+      "route_audit_note_pt": "Sem rota documentada.",
+      "references_text_pt": "[O] https://www.pib.gov.in/PressReleaseIframePage.aspx?PRID=2343015&lang=2&reg=48 ; [O] https://www.pib.gov.in/PressReleasePage.aspx?PRID=2343015&lang=1&reg=48 ; [O] https://timesofindia.indiatimes.com/city/bhopal/madhya-pradesh-on-alert-after-dri-seizes-suspected-cheetah-skin-in-navi-mumbai-state-seeks-ntca-probe-to-verify-if-it-belonged-to-a-cheetah-brought-to-india-under-project-cheetah/amp_articleshow/136260615.cms ; [O] https://www.indiatoday.in/india/story/dri-maharashtra-raids-two-litres-of-suspected-king-cobra-venom-tiger-leopard-and-cheetah-skins-seized-3049275-2026-11-28",
+      "title_en": "Operation Feline Vigil seizes three suspected big-cat skins",
+      "location_label_en": "Panvel / Navi Mumbai, Maharashtra, India",
+      "fauna_label_en": "Felidae; preliminary attribution to tiger, leopard and cheetah, pending forensic identification",
+      "taxon_text_en": "Felidae; preliminary attribution to tiger, leopard and cheetah, pending forensic identification",
+      "modal_label_en": "Not reported",
+      "quantity_label_en": "3 skins, not live animals",
+      "quantity_note_en": "Preliminary identifications; do not index as confirmed species.",
+      "geographic_note_en": "Approximate locality reference; not exact event site.",
+      "card_text_en": "Operation Feline Vigil seizes three suspected big-cat skins. Preliminary identifications; do not index as confirmed species.",
+      "context_en": "[O] On 26 November 2026, India's Directorate of Revenue Intelligence conducted Operation Feline Vigil in Maharashtra on intelligence about attempted online sales of protected wildlife trophies. An individual was intercepted near Panvel carrying two skins APPARENTLY of tiger (*Panthera tigris*) and leopard (*Panthera pardus*); a later search of residential premises in Navi Mumbai uncovered a third skin SUSPECTED to be cheetah (*Acinonyx jubatus*) and a .177-calibre air rifle. Three people and the materials were handed over to Maharashtra Forest Department. [I] Taxonomic identification remains preliminary; no forensic results, buyers, prices, completed sales, capture sites or trafficking route were reported. A suspected gunshot mark on the alleged leopard skin is not proof of its origin. [N] Authorities are examining, not establishing, a possible link between the suspected cheetah skin and India's reintroduction programme. These are THREE wildlife-derived skins from one case, not three live animals and not part of Operation Venom Shield on 25 November. Preliminary identifications; do not index as confirmed species.",
+      "route_audit_note_en": "No documented route.",
+      "references_text_en": "[O] https://www.pib.gov.in/PressReleaseIframePage.aspx?PRID=2343015&lang=2&reg=48 ; [O] https://www.pib.gov.in/PressReleasePage.aspx?PRID=2343015&lang=1&reg=48 ; [O] https://timesofindia.indiatimes.com/city/bhopal/madhya-pradesh-on-alert-after-dri-seizes-suspected-cheetah-skin-in-navi-mumbai-state-seeks-ntca-probe-to-verify-if-it-belonged-to-a-cheetah-brought-to-india-under-project-cheetah/amp_articleshow/136260615.cms ; [O] https://www.indiatoday.in/india/story/dri-maharashtra-raids-two-litres-of-suspected-king-cobra-venom-tiger-leopard-and-cheetah-skins-seized-3049275-2026-11-28",
+      "title_es": "Operación Feline Vigil decomisa tres presuntas pieles de grandes felinos",
+      "location_label_es": "Panvel / Navi Mumbai, Maharashtra, India",
+      "fauna_label_es": "Felidae; atribución preliminar a tigre, leopardo y guepardo, pendiente de peritaje",
+      "taxon_text_es": "Felidae; atribución preliminar a tigre, leopardo y guepardo, pendiente de peritaje",
+      "modal_label_es": "No informado",
+      "quantity_label_es": "3 pieles, no animales vivos",
+      "quantity_note_es": "Identificaciones preliminares; no indexar como especies confirmadas.",
+      "geographic_note_es": "Referencia aproximada de localidad; no punto exacto del hecho.",
+      "card_text_es": "Operación Feline Vigil decomisa tres presuntas pieles de grandes felinos. Identificaciones preliminares; no indexar como especies confirmadas.",
+      "context_es": "[O] El 26/11/2026, la DRI de India ejecutó la Operación Feline Vigil en Maharashtra tras recibir información sobre intentos de vender trofeos de fauna protegida en redes sociales. En Panvel se interceptó a una persona con dos pieles APARENTEMENTE de tigre (*Panthera tigris*) y leopardo (*Panthera pardus*); una inspección posterior de una residencia en Navi Mumbai permitió incautar una tercera piel PRESUNTAMENTE de guepardo (*Acinonyx jubatus*) y un rifle de aire calibre .177. Tres personas y el material quedaron a disposición de la autoridad forestal. [I] La identificación taxonómica es preliminar, sin análisis genético publicado, compradores, precios, ventas consumadas, lugares de captura ni ruta probada. Una posible marca de disparo en la piel atribuida al leopardo no prueba el origen. [N] Las autoridades investigan, pero NO han confirmado, si la supuesta piel de guepardo procede del programa de reintroducción. Son TRES productos derivados de un solo caso, no tres animales vivos, y no pertenecen a la Operación Venom Shield del día anterior. Identificaciones preliminares; no indexar como especies confirmadas.",
+      "route_audit_note_es": "Sin ruta documentada.",
+      "references_text_es": "[O] https://www.pib.gov.in/PressReleaseIframePage.aspx?PRID=2343015&lang=2&reg=48 ; [O] https://www.pib.gov.in/PressReleasePage.aspx?PRID=2343015&lang=1&reg=48 ; [O] https://timesofindia.indiatimes.com/city/bhopal/madhya-pradesh-on-alert-after-dri-seizes-suspected-cheetah-skin-in-navi-mumbai-state-seeks-ntca-probe-to-verify-if-it-belonged-to-a-cheetah-brought-to-india-under-project-cheetah/amp_articleshow/136260615.cms ; [O] https://www.indiatoday.in/india/story/dri-maharashtra-raids-two-litres-of-suspected-king-cobra-venom-tiger-leopard-and-cheetah-skins-seized-3049275-2026-11-28",
+      "occurred_at": "2026-11-26T00:00:00Z",
+      "occurred_at_precision": "day"
+    },
+    {
+      "id": "tgh-20261126-pe-callao-677-wildlife-china",
+      "tgh_record_id": "TG-H-20261126-AM-PE-LIMA677-001",
+      "status": "VALIDATED",
+      "country": "Peru",
+      "country_code": "PE",
+      "region": "Américas",
+      "event_date": "2026-11-26",
+      "event_end_date": null,
+      "event_date_precision": "day",
+      "publication_date": "2026-11-27",
+      "publication_date_precision": "day",
+      "date_role": "event",
+      "coordinates": {
+        "lat": -12.02,
+        "lon": -77.11
+      },
+      "coordinate_precision": "airport_reference_generalized",
+      "georeference_method": "conservative_reference_coordinates",
+      "is_exact_seizure_position": false,
+      "fauna_groups_aggregated": [
+        "Invertebrados",
+        "Répteis"
+      ],
+      "modal_primary": "Aéreo",
+      "quantity_count": 677,
+      "quantity_kind": "animals",
+      "quantity_qualifier": "exact",
+      "quantity_by_group": {
+        "Invertebrados": 670,
+        "Répteis": 7
+      },
+      "quantity_unassigned": 0,
+      "aggregate_operation": false,
+      "exclude_from_totals": false,
+      "trafficking_evidence_level": "DIRECT_OR_INVESTIGATED_COMMERCIAL_INTENT",
+      "route_audit_status": "DOCUMENTED_ATTRIBUTED_MOVEMENT_WITH_LIMITS",
+      "source_label": "ebs.publicnow.com",
+      "source_url": "https://ebs.publicnow.com/view/602B44F0AA7EF6E13EE7480777401767056A2B97",
+      "taxon_text": "386 tarântulas (incluindo *Pamphobeteus antinous*), 166 centopeias, 112 escorpiões, 7 lagartixas e 6 formigas mortas",
+      "localization_schema_version": 1,
+      "case_context_status": "PT_EN_ES_OSINT_REVIEWED",
+      "source_reconciliation_status": "TG_H_NOMINAL_CANONICAL_REVIEW_2026_11_30",
+      "ingestion_batch": "TG-H-2026-11-30-COORDINATOR-APPROVED",
+      "image_url": null,
+      "image_source_url": null,
+      "image_status": "NOT_VALIDATED",
+      "species_conservation_review": {
+        "review_date": "2026-11-30",
+        "records": [
+          {
+            "name": "Pamphobeteus antinous"
+          }
+        ],
+        "policy": "Only source-attributed status for identified taxa; no inferred absence or unconfirmed identity."
+      },
+      "context_references": [
+        {
+          "id": "O",
+          "type": "case_source",
+          "label": "Incident source",
+          "url": "https://ebs.publicnow.com/view/602B44F0AA7EF6E13EE7480777401767056A2B97"
+        },
+        {
+          "id": "O",
+          "type": "case_source",
+          "label": "Incident source",
+          "url": "https://rpp.pe/peru/accidentes/jorge-chavez-detienen-a-dos-ciudadanos-chinos-que-pretendian-llevarse-677-animales-silvestres-vivos-ocultos-en-maletas-noticia-1720322"
+        },
+        {
+          "id": "O",
+          "type": "case_source",
+          "label": "Incident source",
+          "url": "https://www.abs-cbn.com/news/world/2026/11/28/peru-finds-677-live-tarantulas-scorpions-and-centipedes-in-travelers-luggage-1053"
+        },
+        {
+          "id": "N",
+          "type": "context_source",
+          "label": "TG-H contextual source",
+          "url": "https://soynuevaprensadigital.com/npd/hallan-677-animales-vivos-ocultos-en-las-maletas-de-dos-ciudadanos-chinos-en-el-aeropuerto-de-lima/"
+        }
+      ],
+      "context_evidence_audit": {
+        "review_date": "2026-11-30",
+        "categories_present": [
+          "O",
+          "N"
+        ],
+        "no_forced_references": true,
+        "no_route_inference": true,
+        "trade_not_proven": false,
+        "source_case_notes": "Auditoria TG-H em 29/11/2026: 386+166+112+7+6=677. Seis formigas mortas = 671 animais vivos. Uma apreensão de 26/11 e divulgação posterior. Mercado de US$100 mil é estimativa e não preço comprovado. Conexão Paris indicada pela Reuters apenas. Sem documento de origem legal ou exportação, indício comercial consistente; rota não publicada. Deduplicação nominal, sem comparação semântica integral."
+      },
+      "title_pt": "Serfor e Aduanas interceptam 677 animais em bagagem destinada à China",
+      "location_label_pt": "Aeroporto Jorge Chávez, Callao, Peru",
+      "fauna_label_pt": "386 tarântulas (incluindo *Pamphobeteus antinous*), 166 centopeias, 112 escorpiões, 7 lagartixas e 6 formigas mortas",
+      "taxon_text_pt": "386 tarântulas (incluindo *Pamphobeteus antinous*), 166 centopeias, 112 escorpiões, 7 lagartixas e 6 formigas mortas",
+      "modal_label_pt": "Aéreo",
+      "quantity_label_pt": "677 indivíduos: 671 vivos e 6 mortos",
+      "quantity_note_pt": "Um lote: seis formigas mortas incluídas nos 677.",
+      "geographic_note_pt": "Referência aproximada da localidade; não ponto exato do fato.",
+      "card_text_pt": "Serfor e Aduanas interceptam 677 animais em bagagem destinada à China. Um lote: seis formigas mortas incluídas nos 677.",
+      "context_pt": "[O] Em 26/11/2026, aproximadamente às 16h, o Serfor e a Aduana Aérea interceptaram no Aeroporto Internacional Jorge Chávez, em Callao/Lima, duas malas que continham 677 exemplares de fauna silvestre destinados a uma tentativa de exportação à China. O lote incluía 386 tarântulas, 166 centopeias, 112 escorpiões, sete lagartixas e seis formigas já mortas; portanto 671 exemplares estavam vivos e seis mortos. Dois passageiros foram detidos e passaram a ser investigados pela Fiscalía Especializada en Materia Ambiental. Os animais estavam escondidos em sacos de plástico e recipientes; valor preliminar estimado pelo Serfor em US$ 100 mil. [O/I] O órgão atribuiu procedência a várias regiões peruanas, incluindo Madre de Dios, Loreto, Junín, Cajamarca e Tumbes, mas não documentou captura individual por região. Entre as tarântulas foi citada Pamphobeteus antinous, classificada como Vulnerável pela legislação nacional peruana; isso não implica que todas as 386 sejam dessa espécie ou que a classificação seja automaticamente equivalente à lista global IUCN. [N] A Reuters relatou itinerário pretendido Lima–Paris–China; a carga foi interceptada antes do embarque, logo a rota é tentativa, não trânsito comprovado por Paris. Distinguir esta apreensão da ocorrida em 04/11, em que milhares de tarântulas foram interceptadas com outros viajantes. Um lote: seis formigas mortas incluídas nos 677.",
+      "route_audit_note_pt": "China: destino pretendido, não viagem concluída.",
+      "references_text_pt": "[O] https://ebs.publicnow.com/view/602B44F0AA7EF6E13EE7480777401767056A2B97 ; [O] https://rpp.pe/peru/accidentes/jorge-chavez-detienen-a-dos-ciudadanos-chinos-que-pretendian-llevarse-677-animales-silvestres-vivos-ocultos-en-maletas-noticia-1720322 ; [O] https://www.abs-cbn.com/news/world/2026/11/28/peru-finds-677-live-tarantulas-scorpions-and-centipedes-in-travelers-luggage-1053 ; [N] https://soynuevaprensadigital.com/npd/hallan-677-animales-vivos-ocultos-en-las-maletas-de-dos-ciudadanos-chinos-en-el-aeropuerto-de-lima/",
+      "title_en": "Serfor and Customs intercept 677 animals in baggage bound for China",
+      "location_label_en": "Aeroporto Jorge Chávez, Callao, Peru",
+      "fauna_label_en": "386 tarantulas (including *Pamphobeteus antinous*), 166 centipedes, 112 scorpions, 7 geckos and 6 dead ants",
+      "taxon_text_en": "386 tarantulas (including *Pamphobeteus antinous*), 166 centipedes, 112 scorpions, 7 geckos and 6 dead ants",
+      "modal_label_en": "Air",
+      "quantity_label_en": "677 individuals: 671 alive and 6 dead",
+      "quantity_note_en": "One lot: six dead ants included in 677.",
+      "geographic_note_en": "Approximate locality reference; not exact event site.",
+      "card_text_en": "Serfor and Customs intercept 677 animals in baggage bound for China. One lot: six dead ants included in 677.",
+      "context_en": "[O] On 26 November 2026 at approximately 16:00, Peru's Serfor and air customs intercepted two suitcases containing 677 wildlife specimens at Jorge Chávez International Airport in Callao/Lima, as two travellers attempted to export them to China. The consignment comprised 386 tarantulas, 166 centipedes, 112 scorpions, seven lizards and six ants that were already dead: 671 live specimens plus six dead, not 677 living animals. The passengers were detained and are under investigation by environmental prosecutors. The animals were concealed in bags and plastic containers; Serfor estimated the cargo's potential market value at US$100,000. [O/I] Officials cited several Peruvian regions, including Madre de Dios, Loreto, Junín, Cajamarca and Tumbes, as sources for parts of the consignment, without specimen-level collection evidence. One identified tarantula taxon, Pamphobeteus antinous, is listed as Vulnerable under Peruvian national legislation; the classification does not apply automatically to every tarantula or establish its global IUCN status. [N] Reuters described the planned Lima–Paris–China journey; the animals were intercepted before departure, so Paris was only an intended connection. This is separate from the 4 November seizure involving European passengers and thousands of tarantulas. One lot: six dead ants included in 677.",
+      "route_audit_note_en": "China: intended destination, not completed movement.",
+      "references_text_en": "[O] https://ebs.publicnow.com/view/602B44F0AA7EF6E13EE7480777401767056A2B97 ; [O] https://rpp.pe/peru/accidentes/jorge-chavez-detienen-a-dos-ciudadanos-chinos-que-pretendian-llevarse-677-animales-silvestres-vivos-ocultos-en-maletas-noticia-1720322 ; [O] https://www.abs-cbn.com/news/world/2026/11/28/peru-finds-677-live-tarantulas-scorpions-and-centipedes-in-travelers-luggage-1053 ; [N] https://soynuevaprensadigital.com/npd/hallan-677-animales-vivos-ocultos-en-las-maletas-de-dos-ciudadanos-chinos-en-el-aeropuerto-de-lima/",
+      "title_es": "Serfor y Aduanas interceptan 677 animales en equipaje con destino a China",
+      "location_label_es": "Aeroporto Jorge Chávez, Callao, Perú",
+      "fauna_label_es": "386 tarántulas (incluida *Pamphobeteus antinous*), 166 ciempiés, 112 escorpiones, 7 lagartijas y 6 hormigas muertas",
+      "taxon_text_es": "386 tarántulas (incluida *Pamphobeteus antinous*), 166 ciempiés, 112 escorpiones, 7 lagartijas y 6 hormigas muertas",
+      "modal_label_es": "Aéreo",
+      "quantity_label_es": "677 individuos: 671 vivos y 6 muertos",
+      "quantity_note_es": "Un lote: seis hormigas muertas incluidas en 677.",
+      "geographic_note_es": "Referencia aproximada de localidad; no punto exacto del hecho.",
+      "card_text_es": "Serfor y Aduanas interceptan 677 animales en equipaje con destino a China. Un lote: seis hormigas muertas incluidas en 677.",
+      "context_es": "[O] El 26/11/2026, aproximadamente a las 16:00, Serfor y Aduanas Aéreo intervinieron dos maletas con 677 ejemplares de fauna silvestre en el Aeropuerto Internacional Jorge Chávez, Callao/Lima, cuando dos pasajeros intentaban exportarlos a China. El cargamento contenía 386 tarántulas, 166 ciempiés, 112 escorpiones, siete lagartijas y seis hormigas ya muertas: 671 ejemplares vivos y seis muertos, no 677 vivos. Los pasajeros fueron detenidos y son investigados por la Fiscalía Especializada en Materia Ambiental. Los especímenes estaban ocultos en bolsas y recipientes plásticos; Serfor estimó su valor potencial en US$100.000. [O/I] Se mencionaron Madre de Dios, Loreto, Junín, Cajamarca y Tumbes como regiones de procedencia, sin evidencia de captura individual de cada espécimen. Una especie de tarántula identificada, Pamphobeteus antinous, figura como Vulnerable en la normativa peruana; eso no significa que todas las tarántulas sean de esa especie ni determina automáticamente su categoría global UICN. [N] Según Reuters, el itinerario previsto era Lima–París–China, pero la carga fue interceptada antes de salir, por lo que París es solo una conexión prevista. La incautación es diferente de la ocurrida el 4 de noviembre, con otros pasajeros y miles de tarántulas. Un lote: seis hormigas muertas incluidas en 677.",
+      "route_audit_note_es": "China: destino previsto, no desplazamiento realizado.",
+      "references_text_es": "[O] https://ebs.publicnow.com/view/602B44F0AA7EF6E13EE7480777401767056A2B97 ; [O] https://rpp.pe/peru/accidentes/jorge-chavez-detienen-a-dos-ciudadanos-chinos-que-pretendian-llevarse-677-animales-silvestres-vivos-ocultos-en-maletas-noticia-1720322 ; [O] https://www.abs-cbn.com/news/world/2026/11/28/peru-finds-677-live-tarantulas-scorpions-and-centipedes-in-travelers-luggage-1053 ; [N] https://soynuevaprensadigital.com/npd/hallan-677-animales-vivos-ocultos-en-las-maletas-de-dos-ciudadanos-chinos-en-el-aeropuerto-de-lima/",
+      "occurred_at": "2026-11-26T00:00:00Z",
+      "occurred_at_precision": "day"
+    },
+    {
+      "id": "tgh-20261127-it-genova-10-reptile-skin-bags",
+      "tgh_record_id": "TG-H-20261127-EU-IT-GENOVA10-001",
+      "status": "VALIDATED",
+      "country": "Itália",
+      "country_code": "IT",
+      "region": "Europa",
+      "event_date": null,
+      "event_end_date": null,
+      "event_date_precision": "unknown",
+      "publication_date": "2026-11-27",
+      "publication_date_precision": "day",
+      "date_role": "publication_only",
+      "coordinates": {
+        "lat": 44.41,
+        "lon": 8.93
+      },
+      "coordinate_precision": "municipality_reference_generalized",
+      "georeference_method": "conservative_reference_coordinates",
+      "is_exact_seizure_position": false,
+      "fauna_groups_aggregated": [
+        "Répteis"
+      ],
+      "modal_primary": "Não informado",
+      "quantity_count": 10,
+      "quantity_kind": "wildlife_items",
+      "quantity_qualifier": "exact",
+      "quantity_by_group": {
+        "Répteis": 10
+      },
+      "quantity_unassigned": 0,
+      "aggregate_operation": false,
+      "exclude_from_totals": false,
+      "trafficking_evidence_level": "DIRECT_OR_INVESTIGATED_COMMERCIAL_INTENT",
+      "route_audit_status": "NO_DOCUMENTED_ROUTE",
+      "source_label": "www.simcarabinieri.it",
+      "source_url": "https://www.simcarabinieri.it/genova-sequestrate-dieci-borse-vintage-in-pelle-di-specie-protette-vendute-online/",
+      "taxon_text": "Peles de píton, crocodilo e varano; espécies não determinadas",
+      "localization_schema_version": 1,
+      "case_context_status": "PT_EN_ES_OSINT_REVIEWED",
+      "source_reconciliation_status": "TG_H_NOMINAL_CANONICAL_REVIEW_2026_11_30",
+      "ingestion_batch": "TG-H-2026-11-30-COORDINATOR-APPROVED",
+      "image_url": null,
+      "image_source_url": null,
+      "image_status": "NOT_VALIDATED",
+      "species_conservation_review": {
+        "review_date": "2026-11-30",
+        "records": [],
+        "policy": "Only source-attributed status for identified taxa; no inferred absence or unconfirmed identity."
+      },
+      "context_references": [
+        {
+          "id": "O",
+          "type": "case_source",
+          "label": "Incident source",
+          "url": "https://www.simcarabinieri.it/genova-sequestrate-dieci-borse-vintage-in-pelle-di-specie-protette-vendute-online/"
+        },
+        {
+          "id": "O",
+          "type": "case_source",
+          "label": "Incident source",
+          "url": "https://www.rainews.it/tgr/liguria/articoli/2026/11/sequestrate-a-genova-10-borse-di-specie-protette-in-vendita-online-b0ad5bce-dd2d-4e7c-8b39-24982416e2f3.html"
+        },
+        {
+          "id": "O",
+          "type": "case_source",
+          "label": "Incident source",
+          "url": "https://www.lavocedigenova.it/2026/11/27/leggi-notizia/argomenti/cronaca-5/articolo/borse-in-pelle-di-pitone-coccodrillo-e-varano-in-vendita-sui-social-scatta-il-sequestro-dei-carabi.html"
+        }
+      ],
+      "context_evidence_audit": {
+        "review_date": "2026-11-30",
+        "categories_present": [
+          "O"
+        ],
+        "no_forced_references": true,
+        "no_route_inference": true,
+        "trade_not_proven": false,
+        "source_case_notes": "Auditoria TG-H 29/11/2026: caso não identificado nominalmente nos 158 arquivos de novembro; 10 produtos de fauna, 0 contagem de animais inferível. Mesmo fato aparece em 3 veículos, sem venda efetiva nem rota documentada. Data de publicação como referência por falta de data operativa; não registrar 'dia 27' como certeza de apreensão. A verificação foi documental, sem renderização visual nativa da planilha disponível. Deduplicação nominal, sem comparação semântica integral."
+      },
+      "title_pt": "Carabinieri apreendem dez bolsas de peles de répteis ofertadas online em Gênova",
+      "location_label_pt": "Genova, Liguria, Itália",
+      "fauna_label_pt": "Peles de píton, crocodilo e varano; espécies não determinadas",
+      "taxon_text_pt": "Peles de píton, crocodilo e varano; espécies não determinadas",
+      "modal_label_pt": "Não informado",
+      "quantity_label_pt": "10 bolsas, não animais",
+      "quantity_note_pt": "Dia da apreensão desconhecido; 10 produtos, não indivíduos.",
+      "geographic_note_pt": "Referência aproximada da localidade; não ponto exato do fato.",
+      "card_text_pt": "Carabinieri apreendem dez bolsas de peles de répteis ofertadas online em Gênova. Dia da apreensão desconhecido; 10 produtos, não indivíduos.",
+      "context_pt": "[O/N] Em 27/11/2026, o sindicato dos Carabinieri e a imprensa italiana relataram que o Nucleo CITES de Gênova apreendeu dez bolsas usadas e vintage, anunciadas para venda no Facebook Marketplace, fabricadas com peles de píton, crocodilo e varano. Os investigadores haviam monitorado dezenas de anúncios e constataram a ausência dos documentos exigidos pelos regulamentos da UE nº 338/97 e nº 865/2006. Os produtos foram apreendidos penalmente com vista a eventual confisco, e os vendedores foram denunciados por suspeita de infrações à Lei italiana nº 150/1992. [I] O caso demonstra oferta comercial digital de artigos derivados de fauna protegida e risco de ausência de rastreabilidade também em bens usados. [N] O dia exato do ato de apreensão, a divisão das dez bolsas por tipo de pele, as espécies científicas, a origem dos animais, eventuais compradores, preços, transações concluídas e qualquer rota de importação/exportação NÃO foram divulgados. As dez unidades são PRODUTOS DERIVADOS, não dez animais; 'dezenas de anúncios' não equivalem a dezenas de apreensões. O procedimento está em fase de investigação, sem culpabilidade definitiva reconhecida. Dia da apreensão desconhecido; 10 produtos, não indivíduos.",
+      "route_audit_note_pt": "Sem rota documentada.",
+      "references_text_pt": "[O] https://www.simcarabinieri.it/genova-sequestrate-dieci-borse-vintage-in-pelle-di-specie-protette-vendute-online/ ; [O] https://www.rainews.it/tgr/liguria/articoli/2026/11/sequestrate-a-genova-10-borse-di-specie-protette-in-vendita-online-b0ad5bce-dd2d-4e7c-8b39-24982416e2f3.html ; [O] https://www.lavocedigenova.it/2026/11/27/leggi-notizia/argomenti/cronaca-5/articolo/borse-in-pelle-di-pitone-coccodrillo-e-varano-in-vendita-sui-social-scatta-il-sequestro-dei-carabi.html",
+      "title_en": "Carabinieri seize ten reptile-skin bags offered online in Genoa",
+      "location_label_en": "Genova, Liguria, Italy",
+      "fauna_label_en": "Python, crocodile and monitor lizard skins; species not determined",
+      "taxon_text_en": "Python, crocodile and monitor lizard skins; species not determined",
+      "modal_label_en": "Not reported",
+      "quantity_label_en": "10 bags, not animals",
+      "quantity_note_en": "Seizure day unknown; 10 products, not individuals.",
+      "geographic_note_en": "Approximate locality reference; not exact event site.",
+      "card_text_en": "Carabinieri seize ten reptile-skin bags offered online in Genoa. Seizure day unknown; 10 products, not individuals.",
+      "context_en": "[O/N] On 27 November 2026, an Italian Carabinieri association and local news outlets reported that the CITES unit in Genoa had seized ten second-hand or vintage handbags offered for sale on Facebook Marketplace, made from python, crocodile and monitor-lizard skins. Officers reviewed dozens of online listings and found that the articles lacked the documentation required under EU Regulations 338/97 and 865/2006. The ten products were seized as part of criminal proceedings pending any future confiscation, and the sellers were reported for suspected breaches of Italian Law 150/1992. [I] The case documents online commercial offers of protected wildlife-derived goods and potential traceability deficiencies even for used items. [N] The exact seizure date, breakdown of bags by skin type, scientific taxa, wildlife origin, buyers, prices, completed transactions and any cross-border movement were not disclosed. The count of ten refers to DERIVED PRODUCTS, not ten animals; 'dozens of advertisements' does not establish dozens of seizures. Suspects remain under investigation, with no final finding of guilt reported. Seizure day unknown; 10 products, not individuals.",
+      "route_audit_note_en": "No documented route.",
+      "references_text_en": "[O] https://www.simcarabinieri.it/genova-sequestrate-dieci-borse-vintage-in-pelle-di-specie-protette-vendute-online/ ; [O] https://www.rainews.it/tgr/liguria/articoli/2026/11/sequestrate-a-genova-10-borse-di-specie-protette-in-vendita-online-b0ad5bce-dd2d-4e7c-8b39-24982416e2f3.html ; [O] https://www.lavocedigenova.it/2026/11/27/leggi-notizia/argomenti/cronaca-5/articolo/borse-in-pelle-di-pitone-coccodrillo-e-varano-in-vendita-sui-social-scatta-il-sequestro-dei-carabi.html",
+      "title_es": "Carabinieri decomisan diez bolsos de piel de reptiles ofrecidos en línea en Génova",
+      "location_label_es": "Genova, Liguria, Italia",
+      "fauna_label_es": "Pieles de pitón, cocodrilo y varano; especies no determinadas",
+      "taxon_text_es": "Pieles de pitón, cocodrilo y varano; especies no determinadas",
+      "modal_label_es": "No informado",
+      "quantity_label_es": "10 bolsos, no animales",
+      "quantity_note_es": "Día de decomiso desconocido; 10 productos, no individuos.",
+      "geographic_note_es": "Referencia aproximada de localidad; no punto exacto del hecho.",
+      "card_text_es": "Carabinieri decomisan diez bolsos de piel de reptiles ofrecidos en línea en Génova. Día de decomiso desconocido; 10 productos, no individuos.",
+      "context_es": "[O/N] El 27/11/2026, una asociación de los Carabinieri y medios italianos informaron que el núcleo CITES de Génova decomisó diez bolsos usados o vintage ofrecidos a la venta en Facebook Marketplace, confeccionados con pieles de pitón, cocodrilo y varano. Los agentes examinaron decenas de anuncios y constataron la falta de la documentación exigida por los Reglamentos de la UE 338/97 y 865/2006. Los diez artículos fueron incautados penalmente con miras a una eventual confiscación y los vendedores fueron denunciados por presuntas infracciones de la Ley italiana 150/1992. [I] El caso documenta ofertas comerciales digitales de productos derivados de fauna protegida y un riesgo de falta de trazabilidad aun en artículos de segunda mano. [N] No se divulgaron el día exacto del decomiso, la distribución de los bolsos por tipo de piel, los taxones científicos, el origen de los animales, compradores, precios, ventas consumadas ni traslados internacionales. Los diez corresponden a PRODUCTOS DERIVADOS, no a diez animales; las 'decenas de anuncios' no representan decenas de decomisos. La investigación sigue abierta y no existe una declaración definitiva de culpabilidad. Día de decomiso desconocido; 10 productos, no individuos.",
+      "route_audit_note_es": "Sin ruta documentada.",
+      "references_text_es": "[O] https://www.simcarabinieri.it/genova-sequestrate-dieci-borse-vintage-in-pelle-di-specie-protette-vendute-online/ ; [O] https://www.rainews.it/tgr/liguria/articoli/2026/11/sequestrate-a-genova-10-borse-di-specie-protette-in-vendita-online-b0ad5bce-dd2d-4e7c-8b39-24982416e2f3.html ; [O] https://www.lavocedigenova.it/2026/11/27/leggi-notizia/argomenti/cronaca-5/articolo/borse-in-pelle-di-pitone-coccodrillo-e-varano-in-vendita-sui-social-scatta-il-sequestro-dei-carabi.html",
+      "occurred_at": null,
+      "occurred_at_precision": "unknown"
+    },
+    {
+      "id": "tgh-20261128-br-garanhuns-160-birds",
+      "tgh_record_id": "TG-H-20261128-AM-BR-PE-GARANHUNS-001",
+      "status": "VALIDATED",
+      "country": "Brasil",
+      "country_code": "BR",
+      "region": "Américas",
+      "event_date": "2026-11-28",
+      "event_end_date": null,
+      "event_date_precision": "day",
+      "publication_date": "2026-11-28",
+      "publication_date_precision": "day",
+      "date_role": "event",
+      "coordinates": {
+        "lat": -8.89,
+        "lon": -36.49
+      },
+      "coordinate_precision": "municipality_reference_generalized",
+      "georeference_method": "conservative_reference_coordinates",
+      "is_exact_seizure_position": false,
+      "fauna_groups_aggregated": [
+        "Aves"
+      ],
+      "modal_primary": "Não informado",
+      "quantity_count": 160,
+      "quantity_kind": "animals",
+      "quantity_qualifier": "exact",
+      "quantity_by_group": {
+        "Aves": 160
+      },
+      "quantity_unassigned": 0,
+      "aggregate_operation": false,
+      "exclude_from_totals": false,
+      "trafficking_evidence_level": "DIRECT_OR_INVESTIGATED_COMMERCIAL_INTENT",
+      "route_audit_status": "NO_DOCUMENTED_ROUTE",
+      "source_label": "portal.tjpe.jus.br",
+      "source_url": "https://portal.tjpe.jus.br/web/portal/comunicacao/noticias/-/asset_publisher/ubhL04hQXv5n/content/opera%C3%A7%C3%A3o-solicitada-pelo-judici%C3%A1rio-apreende-160-aves-silvestres-em-garanhuns?p_r_p_assetEntryId=11635121",
+      "taxon_text": "Aves silvestres; nomes populares divulgados, espécies não confirmadas",
+      "localization_schema_version": 1,
+      "case_context_status": "PT_EN_ES_OSINT_REVIEWED",
+      "source_reconciliation_status": "TG_H_NOMINAL_CANONICAL_REVIEW_2026_11_30",
+      "ingestion_batch": "TG-H-2026-11-30-COORDINATOR-APPROVED",
+      "image_url": null,
+      "image_source_url": null,
+      "image_status": "NOT_VALIDATED",
+      "species_conservation_review": {
+        "review_date": "2026-11-30",
+        "records": [],
+        "policy": "Only source-attributed status for identified taxa; no inferred absence or unconfirmed identity."
+      },
+      "context_references": [
+        {
+          "id": "O",
+          "type": "case_source",
+          "label": "Incident source",
+          "url": "https://portal.tjpe.jus.br/web/portal/comunicacao/noticias/-/asset_publisher/ubhL04hQXv5n/content/opera%C3%A7%C3%A3o-solicitada-pelo-judici%C3%A1rio-apreende-160-aves-silvestres-em-garanhuns?p_r_p_assetEntryId=11635121"
+        },
+        {
+          "id": "O",
+          "type": "case_source",
+          "label": "Incident source",
+          "url": "https://portal.tjpe.jus.br/teste-noticias"
+        },
+        {
+          "id": "O",
+          "type": "case_source",
+          "label": "Incident source",
+          "url": "https://www.portalagresteviolento.com.br/2026/11/operacao-asas-livres-apreende-160-aves-silvestres-na-ceaga-em-garanhuns/"
+        }
+      ],
+      "context_evidence_audit": {
+        "review_date": "2026-11-30",
+        "categories_present": [
+          "O"
+        ],
+        "no_forced_references": true,
+        "no_route_inference": true,
+        "trade_not_proven": false,
+        "source_case_notes": "Fonte judicial e imprensa corroboram data e total; não inferir identificação científica, venda efetiva ou rota. Apenas contexto de ocorrência validado nesta passagem. Deduplicação nominal, sem comparação semântica integral."
+      },
+      "title_pt": "Operação Asas Livres apreende 160 aves em feira de Garanhuns",
+      "location_label_pt": "CEAGA, Garanhuns, Pernambuco, Brasil",
+      "fauna_label_pt": "Aves silvestres; nomes populares divulgados, espécies não confirmadas",
+      "taxon_text_pt": "Aves silvestres; nomes populares divulgados, espécies não confirmadas",
+      "modal_label_pt": "Não informado",
+      "quantity_label_pt": "160 aves",
+      "quantity_note_pt": "Total de uma ação; cerca de 100 aves abandonadas. Fonte judicial confirma data.",
+      "geographic_note_pt": "Referência aproximada da localidade; não ponto exato do fato.",
+      "card_text_pt": "Operação Asas Livres apreende 160 aves em feira de Garanhuns. Total de uma ação; cerca de 100 aves abandonadas. Fonte judicial confirma data.",
+      "context_pt": "[O] Em 28/11/2026, uma ação integrada das polícias Civil, Militar e Ambiental na CEAGA, solicitada pelo Judiciário, apreendeu 160 aves após denúncias de manutenção e comércio ilegal. Cerca de 100 estavam abandonadas; a imprensa local relata 60 em posse de abordados. As aves foram encaminhadas ao Cetras Tangará. O evento evidencia fiscalização de um mercado físico, mas não comprova venda de cada exemplar, local de captura, fornecedores, compradores ou rota. Identificações taxonômicas permanecem provisórias porque a fonte usa nomes populares. Total de uma ação; cerca de 100 aves abandonadas. Fonte judicial confirma data.",
+      "route_audit_note_pt": "Sem rota documentada.",
+      "references_text_pt": "[O] https://portal.tjpe.jus.br/web/portal/comunicacao/noticias/-/asset_publisher/ubhL04hQXv5n/content/opera%C3%A7%C3%A3o-solicitada-pelo-judici%C3%A1rio-apreende-160-aves-silvestres-em-garanhuns?p_r_p_assetEntryId=11635121 ; [O] https://portal.tjpe.jus.br/teste-noticias ; [O] https://www.portalagresteviolento.com.br/2026/11/operacao-asas-livres-apreende-160-aves-silvestres-na-ceaga-em-garanhuns/",
+      "title_en": "Operation Asas Livres seizes 160 birds at Garanhuns market",
+      "location_label_en": "CEAGA, Garanhuns, Pernambuco, Brazil",
+      "fauna_label_en": "Wild birds; vernacular names reported, species not confirmed",
+      "taxon_text_en": "Wild birds; vernacular names reported, species not confirmed",
+      "modal_label_en": "Not reported",
+      "quantity_label_en": "160 birds",
+      "quantity_note_en": "One operation total; around 100 birds abandoned. Judicial source confirms date.",
+      "geographic_note_en": "Approximate locality reference; not exact event site.",
+      "card_text_en": "Operation Asas Livres seizes 160 birds at Garanhuns market. One operation total; around 100 birds abandoned. Judicial source confirms date.",
+      "context_en": "[O] On 28 November 2026, civil, military and environmental police seized 160 wild birds at the Garanhuns wholesale market in a court-requested operation prompted by reports of illegal keeping and trade. Around 100 birds were abandoned; local reporting describes 60 held by people approached by police. The birds were transferred to Cetras Tangará. This documents enforcement at a physical market, not a completed sale for each bird. Capture sites, suppliers, buyers and routes are unknown; vernacular identifications require taxonomic verification. One operation total; around 100 birds abandoned. Judicial source confirms date.",
+      "route_audit_note_en": "No documented route.",
+      "references_text_en": "[O] https://portal.tjpe.jus.br/web/portal/comunicacao/noticias/-/asset_publisher/ubhL04hQXv5n/content/opera%C3%A7%C3%A3o-solicitada-pelo-judici%C3%A1rio-apreende-160-aves-silvestres-em-garanhuns?p_r_p_assetEntryId=11635121 ; [O] https://portal.tjpe.jus.br/teste-noticias ; [O] https://www.portalagresteviolento.com.br/2026/11/operacao-asas-livres-apreende-160-aves-silvestres-na-ceaga-em-garanhuns/",
+      "title_es": "Operación Asas Livres decomisa 160 aves en mercado de Garanhuns",
+      "location_label_es": "CEAGA, Garanhuns, Pernambuco, Brasil",
+      "fauna_label_es": "Aves silvestres; nombres comunes divulgados, especies no confirmadas",
+      "taxon_text_es": "Aves silvestres; nombres comunes divulgados, especies no confirmadas",
+      "modal_label_es": "No informado",
+      "quantity_label_es": "160 aves",
+      "quantity_note_es": "Total de una acción; unas 100 aves abandonadas. Fuente judicial confirma fecha.",
+      "geographic_note_es": "Referencia aproximada de localidad; no punto exacto del hecho.",
+      "card_text_es": "Operación Asas Livres decomisa 160 aves en mercado de Garanhuns. Total de una acción; unas 100 aves abandonadas. Fuente judicial confirma fecha.",
+      "context_es": "[O] El 28/11/2026, policías civiles, militares y ambientales decomisaron 160 aves silvestres en el mercado CEAGA de Garanhuns, en una operación solicitada por la justicia tras denuncias de tenencia y comercio ilegal. Unas 100 estaban abandonadas; la prensa local informó de 60 en posesión de personas abordadas. Las aves fueron trasladadas al Cetras Tangará. La intervención documenta un mercado físico, no ventas consumadas de cada ejemplar; se desconocen los lugares de captura, proveedores, compradores y rutas. Los nombres populares requieren verificación taxonómica. Total de una acción; unas 100 aves abandonadas. Fuente judicial confirma fecha.",
+      "route_audit_note_es": "Sin ruta documentada.",
+      "references_text_es": "[O] https://portal.tjpe.jus.br/web/portal/comunicacao/noticias/-/asset_publisher/ubhL04hQXv5n/content/opera%C3%A7%C3%A3o-solicitada-pelo-judici%C3%A1rio-apreende-160-aves-silvestres-em-garanhuns?p_r_p_assetEntryId=11635121 ; [O] https://portal.tjpe.jus.br/teste-noticias ; [O] https://www.portalagresteviolento.com.br/2026/11/operacao-asas-livres-apreende-160-aves-silvestres-na-ceaga-em-garanhuns/",
+      "occurred_at": "2026-11-28T00:00:00Z",
+      "occurred_at_precision": "day"
+    },
+    {
+      "id": "tgh-20261128-co-magangue-2106-caimans",
+      "tgh_record_id": "TG-H-20261128-AM-CO-MAGANGUE-003",
+      "status": "VALIDATED",
+      "country": "Colômbia",
+      "country_code": "CO",
+      "region": "Américas",
+      "event_date": null,
+      "event_end_date": null,
+      "event_date_precision": "unknown",
+      "publication_date": "2026-11-28",
+      "publication_date_precision": "day",
+      "date_role": "publication_only",
+      "coordinates": {
+        "lat": 9.24,
+        "lon": -74.75
+      },
+      "coordinate_precision": "municipality_reference_generalized",
+      "georeference_method": "conservative_reference_coordinates",
+      "is_exact_seizure_position": false,
+      "fauna_groups_aggregated": [
+        "Répteis"
+      ],
+      "modal_primary": "Fluvial",
+      "quantity_count": 2106,
+      "quantity_kind": "animals",
+      "quantity_qualifier": "exact",
+      "quantity_by_group": {
+        "Répteis": 2106
+      },
+      "quantity_unassigned": 0,
+      "aggregate_operation": false,
+      "exclude_from_totals": false,
+      "trafficking_evidence_level": "DIRECT_OR_INVESTIGATED_COMMERCIAL_INTENT",
+      "route_audit_status": "DOCUMENTED_ATTRIBUTED_MOVEMENT_WITH_LIMITS",
+      "source_label": "caracol.com.co",
+      "source_url": "https://caracol.com.co/2026/11/28/operativo-policial-permitio-rescate-de-2106-babillas-en-bolivar-hay-cuatro-capturas/",
+      "taxon_text": "*Caiman crocodilus fuscus*",
+      "localization_schema_version": 1,
+      "case_context_status": "PT_EN_ES_OSINT_REVIEWED",
+      "source_reconciliation_status": "TG_H_NOMINAL_CANONICAL_REVIEW_2026_11_30",
+      "ingestion_batch": "TG-H-2026-11-30-COORDINATOR-APPROVED",
+      "image_url": null,
+      "image_source_url": null,
+      "image_status": "NOT_VALIDATED",
+      "species_conservation_review": {
+        "review_date": "2026-11-30",
+        "records": [
+          {
+            "name": "Caiman crocodilus subsp. fuscus",
+            "cites": {
+              "values": [
+                "II"
+              ],
+              "source": "https://cites.org/eng/app/appendices.php",
+              "reference": "CITES Appendices(1).pdf, p. 35",
+              "verification": "Confirmed in official appendices supplied for audit"
+            }
+          }
+        ],
+        "policy": "Only source-attributed status for identified taxa; no inferred absence or unconfirmed identity."
+      },
+      "context_references": [
+        {
+          "id": "O",
+          "type": "case_source",
+          "label": "Incident source",
+          "url": "https://caracol.com.co/2026/11/28/operativo-policial-permitio-rescate-de-2106-babillas-en-bolivar-hay-cuatro-capturas/"
+        },
+        {
+          "id": "O",
+          "type": "case_source",
+          "label": "Incident source",
+          "url": "https://www.elheraldo.co/colombia/2026/11/30/en-magangue-bolivar-recuperaron-mas-de-2100-babillas-y-capturaron-a-cuatro-ciudadanos-por-trafico-de-fauna-silvestre/"
+        },
+        {
+          "id": "O",
+          "type": "case_source",
+          "label": "Incident source",
+          "url": "https://diariolalibertad.com/2026/11/29/transportaban-mas-de-2-100-babillas-en-una-embarcacion-cuatro-capturados-en-bolivar/"
+        }
+      ],
+      "context_evidence_audit": {
+        "review_date": "2026-11-30",
+        "categories_present": [
+          "O"
+        ],
+        "no_forced_references": true,
+        "no_route_inference": true,
+        "trade_not_proven": false,
+        "source_case_notes": "Fuentes convergem em 2.106 e transporte sem documentação; destino é informação de inteligência citada em uma fonte; checar comunicado original e data operacional. Sem contagem temporal até confirmação. Deduplicação nominal, sem comparação semântica integral."
+      },
+      "title_pt": "Operação Escama recupera 2.106 jacarés transportados irregularmente em Magangué",
+      "location_label_pt": "Magangué, Bolívar, Colômbia",
+      "fauna_label_pt": "*Caiman crocodilus fuscus*",
+      "taxon_text_pt": "*Caiman crocodilus fuscus*",
+      "modal_label_pt": "Fluvial",
+      "quantity_label_pt": "2.106 indivíduos",
+      "quantity_note_pt": "Dia da ocorrência desconhecido; 28/11 é publicação.",
+      "geographic_note_pt": "Referência aproximada da localidade; não ponto exato do fato.",
+      "card_text_pt": "Operação Escama recupera 2.106 jacarés transportados irregularmente em Magangué. Dia da ocorrência desconhecido; 28/11 é publicação.",
+      "context_pt": "[O] Notícias de 28–30/11/2026 relatam a recuperação de 2.106 Caiman crocodilus fuscus em 162 sacos numa embarcação no rio Magdalena, Magangué. Quatro pessoas foram detidas após ação articulada de autoridades colombianas. Caracol atribui à inteligência policial o destino pretendido de Barranquilla para comércio clandestino, reprodução e aproveitamento de peles; tais finalidades continuam alegadas, não comprovadas como transações realizadas. A soltura em Cascaloa é posterior à fiscalização e não constitui rota de tráfico. O dia do fato e o local de captura não foram publicados nas fontes consultadas. Dia da ocorrência desconhecido; 28/11 é publicação.",
+      "route_audit_note_pt": "Barranquilla: destino pretendido atribuído à inteligência policial.",
+      "references_text_pt": "[O] https://caracol.com.co/2026/11/28/operativo-policial-permitio-rescate-de-2106-babillas-en-bolivar-hay-cuatro-capturas/ ; [O] https://www.elheraldo.co/colombia/2026/11/30/en-magangue-bolivar-recuperaron-mas-de-2100-babillas-y-capturaron-a-cuatro-ciudadanos-por-trafico-de-fauna-silvestre/ ; [O] https://diariolalibertad.com/2026/11/29/transportaban-mas-de-2-100-babillas-en-una-embarcacion-cuatro-capturados-en-bolivar/",
+      "title_en": "Operation Escama recovers 2,106 caimans transported illegally in Magangué",
+      "location_label_en": "Magangué, Bolívar, Colombia",
+      "fauna_label_en": "*Caiman crocodilus fuscus*",
+      "taxon_text_en": "*Caiman crocodilus fuscus*",
+      "modal_label_en": "River",
+      "quantity_label_en": "2,106 individuals",
+      "quantity_note_en": "Event day unknown; 28 November is publication date.",
+      "geographic_note_en": "Approximate locality reference; not exact event site.",
+      "card_text_en": "Operation Escama recovers 2,106 caimans transported illegally in Magangué. Event day unknown; 28 November is publication date.",
+      "context_en": "[O] Reports dated 28–30 November 2026 describe 2,106 Caiman crocodilus fuscus recovered from 162 sacks on a vessel in the Magdalena River at Magangué. Four people were detained in a joint enforcement action. Caracol attributes the intended destination of Barranquilla to police intelligence, with alleged clandestine trade, breeding and skin exploitation; these are not completed transactions. Release at Cascaloa was a subsequent conservation measure, not a trafficking route. The operation date and capture origin are not established by the sources reviewed. Event day unknown; 28 November is publication date.",
+      "route_audit_note_en": "Barranquilla: intended destination attributed to police intelligence.",
+      "references_text_en": "[O] https://caracol.com.co/2026/11/28/operativo-policial-permitio-rescate-de-2106-babillas-en-bolivar-hay-cuatro-capturas/ ; [O] https://www.elheraldo.co/colombia/2026/11/30/en-magangue-bolivar-recuperaron-mas-de-2100-babillas-y-capturaron-a-cuatro-ciudadanos-por-trafico-de-fauna-silvestre/ ; [O] https://diariolalibertad.com/2026/11/29/transportaban-mas-de-2-100-babillas-en-una-embarcacion-cuatro-capturados-en-bolivar/",
+      "title_es": "Operación Escama recupera 2.106 babillas transportadas ilegalmente en Magangué",
+      "location_label_es": "Magangué, Bolívar, Colombia",
+      "fauna_label_es": "*Caiman crocodilus fuscus*",
+      "taxon_text_es": "*Caiman crocodilus fuscus*",
+      "modal_label_es": "Fluvial",
+      "quantity_label_es": "2.106 individuos",
+      "quantity_note_es": "Día del hecho desconocido; 28/11 es publicación.",
+      "geographic_note_es": "Referencia aproximada de localidad; no punto exacto del hecho.",
+      "card_text_es": "Operación Escama recupera 2.106 babillas transportadas ilegalmente en Magangué. Día del hecho desconocido; 28/11 es publicación.",
+      "context_es": "[O] Noticias del 28–30/11/2026 informan de la recuperación de 2.106 Caiman crocodilus fuscus en 162 costales en una embarcación del río Magdalena, en Magangué. Cuatro personas fueron detenidas en una operación interinstitucional. Caracol atribuye a información de inteligencia el destino previsto de Barranquilla para comercialización clandestina, reproducción y aprovechamiento de pieles; no se acreditan transacciones consumadas. La liberación en Cascaloa fue posterior y no constituye una ruta de tráfico. Se desconocen la fecha operativa exacta y el lugar de captura. Día del hecho desconocido; 28/11 es publicación.",
+      "route_audit_note_es": "Barranquilla: destino previsto atribuido a inteligencia policial.",
+      "references_text_es": "[O] https://caracol.com.co/2026/11/28/operativo-policial-permitio-rescate-de-2106-babillas-en-bolivar-hay-cuatro-capturas/ ; [O] https://www.elheraldo.co/colombia/2026/11/30/en-magangue-bolivar-recuperaron-mas-de-2100-babillas-y-capturaron-a-cuatro-ciudadanos-por-trafico-de-fauna-silvestre/ ; [O] https://diariolalibertad.com/2026/11/29/transportaban-mas-de-2-100-babillas-en-una-embarcacion-cuatro-capturados-en-bolivar/",
+      "occurred_at": null,
+      "occurred_at_precision": "unknown"
+    },
+    {
+      "id": "tgh-20261129-br-pium-podocnemis-expansa",
+      "tgh_record_id": "TG-H-20261129-AM-BR-TO-PIUM-002",
+      "status": "VALIDATED",
+      "country": "Brasil",
+      "country_code": "BR",
+      "region": "Américas",
+      "event_date": "2026-11-29",
+      "event_end_date": null,
+      "event_date_precision": "day",
+      "publication_date": "2026-11-30",
+      "publication_date_precision": "day",
+      "date_role": "event",
+      "coordinates": {
+        "lat": -10.44,
+        "lon": -49.18
+      },
+      "coordinate_precision": "municipality_reference_generalized",
+      "georeference_method": "conservative_reference_coordinates",
+      "is_exact_seizure_position": false,
+      "fauna_groups_aggregated": [
+        "Répteis"
+      ],
+      "modal_primary": "Fluvial",
+      "quantity_count": 58,
+      "quantity_kind": "animals",
+      "quantity_qualifier": "exact",
+      "quantity_by_group": {
+        "Répteis": 58
+      },
+      "quantity_unassigned": 0,
+      "aggregate_operation": false,
+      "exclude_from_totals": false,
+      "trafficking_evidence_level": "DIRECT_OR_INVESTIGATED_COMMERCIAL_INTENT",
+      "route_audit_status": "NO_DOCUMENTED_ROUTE",
+      "source_label": "www.conexaoto.com.br",
+      "source_url": "https://www.conexaoto.com.br/2026/11/30/policia-militar-apreende-58-tartarugas-adultas-e-cerca-de-dois-mil-filhotes-em-pium",
+      "taxon_text": "*Podocnemis expansa*",
+      "localization_schema_version": 1,
+      "case_context_status": "PT_EN_ES_OSINT_REVIEWED",
+      "source_reconciliation_status": "TG_H_NOMINAL_CANONICAL_REVIEW_2026_11_30",
+      "ingestion_batch": "TG-H-2026-11-30-COORDINATOR-APPROVED",
+      "image_url": null,
+      "image_source_url": null,
+      "image_status": "NOT_VALIDATED",
+      "species_conservation_review": {
+        "review_date": "2026-11-30",
+        "records": [
+          {
+            "name": "Podocnemis expansa",
+            "iucn": {
+              "value": "LR/cd",
+              "source": "https://doi.org/10.2305/IUCN.UK.1996.RLTS.T17822A7500662.en",
+              "reference": "Avaliação global de 1996 (errata de 2016), critérios v2.3; precisa de atualização. Não converter para categoria v3.1. Consulta: 2026-11-28.",
+              "verification": "Documentary audit 2026-11-28"
+            },
+            "cites": {
+              "values": [
+                "II"
+              ],
+              "source": "https://cites.org/eng/app/appendices.php",
+              "reference": "CITES Appendices(1).pdf, p. 48",
+              "verification": "Confirmed in official appendices supplied for audit"
+            },
+            "cms": {
+              "values": [
+                "I",
+                "II"
+              ],
+              "source": "https://www.cms.int/species/podocnemis-expansa",
+              "annotation": "Appendix I only Upper Amazon populations; specimen population unknown. Appendix II species listing."
+            }
+          }
+        ],
+        "policy": "Only source-attributed status for identified taxa; no inferred absence or unconfirmed identity."
+      },
+      "context_references": [
+        {
+          "id": "O",
+          "type": "case_source",
+          "label": "Incident source",
+          "url": "https://www.conexaoto.com.br/2026/11/30/policia-militar-apreende-58-tartarugas-adultas-e-cerca-de-dois-mil-filhotes-em-pium"
+        },
+        {
+          "id": "O",
+          "type": "case_source",
+          "label": "Incident source",
+          "url": "https://soudepalmas.com.br/plantao-policial/grupo-e-detido-com-58-tartarugas-adultas-e-cerca-de-2-mil-filhotes-em-embarcacoes-no-tocantins-multas-passam-de-r-1-milhao"
+        },
+        {
+          "id": "O",
+          "type": "case_source",
+          "label": "Incident source",
+          "url": "https://gazetadocerrado.com.br/noticias/policia-resgata-2-mil-filhotes-e-58-tartarugas-adultas-de-caca-ilegal-no-tocantins/"
+        }
+      ],
+      "context_evidence_audit": {
+        "review_date": "2026-11-30",
+        "categories_present": [
+          "O"
+        ],
+        "no_forced_references": true,
+        "no_route_inference": true,
+        "trade_not_proven": false,
+        "source_case_notes": "Fontes de imprensa baseadas na PMA; comunicado primário não localizado nesta busca. Separar alegação comercial de condenação; não somar valores exatos e aproximados. Deduplicação nominal, sem comparação semântica integral."
+      },
+      "quantity_additional_estimate": {
+        "count": 2000,
+        "qualifier": "approximate",
+        "life_stage": "hatchlings",
+        "included_in_quantity_count": false
+      },
+      "title_pt": "Polícia Ambiental recupera 58 tartarugas adultas e cerca de 2 mil filhotes em Pium",
+      "location_label_pt": "Pium, Tocantins, Brasil",
+      "fauna_label_pt": "*Podocnemis expansa*",
+      "taxon_text_pt": "*Podocnemis expansa*",
+      "modal_label_pt": "Fluvial",
+      "quantity_label_pt": "58 adultos exatos + cerca de 2.000 filhotes",
+      "quantity_note_pt": "58 exatos; estimativa adicional de 2.000 filhotes não somada ao campo exato.",
+      "geographic_note_pt": "Referência aproximada da localidade; não ponto exato do fato.",
+      "card_text_pt": "Polícia Ambiental recupera 58 tartarugas adultas e cerca de 2 mil filhotes em Pium. 58 exatos; estimativa adicional de 2.000 filhotes não somada ao campo exato.",
+      "context_pt": "[O] Em 29/11/2026, o BPMA do Tocantins apreendeu 58 adultos de Podocnemis expansa e aproximadamente 2 mil filhotes em duas embarcações na região de Pium. A imprensa atribui à corporação a suspeita de captura para venda ilegal; cinco pessoas foram detidas e os animais devolvidos à natureza. A apreensão mostra a circulação fluvial de quelônios em diferentes fases de vida; não há comprador, preço, destino ou ponto de captura confirmado. A identidade dos envolvidos não permite inferir responsabilidade coletiva ou origem dos animais. Manter 58 como contagem exata e os filhotes como estimativa. 58 exatos; estimativa adicional de 2.000 filhotes não somada ao campo exato.",
+      "route_audit_note_pt": "Sem rota documentada.",
+      "references_text_pt": "[O] https://www.conexaoto.com.br/2026/11/30/policia-militar-apreende-58-tartarugas-adultas-e-cerca-de-dois-mil-filhotes-em-pium ; [O] https://soudepalmas.com.br/plantao-policial/grupo-e-detido-com-58-tartarugas-adultas-e-cerca-de-2-mil-filhotes-em-embarcacoes-no-tocantins-multas-passam-de-r-1-milhao ; [O] https://gazetadocerrado.com.br/noticias/policia-resgata-2-mil-filhotes-e-58-tartarugas-adultas-de-caca-ilegal-no-tocantins/",
+      "title_en": "Environmental police recover 58 adult turtles and around 2,000 hatchlings in Pium",
+      "location_label_en": "Pium, Tocantins, Brazil",
+      "fauna_label_en": "*Podocnemis expansa*",
+      "taxon_text_en": "*Podocnemis expansa*",
+      "modal_label_en": "River",
+      "quantity_label_en": "58 adults exact + around 2,000 hatchlings",
+      "quantity_note_en": "58 exact; additional estimate of 2,000 hatchlings not included in exact count.",
+      "geographic_note_en": "Approximate locality reference; not exact event site.",
+      "card_text_en": "Environmental police recover 58 adult turtles and around 2,000 hatchlings in Pium. 58 exact; additional estimate of 2,000 hatchlings not included in exact count.",
+      "context_en": "[O] On 29 November 2026, Tocantins environmental military police recovered 58 adult Podocnemis expansa and around 2,000 hatchlings from two boats near Pium. Press accounts attribute suspected commercial intent to police; five people were detained and the turtles were released. The seizure documents riverine movement of different life stages, but no buyer, price, destination or capture site was established. The individuals' identity does not establish collective responsibility or wildlife origin. Record 58 as exact and hatchlings as approximate. 58 exact; additional estimate of 2,000 hatchlings not included in exact count.",
+      "route_audit_note_en": "No documented route.",
+      "references_text_en": "[O] https://www.conexaoto.com.br/2026/11/30/policia-militar-apreende-58-tartarugas-adultas-e-cerca-de-dois-mil-filhotes-em-pium ; [O] https://soudepalmas.com.br/plantao-policial/grupo-e-detido-com-58-tartarugas-adultas-e-cerca-de-2-mil-filhotes-em-embarcacoes-no-tocantins-multas-passam-de-r-1-milhao ; [O] https://gazetadocerrado.com.br/noticias/policia-resgata-2-mil-filhotes-e-58-tartarugas-adultas-de-caca-ilegal-no-tocantins/",
+      "title_es": "Policía Ambiental recupera 58 tortugas adultas y unos 2.000 juveniles en Pium",
+      "location_label_es": "Pium, Tocantins, Brasil",
+      "fauna_label_es": "*Podocnemis expansa*",
+      "taxon_text_es": "*Podocnemis expansa*",
+      "modal_label_es": "Fluvial",
+      "quantity_label_es": "58 adultos exactos + unos 2.000 juveniles",
+      "quantity_note_es": "58 exactos; estimación adicional de 2.000 juveniles no incluida en conteo exacto.",
+      "geographic_note_es": "Referencia aproximada de localidad; no punto exacto del hecho.",
+      "card_text_es": "Policía Ambiental recupera 58 tortugas adultas y unos 2.000 juveniles en Pium. 58 exactos; estimación adicional de 2.000 juveniles no incluida en conteo exacto.",
+      "context_es": "[O] El 29/11/2026, la policía ambiental de Tocantins recuperó 58 adultos de Podocnemis expansa y unos 2.000 ejemplares juveniles en dos embarcaciones cerca de Pium. La prensa atribuye a la policía la sospecha de captura para venta ilegal; cinco personas fueron detenidas y los animales liberados. El hecho documenta transporte fluvial de distintas fases de vida, no compradores, precios, destino ni lugar de captura confirmado. La identidad de las personas no permite atribuir responsabilidad colectiva ni origen de la fauna. Mantener 58 como cifra exacta y los juveniles como aproximación. 58 exactos; estimación adicional de 2.000 juveniles no incluida en conteo exacto.",
+      "route_audit_note_es": "Sin ruta documentada.",
+      "references_text_es": "[O] https://www.conexaoto.com.br/2026/11/30/policia-militar-apreende-58-tartarugas-adultas-e-cerca-de-dois-mil-filhotes-em-pium ; [O] https://soudepalmas.com.br/plantao-policial/grupo-e-detido-com-58-tartarugas-adultas-e-cerca-de-2-mil-filhotes-em-embarcacoes-no-tocantins-multas-passam-de-r-1-milhao ; [O] https://gazetadocerrado.com.br/noticias/policia-resgata-2-mil-filhotes-e-58-tartarugas-adultas-de-caca-ilegal-no-tocantins/",
+      "occurred_at": "2026-11-29T00:00:00Z",
       "occurred_at_precision": "day"
     }
   ]
