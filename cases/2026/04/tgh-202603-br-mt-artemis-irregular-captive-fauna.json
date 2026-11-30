@@ -1,0 +1,162 @@
+{
+  "id": "tgh-202603-br-mt-artemis-irregular-captive-fauna",
+  "tgh_record_id": "TG-H-202603-BR-MT-ARTEMIS-001",
+  "status": "VALIDATED",
+  "country": "Brasil",
+  "country_code": "BR",
+  "region": "Américas",
+  "event_date": null,
+  "event_end_date": null,
+  "event_date_precision": "month",
+  "publication_date": "2026-04-01",
+  "publication_date_precision": "day",
+  "date_role": "publication_only",
+  "coordinates": {
+    "lat": -12.64,
+    "lon": -55.42
+  },
+  "coordinate_precision": "state_reference_generalized",
+  "georeference_method": "conservative_reference_coordinates",
+  "is_exact_seizure_position": false,
+  "fauna_groups_aggregated": [
+    "Aves",
+    "Mamíferos"
+  ],
+  "modal_primary": "Cativeiro irregular",
+  "quantity_count": null,
+  "quantity_kind": "unknown",
+  "quantity_qualifier": "unknown",
+  "quantity_by_group": {},
+  "quantity_unassigned": 0,
+  "aggregate_operation": true,
+  "exclude_from_totals": true,
+  "trafficking_evidence_level": "DOCUMENTED_IRREGULAR_CAPTIVITY_AND_SUSPECTED_TRADE",
+  "route_audit_status": "NO_NEW_DOCUMENTED_ROUTE",
+  "source_label": "www.gov.br",
+  "source_url": "https://www.gov.br/ibama/pt-br/assuntos/noticias/2026/operacao-artemis-combate-trafico-de-animais-e-identifica-quase-200-animais-irregulares-em-mt",
+  "localization_schema_version": 1,
+  "case_context_status": "PT_EN_ES_OSINT_REVIEWED",
+  "source_reconciliation_status": "TG_H_REVIEW_2026_11_30",
+  "ingestion_batch": "TG-H-2026-11-30-FOLLOWUP-02",
+  "image_url": null,
+  "image_source_url": null,
+  "image_status": "NOT_VALIDATED",
+  "taxon_text": "Periquitos-de-colar (*Psittacula krameri*), veados-campeiros (*Ozotoceros bezoarticus*), curiós (*Sporophila angolensis*), cervídeos, emas, emus, primatas e outras aves; correspondência pelos nomes divulgados, sem contagem por espécie",
+  "species_conservation_review": {
+    "review_date": "2026-11-30",
+    "records": [
+      {
+        "name": "Psittacula krameri",
+        "identity_basis": "reported vernacular name; no individual forensic identification",
+        "iucn": {
+          "value": "LC",
+          "source": "https://www.allaboutbirds.org/guide/Rose-ringed_Parakeet",
+          "reference": "Categoria corroborada por Cornell Lab; referência IUCN de 2018: https://doi.org/10.2305/IUCN.UK.2018-2.RLTS.T22685441A132057695.en ; ano da avaliação atual não confirmado. Consulta: 2026-11-28.",
+          "verification": "Documentary audit 2026-11-28"
+        }
+      },
+      {
+        "name": "Ozotoceros bezoarticus",
+        "identity_basis": "reported vernacular name; no individual forensic identification",
+        "iucn": {
+          "value": "NT",
+          "source": "https://doi.org/10.15468/0qnb58",
+          "version": "GBIF IUCN Red List archive"
+        },
+        "cites": {
+          "values": [
+            "I"
+          ],
+          "source": "https://cites.org/eng/app/appendices.php",
+          "reference": "CITES Appendices(1).pdf, p. 7",
+          "verification": "Confirmed in official appendices supplied for audit"
+        }
+      },
+      {
+        "name": "Sporophila angolensis",
+        "identity_basis": "reported vernacular name; no individual forensic identification",
+        "iucn": {
+          "value": "LC",
+          "source": "https://doi.org/10.2305/IUCN.UK.2018-2.RLTS.T22723542A132167022.en",
+          "reference": "Avaliação global de 09/08/2018; versão 2026-1; sinônimo Oryzoborus angolensis confirmado.",
+          "verification": "Documentary audit 2026-11-28"
+        },
+        "cites": {
+          "values": [
+            "II"
+          ],
+          "source": "https://cites.org/eng/app/appendices.php",
+          "reference": "CITES Appendices(1).pdf, p. 28",
+          "verification": "Confirmed in official appendices supplied for audit"
+        }
+      }
+    ],
+    "policy": "Verified source attribution; unknown classifications omitted; no conservation attribution to unidentified taxa."
+  },
+  "context_references": [
+    {
+      "id": "O",
+      "type": "case_source",
+      "label": "Incident source",
+      "url": "https://www.gov.br/ibama/pt-br/assuntos/noticias/2026/operacao-artemis-combate-trafico-de-animais-e-identifica-quase-200-animais-irregulares-em-mt"
+    }
+  ],
+  "context_evidence_audit": {
+    "review_date": "2026-11-30",
+    "categories_present": [
+      "O"
+    ],
+    "no_forced_references": true,
+    "no_route_inference": true,
+    "trade_not_proven": true,
+    "source_case_notes": "Ibama confirma plantel comercial sem autorização válida desde 2024, registros inconsistentes e indícios de reprodução e possível comércio irregular. Em Alto Araguaia foram encontrados 34 pássaros, três curiós em estado crítico. Resgates foram destinados ao Cetas, mas número total resgatado não divulgado. Não somar 192 e 34 como apreendidos. Ação em março, sem dia exato; publicação em 01/04. Nominal tree check only."
+  },
+  "inspection_counts": [
+    {
+      "count": 192,
+      "kind": "exotic animals identified"
+    },
+    {
+      "count": 34,
+      "kind": "birds found",
+      "critical_subset": 3
+    }
+  ],
+  "reported_event_month": "2026-03",
+  "title_pt": "Operação Artemis identifica fauna irregular em criadouros de Mato Grosso",
+  "location_label_pt": "Mato Grosso, Brasil (referência estadual; segundo alvo em Alto Araguaia)",
+  "fauna_label_pt": "Periquitos-de-colar (*Psittacula krameri*), veados-campeiros (*Ozotoceros bezoarticus*), curiós (*Sporophila angolensis*), cervídeos, emas, emus, primatas e outras aves; correspondência pelos nomes divulgados, sem contagem por espécie",
+  "taxon_text_pt": "Periquitos-de-colar (*Psittacula krameri*), veados-campeiros (*Ozotoceros bezoarticus*), curiós (*Sporophila angolensis*), cervídeos, emas, emus, primatas e outras aves; correspondência pelos nomes divulgados, sem contagem por espécie",
+  "modal_label_pt": "Cativeiro irregular",
+  "quantity_label_pt": "192 exóticos identificados no primeiro imóvel e 34 aves no segundo; total apreendido não informado",
+  "quantity_note_pt": "Ibama confirma plantel comercial sem autorização válida desde 2024, registros inconsistentes e indícios de reprodução e possível comércio irregular. Em Alto Araguaia foram encontrados 34 pássaros, três curiós em estado crítico. Resgates foram destinados ao Cetas, mas número total resgatado não divulgado. Não somar 192 e 34 como apreendidos. Ação em março, sem dia exato; publicação em 01/04.",
+  "geographic_note_pt": "Referência geográfica generalizada, não ponto exato de apreensão.",
+  "card_text_pt": "Operação Artemis identifica fauna irregular em criadouros de Mato Grosso. Ibama confirma plantel comercial sem autorização válida desde 2024, registros inconsistentes e indícios de reprodução e possível comércio irregular. Em Alto Araguaia foram encontrados 34 pássaros, três curiós em estado crítico. Resgates foram destinados ao Cetas, mas número total resgatado não divulgado. Não somar 192 e 34 como apreendidos. Ação em março, sem dia exato; publicação em 01/04.",
+  "context_pt": "[O] Ibama confirma plantel comercial sem autorização válida desde 2024, registros inconsistentes e indícios de reprodução e possível comércio irregular. Em Alto Araguaia foram encontrados 34 pássaros, três curiós em estado crítico. Resgates foram destinados ao Cetas, mas número total resgatado não divulgado. Não somar 192 e 34 como apreendidos. Ação em março, sem dia exato; publicação em 01/04.",
+  "route_audit_note_pt": "Sem nova rota de tráfico documentada.",
+  "references_text_pt": "[O] https://www.gov.br/ibama/pt-br/assuntos/noticias/2026/operacao-artemis-combate-trafico-de-animais-e-identifica-quase-200-animais-irregulares-em-mt",
+  "title_en": "Operation Artemis identifies irregular captive wildlife in Mato Grosso",
+  "location_label_en": "Mato Grosso, Brazil (state reference; second target in Alto Araguaia)",
+  "fauna_label_en": "Rose-ringed parakeets (*Psittacula krameri*), pampas deer (*Ozotoceros bezoarticus*), chestnut-bellied seed-finches (*Sporophila angolensis*), deer, rheas, emus, primates and other birds; identities based on reported names, no counts by species",
+  "taxon_text_en": "Rose-ringed parakeets (*Psittacula krameri*), pampas deer (*Ozotoceros bezoarticus*), chestnut-bellied seed-finches (*Sporophila angolensis*), deer, rheas, emus, primates and other birds; identities based on reported names, no counts by species",
+  "modal_label_en": "Illegal captivity",
+  "quantity_label_en": "192 exotic animals identified at first property and 34 birds at second; seizure total unreported",
+  "quantity_note_en": "Ibama confirms a commercial captive facility without valid authorization since 2024, inconsistent records and indications of breeding and possible illicit sales. At Alto Araguaia, 34 birds were found, including three seed-finches in critical condition. Rescued animals went to a wildlife centre, but the rescue total is not reported. Do not add 192 and 34 as seizures. March operation, exact day unknown; published 1 April.",
+  "geographic_note_en": "Generalized geographical reference, not exact seizure site.",
+  "card_text_en": "Operation Artemis identifies irregular captive wildlife in Mato Grosso. Ibama confirms a commercial captive facility without valid authorization since 2024, inconsistent records and indications of breeding and possible illicit sales. At Alto Araguaia, 34 birds were found, including three seed-finches in critical condition. Rescued animals went to a wildlife centre, but the rescue total is not reported. Do not add 192 and 34 as seizures. March operation, exact day unknown; published 1 April.",
+  "context_en": "[O] Ibama confirms a commercial captive facility without valid authorization since 2024, inconsistent records and indications of breeding and possible illicit sales. At Alto Araguaia, 34 birds were found, including three seed-finches in critical condition. Rescued animals went to a wildlife centre, but the rescue total is not reported. Do not add 192 and 34 as seizures. March operation, exact day unknown; published 1 April.",
+  "route_audit_note_en": "No new documented trafficking route.",
+  "references_text_en": "[O] https://www.gov.br/ibama/pt-br/assuntos/noticias/2026/operacao-artemis-combate-trafico-de-animais-e-identifica-quase-200-animais-irregulares-em-mt",
+  "title_es": "Operación Artemis identifica fauna en cautiverio irregular en Mato Grosso",
+  "location_label_es": "Mato Grosso, Brasil (referencia estatal; segundo objetivo en Alto Araguaia)",
+  "fauna_label_es": "Periquitos de collar (*Psittacula krameri*), venados de las pampas (*Ozotoceros bezoarticus*), curiós (*Sporophila angolensis*), cérvidos, ñandúes, emúes, primates y otras aves; correspondencia por nombres divulgados, sin conteo por especie",
+  "taxon_text_es": "Periquitos de collar (*Psittacula krameri*), venados de las pampas (*Ozotoceros bezoarticus*), curiós (*Sporophila angolensis*), cérvidos, ñandúes, emúes, primates y otras aves; correspondencia por nombres divulgados, sin conteo por especie",
+  "modal_label_es": "Cautiverio irregular",
+  "quantity_label_es": "192 exóticos identificados en el primer inmueble y 34 aves en el segundo; total decomisado no informado",
+  "quantity_note_es": "Ibama confirma un criadero comercial sin autorización válida desde 2024, registros inconsistentes e indicios de reproducción y posible comercio ilegal. En Alto Araguaia se hallaron 34 aves, tres curiós en estado crítico. Los rescatados fueron enviados a un centro de fauna, pero no se publicó el total. No sumar 192 y 34 como decomisos. Operación en marzo, día exacto desconocido; publicación el 01/04.",
+  "geographic_note_es": "Referencia geográfica generalizada, no punto exacto de decomiso.",
+  "card_text_es": "Operación Artemis identifica fauna en cautiverio irregular en Mato Grosso. Ibama confirma un criadero comercial sin autorización válida desde 2024, registros inconsistentes e indicios de reproducción y posible comercio ilegal. En Alto Araguaia se hallaron 34 aves, tres curiós en estado crítico. Los rescatados fueron enviados a un centro de fauna, pero no se publicó el total. No sumar 192 y 34 como decomisos. Operación en marzo, día exacto desconocido; publicación el 01/04.",
+  "context_es": "[O] Ibama confirma un criadero comercial sin autorización válida desde 2024, registros inconsistentes e indicios de reproducción y posible comercio ilegal. En Alto Araguaia se hallaron 34 aves, tres curiós en estado crítico. Los rescatados fueron enviados a un centro de fauna, pero no se publicó el total. No sumar 192 y 34 como decomisos. Operación en marzo, día exacto desconocido; publicación el 01/04.",
+  "route_audit_note_es": "Sin nueva ruta de tráfico documentada.",
+  "references_text_es": "[O] https://www.gov.br/ibama/pt-br/assuntos/noticias/2026/operacao-artemis-combate-trafico-de-animais-e-identifica-quase-200-animais-irregulares-em-mt"
+}

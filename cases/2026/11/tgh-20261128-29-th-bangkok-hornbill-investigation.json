@@ -1,0 +1,143 @@
+{
+  "id": "tgh-20261128-29-th-bangkok-hornbill-investigation",
+  "tgh_record_id": "TG-H-20261128-29-AS-TH-BKK-HORNBILL-003",
+  "status": "VALIDATED",
+  "country": "Tailândia",
+  "country_code": "TH",
+  "region": "Ásia",
+  "event_date": "2026-11-28",
+  "event_end_date": "2026-11-29",
+  "event_date_precision": "range",
+  "publication_date": "2026-11-29",
+  "publication_date_precision": "day",
+  "date_role": "event",
+  "coordinates": {
+    "lat": 13.88,
+    "lon": 100.57
+  },
+  "coordinate_precision": "district_reference_generalized",
+  "georeference_method": "conservative_reference_coordinates",
+  "is_exact_seizure_position": false,
+  "fauna_groups_aggregated": [
+    "Aves"
+  ],
+  "modal_primary": "Não informado",
+  "quantity_count": null,
+  "quantity_kind": "unknown",
+  "quantity_qualifier": "unknown",
+  "quantity_by_group": {},
+  "quantity_unassigned": 0,
+  "aggregate_operation": false,
+  "exclude_from_totals": true,
+  "trafficking_evidence_level": "DOCUMENTED_TRAFFICKING_INVESTIGATION",
+  "route_audit_status": "NO_NEW_DOCUMENTED_ROUTE",
+  "source_label": "bangkokpost-proxy.thiti180536842.workers.dev",
+  "source_url": "https://bangkokpost-proxy.thiti180536842.workers.dev/thailand/general/3363264/accused-hornbill-smuggler-arrested-at-bangkok-immigration-office",
+  "localization_schema_version": 1,
+  "case_context_status": "PT_EN_ES_OSINT_REVIEWED",
+  "source_reconciliation_status": "TG_H_REVIEW_2026_11_30",
+  "ingestion_batch": "TG-H-2026-11-30-FOLLOWUP-02",
+  "image_url": null,
+  "image_source_url": null,
+  "image_status": "NOT_VALIDATED",
+  "taxon_text": "*Rhinoplax vigil* — espécie da investigação histórica; sem novo espécime apreendido informado",
+  "species_conservation_review": {
+    "review_date": "2026-11-30",
+    "records": [
+      {
+        "name": "Rhinoplax vigil",
+        "iucn": {
+          "value": "CR",
+          "source": "https://doi.org/10.2305/IUCN.UK.2020-3.RLTS.T22682464A184587039.en",
+          "reference": "Global 2020 assessment, IUCN version 2026-1"
+        },
+        "cites": {
+          "values": [
+            "I"
+          ],
+          "source": "https://eur-lex.europa.eu/legal-content/EN/TXT/?uri=CELEX%3A32026R1383",
+          "reference": "Commission Regulation (EU) 2026/1383; corroborated by BirdLife DataZone"
+        }
+      }
+    ],
+    "policy": "Verified source attribution; unknown classifications omitted; no conservation attribution to unidentified taxa."
+  },
+  "context_references": [
+    {
+      "id": "O",
+      "type": "case_source",
+      "label": "Incident source",
+      "url": "https://bangkokpost-proxy.thiti180536842.workers.dev/thailand/general/3363264/accused-hornbill-smuggler-arrested-at-bangkok-immigration-office"
+    },
+    {
+      "id": "O",
+      "type": "case_source",
+      "label": "Incident source",
+      "url": "https://www.pattayamail.com/news/indian-national-arrested-in-bangkok-over-alleged-hornbill-trafficking-network-573534"
+    },
+    {
+      "id": "O",
+      "type": "case_source",
+      "label": "Incident source",
+      "url": "https://news.dnp.go.th/news/46715"
+    },
+    {
+      "id": "T",
+      "type": "technical_source",
+      "label": "BirdLife species factsheet and conservation",
+      "url": "https://datazone.birdlife.org/species/factsheet/helmeted-hornbill-rhinoplax-vigil"
+    }
+  ],
+  "context_evidence_audit": {
+    "review_date": "2026-11-30",
+    "categories_present": [
+      "O",
+      "T"
+    ],
+    "no_forced_references": true,
+    "no_route_inference": true,
+    "trade_not_proven": false,
+    "source_case_notes": "Bangkok Post atribui a detenção a 28/11 e Pattaya Mail a 29/11, com anúncio em 29/11. Preservar intervalo, sem fixar dia. DNP confirma uma ave interceptada na Índia em 19/06 e repatriada à Tailândia em 24/06. A detenção atual é ato investigativo distinto, não nova apreensão ou nova rota; alegações de liderança não são condenação. Nominal tree check only."
+  },
+  "historical_context_animals": {
+    "date": "2026-06-19",
+    "count": 1,
+    "included_in_current_total": false
+  },
+  "title_pt": "Polícia de Bangkok prende suspeito em investigação de tráfico de calau-de-capacete",
+  "location_label_pt": "Lak Si, Bangkok, Tailândia",
+  "fauna_label_pt": "*Rhinoplax vigil* — espécie da investigação histórica; sem novo espécime apreendido informado",
+  "taxon_text_pt": "*Rhinoplax vigil* — espécie da investigação histórica; sem novo espécime apreendido informado",
+  "modal_label_pt": "Não informado",
+  "quantity_label_pt": "Sem nova quantidade de fauna; uma ave interceptada em junho de 2026 é histórica",
+  "quantity_note_pt": "Bangkok Post atribui a detenção a 28/11 e Pattaya Mail a 29/11, com anúncio em 29/11. Preservar intervalo, sem fixar dia. DNP confirma uma ave interceptada na Índia em 19/06 e repatriada à Tailândia em 24/06. A detenção atual é ato investigativo distinto, não nova apreensão ou nova rota; alegações de liderança não são condenação.",
+  "geographic_note_pt": "Referência geográfica generalizada, não ponto exato de apreensão.",
+  "card_text_pt": "Polícia de Bangkok prende suspeito em investigação de tráfico de calau-de-capacete. Bangkok Post atribui a detenção a 28/11 e Pattaya Mail a 29/11, com anúncio em 29/11. Preservar intervalo, sem fixar dia. DNP confirma uma ave interceptada na Índia em 19/06 e repatriada à Tailândia em 24/06. A detenção atual é ato investigativo distinto, não nova apreensão ou nova rota; alegações de liderança não são condenação.",
+  "context_pt": "[O] Bangkok Post atribui a detenção a 28/11 e Pattaya Mail a 29/11, com anúncio em 29/11. Preservar intervalo, sem fixar dia. DNP confirma uma ave interceptada na Índia em 19/06 e repatriada à Tailândia em 24/06. A detenção atual é ato investigativo distinto, não nova apreensão ou nova rota; alegações de liderança não são condenação. [T] O calau-de-capacete está globalmente CR e listado no Apêndice I da CITES; a BirdLife identifica caça e perda de habitat como ameaças.",
+  "route_audit_note_pt": "Sem nova rota de tráfico documentada.",
+  "references_text_pt": "[O] https://bangkokpost-proxy.thiti180536842.workers.dev/thailand/general/3363264/accused-hornbill-smuggler-arrested-at-bangkok-immigration-office ; [O] https://www.pattayamail.com/news/indian-national-arrested-in-bangkok-over-alleged-hornbill-trafficking-network-573534 ; [O] https://news.dnp.go.th/news/46715 ; [T] https://datazone.birdlife.org/species/factsheet/helmeted-hornbill-rhinoplax-vigil",
+  "title_en": "Bangkok police arrest suspect in helmeted hornbill trafficking investigation",
+  "location_label_en": "Lak Si, Bangkok, Thailand",
+  "fauna_label_en": "*Rhinoplax vigil* — species involved in historical investigation; no newly seized specimen reported",
+  "taxon_text_en": "*Rhinoplax vigil* — species involved in historical investigation; no newly seized specimen reported",
+  "modal_label_en": "Not reported",
+  "quantity_label_en": "No new wildlife count; one bird intercepted in June 2026 is historical",
+  "quantity_note_en": "Bangkok Post dates the detention to 28 November and Pattaya Mail to 29 November, with announcement on 29 November. Preserve the interval, not a fixed day. DNP confirms one bird intercepted in India on 19 June and repatriated to Thailand on 24 June. The present arrest is a separate investigative act, not a new seizure or route; alleged leadership is not a conviction.",
+  "geographic_note_en": "Generalized geographical reference, not exact seizure site.",
+  "card_text_en": "Bangkok police arrest suspect in helmeted hornbill trafficking investigation. Bangkok Post dates the detention to 28 November and Pattaya Mail to 29 November, with announcement on 29 November. Preserve the interval, not a fixed day. DNP confirms one bird intercepted in India on 19 June and repatriated to Thailand on 24 June. The present arrest is a separate investigative act, not a new seizure or route; alleged leadership is not a conviction.",
+  "context_en": "[O] Bangkok Post dates the detention to 28 November and Pattaya Mail to 29 November, with announcement on 29 November. Preserve the interval, not a fixed day. DNP confirms one bird intercepted in India on 19 June and repatriated to Thailand on 24 June. The present arrest is a separate investigative act, not a new seizure or route; alleged leadership is not a conviction. [T] The helmeted hornbill is globally CR and listed in CITES Appendix I; BirdLife identifies hunting and habitat loss as threats.",
+  "route_audit_note_en": "No new documented trafficking route.",
+  "references_text_en": "[O] https://bangkokpost-proxy.thiti180536842.workers.dev/thailand/general/3363264/accused-hornbill-smuggler-arrested-at-bangkok-immigration-office ; [O] https://www.pattayamail.com/news/indian-national-arrested-in-bangkok-over-alleged-hornbill-trafficking-network-573534 ; [O] https://news.dnp.go.th/news/46715 ; [T] https://datazone.birdlife.org/species/factsheet/helmeted-hornbill-rhinoplax-vigil",
+  "title_es": "Policía de Bangkok detiene a sospechoso en investigación de tráfico de cálao de casco",
+  "location_label_es": "Lak Si, Bangkok, Tailandia",
+  "fauna_label_es": "*Rhinoplax vigil* — especie de la investigación histórica; sin nuevo ejemplar decomisado informado",
+  "taxon_text_es": "*Rhinoplax vigil* — especie de la investigación histórica; sin nuevo ejemplar decomisado informado",
+  "modal_label_es": "No informado",
+  "quantity_label_es": "Sin nueva cantidad de fauna; un ave interceptada en junio de 2026 es histórica",
+  "quantity_note_es": "Bangkok Post fecha la detención el 28/11 y Pattaya Mail el 29/11, con anuncio el 29/11. Conservar el intervalo, sin fijar día. DNP confirma un ave interceptada en India el 19/06 y repatriada a Tailandia el 24/06. La detención actual es un acto investigativo distinto, no un nuevo decomiso ni ruta; las alegaciones de liderazgo no son condena.",
+  "geographic_note_es": "Referencia geográfica generalizada, no punto exacto de decomiso.",
+  "card_text_es": "Policía de Bangkok detiene a sospechoso en investigación de tráfico de cálao de casco. Bangkok Post fecha la detención el 28/11 y Pattaya Mail el 29/11, con anuncio el 29/11. Conservar el intervalo, sin fijar día. DNP confirma un ave interceptada en India el 19/06 y repatriada a Tailandia el 24/06. La detención actual es un acto investigativo distinto, no un nuevo decomiso ni ruta; las alegaciones de liderazgo no son condena.",
+  "context_es": "[O] Bangkok Post fecha la detención el 28/11 y Pattaya Mail el 29/11, con anuncio el 29/11. Conservar el intervalo, sin fijar día. DNP confirma un ave interceptada en India el 19/06 y repatriada a Tailandia el 24/06. La detención actual es un acto investigativo distinto, no un nuevo decomiso ni ruta; las alegaciones de liderazgo no son condena. [T] El cálao de casco está globalmente CR y listado en el Apéndice I de CITES; BirdLife identifica la caza y pérdida de hábitat como amenazas.",
+  "route_audit_note_es": "Sin nueva ruta de tráfico documentada.",
+  "references_text_es": "[O] https://bangkokpost-proxy.thiti180536842.workers.dev/thailand/general/3363264/accused-hornbill-smuggler-arrested-at-bangkok-immigration-office ; [O] https://www.pattayamail.com/news/indian-national-arrested-in-bangkok-over-alleged-hornbill-trafficking-network-573534 ; [O] https://news.dnp.go.th/news/46715 ; [T] https://datazone.birdlife.org/species/factsheet/helmeted-hornbill-rhinoplax-vigil"
+}

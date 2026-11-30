@@ -1,0 +1,123 @@
+{
+  "id": "tgh-20260303-br-sc-aruana-regional-investigation",
+  "tgh_record_id": "TG-H-20260303-BR-SC-ARUANA-001",
+  "status": "VALIDATED",
+  "country": "Brasil",
+  "country_code": "BR",
+  "region": "Américas",
+  "event_date": "2026-03-03",
+  "event_end_date": null,
+  "event_date_precision": "day",
+  "publication_date": "2026-03-03",
+  "publication_date_precision": "day",
+  "date_role": "event",
+  "coordinates": {
+    "lat": -27.25,
+    "lon": -50.48
+  },
+  "coordinate_precision": "state_reference_generalized",
+  "georeference_method": "conservative_reference_coordinates",
+  "is_exact_seizure_position": false,
+  "fauna_groups_aggregated": [
+    "Aves",
+    "Mamíferos",
+    "Répteis"
+  ],
+  "modal_primary": "Cativeiro irregular",
+  "quantity_count": null,
+  "quantity_kind": "unknown",
+  "quantity_qualifier": "unknown",
+  "quantity_by_group": {},
+  "quantity_unassigned": 0,
+  "aggregate_operation": true,
+  "exclude_from_totals": true,
+  "trafficking_evidence_level": "DOCUMENTED_TRAFFICKING_INVESTIGATION",
+  "route_audit_status": "NO_NEW_DOCUMENTED_ROUTE",
+  "source_label": "www.mpsc.mp.br",
+  "source_url": "https://www.mpsc.mp.br/w/gaeco-deflagra-opera%C3%A7%C3%A3o-aruana-contra-rede-de-tr%C3%A1fico-de-animais-em-cinco-estados",
+  "localization_schema_version": 1,
+  "case_context_status": "PT_EN_ES_OSINT_REVIEWED",
+  "source_reconciliation_status": "TG_H_REVIEW_2026_11_30",
+  "ingestion_batch": "TG-H-2026-11-30-FOLLOWUP-02",
+  "image_url": null,
+  "image_source_url": null,
+  "image_status": "NOT_VALIDATED",
+  "taxon_text": "Aves, primata e quelônios; espécies não individualizadas com segurança",
+  "species_conservation_review": {
+    "review_date": "2026-11-30",
+    "records": [],
+    "policy": "Verified source attribution; unknown classifications omitted; no conservation attribution to unidentified taxa."
+  },
+  "context_references": [
+    {
+      "id": "O",
+      "type": "case_source",
+      "label": "Incident source",
+      "url": "https://www.mpsc.mp.br/w/gaeco-deflagra-opera%C3%A7%C3%A3o-aruana-contra-rede-de-tr%C3%A1fico-de-animais-em-cinco-estados"
+    },
+    {
+      "id": "O",
+      "type": "case_source",
+      "label": "Incident source",
+      "url": "https://pm.sc.gov.br/noticias/policia-militar-ambiental-apoia-operacao-aruana-contra-rede-de-trafico-de-animais"
+    }
+  ],
+  "context_evidence_audit": {
+    "review_date": "2026-11-30",
+    "categories_present": [
+      "O"
+    ],
+    "no_forced_references": true,
+    "no_route_inference": true,
+    "trade_not_proven": false,
+    "source_case_notes": "A PMSC divulgou 73 silvestres e quatro exóticos em 04/03. O MPSC divulgou em 03/03 um primata, quatro quelônios, quatro emus e 72 aves; não é possível determinar se os emus estão incluídos nas 72. Não somar as fontes nem adotar um total definitivo. Parcela estadual da mesma operação já registrada em PR e SP; sem duplicar a operação nacional. Investiga negociação digital e fraude documental. Nominal tree check only."
+  },
+  "reported_counts": [
+    {
+      "source": "PMSC",
+      "count": 77
+    },
+    {
+      "source": "MPSC",
+      "count": 81,
+      "qualifier": "apparent sum; possible overlap"
+    }
+  ],
+  "operation_group_id": "aruana-20260303",
+  "title_pt": "Operação Aruana investiga tráfico de fauna em Santa Catarina",
+  "location_label_pt": "Santa Catarina, Brasil (referência estadual)",
+  "fauna_label_pt": "Aves, primata e quelônios; espécies não individualizadas com segurança",
+  "taxon_text_pt": "Aves, primata e quelônios; espécies não individualizadas com segurança",
+  "modal_label_pt": "Cativeiro irregular",
+  "quantity_label_pt": "77 segundo PMSC; balanço preliminar MPSC aparentemente 81; total não conciliado",
+  "quantity_note_pt": "A PMSC divulgou 73 silvestres e quatro exóticos em 04/03. O MPSC divulgou em 03/03 um primata, quatro quelônios, quatro emus e 72 aves; não é possível determinar se os emus estão incluídos nas 72. Não somar as fontes nem adotar um total definitivo. Parcela estadual da mesma operação já registrada em PR e SP; sem duplicar a operação nacional. Investiga negociação digital e fraude documental.",
+  "geographic_note_pt": "Referência geográfica generalizada, não ponto exato de apreensão.",
+  "card_text_pt": "Operação Aruana investiga tráfico de fauna em Santa Catarina. A PMSC divulgou 73 silvestres e quatro exóticos em 04/03. O MPSC divulgou em 03/03 um primata, quatro quelônios, quatro emus e 72 aves; não é possível determinar se os emus estão incluídos nas 72. Não somar as fontes nem adotar um total definitivo. Parcela estadual da mesma operação já registrada em PR e SP; sem duplicar a operação nacional. Investiga negociação digital e fraude documental.",
+  "context_pt": "[O] A PMSC divulgou 73 silvestres e quatro exóticos em 04/03. O MPSC divulgou em 03/03 um primata, quatro quelônios, quatro emus e 72 aves; não é possível determinar se os emus estão incluídos nas 72. Não somar as fontes nem adotar um total definitivo. Parcela estadual da mesma operação já registrada em PR e SP; sem duplicar a operação nacional. Investiga negociação digital e fraude documental.",
+  "route_audit_note_pt": "Sem nova rota de tráfico documentada.",
+  "references_text_pt": "[O] https://www.mpsc.mp.br/w/gaeco-deflagra-opera%C3%A7%C3%A3o-aruana-contra-rede-de-tr%C3%A1fico-de-animais-em-cinco-estados ; [O] https://pm.sc.gov.br/noticias/policia-militar-ambiental-apoia-operacao-aruana-contra-rede-de-trafico-de-animais",
+  "title_en": "Operation Aruana investigates wildlife trafficking in Santa Catarina",
+  "location_label_en": "Santa Catarina, Brazil (state reference)",
+  "fauna_label_en": "Birds, a primate and chelonians; species not reliably identified",
+  "taxon_text_en": "Birds, a primate and chelonians; species not reliably identified",
+  "modal_label_en": "Illegal captivity",
+  "quantity_label_en": "77 according to PMSC; preliminary MPSC figures apparently 81; total unresolved",
+  "quantity_note_en": "On 4 March PMSC reported 73 wild and four exotic animals. The 3 March MPSC preliminary report listed a primate, four chelonians, four emus and 72 birds; whether the emus overlap is unclear. Do not add the reports or select a definitive count. This is the state component of the same operation already recorded in PR and SP, not an additional national operation. The investigation concerns online trading and document fraud.",
+  "geographic_note_en": "Generalized geographical reference, not exact seizure site.",
+  "card_text_en": "Operation Aruana investigates wildlife trafficking in Santa Catarina. On 4 March PMSC reported 73 wild and four exotic animals. The 3 March MPSC preliminary report listed a primate, four chelonians, four emus and 72 birds; whether the emus overlap is unclear. Do not add the reports or select a definitive count. This is the state component of the same operation already recorded in PR and SP, not an additional national operation. The investigation concerns online trading and document fraud.",
+  "context_en": "[O] On 4 March PMSC reported 73 wild and four exotic animals. The 3 March MPSC preliminary report listed a primate, four chelonians, four emus and 72 birds; whether the emus overlap is unclear. Do not add the reports or select a definitive count. This is the state component of the same operation already recorded in PR and SP, not an additional national operation. The investigation concerns online trading and document fraud.",
+  "route_audit_note_en": "No new documented trafficking route.",
+  "references_text_en": "[O] https://www.mpsc.mp.br/w/gaeco-deflagra-opera%C3%A7%C3%A3o-aruana-contra-rede-de-tr%C3%A1fico-de-animais-em-cinco-estados ; [O] https://pm.sc.gov.br/noticias/policia-militar-ambiental-apoia-operacao-aruana-contra-rede-de-trafico-de-animais",
+  "title_es": "Operación Aruana investiga tráfico de fauna en Santa Catarina",
+  "location_label_es": "Santa Catarina, Brasil (referencia estatal)",
+  "fauna_label_es": "Aves, primate y quelonios; especies no individualizadas con seguridad",
+  "taxon_text_es": "Aves, primate y quelonios; especies no individualizadas con seguridad",
+  "modal_label_es": "Cautiverio irregular",
+  "quantity_label_es": "77 según PMSC; balance preliminar MPSC aparentemente 81; total no conciliado",
+  "quantity_note_es": "El 04/03 PMSC informó 73 animales silvestres y cuatro exóticos. El balance preliminar de MPSC del 03/03 enumeró un primate, cuatro quelonios, cuatro emúes y 72 aves; no se sabe si los emúes están incluidos. No sumar fuentes ni fijar un total definitivo. Es la parcela estatal de la misma operación ya registrada en PR y SP, no una operación nacional adicional. Se investigan negociaciones digitales y fraude documental.",
+  "geographic_note_es": "Referencia geográfica generalizada, no punto exacto de decomiso.",
+  "card_text_es": "Operación Aruana investiga tráfico de fauna en Santa Catarina. El 04/03 PMSC informó 73 animales silvestres y cuatro exóticos. El balance preliminar de MPSC del 03/03 enumeró un primate, cuatro quelonios, cuatro emúes y 72 aves; no se sabe si los emúes están incluidos. No sumar fuentes ni fijar un total definitivo. Es la parcela estatal de la misma operación ya registrada en PR y SP, no una operación nacional adicional. Se investigan negociaciones digitales y fraude documental.",
+  "context_es": "[O] El 04/03 PMSC informó 73 animales silvestres y cuatro exóticos. El balance preliminar de MPSC del 03/03 enumeró un primate, cuatro quelonios, cuatro emúes y 72 aves; no se sabe si los emúes están incluidos. No sumar fuentes ni fijar un total definitivo. Es la parcela estatal de la misma operación ya registrada en PR y SP, no una operación nacional adicional. Se investigan negociaciones digitales y fraude documental.",
+  "route_audit_note_es": "Sin nueva ruta de tráfico documentada.",
+  "references_text_es": "[O] https://www.mpsc.mp.br/w/gaeco-deflagra-opera%C3%A7%C3%A3o-aruana-contra-rede-de-tr%C3%A1fico-de-animais-em-cinco-estados ; [O] https://pm.sc.gov.br/noticias/policia-militar-ambiental-apoia-operacao-aruana-contra-rede-de-trafico-de-animais"
+}

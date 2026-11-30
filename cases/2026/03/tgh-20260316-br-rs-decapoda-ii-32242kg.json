@@ -1,0 +1,125 @@
+{
+  "id": "tgh-20260316-br-rs-decapoda-ii-32242kg",
+  "tgh_record_id": "TG-H-20260316-BR-RS-DECAPODA-II-003",
+  "status": "VALIDATED",
+  "country": "Brasil",
+  "country_code": "BR",
+  "region": "Américas",
+  "event_date": null,
+  "event_end_date": null,
+  "event_date_precision": "unknown",
+  "publication_date": "2026-03-16",
+  "publication_date_precision": "day",
+  "date_role": "publication_only",
+  "coordinates": {
+    "lat": -31.35,
+    "lon": -51.3
+  },
+  "coordinate_precision": "lagoon_region_generalized",
+  "georeference_method": "conservative_reference_coordinates",
+  "is_exact_seizure_position": false,
+  "fauna_groups_aggregated": [
+    "Peixes",
+    "Invertebrados"
+  ],
+  "modal_primary": "Não informado",
+  "quantity_count": null,
+  "quantity_kind": "unknown",
+  "quantity_qualifier": "unknown",
+  "quantity_by_group": {},
+  "quantity_unassigned": 0,
+  "aggregate_operation": true,
+  "exclude_from_totals": true,
+  "trafficking_evidence_level": "DOCUMENTED_ILLEGAL_FISHING_AND_COMMERCIAL_ENFORCEMENT",
+  "route_audit_status": "NO_NEW_DOCUMENTED_ROUTE",
+  "source_label": "www.gov.br",
+  "source_url": "https://www.gov.br/ibama/pt-br/assuntos/noticias/2026/ibama-conclui-segunda-etapa-da-operacao-contra-a-pesca-ilegal-no-rio-grande-do-sul",
+  "localization_schema_version": 1,
+  "case_context_status": "PT_EN_ES_OSINT_REVIEWED",
+  "source_reconciliation_status": "TG_H_REVIEW_2026_11_30",
+  "ingestion_batch": "TG-H-2026-11-30-FOLLOWUP-02",
+  "image_url": null,
+  "image_source_url": null,
+  "image_status": "NOT_VALIDATED",
+  "taxon_text": "Peixes e camarões; espécies do lote não individualizadas",
+  "species_conservation_review": {
+    "review_date": "2026-11-30",
+    "records": [],
+    "policy": "Verified source attribution; unknown classifications omitted; no conservation attribution to unidentified taxa."
+  },
+  "context_references": [
+    {
+      "id": "O",
+      "type": "case_source",
+      "label": "Incident source",
+      "url": "https://www.gov.br/ibama/pt-br/assuntos/noticias/2026/ibama-conclui-segunda-etapa-da-operacao-contra-a-pesca-ilegal-no-rio-grande-do-sul"
+    },
+    {
+      "id": "O",
+      "type": "case_source",
+      "label": "Incident source",
+      "url": "https://www.gov.br/ibama/pt-br/assuntos/noticias/2026/ibama-reforca-proibicao-de-arrasto-no-defeso-do-camarao-e-mantem-operacao-decapoda"
+    }
+  ],
+  "context_evidence_audit": {
+    "review_date": "2026-11-30",
+    "categories_present": [
+      "O"
+    ],
+    "no_forced_references": true,
+    "no_route_inference": true,
+    "trade_not_proven": false,
+    "source_case_notes": "O balanço oficial de 16/03 documenta fiscalização aquática, rodoviária e comercial, embargo de empresa clandestina de comércio de pescado e apreensão de 32.242 kg. Datas e locais de cada lote não informados; não atribuir o total à empresa embargada nem somar ao balanço geral de 19/03. Massa, não indivíduos. Data operacional exata desconhecida. Nominal tree check only."
+  },
+  "quantity_mass_kg": {
+    "value": 32242,
+    "qualifier": "exact_reported_aggregate",
+    "included_in_individual_count": false,
+    "components": [
+      {
+        "group": "Peixes",
+        "kg": 25560
+      },
+      {
+        "group": "Invertebrados",
+        "kg": 6682
+      }
+    ]
+  },
+  "title_pt": "Ibama conclui Etapa II da Operação Decapoda contra pesca e comércio ilegal de pescado",
+  "location_label_pt": "Lagoa dos Patos e litoral do Rio Grande do Sul, Brasil",
+  "fauna_label_pt": "Peixes e camarões; espécies do lote não individualizadas",
+  "taxon_text_pt": "Peixes e camarões; espécies do lote não individualizadas",
+  "modal_label_pt": "Não informado",
+  "quantity_label_pt": "32.242 kg: 25.560 kg de peixes e 6.682 kg de camarão",
+  "quantity_note_pt": "O balanço oficial de 16/03 documenta fiscalização aquática, rodoviária e comercial, embargo de empresa clandestina de comércio de pescado e apreensão de 32.242 kg. Datas e locais de cada lote não informados; não atribuir o total à empresa embargada nem somar ao balanço geral de 19/03. Massa, não indivíduos. Data operacional exata desconhecida.",
+  "geographic_note_pt": "Referência geográfica generalizada, não ponto exato de apreensão.",
+  "card_text_pt": "Ibama conclui Etapa II da Operação Decapoda contra pesca e comércio ilegal de pescado. O balanço oficial de 16/03 documenta fiscalização aquática, rodoviária e comercial, embargo de empresa clandestina de comércio de pescado e apreensão de 32.242 kg. Datas e locais de cada lote não informados; não atribuir o total à empresa embargada nem somar ao balanço geral de 19/03. Massa, não indivíduos. Data operacional exata desconhecida.",
+  "context_pt": "[O] O balanço oficial de 16/03 documenta fiscalização aquática, rodoviária e comercial, embargo de empresa clandestina de comércio de pescado e apreensão de 32.242 kg. Datas e locais de cada lote não informados; não atribuir o total à empresa embargada nem somar ao balanço geral de 19/03. Massa, não indivíduos. Data operacional exata desconhecida.",
+  "route_audit_note_pt": "Sem nova rota de tráfico documentada.",
+  "references_text_pt": "[O] https://www.gov.br/ibama/pt-br/assuntos/noticias/2026/ibama-conclui-segunda-etapa-da-operacao-contra-a-pesca-ilegal-no-rio-grande-do-sul ; [O] https://www.gov.br/ibama/pt-br/assuntos/noticias/2026/ibama-reforca-proibicao-de-arrasto-no-defeso-do-camarao-e-mantem-operacao-decapoda",
+  "title_en": "Ibama completes Phase II of Operation Decapoda against illegal fishing and fish trade",
+  "location_label_en": "Patos Lagoon and coast of Rio Grande do Sul, Brazil",
+  "fauna_label_en": "Fish and shrimp; species in the lot not individually reported",
+  "taxon_text_en": "Fish and shrimp; species in the lot not individually reported",
+  "modal_label_en": "Not reported",
+  "quantity_label_en": "32,242 kg: 25,560 kg of fish and 6,682 kg of shrimp",
+  "quantity_note_en": "The official 16 March report documents water, road and commercial inspections, closure of an illicit fish-trading business and seizure of 32,242 kg. Individual lot dates and sites are unreported; do not assign the entire mass to the closed business or add it to the 19 March general report. Mass, not individuals. Exact event date unknown.",
+  "geographic_note_en": "Generalized geographical reference, not exact seizure site.",
+  "card_text_en": "Ibama completes Phase II of Operation Decapoda against illegal fishing and fish trade. The official 16 March report documents water, road and commercial inspections, closure of an illicit fish-trading business and seizure of 32,242 kg. Individual lot dates and sites are unreported; do not assign the entire mass to the closed business or add it to the 19 March general report. Mass, not individuals. Exact event date unknown.",
+  "context_en": "[O] The official 16 March report documents water, road and commercial inspections, closure of an illicit fish-trading business and seizure of 32,242 kg. Individual lot dates and sites are unreported; do not assign the entire mass to the closed business or add it to the 19 March general report. Mass, not individuals. Exact event date unknown.",
+  "route_audit_note_en": "No new documented trafficking route.",
+  "references_text_en": "[O] https://www.gov.br/ibama/pt-br/assuntos/noticias/2026/ibama-conclui-segunda-etapa-da-operacao-contra-a-pesca-ilegal-no-rio-grande-do-sul ; [O] https://www.gov.br/ibama/pt-br/assuntos/noticias/2026/ibama-reforca-proibicao-de-arrasto-no-defeso-do-camarao-e-mantem-operacao-decapoda",
+  "title_es": "Ibama concluye Etapa II de Operación Decapoda contra pesca y comercio ilegal de pescado",
+  "location_label_es": "Laguna de los Patos y litoral de Rio Grande do Sul, Brasil",
+  "fauna_label_es": "Peces y camarones; especies del lote no individualizadas",
+  "taxon_text_es": "Peces y camarones; especies del lote no individualizadas",
+  "modal_label_es": "No informado",
+  "quantity_label_es": "32.242 kg: 25.560 kg de peces y 6.682 kg de camarón",
+  "quantity_note_es": "El balance oficial del 16/03 documenta controles acuáticos, viales y comerciales, clausura de una empresa clandestina de comercio de pescado y decomiso de 32.242 kg. Fechas y lugares de cada lote no informados; no atribuir toda la masa a la empresa ni sumarla al balance general del 19/03. Masa, no individuos. Día operativo desconocido.",
+  "geographic_note_es": "Referencia geográfica generalizada, no punto exacto de decomiso.",
+  "card_text_es": "Ibama concluye Etapa II de Operación Decapoda contra pesca y comercio ilegal de pescado. El balance oficial del 16/03 documenta controles acuáticos, viales y comerciales, clausura de una empresa clandestina de comercio de pescado y decomiso de 32.242 kg. Fechas y lugares de cada lote no informados; no atribuir toda la masa a la empresa ni sumarla al balance general del 19/03. Masa, no individuos. Día operativo desconocido.",
+  "context_es": "[O] El balance oficial del 16/03 documenta controles acuáticos, viales y comerciales, clausura de una empresa clandestina de comercio de pescado y decomiso de 32.242 kg. Fechas y lugares de cada lote no informados; no atribuir toda la masa a la empresa ni sumarla al balance general del 19/03. Masa, no individuos. Día operativo desconocido.",
+  "route_audit_note_es": "Sin nueva ruta de tráfico documentada.",
+  "references_text_es": "[O] https://www.gov.br/ibama/pt-br/assuntos/noticias/2026/ibama-conclui-segunda-etapa-da-operacao-contra-a-pesca-ilegal-no-rio-grande-do-sul ; [O] https://www.gov.br/ibama/pt-br/assuntos/noticias/2026/ibama-reforca-proibicao-de-arrasto-no-defeso-do-camarao-e-mantem-operacao-decapoda"
+}

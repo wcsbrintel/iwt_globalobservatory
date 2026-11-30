@@ -1,0 +1,139 @@
+{
+  "id": "tgh-20260312-br-salvador-vera-cruz-extincao-zero-rescue",
+  "tgh_record_id": "TG-H-20260312-BR-NE-EXTINCAOZERO-001",
+  "status": "VALIDATED",
+  "country": "Brasil",
+  "country_code": "BR",
+  "region": "Américas",
+  "event_date": "2026-03-12",
+  "event_end_date": null,
+  "event_date_precision": "day",
+  "publication_date": "2026-03-12",
+  "publication_date_precision": "day",
+  "date_role": "event",
+  "coordinates": {
+    "lat": -12.97,
+    "lon": -38.51
+  },
+  "coordinate_precision": "metropolitan_reference_generalized",
+  "georeference_method": "conservative_reference_coordinates",
+  "is_exact_seizure_position": false,
+  "fauna_groups_aggregated": [
+    "Aves",
+    "Mamíferos",
+    "Répteis"
+  ],
+  "modal_primary": "Cativeiro irregular",
+  "quantity_count": 10,
+  "quantity_kind": "animals",
+  "quantity_qualifier": "exact",
+  "quantity_by_group": {
+    "Aves": 7,
+    "Mamíferos": 1,
+    "Répteis": 2
+  },
+  "quantity_unassigned": 0,
+  "aggregate_operation": true,
+  "exclude_from_totals": false,
+  "trafficking_evidence_level": "IRREGULAR_CAPTIVITY_WITH_CONTEXTUAL_INVESTIGATION_LINK",
+  "route_audit_status": "NO_NEW_DOCUMENTED_ROUTE",
+  "source_label": "www.ba.gov.br",
+  "source_url": "https://www.ba.gov.br/comunicacao/noticias/2026-03/379525/operacao-da-pf-conta-com-apoio-do-inema-no-resgate-de-animais-silvestres",
+  "localization_schema_version": 1,
+  "case_context_status": "PT_EN_ES_OSINT_REVIEWED",
+  "source_reconciliation_status": "TG_H_REVIEW_2026_11_30",
+  "ingestion_batch": "TG-H-2026-11-30-FOLLOWUP-02",
+  "image_url": null,
+  "image_source_url": null,
+  "image_status": "NOT_VALIDATED",
+  "taxon_text": "Três araras-canindé (*Ara ararauna*), uma arara-vermelha, um tucano, um papagaio, um caititu, dois jabutis e uma ave exótica não individualizada",
+  "species_conservation_review": {
+    "review_date": "2026-11-30",
+    "records": [
+      {
+        "name": "Ara ararauna",
+        "identity_basis": "scientific name reported by source",
+        "iucn": {
+          "value": "LC",
+          "source": "https://doi.org/10.15468/0qnb58",
+          "version": "GBIF IUCN Red List archive"
+        },
+        "cites": {
+          "values": [
+            "II"
+          ],
+          "source": "https://cites.org/eng/app/appendices.php",
+          "reference": "CITES Appendices(1).pdf, p. 32",
+          "verification": "Confirmed in official appendices supplied for audit"
+        }
+      }
+    ],
+    "policy": "Verified source attribution; unknown classifications omitted; no conservation attribution to unidentified taxa."
+  },
+  "context_references": [
+    {
+      "id": "O",
+      "type": "case_source",
+      "label": "Incident source",
+      "url": "https://www.ba.gov.br/comunicacao/noticias/2026-03/379525/operacao-da-pf-conta-com-apoio-do-inema-no-resgate-de-animais-silvestres"
+    },
+    {
+      "id": "O",
+      "type": "case_source",
+      "label": "Incident source",
+      "url": "https://agenciagov.ebc.com.br/noticias/202603/pf-deflagra-operacao-contra-organizacao-criminosa-de-trafico-de-animais-silvestres"
+    }
+  ],
+  "context_evidence_audit": {
+    "review_date": "2026-11-30",
+    "categories_present": [
+      "O"
+    ],
+    "no_forced_references": true,
+    "no_route_inference": true,
+    "trade_not_proven": true,
+    "source_case_notes": "A nota do Inema de 12/03 documenta dois locais com o mesmo investigado e dez resgates, incluindo uma ave exótica em Salvador. A PF informou a Operação Extinção Zero na mesma data e municípios; a nota estadual não nomeia a operação, de modo que a associação é contextual, não uma identificação formal do lote nacional. Os 29 animais interceptados no Togo em 2024 são históricos e não integram a contagem. Não atribuir venda individual nem rota atual. Nominal tree check only."
+  },
+  "historical_context_animals": {
+    "year": 2024,
+    "count": 29,
+    "included_in_current_total": false
+  },
+  "operation_linkage": "contextual date and municipality overlap; state release does not name Extinção Zero",
+  "title_pt": "PF e Inema resgatam dez animais em diligências na Grande Salvador",
+  "location_label_pt": "Salvador e Vera Cruz, Bahia, Brasil",
+  "fauna_label_pt": "Três araras-canindé (*Ara ararauna*), uma arara-vermelha, um tucano, um papagaio, um caititu, dois jabutis e uma ave exótica não individualizada",
+  "taxon_text_pt": "Três araras-canindé (*Ara ararauna*), uma arara-vermelha, um tucano, um papagaio, um caititu, dois jabutis e uma ave exótica não individualizada",
+  "modal_label_pt": "Cativeiro irregular",
+  "quantity_label_pt": "10 animais: 9 silvestres em Vera Cruz e 1 ave exótica em Salvador",
+  "quantity_note_pt": "A nota do Inema de 12/03 documenta dois locais com o mesmo investigado e dez resgates, incluindo uma ave exótica em Salvador. A PF informou a Operação Extinção Zero na mesma data e municípios; a nota estadual não nomeia a operação, de modo que a associação é contextual, não uma identificação formal do lote nacional. Os 29 animais interceptados no Togo em 2024 são históricos e não integram a contagem. Não atribuir venda individual nem rota atual.",
+  "geographic_note_pt": "Referência geográfica generalizada, não ponto exato de apreensão.",
+  "card_text_pt": "PF e Inema resgatam dez animais em diligências na Grande Salvador. A nota do Inema de 12/03 documenta dois locais com o mesmo investigado e dez resgates, incluindo uma ave exótica em Salvador. A PF informou a Operação Extinção Zero na mesma data e municípios; a nota estadual não nomeia a operação, de modo que a associação é contextual, não uma identificação formal do lote nacional. Os 29 animais interceptados no Togo em 2024 são históricos e não integram a contagem. Não atribuir venda individual nem rota atual.",
+  "context_pt": "[O] A nota do Inema de 12/03 documenta dois locais com o mesmo investigado e dez resgates, incluindo uma ave exótica em Salvador. A PF informou a Operação Extinção Zero na mesma data e municípios; a nota estadual não nomeia a operação, de modo que a associação é contextual, não uma identificação formal do lote nacional. Os 29 animais interceptados no Togo em 2024 são históricos e não integram a contagem. Não atribuir venda individual nem rota atual.",
+  "route_audit_note_pt": "Sem nova rota de tráfico documentada.",
+  "references_text_pt": "[O] https://www.ba.gov.br/comunicacao/noticias/2026-03/379525/operacao-da-pf-conta-com-apoio-do-inema-no-resgate-de-animais-silvestres ; [O] https://agenciagov.ebc.com.br/noticias/202603/pf-deflagra-operacao-contra-organizacao-criminosa-de-trafico-de-animais-silvestres",
+  "title_en": "Federal Police and Inema rescue ten animals in Greater Salvador searches",
+  "location_label_en": "Salvador and Vera Cruz, Bahia, Brazil",
+  "fauna_label_en": "Three blue-and-yellow macaws (*Ara ararauna*), one red macaw, one toucan, one parrot, one peccary, two tortoises and one unidentified exotic bird",
+  "taxon_text_en": "Three blue-and-yellow macaws (*Ara ararauna*), one red macaw, one toucan, one parrot, one peccary, two tortoises and one unidentified exotic bird",
+  "modal_label_en": "Illegal captivity",
+  "quantity_label_en": "10 animals: 9 wild animals in Vera Cruz and 1 exotic bird in Salvador",
+  "quantity_note_en": "Inema's 12 March report documents two locations linked to the same investigated person and ten rescues, including an exotic bird in Salvador. Federal Police announced Operation Extinção Zero on the same date and in these municipalities; the state report does not name the operation, so the association is contextual rather than formal identification of a national lot. The 29 animals intercepted in Togo in 2024 are historical and excluded. No individual sale or current route established.",
+  "geographic_note_en": "Generalized geographical reference, not exact seizure site.",
+  "card_text_en": "Federal Police and Inema rescue ten animals in Greater Salvador searches. Inema's 12 March report documents two locations linked to the same investigated person and ten rescues, including an exotic bird in Salvador. Federal Police announced Operation Extinção Zero on the same date and in these municipalities; the state report does not name the operation, so the association is contextual rather than formal identification of a national lot. The 29 animals intercepted in Togo in 2024 are historical and excluded. No individual sale or current route established.",
+  "context_en": "[O] Inema's 12 March report documents two locations linked to the same investigated person and ten rescues, including an exotic bird in Salvador. Federal Police announced Operation Extinção Zero on the same date and in these municipalities; the state report does not name the operation, so the association is contextual rather than formal identification of a national lot. The 29 animals intercepted in Togo in 2024 are historical and excluded. No individual sale or current route established.",
+  "route_audit_note_en": "No new documented trafficking route.",
+  "references_text_en": "[O] https://www.ba.gov.br/comunicacao/noticias/2026-03/379525/operacao-da-pf-conta-com-apoio-do-inema-no-resgate-de-animais-silvestres ; [O] https://agenciagov.ebc.com.br/noticias/202603/pf-deflagra-operacao-contra-organizacao-criminosa-de-trafico-de-animais-silvestres",
+  "title_es": "Policía Federal e Inema rescatan diez animales en diligencias en Gran Salvador",
+  "location_label_es": "Salvador y Vera Cruz, Bahía, Brasil",
+  "fauna_label_es": "Tres guacamayos azulamarillos (*Ara ararauna*), un guacamayo rojo, un tucán, un loro, un pecarí, dos tortugas terrestres y un ave exótica no identificada",
+  "taxon_text_es": "Tres guacamayos azulamarillos (*Ara ararauna*), un guacamayo rojo, un tucán, un loro, un pecarí, dos tortugas terrestres y un ave exótica no identificada",
+  "modal_label_es": "Cautiverio irregular",
+  "quantity_label_es": "10 animales: 9 silvestres en Vera Cruz y 1 ave exótica en Salvador",
+  "quantity_note_es": "La nota de Inema del 12/03 documenta dos lugares vinculados al mismo investigado y diez rescates, incluida un ave exótica en Salvador. La Policía Federal anunció Extinção Zero en la misma fecha y municipios; la nota estatal no nombra la operación, de modo que la asociación es contextual, no identificación formal del lote nacional. Los 29 animales interceptados en Togo en 2024 son históricos y se excluyen. No atribuir venta individual ni ruta actual.",
+  "geographic_note_es": "Referencia geográfica generalizada, no punto exacto de decomiso.",
+  "card_text_es": "Policía Federal e Inema rescatan diez animales en diligencias en Gran Salvador. La nota de Inema del 12/03 documenta dos lugares vinculados al mismo investigado y diez rescates, incluida un ave exótica en Salvador. La Policía Federal anunció Extinção Zero en la misma fecha y municipios; la nota estatal no nombra la operación, de modo que la asociación es contextual, no identificación formal del lote nacional. Los 29 animales interceptados en Togo en 2024 son históricos y se excluyen. No atribuir venta individual ni ruta actual.",
+  "context_es": "[O] La nota de Inema del 12/03 documenta dos lugares vinculados al mismo investigado y diez rescates, incluida un ave exótica en Salvador. La Policía Federal anunció Extinção Zero en la misma fecha y municipios; la nota estatal no nombra la operación, de modo que la asociación es contextual, no identificación formal del lote nacional. Los 29 animales interceptados en Togo en 2024 son históricos y se excluyen. No atribuir venta individual ni ruta actual.",
+  "route_audit_note_es": "Sin nueva ruta de tráfico documentada.",
+  "references_text_es": "[O] https://www.ba.gov.br/comunicacao/noticias/2026-03/379525/operacao-da-pf-conta-com-apoio-do-inema-no-resgate-de-animais-silvestres ; [O] https://agenciagov.ebc.com.br/noticias/202603/pf-deflagra-operacao-contra-organizacao-criminosa-de-trafico-de-animais-silvestres"
+}
