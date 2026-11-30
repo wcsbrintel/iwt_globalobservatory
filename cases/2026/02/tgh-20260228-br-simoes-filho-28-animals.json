@@ -1,0 +1,113 @@
+{
+  "id": "tgh-20260228-br-simoes-filho-28-animals",
+  "tgh_record_id": "TG-H-20260228-0301-BR-BA-SIMOESFILHO-002",
+  "status": "VALIDATED",
+  "country": "Brasil",
+  "country_code": "BR",
+  "region": "Américas",
+  "event_date": "2026-02-28",
+  "event_end_date": "2026-03-01",
+  "event_date_precision": "range",
+  "publication_date": "2026-03-02",
+  "publication_date_precision": "day",
+  "date_role": "event",
+  "coordinates": {
+    "lat": -12.78,
+    "lon": -38.4
+  },
+  "coordinate_precision": "municipality_reference_generalized",
+  "georeference_method": "conservative_reference_coordinates",
+  "is_exact_seizure_position": false,
+  "fauna_groups_aggregated": [
+    "Aves",
+    "Répteis"
+  ],
+  "modal_primary": "Não informado",
+  "quantity_count": 28,
+  "quantity_kind": "animals",
+  "quantity_qualifier": "exact",
+  "quantity_by_group": {
+    "Aves": 26,
+    "Répteis": 2
+  },
+  "quantity_unassigned": 0,
+  "aggregate_operation": true,
+  "exclude_from_totals": false,
+  "trafficking_evidence_level": "DIRECT_OR_INVESTIGATED_COMMERCIAL_INTENT",
+  "route_audit_status": "NO_DOCUMENTED_ROUTE",
+  "source_label": "aratuon.com.br",
+  "source_url": "https://aratuon.com.br/seguranca/video-operacao-policial-resgata-28-animais-silvestres-em-simoes-filho-/",
+  "taxon_text": "26 aves silvestres e 2 jabutis; espécies não divulgadas",
+  "localization_schema_version": 1,
+  "case_context_status": "PT_EN_ES_OSINT_REVIEWED",
+  "source_reconciliation_status": "TG_H_NOMINAL_CANONICAL_REVIEW_2026_11_30",
+  "ingestion_batch": "TG-H-2026-11-30-COORDINATOR-APPROVED",
+  "image_url": null,
+  "image_source_url": null,
+  "image_status": "NOT_VALIDATED",
+  "species_conservation_review": {
+    "review_date": "2026-11-30",
+    "records": [],
+    "policy": "Only source-attributed status for identified taxa; no inferred absence or unconfirmed identity."
+  },
+  "context_references": [
+    {
+      "id": "O",
+      "type": "case_source",
+      "label": "Incident source",
+      "url": "https://aratuon.com.br/seguranca/video-operacao-policial-resgata-28-animais-silvestres-em-simoes-filho-/"
+    },
+    {
+      "id": "O",
+      "type": "case_source",
+      "label": "Incident source",
+      "url": "https://www.correio24horas.com.br/bahia/homem-e-preso-com-26-aves-silvestres-e-dois-jabutis-em-gaiolas-na-bahia-0326"
+    }
+  ],
+  "context_evidence_audit": {
+    "review_date": "2026-11-30",
+    "categories_present": [
+      "O"
+    ],
+    "no_forced_references": true,
+    "no_route_inference": true,
+    "trade_not_proven": false,
+    "source_case_notes": "Auditoria 29/11/2026: 28=26+2; operação 28/02–01/03, sem lote por dia. Oito entregas voluntárias excluídas do denominador comercial. Não criar falsa rota; verificar eventual registro de fevereiro na deduplicação integral. Deduplicação nominal, sem comparação semântica integral."
+  },
+  "title_pt": "Fiscalização flagra comércio irregular de 28 animais em Simões Filho",
+  "location_label_pt": "Simões Filho, Bahia, Brasil",
+  "fauna_label_pt": "26 aves silvestres e 2 jabutis; espécies não divulgadas",
+  "taxon_text_pt": "26 aves silvestres e 2 jabutis; espécies não divulgadas",
+  "modal_label_pt": "Não informado",
+  "quantity_label_pt": "28 animais",
+  "quantity_note_pt": "Intervalo de 28/02 a 01/03; excluir oito entregas voluntárias.",
+  "geographic_note_pt": "Referência aproximada da localidade; não ponto exato do fato.",
+  "card_text_pt": "Fiscalização flagra comércio irregular de 28 animais em Simões Filho. Intervalo de 28/02 a 01/03; excluir oito entregas voluntárias.",
+  "context_pt": "[O] A Coppa/PMBA fiscalizou o centro de Simões Filho em uma ação descrita pela imprensa como realizada no sábado 28/02 e domingo 01/03/2026. Segundo a cobertura baseada em informações da corporação, houve flagrante de comercialização sem licença e apreensão de 26 aves e dois jabutis, totalizando 28 animais. Um homem foi conduzido à Polícia Civil e houve lavratura de TCO. As espécies das aves, vendedores/consumidores individuais, origem da captura e fluxos logísticos não foram divulgados. [N] As matérias publicadas em 02/03 descrevem o MESMO lote, não duas apreensões. Uma atualização menciona oito aves entregues voluntariamente por moradores depois da notícia; essa entrega não comprova transação ilegal e não se soma aos 28 apreendidos. Como a fiscalização abrangeu 28/02–01/03 sem data por lote, a atribuição integral a março é incerta; manter caso condicional para evitar duplicação intermensal. Intervalo de 28/02 a 01/03; excluir oito entregas voluntárias.",
+  "route_audit_note_pt": "Sem rota documentada.",
+  "references_text_pt": "[O] https://aratuon.com.br/seguranca/video-operacao-policial-resgata-28-animais-silvestres-em-simoes-filho-/ ; [O] https://www.correio24horas.com.br/bahia/homem-e-preso-com-26-aves-silvestres-e-dois-jabutis-em-gaiolas-na-bahia-0326",
+  "title_en": "Inspection detects illegal trade in 28 animals in Simões Filho",
+  "location_label_en": "Simões Filho, Bahia, Brazil",
+  "fauna_label_en": "26 wild birds and 2 tortoises; species not reported",
+  "taxon_text_en": "26 wild birds and 2 tortoises; species not reported",
+  "modal_label_en": "Not reported",
+  "quantity_label_en": "28 animals",
+  "quantity_note_en": "Interval 28 February–1 March; exclude eight voluntary surrenders.",
+  "geographic_note_en": "Approximate locality reference; not exact event site.",
+  "card_text_en": "Inspection detects illegal trade in 28 animals in Simões Filho. Interval 28 February–1 March; exclude eight voluntary surrenders.",
+  "context_en": "[O] Bahia Environmental Military Police (Coppa) inspected central Simões Filho in an operation reported as taking place on Saturday 28 February and Sunday 1 March 2026. According to media reports citing police, officers observed unauthorized wildlife sales and seized 26 wild birds and two tortoises, 28 animals in total. One man was taken to Civil Police and a summary police report was filed. Bird species, individual sellers/buyers, capture sites and transport links were not reported. [N] Reports published on 2 March cover the SAME seizure, not separate batches. A later mention of eight birds voluntarily handed over by residents after the news is not evidence of commercial trafficking and must not be added to the 28. Because the operation crossed the month boundary and lacks dates by seized lot, allocation of all 28 to March is uncertain; the candidate remains conditional. Interval 28 February–1 March; exclude eight voluntary surrenders.",
+  "route_audit_note_en": "No documented route.",
+  "references_text_en": "[O] https://aratuon.com.br/seguranca/video-operacao-policial-resgata-28-animais-silvestres-em-simoes-filho-/ ; [O] https://www.correio24horas.com.br/bahia/homem-e-preso-com-26-aves-silvestres-e-dois-jabutis-em-gaiolas-na-bahia-0326",
+  "title_es": "Fiscalización detecta comercio ilegal de 28 animales en Simões Filho",
+  "location_label_es": "Simões Filho, Bahia, Brasil",
+  "fauna_label_es": "26 aves silvestres y 2 tortugas terrestres; especies no divulgadas",
+  "taxon_text_es": "26 aves silvestres y 2 tortugas terrestres; especies no divulgadas",
+  "modal_label_es": "No informado",
+  "quantity_label_es": "28 animales",
+  "quantity_note_es": "Intervalo del 28/02 al 01/03; excluir ocho entregas voluntarias.",
+  "geographic_note_es": "Referencia aproximada de localidad; no punto exacto del hecho.",
+  "card_text_es": "Fiscalización detecta comercio ilegal de 28 animales en Simões Filho. Intervalo del 28/02 al 01/03; excluir ocho entregas voluntarias.",
+  "context_es": "[O] La Policía Militar Ambiental de Bahía (Coppa) inspeccionó el centro de Simões Filho durante una operación descrita como realizada el sábado 28 de febrero y el domingo 1 de marzo de 2026. Según reportajes basados en la policía, se constató venta ilegal y se decomisaron 26 aves silvestres y dos tortugas terrestres: 28 animales. Un hombre fue llevado a la Policía Civil y se registró el procedimiento correspondiente. No se informaron especies individuales de aves, vendedores o compradores, lugares de captura ni transporte. [N] Las noticias del 2 de marzo narran el MISMO decomiso. Otras ocho aves entregadas voluntariamente por vecinos después de la difusión no prueban tráfico ni se suman a las 28. Como la fiscalización abarcó el cambio de mes sin fecha por lote, no puede atribuirse todo a marzo; clasificación condicional por riesgo de doble conteo. Intervalo del 28/02 al 01/03; excluir ocho entregas voluntarias.",
+  "route_audit_note_es": "Sin ruta documentada.",
+  "references_text_es": "[O] https://aratuon.com.br/seguranca/video-operacao-policial-resgata-28-animais-silvestres-em-simoes-filho-/ ; [O] https://www.correio24horas.com.br/bahia/homem-e-preso-com-26-aves-silvestres-e-dois-jabutis-em-gaiolas-na-bahia-0326"
+}

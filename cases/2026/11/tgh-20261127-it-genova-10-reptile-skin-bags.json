@@ -1,0 +1,117 @@
+{
+  "id": "tgh-20261127-it-genova-10-reptile-skin-bags",
+  "tgh_record_id": "TG-H-20261127-EU-IT-GENOVA10-001",
+  "status": "VALIDATED",
+  "country": "Itália",
+  "country_code": "IT",
+  "region": "Europa",
+  "event_date": null,
+  "event_end_date": null,
+  "event_date_precision": "unknown",
+  "publication_date": "2026-11-27",
+  "publication_date_precision": "day",
+  "date_role": "publication_only",
+  "coordinates": {
+    "lat": 44.41,
+    "lon": 8.93
+  },
+  "coordinate_precision": "municipality_reference_generalized",
+  "georeference_method": "conservative_reference_coordinates",
+  "is_exact_seizure_position": false,
+  "fauna_groups_aggregated": [
+    "Répteis"
+  ],
+  "modal_primary": "Não informado",
+  "quantity_count": 10,
+  "quantity_kind": "wildlife_items",
+  "quantity_qualifier": "exact",
+  "quantity_by_group": {
+    "Répteis": 10
+  },
+  "quantity_unassigned": 0,
+  "aggregate_operation": false,
+  "exclude_from_totals": false,
+  "trafficking_evidence_level": "DIRECT_OR_INVESTIGATED_COMMERCIAL_INTENT",
+  "route_audit_status": "NO_DOCUMENTED_ROUTE",
+  "source_label": "www.simcarabinieri.it",
+  "source_url": "https://www.simcarabinieri.it/genova-sequestrate-dieci-borse-vintage-in-pelle-di-specie-protette-vendute-online/",
+  "taxon_text": "Peles de píton, crocodilo e varano; espécies não determinadas",
+  "localization_schema_version": 1,
+  "case_context_status": "PT_EN_ES_OSINT_REVIEWED",
+  "source_reconciliation_status": "TG_H_NOMINAL_CANONICAL_REVIEW_2026_11_30",
+  "ingestion_batch": "TG-H-2026-11-30-COORDINATOR-APPROVED",
+  "image_url": null,
+  "image_source_url": null,
+  "image_status": "NOT_VALIDATED",
+  "species_conservation_review": {
+    "review_date": "2026-11-30",
+    "records": [],
+    "policy": "Only source-attributed status for identified taxa; no inferred absence or unconfirmed identity."
+  },
+  "context_references": [
+    {
+      "id": "O",
+      "type": "case_source",
+      "label": "Incident source",
+      "url": "https://www.simcarabinieri.it/genova-sequestrate-dieci-borse-vintage-in-pelle-di-specie-protette-vendute-online/"
+    },
+    {
+      "id": "O",
+      "type": "case_source",
+      "label": "Incident source",
+      "url": "https://www.rainews.it/tgr/liguria/articoli/2026/11/sequestrate-a-genova-10-borse-di-specie-protette-in-vendita-online-b0ad5bce-dd2d-4e7c-8b39-24982416e2f3.html"
+    },
+    {
+      "id": "O",
+      "type": "case_source",
+      "label": "Incident source",
+      "url": "https://www.lavocedigenova.it/2026/11/27/leggi-notizia/argomenti/cronaca-5/articolo/borse-in-pelle-di-pitone-coccodrillo-e-varano-in-vendita-sui-social-scatta-il-sequestro-dei-carabi.html"
+    }
+  ],
+  "context_evidence_audit": {
+    "review_date": "2026-11-30",
+    "categories_present": [
+      "O"
+    ],
+    "no_forced_references": true,
+    "no_route_inference": true,
+    "trade_not_proven": false,
+    "source_case_notes": "Auditoria TG-H 29/11/2026: caso não identificado nominalmente nos 158 arquivos de novembro; 10 produtos de fauna, 0 contagem de animais inferível. Mesmo fato aparece em 3 veículos, sem venda efetiva nem rota documentada. Data de publicação como referência por falta de data operativa; não registrar 'dia 27' como certeza de apreensão. A verificação foi documental, sem renderização visual nativa da planilha disponível. Deduplicação nominal, sem comparação semântica integral."
+  },
+  "title_pt": "Carabinieri apreendem dez bolsas de peles de répteis ofertadas online em Gênova",
+  "location_label_pt": "Genova, Liguria, Itália",
+  "fauna_label_pt": "Peles de píton, crocodilo e varano; espécies não determinadas",
+  "taxon_text_pt": "Peles de píton, crocodilo e varano; espécies não determinadas",
+  "modal_label_pt": "Não informado",
+  "quantity_label_pt": "10 bolsas, não animais",
+  "quantity_note_pt": "Dia da apreensão desconhecido; 10 produtos, não indivíduos.",
+  "geographic_note_pt": "Referência aproximada da localidade; não ponto exato do fato.",
+  "card_text_pt": "Carabinieri apreendem dez bolsas de peles de répteis ofertadas online em Gênova. Dia da apreensão desconhecido; 10 produtos, não indivíduos.",
+  "context_pt": "[O/N] Em 27/11/2026, o sindicato dos Carabinieri e a imprensa italiana relataram que o Nucleo CITES de Gênova apreendeu dez bolsas usadas e vintage, anunciadas para venda no Facebook Marketplace, fabricadas com peles de píton, crocodilo e varano. Os investigadores haviam monitorado dezenas de anúncios e constataram a ausência dos documentos exigidos pelos regulamentos da UE nº 338/97 e nº 865/2006. Os produtos foram apreendidos penalmente com vista a eventual confisco, e os vendedores foram denunciados por suspeita de infrações à Lei italiana nº 150/1992. [I] O caso demonstra oferta comercial digital de artigos derivados de fauna protegida e risco de ausência de rastreabilidade também em bens usados. [N] O dia exato do ato de apreensão, a divisão das dez bolsas por tipo de pele, as espécies científicas, a origem dos animais, eventuais compradores, preços, transações concluídas e qualquer rota de importação/exportação NÃO foram divulgados. As dez unidades são PRODUTOS DERIVADOS, não dez animais; 'dezenas de anúncios' não equivalem a dezenas de apreensões. O procedimento está em fase de investigação, sem culpabilidade definitiva reconhecida. Dia da apreensão desconhecido; 10 produtos, não indivíduos.",
+  "route_audit_note_pt": "Sem rota documentada.",
+  "references_text_pt": "[O] https://www.simcarabinieri.it/genova-sequestrate-dieci-borse-vintage-in-pelle-di-specie-protette-vendute-online/ ; [O] https://www.rainews.it/tgr/liguria/articoli/2026/11/sequestrate-a-genova-10-borse-di-specie-protette-in-vendita-online-b0ad5bce-dd2d-4e7c-8b39-24982416e2f3.html ; [O] https://www.lavocedigenova.it/2026/11/27/leggi-notizia/argomenti/cronaca-5/articolo/borse-in-pelle-di-pitone-coccodrillo-e-varano-in-vendita-sui-social-scatta-il-sequestro-dei-carabi.html",
+  "title_en": "Carabinieri seize ten reptile-skin bags offered online in Genoa",
+  "location_label_en": "Genova, Liguria, Italy",
+  "fauna_label_en": "Python, crocodile and monitor lizard skins; species not determined",
+  "taxon_text_en": "Python, crocodile and monitor lizard skins; species not determined",
+  "modal_label_en": "Not reported",
+  "quantity_label_en": "10 bags, not animals",
+  "quantity_note_en": "Seizure day unknown; 10 products, not individuals.",
+  "geographic_note_en": "Approximate locality reference; not exact event site.",
+  "card_text_en": "Carabinieri seize ten reptile-skin bags offered online in Genoa. Seizure day unknown; 10 products, not individuals.",
+  "context_en": "[O/N] On 27 November 2026, an Italian Carabinieri association and local news outlets reported that the CITES unit in Genoa had seized ten second-hand or vintage handbags offered for sale on Facebook Marketplace, made from python, crocodile and monitor-lizard skins. Officers reviewed dozens of online listings and found that the articles lacked the documentation required under EU Regulations 338/97 and 865/2006. The ten products were seized as part of criminal proceedings pending any future confiscation, and the sellers were reported for suspected breaches of Italian Law 150/1992. [I] The case documents online commercial offers of protected wildlife-derived goods and potential traceability deficiencies even for used items. [N] The exact seizure date, breakdown of bags by skin type, scientific taxa, wildlife origin, buyers, prices, completed transactions and any cross-border movement were not disclosed. The count of ten refers to DERIVED PRODUCTS, not ten animals; 'dozens of advertisements' does not establish dozens of seizures. Suspects remain under investigation, with no final finding of guilt reported. Seizure day unknown; 10 products, not individuals.",
+  "route_audit_note_en": "No documented route.",
+  "references_text_en": "[O] https://www.simcarabinieri.it/genova-sequestrate-dieci-borse-vintage-in-pelle-di-specie-protette-vendute-online/ ; [O] https://www.rainews.it/tgr/liguria/articoli/2026/11/sequestrate-a-genova-10-borse-di-specie-protette-in-vendita-online-b0ad5bce-dd2d-4e7c-8b39-24982416e2f3.html ; [O] https://www.lavocedigenova.it/2026/11/27/leggi-notizia/argomenti/cronaca-5/articolo/borse-in-pelle-di-pitone-coccodrillo-e-varano-in-vendita-sui-social-scatta-il-sequestro-dei-carabi.html",
+  "title_es": "Carabinieri decomisan diez bolsos de piel de reptiles ofrecidos en línea en Génova",
+  "location_label_es": "Genova, Liguria, Italia",
+  "fauna_label_es": "Pieles de pitón, cocodrilo y varano; especies no determinadas",
+  "taxon_text_es": "Pieles de pitón, cocodrilo y varano; especies no determinadas",
+  "modal_label_es": "No informado",
+  "quantity_label_es": "10 bolsos, no animales",
+  "quantity_note_es": "Día de decomiso desconocido; 10 productos, no individuos.",
+  "geographic_note_es": "Referencia aproximada de localidad; no punto exacto del hecho.",
+  "card_text_es": "Carabinieri decomisan diez bolsos de piel de reptiles ofrecidos en línea en Génova. Día de decomiso desconocido; 10 productos, no individuos.",
+  "context_es": "[O/N] El 27/11/2026, una asociación de los Carabinieri y medios italianos informaron que el núcleo CITES de Génova decomisó diez bolsos usados o vintage ofrecidos a la venta en Facebook Marketplace, confeccionados con pieles de pitón, cocodrilo y varano. Los agentes examinaron decenas de anuncios y constataron la falta de la documentación exigida por los Reglamentos de la UE 338/97 y 865/2006. Los diez artículos fueron incautados penalmente con miras a una eventual confiscación y los vendedores fueron denunciados por presuntas infracciones de la Ley italiana 150/1992. [I] El caso documenta ofertas comerciales digitales de productos derivados de fauna protegida y un riesgo de falta de trazabilidad aun en artículos de segunda mano. [N] No se divulgaron el día exacto del decomiso, la distribución de los bolsos por tipo de piel, los taxones científicos, el origen de los animales, compradores, precios, ventas consumadas ni traslados internacionales. Los diez corresponden a PRODUCTOS DERIVADOS, no a diez animales; las 'decenas de anuncios' no representan decenas de decomisos. La investigación sigue abierta y no existe una declaración definitiva de culpabilidad. Día de decomiso desconocido; 10 productos, no individuos.",
+  "route_audit_note_es": "Sin ruta documentada.",
+  "references_text_es": "[O] https://www.simcarabinieri.it/genova-sequestrate-dieci-borse-vintage-in-pelle-di-specie-protette-vendute-online/ ; [O] https://www.rainews.it/tgr/liguria/articoli/2026/11/sequestrate-a-genova-10-borse-di-specie-protette-in-vendita-online-b0ad5bce-dd2d-4e7c-8b39-24982416e2f3.html ; [O] https://www.lavocedigenova.it/2026/11/27/leggi-notizia/argomenti/cronaca-5/articolo/borse-in-pelle-di-pitone-coccodrillo-e-varano-in-vendita-sui-social-scatta-il-sequestro-dei-carabi.html"
+}

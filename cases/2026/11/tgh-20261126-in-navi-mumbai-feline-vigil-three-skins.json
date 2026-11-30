@@ -1,0 +1,123 @@
+{
+  "id": "tgh-20261126-in-navi-mumbai-feline-vigil-three-skins",
+  "tgh_record_id": "TG-H-20261126-AS-IN-MH-FELINE-002",
+  "status": "VALIDATED",
+  "country": "Índia",
+  "country_code": "IN",
+  "region": "Ásia",
+  "event_date": "2026-11-26",
+  "event_end_date": null,
+  "event_date_precision": "day",
+  "publication_date": "2026-11-28",
+  "publication_date_precision": "day",
+  "date_role": "event",
+  "coordinates": {
+    "lat": 19.03,
+    "lon": 73.06
+  },
+  "coordinate_precision": "municipality_reference_generalized",
+  "georeference_method": "conservative_reference_coordinates",
+  "is_exact_seizure_position": false,
+  "fauna_groups_aggregated": [
+    "Mamíferos"
+  ],
+  "modal_primary": "Não informado",
+  "quantity_count": 3,
+  "quantity_kind": "wildlife_items",
+  "quantity_qualifier": "exact",
+  "quantity_by_group": {
+    "Mamíferos": 3
+  },
+  "quantity_unassigned": 0,
+  "aggregate_operation": false,
+  "exclude_from_totals": false,
+  "trafficking_evidence_level": "DIRECT_OR_INVESTIGATED_COMMERCIAL_INTENT",
+  "route_audit_status": "NO_DOCUMENTED_ROUTE",
+  "source_label": "www.pib.gov.in",
+  "source_url": "https://www.pib.gov.in/PressReleaseIframePage.aspx?PRID=2343015&lang=2&reg=48",
+  "taxon_text": "Felidae; atribuição preliminar a tigre, leopardo e guepardo, pendente de perícia",
+  "localization_schema_version": 1,
+  "case_context_status": "PT_EN_ES_OSINT_REVIEWED",
+  "source_reconciliation_status": "TG_H_NOMINAL_CANONICAL_REVIEW_2026_11_30",
+  "ingestion_batch": "TG-H-2026-11-30-COORDINATOR-APPROVED",
+  "image_url": null,
+  "image_source_url": null,
+  "image_status": "NOT_VALIDATED",
+  "species_conservation_review": {
+    "review_date": "2026-11-30",
+    "records": [],
+    "policy": "Only source-attributed status for identified taxa; no inferred absence or unconfirmed identity."
+  },
+  "context_references": [
+    {
+      "id": "O",
+      "type": "case_source",
+      "label": "Incident source",
+      "url": "https://www.pib.gov.in/PressReleaseIframePage.aspx?PRID=2343015&lang=2&reg=48"
+    },
+    {
+      "id": "O",
+      "type": "case_source",
+      "label": "Incident source",
+      "url": "https://www.pib.gov.in/PressReleasePage.aspx?PRID=2343015&lang=1&reg=48"
+    },
+    {
+      "id": "O",
+      "type": "case_source",
+      "label": "Incident source",
+      "url": "https://timesofindia.indiatimes.com/city/bhopal/madhya-pradesh-on-alert-after-dri-seizes-suspected-cheetah-skin-in-navi-mumbai-state-seeks-ntca-probe-to-verify-if-it-belonged-to-a-cheetah-brought-to-india-under-project-cheetah/amp_articleshow/136260615.cms"
+    },
+    {
+      "id": "O",
+      "type": "case_source",
+      "label": "Incident source",
+      "url": "https://www.indiatoday.in/india/story/dri-maharashtra-raids-two-litres-of-suspected-king-cobra-venom-tiger-leopard-and-cheetah-skins-seized-3049275-2026-11-28"
+    }
+  ],
+  "context_evidence_audit": {
+    "review_date": "2026-11-30",
+    "categories_present": [
+      "O"
+    ],
+    "no_forced_references": true,
+    "no_route_inference": true,
+    "trade_not_proven": false,
+    "source_case_notes": "Auditoria 29/11: 3 peles (2 Panvel + 1 Navi Mumbai), 3 detidos; mesmo PIB que Venom Shield, mas dois eventos, separados por data, locais, produtos e suspeitos. Teste de identificação pendente, nenhum vínculo provado com Projeto Cheetah; não classificar como tráfico internacional ou atribuir rota sem evidência. Deduplicação nominal, sem comparação semântica integral."
+  },
+  "title_pt": "Operação Feline Vigil apreende três peles suspeitas de grandes felinos",
+  "location_label_pt": "Panvel / Navi Mumbai, Maharashtra, Índia",
+  "fauna_label_pt": "Felidae; atribuição preliminar a tigre, leopardo e guepardo, pendente de perícia",
+  "taxon_text_pt": "Felidae; atribuição preliminar a tigre, leopardo e guepardo, pendente de perícia",
+  "modal_label_pt": "Não informado",
+  "quantity_label_pt": "3 peles, não animais vivos",
+  "quantity_note_pt": "Identificações preliminares; não indexar como espécies confirmadas.",
+  "geographic_note_pt": "Referência aproximada da localidade; não ponto exato do fato.",
+  "card_text_pt": "Operação Feline Vigil apreende três peles suspeitas de grandes felinos. Identificações preliminares; não indexar como espécies confirmadas.",
+  "context_pt": "[O] Em 26/11/2026, agentes da DRI da Índia conduziram a Operação Feline Vigil em Maharashtra, a partir de informações sobre tentativa de vender peles de animais protegidos pelas redes sociais. Na região de Panvel, interceptaram um investigado com duas peles aparentemente de tigre (*Panthera tigris*) e leopardo (*Panthera pardus*); buscas posteriores em um conjunto residencial de Navi Mumbai resultaram na apreensão de uma terceira pele SUSPEITA de guepardo (*Acinonyx jubatus*) e de uma carabina de pressão calibre .177. Três pessoas foram detidas e transferidas com os produtos ao Departamento Florestal de Maharashtra. [I] As identidades das três peles ainda são avaliações preliminares do DRI; não foram divulgados resultados genéticos, compradores, preços, vendas concluídas ou localidades de captura. Uma lesão na pele atribuída ao leopardo foi considerada possivelmente causada por disparo, sem prova definitiva. [N] Autoridades examinam se a pele atribuída ao guepardo tem alguma ligação com programas de reintrodução na Índia, hipótese ainda NÃO estabelecida. Não somar a operação aos dois litros apreendidos em Pune, pois são casos distintos. Identificações preliminares; não indexar como espécies confirmadas.",
+  "route_audit_note_pt": "Sem rota documentada.",
+  "references_text_pt": "[O] https://www.pib.gov.in/PressReleaseIframePage.aspx?PRID=2343015&lang=2&reg=48 ; [O] https://www.pib.gov.in/PressReleasePage.aspx?PRID=2343015&lang=1&reg=48 ; [O] https://timesofindia.indiatimes.com/city/bhopal/madhya-pradesh-on-alert-after-dri-seizes-suspected-cheetah-skin-in-navi-mumbai-state-seeks-ntca-probe-to-verify-if-it-belonged-to-a-cheetah-brought-to-india-under-project-cheetah/amp_articleshow/136260615.cms ; [O] https://www.indiatoday.in/india/story/dri-maharashtra-raids-two-litres-of-suspected-king-cobra-venom-tiger-leopard-and-cheetah-skins-seized-3049275-2026-11-28",
+  "title_en": "Operation Feline Vigil seizes three suspected big-cat skins",
+  "location_label_en": "Panvel / Navi Mumbai, Maharashtra, India",
+  "fauna_label_en": "Felidae; preliminary attribution to tiger, leopard and cheetah, pending forensic identification",
+  "taxon_text_en": "Felidae; preliminary attribution to tiger, leopard and cheetah, pending forensic identification",
+  "modal_label_en": "Not reported",
+  "quantity_label_en": "3 skins, not live animals",
+  "quantity_note_en": "Preliminary identifications; do not index as confirmed species.",
+  "geographic_note_en": "Approximate locality reference; not exact event site.",
+  "card_text_en": "Operation Feline Vigil seizes three suspected big-cat skins. Preliminary identifications; do not index as confirmed species.",
+  "context_en": "[O] On 26 November 2026, India's Directorate of Revenue Intelligence conducted Operation Feline Vigil in Maharashtra on intelligence about attempted online sales of protected wildlife trophies. An individual was intercepted near Panvel carrying two skins APPARENTLY of tiger (*Panthera tigris*) and leopard (*Panthera pardus*); a later search of residential premises in Navi Mumbai uncovered a third skin SUSPECTED to be cheetah (*Acinonyx jubatus*) and a .177-calibre air rifle. Three people and the materials were handed over to Maharashtra Forest Department. [I] Taxonomic identification remains preliminary; no forensic results, buyers, prices, completed sales, capture sites or trafficking route were reported. A suspected gunshot mark on the alleged leopard skin is not proof of its origin. [N] Authorities are examining, not establishing, a possible link between the suspected cheetah skin and India's reintroduction programme. These are THREE wildlife-derived skins from one case, not three live animals and not part of Operation Venom Shield on 25 November. Preliminary identifications; do not index as confirmed species.",
+  "route_audit_note_en": "No documented route.",
+  "references_text_en": "[O] https://www.pib.gov.in/PressReleaseIframePage.aspx?PRID=2343015&lang=2&reg=48 ; [O] https://www.pib.gov.in/PressReleasePage.aspx?PRID=2343015&lang=1&reg=48 ; [O] https://timesofindia.indiatimes.com/city/bhopal/madhya-pradesh-on-alert-after-dri-seizes-suspected-cheetah-skin-in-navi-mumbai-state-seeks-ntca-probe-to-verify-if-it-belonged-to-a-cheetah-brought-to-india-under-project-cheetah/amp_articleshow/136260615.cms ; [O] https://www.indiatoday.in/india/story/dri-maharashtra-raids-two-litres-of-suspected-king-cobra-venom-tiger-leopard-and-cheetah-skins-seized-3049275-2026-11-28",
+  "title_es": "Operación Feline Vigil decomisa tres presuntas pieles de grandes felinos",
+  "location_label_es": "Panvel / Navi Mumbai, Maharashtra, India",
+  "fauna_label_es": "Felidae; atribución preliminar a tigre, leopardo y guepardo, pendiente de peritaje",
+  "taxon_text_es": "Felidae; atribución preliminar a tigre, leopardo y guepardo, pendiente de peritaje",
+  "modal_label_es": "No informado",
+  "quantity_label_es": "3 pieles, no animales vivos",
+  "quantity_note_es": "Identificaciones preliminares; no indexar como especies confirmadas.",
+  "geographic_note_es": "Referencia aproximada de localidad; no punto exacto del hecho.",
+  "card_text_es": "Operación Feline Vigil decomisa tres presuntas pieles de grandes felinos. Identificaciones preliminares; no indexar como especies confirmadas.",
+  "context_es": "[O] El 26/11/2026, la DRI de India ejecutó la Operación Feline Vigil en Maharashtra tras recibir información sobre intentos de vender trofeos de fauna protegida en redes sociales. En Panvel se interceptó a una persona con dos pieles APARENTEMENTE de tigre (*Panthera tigris*) y leopardo (*Panthera pardus*); una inspección posterior de una residencia en Navi Mumbai permitió incautar una tercera piel PRESUNTAMENTE de guepardo (*Acinonyx jubatus*) y un rifle de aire calibre .177. Tres personas y el material quedaron a disposición de la autoridad forestal. [I] La identificación taxonómica es preliminar, sin análisis genético publicado, compradores, precios, ventas consumadas, lugares de captura ni ruta probada. Una posible marca de disparo en la piel atribuida al leopardo no prueba el origen. [N] Las autoridades investigan, pero NO han confirmado, si la supuesta piel de guepardo procede del programa de reintroducción. Son TRES productos derivados de un solo caso, no tres animales vivos, y no pertenecen a la Operación Venom Shield del día anterior. Identificaciones preliminares; no indexar como especies confirmadas.",
+  "route_audit_note_es": "Sin ruta documentada.",
+  "references_text_es": "[O] https://www.pib.gov.in/PressReleaseIframePage.aspx?PRID=2343015&lang=2&reg=48 ; [O] https://www.pib.gov.in/PressReleasePage.aspx?PRID=2343015&lang=1&reg=48 ; [O] https://timesofindia.indiatimes.com/city/bhopal/madhya-pradesh-on-alert-after-dri-seizes-suspected-cheetah-skin-in-navi-mumbai-state-seeks-ntca-probe-to-verify-if-it-belonged-to-a-cheetah-brought-to-india-under-project-cheetah/amp_articleshow/136260615.cms ; [O] https://www.indiatoday.in/india/story/dri-maharashtra-raids-two-litres-of-suspected-king-cobra-venom-tiger-leopard-and-cheetah-skins-seized-3049275-2026-11-28"
+}

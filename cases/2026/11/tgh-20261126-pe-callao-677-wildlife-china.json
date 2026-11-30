@@ -1,0 +1,130 @@
+{
+  "id": "tgh-20261126-pe-callao-677-wildlife-china",
+  "tgh_record_id": "TG-H-20261126-AM-PE-LIMA677-001",
+  "status": "VALIDATED",
+  "country": "Peru",
+  "country_code": "PE",
+  "region": "Américas",
+  "event_date": "2026-11-26",
+  "event_end_date": null,
+  "event_date_precision": "day",
+  "publication_date": "2026-11-27",
+  "publication_date_precision": "day",
+  "date_role": "event",
+  "coordinates": {
+    "lat": -12.02,
+    "lon": -77.11
+  },
+  "coordinate_precision": "airport_reference_generalized",
+  "georeference_method": "conservative_reference_coordinates",
+  "is_exact_seizure_position": false,
+  "fauna_groups_aggregated": [
+    "Invertebrados",
+    "Répteis"
+  ],
+  "modal_primary": "Aéreo",
+  "quantity_count": 677,
+  "quantity_kind": "animals",
+  "quantity_qualifier": "exact",
+  "quantity_by_group": {
+    "Invertebrados": 670,
+    "Répteis": 7
+  },
+  "quantity_unassigned": 0,
+  "aggregate_operation": false,
+  "exclude_from_totals": false,
+  "trafficking_evidence_level": "DIRECT_OR_INVESTIGATED_COMMERCIAL_INTENT",
+  "route_audit_status": "DOCUMENTED_ATTRIBUTED_MOVEMENT_WITH_LIMITS",
+  "source_label": "ebs.publicnow.com",
+  "source_url": "https://ebs.publicnow.com/view/602B44F0AA7EF6E13EE7480777401767056A2B97",
+  "taxon_text": "386 tarântulas (incluindo *Pamphobeteus antinous*), 166 centopeias, 112 escorpiões, 7 lagartixas e 6 formigas mortas",
+  "localization_schema_version": 1,
+  "case_context_status": "PT_EN_ES_OSINT_REVIEWED",
+  "source_reconciliation_status": "TG_H_NOMINAL_CANONICAL_REVIEW_2026_11_30",
+  "ingestion_batch": "TG-H-2026-11-30-COORDINATOR-APPROVED",
+  "image_url": null,
+  "image_source_url": null,
+  "image_status": "NOT_VALIDATED",
+  "species_conservation_review": {
+    "review_date": "2026-11-30",
+    "records": [
+      {
+        "name": "Pamphobeteus antinous"
+      }
+    ],
+    "policy": "Only source-attributed status for identified taxa; no inferred absence or unconfirmed identity."
+  },
+  "context_references": [
+    {
+      "id": "O",
+      "type": "case_source",
+      "label": "Incident source",
+      "url": "https://ebs.publicnow.com/view/602B44F0AA7EF6E13EE7480777401767056A2B97"
+    },
+    {
+      "id": "O",
+      "type": "case_source",
+      "label": "Incident source",
+      "url": "https://rpp.pe/peru/accidentes/jorge-chavez-detienen-a-dos-ciudadanos-chinos-que-pretendian-llevarse-677-animales-silvestres-vivos-ocultos-en-maletas-noticia-1720322"
+    },
+    {
+      "id": "O",
+      "type": "case_source",
+      "label": "Incident source",
+      "url": "https://www.abs-cbn.com/news/world/2026/11/28/peru-finds-677-live-tarantulas-scorpions-and-centipedes-in-travelers-luggage-1053"
+    },
+    {
+      "id": "N",
+      "type": "context_source",
+      "label": "TG-H contextual source",
+      "url": "https://soynuevaprensadigital.com/npd/hallan-677-animales-vivos-ocultos-en-las-maletas-de-dos-ciudadanos-chinos-en-el-aeropuerto-de-lima/"
+    }
+  ],
+  "context_evidence_audit": {
+    "review_date": "2026-11-30",
+    "categories_present": [
+      "O",
+      "N"
+    ],
+    "no_forced_references": true,
+    "no_route_inference": true,
+    "trade_not_proven": false,
+    "source_case_notes": "Auditoria TG-H em 29/11/2026: 386+166+112+7+6=677. Seis formigas mortas = 671 animais vivos. Uma apreensão de 26/11 e divulgação posterior. Mercado de US$100 mil é estimativa e não preço comprovado. Conexão Paris indicada pela Reuters apenas. Sem documento de origem legal ou exportação, indício comercial consistente; rota não publicada. Deduplicação nominal, sem comparação semântica integral."
+  },
+  "title_pt": "Serfor e Aduanas interceptam 677 animais em bagagem destinada à China",
+  "location_label_pt": "Aeroporto Jorge Chávez, Callao, Peru",
+  "fauna_label_pt": "386 tarântulas (incluindo *Pamphobeteus antinous*), 166 centopeias, 112 escorpiões, 7 lagartixas e 6 formigas mortas",
+  "taxon_text_pt": "386 tarântulas (incluindo *Pamphobeteus antinous*), 166 centopeias, 112 escorpiões, 7 lagartixas e 6 formigas mortas",
+  "modal_label_pt": "Aéreo",
+  "quantity_label_pt": "677 indivíduos: 671 vivos e 6 mortos",
+  "quantity_note_pt": "Um lote: seis formigas mortas incluídas nos 677.",
+  "geographic_note_pt": "Referência aproximada da localidade; não ponto exato do fato.",
+  "card_text_pt": "Serfor e Aduanas interceptam 677 animais em bagagem destinada à China. Um lote: seis formigas mortas incluídas nos 677.",
+  "context_pt": "[O] Em 26/11/2026, aproximadamente às 16h, o Serfor e a Aduana Aérea interceptaram no Aeroporto Internacional Jorge Chávez, em Callao/Lima, duas malas que continham 677 exemplares de fauna silvestre destinados a uma tentativa de exportação à China. O lote incluía 386 tarântulas, 166 centopeias, 112 escorpiões, sete lagartixas e seis formigas já mortas; portanto 671 exemplares estavam vivos e seis mortos. Dois passageiros foram detidos e passaram a ser investigados pela Fiscalía Especializada en Materia Ambiental. Os animais estavam escondidos em sacos de plástico e recipientes; valor preliminar estimado pelo Serfor em US$ 100 mil. [O/I] O órgão atribuiu procedência a várias regiões peruanas, incluindo Madre de Dios, Loreto, Junín, Cajamarca e Tumbes, mas não documentou captura individual por região. Entre as tarântulas foi citada Pamphobeteus antinous, classificada como Vulnerável pela legislação nacional peruana; isso não implica que todas as 386 sejam dessa espécie ou que a classificação seja automaticamente equivalente à lista global IUCN. [N] A Reuters relatou itinerário pretendido Lima–Paris–China; a carga foi interceptada antes do embarque, logo a rota é tentativa, não trânsito comprovado por Paris. Distinguir esta apreensão da ocorrida em 04/11, em que milhares de tarântulas foram interceptadas com outros viajantes. Um lote: seis formigas mortas incluídas nos 677.",
+  "route_audit_note_pt": "China: destino pretendido, não viagem concluída.",
+  "references_text_pt": "[O] https://ebs.publicnow.com/view/602B44F0AA7EF6E13EE7480777401767056A2B97 ; [O] https://rpp.pe/peru/accidentes/jorge-chavez-detienen-a-dos-ciudadanos-chinos-que-pretendian-llevarse-677-animales-silvestres-vivos-ocultos-en-maletas-noticia-1720322 ; [O] https://www.abs-cbn.com/news/world/2026/11/28/peru-finds-677-live-tarantulas-scorpions-and-centipedes-in-travelers-luggage-1053 ; [N] https://soynuevaprensadigital.com/npd/hallan-677-animales-vivos-ocultos-en-las-maletas-de-dos-ciudadanos-chinos-en-el-aeropuerto-de-lima/",
+  "title_en": "Serfor and Customs intercept 677 animals in baggage bound for China",
+  "location_label_en": "Aeroporto Jorge Chávez, Callao, Peru",
+  "fauna_label_en": "386 tarantulas (including *Pamphobeteus antinous*), 166 centipedes, 112 scorpions, 7 geckos and 6 dead ants",
+  "taxon_text_en": "386 tarantulas (including *Pamphobeteus antinous*), 166 centipedes, 112 scorpions, 7 geckos and 6 dead ants",
+  "modal_label_en": "Air",
+  "quantity_label_en": "677 individuals: 671 alive and 6 dead",
+  "quantity_note_en": "One lot: six dead ants included in 677.",
+  "geographic_note_en": "Approximate locality reference; not exact event site.",
+  "card_text_en": "Serfor and Customs intercept 677 animals in baggage bound for China. One lot: six dead ants included in 677.",
+  "context_en": "[O] On 26 November 2026 at approximately 16:00, Peru's Serfor and air customs intercepted two suitcases containing 677 wildlife specimens at Jorge Chávez International Airport in Callao/Lima, as two travellers attempted to export them to China. The consignment comprised 386 tarantulas, 166 centipedes, 112 scorpions, seven lizards and six ants that were already dead: 671 live specimens plus six dead, not 677 living animals. The passengers were detained and are under investigation by environmental prosecutors. The animals were concealed in bags and plastic containers; Serfor estimated the cargo's potential market value at US$100,000. [O/I] Officials cited several Peruvian regions, including Madre de Dios, Loreto, Junín, Cajamarca and Tumbes, as sources for parts of the consignment, without specimen-level collection evidence. One identified tarantula taxon, Pamphobeteus antinous, is listed as Vulnerable under Peruvian national legislation; the classification does not apply automatically to every tarantula or establish its global IUCN status. [N] Reuters described the planned Lima–Paris–China journey; the animals were intercepted before departure, so Paris was only an intended connection. This is separate from the 4 November seizure involving European passengers and thousands of tarantulas. One lot: six dead ants included in 677.",
+  "route_audit_note_en": "China: intended destination, not completed movement.",
+  "references_text_en": "[O] https://ebs.publicnow.com/view/602B44F0AA7EF6E13EE7480777401767056A2B97 ; [O] https://rpp.pe/peru/accidentes/jorge-chavez-detienen-a-dos-ciudadanos-chinos-que-pretendian-llevarse-677-animales-silvestres-vivos-ocultos-en-maletas-noticia-1720322 ; [O] https://www.abs-cbn.com/news/world/2026/11/28/peru-finds-677-live-tarantulas-scorpions-and-centipedes-in-travelers-luggage-1053 ; [N] https://soynuevaprensadigital.com/npd/hallan-677-animales-vivos-ocultos-en-las-maletas-de-dos-ciudadanos-chinos-en-el-aeropuerto-de-lima/",
+  "title_es": "Serfor y Aduanas interceptan 677 animales en equipaje con destino a China",
+  "location_label_es": "Aeroporto Jorge Chávez, Callao, Perú",
+  "fauna_label_es": "386 tarántulas (incluida *Pamphobeteus antinous*), 166 ciempiés, 112 escorpiones, 7 lagartijas y 6 hormigas muertas",
+  "taxon_text_es": "386 tarántulas (incluida *Pamphobeteus antinous*), 166 ciempiés, 112 escorpiones, 7 lagartijas y 6 hormigas muertas",
+  "modal_label_es": "Aéreo",
+  "quantity_label_es": "677 individuos: 671 vivos y 6 muertos",
+  "quantity_note_es": "Un lote: seis hormigas muertas incluidas en 677.",
+  "geographic_note_es": "Referencia aproximada de localidad; no punto exacto del hecho.",
+  "card_text_es": "Serfor y Aduanas interceptan 677 animales en equipaje con destino a China. Un lote: seis hormigas muertas incluidas en 677.",
+  "context_es": "[O] El 26/11/2026, aproximadamente a las 16:00, Serfor y Aduanas Aéreo intervinieron dos maletas con 677 ejemplares de fauna silvestre en el Aeropuerto Internacional Jorge Chávez, Callao/Lima, cuando dos pasajeros intentaban exportarlos a China. El cargamento contenía 386 tarántulas, 166 ciempiés, 112 escorpiones, siete lagartijas y seis hormigas ya muertas: 671 ejemplares vivos y seis muertos, no 677 vivos. Los pasajeros fueron detenidos y son investigados por la Fiscalía Especializada en Materia Ambiental. Los especímenes estaban ocultos en bolsas y recipientes plásticos; Serfor estimó su valor potencial en US$100.000. [O/I] Se mencionaron Madre de Dios, Loreto, Junín, Cajamarca y Tumbes como regiones de procedencia, sin evidencia de captura individual de cada espécimen. Una especie de tarántula identificada, Pamphobeteus antinous, figura como Vulnerable en la normativa peruana; eso no significa que todas las tarántulas sean de esa especie ni determina automáticamente su categoría global UICN. [N] Según Reuters, el itinerario previsto era Lima–París–China, pero la carga fue interceptada antes de salir, por lo que París es solo una conexión prevista. La incautación es diferente de la ocurrida el 4 de noviembre, con otros pasajeros y miles de tarántulas. Un lote: seis hormigas muertas incluidas en 677.",
+  "route_audit_note_es": "China: destino previsto, no desplazamiento realizado.",
+  "references_text_es": "[O] https://ebs.publicnow.com/view/602B44F0AA7EF6E13EE7480777401767056A2B97 ; [O] https://rpp.pe/peru/accidentes/jorge-chavez-detienen-a-dos-ciudadanos-chinos-que-pretendian-llevarse-677-animales-silvestres-vivos-ocultos-en-maletas-noticia-1720322 ; [O] https://www.abs-cbn.com/news/world/2026/11/28/peru-finds-677-live-tarantulas-scorpions-and-centipedes-in-travelers-luggage-1053 ; [N] https://soynuevaprensadigital.com/npd/hallan-677-animales-vivos-ocultos-en-las-maletas-de-dos-ciudadanos-chinos-en-el-aeropuerto-de-lima/"
+}

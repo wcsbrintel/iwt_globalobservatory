@@ -1,0 +1,124 @@
+{
+  "id": "tgh-20260325-br-formiga-626-exotic-birds",
+  "tgh_record_id": "TG-H-202603-BR-MG-FORMIGA-004",
+  "status": "VALIDATED",
+  "country": "Brasil",
+  "country_code": "BR",
+  "region": "Américas",
+  "event_date": null,
+  "event_end_date": null,
+  "event_date_precision": "month",
+  "publication_date": "2026-03-25",
+  "publication_date_precision": "day",
+  "date_role": "publication_only",
+  "coordinates": {
+    "lat": -20.46,
+    "lon": -45.43
+  },
+  "coordinate_precision": "municipality_reference_generalized",
+  "georeference_method": "conservative_reference_coordinates",
+  "is_exact_seizure_position": false,
+  "fauna_groups_aggregated": [
+    "Aves"
+  ],
+  "modal_primary": "Cativeiro irregular",
+  "quantity_count": 626,
+  "quantity_kind": "animals",
+  "quantity_qualifier": "exact",
+  "quantity_by_group": {
+    "Aves": 626
+  },
+  "quantity_unassigned": 0,
+  "aggregate_operation": false,
+  "exclude_from_totals": false,
+  "trafficking_evidence_level": "DIRECT_OR_INVESTIGATED_COMMERCIAL_INTENT",
+  "route_audit_status": "NO_DOCUMENTED_ROUTE",
+  "source_label": "ultimasnoticias.inf.br",
+  "source_url": "https://ultimasnoticias.inf.br/noticia/megaoperacao-ambiental-pm-apreende-626-aves-e-aplica-multa-milionaria-em-formiga/",
+  "taxon_text": "Aves silvestres exóticas; espécies não individualizadas",
+  "localization_schema_version": 1,
+  "case_context_status": "PT_EN_ES_OSINT_REVIEWED",
+  "source_reconciliation_status": "TG_H_NOMINAL_CANONICAL_REVIEW_2026_11_30",
+  "ingestion_batch": "TG-H-2026-11-30-COORDINATOR-APPROVED",
+  "image_url": null,
+  "image_source_url": null,
+  "image_status": "NOT_VALIDATED",
+  "species_conservation_review": {
+    "review_date": "2026-11-30",
+    "records": [],
+    "policy": "Only source-attributed status for identified taxa; no inferred absence or unconfirmed identity."
+  },
+  "context_references": [
+    {
+      "id": "O",
+      "type": "case_source",
+      "label": "Incident source",
+      "url": "https://ultimasnoticias.inf.br/noticia/megaoperacao-ambiental-pm-apreende-626-aves-e-aplica-multa-milionaria-em-formiga/"
+    },
+    {
+      "id": "O",
+      "type": "case_source",
+      "label": "Incident source",
+      "url": "https://agoracomvoce.com.br/noticia/policia-apreende-626-aves-exoticas-e-aplica-multa-de-r-41-milhoes-em-formiga"
+    },
+    {
+      "id": "O",
+      "type": "case_source",
+      "label": "Incident source",
+      "url": "https://folharegionaljornal.com.br/tag/multa/"
+    },
+    {
+      "id": "N",
+      "type": "context_source",
+      "label": "TG-H contextual source",
+      "url": "https://www.correio24horas.com.br/brasil/mais-de-600-aves-sao-encontradas-em-cativeiro-ilegal-e-multa-ultrapassa-r-4-milhoes-0326"
+    }
+  ],
+  "context_evidence_audit": {
+    "review_date": "2026-11-30",
+    "categories_present": [
+      "O",
+      "N"
+    ],
+    "no_forced_references": true,
+    "no_route_inference": true,
+    "trade_not_proven": false,
+    "source_case_notes": "Segunda rebusca 27/11/2026. Necessário obter release original da PMMG/BO antes de fixar dia do fato e lista taxonômica. Sem evidência de importação/exportação, compradores, transações individuais ou rota. Não converter menção genérica a CITES em status de ameaça de todos os exemplares. Fonte primária não localizada em domínio oficial. Deduplicação nominal, sem comparação semântica integral."
+  },
+  "title_pt": "Fiscalização apreende 626 aves em empreendimento comercial irregular em Formiga",
+  "location_label_pt": "Formiga, Minas Gerais, Brasil",
+  "fauna_label_pt": "Aves silvestres exóticas; espécies não individualizadas",
+  "taxon_text_pt": "Aves silvestres exóticas; espécies não individualizadas",
+  "modal_label_pt": "Cativeiro irregular",
+  "quantity_label_pt": "626 aves",
+  "quantity_note_pt": "Dia exato divergente; 25/03 é publicação.",
+  "geographic_note_pt": "Referência aproximada da localidade; não ponto exato do fato.",
+  "card_text_pt": "Fiscalização apreende 626 aves em empreendimento comercial irregular em Formiga. Dia exato divergente; 25/03 é publicação.",
+  "context_pt": "[O] Reportagens de 25/03/2026, atribuindo os dados à Polícia Militar de Meio Ambiente de Minas Gerais, informam a apreensão de 626 aves em um empreendimento no bairro São Luiz, Formiga/MG. A fiscalização identificou manutenção de aves para fins comerciais sem autorização ambiental e sem comprovação de origem; as atividades foram suspensas e foi imposta multa administrativa de R$ 4.159.058,86. [N] A data operacional não está conciliada: Últimas Notícias informa ações em 13 e 18/03, enquanto Jornal Agora e Folha Regional descrevem apreensão na terça-feira 24/03. Tratar como uma única ocorrência de março, sem duplicar os 626 indivíduos. [I] Fontes secundárias afirmam que algumas aves pertenceriam a espécies abrangidas pela CITES; não fornecem a lista taxonômica, o respectivo apêndice para cada ave, licenças de comércio internacional ou deslocamento transfronteiriço. A finalidade comercial não comprova transações de cada espécime, valores de venda, clientes, fornecedores ou rotas de captura. A cifra monetária corresponde a penalidade administrativa e não a valor de mercado. Dia exato divergente; 25/03 é publicação.",
+  "route_audit_note_pt": "Sem rota documentada.",
+  "references_text_pt": "[O] https://ultimasnoticias.inf.br/noticia/megaoperacao-ambiental-pm-apreende-626-aves-e-aplica-multa-milionaria-em-formiga/ ; [O] https://agoracomvoce.com.br/noticia/policia-apreende-626-aves-exoticas-e-aplica-multa-de-r-41-milhoes-em-formiga ; [O] https://folharegionaljornal.com.br/tag/multa/ ; [N] https://www.correio24horas.com.br/brasil/mais-de-600-aves-sao-encontradas-em-cativeiro-ilegal-e-multa-ultrapassa-r-4-milhoes-0326",
+  "title_en": "Inspection seizes 626 birds at an irregular commercial establishment in Formiga",
+  "location_label_en": "Formiga, Minas Gerais, Brazil",
+  "fauna_label_en": "Exotic wild birds; species not specified",
+  "taxon_text_en": "Exotic wild birds; species not specified",
+  "modal_label_en": "Illegal captivity",
+  "quantity_label_en": "626 birds",
+  "quantity_note_en": "Exact day disputed; 25 March is publication date.",
+  "geographic_note_en": "Approximate locality reference; not exact event site.",
+  "card_text_en": "Inspection seizes 626 birds at an irregular commercial establishment in Formiga. Exact day disputed; 25 March is publication date.",
+  "context_en": "[O] Local reports dated 25 March 2026, attributing the findings to Minas Gerais Environmental Military Police, describe the seizure of 626 birds at a business in the São Luiz neighbourhood of Formiga, Minas Gerais. Officers identified birds kept for commercial purposes without the required environmental authorisations or proof of lawful origin; operations were suspended and an administrative fine of BRL 4,159,058.86 was assessed. [N] The operational dates conflict: Últimas Notícias reports inspections on 13 and 18 March, whereas Jornal Agora and Folha Regional describe a seizure on Tuesday 24 March. Treat these accounts as one March event and do not double-count the 626 birds. [I] Secondary reporting says some birds belonged to CITES-listed species, but does not identify the individual taxa, their listing categories, trade permits or any international movement. Commercial purpose does not establish actual sales of each specimen, prices, customers, suppliers or capture routes. The amount reported is an administrative penalty, not a wildlife transaction value. Exact day disputed; 25 March is publication date.",
+  "route_audit_note_en": "No documented route.",
+  "references_text_en": "[O] https://ultimasnoticias.inf.br/noticia/megaoperacao-ambiental-pm-apreende-626-aves-e-aplica-multa-milionaria-em-formiga/ ; [O] https://agoracomvoce.com.br/noticia/policia-apreende-626-aves-exoticas-e-aplica-multa-de-r-41-milhoes-em-formiga ; [O] https://folharegionaljornal.com.br/tag/multa/ ; [N] https://www.correio24horas.com.br/brasil/mais-de-600-aves-sao-encontradas-em-cativeiro-ilegal-e-multa-ultrapassa-r-4-milhoes-0326",
+  "title_es": "Fiscalización decomisa 626 aves en establecimiento comercial irregular en Formiga",
+  "location_label_es": "Formiga, Minas Gerais, Brasil",
+  "fauna_label_es": "Aves silvestres exóticas; especies no individualizadas",
+  "taxon_text_es": "Aves silvestres exóticas; especies no individualizadas",
+  "modal_label_es": "Cautiverio irregular",
+  "quantity_label_es": "626 aves",
+  "quantity_note_es": "Día exacto divergente; 25/03 es publicación.",
+  "geographic_note_es": "Referencia aproximada de localidad; no punto exacto del hecho.",
+  "card_text_es": "Fiscalización decomisa 626 aves en establecimiento comercial irregular en Formiga. Día exacto divergente; 25/03 es publicación.",
+  "context_es": "[O] Reportajes del 25/03/2026, que atribuyen la información a la Policía Militar Ambiental de Minas Gerais, registran el decomiso de 626 aves en un establecimiento del barrio São Luiz, Formiga/MG. Los agentes detectaron aves mantenidas con fines comerciales sin autorizaciones ambientales ni documentación de procedencia legal; se suspendieron las actividades y se impuso una multa administrativa de R$ 4.159.058,86. [N] Las fechas operativas discrepan: Últimas Notícias informa actuaciones el 13 y 18 de marzo, mientras Jornal Agora y Folha Regional describen un decomiso el martes 24 de marzo. Son relatos del mismo caso de marzo; no se deben contar dos veces las 626 aves. [I] La prensa afirma que algunas aves pertenecen a especies incluidas en la CITES, pero no identifica taxones, categoría de listado de cada ejemplar, permisos ni movimientos internacionales. La finalidad comercial no confirma ventas individuales, precios, compradores, proveedores ni rutas de captura. El monto divulgado es una sanción administrativa y no el valor comercial de los animales. Día exacto divergente; 25/03 es publicación.",
+  "route_audit_note_es": "Sin ruta documentada.",
+  "references_text_es": "[O] https://ultimasnoticias.inf.br/noticia/megaoperacao-ambiental-pm-apreende-626-aves-e-aplica-multa-milionaria-em-formiga/ ; [O] https://agoracomvoce.com.br/noticia/policia-apreende-626-aves-exoticas-e-aplica-multa-de-r-41-milhoes-em-formiga ; [O] https://folharegionaljornal.com.br/tag/multa/ ; [N] https://www.correio24horas.com.br/brasil/mais-de-600-aves-sao-encontradas-em-cativeiro-ilegal-e-multa-ultrapassa-r-4-milhoes-0326"
+}

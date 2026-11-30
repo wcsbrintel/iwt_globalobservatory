@@ -1,6 +1,6 @@
 {
   "schema_version": "1.0",
-  "updated_at": "2026-11-23",
+  "updated_at": "2026-11-30",
   "audited_through": "2026-10-28",
   "base_rule": "Render only movements or corridors explicitly documented in a source or explicitly attributed in the case record. Never infer an origin, destination, intermediate stop, direction, or criminal linkage from species range, nationality, geography, or contextual/historical material.",
   "rendering": {
@@ -15344,6 +15344,82 @@
       "route_scope": "DOCUMENTED_POSTAL_DISPATCH_COUNTRY_TO_RECEIVING_CITY_NO_STOPS",
       "geometry_is_schematic": true,
       "source_evidence_type": "documented_country_origin_city_destination_generalized"
+    },
+    {
+      "id": "tgh-20261126-pe-callao-677-wildlife-china-r01",
+      "event_match": {
+        "event_id": "tgh-20261126-pe-callao-677-wildlife-china"
+      },
+      "status": "DOCUMENTED",
+      "route_type": "planned_movement",
+      "direction": "forward",
+      "line_style": "solid",
+      "label_pt": "Callao → China (destino pretendido)",
+      "label_en": "Callao → China (intended destination)",
+      "label_es": "Callao → China (destino previsto)",
+      "segments": [
+        {
+          "from": {
+            "name": "Aeroporto Jorge Chávez, Callao",
+            "country": "Peru",
+            "lat": -12.02,
+            "lon": -77.11,
+            "precision": "airport_reference_generalized"
+          },
+          "to": {
+            "name": "China (referência nacional)",
+            "country": "China",
+            "lat": 35.86,
+            "lon": 104.2,
+            "precision": "country_reference_generalized"
+          }
+        }
+      ],
+      "evidence_pt": "China: destino pretendido, não viagem concluída.",
+      "evidence_en": "China: intended destination, not completed movement.",
+      "evidence_es": "China: destino previsto, no desplazamiento realizado.",
+      "source_label": "Incident source",
+      "source_url": "https://ebs.publicnow.com/view/602B44F0AA7EF6E13EE7480777401767056A2B97",
+      "geometry_is_schematic": true,
+      "route_scope": "intended_destination_only"
+    },
+    {
+      "id": "tgh-20261128-co-magangue-2106-caimans-r01",
+      "event_match": {
+        "event_id": "tgh-20261128-co-magangue-2106-caimans"
+      },
+      "status": "DOCUMENTED",
+      "route_type": "planned_movement",
+      "direction": "forward",
+      "line_style": "solid",
+      "label_pt": "Magangué → Barranquilla (destino pretendido)",
+      "label_en": "Magangué → Barranquilla (intended destination)",
+      "label_es": "Magangué → Barranquilla (destino previsto)",
+      "segments": [
+        {
+          "from": {
+            "name": "Magangué",
+            "country": "Colômbia",
+            "lat": 9.24,
+            "lon": -74.75,
+            "precision": "municipality_reference_generalized"
+          },
+          "to": {
+            "name": "Barranquilla",
+            "country": "Colômbia",
+            "lat": 10.98,
+            "lon": -74.8,
+            "precision": "municipality_reference_generalized"
+          }
+        }
+      ],
+      "evidence_pt": "Barranquilla: destino pretendido atribuído à inteligência policial.",
+      "evidence_en": "Barranquilla: intended destination attributed to police intelligence.",
+      "evidence_es": "Barranquilla: destino previsto atribuido a inteligencia policial.",
+      "source_label": "Incident source",
+      "source_url": "https://caracol.com.co/2026/11/28/operativo-policial-permitio-rescate-de-2106-babillas-en-bolivar-hay-cuatro-capturas/",
+      "geometry_is_schematic": true,
+      "route_scope": "intended_destination_only"
     }
   ],
   "network_context": [

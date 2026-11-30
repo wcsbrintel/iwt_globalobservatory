@@ -1,0 +1,137 @@
+{
+  "id": "tgh-20260327-br-acre-700kg-fish",
+  "tgh_record_id": "TG-H-20260327-BR-AC-PESCADO700-001",
+  "status": "VALIDATED",
+  "country": "Brasil",
+  "country_code": "BR",
+  "region": "Américas",
+  "event_date": "2026-03-27",
+  "event_end_date": null,
+  "event_date_precision": "day",
+  "publication_date": "2026-03-30",
+  "publication_date_precision": "day",
+  "date_role": "event",
+  "coordinates": {
+    "lat": -9.07,
+    "lon": -70.52
+  },
+  "coordinate_precision": "state_reference_generalized",
+  "georeference_method": "conservative_reference_coordinates",
+  "is_exact_seizure_position": false,
+  "fauna_groups_aggregated": [
+    "Peixes"
+  ],
+  "modal_primary": "Terrestre",
+  "quantity_count": null,
+  "quantity_kind": "unknown",
+  "quantity_qualifier": "unknown",
+  "quantity_by_group": {},
+  "quantity_unassigned": 0,
+  "aggregate_operation": false,
+  "exclude_from_totals": true,
+  "trafficking_evidence_level": "ILLEGAL_TRANSPORT_NO_COMPLETED_TRADE",
+  "route_audit_status": "NO_DOCUMENTED_ROUTE",
+  "source_label": "www.gov.br",
+  "source_url": "https://www.gov.br/ibama/pt-br/assuntos/noticias/2026/apreensao-de-700-kg-de-pescado-ilegal-no-acre-reforca-fiscalizacao-ambiental",
+  "taxon_text": "*Colossoma macropomum*, *Pseudoplatystoma* spp. e *Pseudoplatystoma tigrinum*",
+  "localization_schema_version": 1,
+  "case_context_status": "PT_EN_ES_OSINT_REVIEWED",
+  "source_reconciliation_status": "TG_H_NOMINAL_CANONICAL_REVIEW_2026_11_30",
+  "ingestion_batch": "TG-H-2026-11-30-COORDINATOR-APPROVED",
+  "image_url": null,
+  "image_source_url": null,
+  "image_status": "NOT_VALIDATED",
+  "species_conservation_review": {
+    "review_date": "2026-11-30",
+    "records": [
+      {
+        "name": "Colossoma macropomum",
+        "iucn": {
+          "value": "NT",
+          "source": "https://doi.org/10.15468/0qnb58",
+          "version": "GBIF IUCN Red List archive"
+        }
+      },
+      {
+        "name": "Pseudoplatystoma tigrinum",
+        "iucn": {
+          "value": "LC",
+          "source": "https://doi.org/10.15468/0qnb58",
+          "version": "GBIF IUCN Red List archive"
+        }
+      }
+    ],
+    "policy": "Only source-attributed status for identified taxa; no inferred absence or unconfirmed identity."
+  },
+  "context_references": [
+    {
+      "id": "O",
+      "type": "case_source",
+      "label": "Incident source",
+      "url": "https://www.gov.br/ibama/pt-br/assuntos/noticias/2026/apreensao-de-700-kg-de-pescado-ilegal-no-acre-reforca-fiscalizacao-ambiental"
+    },
+    {
+      "id": "O",
+      "type": "case_source",
+      "label": "Incident source",
+      "url": "https://folhadoacre.com.br/policia/cerca-de-700-kg-de-pescado-sao-apreendidos-por-ibama-e-prf-no-acre/"
+    },
+    {
+      "id": "N",
+      "type": "context_source",
+      "label": "TG-H contextual source",
+      "url": "https://agazetadoacre.com/2026/03/noticias/policia/carga-de-700-kg-de-pescado-irregular-e-apreendida-em-rodovias-do-acre/"
+    }
+  ],
+  "context_evidence_audit": {
+    "review_date": "2026-11-30",
+    "categories_present": [
+      "O",
+      "N"
+    ],
+    "no_forced_references": true,
+    "no_route_inference": true,
+    "trade_not_proven": true,
+    "source_case_notes": "Auditoria TG-H 29/11/2026: média comercial inferida apenas da escala da carga, não afirmar venda. Evitar atribuir municípios, rotas, totais taxonômicos ou infração de tamanho mínimo sem laudo. Aproximadamente 700 kg, data do fato 27/03 e publicação 30/03. Deduplicação nominal, sem comparação semântica integral."
+  },
+  "quantity_mass_kg": {
+    "value": 700,
+    "qualifier": "approximate"
+  },
+  "title_pt": "Ibama e PRF apreendem cerca de 700 kg de pescado sem documentação no Acre",
+  "location_label_pt": "Acre, Brasil (referência estadual; município não divulgado)",
+  "fauna_label_pt": "*Colossoma macropomum*, *Pseudoplatystoma* spp. e *Pseudoplatystoma tigrinum*",
+  "taxon_text_pt": "*Colossoma macropomum*, *Pseudoplatystoma* spp. e *Pseudoplatystoma tigrinum*",
+  "modal_label_pt": "Terrestre",
+  "quantity_label_pt": "Cerca de 700 kg de pescado",
+  "quantity_note_pt": "Massa aproximada; indivíduos desconhecidos; venda não demonstrada.",
+  "geographic_note_pt": "Referência estadual aproximada; não local de apreensão.",
+  "card_text_pt": "Ibama e PRF apreendem cerca de 700 kg de pescado sem documentação no Acre. Massa aproximada; indivíduos desconhecidos; venda não demonstrada.",
+  "context_pt": "[O] Na manhã de 27/03/2026, equipes do Ibama e da Polícia Rodoviária Federal apreenderam cerca de 700 kg de pescado transportado em rodovias do Acre sem documentação de procedência exigida. O carregamento incluía tambaqui, surubim e caparari; não se divulgou a distribuição do peso entre as espécies. O pescado foi destinado ao programa Mesa Brasil. [I] A documentação ambiental e fiscal é relevante para a rastreabilidade do pescado e para controle de captura, transporte e comercialização. A notícia cita parâmetros de tamanho mínimo das espécies, mas não demonstra que cada exemplar deste lote desrespeitava essas medidas. A apreensão confirma transporte irregular em provável contexto de abastecimento, mas não identifica origem, município da abordagem, compradores, preços, destino ou transação efetivada. Não converter 700 kg em 700 peixes nem projetar rota interestadual. Massa aproximada; indivíduos desconhecidos; venda não demonstrada.",
+  "route_audit_note_pt": "Sem rota documentada.",
+  "references_text_pt": "[O] https://www.gov.br/ibama/pt-br/assuntos/noticias/2026/apreensao-de-700-kg-de-pescado-ilegal-no-acre-reforca-fiscalizacao-ambiental ; [O] https://folhadoacre.com.br/policia/cerca-de-700-kg-de-pescado-sao-apreendidos-por-ibama-e-prf-no-acre/ ; [N] https://agazetadoacre.com/2026/03/noticias/policia/carga-de-700-kg-de-pescado-irregular-e-apreendida-em-rodovias-do-acre/",
+  "title_en": "Ibama and highway police seize around 700 kg of undocumented fish in Acre",
+  "location_label_en": "Acre, Brazil (state reference; municipality unreported)",
+  "fauna_label_en": "*Colossoma macropomum*, *Pseudoplatystoma* spp. and *Pseudoplatystoma tigrinum*",
+  "taxon_text_en": "*Colossoma macropomum*, *Pseudoplatystoma* spp. and *Pseudoplatystoma tigrinum*",
+  "modal_label_en": "Road",
+  "quantity_label_en": "About 700 kg of fish",
+  "quantity_note_en": "Approximate mass; individuals unknown; sale not established.",
+  "geographic_note_en": "Approximate state reference; not seizure site.",
+  "card_text_en": "Ibama and highway police seize around 700 kg of undocumented fish in Acre. Approximate mass; individuals unknown; sale not established.",
+  "context_en": "[O] On the morning of 27 March 2026, Ibama and Brazil's Federal Highway Police seized approximately 700 kg of fish being transported on roads in Acre without the required proof of lawful origin. Tambaqui, surubim catfish and caparari were reported, but the weight of each taxon was not given. The fish were donated through the Mesa Brasil food assistance programme. [I] Transport and origin documents help trace the fisheries supply chain and support controls on capture and trade. The report mentions legal minimum sizes but does not establish that fish in this particular consignment were undersized. Unlawful movement of a commercial-scale fish cargo was documented, but no exact seizure municipality, capture origin, buyer, sale, price or destination was reported. The approximate 700 kg is mass, not a count of individual fish; no inter-state route should be inferred. Approximate mass; individuals unknown; sale not established.",
+  "route_audit_note_en": "No documented route.",
+  "references_text_en": "[O] https://www.gov.br/ibama/pt-br/assuntos/noticias/2026/apreensao-de-700-kg-de-pescado-ilegal-no-acre-reforca-fiscalizacao-ambiental ; [O] https://folhadoacre.com.br/policia/cerca-de-700-kg-de-pescado-sao-apreendidos-por-ibama-e-prf-no-acre/ ; [N] https://agazetadoacre.com/2026/03/noticias/policia/carga-de-700-kg-de-pescado-irregular-e-apreendida-em-rodovias-do-acre/",
+  "title_es": "Ibama y policía vial decomisan unos 700 kg de pescado sin documentación en Acre",
+  "location_label_es": "Acre, Brasil (referencia estatal; municipio no divulgado)",
+  "fauna_label_es": "*Colossoma macropomum*, *Pseudoplatystoma* spp. y *Pseudoplatystoma tigrinum*",
+  "taxon_text_es": "*Colossoma macropomum*, *Pseudoplatystoma* spp. y *Pseudoplatystoma tigrinum*",
+  "modal_label_es": "Terrestre",
+  "quantity_label_es": "Unos 700 kg de pescado",
+  "quantity_note_es": "Masa aproximada; individuos desconocidos; venta no acreditada.",
+  "geographic_note_es": "Referencia estatal aproximada; no lugar de decomiso.",
+  "card_text_es": "Ibama y policía vial decomisan unos 700 kg de pescado sin documentación en Acre. Masa aproximada; individuos desconocidos; venta no acreditada.",
+  "context_es": "[O] La mañana del 27 de marzo de 2026, el Ibama y la Policía Federal de Carreteras decomisaron aproximadamente 700 kg de pescado transportado por carreteras de Acre sin documentación de procedencia legal. Se mencionaron tambaquí, surubí y caparari, sin desglose de masa por especie. El pescado se destinó al programa de asistencia alimentaria Mesa Brasil. [I] La documentación de origen y transporte es importante para la trazabilidad y el control de captura y comercio. Las noticias explican tamaños mínimos legales, pero no prueban que los ejemplares decomisados fueran demasiado pequeños. El movimiento irregular de una carga de posible uso comercial está documentado, aunque no se identificaron municipio exacto, origen de captura, compradores, precio, venta ni destino. Los 700 kg son una masa aproximada, no 700 peces; no se infiere ruta interestatal. Masa aproximada; individuos desconocidos; venta no acreditada.",
+  "route_audit_note_es": "Sin ruta documentada.",
+  "references_text_es": "[O] https://www.gov.br/ibama/pt-br/assuntos/noticias/2026/apreensao-de-700-kg-de-pescado-ilegal-no-acre-reforca-fiscalizacao-ambiental ; [O] https://folhadoacre.com.br/policia/cerca-de-700-kg-de-pescado-sao-apreendidos-por-ibama-e-prf-no-acre/ ; [N] https://agazetadoacre.com/2026/03/noticias/policia/carga-de-700-kg-de-pescado-irregular-e-apreendida-em-rodovias-do-acre/"
+}

@@ -1,0 +1,146 @@
+{
+  "id": "tgh-20261125-cl-el-loa-12-amazona-aestiva",
+  "tgh_record_id": "TG-H-20261125-AM-CL-ELLOA12-002",
+  "status": "VALIDATED",
+  "country": "Chile",
+  "country_code": "CL",
+  "region": "Américas",
+  "event_date": "2026-11-25",
+  "event_end_date": null,
+  "event_date_precision": "day",
+  "publication_date": "2026-11-27",
+  "publication_date_precision": "day",
+  "date_role": "event",
+  "coordinates": {
+    "lat": -21.43,
+    "lon": -70.06
+  },
+  "coordinate_precision": "checkpoint_region_generalized",
+  "georeference_method": "conservative_reference_coordinates",
+  "is_exact_seizure_position": false,
+  "fauna_groups_aggregated": [
+    "Aves"
+  ],
+  "modal_primary": "Terrestre",
+  "quantity_count": 12,
+  "quantity_kind": "animals",
+  "quantity_qualifier": "exact",
+  "quantity_by_group": {
+    "Aves": 12
+  },
+  "quantity_unassigned": 0,
+  "aggregate_operation": false,
+  "exclude_from_totals": false,
+  "trafficking_evidence_level": "DIRECT_OR_INVESTIGATED_COMMERCIAL_INTENT",
+  "route_audit_status": "DOCUMENTED_ATTRIBUTED_MOVEMENT_WITH_LIMITS",
+  "source_label": "www.sag.cl",
+  "source_url": "https://www.sag.cl/noticias/diez-polluelos-de-loro-de-frente-azul-regresan-bolivia-tras-gestion-del-sag-tarapaca",
+  "taxon_text": "*Amazona aestiva*",
+  "localization_schema_version": 1,
+  "case_context_status": "PT_EN_ES_OSINT_REVIEWED",
+  "source_reconciliation_status": "TG_H_NOMINAL_CANONICAL_REVIEW_2026_11_30",
+  "ingestion_batch": "TG-H-2026-11-30-COORDINATOR-APPROVED",
+  "image_url": null,
+  "image_source_url": null,
+  "image_status": "NOT_VALIDATED",
+  "species_conservation_review": {
+    "review_date": "2026-11-30",
+    "records": [
+      {
+        "name": "Amazona aestiva",
+        "iucn": {
+          "value": "NT",
+          "source": "https://doi.org/10.15468/0qnb58",
+          "version": "GBIF IUCN Red List archive"
+        },
+        "cites": {
+          "values": [
+            "II"
+          ],
+          "source": "https://cites.org/eng/app/appendices.php",
+          "reference": "CITES Appendices(1).pdf, p. 32",
+          "verification": "Confirmed in official appendices supplied for audit"
+        }
+      }
+    ],
+    "policy": "Only source-attributed status for identified taxa; no inferred absence or unconfirmed identity."
+  },
+  "context_references": [
+    {
+      "id": "O",
+      "type": "case_source",
+      "label": "Incident source",
+      "url": "https://www.sag.cl/noticias/diez-polluelos-de-loro-de-frente-azul-regresan-bolivia-tras-gestion-del-sag-tarapaca"
+    },
+    {
+      "id": "O",
+      "type": "case_source",
+      "label": "Incident source",
+      "url": "https://www.biobiochile.cl/noticias/nacional/region-de-tarapaca/2026/11/28/aduanas-rescata-a-12-loros-amazonicos-en-control-fronterizo-de-tarapaca-los-transportaban-en-mochilas.shtml"
+    },
+    {
+      "id": "O",
+      "type": "case_source",
+      "label": "Incident source",
+      "url": "https://corresponsaliquique.cl/aduanas-rescata-12-loros-amazonicos-en-la-avanzada-el-loa/"
+    },
+    {
+      "id": "O",
+      "type": "case_source",
+      "label": "Incident source",
+      "url": "https://www.t13.cl/noticia/nacional/incautan-12-loros-amazonicos-eran-transportados-mochilas-durante-control-fronte-28-11-2026"
+    },
+    {
+      "id": "O",
+      "type": "case_source",
+      "label": "Incident source",
+      "url": "https://www.emol.com/noticias/Nacional/2026/11/30/1218603/loros-amazonicos-aduanas-rescata-aves.html"
+    }
+  ],
+  "context_evidence_audit": {
+    "review_date": "2026-11-30",
+    "categories_present": [
+      "O"
+    ],
+    "no_forced_references": true,
+    "no_route_inference": true,
+    "trade_not_proven": false,
+    "source_case_notes": "12 aves vivas, 2 passageiros investigados, sem laudo de sedação. Data 25/11 condicionada à reconstrução cronológica a partir da imprensa; conferir comunicado aduaneiro original. Não inferir origem boliviana, porque o material institucional apenas suspeita de internamento ilegal, nem somar casos por passageiros. Deduplicação nominal, sem comparação semântica integral."
+  },
+  "title_pt": "Aduanas intercepta 12 filhotes de papagaio-verdadeiro em El Loa",
+  "location_label_pt": "Avanzada Aduanera El Loa, Tarapacá, Chile",
+  "fauna_label_pt": "*Amazona aestiva*",
+  "taxon_text_pt": "*Amazona aestiva*",
+  "modal_label_pt": "Terrestre",
+  "quantity_label_pt": "12 filhotes; 10 sobreviventes repatriados",
+  "quantity_note_pt": "SAG confirma 12 apreendidos e 10 sobreviventes repatriados à Bolívia; repatriação não é tráfico.",
+  "geographic_note_pt": "Referência aproximada da localidade; não ponto exato do fato.",
+  "card_text_pt": "Aduanas intercepta 12 filhotes de papagaio-verdadeiro em El Loa. SAG confirma 12 apreendidos e 10 sobreviventes repatriados à Bolívia; repatriação não é tráfico.",
+  "context_pt": "[O/N] Em fiscalização rodoviária na quarta-feira 25/11/2026, agentes do Serviço Nacional de Aduanas do Chile localizaram 12 papagaios Amazona aestiva (seis em cada mochila) em bagagens de dois passageiros de um ônibus interurbano na Avanzada El Loa, região de Tarapacá. As aves estavam vivas, desidratadas e aparentemente estressadas; os fiscais suspeitaram de sedação, sem laudo conclusivo divulgado. Os passageiros informaram ter adquirido os animais na área industrial da Zona Franca de Iquique, mas não apresentaram documentação de origem, licenças ou regularidade de eventual internamento. Ambos foram detidos e denunciados por contrabando; em audiência na quinta-feira 26/11, receberam medida cautelar de proibição de deixar o Chile e prazo investigativo de 60 dias. [I] A declaração de aquisição estabelece INDÍCIO de comércio doméstico e a fiscalização prova ocultação e transporte irregular, não preço, vendedor, origem de captura ou transposição de fronteira. Iquique é local de partida informado; Tocopilla e Coquimbo eram destinos do ônibus, não trajetos individualizados de cada ave. A espécie consta no Apêndice II da CITES, mas sua presença não demonstra por si só tráfico internacional. [N] A data 25/11 é compatível com a referência 'quarta-feira' de notícias de 28/11 e audiência judicial do dia 26; uma republicação de 29/11 cita 28/11 como data do flagrante, contradizendo a audiência. SAG confirma 12 apreendidos e 10 sobreviventes repatriados à Bolívia; repatriação não é tráfico.",
+  "route_audit_note_pt": "Iquique é origem do ônibus; destinos individuais das aves desconhecidos.",
+  "references_text_pt": "[O] https://www.sag.cl/noticias/diez-polluelos-de-loro-de-frente-azul-regresan-bolivia-tras-gestion-del-sag-tarapaca ; [O] https://www.biobiochile.cl/noticias/nacional/region-de-tarapaca/2026/11/28/aduanas-rescata-a-12-loros-amazonicos-en-control-fronterizo-de-tarapaca-los-transportaban-en-mochilas.shtml ; [O] https://corresponsaliquique.cl/aduanas-rescata-12-loros-amazonicos-en-la-avanzada-el-loa/ ; [O] https://www.t13.cl/noticia/nacional/incautan-12-loros-amazonicos-eran-transportados-mochilas-durante-control-fronte-28-11-2026 ; [O] https://www.emol.com/noticias/Nacional/2026/11/30/1218603/loros-amazonicos-aduanas-rescata-aves.html",
+  "title_en": "Customs intercept 12 blue-fronted Amazon parrot chicks at El Loa",
+  "location_label_en": "Avanzada Aduanera El Loa, Tarapacá, Chile",
+  "fauna_label_en": "*Amazona aestiva*",
+  "taxon_text_en": "*Amazona aestiva*",
+  "modal_label_en": "Road",
+  "quantity_label_en": "12 chicks; 10 survivors repatriated",
+  "quantity_note_en": "SAG confirms 12 seized and 10 survivors repatriated to Bolivia; repatriation is not trafficking.",
+  "geographic_note_en": "Approximate locality reference; not exact event site.",
+  "card_text_en": "Customs intercept 12 blue-fronted Amazon parrot chicks at El Loa. SAG confirms 12 seized and 10 survivors repatriated to Bolivia; repatriation is not trafficking.",
+  "context_en": "[O/N] During a road inspection on Wednesday, 25 November 2026, Chilean Customs officers found 12 live blue-fronted Amazon parrots (Amazona aestiva), six hidden in each of two passengers' backpacks, aboard an intercity bus at the El Loa checkpoint south of Iquique. The birds were dehydrated and stressed, and officers suspected sedation without a published laboratory confirmation. The passengers stated that they had bought the birds in the industrial area of Iquique's Free Trade Zone but produced no origin documents or relevant permits. Both were arrested and reported for suspected smuggling; at a court hearing on Thursday, 26 November, they were ordered not to leave Chile during a 60-day investigation period. [I] The declared purchase indicates a domestic commercial link, while concealment and unlawful transport were documented; no seller, price, capture area or international border crossing was established. Iquique was the bus's point of departure, and Tocopilla/Coquimbo were advertised bus destinations, not individually proven destinations for the birds. CITES Appendix II listing does not prove cross-border trafficking in this incident. [N] The November 25 date follows the Wednesday reference in 28 November reports and the Thursday court hearing, whereas a later republication mistakenly claims a November 28 seizure, inconsistent with the prior hearing. SAG confirms 12 seized and 10 survivors repatriated to Bolivia; repatriation is not trafficking.",
+  "route_audit_note_en": "Iquique is the bus departure; individual destinations of birds unknown.",
+  "references_text_en": "[O] https://www.sag.cl/noticias/diez-polluelos-de-loro-de-frente-azul-regresan-bolivia-tras-gestion-del-sag-tarapaca ; [O] https://www.biobiochile.cl/noticias/nacional/region-de-tarapaca/2026/11/28/aduanas-rescata-a-12-loros-amazonicos-en-control-fronterizo-de-tarapaca-los-transportaban-en-mochilas.shtml ; [O] https://corresponsaliquique.cl/aduanas-rescata-12-loros-amazonicos-en-la-avanzada-el-loa/ ; [O] https://www.t13.cl/noticia/nacional/incautan-12-loros-amazonicos-eran-transportados-mochilas-durante-control-fronte-28-11-2026 ; [O] https://www.emol.com/noticias/Nacional/2026/11/30/1218603/loros-amazonicos-aduanas-rescata-aves.html",
+  "title_es": "Aduanas intercepta 12 polluelos de loro de frente azul en El Loa",
+  "location_label_es": "Avanzada Aduanera El Loa, Tarapacá, Chile",
+  "fauna_label_es": "*Amazona aestiva*",
+  "taxon_text_es": "*Amazona aestiva*",
+  "modal_label_es": "Terrestre",
+  "quantity_label_es": "12 polluelos; 10 supervivientes repatriados",
+  "quantity_note_es": "SAG confirma 12 decomisados y 10 supervivientes repatriados a Bolivia; la repatriación no es tráfico.",
+  "geographic_note_es": "Referencia aproximada de localidad; no punto exacto del hecho.",
+  "card_text_es": "Aduanas intercepta 12 polluelos de loro de frente azul en El Loa. SAG confirma 12 decomisados y 10 supervivientes repatriados a Bolivia; la repatriación no es tráfico.",
+  "context_es": "[O/N] En un control por carretera el miércoles 25/11/2026, funcionarios de Aduanas de Chile encontraron 12 loros Amazona aestiva vivos, seis ocultos en cada mochila de dos pasajeros, a bordo de un autobús interurbano en la Avanzada El Loa, al sur de Iquique. Las aves estaban deshidratadas y estresadas; los agentes sospecharon sedación sin confirmación pericial publicada. Los pasajeros declararon haber comprado los ejemplares en el barrio industrial de la Zona Franca de Iquique, pero no presentaron documentos de origen ni permisos. Ambos fueron detenidos y denunciados por presunto contrabando; en audiencia del jueves 26/11 quedaron sujetos a prohibición de salida del país durante una investigación de 60 días. [I] La compra declarada señala un nexo comercial nacional, y el ocultamiento y traslado irregular están probados, pero no se conocen vendedores, precios, sitios de captura ni cruces de fronteras. Iquique es punto de partida del autobús; Tocopilla y Coquimbo son destinos de la ruta comercial del vehículo, no destinos individuales de las aves. La especie figura en el Apéndice II de CITES, lo cual no demuestra por sí solo tráfico transfronterizo. [N] La fecha 25/11 se sustenta en la referencia al miércoles en noticias del 28/11 y audiencia del jueves 26; una republicación posterior asigna el 28/11 al decomiso, contradiciendo la secuencia judicial. SAG confirma 12 decomisados y 10 supervivientes repatriados a Bolivia; la repatriación no es tráfico.",
+  "route_audit_note_es": "Iquique es la salida del autobús; destinos individuales de las aves desconocidos.",
+  "references_text_es": "[O] https://www.sag.cl/noticias/diez-polluelos-de-loro-de-frente-azul-regresan-bolivia-tras-gestion-del-sag-tarapaca ; [O] https://www.biobiochile.cl/noticias/nacional/region-de-tarapaca/2026/11/28/aduanas-rescata-a-12-loros-amazonicos-en-control-fronterizo-de-tarapaca-los-transportaban-en-mochilas.shtml ; [O] https://corresponsaliquique.cl/aduanas-rescata-12-loros-amazonicos-en-la-avanzada-el-loa/ ; [O] https://www.t13.cl/noticia/nacional/incautan-12-loros-amazonicos-eran-transportados-mochilas-durante-control-fronte-28-11-2026 ; [O] https://www.emol.com/noticias/Nacional/2026/11/30/1218603/loros-amazonicos-aduanas-rescata-aves.html"
+}

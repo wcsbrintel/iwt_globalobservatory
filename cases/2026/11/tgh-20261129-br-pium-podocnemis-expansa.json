@@ -1,0 +1,149 @@
+{
+  "id": "tgh-20261129-br-pium-podocnemis-expansa",
+  "tgh_record_id": "TG-H-20261129-AM-BR-TO-PIUM-002",
+  "status": "VALIDATED",
+  "country": "Brasil",
+  "country_code": "BR",
+  "region": "Américas",
+  "event_date": "2026-11-29",
+  "event_end_date": null,
+  "event_date_precision": "day",
+  "publication_date": "2026-11-30",
+  "publication_date_precision": "day",
+  "date_role": "event",
+  "coordinates": {
+    "lat": -10.44,
+    "lon": -49.18
+  },
+  "coordinate_precision": "municipality_reference_generalized",
+  "georeference_method": "conservative_reference_coordinates",
+  "is_exact_seizure_position": false,
+  "fauna_groups_aggregated": [
+    "Répteis"
+  ],
+  "modal_primary": "Fluvial",
+  "quantity_count": 58,
+  "quantity_kind": "animals",
+  "quantity_qualifier": "exact",
+  "quantity_by_group": {
+    "Répteis": 58
+  },
+  "quantity_unassigned": 0,
+  "aggregate_operation": false,
+  "exclude_from_totals": false,
+  "trafficking_evidence_level": "DIRECT_OR_INVESTIGATED_COMMERCIAL_INTENT",
+  "route_audit_status": "NO_DOCUMENTED_ROUTE",
+  "source_label": "www.conexaoto.com.br",
+  "source_url": "https://www.conexaoto.com.br/2026/11/30/policia-militar-apreende-58-tartarugas-adultas-e-cerca-de-dois-mil-filhotes-em-pium",
+  "taxon_text": "*Podocnemis expansa*",
+  "localization_schema_version": 1,
+  "case_context_status": "PT_EN_ES_OSINT_REVIEWED",
+  "source_reconciliation_status": "TG_H_NOMINAL_CANONICAL_REVIEW_2026_11_30",
+  "ingestion_batch": "TG-H-2026-11-30-COORDINATOR-APPROVED",
+  "image_url": null,
+  "image_source_url": null,
+  "image_status": "NOT_VALIDATED",
+  "species_conservation_review": {
+    "review_date": "2026-11-30",
+    "records": [
+      {
+        "name": "Podocnemis expansa",
+        "iucn": {
+          "value": "LR/cd",
+          "source": "https://doi.org/10.2305/IUCN.UK.1996.RLTS.T17822A7500662.en",
+          "reference": "Avaliação global de 1996 (errata de 2016), critérios v2.3; precisa de atualização. Não converter para categoria v3.1. Consulta: 2026-11-28.",
+          "verification": "Documentary audit 2026-11-28"
+        },
+        "cites": {
+          "values": [
+            "II"
+          ],
+          "source": "https://cites.org/eng/app/appendices.php",
+          "reference": "CITES Appendices(1).pdf, p. 48",
+          "verification": "Confirmed in official appendices supplied for audit"
+        },
+        "cms": {
+          "values": [
+            "I",
+            "II"
+          ],
+          "source": "https://www.cms.int/species/podocnemis-expansa",
+          "annotation": "Appendix I only Upper Amazon populations; specimen population unknown. Appendix II species listing."
+        }
+      }
+    ],
+    "policy": "Only source-attributed status for identified taxa; no inferred absence or unconfirmed identity."
+  },
+  "context_references": [
+    {
+      "id": "O",
+      "type": "case_source",
+      "label": "Incident source",
+      "url": "https://www.conexaoto.com.br/2026/11/30/policia-militar-apreende-58-tartarugas-adultas-e-cerca-de-dois-mil-filhotes-em-pium"
+    },
+    {
+      "id": "O",
+      "type": "case_source",
+      "label": "Incident source",
+      "url": "https://soudepalmas.com.br/plantao-policial/grupo-e-detido-com-58-tartarugas-adultas-e-cerca-de-2-mil-filhotes-em-embarcacoes-no-tocantins-multas-passam-de-r-1-milhao"
+    },
+    {
+      "id": "O",
+      "type": "case_source",
+      "label": "Incident source",
+      "url": "https://gazetadocerrado.com.br/noticias/policia-resgata-2-mil-filhotes-e-58-tartarugas-adultas-de-caca-ilegal-no-tocantins/"
+    }
+  ],
+  "context_evidence_audit": {
+    "review_date": "2026-11-30",
+    "categories_present": [
+      "O"
+    ],
+    "no_forced_references": true,
+    "no_route_inference": true,
+    "trade_not_proven": false,
+    "source_case_notes": "Fontes de imprensa baseadas na PMA; comunicado primário não localizado nesta busca. Separar alegação comercial de condenação; não somar valores exatos e aproximados. Deduplicação nominal, sem comparação semântica integral."
+  },
+  "quantity_additional_estimate": {
+    "count": 2000,
+    "qualifier": "approximate",
+    "life_stage": "hatchlings",
+    "included_in_quantity_count": false
+  },
+  "title_pt": "Polícia Ambiental recupera 58 tartarugas adultas e cerca de 2 mil filhotes em Pium",
+  "location_label_pt": "Pium, Tocantins, Brasil",
+  "fauna_label_pt": "*Podocnemis expansa*",
+  "taxon_text_pt": "*Podocnemis expansa*",
+  "modal_label_pt": "Fluvial",
+  "quantity_label_pt": "58 adultos exatos + cerca de 2.000 filhotes",
+  "quantity_note_pt": "58 exatos; estimativa adicional de 2.000 filhotes não somada ao campo exato.",
+  "geographic_note_pt": "Referência aproximada da localidade; não ponto exato do fato.",
+  "card_text_pt": "Polícia Ambiental recupera 58 tartarugas adultas e cerca de 2 mil filhotes em Pium. 58 exatos; estimativa adicional de 2.000 filhotes não somada ao campo exato.",
+  "context_pt": "[O] Em 29/11/2026, o BPMA do Tocantins apreendeu 58 adultos de Podocnemis expansa e aproximadamente 2 mil filhotes em duas embarcações na região de Pium. A imprensa atribui à corporação a suspeita de captura para venda ilegal; cinco pessoas foram detidas e os animais devolvidos à natureza. A apreensão mostra a circulação fluvial de quelônios em diferentes fases de vida; não há comprador, preço, destino ou ponto de captura confirmado. A identidade dos envolvidos não permite inferir responsabilidade coletiva ou origem dos animais. Manter 58 como contagem exata e os filhotes como estimativa. 58 exatos; estimativa adicional de 2.000 filhotes não somada ao campo exato.",
+  "route_audit_note_pt": "Sem rota documentada.",
+  "references_text_pt": "[O] https://www.conexaoto.com.br/2026/11/30/policia-militar-apreende-58-tartarugas-adultas-e-cerca-de-dois-mil-filhotes-em-pium ; [O] https://soudepalmas.com.br/plantao-policial/grupo-e-detido-com-58-tartarugas-adultas-e-cerca-de-2-mil-filhotes-em-embarcacoes-no-tocantins-multas-passam-de-r-1-milhao ; [O] https://gazetadocerrado.com.br/noticias/policia-resgata-2-mil-filhotes-e-58-tartarugas-adultas-de-caca-ilegal-no-tocantins/",
+  "title_en": "Environmental police recover 58 adult turtles and around 2,000 hatchlings in Pium",
+  "location_label_en": "Pium, Tocantins, Brazil",
+  "fauna_label_en": "*Podocnemis expansa*",
+  "taxon_text_en": "*Podocnemis expansa*",
+  "modal_label_en": "River",
+  "quantity_label_en": "58 adults exact + around 2,000 hatchlings",
+  "quantity_note_en": "58 exact; additional estimate of 2,000 hatchlings not included in exact count.",
+  "geographic_note_en": "Approximate locality reference; not exact event site.",
+  "card_text_en": "Environmental police recover 58 adult turtles and around 2,000 hatchlings in Pium. 58 exact; additional estimate of 2,000 hatchlings not included in exact count.",
+  "context_en": "[O] On 29 November 2026, Tocantins environmental military police recovered 58 adult Podocnemis expansa and around 2,000 hatchlings from two boats near Pium. Press accounts attribute suspected commercial intent to police; five people were detained and the turtles were released. The seizure documents riverine movement of different life stages, but no buyer, price, destination or capture site was established. The individuals' identity does not establish collective responsibility or wildlife origin. Record 58 as exact and hatchlings as approximate. 58 exact; additional estimate of 2,000 hatchlings not included in exact count.",
+  "route_audit_note_en": "No documented route.",
+  "references_text_en": "[O] https://www.conexaoto.com.br/2026/11/30/policia-militar-apreende-58-tartarugas-adultas-e-cerca-de-dois-mil-filhotes-em-pium ; [O] https://soudepalmas.com.br/plantao-policial/grupo-e-detido-com-58-tartarugas-adultas-e-cerca-de-2-mil-filhotes-em-embarcacoes-no-tocantins-multas-passam-de-r-1-milhao ; [O] https://gazetadocerrado.com.br/noticias/policia-resgata-2-mil-filhotes-e-58-tartarugas-adultas-de-caca-ilegal-no-tocantins/",
+  "title_es": "Policía Ambiental recupera 58 tortugas adultas y unos 2.000 juveniles en Pium",
+  "location_label_es": "Pium, Tocantins, Brasil",
+  "fauna_label_es": "*Podocnemis expansa*",
+  "taxon_text_es": "*Podocnemis expansa*",
+  "modal_label_es": "Fluvial",
+  "quantity_label_es": "58 adultos exactos + unos 2.000 juveniles",
+  "quantity_note_es": "58 exactos; estimación adicional de 2.000 juveniles no incluida en conteo exacto.",
+  "geographic_note_es": "Referencia aproximada de localidad; no punto exacto del hecho.",
+  "card_text_es": "Policía Ambiental recupera 58 tortugas adultas y unos 2.000 juveniles en Pium. 58 exactos; estimación adicional de 2.000 juveniles no incluida en conteo exacto.",
+  "context_es": "[O] El 29/11/2026, la policía ambiental de Tocantins recuperó 58 adultos de Podocnemis expansa y unos 2.000 ejemplares juveniles en dos embarcaciones cerca de Pium. La prensa atribuye a la policía la sospecha de captura para venta ilegal; cinco personas fueron detenidas y los animales liberados. El hecho documenta transporte fluvial de distintas fases de vida, no compradores, precios, destino ni lugar de captura confirmado. La identidad de las personas no permite atribuir responsabilidad colectiva ni origen de la fauna. Mantener 58 como cifra exacta y los juveniles como aproximación. 58 exactos; estimación adicional de 2.000 juveniles no incluida en conteo exacto.",
+  "route_audit_note_es": "Sin ruta documentada.",
+  "references_text_es": "[O] https://www.conexaoto.com.br/2026/11/30/policia-militar-apreende-58-tartarugas-adultas-e-cerca-de-dois-mil-filhotes-em-pium ; [O] https://soudepalmas.com.br/plantao-policial/grupo-e-detido-com-58-tartarugas-adultas-e-cerca-de-2-mil-filhotes-em-embarcacoes-no-tocantins-multas-passam-de-r-1-milhao ; [O] https://gazetadocerrado.com.br/noticias/policia-resgata-2-mil-filhotes-e-58-tartarugas-adultas-de-caca-ilegal-no-tocantins/"
+}

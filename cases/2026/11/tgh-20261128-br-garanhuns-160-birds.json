@@ -1,0 +1,117 @@
+{
+  "id": "tgh-20261128-br-garanhuns-160-birds",
+  "tgh_record_id": "TG-H-20261128-AM-BR-PE-GARANHUNS-001",
+  "status": "VALIDATED",
+  "country": "Brasil",
+  "country_code": "BR",
+  "region": "Américas",
+  "event_date": "2026-11-28",
+  "event_end_date": null,
+  "event_date_precision": "day",
+  "publication_date": "2026-11-28",
+  "publication_date_precision": "day",
+  "date_role": "event",
+  "coordinates": {
+    "lat": -8.89,
+    "lon": -36.49
+  },
+  "coordinate_precision": "municipality_reference_generalized",
+  "georeference_method": "conservative_reference_coordinates",
+  "is_exact_seizure_position": false,
+  "fauna_groups_aggregated": [
+    "Aves"
+  ],
+  "modal_primary": "Não informado",
+  "quantity_count": 160,
+  "quantity_kind": "animals",
+  "quantity_qualifier": "exact",
+  "quantity_by_group": {
+    "Aves": 160
+  },
+  "quantity_unassigned": 0,
+  "aggregate_operation": false,
+  "exclude_from_totals": false,
+  "trafficking_evidence_level": "DIRECT_OR_INVESTIGATED_COMMERCIAL_INTENT",
+  "route_audit_status": "NO_DOCUMENTED_ROUTE",
+  "source_label": "portal.tjpe.jus.br",
+  "source_url": "https://portal.tjpe.jus.br/web/portal/comunicacao/noticias/-/asset_publisher/ubhL04hQXv5n/content/opera%C3%A7%C3%A3o-solicitada-pelo-judici%C3%A1rio-apreende-160-aves-silvestres-em-garanhuns?p_r_p_assetEntryId=11635121",
+  "taxon_text": "Aves silvestres; nomes populares divulgados, espécies não confirmadas",
+  "localization_schema_version": 1,
+  "case_context_status": "PT_EN_ES_OSINT_REVIEWED",
+  "source_reconciliation_status": "TG_H_NOMINAL_CANONICAL_REVIEW_2026_11_30",
+  "ingestion_batch": "TG-H-2026-11-30-COORDINATOR-APPROVED",
+  "image_url": null,
+  "image_source_url": null,
+  "image_status": "NOT_VALIDATED",
+  "species_conservation_review": {
+    "review_date": "2026-11-30",
+    "records": [],
+    "policy": "Only source-attributed status for identified taxa; no inferred absence or unconfirmed identity."
+  },
+  "context_references": [
+    {
+      "id": "O",
+      "type": "case_source",
+      "label": "Incident source",
+      "url": "https://portal.tjpe.jus.br/web/portal/comunicacao/noticias/-/asset_publisher/ubhL04hQXv5n/content/opera%C3%A7%C3%A3o-solicitada-pelo-judici%C3%A1rio-apreende-160-aves-silvestres-em-garanhuns?p_r_p_assetEntryId=11635121"
+    },
+    {
+      "id": "O",
+      "type": "case_source",
+      "label": "Incident source",
+      "url": "https://portal.tjpe.jus.br/teste-noticias"
+    },
+    {
+      "id": "O",
+      "type": "case_source",
+      "label": "Incident source",
+      "url": "https://www.portalagresteviolento.com.br/2026/11/operacao-asas-livres-apreende-160-aves-silvestres-na-ceaga-em-garanhuns/"
+    }
+  ],
+  "context_evidence_audit": {
+    "review_date": "2026-11-30",
+    "categories_present": [
+      "O"
+    ],
+    "no_forced_references": true,
+    "no_route_inference": true,
+    "trade_not_proven": false,
+    "source_case_notes": "Fonte judicial e imprensa corroboram data e total; não inferir identificação científica, venda efetiva ou rota. Apenas contexto de ocorrência validado nesta passagem. Deduplicação nominal, sem comparação semântica integral."
+  },
+  "title_pt": "Operação Asas Livres apreende 160 aves em feira de Garanhuns",
+  "location_label_pt": "CEAGA, Garanhuns, Pernambuco, Brasil",
+  "fauna_label_pt": "Aves silvestres; nomes populares divulgados, espécies não confirmadas",
+  "taxon_text_pt": "Aves silvestres; nomes populares divulgados, espécies não confirmadas",
+  "modal_label_pt": "Não informado",
+  "quantity_label_pt": "160 aves",
+  "quantity_note_pt": "Total de uma ação; cerca de 100 aves abandonadas. Fonte judicial confirma data.",
+  "geographic_note_pt": "Referência aproximada da localidade; não ponto exato do fato.",
+  "card_text_pt": "Operação Asas Livres apreende 160 aves em feira de Garanhuns. Total de uma ação; cerca de 100 aves abandonadas. Fonte judicial confirma data.",
+  "context_pt": "[O] Em 28/11/2026, uma ação integrada das polícias Civil, Militar e Ambiental na CEAGA, solicitada pelo Judiciário, apreendeu 160 aves após denúncias de manutenção e comércio ilegal. Cerca de 100 estavam abandonadas; a imprensa local relata 60 em posse de abordados. As aves foram encaminhadas ao Cetras Tangará. O evento evidencia fiscalização de um mercado físico, mas não comprova venda de cada exemplar, local de captura, fornecedores, compradores ou rota. Identificações taxonômicas permanecem provisórias porque a fonte usa nomes populares. Total de uma ação; cerca de 100 aves abandonadas. Fonte judicial confirma data.",
+  "route_audit_note_pt": "Sem rota documentada.",
+  "references_text_pt": "[O] https://portal.tjpe.jus.br/web/portal/comunicacao/noticias/-/asset_publisher/ubhL04hQXv5n/content/opera%C3%A7%C3%A3o-solicitada-pelo-judici%C3%A1rio-apreende-160-aves-silvestres-em-garanhuns?p_r_p_assetEntryId=11635121 ; [O] https://portal.tjpe.jus.br/teste-noticias ; [O] https://www.portalagresteviolento.com.br/2026/11/operacao-asas-livres-apreende-160-aves-silvestres-na-ceaga-em-garanhuns/",
+  "title_en": "Operation Asas Livres seizes 160 birds at Garanhuns market",
+  "location_label_en": "CEAGA, Garanhuns, Pernambuco, Brazil",
+  "fauna_label_en": "Wild birds; vernacular names reported, species not confirmed",
+  "taxon_text_en": "Wild birds; vernacular names reported, species not confirmed",
+  "modal_label_en": "Not reported",
+  "quantity_label_en": "160 birds",
+  "quantity_note_en": "One operation total; around 100 birds abandoned. Judicial source confirms date.",
+  "geographic_note_en": "Approximate locality reference; not exact event site.",
+  "card_text_en": "Operation Asas Livres seizes 160 birds at Garanhuns market. One operation total; around 100 birds abandoned. Judicial source confirms date.",
+  "context_en": "[O] On 28 November 2026, civil, military and environmental police seized 160 wild birds at the Garanhuns wholesale market in a court-requested operation prompted by reports of illegal keeping and trade. Around 100 birds were abandoned; local reporting describes 60 held by people approached by police. The birds were transferred to Cetras Tangará. This documents enforcement at a physical market, not a completed sale for each bird. Capture sites, suppliers, buyers and routes are unknown; vernacular identifications require taxonomic verification. One operation total; around 100 birds abandoned. Judicial source confirms date.",
+  "route_audit_note_en": "No documented route.",
+  "references_text_en": "[O] https://portal.tjpe.jus.br/web/portal/comunicacao/noticias/-/asset_publisher/ubhL04hQXv5n/content/opera%C3%A7%C3%A3o-solicitada-pelo-judici%C3%A1rio-apreende-160-aves-silvestres-em-garanhuns?p_r_p_assetEntryId=11635121 ; [O] https://portal.tjpe.jus.br/teste-noticias ; [O] https://www.portalagresteviolento.com.br/2026/11/operacao-asas-livres-apreende-160-aves-silvestres-na-ceaga-em-garanhuns/",
+  "title_es": "Operación Asas Livres decomisa 160 aves en mercado de Garanhuns",
+  "location_label_es": "CEAGA, Garanhuns, Pernambuco, Brasil",
+  "fauna_label_es": "Aves silvestres; nombres comunes divulgados, especies no confirmadas",
+  "taxon_text_es": "Aves silvestres; nombres comunes divulgados, especies no confirmadas",
+  "modal_label_es": "No informado",
+  "quantity_label_es": "160 aves",
+  "quantity_note_es": "Total de una acción; unas 100 aves abandonadas. Fuente judicial confirma fecha.",
+  "geographic_note_es": "Referencia aproximada de localidad; no punto exacto del hecho.",
+  "card_text_es": "Operación Asas Livres decomisa 160 aves en mercado de Garanhuns. Total de una acción; unas 100 aves abandonadas. Fuente judicial confirma fecha.",
+  "context_es": "[O] El 28/11/2026, policías civiles, militares y ambientales decomisaron 160 aves silvestres en el mercado CEAGA de Garanhuns, en una operación solicitada por la justicia tras denuncias de tenencia y comercio ilegal. Unas 100 estaban abandonadas; la prensa local informó de 60 en posesión de personas abordadas. Las aves fueron trasladadas al Cetras Tangará. La intervención documenta un mercado físico, no ventas consumadas de cada ejemplar; se desconocen los lugares de captura, proveedores, compradores y rutas. Los nombres populares requieren verificación taxonómica. Total de una acción; unas 100 aves abandonadas. Fuente judicial confirma fecha.",
+  "route_audit_note_es": "Sin ruta documentada.",
+  "references_text_es": "[O] https://portal.tjpe.jus.br/web/portal/comunicacao/noticias/-/asset_publisher/ubhL04hQXv5n/content/opera%C3%A7%C3%A3o-solicitada-pelo-judici%C3%A1rio-apreende-160-aves-silvestres-em-garanhuns?p_r_p_assetEntryId=11635121 ; [O] https://portal.tjpe.jus.br/teste-noticias ; [O] https://www.portalagresteviolento.com.br/2026/11/operacao-asas-livres-apreende-160-aves-silvestres-na-ceaga-em-garanhuns/"
+}
