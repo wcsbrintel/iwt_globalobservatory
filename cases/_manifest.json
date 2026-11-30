@@ -2,7 +2,7 @@
   "store_schema": 1,
   "source_file": "cases.json",
   "source_sha256": "a55bb9b4069ee6071a859cc47f4ee410a4c8325eac53ba5937b24af433f1d349",
-  "record_count": 1737,
+  "record_count": 1742,
   "top_level": "object",
   "records_key": "cases",
   "passthrough": {
@@ -2277,7 +2277,12 @@
     "2026/11/tgh-20261129-br-pium-podocnemis-expansa.json",
     "2026/03/tgh-20260309-13-br-mg-volatus-175-birds.json",
     "2026/11/tgh-20261128-in-anekal-seven-ivory-tusks.json",
-    "2026/11/tgh-20261129-in-tangla-two-ivory-tusks.json"
+    "2026/11/tgh-20261129-in-tangla-two-ivory-tusks.json",
+    "2026/03/tgh-20260303-br-sc-aruana-regional-investigation.json",
+    "2026/03/tgh-20260312-br-salvador-vera-cruz-extincao-zero-rescue.json",
+    "2026/03/tgh-20260316-br-rs-decapoda-ii-32242kg.json",
+    "2026/04/tgh-202603-br-mt-artemis-irregular-captive-fauna.json",
+    "2026/11/tgh-20261128-29-th-bangkok-hornbill-investigation.json"
   ],
-  "compiled_sha256": "e50172824dcb6d64f2357a3a28c3b532a302478fb082d146e20fcfd0c3b2f912"
+  "compiled_sha256": "f53a905b150593b6f848953439b2f5b11103fdbbddf0f880e9f5da1318159298"
 }

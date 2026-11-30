@@ -1,6 +1,6 @@
 {
   "schema_version": "1.2",
-  "migration_status": "LIVE_GITHUB_DATA_1737_CASES",
+  "migration_status": "LIVE_GITHUB_DATA_1742_CASES",
   "source_site": {
     "name": "Observatório Global de Tráfico de Animais",
     "live_url": "https://wildlife-trafficking-dashboard.wcs-associa-6434.chatgpt.site",
@@ -10,7 +10,7 @@
   },
   "extracted_from_site_projection_at": "2026-09-22T00:00:00Z",
   "warning": "All 376 records use validated/source-reconciled case structures. PT/EN/ES fields, geodata, structured quantities and route safeguards are maintained. The 2026 sparse-country North Africa/Horn/Levant batch was ingested after full-base deduplication; source quantity discrepancies are preserved explicitly and routes are only rendered where documentary evidence supports them.",
-  "count": 1737,
+  "count": 1742,
   "reconstructed_at": "2026-09-22T08:12:00Z",
   "reconstruction_batches": [
     {
@@ -368,7 +368,7 @@
     "aggregate_flags_reviewed": true,
     "structured_quantities": true,
     "image_source_linkage_new_batch": true,
-    "updated_at": "2026-11-30T19:25:47Z",
+    "updated_at": "2026-11-30T19:30:21Z",
     "latest_ingestion_audit": "audits/2026-10-10-resume-59fd17b.json",
     "note": "Historical audit coverage remains 383 records; the linked latest ingestion audit covers the 28 additions, duplicate merge, date correction and whole-feed structural/UI validation.",
     "last_full_audit_at": "2026-10-10T11:32:58Z"
@@ -532,8 +532,8 @@
       "added_at": "2026-10-10T11:32:58Z"
     }
   ],
-  "updated_at": "2026-11-30T19:25:47Z",
-  "feed_updated_at": "2026-11-30T19:25:47Z",
+  "updated_at": "2026-11-30T19:30:21Z",
+  "feed_updated_at": "2026-11-30T19:30:21Z",
   "cases": [
     {
       "id": "2026-09-13__malkangiri-odisha",
@@ -141529,6 +141529,708 @@
       "references_text_es": "[O] https://www.sentinelassam.com/north-east-india-news/assam-news/suspected-ivory-smuggler-arrested-with-elephant-tusks-in-tangla-crackdown ; [O] https://www.rediff.com/news/report/four-suspected-poachers-held-with-firearm-ivory-tusks-in-assam/20261130.htm ; [O] https://www.nationpress.com/national/three-poachers-arrested-in-assams-national-park-ivory-seized-in-separate-operation ; [O] https://dainikagradoot.in/blog/2026/11/30/tangla%E0%A6%9F%E0%A6%82%E0%A6%B2%E0%A6%BE%E0%A6%A4-%E0%A6%A8%E0%A6%B6-%E0%A6%97%E0%A7%8D%E0%A7%B0%E0%A6%BE%E0%A6%AE-%E0%A6%93%E0%A6%9C%E0%A6%A8%E0%A7%B0-%E0%A6%A6%E0%A7%81%E0%A6%9F%E0%A6%BE/",
       "occurred_at": "2026-11-29T00:00:00Z",
       "occurred_at_precision": "day"
+    },
+    {
+      "id": "tgh-20260303-br-sc-aruana-regional-investigation",
+      "tgh_record_id": "TG-H-20260303-BR-SC-ARUANA-001",
+      "status": "VALIDATED",
+      "country": "Brasil",
+      "country_code": "BR",
+      "region": "Américas",
+      "event_date": "2026-03-03",
+      "event_end_date": null,
+      "event_date_precision": "day",
+      "publication_date": "2026-03-03",
+      "publication_date_precision": "day",
+      "date_role": "event",
+      "coordinates": {
+        "lat": -27.25,
+        "lon": -50.48
+      },
+      "coordinate_precision": "state_reference_generalized",
+      "georeference_method": "conservative_reference_coordinates",
+      "is_exact_seizure_position": false,
+      "fauna_groups_aggregated": [
+        "Aves",
+        "Mamíferos",
+        "Répteis"
+      ],
+      "modal_primary": "Cativeiro irregular",
+      "quantity_count": null,
+      "quantity_kind": "unknown",
+      "quantity_qualifier": "unknown",
+      "quantity_by_group": {},
+      "quantity_unassigned": 0,
+      "aggregate_operation": true,
+      "exclude_from_totals": true,
+      "trafficking_evidence_level": "DOCUMENTED_TRAFFICKING_INVESTIGATION",
+      "route_audit_status": "NO_NEW_DOCUMENTED_ROUTE",
+      "source_label": "www.mpsc.mp.br",
+      "source_url": "https://www.mpsc.mp.br/w/gaeco-deflagra-opera%C3%A7%C3%A3o-aruana-contra-rede-de-tr%C3%A1fico-de-animais-em-cinco-estados",
+      "localization_schema_version": 1,
+      "case_context_status": "PT_EN_ES_OSINT_REVIEWED",
+      "source_reconciliation_status": "TG_H_REVIEW_2026_11_30",
+      "ingestion_batch": "TG-H-2026-11-30-FOLLOWUP-02",
+      "image_url": null,
+      "image_source_url": null,
+      "image_status": "NOT_VALIDATED",
+      "taxon_text": "Aves, primata e quelônios; espécies não individualizadas com segurança",
+      "species_conservation_review": {
+        "review_date": "2026-11-30",
+        "records": [],
+        "policy": "Verified source attribution; unknown classifications omitted; no conservation attribution to unidentified taxa."
+      },
+      "context_references": [
+        {
+          "id": "O",
+          "type": "case_source",
+          "label": "Incident source",
+          "url": "https://www.mpsc.mp.br/w/gaeco-deflagra-opera%C3%A7%C3%A3o-aruana-contra-rede-de-tr%C3%A1fico-de-animais-em-cinco-estados"
+        },
+        {
+          "id": "O",
+          "type": "case_source",
+          "label": "Incident source",
+          "url": "https://pm.sc.gov.br/noticias/policia-militar-ambiental-apoia-operacao-aruana-contra-rede-de-trafico-de-animais"
+        }
+      ],
+      "context_evidence_audit": {
+        "review_date": "2026-11-30",
+        "categories_present": [
+          "O"
+        ],
+        "no_forced_references": true,
+        "no_route_inference": true,
+        "trade_not_proven": false,
+        "source_case_notes": "A PMSC divulgou 73 silvestres e quatro exóticos em 04/03. O MPSC divulgou em 03/03 um primata, quatro quelônios, quatro emus e 72 aves; não é possível determinar se os emus estão incluídos nas 72. Não somar as fontes nem adotar um total definitivo. Parcela estadual da mesma operação já registrada em PR e SP; sem duplicar a operação nacional. Investiga negociação digital e fraude documental. Nominal tree check only."
+      },
+      "reported_counts": [
+        {
+          "source": "PMSC",
+          "count": 77
+        },
+        {
+          "source": "MPSC",
+          "count": 81,
+          "qualifier": "apparent sum; possible overlap"
+        }
+      ],
+      "operation_group_id": "aruana-20260303",
+      "title_pt": "Operação Aruana investiga tráfico de fauna em Santa Catarina",
+      "location_label_pt": "Santa Catarina, Brasil (referência estadual)",
+      "fauna_label_pt": "Aves, primata e quelônios; espécies não individualizadas com segurança",
+      "taxon_text_pt": "Aves, primata e quelônios; espécies não individualizadas com segurança",
+      "modal_label_pt": "Cativeiro irregular",
+      "quantity_label_pt": "77 segundo PMSC; balanço preliminar MPSC aparentemente 81; total não conciliado",
+      "quantity_note_pt": "A PMSC divulgou 73 silvestres e quatro exóticos em 04/03. O MPSC divulgou em 03/03 um primata, quatro quelônios, quatro emus e 72 aves; não é possível determinar se os emus estão incluídos nas 72. Não somar as fontes nem adotar um total definitivo. Parcela estadual da mesma operação já registrada em PR e SP; sem duplicar a operação nacional. Investiga negociação digital e fraude documental.",
+      "geographic_note_pt": "Referência geográfica generalizada, não ponto exato de apreensão.",
+      "card_text_pt": "Operação Aruana investiga tráfico de fauna em Santa Catarina. A PMSC divulgou 73 silvestres e quatro exóticos em 04/03. O MPSC divulgou em 03/03 um primata, quatro quelônios, quatro emus e 72 aves; não é possível determinar se os emus estão incluídos nas 72. Não somar as fontes nem adotar um total definitivo. Parcela estadual da mesma operação já registrada em PR e SP; sem duplicar a operação nacional. Investiga negociação digital e fraude documental.",
+      "context_pt": "[O] A PMSC divulgou 73 silvestres e quatro exóticos em 04/03. O MPSC divulgou em 03/03 um primata, quatro quelônios, quatro emus e 72 aves; não é possível determinar se os emus estão incluídos nas 72. Não somar as fontes nem adotar um total definitivo. Parcela estadual da mesma operação já registrada em PR e SP; sem duplicar a operação nacional. Investiga negociação digital e fraude documental.",
+      "route_audit_note_pt": "Sem nova rota de tráfico documentada.",
+      "references_text_pt": "[O] https://www.mpsc.mp.br/w/gaeco-deflagra-opera%C3%A7%C3%A3o-aruana-contra-rede-de-tr%C3%A1fico-de-animais-em-cinco-estados ; [O] https://pm.sc.gov.br/noticias/policia-militar-ambiental-apoia-operacao-aruana-contra-rede-de-trafico-de-animais",
+      "title_en": "Operation Aruana investigates wildlife trafficking in Santa Catarina",
+      "location_label_en": "Santa Catarina, Brazil (state reference)",
+      "fauna_label_en": "Birds, a primate and chelonians; species not reliably identified",
+      "taxon_text_en": "Birds, a primate and chelonians; species not reliably identified",
+      "modal_label_en": "Illegal captivity",
+      "quantity_label_en": "77 according to PMSC; preliminary MPSC figures apparently 81; total unresolved",
+      "quantity_note_en": "On 4 March PMSC reported 73 wild and four exotic animals. The 3 March MPSC preliminary report listed a primate, four chelonians, four emus and 72 birds; whether the emus overlap is unclear. Do not add the reports or select a definitive count. This is the state component of the same operation already recorded in PR and SP, not an additional national operation. The investigation concerns online trading and document fraud.",
+      "geographic_note_en": "Generalized geographical reference, not exact seizure site.",
+      "card_text_en": "Operation Aruana investigates wildlife trafficking in Santa Catarina. On 4 March PMSC reported 73 wild and four exotic animals. The 3 March MPSC preliminary report listed a primate, four chelonians, four emus and 72 birds; whether the emus overlap is unclear. Do not add the reports or select a definitive count. This is the state component of the same operation already recorded in PR and SP, not an additional national operation. The investigation concerns online trading and document fraud.",
+      "context_en": "[O] On 4 March PMSC reported 73 wild and four exotic animals. The 3 March MPSC preliminary report listed a primate, four chelonians, four emus and 72 birds; whether the emus overlap is unclear. Do not add the reports or select a definitive count. This is the state component of the same operation already recorded in PR and SP, not an additional national operation. The investigation concerns online trading and document fraud.",
+      "route_audit_note_en": "No new documented trafficking route.",
+      "references_text_en": "[O] https://www.mpsc.mp.br/w/gaeco-deflagra-opera%C3%A7%C3%A3o-aruana-contra-rede-de-tr%C3%A1fico-de-animais-em-cinco-estados ; [O] https://pm.sc.gov.br/noticias/policia-militar-ambiental-apoia-operacao-aruana-contra-rede-de-trafico-de-animais",
+      "title_es": "Operación Aruana investiga tráfico de fauna en Santa Catarina",
+      "location_label_es": "Santa Catarina, Brasil (referencia estatal)",
+      "fauna_label_es": "Aves, primate y quelonios; especies no individualizadas con seguridad",
+      "taxon_text_es": "Aves, primate y quelonios; especies no individualizadas con seguridad",
+      "modal_label_es": "Cautiverio irregular",
+      "quantity_label_es": "77 según PMSC; balance preliminar MPSC aparentemente 81; total no conciliado",
+      "quantity_note_es": "El 04/03 PMSC informó 73 animales silvestres y cuatro exóticos. El balance preliminar de MPSC del 03/03 enumeró un primate, cuatro quelonios, cuatro emúes y 72 aves; no se sabe si los emúes están incluidos. No sumar fuentes ni fijar un total definitivo. Es la parcela estatal de la misma operación ya registrada en PR y SP, no una operación nacional adicional. Se investigan negociaciones digitales y fraude documental.",
+      "geographic_note_es": "Referencia geográfica generalizada, no punto exacto de decomiso.",
+      "card_text_es": "Operación Aruana investiga tráfico de fauna en Santa Catarina. El 04/03 PMSC informó 73 animales silvestres y cuatro exóticos. El balance preliminar de MPSC del 03/03 enumeró un primate, cuatro quelonios, cuatro emúes y 72 aves; no se sabe si los emúes están incluidos. No sumar fuentes ni fijar un total definitivo. Es la parcela estatal de la misma operación ya registrada en PR y SP, no una operación nacional adicional. Se investigan negociaciones digitales y fraude documental.",
+      "context_es": "[O] El 04/03 PMSC informó 73 animales silvestres y cuatro exóticos. El balance preliminar de MPSC del 03/03 enumeró un primate, cuatro quelonios, cuatro emúes y 72 aves; no se sabe si los emúes están incluidos. No sumar fuentes ni fijar un total definitivo. Es la parcela estatal de la misma operación ya registrada en PR y SP, no una operación nacional adicional. Se investigan negociaciones digitales y fraude documental.",
+      "route_audit_note_es": "Sin nueva ruta de tráfico documentada.",
+      "references_text_es": "[O] https://www.mpsc.mp.br/w/gaeco-deflagra-opera%C3%A7%C3%A3o-aruana-contra-rede-de-tr%C3%A1fico-de-animais-em-cinco-estados ; [O] https://pm.sc.gov.br/noticias/policia-militar-ambiental-apoia-operacao-aruana-contra-rede-de-trafico-de-animais",
+      "occurred_at": "2026-03-03T00:00:00Z",
+      "occurred_at_precision": "day"
+    },
+    {
+      "id": "tgh-20260312-br-salvador-vera-cruz-extincao-zero-rescue",
+      "tgh_record_id": "TG-H-20260312-BR-NE-EXTINCAOZERO-001",
+      "status": "VALIDATED",
+      "country": "Brasil",
+      "country_code": "BR",
+      "region": "Américas",
+      "event_date": "2026-03-12",
+      "event_end_date": null,
+      "event_date_precision": "day",
+      "publication_date": "2026-03-12",
+      "publication_date_precision": "day",
+      "date_role": "event",
+      "coordinates": {
+        "lat": -12.97,
+        "lon": -38.51
+      },
+      "coordinate_precision": "metropolitan_reference_generalized",
+      "georeference_method": "conservative_reference_coordinates",
+      "is_exact_seizure_position": false,
+      "fauna_groups_aggregated": [
+        "Aves",
+        "Mamíferos",
+        "Répteis"
+      ],
+      "modal_primary": "Cativeiro irregular",
+      "quantity_count": 10,
+      "quantity_kind": "animals",
+      "quantity_qualifier": "exact",
+      "quantity_by_group": {
+        "Aves": 7,
+        "Mamíferos": 1,
+        "Répteis": 2
+      },
+      "quantity_unassigned": 0,
+      "aggregate_operation": true,
+      "exclude_from_totals": false,
+      "trafficking_evidence_level": "IRREGULAR_CAPTIVITY_WITH_CONTEXTUAL_INVESTIGATION_LINK",
+      "route_audit_status": "NO_NEW_DOCUMENTED_ROUTE",
+      "source_label": "www.ba.gov.br",
+      "source_url": "https://www.ba.gov.br/comunicacao/noticias/2026-03/379525/operacao-da-pf-conta-com-apoio-do-inema-no-resgate-de-animais-silvestres",
+      "localization_schema_version": 1,
+      "case_context_status": "PT_EN_ES_OSINT_REVIEWED",
+      "source_reconciliation_status": "TG_H_REVIEW_2026_11_30",
+      "ingestion_batch": "TG-H-2026-11-30-FOLLOWUP-02",
+      "image_url": null,
+      "image_source_url": null,
+      "image_status": "NOT_VALIDATED",
+      "taxon_text": "Três araras-canindé (*Ara ararauna*), uma arara-vermelha, um tucano, um papagaio, um caititu, dois jabutis e uma ave exótica não individualizada",
+      "species_conservation_review": {
+        "review_date": "2026-11-30",
+        "records": [
+          {
+            "name": "Ara ararauna",
+            "identity_basis": "scientific name reported by source",
+            "iucn": {
+              "value": "LC",
+              "source": "https://doi.org/10.15468/0qnb58",
+              "version": "GBIF IUCN Red List archive"
+            },
+            "cites": {
+              "values": [
+                "II"
+              ],
+              "source": "https://cites.org/eng/app/appendices.php",
+              "reference": "CITES Appendices(1).pdf, p. 32",
+              "verification": "Confirmed in official appendices supplied for audit"
+            }
+          }
+        ],
+        "policy": "Verified source attribution; unknown classifications omitted; no conservation attribution to unidentified taxa."
+      },
+      "context_references": [
+        {
+          "id": "O",
+          "type": "case_source",
+          "label": "Incident source",
+          "url": "https://www.ba.gov.br/comunicacao/noticias/2026-03/379525/operacao-da-pf-conta-com-apoio-do-inema-no-resgate-de-animais-silvestres"
+        },
+        {
+          "id": "O",
+          "type": "case_source",
+          "label": "Incident source",
+          "url": "https://agenciagov.ebc.com.br/noticias/202603/pf-deflagra-operacao-contra-organizacao-criminosa-de-trafico-de-animais-silvestres"
+        }
+      ],
+      "context_evidence_audit": {
+        "review_date": "2026-11-30",
+        "categories_present": [
+          "O"
+        ],
+        "no_forced_references": true,
+        "no_route_inference": true,
+        "trade_not_proven": true,
+        "source_case_notes": "A nota do Inema de 12/03 documenta dois locais com o mesmo investigado e dez resgates, incluindo uma ave exótica em Salvador. A PF informou a Operação Extinção Zero na mesma data e municípios; a nota estadual não nomeia a operação, de modo que a associação é contextual, não uma identificação formal do lote nacional. Os 29 animais interceptados no Togo em 2024 são históricos e não integram a contagem. Não atribuir venda individual nem rota atual. Nominal tree check only."
+      },
+      "historical_context_animals": {
+        "year": 2024,
+        "count": 29,
+        "included_in_current_total": false
+      },
+      "operation_linkage": "contextual date and municipality overlap; state release does not name Extinção Zero",
+      "title_pt": "PF e Inema resgatam dez animais em diligências na Grande Salvador",
+      "location_label_pt": "Salvador e Vera Cruz, Bahia, Brasil",
+      "fauna_label_pt": "Três araras-canindé (*Ara ararauna*), uma arara-vermelha, um tucano, um papagaio, um caititu, dois jabutis e uma ave exótica não individualizada",
+      "taxon_text_pt": "Três araras-canindé (*Ara ararauna*), uma arara-vermelha, um tucano, um papagaio, um caititu, dois jabutis e uma ave exótica não individualizada",
+      "modal_label_pt": "Cativeiro irregular",
+      "quantity_label_pt": "10 animais: 9 silvestres em Vera Cruz e 1 ave exótica em Salvador",
+      "quantity_note_pt": "A nota do Inema de 12/03 documenta dois locais com o mesmo investigado e dez resgates, incluindo uma ave exótica em Salvador. A PF informou a Operação Extinção Zero na mesma data e municípios; a nota estadual não nomeia a operação, de modo que a associação é contextual, não uma identificação formal do lote nacional. Os 29 animais interceptados no Togo em 2024 são históricos e não integram a contagem. Não atribuir venda individual nem rota atual.",
+      "geographic_note_pt": "Referência geográfica generalizada, não ponto exato de apreensão.",
+      "card_text_pt": "PF e Inema resgatam dez animais em diligências na Grande Salvador. A nota do Inema de 12/03 documenta dois locais com o mesmo investigado e dez resgates, incluindo uma ave exótica em Salvador. A PF informou a Operação Extinção Zero na mesma data e municípios; a nota estadual não nomeia a operação, de modo que a associação é contextual, não uma identificação formal do lote nacional. Os 29 animais interceptados no Togo em 2024 são históricos e não integram a contagem. Não atribuir venda individual nem rota atual.",
+      "context_pt": "[O] A nota do Inema de 12/03 documenta dois locais com o mesmo investigado e dez resgates, incluindo uma ave exótica em Salvador. A PF informou a Operação Extinção Zero na mesma data e municípios; a nota estadual não nomeia a operação, de modo que a associação é contextual, não uma identificação formal do lote nacional. Os 29 animais interceptados no Togo em 2024 são históricos e não integram a contagem. Não atribuir venda individual nem rota atual.",
+      "route_audit_note_pt": "Sem nova rota de tráfico documentada.",
+      "references_text_pt": "[O] https://www.ba.gov.br/comunicacao/noticias/2026-03/379525/operacao-da-pf-conta-com-apoio-do-inema-no-resgate-de-animais-silvestres ; [O] https://agenciagov.ebc.com.br/noticias/202603/pf-deflagra-operacao-contra-organizacao-criminosa-de-trafico-de-animais-silvestres",
+      "title_en": "Federal Police and Inema rescue ten animals in Greater Salvador searches",
+      "location_label_en": "Salvador and Vera Cruz, Bahia, Brazil",
+      "fauna_label_en": "Three blue-and-yellow macaws (*Ara ararauna*), one red macaw, one toucan, one parrot, one peccary, two tortoises and one unidentified exotic bird",
+      "taxon_text_en": "Three blue-and-yellow macaws (*Ara ararauna*), one red macaw, one toucan, one parrot, one peccary, two tortoises and one unidentified exotic bird",
+      "modal_label_en": "Illegal captivity",
+      "quantity_label_en": "10 animals: 9 wild animals in Vera Cruz and 1 exotic bird in Salvador",
+      "quantity_note_en": "Inema's 12 March report documents two locations linked to the same investigated person and ten rescues, including an exotic bird in Salvador. Federal Police announced Operation Extinção Zero on the same date and in these municipalities; the state report does not name the operation, so the association is contextual rather than formal identification of a national lot. The 29 animals intercepted in Togo in 2024 are historical and excluded. No individual sale or current route established.",
+      "geographic_note_en": "Generalized geographical reference, not exact seizure site.",
+      "card_text_en": "Federal Police and Inema rescue ten animals in Greater Salvador searches. Inema's 12 March report documents two locations linked to the same investigated person and ten rescues, including an exotic bird in Salvador. Federal Police announced Operation Extinção Zero on the same date and in these municipalities; the state report does not name the operation, so the association is contextual rather than formal identification of a national lot. The 29 animals intercepted in Togo in 2024 are historical and excluded. No individual sale or current route established.",
+      "context_en": "[O] Inema's 12 March report documents two locations linked to the same investigated person and ten rescues, including an exotic bird in Salvador. Federal Police announced Operation Extinção Zero on the same date and in these municipalities; the state report does not name the operation, so the association is contextual rather than formal identification of a national lot. The 29 animals intercepted in Togo in 2024 are historical and excluded. No individual sale or current route established.",
+      "route_audit_note_en": "No new documented trafficking route.",
+      "references_text_en": "[O] https://www.ba.gov.br/comunicacao/noticias/2026-03/379525/operacao-da-pf-conta-com-apoio-do-inema-no-resgate-de-animais-silvestres ; [O] https://agenciagov.ebc.com.br/noticias/202603/pf-deflagra-operacao-contra-organizacao-criminosa-de-trafico-de-animais-silvestres",
+      "title_es": "Policía Federal e Inema rescatan diez animales en diligencias en Gran Salvador",
+      "location_label_es": "Salvador y Vera Cruz, Bahía, Brasil",
+      "fauna_label_es": "Tres guacamayos azulamarillos (*Ara ararauna*), un guacamayo rojo, un tucán, un loro, un pecarí, dos tortugas terrestres y un ave exótica no identificada",
+      "taxon_text_es": "Tres guacamayos azulamarillos (*Ara ararauna*), un guacamayo rojo, un tucán, un loro, un pecarí, dos tortugas terrestres y un ave exótica no identificada",
+      "modal_label_es": "Cautiverio irregular",
+      "quantity_label_es": "10 animales: 9 silvestres en Vera Cruz y 1 ave exótica en Salvador",
+      "quantity_note_es": "La nota de Inema del 12/03 documenta dos lugares vinculados al mismo investigado y diez rescates, incluida un ave exótica en Salvador. La Policía Federal anunció Extinção Zero en la misma fecha y municipios; la nota estatal no nombra la operación, de modo que la asociación es contextual, no identificación formal del lote nacional. Los 29 animales interceptados en Togo en 2024 son históricos y se excluyen. No atribuir venta individual ni ruta actual.",
+      "geographic_note_es": "Referencia geográfica generalizada, no punto exacto de decomiso.",
+      "card_text_es": "Policía Federal e Inema rescatan diez animales en diligencias en Gran Salvador. La nota de Inema del 12/03 documenta dos lugares vinculados al mismo investigado y diez rescates, incluida un ave exótica en Salvador. La Policía Federal anunció Extinção Zero en la misma fecha y municipios; la nota estatal no nombra la operación, de modo que la asociación es contextual, no identificación formal del lote nacional. Los 29 animales interceptados en Togo en 2024 son históricos y se excluyen. No atribuir venta individual ni ruta actual.",
+      "context_es": "[O] La nota de Inema del 12/03 documenta dos lugares vinculados al mismo investigado y diez rescates, incluida un ave exótica en Salvador. La Policía Federal anunció Extinção Zero en la misma fecha y municipios; la nota estatal no nombra la operación, de modo que la asociación es contextual, no identificación formal del lote nacional. Los 29 animales interceptados en Togo en 2024 son históricos y se excluyen. No atribuir venta individual ni ruta actual.",
+      "route_audit_note_es": "Sin nueva ruta de tráfico documentada.",
+      "references_text_es": "[O] https://www.ba.gov.br/comunicacao/noticias/2026-03/379525/operacao-da-pf-conta-com-apoio-do-inema-no-resgate-de-animais-silvestres ; [O] https://agenciagov.ebc.com.br/noticias/202603/pf-deflagra-operacao-contra-organizacao-criminosa-de-trafico-de-animais-silvestres",
+      "occurred_at": "2026-03-12T00:00:00Z",
+      "occurred_at_precision": "day"
+    },
+    {
+      "id": "tgh-20260316-br-rs-decapoda-ii-32242kg",
+      "tgh_record_id": "TG-H-20260316-BR-RS-DECAPODA-II-003",
+      "status": "VALIDATED",
+      "country": "Brasil",
+      "country_code": "BR",
+      "region": "Américas",
+      "event_date": null,
+      "event_end_date": null,
+      "event_date_precision": "unknown",
+      "publication_date": "2026-03-16",
+      "publication_date_precision": "day",
+      "date_role": "publication_only",
+      "coordinates": {
+        "lat": -31.35,
+        "lon": -51.3
+      },
+      "coordinate_precision": "lagoon_region_generalized",
+      "georeference_method": "conservative_reference_coordinates",
+      "is_exact_seizure_position": false,
+      "fauna_groups_aggregated": [
+        "Peixes",
+        "Invertebrados"
+      ],
+      "modal_primary": "Não informado",
+      "quantity_count": null,
+      "quantity_kind": "unknown",
+      "quantity_qualifier": "unknown",
+      "quantity_by_group": {},
+      "quantity_unassigned": 0,
+      "aggregate_operation": true,
+      "exclude_from_totals": true,
+      "trafficking_evidence_level": "DOCUMENTED_ILLEGAL_FISHING_AND_COMMERCIAL_ENFORCEMENT",
+      "route_audit_status": "NO_NEW_DOCUMENTED_ROUTE",
+      "source_label": "www.gov.br",
+      "source_url": "https://www.gov.br/ibama/pt-br/assuntos/noticias/2026/ibama-conclui-segunda-etapa-da-operacao-contra-a-pesca-ilegal-no-rio-grande-do-sul",
+      "localization_schema_version": 1,
+      "case_context_status": "PT_EN_ES_OSINT_REVIEWED",
+      "source_reconciliation_status": "TG_H_REVIEW_2026_11_30",
+      "ingestion_batch": "TG-H-2026-11-30-FOLLOWUP-02",
+      "image_url": null,
+      "image_source_url": null,
+      "image_status": "NOT_VALIDATED",
+      "taxon_text": "Peixes e camarões; espécies do lote não individualizadas",
+      "species_conservation_review": {
+        "review_date": "2026-11-30",
+        "records": [],
+        "policy": "Verified source attribution; unknown classifications omitted; no conservation attribution to unidentified taxa."
+      },
+      "context_references": [
+        {
+          "id": "O",
+          "type": "case_source",
+          "label": "Incident source",
+          "url": "https://www.gov.br/ibama/pt-br/assuntos/noticias/2026/ibama-conclui-segunda-etapa-da-operacao-contra-a-pesca-ilegal-no-rio-grande-do-sul"
+        },
+        {
+          "id": "O",
+          "type": "case_source",
+          "label": "Incident source",
+          "url": "https://www.gov.br/ibama/pt-br/assuntos/noticias/2026/ibama-reforca-proibicao-de-arrasto-no-defeso-do-camarao-e-mantem-operacao-decapoda"
+        }
+      ],
+      "context_evidence_audit": {
+        "review_date": "2026-11-30",
+        "categories_present": [
+          "O"
+        ],
+        "no_forced_references": true,
+        "no_route_inference": true,
+        "trade_not_proven": false,
+        "source_case_notes": "O balanço oficial de 16/03 documenta fiscalização aquática, rodoviária e comercial, embargo de empresa clandestina de comércio de pescado e apreensão de 32.242 kg. Datas e locais de cada lote não informados; não atribuir o total à empresa embargada nem somar ao balanço geral de 19/03. Massa, não indivíduos. Data operacional exata desconhecida. Nominal tree check only."
+      },
+      "quantity_mass_kg": {
+        "value": 32242,
+        "qualifier": "exact_reported_aggregate",
+        "included_in_individual_count": false,
+        "components": [
+          {
+            "group": "Peixes",
+            "kg": 25560
+          },
+          {
+            "group": "Invertebrados",
+            "kg": 6682
+          }
+        ]
+      },
+      "title_pt": "Ibama conclui Etapa II da Operação Decapoda contra pesca e comércio ilegal de pescado",
+      "location_label_pt": "Lagoa dos Patos e litoral do Rio Grande do Sul, Brasil",
+      "fauna_label_pt": "Peixes e camarões; espécies do lote não individualizadas",
+      "taxon_text_pt": "Peixes e camarões; espécies do lote não individualizadas",
+      "modal_label_pt": "Não informado",
+      "quantity_label_pt": "32.242 kg: 25.560 kg de peixes e 6.682 kg de camarão",
+      "quantity_note_pt": "O balanço oficial de 16/03 documenta fiscalização aquática, rodoviária e comercial, embargo de empresa clandestina de comércio de pescado e apreensão de 32.242 kg. Datas e locais de cada lote não informados; não atribuir o total à empresa embargada nem somar ao balanço geral de 19/03. Massa, não indivíduos. Data operacional exata desconhecida.",
+      "geographic_note_pt": "Referência geográfica generalizada, não ponto exato de apreensão.",
+      "card_text_pt": "Ibama conclui Etapa II da Operação Decapoda contra pesca e comércio ilegal de pescado. O balanço oficial de 16/03 documenta fiscalização aquática, rodoviária e comercial, embargo de empresa clandestina de comércio de pescado e apreensão de 32.242 kg. Datas e locais de cada lote não informados; não atribuir o total à empresa embargada nem somar ao balanço geral de 19/03. Massa, não indivíduos. Data operacional exata desconhecida.",
+      "context_pt": "[O] O balanço oficial de 16/03 documenta fiscalização aquática, rodoviária e comercial, embargo de empresa clandestina de comércio de pescado e apreensão de 32.242 kg. Datas e locais de cada lote não informados; não atribuir o total à empresa embargada nem somar ao balanço geral de 19/03. Massa, não indivíduos. Data operacional exata desconhecida.",
+      "route_audit_note_pt": "Sem nova rota de tráfico documentada.",
+      "references_text_pt": "[O] https://www.gov.br/ibama/pt-br/assuntos/noticias/2026/ibama-conclui-segunda-etapa-da-operacao-contra-a-pesca-ilegal-no-rio-grande-do-sul ; [O] https://www.gov.br/ibama/pt-br/assuntos/noticias/2026/ibama-reforca-proibicao-de-arrasto-no-defeso-do-camarao-e-mantem-operacao-decapoda",
+      "title_en": "Ibama completes Phase II of Operation Decapoda against illegal fishing and fish trade",
+      "location_label_en": "Patos Lagoon and coast of Rio Grande do Sul, Brazil",
+      "fauna_label_en": "Fish and shrimp; species in the lot not individually reported",
+      "taxon_text_en": "Fish and shrimp; species in the lot not individually reported",
+      "modal_label_en": "Not reported",
+      "quantity_label_en": "32,242 kg: 25,560 kg of fish and 6,682 kg of shrimp",
+      "quantity_note_en": "The official 16 March report documents water, road and commercial inspections, closure of an illicit fish-trading business and seizure of 32,242 kg. Individual lot dates and sites are unreported; do not assign the entire mass to the closed business or add it to the 19 March general report. Mass, not individuals. Exact event date unknown.",
+      "geographic_note_en": "Generalized geographical reference, not exact seizure site.",
+      "card_text_en": "Ibama completes Phase II of Operation Decapoda against illegal fishing and fish trade. The official 16 March report documents water, road and commercial inspections, closure of an illicit fish-trading business and seizure of 32,242 kg. Individual lot dates and sites are unreported; do not assign the entire mass to the closed business or add it to the 19 March general report. Mass, not individuals. Exact event date unknown.",
+      "context_en": "[O] The official 16 March report documents water, road and commercial inspections, closure of an illicit fish-trading business and seizure of 32,242 kg. Individual lot dates and sites are unreported; do not assign the entire mass to the closed business or add it to the 19 March general report. Mass, not individuals. Exact event date unknown.",
+      "route_audit_note_en": "No new documented trafficking route.",
+      "references_text_en": "[O] https://www.gov.br/ibama/pt-br/assuntos/noticias/2026/ibama-conclui-segunda-etapa-da-operacao-contra-a-pesca-ilegal-no-rio-grande-do-sul ; [O] https://www.gov.br/ibama/pt-br/assuntos/noticias/2026/ibama-reforca-proibicao-de-arrasto-no-defeso-do-camarao-e-mantem-operacao-decapoda",
+      "title_es": "Ibama concluye Etapa II de Operación Decapoda contra pesca y comercio ilegal de pescado",
+      "location_label_es": "Laguna de los Patos y litoral de Rio Grande do Sul, Brasil",
+      "fauna_label_es": "Peces y camarones; especies del lote no individualizadas",
+      "taxon_text_es": "Peces y camarones; especies del lote no individualizadas",
+      "modal_label_es": "No informado",
+      "quantity_label_es": "32.242 kg: 25.560 kg de peces y 6.682 kg de camarón",
+      "quantity_note_es": "El balance oficial del 16/03 documenta controles acuáticos, viales y comerciales, clausura de una empresa clandestina de comercio de pescado y decomiso de 32.242 kg. Fechas y lugares de cada lote no informados; no atribuir toda la masa a la empresa ni sumarla al balance general del 19/03. Masa, no individuos. Día operativo desconocido.",
+      "geographic_note_es": "Referencia geográfica generalizada, no punto exacto de decomiso.",
+      "card_text_es": "Ibama concluye Etapa II de Operación Decapoda contra pesca y comercio ilegal de pescado. El balance oficial del 16/03 documenta controles acuáticos, viales y comerciales, clausura de una empresa clandestina de comercio de pescado y decomiso de 32.242 kg. Fechas y lugares de cada lote no informados; no atribuir toda la masa a la empresa ni sumarla al balance general del 19/03. Masa, no individuos. Día operativo desconocido.",
+      "context_es": "[O] El balance oficial del 16/03 documenta controles acuáticos, viales y comerciales, clausura de una empresa clandestina de comercio de pescado y decomiso de 32.242 kg. Fechas y lugares de cada lote no informados; no atribuir toda la masa a la empresa ni sumarla al balance general del 19/03. Masa, no individuos. Día operativo desconocido.",
+      "route_audit_note_es": "Sin nueva ruta de tráfico documentada.",
+      "references_text_es": "[O] https://www.gov.br/ibama/pt-br/assuntos/noticias/2026/ibama-conclui-segunda-etapa-da-operacao-contra-a-pesca-ilegal-no-rio-grande-do-sul ; [O] https://www.gov.br/ibama/pt-br/assuntos/noticias/2026/ibama-reforca-proibicao-de-arrasto-no-defeso-do-camarao-e-mantem-operacao-decapoda",
+      "occurred_at": null,
+      "occurred_at_precision": "unknown"
+    },
+    {
+      "id": "tgh-202603-br-mt-artemis-irregular-captive-fauna",
+      "tgh_record_id": "TG-H-202603-BR-MT-ARTEMIS-001",
+      "status": "VALIDATED",
+      "country": "Brasil",
+      "country_code": "BR",
+      "region": "Américas",
+      "event_date": null,
+      "event_end_date": null,
+      "event_date_precision": "month",
+      "publication_date": "2026-04-01",
+      "publication_date_precision": "day",
+      "date_role": "publication_only",
+      "coordinates": {
+        "lat": -12.64,
+        "lon": -55.42
+      },
+      "coordinate_precision": "state_reference_generalized",
+      "georeference_method": "conservative_reference_coordinates",
+      "is_exact_seizure_position": false,
+      "fauna_groups_aggregated": [
+        "Aves",
+        "Mamíferos"
+      ],
+      "modal_primary": "Cativeiro irregular",
+      "quantity_count": null,
+      "quantity_kind": "unknown",
+      "quantity_qualifier": "unknown",
+      "quantity_by_group": {},
+      "quantity_unassigned": 0,
+      "aggregate_operation": true,
+      "exclude_from_totals": true,
+      "trafficking_evidence_level": "DOCUMENTED_IRREGULAR_CAPTIVITY_AND_SUSPECTED_TRADE",
+      "route_audit_status": "NO_NEW_DOCUMENTED_ROUTE",
+      "source_label": "www.gov.br",
+      "source_url": "https://www.gov.br/ibama/pt-br/assuntos/noticias/2026/operacao-artemis-combate-trafico-de-animais-e-identifica-quase-200-animais-irregulares-em-mt",
+      "localization_schema_version": 1,
+      "case_context_status": "PT_EN_ES_OSINT_REVIEWED",
+      "source_reconciliation_status": "TG_H_REVIEW_2026_11_30",
+      "ingestion_batch": "TG-H-2026-11-30-FOLLOWUP-02",
+      "image_url": null,
+      "image_source_url": null,
+      "image_status": "NOT_VALIDATED",
+      "taxon_text": "Periquitos-de-colar (*Psittacula krameri*), veados-campeiros (*Ozotoceros bezoarticus*), curiós (*Sporophila angolensis*), cervídeos, emas, emus, primatas e outras aves; correspondência pelos nomes divulgados, sem contagem por espécie",
+      "species_conservation_review": {
+        "review_date": "2026-11-30",
+        "records": [
+          {
+            "name": "Psittacula krameri",
+            "identity_basis": "reported vernacular name; no individual forensic identification",
+            "iucn": {
+              "value": "LC",
+              "source": "https://www.allaboutbirds.org/guide/Rose-ringed_Parakeet",
+              "reference": "Categoria corroborada por Cornell Lab; referência IUCN de 2018: https://doi.org/10.2305/IUCN.UK.2018-2.RLTS.T22685441A132057695.en ; ano da avaliação atual não confirmado. Consulta: 2026-11-28.",
+              "verification": "Documentary audit 2026-11-28"
+            }
+          },
+          {
+            "name": "Ozotoceros bezoarticus",
+            "identity_basis": "reported vernacular name; no individual forensic identification",
+            "iucn": {
+              "value": "NT",
+              "source": "https://doi.org/10.15468/0qnb58",
+              "version": "GBIF IUCN Red List archive"
+            },
+            "cites": {
+              "values": [
+                "I"
+              ],
+              "source": "https://cites.org/eng/app/appendices.php",
+              "reference": "CITES Appendices(1).pdf, p. 7",
+              "verification": "Confirmed in official appendices supplied for audit"
+            }
+          },
+          {
+            "name": "Sporophila angolensis",
+            "identity_basis": "reported vernacular name; no individual forensic identification",
+            "iucn": {
+              "value": "LC",
+              "source": "https://doi.org/10.2305/IUCN.UK.2018-2.RLTS.T22723542A132167022.en",
+              "reference": "Avaliação global de 09/08/2018; versão 2026-1; sinônimo Oryzoborus angolensis confirmado.",
+              "verification": "Documentary audit 2026-11-28"
+            },
+            "cites": {
+              "values": [
+                "II"
+              ],
+              "source": "https://cites.org/eng/app/appendices.php",
+              "reference": "CITES Appendices(1).pdf, p. 28",
+              "verification": "Confirmed in official appendices supplied for audit"
+            }
+          }
+        ],
+        "policy": "Verified source attribution; unknown classifications omitted; no conservation attribution to unidentified taxa."
+      },
+      "context_references": [
+        {
+          "id": "O",
+          "type": "case_source",
+          "label": "Incident source",
+          "url": "https://www.gov.br/ibama/pt-br/assuntos/noticias/2026/operacao-artemis-combate-trafico-de-animais-e-identifica-quase-200-animais-irregulares-em-mt"
+        }
+      ],
+      "context_evidence_audit": {
+        "review_date": "2026-11-30",
+        "categories_present": [
+          "O"
+        ],
+        "no_forced_references": true,
+        "no_route_inference": true,
+        "trade_not_proven": true,
+        "source_case_notes": "Ibama confirma plantel comercial sem autorização válida desde 2024, registros inconsistentes e indícios de reprodução e possível comércio irregular. Em Alto Araguaia foram encontrados 34 pássaros, três curiós em estado crítico. Resgates foram destinados ao Cetas, mas número total resgatado não divulgado. Não somar 192 e 34 como apreendidos. Ação em março, sem dia exato; publicação em 01/04. Nominal tree check only."
+      },
+      "inspection_counts": [
+        {
+          "count": 192,
+          "kind": "exotic animals identified"
+        },
+        {
+          "count": 34,
+          "kind": "birds found",
+          "critical_subset": 3
+        }
+      ],
+      "reported_event_month": "2026-03",
+      "title_pt": "Operação Artemis identifica fauna irregular em criadouros de Mato Grosso",
+      "location_label_pt": "Mato Grosso, Brasil (referência estadual; segundo alvo em Alto Araguaia)",
+      "fauna_label_pt": "Periquitos-de-colar (*Psittacula krameri*), veados-campeiros (*Ozotoceros bezoarticus*), curiós (*Sporophila angolensis*), cervídeos, emas, emus, primatas e outras aves; correspondência pelos nomes divulgados, sem contagem por espécie",
+      "taxon_text_pt": "Periquitos-de-colar (*Psittacula krameri*), veados-campeiros (*Ozotoceros bezoarticus*), curiós (*Sporophila angolensis*), cervídeos, emas, emus, primatas e outras aves; correspondência pelos nomes divulgados, sem contagem por espécie",
+      "modal_label_pt": "Cativeiro irregular",
+      "quantity_label_pt": "192 exóticos identificados no primeiro imóvel e 34 aves no segundo; total apreendido não informado",
+      "quantity_note_pt": "Ibama confirma plantel comercial sem autorização válida desde 2024, registros inconsistentes e indícios de reprodução e possível comércio irregular. Em Alto Araguaia foram encontrados 34 pássaros, três curiós em estado crítico. Resgates foram destinados ao Cetas, mas número total resgatado não divulgado. Não somar 192 e 34 como apreendidos. Ação em março, sem dia exato; publicação em 01/04.",
+      "geographic_note_pt": "Referência geográfica generalizada, não ponto exato de apreensão.",
+      "card_text_pt": "Operação Artemis identifica fauna irregular em criadouros de Mato Grosso. Ibama confirma plantel comercial sem autorização válida desde 2024, registros inconsistentes e indícios de reprodução e possível comércio irregular. Em Alto Araguaia foram encontrados 34 pássaros, três curiós em estado crítico. Resgates foram destinados ao Cetas, mas número total resgatado não divulgado. Não somar 192 e 34 como apreendidos. Ação em março, sem dia exato; publicação em 01/04.",
+      "context_pt": "[O] Ibama confirma plantel comercial sem autorização válida desde 2024, registros inconsistentes e indícios de reprodução e possível comércio irregular. Em Alto Araguaia foram encontrados 34 pássaros, três curiós em estado crítico. Resgates foram destinados ao Cetas, mas número total resgatado não divulgado. Não somar 192 e 34 como apreendidos. Ação em março, sem dia exato; publicação em 01/04.",
+      "route_audit_note_pt": "Sem nova rota de tráfico documentada.",
+      "references_text_pt": "[O] https://www.gov.br/ibama/pt-br/assuntos/noticias/2026/operacao-artemis-combate-trafico-de-animais-e-identifica-quase-200-animais-irregulares-em-mt",
+      "title_en": "Operation Artemis identifies irregular captive wildlife in Mato Grosso",
+      "location_label_en": "Mato Grosso, Brazil (state reference; second target in Alto Araguaia)",
+      "fauna_label_en": "Rose-ringed parakeets (*Psittacula krameri*), pampas deer (*Ozotoceros bezoarticus*), chestnut-bellied seed-finches (*Sporophila angolensis*), deer, rheas, emus, primates and other birds; identities based on reported names, no counts by species",
+      "taxon_text_en": "Rose-ringed parakeets (*Psittacula krameri*), pampas deer (*Ozotoceros bezoarticus*), chestnut-bellied seed-finches (*Sporophila angolensis*), deer, rheas, emus, primates and other birds; identities based on reported names, no counts by species",
+      "modal_label_en": "Illegal captivity",
+      "quantity_label_en": "192 exotic animals identified at first property and 34 birds at second; seizure total unreported",
+      "quantity_note_en": "Ibama confirms a commercial captive facility without valid authorization since 2024, inconsistent records and indications of breeding and possible illicit sales. At Alto Araguaia, 34 birds were found, including three seed-finches in critical condition. Rescued animals went to a wildlife centre, but the rescue total is not reported. Do not add 192 and 34 as seizures. March operation, exact day unknown; published 1 April.",
+      "geographic_note_en": "Generalized geographical reference, not exact seizure site.",
+      "card_text_en": "Operation Artemis identifies irregular captive wildlife in Mato Grosso. Ibama confirms a commercial captive facility without valid authorization since 2024, inconsistent records and indications of breeding and possible illicit sales. At Alto Araguaia, 34 birds were found, including three seed-finches in critical condition. Rescued animals went to a wildlife centre, but the rescue total is not reported. Do not add 192 and 34 as seizures. March operation, exact day unknown; published 1 April.",
+      "context_en": "[O] Ibama confirms a commercial captive facility without valid authorization since 2024, inconsistent records and indications of breeding and possible illicit sales. At Alto Araguaia, 34 birds were found, including three seed-finches in critical condition. Rescued animals went to a wildlife centre, but the rescue total is not reported. Do not add 192 and 34 as seizures. March operation, exact day unknown; published 1 April.",
+      "route_audit_note_en": "No new documented trafficking route.",
+      "references_text_en": "[O] https://www.gov.br/ibama/pt-br/assuntos/noticias/2026/operacao-artemis-combate-trafico-de-animais-e-identifica-quase-200-animais-irregulares-em-mt",
+      "title_es": "Operación Artemis identifica fauna en cautiverio irregular en Mato Grosso",
+      "location_label_es": "Mato Grosso, Brasil (referencia estatal; segundo objetivo en Alto Araguaia)",
+      "fauna_label_es": "Periquitos de collar (*Psittacula krameri*), venados de las pampas (*Ozotoceros bezoarticus*), curiós (*Sporophila angolensis*), cérvidos, ñandúes, emúes, primates y otras aves; correspondencia por nombres divulgados, sin conteo por especie",
+      "taxon_text_es": "Periquitos de collar (*Psittacula krameri*), venados de las pampas (*Ozotoceros bezoarticus*), curiós (*Sporophila angolensis*), cérvidos, ñandúes, emúes, primates y otras aves; correspondencia por nombres divulgados, sin conteo por especie",
+      "modal_label_es": "Cautiverio irregular",
+      "quantity_label_es": "192 exóticos identificados en el primer inmueble y 34 aves en el segundo; total decomisado no informado",
+      "quantity_note_es": "Ibama confirma un criadero comercial sin autorización válida desde 2024, registros inconsistentes e indicios de reproducción y posible comercio ilegal. En Alto Araguaia se hallaron 34 aves, tres curiós en estado crítico. Los rescatados fueron enviados a un centro de fauna, pero no se publicó el total. No sumar 192 y 34 como decomisos. Operación en marzo, día exacto desconocido; publicación el 01/04.",
+      "geographic_note_es": "Referencia geográfica generalizada, no punto exacto de decomiso.",
+      "card_text_es": "Operación Artemis identifica fauna en cautiverio irregular en Mato Grosso. Ibama confirma un criadero comercial sin autorización válida desde 2024, registros inconsistentes e indicios de reproducción y posible comercio ilegal. En Alto Araguaia se hallaron 34 aves, tres curiós en estado crítico. Los rescatados fueron enviados a un centro de fauna, pero no se publicó el total. No sumar 192 y 34 como decomisos. Operación en marzo, día exacto desconocido; publicación el 01/04.",
+      "context_es": "[O] Ibama confirma un criadero comercial sin autorización válida desde 2024, registros inconsistentes e indicios de reproducción y posible comercio ilegal. En Alto Araguaia se hallaron 34 aves, tres curiós en estado crítico. Los rescatados fueron enviados a un centro de fauna, pero no se publicó el total. No sumar 192 y 34 como decomisos. Operación en marzo, día exacto desconocido; publicación el 01/04.",
+      "route_audit_note_es": "Sin nueva ruta de tráfico documentada.",
+      "references_text_es": "[O] https://www.gov.br/ibama/pt-br/assuntos/noticias/2026/operacao-artemis-combate-trafico-de-animais-e-identifica-quase-200-animais-irregulares-em-mt",
+      "occurred_at": null,
+      "occurred_at_precision": "month"
+    },
+    {
+      "id": "tgh-20261128-29-th-bangkok-hornbill-investigation",
+      "tgh_record_id": "TG-H-20261128-29-AS-TH-BKK-HORNBILL-003",
+      "status": "VALIDATED",
+      "country": "Tailândia",
+      "country_code": "TH",
+      "region": "Ásia",
+      "event_date": "2026-11-28",
+      "event_end_date": "2026-11-29",
+      "event_date_precision": "range",
+      "publication_date": "2026-11-29",
+      "publication_date_precision": "day",
+      "date_role": "event",
+      "coordinates": {
+        "lat": 13.88,
+        "lon": 100.57
+      },
+      "coordinate_precision": "district_reference_generalized",
+      "georeference_method": "conservative_reference_coordinates",
+      "is_exact_seizure_position": false,
+      "fauna_groups_aggregated": [
+        "Aves"
+      ],
+      "modal_primary": "Não informado",
+      "quantity_count": null,
+      "quantity_kind": "unknown",
+      "quantity_qualifier": "unknown",
+      "quantity_by_group": {},
+      "quantity_unassigned": 0,
+      "aggregate_operation": false,
+      "exclude_from_totals": true,
+      "trafficking_evidence_level": "DOCUMENTED_TRAFFICKING_INVESTIGATION",
+      "route_audit_status": "NO_NEW_DOCUMENTED_ROUTE",
+      "source_label": "bangkokpost-proxy.thiti180536842.workers.dev",
+      "source_url": "https://bangkokpost-proxy.thiti180536842.workers.dev/thailand/general/3363264/accused-hornbill-smuggler-arrested-at-bangkok-immigration-office",
+      "localization_schema_version": 1,
+      "case_context_status": "PT_EN_ES_OSINT_REVIEWED",
+      "source_reconciliation_status": "TG_H_REVIEW_2026_11_30",
+      "ingestion_batch": "TG-H-2026-11-30-FOLLOWUP-02",
+      "image_url": null,
+      "image_source_url": null,
+      "image_status": "NOT_VALIDATED",
+      "taxon_text": "*Rhinoplax vigil* — espécie da investigação histórica; sem novo espécime apreendido informado",
+      "species_conservation_review": {
+        "review_date": "2026-11-30",
+        "records": [
+          {
+            "name": "Rhinoplax vigil",
+            "iucn": {
+              "value": "CR",
+              "source": "https://doi.org/10.2305/IUCN.UK.2020-3.RLTS.T22682464A184587039.en",
+              "reference": "Global 2020 assessment, IUCN version 2026-1"
+            },
+            "cites": {
+              "values": [
+                "I"
+              ],
+              "source": "https://eur-lex.europa.eu/legal-content/EN/TXT/?uri=CELEX%3A32026R1383",
+              "reference": "Commission Regulation (EU) 2026/1383; corroborated by BirdLife DataZone"
+            }
+          }
+        ],
+        "policy": "Verified source attribution; unknown classifications omitted; no conservation attribution to unidentified taxa."
+      },
+      "context_references": [
+        {
+          "id": "O",
+          "type": "case_source",
+          "label": "Incident source",
+          "url": "https://bangkokpost-proxy.thiti180536842.workers.dev/thailand/general/3363264/accused-hornbill-smuggler-arrested-at-bangkok-immigration-office"
+        },
+        {
+          "id": "O",
+          "type": "case_source",
+          "label": "Incident source",
+          "url": "https://www.pattayamail.com/news/indian-national-arrested-in-bangkok-over-alleged-hornbill-trafficking-network-573534"
+        },
+        {
+          "id": "O",
+          "type": "case_source",
+          "label": "Incident source",
+          "url": "https://news.dnp.go.th/news/46715"
+        },
+        {
+          "id": "T",
+          "type": "technical_source",
+          "label": "BirdLife species factsheet and conservation",
+          "url": "https://datazone.birdlife.org/species/factsheet/helmeted-hornbill-rhinoplax-vigil"
+        }
+      ],
+      "context_evidence_audit": {
+        "review_date": "2026-11-30",
+        "categories_present": [
+          "O",
+          "T"
+        ],
+        "no_forced_references": true,
+        "no_route_inference": true,
+        "trade_not_proven": false,
+        "source_case_notes": "Bangkok Post atribui a detenção a 28/11 e Pattaya Mail a 29/11, com anúncio em 29/11. Preservar intervalo, sem fixar dia. DNP confirma uma ave interceptada na Índia em 19/06 e repatriada à Tailândia em 24/06. A detenção atual é ato investigativo distinto, não nova apreensão ou nova rota; alegações de liderança não são condenação. Nominal tree check only."
+      },
+      "historical_context_animals": {
+        "date": "2026-06-19",
+        "count": 1,
+        "included_in_current_total": false
+      },
+      "title_pt": "Polícia de Bangkok prende suspeito em investigação de tráfico de calau-de-capacete",
+      "location_label_pt": "Lak Si, Bangkok, Tailândia",
+      "fauna_label_pt": "*Rhinoplax vigil* — espécie da investigação histórica; sem novo espécime apreendido informado",
+      "taxon_text_pt": "*Rhinoplax vigil* — espécie da investigação histórica; sem novo espécime apreendido informado",
+      "modal_label_pt": "Não informado",
+      "quantity_label_pt": "Sem nova quantidade de fauna; uma ave interceptada em junho de 2026 é histórica",
+      "quantity_note_pt": "Bangkok Post atribui a detenção a 28/11 e Pattaya Mail a 29/11, com anúncio em 29/11. Preservar intervalo, sem fixar dia. DNP confirma uma ave interceptada na Índia em 19/06 e repatriada à Tailândia em 24/06. A detenção atual é ato investigativo distinto, não nova apreensão ou nova rota; alegações de liderança não são condenação.",
+      "geographic_note_pt": "Referência geográfica generalizada, não ponto exato de apreensão.",
+      "card_text_pt": "Polícia de Bangkok prende suspeito em investigação de tráfico de calau-de-capacete. Bangkok Post atribui a detenção a 28/11 e Pattaya Mail a 29/11, com anúncio em 29/11. Preservar intervalo, sem fixar dia. DNP confirma uma ave interceptada na Índia em 19/06 e repatriada à Tailândia em 24/06. A detenção atual é ato investigativo distinto, não nova apreensão ou nova rota; alegações de liderança não são condenação.",
+      "context_pt": "[O] Bangkok Post atribui a detenção a 28/11 e Pattaya Mail a 29/11, com anúncio em 29/11. Preservar intervalo, sem fixar dia. DNP confirma uma ave interceptada na Índia em 19/06 e repatriada à Tailândia em 24/06. A detenção atual é ato investigativo distinto, não nova apreensão ou nova rota; alegações de liderança não são condenação. [T] O calau-de-capacete está globalmente CR e listado no Apêndice I da CITES; a BirdLife identifica caça e perda de habitat como ameaças.",
+      "route_audit_note_pt": "Sem nova rota de tráfico documentada.",
+      "references_text_pt": "[O] https://bangkokpost-proxy.thiti180536842.workers.dev/thailand/general/3363264/accused-hornbill-smuggler-arrested-at-bangkok-immigration-office ; [O] https://www.pattayamail.com/news/indian-national-arrested-in-bangkok-over-alleged-hornbill-trafficking-network-573534 ; [O] https://news.dnp.go.th/news/46715 ; [T] https://datazone.birdlife.org/species/factsheet/helmeted-hornbill-rhinoplax-vigil",
+      "title_en": "Bangkok police arrest suspect in helmeted hornbill trafficking investigation",
+      "location_label_en": "Lak Si, Bangkok, Thailand",
+      "fauna_label_en": "*Rhinoplax vigil* — species involved in historical investigation; no newly seized specimen reported",
+      "taxon_text_en": "*Rhinoplax vigil* — species involved in historical investigation; no newly seized specimen reported",
+      "modal_label_en": "Not reported",
+      "quantity_label_en": "No new wildlife count; one bird intercepted in June 2026 is historical",
+      "quantity_note_en": "Bangkok Post dates the detention to 28 November and Pattaya Mail to 29 November, with announcement on 29 November. Preserve the interval, not a fixed day. DNP confirms one bird intercepted in India on 19 June and repatriated to Thailand on 24 June. The present arrest is a separate investigative act, not a new seizure or route; alleged leadership is not a conviction.",
+      "geographic_note_en": "Generalized geographical reference, not exact seizure site.",
+      "card_text_en": "Bangkok police arrest suspect in helmeted hornbill trafficking investigation. Bangkok Post dates the detention to 28 November and Pattaya Mail to 29 November, with announcement on 29 November. Preserve the interval, not a fixed day. DNP confirms one bird intercepted in India on 19 June and repatriated to Thailand on 24 June. The present arrest is a separate investigative act, not a new seizure or route; alleged leadership is not a conviction.",
+      "context_en": "[O] Bangkok Post dates the detention to 28 November and Pattaya Mail to 29 November, with announcement on 29 November. Preserve the interval, not a fixed day. DNP confirms one bird intercepted in India on 19 June and repatriated to Thailand on 24 June. The present arrest is a separate investigative act, not a new seizure or route; alleged leadership is not a conviction. [T] The helmeted hornbill is globally CR and listed in CITES Appendix I; BirdLife identifies hunting and habitat loss as threats.",
+      "route_audit_note_en": "No new documented trafficking route.",
+      "references_text_en": "[O] https://bangkokpost-proxy.thiti180536842.workers.dev/thailand/general/3363264/accused-hornbill-smuggler-arrested-at-bangkok-immigration-office ; [O] https://www.pattayamail.com/news/indian-national-arrested-in-bangkok-over-alleged-hornbill-trafficking-network-573534 ; [O] https://news.dnp.go.th/news/46715 ; [T] https://datazone.birdlife.org/species/factsheet/helmeted-hornbill-rhinoplax-vigil",
+      "title_es": "Policía de Bangkok detiene a sospechoso en investigación de tráfico de cálao de casco",
+      "location_label_es": "Lak Si, Bangkok, Tailandia",
+      "fauna_label_es": "*Rhinoplax vigil* — especie de la investigación histórica; sin nuevo ejemplar decomisado informado",
+      "taxon_text_es": "*Rhinoplax vigil* — especie de la investigación histórica; sin nuevo ejemplar decomisado informado",
+      "modal_label_es": "No informado",
+      "quantity_label_es": "Sin nueva cantidad de fauna; un ave interceptada en junio de 2026 es histórica",
+      "quantity_note_es": "Bangkok Post fecha la detención el 28/11 y Pattaya Mail el 29/11, con anuncio el 29/11. Conservar el intervalo, sin fijar día. DNP confirma un ave interceptada en India el 19/06 y repatriada a Tailandia el 24/06. La detención actual es un acto investigativo distinto, no un nuevo decomiso ni ruta; las alegaciones de liderazgo no son condena.",
+      "geographic_note_es": "Referencia geográfica generalizada, no punto exacto de decomiso.",
+      "card_text_es": "Policía de Bangkok detiene a sospechoso en investigación de tráfico de cálao de casco. Bangkok Post fecha la detención el 28/11 y Pattaya Mail el 29/11, con anuncio el 29/11. Conservar el intervalo, sin fijar día. DNP confirma un ave interceptada en India el 19/06 y repatriada a Tailandia el 24/06. La detención actual es un acto investigativo distinto, no un nuevo decomiso ni ruta; las alegaciones de liderazgo no son condena.",
+      "context_es": "[O] Bangkok Post fecha la detención el 28/11 y Pattaya Mail el 29/11, con anuncio el 29/11. Conservar el intervalo, sin fijar día. DNP confirma un ave interceptada en India el 19/06 y repatriada a Tailandia el 24/06. La detención actual es un acto investigativo distinto, no un nuevo decomiso ni ruta; las alegaciones de liderazgo no son condena. [T] El cálao de casco está globalmente CR y listado en el Apéndice I de CITES; BirdLife identifica la caza y pérdida de hábitat como amenazas.",
+      "route_audit_note_es": "Sin nueva ruta de tráfico documentada.",
+      "references_text_es": "[O] https://bangkokpost-proxy.thiti180536842.workers.dev/thailand/general/3363264/accused-hornbill-smuggler-arrested-at-bangkok-immigration-office ; [O] https://www.pattayamail.com/news/indian-national-arrested-in-bangkok-over-alleged-hornbill-trafficking-network-573534 ; [O] https://news.dnp.go.th/news/46715 ; [T] https://datazone.birdlife.org/species/factsheet/helmeted-hornbill-rhinoplax-vigil",
+      "occurred_at": "2026-11-28T00:00:00Z",
+      "occurred_at_precision": "range"
     }
   ]
 }
