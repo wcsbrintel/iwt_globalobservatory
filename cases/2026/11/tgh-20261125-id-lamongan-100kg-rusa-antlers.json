@@ -1,0 +1,132 @@
+{
+  "id": "tgh-20261125-id-lamongan-100kg-rusa-antlers",
+  "tgh_record_id": "TG-H-20261125-AS-ID-LAMONGAN-100KG-006",
+  "status": "VALIDATED",
+  "country": "Indonésia",
+  "country_code": "ID",
+  "region": "Ásia",
+  "event_date": null,
+  "event_end_date": null,
+  "event_date_precision": "unknown",
+  "publication_date": "2026-11-25",
+  "publication_date_precision": "day",
+  "date_role": "publication_only",
+  "coordinates": {
+    "lat": -6.9334,
+    "lon": 112.3561
+  },
+  "coordinate_precision": "municipality_reference_generalized",
+  "georeference_method": "conservative_reference_coordinates",
+  "is_exact_seizure_position": false,
+  "fauna_groups_aggregated": [
+    "Mamíferos"
+  ],
+  "modal_primary": "Comércio eletrônico",
+  "quantity_count": null,
+  "quantity_kind": "wildlife_items",
+  "quantity_qualifier": "unknown",
+  "quantity_by_group": {},
+  "quantity_unassigned": 0,
+  "aggregate_operation": false,
+  "exclude_from_totals": false,
+  "trafficking_evidence_level": "DIRECT_OR_INVESTIGATED_COMMERCIAL_INTENT",
+  "route_audit_status": "NO_CANONICAL_ROUTE_CREATED",
+  "source_label": "Tribratanews Polda Jawa Timur",
+  "source_url": "https://tribratanews.resbatu.jatim.polri.go.id/polda-jatim-ungkap-perdagangan-ilegal-tanduk-rusa-timor-kerugian-ekosistem-ditaksir-rp154-miliar",
+  "taxon_text": "Rusa timorensis; galhadas (839 peças avulsas + 5 pares), aproximadamente 100 kg",
+  "localization_schema_version": 1,
+  "case_context_status": "PT_EN_ES_OSINT_REVIEWED",
+  "source_reconciliation_status": "TG_H_NOMINAL_AND_SOURCE_REVIEW_2026_12_01",
+  "ingestion_batch": "TG-H-2026-12-01-COORDINATOR-APPROVED",
+  "image_url": null,
+  "image_source_url": null,
+  "image_status": "NOT_VALIDATED",
+  "species_conservation_review": {
+    "review_date": "2026-12-01",
+    "records": [
+      {
+        "name": "Rusa timorensis",
+        "iucn": {
+          "value": "VU",
+          "source": "https://www.mammaldiversity.org/taxon/1006324/",
+          "reference": "Global IUCN Vulnerable via Mammal Diversity Database; checked 2026-12-01",
+          "verification": "Species attributed by Indonesian police, not independently DNA-confirmed"
+        }
+      }
+    ],
+    "policy": "Apply IUCN/CITES/CMS status only where species-level identity and listing are adequately evidenced. CITES/CMS listings NOT VERIFIED for the species in the consulted official resources. Do not interpret as 'not listed'."
+  },
+  "context_references": [
+    {
+      "id": "O",
+      "type": "case_source",
+      "label": "Occurrence source",
+      "url": "https://tribratanews.resbatu.jatim.polri.go.id/polda-jatim-ungkap-perdagangan-ilegal-tanduk-rusa-timor-kerugian-ekosistem-ditaksir-rp154-miliar"
+    },
+    {
+      "id": "O",
+      "type": "case_source",
+      "label": "Occurrence source",
+      "url": "https://jatim.antaranews.com/berita/1123447/polda-jatim-bongkar-perdagangan-ilegal-tanduk-rusa-di-lamongan"
+    },
+    {
+      "id": "O",
+      "type": "case_source",
+      "label": "Occurrence source",
+      "url": "https://www.detik.com/jatim/hukum-dan-kriminal/d-8769248/wanita-asal-lamongan-ditangkap-karena-jual-839-tanduk-rusa-via-online"
+    },
+    {
+      "id": "T",
+      "type": "technical_source",
+      "label": "IUCN taxon status reference",
+      "url": "https://www.mammaldiversity.org/taxon/1006324/"
+    }
+  ],
+  "context_evidence_audit": {
+    "review_date": "2026-12-01",
+    "categories_present": [
+      "O",
+      "T"
+    ],
+    "no_forced_references": true,
+    "no_route_inference": true,
+    "trade_not_proven": false,
+    "source_case_notes": "839 são galhadas isoladas; cinco PARES conectados a crânios são contagem separada; cerca de 100 kg é a massa TOTAL. Não converter galhadas a número de cervos mortos. R$1,54 bi rupias é estimativa policial de dano ecológico, não faturamento ou preço de revenda. Rp290 mil/kg é preço alegado, sem venda confirmada. Auditoria 01/12/2026: primeiro achado desta rodada com evidência de comércio direto em Lamongan. Publicação em 25/11; data operacional desconhecida. 100 kg, 839 galhadas + 5 pares, preços e valores financeiros não conferem número de animais. Mantida incerteza de status CITES/CMS. Sem modificar GitHub."
+  },
+  "title_pt": "Polícia apura oferta ilegal online de galhadas de cervo-de-timor em Lamongan",
+  "location_label_pt": "Solokuro, Lamongan, Java Oriental, Indonésia",
+  "fauna_label_pt": "Galhadas de cervo-de-timor (Rusa timorensis), produtos derivados",
+  "taxon_text_pt": "Rusa timorensis — galhadas, espécie atribuída pela polícia",
+  "modal_label_pt": "Anúncios e oferta via internet",
+  "quantity_label_pt": "~100 kg; 839 galhadas avulsas + 5 pares",
+  "quantity_note_pt": "Peso aproximado e peças de tipos diferentes; nenhum número de cervos inferido. Data da apreensão desconhecida.",
+  "geographic_note_pt": "Ponto de referência de Solokuro; local exato da apreensão não divulgado.",
+  "card_text_pt": "Investigação de comércio online de galhadas de Rusa timorensis; ~100 kg. Data da apreensão não informada.",
+  "context_pt": "[O] Em 25/11/2026, a Polícia de Java Oriental divulgou investigação sobre suspeita de comércio ilegal de galhadas de cervo-de-timor (*Rusa timorensis*) por plataformas digitais em Lamongan. Policiais apreenderam cerca de 100 kg de produtos: 839 galhadas soltas e cinco pares ainda ligados a partes do crânio, além de balança, equipamento de etiquetagem, embalagens prontas para envio e registros financeiros. Uma pessoa foi formalmente investigada por manter estoque e oferecer itens sem documentação legal de origem ou circulação. A polícia afirmou que a investigação começara após informação recebida em 23/07, mas NÃO divulgou a data específica de apreensão. Preço indicado pela apuração: cerca de Rp290 mil/kg; cálculo de danos ecológicos Rp1,54 bilhão é estimativa policial, não faturamento do negócio. Análise: O comércio on-line e a preparação de remessas sugerem cadeia de distribuição, sem comprovar comprador, venda concluída, origem de captura, rota ou número de cervos afetados. [T] Conservação: *Rusa timorensis* é VU na IUCN global, conforme banco taxonômico Mammal Diversity Database que referencia a avaliação; listagens CITES e CMS da espécie NÃO foram confirmadas nas fontes oficiais consultadas, portanto registrar 'não verificado' em vez de 'não listado'. Limitações: Não somar galhadas soltas a pares para estimar animais e não tratar dia de publicação como data do flagrante.",
+  "route_audit_note_pt": "Sem procedência, comprador ou rota de envio documentados.",
+  "references_text_pt": "https://tribratanews.resbatu.jatim.polri.go.id/polda-jatim-ungkap-perdagangan-ilegal-tanduk-rusa-timor-kerugian-ekosistem-ditaksir-rp154-miliar ; https://jatim.antaranews.com/berita/1123447/polda-jatim-bongkar-perdagangan-ilegal-tanduk-rusa-di-lamongan ; https://www.detik.com/jatim/hukum-dan-kriminal/d-8769248/wanita-asal-lamongan-ditangkap-karena-jual-839-tanduk-rusa-via-online",
+  "title_en": "Police investigate illegal online offers of Javan rusa antlers in Lamongan",
+  "location_label_en": "Solokuro, Lamongan, East Java, Indonesia",
+  "fauna_label_en": "Javan rusa antlers (Rusa timorensis), wildlife-derived products",
+  "taxon_text_en": "Rusa timorensis — antlers, taxon attributed by police",
+  "modal_label_en": "Online advertisements and offers",
+  "quantity_label_en": "~100 kg; 839 loose antlers + 5 pairs",
+  "quantity_note_en": "Approximate weight and different item types; no count of deer inferred. Exact seizure date unknown.",
+  "geographic_note_en": "Solokuro reference location; exact seizure site not disclosed.",
+  "card_text_en": "Investigation of online trade in Rusa timorensis antlers; ~100 kg. Seizure date not reported.",
+  "context_en": "[O] On 25 November 2026, East Java Regional Police announced an investigation into suspected illegal online sales of Javan rusa antlers (*Rusa timorensis*) based in Lamongan. Officers seized approximately 100 kg of wildlife-derived products: 839 loose antlers and five pairs still attached to skull portions, along with scales, labelling equipment, shipment-ready packing and financial documents. A person was investigated for allegedly collecting and offering these products without lawful origin and circulation papers. Police said the enquiry started after intelligence received on 23 July but did NOT disclose the exact seizure date. An alleged price of around IDR290,000 per kg and estimated ecological damages of IDR1.54 billion do not establish actual revenues. Análise: Online offers and packaging support a commercial nexus but do not prove completed transactions, buyers, wildlife collection sites, shipment destinations or a count of deer harmed. [T] *Rusa timorensis* is globally IUCN VU according to the Mammal Diversity Database referencing IUCN, while species-specific CITES and CMS status was NOT verified in the official resources reviewed. Limitações: The 839 loose antlers, five antler pairs and total mass refer to one investigated consignment, not 849 deer; the news date is not necessarily the seizure date.",
+  "route_audit_note_en": "No documented procurement origin, buyer or shipment route.",
+  "references_text_en": "https://tribratanews.resbatu.jatim.polri.go.id/polda-jatim-ungkap-perdagangan-ilegal-tanduk-rusa-timor-kerugian-ekosistem-ditaksir-rp154-miliar ; https://jatim.antaranews.com/berita/1123447/polda-jatim-bongkar-perdagangan-ilegal-tanduk-rusa-di-lamongan ; https://www.detik.com/jatim/hukum-dan-kriminal/d-8769248/wanita-asal-lamongan-ditangkap-karena-jual-839-tanduk-rusa-via-online",
+  "title_es": "Policía investiga venta ilícita en línea de astas de ciervo de Timor en Lamongan",
+  "location_label_es": "Solokuro, Lamongan, Java Oriental, Indonesia",
+  "fauna_label_es": "Astas de ciervo de Timor (Rusa timorensis), productos derivados",
+  "taxon_text_es": "Rusa timorensis — astas, taxón atribuido por la policía",
+  "modal_label_es": "Anuncios y ofertas por internet",
+  "quantity_label_es": "~100 kg; 839 astas sueltas + 5 pares",
+  "quantity_note_es": "Peso aproximado y diferentes tipos de piezas; sin estimación de ciervos. Fecha exacta del decomiso desconocida.",
+  "geographic_note_es": "Ubicación de referencia de Solokuro; sitio exacto del decomiso no divulgado.",
+  "card_text_es": "Investigación de comercio por internet de astas de Rusa timorensis; ~100 kg. Día del decomiso no informado.",
+  "context_es": "[O] El 25/11/2026, la Policía Regional de Java Oriental comunicó una investigación sobre presunto comercio ilegal por internet de astas de ciervo de Timor (*Rusa timorensis*) en Lamongan. Se incautaron aproximadamente 100 kg de productos: 839 astas sueltas y cinco pares que permanecían unidos a fragmentos de cráneo, además de balanza, etiquetas, embalajes listos para envío y documentos bancarios. Una persona fue investigada por ofrecer y almacenar productos sin acreditación legal de procedencia ni circulación. La investigación comenzó con información del 23/07, pero NO se informó el día exacto del decomiso. Los Rp290.000/kg son precio atribuido a la operación y Rp1.540 millones corresponden a una estimación del daño ecológico, no a ganancias verificadas. Análise: Los anuncios digitales y embalajes indican posible distribución, sin comprador, venta consumada, captura, destino o número de ciervos afectados demostrados. [T] *Rusa timorensis* figura como VU en la UICN global según Mammal Diversity Database; CITES y CMS no verificados para la especie en los recursos oficiales consultados. Limitações: Los cuernos, los pares y el peso corresponden a UNA investigación; la publicación no prueba que el decomiso haya ocurrido el 25/11.",
+  "route_audit_note_es": "Sin procedencia, comprador ni ruta de envío documentados.",
+  "references_text_es": "https://tribratanews.resbatu.jatim.polri.go.id/polda-jatim-ungkap-perdagangan-ilegal-tanduk-rusa-timor-kerugian-ekosistem-ditaksir-rp154-miliar ; https://jatim.antaranews.com/berita/1123447/polda-jatim-bongkar-perdagangan-ilegal-tanduk-rusa-di-lamongan ; https://www.detik.com/jatim/hukum-dan-kriminal/d-8769248/wanita-asal-lamongan-ditangkap-karena-jual-839-tanduk-rusa-via-online"
+}

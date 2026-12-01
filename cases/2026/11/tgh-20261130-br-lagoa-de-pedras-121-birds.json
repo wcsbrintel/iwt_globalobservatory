@@ -1,0 +1,117 @@
+{
+  "id": "tgh-20261130-br-lagoa-de-pedras-121-birds",
+  "tgh_record_id": "TG-H-20261130-AM-BR-RN-LAGOAPEDRAS-004",
+  "status": "VALIDATED",
+  "country": "Brasil",
+  "country_code": "BR",
+  "region": "Américas",
+  "event_date": "2026-11-30",
+  "event_end_date": null,
+  "event_date_precision": "day",
+  "publication_date": "2026-11-30",
+  "publication_date_precision": "day",
+  "date_role": "event_and_publication",
+  "coordinates": {
+    "lat": -6.149,
+    "lon": -35.438
+  },
+  "coordinate_precision": "municipality_reference_generalized",
+  "georeference_method": "conservative_reference_coordinates",
+  "is_exact_seizure_position": false,
+  "fauna_groups_aggregated": [
+    "Aves"
+  ],
+  "modal_primary": "Feira / comércio presencial",
+  "quantity_count": 121,
+  "quantity_kind": "animals",
+  "quantity_qualifier": "exact",
+  "quantity_by_group": {
+    "Aves": 121
+  },
+  "quantity_unassigned": 0,
+  "aggregate_operation": false,
+  "exclude_from_totals": false,
+  "trafficking_evidence_level": "DIRECT_OR_INVESTIGATED_COMMERCIAL_INTENT",
+  "route_audit_status": "NO_CANONICAL_ROUTE_CREATED",
+  "source_label": "BNews RN (BPAmb/PMRN)",
+  "source_url": "https://www.bnewsrn.com.br/noticias/policia/operacao-recolhe-121-aves-silvestres-e-identifica-casos-de-maus-tratos-em-feira-no-rn.html",
+  "taxon_text": "121 aves silvestres; espécies não divulgadas",
+  "localization_schema_version": 1,
+  "case_context_status": "PT_EN_ES_OSINT_REVIEWED",
+  "source_reconciliation_status": "TG_H_NOMINAL_AND_SOURCE_REVIEW_2026_12_01",
+  "ingestion_batch": "TG-H-2026-12-01-COORDINATOR-APPROVED",
+  "image_url": null,
+  "image_source_url": null,
+  "image_status": "NOT_VALIDATED",
+  "species_conservation_review": {
+    "review_date": "2026-12-01",
+    "records": [],
+    "policy": "Apply IUCN/CITES/CMS status only where species-level identity and listing are adequately evidenced. IUCN/CITES/CMS indeterminate; source does not identify the species in the batch."
+  },
+  "context_references": [
+    {
+      "id": "O",
+      "type": "case_source",
+      "label": "Occurrence source",
+      "url": "https://www.bnewsrn.com.br/noticias/policia/operacao-recolhe-121-aves-silvestres-e-identifica-casos-de-maus-tratos-em-feira-no-rn.html"
+    },
+    {
+      "id": "O",
+      "type": "case_source",
+      "label": "Occurrence source",
+      "url": "https://avozdeparnamirim.com.br/cidades/policia-militar-resgata-121-aves-silvestres-em-feira-no-rn-1796076188"
+    },
+    {
+      "id": "O",
+      "type": "case_source",
+      "label": "Occurrence source",
+      "url": "https://ovaledoapodi.com.br/policia-ambiental-apreende-121-aves-silvestres-durante-operacao-em-lagoa-de-pedras/"
+    }
+  ],
+  "context_evidence_audit": {
+    "review_date": "2026-12-01",
+    "categories_present": [
+      "O"
+    ],
+    "no_forced_references": true,
+    "no_route_inference": true,
+    "trade_not_proven": false,
+    "source_case_notes": "121 é total de aves apreendidas, não quantidade de espécies nem soma de três TCOs; não somar aos 160 animais de Garanhuns nem à Operação Volatus/MG de março, homônimas e distintas. Ato datado 30/11; 121 aves totais e 3 TCOs, sem lista científica ou fração de ameaçadas. Fonte direta PMRN não recuperada em portal oficial nesta rodada, apenas declarações reproduzidas. Conferir boletim original antes de publicar; sem atribuir status por nomes genéricos."
+  },
+  "title_pt": "Operação Volatus apreende 121 aves silvestres em feira de Lagoa de Pedras",
+  "location_label_pt": "Lagoa de Pedras, Rio Grande do Norte, Brasil",
+  "fauna_label_pt": "Aves silvestres sem identificação taxonômica",
+  "taxon_text_pt": "Aves silvestres, espécies não informadas",
+  "modal_label_pt": "Comércio presencial em feira",
+  "quantity_label_pt": "121 aves silvestres",
+  "quantity_note_pt": "121 indivíduos; espécies e vendas por indivíduo não informadas.",
+  "geographic_note_pt": "Coordenada da sede municipal do IBGE; não é o ponto exato da feira.",
+  "card_text_pt": "Aves silvestres apreendidas em feira livre; 121 indivíduos e três TCOs, sem espécies identificadas.",
+  "context_pt": "[O] Na manhã de 30/11/2026, o Batalhão de Policiamento Ambiental da PMRN realizou em Lagoa de Pedras a segunda etapa da Operação Volatus, direcionada à comercialização ilegal de aves em feira livre. As equipes recolheram 121 aves silvestres e registraram três Termos Circunstanciados de Ocorrência; diversos indivíduos estavam feridos, debilitados e sem condições adequadas de alimentação e água. Parte das aves foi devolvida à natureza após avaliação. Análise: O local constitui um ponto de oferta observado, mas não prova captura regional, transações por indivíduo, compradores, preços ou rotas de fornecimento. Limitações: As fontes não apresentam listagem científica ou distribuição de 121 aves por táxon; consequentemente, os status globais IUCN, os Apêndices CITES e CMS não podem ser atribuídos a todas as aves com segurança. O nome da operação também aparece em ação distinta de Minas Gerais em março: são eventos separados.",
+  "route_audit_note_pt": "Sem rota de captura ou abastecimento documentada.",
+  "references_text_pt": "https://www.bnewsrn.com.br/noticias/policia/operacao-recolhe-121-aves-silvestres-e-identifica-casos-de-maus-tratos-em-feira-no-rn.html ; https://avozdeparnamirim.com.br/cidades/policia-militar-resgata-121-aves-silvestres-em-feira-no-rn-1796076188 ; https://ovaledoapodi.com.br/policia-ambiental-apreende-121-aves-silvestres-durante-operacao-em-lagoa-de-pedras/",
+  "title_en": "Operation Volatus seizes 121 wild birds at a market in Lagoa de Pedras",
+  "location_label_en": "Lagoa de Pedras, Rio Grande do Norte, Brazil",
+  "fauna_label_en": "Wild birds without species-level identification",
+  "taxon_text_en": "Wild birds, species not reported",
+  "modal_label_en": "On-site market trade",
+  "quantity_label_en": "121 wild birds",
+  "quantity_note_en": "121 animals; species and individual sales not documented.",
+  "geographic_note_en": "IBGE municipality reference; not the market's exact location.",
+  "card_text_en": "121 wild birds seized at a local market; three police reports, no species-level identification.",
+  "context_en": "[O] On 30 November 2026, Rio Grande do Norte Environmental Military Police carried out the second phase of Operation Volatus at a street market in Lagoa de Pedras, targeting illegal wild-bird sales. Officers recovered 121 wild birds and filed three summary police reports. Several birds showed injuries, weakness or lack of adequate water and food; medically fit birds were released following evaluation. Análise: The market was an observed commercial setting, but no specimen-specific sales, buyers, prices, collection origins or supply routes were verified. Limitações: None of the 121 birds was assigned a documented scientific taxon or per-species count by the public sources. IUCN risk categories and CITES/CMS listing cannot therefore be safely inferred for the entire consignment. This is distinct from the different Operation Volatus conducted in Minas Gerais in March 2026.",
+  "route_audit_note_en": "No documented collection or supply route.",
+  "references_text_en": "https://www.bnewsrn.com.br/noticias/policia/operacao-recolhe-121-aves-silvestres-e-identifica-casos-de-maus-tratos-em-feira-no-rn.html ; https://avozdeparnamirim.com.br/cidades/policia-militar-resgata-121-aves-silvestres-em-feira-no-rn-1796076188 ; https://ovaledoapodi.com.br/policia-ambiental-apreende-121-aves-silvestres-durante-operacao-em-lagoa-de-pedras/",
+  "title_es": "Operación Volatus incauta 121 aves silvestres en un mercado de Lagoa de Pedras",
+  "location_label_es": "Lagoa de Pedras, Río Grande del Norte, Brasil",
+  "fauna_label_es": "Aves silvestres sin identificación por especie",
+  "taxon_text_es": "Aves silvestres, especies no indicadas",
+  "modal_label_es": "Comercio presencial en feria",
+  "quantity_label_es": "121 aves silvestres",
+  "quantity_note_es": "121 animales; especies y ventas individuales no documentadas.",
+  "geographic_note_es": "Coordenada municipal de referencia del IBGE; no representa el punto exacto del mercado.",
+  "card_text_es": "121 aves silvestres incautadas en una feria; tres actas policiales, sin identificación de especies.",
+  "context_es": "[O] El 30/11/2026, la Policía Militar Ambiental de Rio Grande do Norte realizó la segunda fase de la Operación Volatus en un mercado de Lagoa de Pedras, para combatir la venta ilegal de aves silvestres. Se recuperaron 121 aves y se formalizaron tres actas policiales; varias presentaban heridas, debilidad y condiciones deficientes de agua o alimentación. Las aves aptas fueron liberadas tras evaluación. Análise: La feria fue escenario de oferta comercial, pero no se documentaron ventas por ejemplar, compradores, precios, lugares de captura ni rutas de suministro. Limitações: No se publicó lista taxonómica ni cantidad por especie, por lo que no es correcto asignar automáticamente categorías UICN o Apéndices CITES/CMS a las 121 aves. Esta operación no debe confundirse con otra homónima en Minas Gerais en marzo.",
+  "route_audit_note_es": "Sin ruta de captura o suministro documentada.",
+  "references_text_es": "https://www.bnewsrn.com.br/noticias/policia/operacao-recolhe-121-aves-silvestres-e-identifica-casos-de-maus-tratos-em-feira-no-rn.html ; https://avozdeparnamirim.com.br/cidades/policia-militar-resgata-121-aves-silvestres-em-feira-no-rn-1796076188 ; https://ovaledoapodi.com.br/policia-ambiental-apreende-121-aves-silvestres-durante-operacao-em-lagoa-de-pedras/"
+}

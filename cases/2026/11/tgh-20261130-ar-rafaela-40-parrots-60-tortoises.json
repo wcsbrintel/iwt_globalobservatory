@@ -1,0 +1,119 @@
+{
+  "id": "tgh-20261130-ar-rafaela-40-parrots-60-tortoises",
+  "tgh_record_id": "TG-H-20261130-AM-AR-SANTAFE100-005",
+  "status": "VALIDATED",
+  "country": "Argentina",
+  "country_code": "AR",
+  "region": "Américas",
+  "event_date": "2026-11-30",
+  "event_end_date": null,
+  "event_date_precision": "day",
+  "publication_date": "2026-11-30",
+  "publication_date_precision": "day",
+  "date_role": "event_and_publication",
+  "coordinates": {
+    "lat": -31.25285,
+    "lon": -61.49078
+  },
+  "coordinate_precision": "municipality_reference_generalized",
+  "georeference_method": "conservative_reference_coordinates",
+  "is_exact_seizure_position": false,
+  "fauna_groups_aggregated": [
+    "Aves",
+    "Répteis"
+  ],
+  "modal_primary": "Rodoviário",
+  "quantity_count": 100,
+  "quantity_kind": "animals",
+  "quantity_qualifier": "exact",
+  "quantity_by_group": {
+    "Aves": 40,
+    "Répteis": 60
+  },
+  "quantity_unassigned": 0,
+  "aggregate_operation": false,
+  "exclude_from_totals": true,
+  "trafficking_evidence_level": "ILLEGAL_TRANSPORT_WITHOUT_VERIFIED_SALE",
+  "route_audit_status": "NO_CANONICAL_ROUTE_CREATED",
+  "source_label": "Gendarmería Nacional Argentina",
+  "source_url": "https://www.argentina.gob.ar/noticias/santa-fe-detectan-el-traslado-ilegal-de-100-animales-silvestres-en-un-transporte-de-cargas",
+  "taxon_text": "40 papagaios e 60 tartarugas terrestres; espécies não informadas",
+  "localization_schema_version": 1,
+  "case_context_status": "PT_EN_ES_OSINT_REVIEWED",
+  "source_reconciliation_status": "TG_H_NOMINAL_AND_SOURCE_REVIEW_2026_12_01",
+  "ingestion_batch": "TG-H-2026-12-01-COORDINATOR-APPROVED",
+  "image_url": null,
+  "image_source_url": null,
+  "image_status": "NOT_VALIDATED",
+  "species_conservation_review": {
+    "review_date": "2026-12-01",
+    "records": [],
+    "policy": "Apply IUCN/CITES/CMS status only where species-level identity and listing are adequately evidenced. No taxonomic identification by species. IUCN/CITES/CMS cannot be assigned to the 100 animals."
+  },
+  "context_references": [
+    {
+      "id": "O",
+      "type": "case_source",
+      "label": "Occurrence source",
+      "url": "https://www.argentina.gob.ar/noticias/santa-fe-detectan-el-traslado-ilegal-de-100-animales-silvestres-en-un-transporte-de-cargas"
+    },
+    {
+      "id": "O",
+      "type": "case_source",
+      "label": "Occurrence source",
+      "url": "https://radiorafaela.com.ar/policiales/frenaron-un-camion-en-la-ruta-34-y-encontraron-40-loritos-y-60-tortugas-escondidas-en-cajas-y-bolsas"
+    },
+    {
+      "id": "O",
+      "type": "case_source",
+      "label": "Occurrence source",
+      "url": "https://estacionline.com/animales-silvestres-en-rafaela-pararon-un-camion-con-40/"
+    }
+  ],
+  "context_evidence_audit": {
+    "review_date": "2026-12-01",
+    "categories_present": [
+      "O"
+    ],
+    "no_forced_references": true,
+    "no_route_inference": true,
+    "trade_not_proven": true,
+    "source_case_notes": "100 = 40 loros + 60 tartarugas, transporte em uma única remessa. NÃO confundir com interceptação em Rafaela de 150 tartarugas + 100 papagaios em FEVEREIRO/2026, com origem Tucumán. Sem atribuição de status IUCN/CITES/CMS a nomes genéricos. Ato em 30/11; espécie sem identificação científica. Salta→Rafaela→Buenos Aires é rota do CAMINHÃO, não comprovada rota de captura; não gerar routes.json sem revisão. Evento comparativo fevereiro/2026 150+100 distinto, documento oficial."
+  },
+  "title_pt": "Gendarmería intercepta 40 papagaios e 60 tartarugas ocultos em caminhão na Argentina",
+  "location_label_pt": "Rafaela, Santa Fé, Argentina",
+  "fauna_label_pt": "40 papagaios e 60 tartarugas terrestres, sem identificação científica",
+  "taxon_text_pt": "Papagaios e tartarugas terrestres; táxons desconhecidos",
+  "modal_label_pt": "Rodoviário / carga oculta",
+  "quantity_label_pt": "100 animais: 40 aves + 60 tartarugas",
+  "quantity_note_pt": "Uma carga; o comércio final e a origem de captura não foram comprovados.",
+  "geographic_note_pt": "Referência municipal de Rafaela, não o km 225 exato da Ruta 34.",
+  "card_text_pt": "Transporte clandestino de 100 silvestres em uma carga; rota do caminhão informada, venda não comprovada.",
+  "context_pt": "[O] Em 30/11/2026, integrantes da Gendarmería Nacional Argentina interceptaram na Ruta Nacional 34 (km 225), em Rafaela/Santa Fé, um semirreboque de cargas gerais que seguia da província de Salta para a de Buenos Aires. Dentro de duas caixas de papelão e duas bolsas de juta ocultas na carga encontraram 40 papagaios — a maioria filhotes sem penas — e 60 tartarugas terrestres. O Ministério Público em Rafaela autorizou inspeção aprofundada; os 100 indivíduos foram colocados sob custódia e encaminhados à autoridade provincial de fauna. Análise: O itinerário Salta–Santa Fé–Buenos Aires é o deslocamento informado do caminhão, interrompido pela abordagem; origem da captura e comprador final não foram identificados. Limitações: A fonte usa apenas nomes genéricos para aves e quelônios, sem laudo científico; é incorreto vincular todos os exemplares a categorias IUCN ou listas CITES/CMS. A operação é DIFERENTE da apreensão em fevereiro/2026, também em Rafaela, de 100 aves e 150 tartarugas.",
+  "route_audit_note_pt": "Caminhão procedente de Salta, interceptado em Rafaela e destinado a Buenos Aires; captura e comprador desconhecidos. Não criar rota canônica nesta etapa.",
+  "references_text_pt": "https://www.argentina.gob.ar/noticias/santa-fe-detectan-el-traslado-ilegal-de-100-animales-silvestres-en-un-transporte-de-cargas ; https://radiorafaela.com.ar/policiales/frenaron-un-camion-en-la-ruta-34-y-encontraron-40-loritos-y-60-tortugas-escondidas-en-cajas-y-bolsas ; https://estacionline.com/animales-silvestres-en-rafaela-pararon-un-camion-con-40/",
+  "title_en": "Gendarmerie intercepts 40 parrots and 60 tortoises concealed in an Argentine truck",
+  "location_label_en": "Rafaela, Santa Fe, Argentina",
+  "fauna_label_en": "40 parrots and 60 terrestrial tortoises, species not identified",
+  "taxon_text_en": "Parrots and terrestrial tortoises; taxa unknown",
+  "modal_label_en": "Road freight / concealed cargo",
+  "quantity_label_en": "100 animals: 40 birds + 60 tortoises",
+  "quantity_note_en": "One consignment; final sale and capture origins are unverified.",
+  "geographic_note_en": "Rafaela city reference, not the exact location of the Route 34 checkpoint.",
+  "card_text_en": "Illegal transport of 100 wild animals in one load; truck itinerary reported, sale unverified.",
+  "context_en": "[O] On 30 November 2026, Argentina's National Gendarmerie stopped a general-cargo truck on National Route 34, kilometre 225, near Rafaela, Santa Fe. The truck, reportedly travelling from Salta province towards Buenos Aires province, carried 40 parrots, mostly unfeathered chicks, in two cartons and 60 terrestrial tortoises packed inside two burlap sacks. The federal prosecutor in Rafaela ordered further inspection, and the 100 animals were placed under wildlife-authority care. Análise: Salta–Santa Fe–Buenos Aires is the declared truck itinerary interrupted at the checkpoint; animal capture sites, recipient and completed sales remain unknown. Limitações: Public sources name neither parrot nor tortoise species scientifically, making IUCN, CITES and CMS assignments indeterminate for these groups. Do not merge this case with an earlier, separate February 2026 Rafaela seizure of 100 parrots and 150 tortoises.",
+  "route_audit_note_en": "Truck reportedly from Salta, intercepted near Rafaela, bound for Buenos Aires; capture sites and buyer unknown. No canonical route created.",
+  "references_text_en": "https://www.argentina.gob.ar/noticias/santa-fe-detectan-el-traslado-ilegal-de-100-animales-silvestres-en-un-transporte-de-cargas ; https://radiorafaela.com.ar/policiales/frenaron-un-camion-en-la-ruta-34-y-encontraron-40-loritos-y-60-tortugas-escondidas-en-cajas-y-bolsas ; https://estacionline.com/animales-silvestres-en-rafaela-pararon-un-camion-con-40/",
+  "title_es": "Gendarmería intercepta 40 loros y 60 tortugas ocultos en un camión en Argentina",
+  "location_label_es": "Rafaela, Santa Fe, Argentina",
+  "fauna_label_es": "40 loros y 60 tortugas terrestres, especies no identificadas",
+  "taxon_text_es": "Loros y tortugas terrestres; taxones desconocidos",
+  "modal_label_es": "Terrestre / carga oculta",
+  "quantity_label_es": "100 animales: 40 aves + 60 tortugas",
+  "quantity_note_es": "Un cargamento; venta final y origen de captura sin verificar.",
+  "geographic_note_es": "Referencia de la ciudad de Rafaela, no punto exacto del control en la Ruta 34.",
+  "card_text_es": "Traslado ilegal de 100 animales silvestres en una carga; itinerario declarado, venta no verificada.",
+  "context_es": "[O] El 30/11/2026, la Gendarmería Nacional Argentina interceptó en la Ruta Nacional 34, kilómetro 225, cerca de Rafaela (Santa Fe), un camión de cargas generales que viajaba desde la provincia de Salta hacia Buenos Aires. En dos cajas de cartón y dos bolsas de arpillera ocultas encontraron 40 loros, en su mayoría pichones sin plumas, y 60 tortugas terrestres. La Fiscalía Descentralizada de Rafaela ordenó inspección detallada y los cien animales quedaron a resguardo de la autoridad provincial de fauna. Análise: Salta–Santa Fe–Buenos Aires corresponde al trayecto declarado del vehículo e interrumpido por el control; no se conocen sitios de captura, destinatario ni ventas realizadas. Limitações: La comunicación no identifica especies científicas de loros y tortugas, de modo que no se pueden asignar categorías globales UICN ni listados CITES/CMS a los cien ejemplares. Se trata de un evento DISTINTO de la incautación de 100 aves y 150 tortugas realizada en Rafaela en febrero/2026.",
+  "route_audit_note_es": "Camión procedente de Salta, interceptado cerca de Rafaela y rumbo a Buenos Aires; captura y comprador desconocidos. Sin ruta canónica nueva.",
+  "references_text_es": "https://www.argentina.gob.ar/noticias/santa-fe-detectan-el-traslado-ilegal-de-100-animales-silvestres-en-un-transporte-de-cargas ; https://radiorafaela.com.ar/policiales/frenaron-un-camion-en-la-ruta-34-y-encontraron-40-loritos-y-60-tortugas-escondidas-en-cajas-y-bolsas ; https://estacionline.com/animales-silvestres-en-rafaela-pararon-un-camion-con-40/"
+}
