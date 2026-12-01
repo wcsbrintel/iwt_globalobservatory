@@ -2,7 +2,7 @@
   "store_schema": 1,
   "source_file": "cases.json",
   "source_sha256": "a55bb9b4069ee6071a859cc47f4ee410a4c8325eac53ba5937b24af433f1d349",
-  "record_count": 1742,
+  "record_count": 1745,
   "top_level": "object",
   "records_key": "cases",
   "passthrough": {
@@ -2282,7 +2282,10 @@
     "2026/03/tgh-20260312-br-salvador-vera-cruz-extincao-zero-rescue.json",
     "2026/03/tgh-20260316-br-rs-decapoda-ii-32242kg.json",
     "2026/04/tgh-202603-br-mt-artemis-irregular-captive-fauna.json",
-    "2026/11/tgh-20261128-29-th-bangkok-hornbill-investigation.json"
+    "2026/11/tgh-20261128-29-th-bangkok-hornbill-investigation.json",
+    "2026/11/tgh-20261125-id-lamongan-100kg-rusa-antlers.json",
+    "2026/11/tgh-20261130-ar-rafaela-40-parrots-60-tortoises.json",
+    "2026/11/tgh-20261130-br-lagoa-de-pedras-121-birds.json"
   ],
-  "compiled_sha256": "f53a905b150593b6f848953439b2f5b11103fdbbddf0f880e9f5da1318159298"
+  "compiled_sha256": "949019943cc9711d8ea2bb6b6e1b738ef51ed2515f44dd6e575418ae5133776a"
 }

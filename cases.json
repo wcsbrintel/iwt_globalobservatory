@@ -1,6 +1,6 @@
 {
   "schema_version": "1.2",
-  "migration_status": "LIVE_GITHUB_DATA_1742_CASES",
+  "migration_status": "LIVE_GITHUB_DATA_1745_CASES",
   "source_site": {
     "name": "Observatório Global de Tráfico de Animais",
     "live_url": "https://wildlife-trafficking-dashboard.wcs-associa-6434.chatgpt.site",
@@ -10,7 +10,7 @@
   },
   "extracted_from_site_projection_at": "2026-09-22T00:00:00Z",
   "warning": "All 376 records use validated/source-reconciled case structures. PT/EN/ES fields, geodata, structured quantities and route safeguards are maintained. The 2026 sparse-country North Africa/Horn/Levant batch was ingested after full-base deduplication; source quantity discrepancies are preserved explicitly and routes are only rendered where documentary evidence supports them.",
-  "count": 1742,
+  "count": 1745,
   "reconstructed_at": "2026-09-22T08:12:00Z",
   "reconstruction_batches": [
     {
@@ -368,7 +368,7 @@
     "aggregate_flags_reviewed": true,
     "structured_quantities": true,
     "image_source_linkage_new_batch": true,
-    "updated_at": "2026-11-30T19:30:21Z",
+    "updated_at": "2026-12-01T23:25:23Z",
     "latest_ingestion_audit": "audits/2026-10-10-resume-59fd17b.json",
     "note": "Historical audit coverage remains 383 records; the linked latest ingestion audit covers the 28 additions, duplicate merge, date correction and whole-feed structural/UI validation.",
     "last_full_audit_at": "2026-10-10T11:32:58Z"
@@ -532,8 +532,8 @@
       "added_at": "2026-10-10T11:32:58Z"
     }
   ],
-  "updated_at": "2026-11-30T19:30:21Z",
-  "feed_updated_at": "2026-11-30T19:30:21Z",
+  "updated_at": "2026-12-01T23:25:23Z",
+  "feed_updated_at": "2026-12-01T23:25:23Z",
   "cases": [
     {
       "id": "2026-09-13__malkangiri-odisha",
@@ -142231,6 +142231,380 @@
       "references_text_es": "[O] https://bangkokpost-proxy.thiti180536842.workers.dev/thailand/general/3363264/accused-hornbill-smuggler-arrested-at-bangkok-immigration-office ; [O] https://www.pattayamail.com/news/indian-national-arrested-in-bangkok-over-alleged-hornbill-trafficking-network-573534 ; [O] https://news.dnp.go.th/news/46715 ; [T] https://datazone.birdlife.org/species/factsheet/helmeted-hornbill-rhinoplax-vigil",
       "occurred_at": "2026-11-28T00:00:00Z",
       "occurred_at_precision": "range"
+    },
+    {
+      "id": "tgh-20261125-id-lamongan-100kg-rusa-antlers",
+      "tgh_record_id": "TG-H-20261125-AS-ID-LAMONGAN-100KG-006",
+      "status": "VALIDATED",
+      "country": "Indonésia",
+      "country_code": "ID",
+      "region": "Ásia",
+      "event_date": null,
+      "event_end_date": null,
+      "event_date_precision": "unknown",
+      "publication_date": "2026-11-25",
+      "publication_date_precision": "day",
+      "date_role": "publication_only",
+      "coordinates": {
+        "lat": -6.9334,
+        "lon": 112.3561
+      },
+      "coordinate_precision": "municipality_reference_generalized",
+      "georeference_method": "conservative_reference_coordinates",
+      "is_exact_seizure_position": false,
+      "fauna_groups_aggregated": [
+        "Mamíferos"
+      ],
+      "modal_primary": "Comércio eletrônico",
+      "quantity_count": null,
+      "quantity_kind": "wildlife_items",
+      "quantity_qualifier": "unknown",
+      "quantity_by_group": {},
+      "quantity_unassigned": 0,
+      "aggregate_operation": false,
+      "exclude_from_totals": false,
+      "trafficking_evidence_level": "DIRECT_OR_INVESTIGATED_COMMERCIAL_INTENT",
+      "route_audit_status": "NO_CANONICAL_ROUTE_CREATED",
+      "source_label": "Tribratanews Polda Jawa Timur",
+      "source_url": "https://tribratanews.resbatu.jatim.polri.go.id/polda-jatim-ungkap-perdagangan-ilegal-tanduk-rusa-timor-kerugian-ekosistem-ditaksir-rp154-miliar",
+      "taxon_text": "Rusa timorensis; galhadas (839 peças avulsas + 5 pares), aproximadamente 100 kg",
+      "localization_schema_version": 1,
+      "case_context_status": "PT_EN_ES_OSINT_REVIEWED",
+      "source_reconciliation_status": "TG_H_NOMINAL_AND_SOURCE_REVIEW_2026_12_01",
+      "ingestion_batch": "TG-H-2026-12-01-COORDINATOR-APPROVED",
+      "image_url": null,
+      "image_source_url": null,
+      "image_status": "NOT_VALIDATED",
+      "species_conservation_review": {
+        "review_date": "2026-12-01",
+        "records": [
+          {
+            "name": "Rusa timorensis",
+            "iucn": {
+              "value": "VU",
+              "source": "https://www.mammaldiversity.org/taxon/1006324/",
+              "reference": "Global IUCN Vulnerable via Mammal Diversity Database; checked 2026-12-01",
+              "verification": "Species attributed by Indonesian police, not independently DNA-confirmed"
+            }
+          }
+        ],
+        "policy": "Apply IUCN/CITES/CMS status only where species-level identity and listing are adequately evidenced. CITES/CMS listings NOT VERIFIED for the species in the consulted official resources. Do not interpret as 'not listed'."
+      },
+      "context_references": [
+        {
+          "id": "O",
+          "type": "case_source",
+          "label": "Occurrence source",
+          "url": "https://tribratanews.resbatu.jatim.polri.go.id/polda-jatim-ungkap-perdagangan-ilegal-tanduk-rusa-timor-kerugian-ekosistem-ditaksir-rp154-miliar"
+        },
+        {
+          "id": "O",
+          "type": "case_source",
+          "label": "Occurrence source",
+          "url": "https://jatim.antaranews.com/berita/1123447/polda-jatim-bongkar-perdagangan-ilegal-tanduk-rusa-di-lamongan"
+        },
+        {
+          "id": "O",
+          "type": "case_source",
+          "label": "Occurrence source",
+          "url": "https://www.detik.com/jatim/hukum-dan-kriminal/d-8769248/wanita-asal-lamongan-ditangkap-karena-jual-839-tanduk-rusa-via-online"
+        },
+        {
+          "id": "T",
+          "type": "technical_source",
+          "label": "IUCN taxon status reference",
+          "url": "https://www.mammaldiversity.org/taxon/1006324/"
+        }
+      ],
+      "context_evidence_audit": {
+        "review_date": "2026-12-01",
+        "categories_present": [
+          "O",
+          "T"
+        ],
+        "no_forced_references": true,
+        "no_route_inference": true,
+        "trade_not_proven": false,
+        "source_case_notes": "839 são galhadas isoladas; cinco PARES conectados a crânios são contagem separada; cerca de 100 kg é a massa TOTAL. Não converter galhadas a número de cervos mortos. R$1,54 bi rupias é estimativa policial de dano ecológico, não faturamento ou preço de revenda. Rp290 mil/kg é preço alegado, sem venda confirmada. Auditoria 01/12/2026: primeiro achado desta rodada com evidência de comércio direto em Lamongan. Publicação em 25/11; data operacional desconhecida. 100 kg, 839 galhadas + 5 pares, preços e valores financeiros não conferem número de animais. Mantida incerteza de status CITES/CMS. Sem modificar GitHub."
+      },
+      "title_pt": "Polícia apura oferta ilegal online de galhadas de cervo-de-timor em Lamongan",
+      "location_label_pt": "Solokuro, Lamongan, Java Oriental, Indonésia",
+      "fauna_label_pt": "Galhadas de cervo-de-timor (Rusa timorensis), produtos derivados",
+      "taxon_text_pt": "Rusa timorensis — galhadas, espécie atribuída pela polícia",
+      "modal_label_pt": "Anúncios e oferta via internet",
+      "quantity_label_pt": "~100 kg; 839 galhadas avulsas + 5 pares",
+      "quantity_note_pt": "Peso aproximado e peças de tipos diferentes; nenhum número de cervos inferido. Data da apreensão desconhecida.",
+      "geographic_note_pt": "Ponto de referência de Solokuro; local exato da apreensão não divulgado.",
+      "card_text_pt": "Investigação de comércio online de galhadas de Rusa timorensis; ~100 kg. Data da apreensão não informada.",
+      "context_pt": "[O] Em 25/11/2026, a Polícia de Java Oriental divulgou investigação sobre suspeita de comércio ilegal de galhadas de cervo-de-timor (*Rusa timorensis*) por plataformas digitais em Lamongan. Policiais apreenderam cerca de 100 kg de produtos: 839 galhadas soltas e cinco pares ainda ligados a partes do crânio, além de balança, equipamento de etiquetagem, embalagens prontas para envio e registros financeiros. Uma pessoa foi formalmente investigada por manter estoque e oferecer itens sem documentação legal de origem ou circulação. A polícia afirmou que a investigação começara após informação recebida em 23/07, mas NÃO divulgou a data específica de apreensão. Preço indicado pela apuração: cerca de Rp290 mil/kg; cálculo de danos ecológicos Rp1,54 bilhão é estimativa policial, não faturamento do negócio. Análise: O comércio on-line e a preparação de remessas sugerem cadeia de distribuição, sem comprovar comprador, venda concluída, origem de captura, rota ou número de cervos afetados. [T] Conservação: *Rusa timorensis* é VU na IUCN global, conforme banco taxonômico Mammal Diversity Database que referencia a avaliação; listagens CITES e CMS da espécie NÃO foram confirmadas nas fontes oficiais consultadas, portanto registrar 'não verificado' em vez de 'não listado'. Limitações: Não somar galhadas soltas a pares para estimar animais e não tratar dia de publicação como data do flagrante.",
+      "route_audit_note_pt": "Sem procedência, comprador ou rota de envio documentados.",
+      "references_text_pt": "https://tribratanews.resbatu.jatim.polri.go.id/polda-jatim-ungkap-perdagangan-ilegal-tanduk-rusa-timor-kerugian-ekosistem-ditaksir-rp154-miliar ; https://jatim.antaranews.com/berita/1123447/polda-jatim-bongkar-perdagangan-ilegal-tanduk-rusa-di-lamongan ; https://www.detik.com/jatim/hukum-dan-kriminal/d-8769248/wanita-asal-lamongan-ditangkap-karena-jual-839-tanduk-rusa-via-online",
+      "title_en": "Police investigate illegal online offers of Javan rusa antlers in Lamongan",
+      "location_label_en": "Solokuro, Lamongan, East Java, Indonesia",
+      "fauna_label_en": "Javan rusa antlers (Rusa timorensis), wildlife-derived products",
+      "taxon_text_en": "Rusa timorensis — antlers, taxon attributed by police",
+      "modal_label_en": "Online advertisements and offers",
+      "quantity_label_en": "~100 kg; 839 loose antlers + 5 pairs",
+      "quantity_note_en": "Approximate weight and different item types; no count of deer inferred. Exact seizure date unknown.",
+      "geographic_note_en": "Solokuro reference location; exact seizure site not disclosed.",
+      "card_text_en": "Investigation of online trade in Rusa timorensis antlers; ~100 kg. Seizure date not reported.",
+      "context_en": "[O] On 25 November 2026, East Java Regional Police announced an investigation into suspected illegal online sales of Javan rusa antlers (*Rusa timorensis*) based in Lamongan. Officers seized approximately 100 kg of wildlife-derived products: 839 loose antlers and five pairs still attached to skull portions, along with scales, labelling equipment, shipment-ready packing and financial documents. A person was investigated for allegedly collecting and offering these products without lawful origin and circulation papers. Police said the enquiry started after intelligence received on 23 July but did NOT disclose the exact seizure date. An alleged price of around IDR290,000 per kg and estimated ecological damages of IDR1.54 billion do not establish actual revenues. Análise: Online offers and packaging support a commercial nexus but do not prove completed transactions, buyers, wildlife collection sites, shipment destinations or a count of deer harmed. [T] *Rusa timorensis* is globally IUCN VU according to the Mammal Diversity Database referencing IUCN, while species-specific CITES and CMS status was NOT verified in the official resources reviewed. Limitações: The 839 loose antlers, five antler pairs and total mass refer to one investigated consignment, not 849 deer; the news date is not necessarily the seizure date.",
+      "route_audit_note_en": "No documented procurement origin, buyer or shipment route.",
+      "references_text_en": "https://tribratanews.resbatu.jatim.polri.go.id/polda-jatim-ungkap-perdagangan-ilegal-tanduk-rusa-timor-kerugian-ekosistem-ditaksir-rp154-miliar ; https://jatim.antaranews.com/berita/1123447/polda-jatim-bongkar-perdagangan-ilegal-tanduk-rusa-di-lamongan ; https://www.detik.com/jatim/hukum-dan-kriminal/d-8769248/wanita-asal-lamongan-ditangkap-karena-jual-839-tanduk-rusa-via-online",
+      "title_es": "Policía investiga venta ilícita en línea de astas de ciervo de Timor en Lamongan",
+      "location_label_es": "Solokuro, Lamongan, Java Oriental, Indonesia",
+      "fauna_label_es": "Astas de ciervo de Timor (Rusa timorensis), productos derivados",
+      "taxon_text_es": "Rusa timorensis — astas, taxón atribuido por la policía",
+      "modal_label_es": "Anuncios y ofertas por internet",
+      "quantity_label_es": "~100 kg; 839 astas sueltas + 5 pares",
+      "quantity_note_es": "Peso aproximado y diferentes tipos de piezas; sin estimación de ciervos. Fecha exacta del decomiso desconocida.",
+      "geographic_note_es": "Ubicación de referencia de Solokuro; sitio exacto del decomiso no divulgado.",
+      "card_text_es": "Investigación de comercio por internet de astas de Rusa timorensis; ~100 kg. Día del decomiso no informado.",
+      "context_es": "[O] El 25/11/2026, la Policía Regional de Java Oriental comunicó una investigación sobre presunto comercio ilegal por internet de astas de ciervo de Timor (*Rusa timorensis*) en Lamongan. Se incautaron aproximadamente 100 kg de productos: 839 astas sueltas y cinco pares que permanecían unidos a fragmentos de cráneo, además de balanza, etiquetas, embalajes listos para envío y documentos bancarios. Una persona fue investigada por ofrecer y almacenar productos sin acreditación legal de procedencia ni circulación. La investigación comenzó con información del 23/07, pero NO se informó el día exacto del decomiso. Los Rp290.000/kg son precio atribuido a la operación y Rp1.540 millones corresponden a una estimación del daño ecológico, no a ganancias verificadas. Análise: Los anuncios digitales y embalajes indican posible distribución, sin comprador, venta consumada, captura, destino o número de ciervos afectados demostrados. [T] *Rusa timorensis* figura como VU en la UICN global según Mammal Diversity Database; CITES y CMS no verificados para la especie en los recursos oficiales consultados. Limitações: Los cuernos, los pares y el peso corresponden a UNA investigación; la publicación no prueba que el decomiso haya ocurrido el 25/11.",
+      "route_audit_note_es": "Sin procedencia, comprador ni ruta de envío documentados.",
+      "references_text_es": "https://tribratanews.resbatu.jatim.polri.go.id/polda-jatim-ungkap-perdagangan-ilegal-tanduk-rusa-timor-kerugian-ekosistem-ditaksir-rp154-miliar ; https://jatim.antaranews.com/berita/1123447/polda-jatim-bongkar-perdagangan-ilegal-tanduk-rusa-di-lamongan ; https://www.detik.com/jatim/hukum-dan-kriminal/d-8769248/wanita-asal-lamongan-ditangkap-karena-jual-839-tanduk-rusa-via-online",
+      "occurred_at": null,
+      "occurred_at_precision": "unknown"
+    },
+    {
+      "id": "tgh-20261130-ar-rafaela-40-parrots-60-tortoises",
+      "tgh_record_id": "TG-H-20261130-AM-AR-SANTAFE100-005",
+      "status": "VALIDATED",
+      "country": "Argentina",
+      "country_code": "AR",
+      "region": "Américas",
+      "event_date": "2026-11-30",
+      "event_end_date": null,
+      "event_date_precision": "day",
+      "publication_date": "2026-11-30",
+      "publication_date_precision": "day",
+      "date_role": "event_and_publication",
+      "coordinates": {
+        "lat": -31.25285,
+        "lon": -61.49078
+      },
+      "coordinate_precision": "municipality_reference_generalized",
+      "georeference_method": "conservative_reference_coordinates",
+      "is_exact_seizure_position": false,
+      "fauna_groups_aggregated": [
+        "Aves",
+        "Répteis"
+      ],
+      "modal_primary": "Rodoviário",
+      "quantity_count": 100,
+      "quantity_kind": "animals",
+      "quantity_qualifier": "exact",
+      "quantity_by_group": {
+        "Aves": 40,
+        "Répteis": 60
+      },
+      "quantity_unassigned": 0,
+      "aggregate_operation": false,
+      "exclude_from_totals": true,
+      "trafficking_evidence_level": "ILLEGAL_TRANSPORT_WITHOUT_VERIFIED_SALE",
+      "route_audit_status": "NO_CANONICAL_ROUTE_CREATED",
+      "source_label": "Gendarmería Nacional Argentina",
+      "source_url": "https://www.argentina.gob.ar/noticias/santa-fe-detectan-el-traslado-ilegal-de-100-animales-silvestres-en-un-transporte-de-cargas",
+      "taxon_text": "40 papagaios e 60 tartarugas terrestres; espécies não informadas",
+      "localization_schema_version": 1,
+      "case_context_status": "PT_EN_ES_OSINT_REVIEWED",
+      "source_reconciliation_status": "TG_H_NOMINAL_AND_SOURCE_REVIEW_2026_12_01",
+      "ingestion_batch": "TG-H-2026-12-01-COORDINATOR-APPROVED",
+      "image_url": null,
+      "image_source_url": null,
+      "image_status": "NOT_VALIDATED",
+      "species_conservation_review": {
+        "review_date": "2026-12-01",
+        "records": [],
+        "policy": "Apply IUCN/CITES/CMS status only where species-level identity and listing are adequately evidenced. No taxonomic identification by species. IUCN/CITES/CMS cannot be assigned to the 100 animals."
+      },
+      "context_references": [
+        {
+          "id": "O",
+          "type": "case_source",
+          "label": "Occurrence source",
+          "url": "https://www.argentina.gob.ar/noticias/santa-fe-detectan-el-traslado-ilegal-de-100-animales-silvestres-en-un-transporte-de-cargas"
+        },
+        {
+          "id": "O",
+          "type": "case_source",
+          "label": "Occurrence source",
+          "url": "https://radiorafaela.com.ar/policiales/frenaron-un-camion-en-la-ruta-34-y-encontraron-40-loritos-y-60-tortugas-escondidas-en-cajas-y-bolsas"
+        },
+        {
+          "id": "O",
+          "type": "case_source",
+          "label": "Occurrence source",
+          "url": "https://estacionline.com/animales-silvestres-en-rafaela-pararon-un-camion-con-40/"
+        }
+      ],
+      "context_evidence_audit": {
+        "review_date": "2026-12-01",
+        "categories_present": [
+          "O"
+        ],
+        "no_forced_references": true,
+        "no_route_inference": true,
+        "trade_not_proven": true,
+        "source_case_notes": "100 = 40 loros + 60 tartarugas, transporte em uma única remessa. NÃO confundir com interceptação em Rafaela de 150 tartarugas + 100 papagaios em FEVEREIRO/2026, com origem Tucumán. Sem atribuição de status IUCN/CITES/CMS a nomes genéricos. Ato em 30/11; espécie sem identificação científica. Salta→Rafaela→Buenos Aires é rota do CAMINHÃO, não comprovada rota de captura; não gerar routes.json sem revisão. Evento comparativo fevereiro/2026 150+100 distinto, documento oficial."
+      },
+      "title_pt": "Gendarmería intercepta 40 papagaios e 60 tartarugas ocultos em caminhão na Argentina",
+      "location_label_pt": "Rafaela, Santa Fé, Argentina",
+      "fauna_label_pt": "40 papagaios e 60 tartarugas terrestres, sem identificação científica",
+      "taxon_text_pt": "Papagaios e tartarugas terrestres; táxons desconhecidos",
+      "modal_label_pt": "Rodoviário / carga oculta",
+      "quantity_label_pt": "100 animais: 40 aves + 60 tartarugas",
+      "quantity_note_pt": "Uma carga; o comércio final e a origem de captura não foram comprovados.",
+      "geographic_note_pt": "Referência municipal de Rafaela, não o km 225 exato da Ruta 34.",
+      "card_text_pt": "Transporte clandestino de 100 silvestres em uma carga; rota do caminhão informada, venda não comprovada.",
+      "context_pt": "[O] Em 30/11/2026, integrantes da Gendarmería Nacional Argentina interceptaram na Ruta Nacional 34 (km 225), em Rafaela/Santa Fé, um semirreboque de cargas gerais que seguia da província de Salta para a de Buenos Aires. Dentro de duas caixas de papelão e duas bolsas de juta ocultas na carga encontraram 40 papagaios — a maioria filhotes sem penas — e 60 tartarugas terrestres. O Ministério Público em Rafaela autorizou inspeção aprofundada; os 100 indivíduos foram colocados sob custódia e encaminhados à autoridade provincial de fauna. Análise: O itinerário Salta–Santa Fé–Buenos Aires é o deslocamento informado do caminhão, interrompido pela abordagem; origem da captura e comprador final não foram identificados. Limitações: A fonte usa apenas nomes genéricos para aves e quelônios, sem laudo científico; é incorreto vincular todos os exemplares a categorias IUCN ou listas CITES/CMS. A operação é DIFERENTE da apreensão em fevereiro/2026, também em Rafaela, de 100 aves e 150 tartarugas.",
+      "route_audit_note_pt": "Caminhão procedente de Salta, interceptado em Rafaela e destinado a Buenos Aires; captura e comprador desconhecidos. Não criar rota canônica nesta etapa.",
+      "references_text_pt": "https://www.argentina.gob.ar/noticias/santa-fe-detectan-el-traslado-ilegal-de-100-animales-silvestres-en-un-transporte-de-cargas ; https://radiorafaela.com.ar/policiales/frenaron-un-camion-en-la-ruta-34-y-encontraron-40-loritos-y-60-tortugas-escondidas-en-cajas-y-bolsas ; https://estacionline.com/animales-silvestres-en-rafaela-pararon-un-camion-con-40/",
+      "title_en": "Gendarmerie intercepts 40 parrots and 60 tortoises concealed in an Argentine truck",
+      "location_label_en": "Rafaela, Santa Fe, Argentina",
+      "fauna_label_en": "40 parrots and 60 terrestrial tortoises, species not identified",
+      "taxon_text_en": "Parrots and terrestrial tortoises; taxa unknown",
+      "modal_label_en": "Road freight / concealed cargo",
+      "quantity_label_en": "100 animals: 40 birds + 60 tortoises",
+      "quantity_note_en": "One consignment; final sale and capture origins are unverified.",
+      "geographic_note_en": "Rafaela city reference, not the exact location of the Route 34 checkpoint.",
+      "card_text_en": "Illegal transport of 100 wild animals in one load; truck itinerary reported, sale unverified.",
+      "context_en": "[O] On 30 November 2026, Argentina's National Gendarmerie stopped a general-cargo truck on National Route 34, kilometre 225, near Rafaela, Santa Fe. The truck, reportedly travelling from Salta province towards Buenos Aires province, carried 40 parrots, mostly unfeathered chicks, in two cartons and 60 terrestrial tortoises packed inside two burlap sacks. The federal prosecutor in Rafaela ordered further inspection, and the 100 animals were placed under wildlife-authority care. Análise: Salta–Santa Fe–Buenos Aires is the declared truck itinerary interrupted at the checkpoint; animal capture sites, recipient and completed sales remain unknown. Limitações: Public sources name neither parrot nor tortoise species scientifically, making IUCN, CITES and CMS assignments indeterminate for these groups. Do not merge this case with an earlier, separate February 2026 Rafaela seizure of 100 parrots and 150 tortoises.",
+      "route_audit_note_en": "Truck reportedly from Salta, intercepted near Rafaela, bound for Buenos Aires; capture sites and buyer unknown. No canonical route created.",
+      "references_text_en": "https://www.argentina.gob.ar/noticias/santa-fe-detectan-el-traslado-ilegal-de-100-animales-silvestres-en-un-transporte-de-cargas ; https://radiorafaela.com.ar/policiales/frenaron-un-camion-en-la-ruta-34-y-encontraron-40-loritos-y-60-tortugas-escondidas-en-cajas-y-bolsas ; https://estacionline.com/animales-silvestres-en-rafaela-pararon-un-camion-con-40/",
+      "title_es": "Gendarmería intercepta 40 loros y 60 tortugas ocultos en un camión en Argentina",
+      "location_label_es": "Rafaela, Santa Fe, Argentina",
+      "fauna_label_es": "40 loros y 60 tortugas terrestres, especies no identificadas",
+      "taxon_text_es": "Loros y tortugas terrestres; taxones desconocidos",
+      "modal_label_es": "Terrestre / carga oculta",
+      "quantity_label_es": "100 animales: 40 aves + 60 tortugas",
+      "quantity_note_es": "Un cargamento; venta final y origen de captura sin verificar.",
+      "geographic_note_es": "Referencia de la ciudad de Rafaela, no punto exacto del control en la Ruta 34.",
+      "card_text_es": "Traslado ilegal de 100 animales silvestres en una carga; itinerario declarado, venta no verificada.",
+      "context_es": "[O] El 30/11/2026, la Gendarmería Nacional Argentina interceptó en la Ruta Nacional 34, kilómetro 225, cerca de Rafaela (Santa Fe), un camión de cargas generales que viajaba desde la provincia de Salta hacia Buenos Aires. En dos cajas de cartón y dos bolsas de arpillera ocultas encontraron 40 loros, en su mayoría pichones sin plumas, y 60 tortugas terrestres. La Fiscalía Descentralizada de Rafaela ordenó inspección detallada y los cien animales quedaron a resguardo de la autoridad provincial de fauna. Análise: Salta–Santa Fe–Buenos Aires corresponde al trayecto declarado del vehículo e interrumpido por el control; no se conocen sitios de captura, destinatario ni ventas realizadas. Limitações: La comunicación no identifica especies científicas de loros y tortugas, de modo que no se pueden asignar categorías globales UICN ni listados CITES/CMS a los cien ejemplares. Se trata de un evento DISTINTO de la incautación de 100 aves y 150 tortugas realizada en Rafaela en febrero/2026.",
+      "route_audit_note_es": "Camión procedente de Salta, interceptado cerca de Rafaela y rumbo a Buenos Aires; captura y comprador desconocidos. Sin ruta canónica nueva.",
+      "references_text_es": "https://www.argentina.gob.ar/noticias/santa-fe-detectan-el-traslado-ilegal-de-100-animales-silvestres-en-un-transporte-de-cargas ; https://radiorafaela.com.ar/policiales/frenaron-un-camion-en-la-ruta-34-y-encontraron-40-loritos-y-60-tortugas-escondidas-en-cajas-y-bolsas ; https://estacionline.com/animales-silvestres-en-rafaela-pararon-un-camion-con-40/",
+      "occurred_at": "2026-11-30T00:00:00Z",
+      "occurred_at_precision": "day"
+    },
+    {
+      "id": "tgh-20261130-br-lagoa-de-pedras-121-birds",
+      "tgh_record_id": "TG-H-20261130-AM-BR-RN-LAGOAPEDRAS-004",
+      "status": "VALIDATED",
+      "country": "Brasil",
+      "country_code": "BR",
+      "region": "Américas",
+      "event_date": "2026-11-30",
+      "event_end_date": null,
+      "event_date_precision": "day",
+      "publication_date": "2026-11-30",
+      "publication_date_precision": "day",
+      "date_role": "event_and_publication",
+      "coordinates": {
+        "lat": -6.149,
+        "lon": -35.438
+      },
+      "coordinate_precision": "municipality_reference_generalized",
+      "georeference_method": "conservative_reference_coordinates",
+      "is_exact_seizure_position": false,
+      "fauna_groups_aggregated": [
+        "Aves"
+      ],
+      "modal_primary": "Feira / comércio presencial",
+      "quantity_count": 121,
+      "quantity_kind": "animals",
+      "quantity_qualifier": "exact",
+      "quantity_by_group": {
+        "Aves": 121
+      },
+      "quantity_unassigned": 0,
+      "aggregate_operation": false,
+      "exclude_from_totals": false,
+      "trafficking_evidence_level": "DIRECT_OR_INVESTIGATED_COMMERCIAL_INTENT",
+      "route_audit_status": "NO_CANONICAL_ROUTE_CREATED",
+      "source_label": "BNews RN (BPAmb/PMRN)",
+      "source_url": "https://www.bnewsrn.com.br/noticias/policia/operacao-recolhe-121-aves-silvestres-e-identifica-casos-de-maus-tratos-em-feira-no-rn.html",
+      "taxon_text": "121 aves silvestres; espécies não divulgadas",
+      "localization_schema_version": 1,
+      "case_context_status": "PT_EN_ES_OSINT_REVIEWED",
+      "source_reconciliation_status": "TG_H_NOMINAL_AND_SOURCE_REVIEW_2026_12_01",
+      "ingestion_batch": "TG-H-2026-12-01-COORDINATOR-APPROVED",
+      "image_url": null,
+      "image_source_url": null,
+      "image_status": "NOT_VALIDATED",
+      "species_conservation_review": {
+        "review_date": "2026-12-01",
+        "records": [],
+        "policy": "Apply IUCN/CITES/CMS status only where species-level identity and listing are adequately evidenced. IUCN/CITES/CMS indeterminate; source does not identify the species in the batch."
+      },
+      "context_references": [
+        {
+          "id": "O",
+          "type": "case_source",
+          "label": "Occurrence source",
+          "url": "https://www.bnewsrn.com.br/noticias/policia/operacao-recolhe-121-aves-silvestres-e-identifica-casos-de-maus-tratos-em-feira-no-rn.html"
+        },
+        {
+          "id": "O",
+          "type": "case_source",
+          "label": "Occurrence source",
+          "url": "https://avozdeparnamirim.com.br/cidades/policia-militar-resgata-121-aves-silvestres-em-feira-no-rn-1796076188"
+        },
+        {
+          "id": "O",
+          "type": "case_source",
+          "label": "Occurrence source",
+          "url": "https://ovaledoapodi.com.br/policia-ambiental-apreende-121-aves-silvestres-durante-operacao-em-lagoa-de-pedras/"
+        }
+      ],
+      "context_evidence_audit": {
+        "review_date": "2026-12-01",
+        "categories_present": [
+          "O"
+        ],
+        "no_forced_references": true,
+        "no_route_inference": true,
+        "trade_not_proven": false,
+        "source_case_notes": "121 é total de aves apreendidas, não quantidade de espécies nem soma de três TCOs; não somar aos 160 animais de Garanhuns nem à Operação Volatus/MG de março, homônimas e distintas. Ato datado 30/11; 121 aves totais e 3 TCOs, sem lista científica ou fração de ameaçadas. Fonte direta PMRN não recuperada em portal oficial nesta rodada, apenas declarações reproduzidas. Conferir boletim original antes de publicar; sem atribuir status por nomes genéricos."
+      },
+      "title_pt": "Operação Volatus apreende 121 aves silvestres em feira de Lagoa de Pedras",
+      "location_label_pt": "Lagoa de Pedras, Rio Grande do Norte, Brasil",
+      "fauna_label_pt": "Aves silvestres sem identificação taxonômica",
+      "taxon_text_pt": "Aves silvestres, espécies não informadas",
+      "modal_label_pt": "Comércio presencial em feira",
+      "quantity_label_pt": "121 aves silvestres",
+      "quantity_note_pt": "121 indivíduos; espécies e vendas por indivíduo não informadas.",
+      "geographic_note_pt": "Coordenada da sede municipal do IBGE; não é o ponto exato da feira.",
+      "card_text_pt": "Aves silvestres apreendidas em feira livre; 121 indivíduos e três TCOs, sem espécies identificadas.",
+      "context_pt": "[O] Na manhã de 30/11/2026, o Batalhão de Policiamento Ambiental da PMRN realizou em Lagoa de Pedras a segunda etapa da Operação Volatus, direcionada à comercialização ilegal de aves em feira livre. As equipes recolheram 121 aves silvestres e registraram três Termos Circunstanciados de Ocorrência; diversos indivíduos estavam feridos, debilitados e sem condições adequadas de alimentação e água. Parte das aves foi devolvida à natureza após avaliação. Análise: O local constitui um ponto de oferta observado, mas não prova captura regional, transações por indivíduo, compradores, preços ou rotas de fornecimento. Limitações: As fontes não apresentam listagem científica ou distribuição de 121 aves por táxon; consequentemente, os status globais IUCN, os Apêndices CITES e CMS não podem ser atribuídos a todas as aves com segurança. O nome da operação também aparece em ação distinta de Minas Gerais em março: são eventos separados.",
+      "route_audit_note_pt": "Sem rota de captura ou abastecimento documentada.",
+      "references_text_pt": "https://www.bnewsrn.com.br/noticias/policia/operacao-recolhe-121-aves-silvestres-e-identifica-casos-de-maus-tratos-em-feira-no-rn.html ; https://avozdeparnamirim.com.br/cidades/policia-militar-resgata-121-aves-silvestres-em-feira-no-rn-1796076188 ; https://ovaledoapodi.com.br/policia-ambiental-apreende-121-aves-silvestres-durante-operacao-em-lagoa-de-pedras/",
+      "title_en": "Operation Volatus seizes 121 wild birds at a market in Lagoa de Pedras",
+      "location_label_en": "Lagoa de Pedras, Rio Grande do Norte, Brazil",
+      "fauna_label_en": "Wild birds without species-level identification",
+      "taxon_text_en": "Wild birds, species not reported",
+      "modal_label_en": "On-site market trade",
+      "quantity_label_en": "121 wild birds",
+      "quantity_note_en": "121 animals; species and individual sales not documented.",
+      "geographic_note_en": "IBGE municipality reference; not the market's exact location.",
+      "card_text_en": "121 wild birds seized at a local market; three police reports, no species-level identification.",
+      "context_en": "[O] On 30 November 2026, Rio Grande do Norte Environmental Military Police carried out the second phase of Operation Volatus at a street market in Lagoa de Pedras, targeting illegal wild-bird sales. Officers recovered 121 wild birds and filed three summary police reports. Several birds showed injuries, weakness or lack of adequate water and food; medically fit birds were released following evaluation. Análise: The market was an observed commercial setting, but no specimen-specific sales, buyers, prices, collection origins or supply routes were verified. Limitações: None of the 121 birds was assigned a documented scientific taxon or per-species count by the public sources. IUCN risk categories and CITES/CMS listing cannot therefore be safely inferred for the entire consignment. This is distinct from the different Operation Volatus conducted in Minas Gerais in March 2026.",
+      "route_audit_note_en": "No documented collection or supply route.",
+      "references_text_en": "https://www.bnewsrn.com.br/noticias/policia/operacao-recolhe-121-aves-silvestres-e-identifica-casos-de-maus-tratos-em-feira-no-rn.html ; https://avozdeparnamirim.com.br/cidades/policia-militar-resgata-121-aves-silvestres-em-feira-no-rn-1796076188 ; https://ovaledoapodi.com.br/policia-ambiental-apreende-121-aves-silvestres-durante-operacao-em-lagoa-de-pedras/",
+      "title_es": "Operación Volatus incauta 121 aves silvestres en un mercado de Lagoa de Pedras",
+      "location_label_es": "Lagoa de Pedras, Río Grande del Norte, Brasil",
+      "fauna_label_es": "Aves silvestres sin identificación por especie",
+      "taxon_text_es": "Aves silvestres, especies no indicadas",
+      "modal_label_es": "Comercio presencial en feria",
+      "quantity_label_es": "121 aves silvestres",
+      "quantity_note_es": "121 animales; especies y ventas individuales no documentadas.",
+      "geographic_note_es": "Coordenada municipal de referencia del IBGE; no representa el punto exacto del mercado.",
+      "card_text_es": "121 aves silvestres incautadas en una feria; tres actas policiales, sin identificación de especies.",
+      "context_es": "[O] El 30/11/2026, la Policía Militar Ambiental de Rio Grande do Norte realizó la segunda fase de la Operación Volatus en un mercado de Lagoa de Pedras, para combatir la venta ilegal de aves silvestres. Se recuperaron 121 aves y se formalizaron tres actas policiales; varias presentaban heridas, debilidad y condiciones deficientes de agua o alimentación. Las aves aptas fueron liberadas tras evaluación. Análise: La feria fue escenario de oferta comercial, pero no se documentaron ventas por ejemplar, compradores, precios, lugares de captura ni rutas de suministro. Limitações: No se publicó lista taxonómica ni cantidad por especie, por lo que no es correcto asignar automáticamente categorías UICN o Apéndices CITES/CMS a las 121 aves. Esta operación no debe confundirse con otra homónima en Minas Gerais en marzo.",
+      "route_audit_note_es": "Sin ruta de captura o suministro documentada.",
+      "references_text_es": "https://www.bnewsrn.com.br/noticias/policia/operacao-recolhe-121-aves-silvestres-e-identifica-casos-de-maus-tratos-em-feira-no-rn.html ; https://avozdeparnamirim.com.br/cidades/policia-militar-resgata-121-aves-silvestres-em-feira-no-rn-1796076188 ; https://ovaledoapodi.com.br/policia-ambiental-apreende-121-aves-silvestres-durante-operacao-em-lagoa-de-pedras/",
+      "occurred_at": "2026-11-30T00:00:00Z",
+      "occurred_at_precision": "day"
     }
   ]
 }
