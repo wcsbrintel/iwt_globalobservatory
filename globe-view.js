@@ -22,6 +22,19 @@ window.ObservatoryGlobe=(()=>{
  Object.assign(text.es,{cleanEnter:'Solo el mapa',cleanExit:'Explorar otros recursos',cleanEnterHint:'Ocultar controles y mostrar solo el mapa',cleanExitHint:'Mostrar los demás recursos del Observatorio'});
  // Minicards start enabled on every page load; manual changes apply to this session only.
  const get=id=>document.getElementById(id),t=()=>text[api.lang()],safe=s=>api.escape(s),duration=()=>matchMedia('(prefers-reduced-motion: reduce)').matches?0:450;
+ // Fit the visible globe diameter to 93% of the shorter viewport dimension.
+ // MapLibre 5.10 uses a 512px world at zoom 0 and a 36.87 degree vertical FOV.
+ function initialGlobeView(){
+  const lat=14,lng=5;
+  const {width,height}=get('mapStage').getBoundingClientRect();
+  if(!(width>0&&height>0))return {lat,lng,altitude:2.4};
+  const apparentRadius=.93*Math.min(width,height)/2;
+  const focalLength=1.5*height;
+  const q=apparentRadius*apparentRadius/focalLength;
+  const radius=q+Math.hypot(q,apparentRadius);
+  const zoom=Math.max(0,Math.min(10,Math.log2(radius*2*Math.PI*Math.cos(lat*Math.PI/180)/512)));
+  return {lat,lng,altitude:2.4/Math.pow(2,zoom-1)};
+ }
  function button(id,label,fn){get(id).textContent=label;get(id).onclick=fn;}
  // Move the MapLibre GLOBE camera around Earth's longitude; never modify
  // 2D positions, case coordinates, route data or KDE density.
@@ -71,7 +84,7 @@ window.ObservatoryGlobe=(()=>{
    g.renderer().setPixelRatio(Math.min(window.devicePixelRatio||1,1.5));
    const controls=g.controls();controls.enablePan=false;controls.enableDamping=true;controls.dampingFactor=.12;controls.minDistance=115;controls.maxDistance=650;
    // Zoom never rebuilds or regroups case markers.
-   g.pointOfView({lat:14,lng:5,altitude:2.4},0);
+   g.pointOfView(initialGlobeView(),0);
    get('globe').querySelector('canvas').addEventListener('webglcontextlost',e=>{e.preventDefault();failed=true;globe.pauseAnimation();syncRotation();localize();});
    applyTheme();resize();updatePoints();if(mode!=='globe')g.pauseAnimation();
   })().catch(()=>{failed=true;if(globe){globe._destructor?.();globe=null;}get('globe').replaceChildren();}).finally(()=>{loading=null;localize();syncRotation();syncStory();});
@@ -259,7 +272,7 @@ window.ObservatoryGlobe=(()=>{
   get('exitCleanView').onclick=()=>setCleanView(false);
   get('mapMode').onclick=()=>setMode('map');get('globeMode').onclick=()=>setMode('globe');get('routeLayer').onchange=()=>{updatePoints();localize();resize();};get('closeMapDetail').onclick=closeDetail;
   get('mapTheme').onchange=e=>{if(!['dark','light'].includes(e.target.value))return;themes[mode]=e.target.value;try{window.localStorage?.setItem('observatory-'+mode+'-theme',themes[mode]);}catch{}applyTheme();};
-  get('globeZoomIn').onclick=()=>zoomBy(.75);get('globeZoomOut').onclick=()=>zoomBy(1.3);get('globeHome').onclick=()=>{suspendRotation(4500);globe?.pointOfView({lat:14,lng:5,altitude:2.4},duration());};
+  get('globeZoomIn').onclick=()=>zoomBy(.75);get('globeZoomOut').onclick=()=>zoomBy(1.3);get('globeHome').onclick=()=>{suspendRotation(4500);globe?.pointOfView(initialGlobeView(),duration());};
   get('globeRotate').onclick=toggleRotation;
   get('cleanRotate').onclick=toggleRotation;
   get('cleanMinicards').onclick=()=>{minicardsEnabled=!minicardsEnabled;localize();syncStory();};
