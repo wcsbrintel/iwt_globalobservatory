@@ -1,6 +1,6 @@
 {
   "schema_version": "1.2",
-  "migration_status": "LIVE_GITHUB_DATA_1746_CASES",
+  "migration_status": "LIVE_GITHUB_DATA_1748_CASES",
   "source_site": {
     "name": "Observatório Global de Tráfico de Animais",
     "live_url": "https://wildlife-trafficking-dashboard.wcs-associa-6434.chatgpt.site",
@@ -10,7 +10,7 @@
   },
   "extracted_from_site_projection_at": "2026-09-22T00:00:00Z",
   "warning": "All 376 records use validated/source-reconciled case structures. PT/EN/ES fields, geodata, structured quantities and route safeguards are maintained. The 2026 sparse-country North Africa/Horn/Levant batch was ingested after full-base deduplication; source quantity discrepancies are preserved explicitly and routes are only rendered where documentary evidence supports them.",
-  "count": 1746,
+  "count": 1748,
   "reconstructed_at": "2026-09-22T08:12:00Z",
   "reconstruction_batches": [
     {
@@ -368,7 +368,7 @@
     "aggregate_flags_reviewed": true,
     "structured_quantities": true,
     "image_source_linkage_new_batch": true,
-    "updated_at": "2026-12-02T12:38:03Z",
+    "updated_at": "2026-12-02T12:39:16Z",
     "latest_ingestion_audit": "audits/2026-10-10-resume-59fd17b.json",
     "note": "Historical audit coverage remains 383 records; the linked latest ingestion audit covers the 28 additions, duplicate merge, date correction and whole-feed structural/UI validation.",
     "last_full_audit_at": "2026-10-10T11:32:58Z"
@@ -532,8 +532,8 @@
       "added_at": "2026-10-10T11:32:58Z"
     }
   ],
-  "updated_at": "2026-12-02T12:38:03Z",
-  "feed_updated_at": "2026-12-02T12:38:03Z",
+  "updated_at": "2026-12-02T12:39:16Z",
+  "feed_updated_at": "2026-12-02T12:39:16Z",
   "cases": [
     {
       "id": "2026-09-13__malkangiri-odisha",
@@ -142763,6 +142763,286 @@
       "references_text_es": "[O] FGR, DPE/5461/2026, 30/11: https://renadet.fgr.org.mx/es/FGR/Prensa?suri=http%3A%2F%2Fwww.FGR.swb%23fgr_Boletin%3A30453 ; [O] N+ sobre a mesma ocorrência https://www.nmas.com.mx/jalisco/sociedad/aseguran-11-ejemplares-de-fauna-silvestre-en-el-baratillo-en-guadalajara/ ; [O] Notisistema 01/12 https://www.notisistema.com/noticias/investiga-fgr-aseguramiento-de-fauna-silvestre-en-el-baratillo/ ; [T] IUCN *A. finschi*: https://doi.org/10.2305/IUCN.UK.2020-3.RLTS.T22686268A179290500.en ; [T] CITES índice *A. finschi*: https://cites.org/sites/default/files/eng/resources/pub/checklist11/CITES_species_index.pdf ; [T] CITES *B. emilia*: https://cites.org/sites/default/files/vc-files/files/Guide-to-CITES-Tarantulas.pdf ; [T] IUCN *Leptodeira maculata*: https://www.gbif.org/taxon/3TN9N",
       "occurred_at": null,
       "occurred_at_precision": "unknown"
+    },
+    {
+      "id": "tgh-20261126-cg-sibiti-one-mandrill-attempted-sale",
+      "tgh_record_id": "TG-H-20261126-AF-CG-SIBITI-MANDRILL-002",
+      "status": "VALIDATED",
+      "country": "República do Congo",
+      "country_code": "CG",
+      "region": "África",
+      "event_date": "2026-11-26",
+      "event_end_date": null,
+      "event_date_precision": "day",
+      "publication_date": "2026-11-28",
+      "publication_date_precision": "day",
+      "date_role": "event_and_publication",
+      "coordinates": {
+        "lat": -3.68192,
+        "lon": 13.34985
+      },
+      "coordinate_precision": "town_reference_generalized",
+      "georeference_method": "conservative_reference_coordinates",
+      "is_exact_seizure_position": false,
+      "fauna_groups_aggregated": [
+        "Mamíferos"
+      ],
+      "modal_primary": "Posse e tentativa de comercialização documentadas na imprensa; venda não concluída",
+      "quantity_count": 1,
+      "quantity_kind": "animals",
+      "quantity_qualifier": "exact",
+      "quantity_by_group": {
+        "Mamíferos": 1
+      },
+      "quantity_unassigned": 0,
+      "aggregate_operation": false,
+      "exclude_from_totals": false,
+      "trafficking_evidence_level": "DIRECT_OR_INVESTIGATED_COMMERCIAL_INTENT",
+      "route_audit_status": "NO_DOCUMENTED_ROUTE",
+      "source_label": "Tribune Éco / PALF (relato indireto)",
+      "source_url": "https://www.tribune-eco.cg/deux-individus-interpelles-pour-detention-et-commercialisation-dun-mandrill-vivant-a-sibiti/",
+      "taxon_text": "Mandrillus sphinx, um mandril jovem vivo (identificação jornalística sem laudo molecular)",
+      "localization_schema_version": 1,
+      "case_context_status": "PT_EN_ES_OSINT_REVIEWED",
+      "source_reconciliation_status": "TG_H_MANIFEST_SOURCE_COMPARISON_2026_12_02",
+      "ingestion_batch": "TG-H-2026-12-02-COORDINATOR-PUBLICATION-APPROVED",
+      "image_url": null,
+      "image_source_url": null,
+      "image_status": "NOT_VALIDATED",
+      "species_conservation_review": {
+        "review_date": "2026-12-02",
+        "records": [
+          {
+            "name": "Mandrillus sphinx",
+            "iucn": "VU (IUCN 2022)",
+            "cites": "I",
+            "cms": "não verificado",
+            "source": "https://portals.iucn.org/library/sites/library/files/documents/2024-032-En.pdf"
+          }
+        ],
+        "policy": "IUCN VU, CITES I (apêndices em vigor 05/03/2026), CMS não verificado."
+      },
+      "context_references": [
+        {
+          "id": "O",
+          "type": "case_source",
+          "label": "Tribune Éco / PALF (relato indireto)",
+          "url": "https://www.tribune-eco.cg/deux-individus-interpelles-pour-detention-et-commercialisation-dun-mandrill-vivant-a-sibiti/"
+        },
+        {
+          "id": "N",
+          "type": "case_source",
+          "label": "Secondary occurrence coverage",
+          "url": "https://www.groupecongomedias.com/interpelles-pour-detention-et-commercialisation-dun-mandrill-vivant-a-sibiti/?amp=1"
+        },
+        {
+          "id": "N",
+          "type": "case_source",
+          "label": "Secondary occurrence coverage",
+          "url": "https://www.lhorizonafricain.com/societe/lutte-contre-la-delinquance-faunique-trois-personnes-dont-un-policier-interpellees-avec-un-bebe-mandrill-a-sibiti/"
+        },
+        {
+          "id": "N",
+          "type": "case_source",
+          "label": "Secondary occurrence coverage",
+          "url": "https://lesechos-congobrazza.com/societe/12572-congo-delinquance-faunique-interpelles-pour-detention-et-commercialisation-d-un-mandrill-vivant-a-sibiti"
+        },
+        {
+          "id": "T",
+          "type": "technical_source",
+          "label": "IUCN Red List",
+          "url": "https://www.iucnredlist.org/"
+        },
+        {
+          "id": "T",
+          "type": "technical_source",
+          "label": "CITES Appendices",
+          "url": "https://cites.org/eng/app/appendices.php"
+        },
+        {
+          "id": "T",
+          "type": "technical_source",
+          "label": "CMS Species",
+          "url": "https://www.cms.int/species"
+        }
+      ],
+      "context_evidence_audit": {
+        "review_date": "2026-12-02",
+        "categories_present": [
+          "O",
+          "N",
+          "T"
+        ],
+        "no_forced_references": true,
+        "no_route_inference": true,
+        "trade_not_proven": false,
+        "source_case_notes": "Coordinator approved publication 02/12/2026. Três suspeitos = dois primeiros em flagrante + terceiro que se apresentou; é UMA apreensão de UM mandril, não três animais. Fonte de 28/11 tem título 'dois indivíduos' mas corpo descreve terceiro. Compra anterior em Bambama é alegação, não rota confirmada. Resgate ao santuário em Kouilou não é contrabando. No confirmed trade route. Nominal manifest comparison against 1745 files; exhaustive semantic comparison cannot be certified. IUCN VU, CITES I (apêndices em vigor 05/03/2026), CMS não verificado."
+      },
+      "title_pt": "Três pessoas investigadas após apreensão de um mandril vivo destinado à venda em Sibiti",
+      "title_en": "Three suspects investigated after a live mandrill was seized in an attempted sale in Sibiti",
+      "title_es": "Tres sospechosos investigados tras el decomiso de un mandril vivo destinado a la venta en Sibiti",
+      "location_label_pt": "Sibiti, Lékoumou, República do Congo",
+      "location_label_en": "Sibiti, Lékoumou, Republic of the Congo",
+      "location_label_es": "Sibiti, Lékoumou, República del Congo",
+      "fauna_label_pt": "Mandrillus sphinx, um mandril jovem vivo (identificação jornalística sem laudo molecular)",
+      "fauna_label_en": "Mandrillus sphinx, um mandril jovem vivo (identificação jornalística sem laudo molecular)",
+      "fauna_label_es": "Mandrillus sphinx, um mandril jovem vivo (identificação jornalística sem laudo molecular)",
+      "taxon_text_pt": "Mandrillus sphinx, um mandril jovem vivo (identificação jornalística sem laudo molecular)",
+      "taxon_text_en": "Mandrillus sphinx, um mandril jovem vivo (identificação jornalística sem laudo molecular)",
+      "taxon_text_es": "Mandrillus sphinx, um mandril jovem vivo (identificação jornalística sem laudo molecular)",
+      "modal_label_pt": "Posse e tentativa de comercialização documentadas na imprensa; venda não concluída",
+      "modal_label_en": "Posse e tentativa de comercialização documentadas na imprensa; venda não concluída",
+      "modal_label_es": "Posse e tentativa de comercialização documentadas na imprensa; venda não concluída",
+      "quantity_label_pt": "1 indivíduos",
+      "quantity_label_en": "1 individuals",
+      "quantity_label_es": "1 individuos",
+      "quantity_note_pt": "UM mandril e TRÊS suspeitos; transferência ao santuário é resgate, não rota. Fonte primária PALF pendente.",
+      "quantity_note_en": "ONE mandrill and THREE suspects; sanctuary transfer is rescue, not trafficking. Original PALF release not obtained.",
+      "quantity_note_es": "UN mandril y TRES sospechosos; traslado al santuario es rescate, no ruta. Boletín primario PALF pendiente.",
+      "geographic_note_pt": "Coordenadas generalizadas de referência; não são posição exata da apreensão.",
+      "geographic_note_en": "Generalized location reference, not the exact seizure position.",
+      "geographic_note_es": "Referencia geográfica generalizada, no el lugar exacto del decomiso.",
+      "card_text_pt": "Um mandril vivo apreendido em 26/11; três suspeitos e tentativa de revenda relatada pelo PALF via imprensa.",
+      "card_text_en": "One live mandrill seized on 26 Nov; local reports describe three suspects and an attempted resale.",
+      "card_text_es": "Un mandril vivo decomisado el 26/11; la prensa cita tres sospechosos y una tentativa de reventa.",
+      "context_pt": "[N/O] Em 26/11/2026, agentes da Gendarmerie e da Direção Departamental de Economia Florestal da Lékoumou, com apoio técnico do PALF, detiveram em Sibiti, República do Congo, três pessoas investigadas por posse, circulação e tentativa de comercialização de um mandril (*Mandrillus sphinx*) jovem vivo. Segundo reportagens, duas pessoas estavam inicialmente com o primata; um terceiro suspeito compareceu à polícia posteriormente. A imprensa relata que um investigado alegou ter comprado o animal de caçadores em Bambama, com intenção de revenda, mas não publica prova independente do local de captura, deslocamento, preço ou comprador. O animal foi entregue ao Instituto Jane Goodall/Tchimpounga para cuidados; esse transporte é uma ação de conservação, NÃO rota de tráfico. A audiência de 04/12 era prevista nas notícias, não resultado judicial concluído. [T] Conservação: *M. sphinx* IUCN VU (referência de 2022 consolidada em plano IUCN 2024–2028), CITES Apêndice I, CMS não verificado nas listas oficiais consultadas; proteção integral na legislação congolesa relatada. [I] Uma ocorrência e um animal, com três investigados. Tentativa de venda documentada pela imprensa, mas ainda sem comunicado primário disponível nesta rodada. Não criar fluxo Bambama–Sibiti sem nova comprovação.",
+      "context_en": "[N/O] On 26 November 2026, Gendarmerie and Lékoumou Forestry Economy officials, supported by the PALF wildlife law-enforcement project, detained three suspects in Sibiti, Republic of the Congo, in connection with the possession and attempted sale of one live young mandrill (*Mandrillus sphinx*). Two suspects were initially found with the animal and a third presented himself to officers later, according to local reports. An alleged earlier purchase from hunters in Bambama was attributed to a suspect but the original capture location, actual travel, buyer and price were not independently verified. The mandrill was transferred to the Jane Goodall Institute's Tchimpounga sanctuary for care; this was conservation transport, NOT a trafficking route. A court hearing was expected for 4 December, with no judicial outcome yet available. [T] Conservation: IUCN VU (2022 assessment compiled in the IUCN 2024–28 conservation plan), CITES Appendix I; CMS listing not verified. [I] One animal in one incident, not three seizures. The attempted sale is described in local reporting, but the primary enforcement communiqué remains pending.",
+      "context_es": "[N/O] El 26/11/2026, la Gendarmería y agentes de Economía Forestal de Lékoumou, apoyados por PALF, detuvieron en Sibiti (República del Congo) a tres personas investigadas por posesión y tentativa de venta de un mandril joven vivo (*Mandrillus sphinx*). Dos sospechosos fueron interceptados con el animal y el tercero se presentó posteriormente, según medios locales. La posible compra a cazadores de Bambama fue relatada por un investigado, sin prueba independiente del lugar de captura, ruta, cliente ni precio. El ejemplar fue trasladado al santuario Tchimpounga del Instituto Jane Goodall para recibir cuidados; ese desplazamiento de rescate NO es ruta de tráfico. Se preveía comparecencia judicial el 04/12, sin sentencia disponible. [T] Conservación: UICN VU (evaluación de 2022 recopilada por el plan UICN 2024–2028), CITES Apéndice I, CMS sin verificar. [I] Un caso, un mandril, tres sospechosos. La intención comercial está descrita en la prensa; falta cotejo con el comunicado policial original.",
+      "route_audit_note_pt": "Não há rota de tráfico documentada.",
+      "route_audit_note_en": "No documented trafficking route.",
+      "route_audit_note_es": "Sin ruta de tráfico documentada.",
+      "references_text_pt": "[N] Tribune Éco 28/11 https://www.tribune-eco.cg/deux-individus-interpelles-pour-detention-et-commercialisation-dun-mandrill-vivant-a-sibiti/ ; [N] Opinion Publique 01/12 https://www.opinionpublique.cg/index.php/2026/12/01/lutte-contre-la-delinquance-faunique-trois-personnes-dont-un-policier-interpellees-avec-un-bebe-mandrill-a-sibiti/ ; [N] L'Horizon Africain 02/12 https://www.lhorizonafricain.com/societe/lutte-contre-la-delinquance-faunique-trois-personnes-dont-un-policier-interpellees-avec-un-bebe-mandrill-a-sibiti/ ; [T] IUCN SSC Primate Specialist Group 2024 plan https://portals.iucn.org/library/sites/library/files/documents/2024-032-En.pdf ; [T] CITES https://cites.org/eng/app/appendices.php ; [T] CMS https://www.cms.int/species ; [N/O indireta] Les Échos du Congo-Brazzaville, 30/11, atribuído ao PALF: https://lesechos-congobrazza.com/societe/12572-congo-delinquance-faunique-interpelles-pour-detention-et-commercialisation-d-un-mandrill-vivant-a-sibiti ; [T] CITES vigente desde 05/03/2026: https://cites.org/eng/app/appendices.php",
+      "references_text_en": "[N] Tribune Éco 28/11 https://www.tribune-eco.cg/deux-individus-interpelles-pour-detention-et-commercialisation-dun-mandrill-vivant-a-sibiti/ ; [N] Opinion Publique 01/12 https://www.opinionpublique.cg/index.php/2026/12/01/lutte-contre-la-delinquance-faunique-trois-personnes-dont-un-policier-interpellees-avec-un-bebe-mandrill-a-sibiti/ ; [N] L'Horizon Africain 02/12 https://www.lhorizonafricain.com/societe/lutte-contre-la-delinquance-faunique-trois-personnes-dont-un-policier-interpellees-avec-un-bebe-mandrill-a-sibiti/ ; [T] IUCN SSC Primate Specialist Group 2024 plan https://portals.iucn.org/library/sites/library/files/documents/2024-032-En.pdf ; [T] CITES https://cites.org/eng/app/appendices.php ; [T] CMS https://www.cms.int/species ; [N/O indireta] Les Échos du Congo-Brazzaville, 30/11, atribuído ao PALF: https://lesechos-congobrazza.com/societe/12572-congo-delinquance-faunique-interpelles-pour-detention-et-commercialisation-d-un-mandrill-vivant-a-sibiti ; [T] CITES vigente desde 05/03/2026: https://cites.org/eng/app/appendices.php",
+      "references_text_es": "[N] Tribune Éco 28/11 https://www.tribune-eco.cg/deux-individus-interpelles-pour-detention-et-commercialisation-dun-mandrill-vivant-a-sibiti/ ; [N] Opinion Publique 01/12 https://www.opinionpublique.cg/index.php/2026/12/01/lutte-contre-la-delinquance-faunique-trois-personnes-dont-un-policier-interpellees-avec-un-bebe-mandrill-a-sibiti/ ; [N] L'Horizon Africain 02/12 https://www.lhorizonafricain.com/societe/lutte-contre-la-delinquance-faunique-trois-personnes-dont-un-policier-interpellees-avec-un-bebe-mandrill-a-sibiti/ ; [T] IUCN SSC Primate Specialist Group 2024 plan https://portals.iucn.org/library/sites/library/files/documents/2024-032-En.pdf ; [T] CITES https://cites.org/eng/app/appendices.php ; [T] CMS https://www.cms.int/species ; [N/O indireta] Les Échos du Congo-Brazzaville, 30/11, atribuído ao PALF: https://lesechos-congobrazza.com/societe/12572-congo-delinquance-faunique-interpelles-pour-detention-et-commercialisation-d-un-mandrill-vivant-a-sibiti ; [T] CITES vigente desde 05/03/2026: https://cites.org/eng/app/appendices.php",
+      "occurred_at": "2026-11-26T00:00:00Z",
+      "occurred_at_precision": "day"
+    },
+    {
+      "id": "tgh-20261130-id-lampung-114950-lobster-juveniles",
+      "tgh_record_id": "TG-H-20261130-AS-ID-LAMPUNG-BBL114950-007",
+      "status": "VALIDATED",
+      "country": "Indonésia",
+      "country_code": "ID",
+      "region": "Ásia",
+      "event_date": "2026-11-30",
+      "event_end_date": null,
+      "event_date_precision": "day",
+      "publication_date": "2026-12-01",
+      "publication_date_precision": "day",
+      "date_role": "event_and_publication",
+      "coordinates": {
+        "lat": -5.3192,
+        "lon": 105.3466
+      },
+      "coordinate_precision": "district_reference_generalized",
+      "georeference_method": "conservative_reference_coordinates",
+      "is_exact_seizure_position": false,
+      "fauna_groups_aggregated": [
+        "Invertebrados"
+      ],
+      "modal_primary": "Depósito de acondicionamento e embalagem para contrabando alegado",
+      "quantity_count": 114950,
+      "quantity_kind": "animals",
+      "quantity_qualifier": "exact",
+      "quantity_by_group": {
+        "Invertebrados": 114950
+      },
+      "quantity_unassigned": 0,
+      "aggregate_operation": false,
+      "exclude_from_totals": false,
+      "trafficking_evidence_level": "OFFICIAL_SMUGGLING_PREPARATION_INTERCEPTED",
+      "route_audit_status": "NO_DOCUMENTED_ROUTE",
+      "source_label": "TNI AL — Marinha da Indonésia",
+      "source_url": "https://tnial.mil.id/berita/94901/SINERGI-JAGA-KEKAYAAN-LAUT-INDONESIA%2C-TNI-AL-DAN-KKP-GAGALKAN-PENYELUNDUPAN-BENIH-BENING-LOBSTER-SENILAI-RP-9%2C196-MILIAR/",
+      "taxon_text": "Benih bening lobster (BBL), juvenis de lagosta marinha; identidade científica não confirmada",
+      "localization_schema_version": 1,
+      "case_context_status": "PT_EN_ES_OSINT_REVIEWED",
+      "source_reconciliation_status": "TG_H_MANIFEST_SOURCE_COMPARISON_2026_12_02",
+      "ingestion_batch": "TG-H-2026-12-02-COORDINATOR-PUBLICATION-APPROVED",
+      "image_url": null,
+      "image_source_url": null,
+      "image_status": "NOT_VALIDATED",
+      "species_conservation_review": {
+        "review_date": "2026-12-02",
+        "records": [],
+        "policy": "IUCN/CITES/CMS indeterminados por espécie; a designação BBL não comprova um táxon científico."
+      },
+      "context_references": [
+        {
+          "id": "O",
+          "type": "case_source",
+          "label": "TNI AL — Marinha da Indonésia",
+          "url": "https://tnial.mil.id/berita/94901/SINERGI-JAGA-KEKAYAAN-LAUT-INDONESIA%2C-TNI-AL-DAN-KKP-GAGALKAN-PENYELUNDUPAN-BENIH-BENING-LOBSTER-SENILAI-RP-9%2C196-MILIAR/"
+        },
+        {
+          "id": "T",
+          "type": "technical_source",
+          "label": "IUCN Red List",
+          "url": "https://www.iucnredlist.org/"
+        },
+        {
+          "id": "T",
+          "type": "technical_source",
+          "label": "CITES Appendices",
+          "url": "https://cites.org/eng/app/appendices.php"
+        },
+        {
+          "id": "T",
+          "type": "technical_source",
+          "label": "CMS Species",
+          "url": "https://www.cms.int/species"
+        }
+      ],
+      "context_evidence_audit": {
+        "review_date": "2026-12-02",
+        "categories_present": [
+          "O",
+          "N",
+          "T"
+        ],
+        "no_forced_references": true,
+        "no_route_inference": true,
+        "trade_not_proven": false,
+        "source_case_notes": "Coordinator approved publication 02/12/2026. 114.950 indivíduos juvenis BBL e 6 suspeitos; valor estimado Rp 9,196 bilhões usa referência estrangeira de Rp 80 mil por indivíduo, NÃO prova país de destino. No confirmed trade route. Nominal manifest comparison against 1745 files; exhaustive semantic comparison cannot be certified. IUCN/CITES/CMS indeterminados por espécie; a designação BBL não comprova um táxon científico."
+      },
+      "title_pt": "Marinha da Indonésia intercepta 114.950 juvenis de lagosta preparados para contrabando em Lampung",
+      "title_en": "Indonesian Navy intercepts 114,950 lobster juveniles packed for alleged smuggling in Lampung",
+      "title_es": "Armada indonesia incauta 114.950 juveniles de langosta preparados para presunto contrabando en Lampung",
+      "location_label_pt": "Jati Agung, Lampung, Indonésia",
+      "location_label_en": "Jati Agung, Lampung, Indonesia",
+      "location_label_es": "Jati Agung, Lampung, Indonesia",
+      "fauna_label_pt": "Benih bening lobster (BBL), juvenis de lagosta marinha; identidade científica não confirmada",
+      "fauna_label_en": "Benih bening lobster (BBL), juvenis de lagosta marinha; identidade científica não confirmada",
+      "fauna_label_es": "Benih bening lobster (BBL), juvenis de lagosta marinha; identidade científica não confirmada",
+      "taxon_text_pt": "Benih bening lobster (BBL), juvenis de lagosta marinha; identidade científica não confirmada",
+      "taxon_text_en": "Benih bening lobster (BBL), juvenis de lagosta marinha; identidade científica não confirmada",
+      "taxon_text_es": "Benih bening lobster (BBL), juvenis de lagosta marinha; identidade científica não confirmada",
+      "modal_label_pt": "Depósito de acondicionamento e embalagem para contrabando alegado",
+      "modal_label_en": "Depósito de acondicionamento e embalagem para contrabando alegado",
+      "modal_label_es": "Depósito de acondicionamento e embalagem para contrabando alegado",
+      "quantity_label_pt": "114950 indivíduos",
+      "quantity_label_en": "114950 individuals",
+      "quantity_label_es": "114950 individuos",
+      "quantity_note_pt": "114.950 indivíduos juvenis, não 114.950 lagostas adultas; valor é projeção de preço internacional, não venda efetiva.",
+      "quantity_note_en": "114,950 juveniles, not adult lobsters; overseas-market estimate is not a completed transaction.",
+      "quantity_note_es": "114.950 juveniles, no langostas adultas; valor externo estimado no prueba venta realizada.",
+      "geographic_note_pt": "Coordenadas generalizadas de referência; não são posição exata da apreensão.",
+      "geographic_note_en": "Generalized location reference, not the exact seizure position.",
+      "geographic_note_es": "Referencia geográfica generalizada, no el lugar exacto del decomiso.",
+      "card_text_pt": "Fiscalização naval apreende 114.950 juvenis de lagosta embalados em depósito; seis pessoas investigadas.",
+      "card_text_en": "Navy and fisheries officers seize 114,950 packed lobster juveniles at a warehouse; six people investigated.",
+      "card_text_es": "Armada y pesca incautan 114.950 juveniles de langosta embalados en almacén; seis investigados.",
+      "context_pt": "[O] Em 30/11/2026, equipe conjunta da Marinha da Indonésia (TNI AL) e do Ministério de Assuntos Marinhos e Pesca (KKP) interceptou, em depósito de recondicionamento e embalagem em Jati Agung, Lampung, 114.950 juvenis translúcidos de lagosta (benih bening lobster, BBL) já embalados. Seis pessoas foram encaminhadas para apuração. O comunicado oficial descreve prevenção de contrabando e estimou valor de Rp 9,196 bilhões com base em preço hipotético do mercado externo; não identificou país comprador, origem de captura nem itinerário. [I] A operação integra a fiscalização pesqueira e proteção de recursos marinhos; sem prova de travessia transfronteiriça consumada. [T] A designação BBL não identifica espécie; IUCN, CITES e CMS permanecem indeterminados por taxonomia e não devem ser extrapolados a partir de outras lagostas.",
+      "context_en": "[O] On 30 November 2026, a joint Indonesian Navy (TNI AL) and Marine Affairs and Fisheries Ministry (KKP) team intercepted 114,950 packaged translucent lobster juveniles (benih bening lobster, BBL) at a conditioning and packing warehouse in Jati Agung, Lampung. Six people were held for investigation. The official release describes prevention of smuggling and assigns an estimated Rp 9.196 billion value using a hypothetical overseas-market price; it identifies neither buyers' country, harvesting site, nor itinerary. [I] This was a marine-resources enforcement operation; no completed cross-border movement is documented. [T] BBL does not establish species identity; IUCN, CITES and CMS statuses remain undetermined at specimen level.",
+      "context_es": "[O] El 30/11/2026, un equipo conjunto de la Armada indonesia (TNI AL) y del Ministerio de Asuntos Marinos y Pesca (KKP) interceptó 114.950 juveniles transparentes de langosta (benih bening lobster, BBL) ya embalados en un almacén de acondicionamiento en Jati Agung, Lampung. Seis personas quedaron bajo investigación. El comunicado oficial trata de la prevención del contrabando y estima Rp 9.196 millones sobre la base de un precio hipotético de mercado externo; no identifica país comprador, origen de captura ni itinerario. [I] La actuación corresponde al control de recursos marinos; no se documenta un cruce internacional consumado. [T] BBL no identifica la especie; los estados UICN, CITES y CMS siguen indeterminados para los ejemplares.",
+      "route_audit_note_pt": "Não há rota de tráfico documentada.",
+      "route_audit_note_en": "No documented trafficking route.",
+      "route_audit_note_es": "Sin ruta de tráfico documentada.",
+      "references_text_pt": "[O] TNI AL, boletim 01/12/2026 sobre apreensão 30/11: https://tnial.mil.id/berita/94901/SINERGI-JAGA-KEKAYAAN-LAUT-INDONESIA%2C-TNI-AL-DAN-KKP-GAGALKAN-PENYELUNDUPAN-BENIH-BENING-LOBSTER-SENILAI-RP-9%2C196-MILIAR/ ; [I] TNI AL + KKP, fiscalização marítima; [T] IUCN https://www.iucnredlist.org/ ; CITES https://cites.org/eng/app/appendices.php ; CMS https://www.cms.int/species",
+      "references_text_en": "[O] TNI AL, boletim 01/12/2026 sobre apreensão 30/11: https://tnial.mil.id/berita/94901/SINERGI-JAGA-KEKAYAAN-LAUT-INDONESIA%2C-TNI-AL-DAN-KKP-GAGALKAN-PENYELUNDUPAN-BENIH-BENING-LOBSTER-SENILAI-RP-9%2C196-MILIAR/ ; [I] TNI AL + KKP, fiscalização marítima; [T] IUCN https://www.iucnredlist.org/ ; CITES https://cites.org/eng/app/appendices.php ; CMS https://www.cms.int/species",
+      "references_text_es": "[O] TNI AL, boletim 01/12/2026 sobre apreensão 30/11: https://tnial.mil.id/berita/94901/SINERGI-JAGA-KEKAYAAN-LAUT-INDONESIA%2C-TNI-AL-DAN-KKP-GAGALKAN-PENYELUNDUPAN-BENIH-BENING-LOBSTER-SENILAI-RP-9%2C196-MILIAR/ ; [I] TNI AL + KKP, fiscalização marítima; [T] IUCN https://www.iucnredlist.org/ ; CITES https://cites.org/eng/app/appendices.php ; CMS https://www.cms.int/species",
+      "occurred_at": "2026-11-30T00:00:00Z",
+      "occurred_at_precision": "day"
     }
   ]
 }

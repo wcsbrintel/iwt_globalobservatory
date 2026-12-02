@@ -2,7 +2,7 @@
   "store_schema": 1,
   "source_file": "cases.json",
   "source_sha256": "a55bb9b4069ee6071a859cc47f4ee410a4c8325eac53ba5937b24af433f1d349",
-  "record_count": 1746,
+  "record_count": 1748,
   "top_level": "object",
   "records_key": "cases",
   "passthrough": {
@@ -2286,7 +2286,9 @@
     "2026/11/tgh-20261125-id-lamongan-100kg-rusa-antlers.json",
     "2026/11/tgh-20261130-ar-rafaela-40-parrots-60-tortoises.json",
     "2026/11/tgh-20261130-br-lagoa-de-pedras-121-birds.json",
-    "2026/11/tgh-20261130-mx-guadalajara-el-mirador-11-wildlife.json"
+    "2026/11/tgh-20261130-mx-guadalajara-el-mirador-11-wildlife.json",
+    "2026/11/tgh-20261126-cg-sibiti-one-mandrill-attempted-sale.json",
+    "2026/11/tgh-20261130-id-lampung-114950-lobster-juveniles.json"
   ],
-  "compiled_sha256": "b1c05c5d676d49699631f605bcda4477f6989fd63c73294996afa7c694ea6245"
+  "compiled_sha256": "f5de73a5b47eaa4c55785b528318a87ab4fbbc5a78ffd157a0a27879536625c2"
 }
