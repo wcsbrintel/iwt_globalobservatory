@@ -1,0 +1,125 @@
+{
+  "id": "tgh-20261130-id-lampung-114950-lobster-juveniles",
+  "tgh_record_id": "TG-H-20261130-AS-ID-LAMPUNG-BBL114950-007",
+  "status": "VALIDATED",
+  "country": "Indonésia",
+  "country_code": "ID",
+  "region": "Ásia",
+  "event_date": "2026-11-30",
+  "event_end_date": null,
+  "event_date_precision": "day",
+  "publication_date": "2026-12-01",
+  "publication_date_precision": "day",
+  "date_role": "event_and_publication",
+  "coordinates": {
+    "lat": -5.3192,
+    "lon": 105.3466
+  },
+  "coordinate_precision": "district_reference_generalized",
+  "georeference_method": "conservative_reference_coordinates",
+  "is_exact_seizure_position": false,
+  "fauna_groups_aggregated": [
+    "Invertebrados"
+  ],
+  "modal_primary": "Depósito de acondicionamento e embalagem para contrabando alegado",
+  "quantity_count": 114950,
+  "quantity_kind": "animals",
+  "quantity_qualifier": "exact",
+  "quantity_by_group": {
+    "Invertebrados": 114950
+  },
+  "quantity_unassigned": 0,
+  "aggregate_operation": false,
+  "exclude_from_totals": false,
+  "trafficking_evidence_level": "OFFICIAL_SMUGGLING_PREPARATION_INTERCEPTED",
+  "route_audit_status": "NO_DOCUMENTED_ROUTE",
+  "source_label": "TNI AL — Marinha da Indonésia",
+  "source_url": "https://tnial.mil.id/berita/94901/SINERGI-JAGA-KEKAYAAN-LAUT-INDONESIA%2C-TNI-AL-DAN-KKP-GAGALKAN-PENYELUNDUPAN-BENIH-BENING-LOBSTER-SENILAI-RP-9%2C196-MILIAR/",
+  "taxon_text": "Benih bening lobster (BBL), juvenis de lagosta marinha; identidade científica não confirmada",
+  "localization_schema_version": 1,
+  "case_context_status": "PT_EN_ES_OSINT_REVIEWED",
+  "source_reconciliation_status": "TG_H_MANIFEST_SOURCE_COMPARISON_2026_12_02",
+  "ingestion_batch": "TG-H-2026-12-02-COORDINATOR-PUBLICATION-APPROVED",
+  "image_url": null,
+  "image_source_url": null,
+  "image_status": "NOT_VALIDATED",
+  "species_conservation_review": {
+    "review_date": "2026-12-02",
+    "records": [],
+    "policy": "IUCN/CITES/CMS indeterminados por espécie; a designação BBL não comprova um táxon científico."
+  },
+  "context_references": [
+    {
+      "id": "O",
+      "type": "case_source",
+      "label": "TNI AL — Marinha da Indonésia",
+      "url": "https://tnial.mil.id/berita/94901/SINERGI-JAGA-KEKAYAAN-LAUT-INDONESIA%2C-TNI-AL-DAN-KKP-GAGALKAN-PENYELUNDUPAN-BENIH-BENING-LOBSTER-SENILAI-RP-9%2C196-MILIAR/"
+    },
+    {
+      "id": "T",
+      "type": "technical_source",
+      "label": "IUCN Red List",
+      "url": "https://www.iucnredlist.org/"
+    },
+    {
+      "id": "T",
+      "type": "technical_source",
+      "label": "CITES Appendices",
+      "url": "https://cites.org/eng/app/appendices.php"
+    },
+    {
+      "id": "T",
+      "type": "technical_source",
+      "label": "CMS Species",
+      "url": "https://www.cms.int/species"
+    }
+  ],
+  "context_evidence_audit": {
+    "review_date": "2026-12-02",
+    "categories_present": [
+      "O",
+      "N",
+      "T"
+    ],
+    "no_forced_references": true,
+    "no_route_inference": true,
+    "trade_not_proven": false,
+    "source_case_notes": "Coordinator approved publication 02/12/2026. 114.950 indivíduos juvenis BBL e 6 suspeitos; valor estimado Rp 9,196 bilhões usa referência estrangeira de Rp 80 mil por indivíduo, NÃO prova país de destino. No confirmed trade route. Nominal manifest comparison against 1745 files; exhaustive semantic comparison cannot be certified. IUCN/CITES/CMS indeterminados por espécie; a designação BBL não comprova um táxon científico."
+  },
+  "title_pt": "Marinha da Indonésia intercepta 114.950 juvenis de lagosta preparados para contrabando em Lampung",
+  "title_en": "Indonesian Navy intercepts 114,950 lobster juveniles packed for alleged smuggling in Lampung",
+  "title_es": "Armada indonesia incauta 114.950 juveniles de langosta preparados para presunto contrabando en Lampung",
+  "location_label_pt": "Jati Agung, Lampung, Indonésia",
+  "location_label_en": "Jati Agung, Lampung, Indonesia",
+  "location_label_es": "Jati Agung, Lampung, Indonesia",
+  "fauna_label_pt": "Benih bening lobster (BBL), juvenis de lagosta marinha; identidade científica não confirmada",
+  "fauna_label_en": "Benih bening lobster (BBL), juvenis de lagosta marinha; identidade científica não confirmada",
+  "fauna_label_es": "Benih bening lobster (BBL), juvenis de lagosta marinha; identidade científica não confirmada",
+  "taxon_text_pt": "Benih bening lobster (BBL), juvenis de lagosta marinha; identidade científica não confirmada",
+  "taxon_text_en": "Benih bening lobster (BBL), juvenis de lagosta marinha; identidade científica não confirmada",
+  "taxon_text_es": "Benih bening lobster (BBL), juvenis de lagosta marinha; identidade científica não confirmada",
+  "modal_label_pt": "Depósito de acondicionamento e embalagem para contrabando alegado",
+  "modal_label_en": "Depósito de acondicionamento e embalagem para contrabando alegado",
+  "modal_label_es": "Depósito de acondicionamento e embalagem para contrabando alegado",
+  "quantity_label_pt": "114950 indivíduos",
+  "quantity_label_en": "114950 individuals",
+  "quantity_label_es": "114950 individuos",
+  "quantity_note_pt": "114.950 indivíduos juvenis, não 114.950 lagostas adultas; valor é projeção de preço internacional, não venda efetiva.",
+  "quantity_note_en": "114,950 juveniles, not adult lobsters; overseas-market estimate is not a completed transaction.",
+  "quantity_note_es": "114.950 juveniles, no langostas adultas; valor externo estimado no prueba venta realizada.",
+  "geographic_note_pt": "Coordenadas generalizadas de referência; não são posição exata da apreensão.",
+  "geographic_note_en": "Generalized location reference, not the exact seizure position.",
+  "geographic_note_es": "Referencia geográfica generalizada, no el lugar exacto del decomiso.",
+  "card_text_pt": "Fiscalização naval apreende 114.950 juvenis de lagosta embalados em depósito; seis pessoas investigadas.",
+  "card_text_en": "Navy and fisheries officers seize 114,950 packed lobster juveniles at a warehouse; six people investigated.",
+  "card_text_es": "Armada y pesca incautan 114.950 juveniles de langosta embalados en almacén; seis investigados.",
+  "context_pt": "[O] Em 30/11/2026, equipe conjunta da Marinha da Indonésia (TNI AL) e do Ministério de Assuntos Marinhos e Pesca (KKP) interceptou, em depósito de recondicionamento e embalagem em Jati Agung, Lampung, 114.950 juvenis translúcidos de lagosta (benih bening lobster, BBL) já embalados. Seis pessoas foram encaminhadas para apuração. O comunicado oficial descreve prevenção de contrabando e estimou valor de Rp 9,196 bilhões com base em preço hipotético do mercado externo; não identificou país comprador, origem de captura nem itinerário. [I] A operação integra a fiscalização pesqueira e proteção de recursos marinhos; sem prova de travessia transfronteiriça consumada. [T] A designação BBL não identifica espécie; IUCN, CITES e CMS permanecem indeterminados por taxonomia e não devem ser extrapolados a partir de outras lagostas.",
+  "context_en": "[O] On 30 November 2026, a joint Indonesian Navy (TNI AL) and Marine Affairs and Fisheries Ministry (KKP) team intercepted 114,950 packaged translucent lobster juveniles (benih bening lobster, BBL) at a conditioning and packing warehouse in Jati Agung, Lampung. Six people were held for investigation. The official release describes prevention of smuggling and assigns an estimated Rp 9.196 billion value using a hypothetical overseas-market price; it identifies neither buyers' country, harvesting site, nor itinerary. [I] This was a marine-resources enforcement operation; no completed cross-border movement is documented. [T] BBL does not establish species identity; IUCN, CITES and CMS statuses remain undetermined at specimen level.",
+  "context_es": "[O] El 30/11/2026, un equipo conjunto de la Armada indonesia (TNI AL) y del Ministerio de Asuntos Marinos y Pesca (KKP) interceptó 114.950 juveniles transparentes de langosta (benih bening lobster, BBL) ya embalados en un almacén de acondicionamiento en Jati Agung, Lampung. Seis personas quedaron bajo investigación. El comunicado oficial trata de la prevención del contrabando y estima Rp 9.196 millones sobre la base de un precio hipotético de mercado externo; no identifica país comprador, origen de captura ni itinerario. [I] La actuación corresponde al control de recursos marinos; no se documenta un cruce internacional consumado. [T] BBL no identifica la especie; los estados UICN, CITES y CMS siguen indeterminados para los ejemplares.",
+  "route_audit_note_pt": "Não há rota de tráfico documentada.",
+  "route_audit_note_en": "No documented trafficking route.",
+  "route_audit_note_es": "Sin ruta de tráfico documentada.",
+  "references_text_pt": "[O] TNI AL, boletim 01/12/2026 sobre apreensão 30/11: https://tnial.mil.id/berita/94901/SINERGI-JAGA-KEKAYAAN-LAUT-INDONESIA%2C-TNI-AL-DAN-KKP-GAGALKAN-PENYELUNDUPAN-BENIH-BENING-LOBSTER-SENILAI-RP-9%2C196-MILIAR/ ; [I] TNI AL + KKP, fiscalização marítima; [T] IUCN https://www.iucnredlist.org/ ; CITES https://cites.org/eng/app/appendices.php ; CMS https://www.cms.int/species",
+  "references_text_en": "[O] TNI AL, boletim 01/12/2026 sobre apreensão 30/11: https://tnial.mil.id/berita/94901/SINERGI-JAGA-KEKAYAAN-LAUT-INDONESIA%2C-TNI-AL-DAN-KKP-GAGALKAN-PENYELUNDUPAN-BENIH-BENING-LOBSTER-SENILAI-RP-9%2C196-MILIAR/ ; [I] TNI AL + KKP, fiscalização marítima; [T] IUCN https://www.iucnredlist.org/ ; CITES https://cites.org/eng/app/appendices.php ; CMS https://www.cms.int/species",
+  "references_text_es": "[O] TNI AL, boletim 01/12/2026 sobre apreensão 30/11: https://tnial.mil.id/berita/94901/SINERGI-JAGA-KEKAYAAN-LAUT-INDONESIA%2C-TNI-AL-DAN-KKP-GAGALKAN-PENYELUNDUPAN-BENIH-BENING-LOBSTER-SENILAI-RP-9%2C196-MILIAR/ ; [I] TNI AL + KKP, fiscalização marítima; [T] IUCN https://www.iucnredlist.org/ ; CITES https://cites.org/eng/app/appendices.php ; CMS https://www.cms.int/species"
+}
