@@ -174,7 +174,7 @@ window.ObservatoryGlobe=(()=>{
    cleanRotate.setAttribute('aria-label',rotateLabel);
    cleanRotate.setAttribute('aria-pressed',String(rotationEnabled));
    const mini=get('cleanMinicards'),labels=({pt:['Minicards','Mostrar minicards','Ocultar minicards'],en:['Minicards','Show minicards','Hide minicards'],es:['Minifichas','Mostrar minifichas','Ocultar minifichas']})[api.lang()]||['Minicards','Show minicards','Hide minicards'];
-   mini.hidden=!(cleanView&&mode==='globe');mini.textContent=labels[0];mini.title=labels[minicardsEnabled?2:1];mini.setAttribute('aria-label',mini.title);mini.setAttribute('aria-pressed',String(minicardsEnabled));
+   mini.hidden=!cleanView;mini.textContent=labels[0];mini.title=labels[minicardsEnabled?2:1];mini.setAttribute('aria-label',mini.title);mini.setAttribute('aria-pressed',String(minicardsEnabled));
   get('closeMapDetail').textContent=l.close;get('mapDetailTitle').textContent=detailId?l.details:l.cases;
   if(!get('mapDetail').hidden)renderDetail();
  }
@@ -208,7 +208,7 @@ window.ObservatoryGlobe=(()=>{
  // A display-only second stage of the existing fullscreen experience.
  // Sources, filters, KDE and marker data are never modified here.
  function renderCleanCountryChart(){
-   try{window.ProspectiveIntelligence?.sync({active:expanded&&cleanView&&mode==='globe',api,root:get('mapStage')});}catch(error){console.warn('Prospective analytics unavailable',error);}
+   try{window.ProspectiveIntelligence?.sync({active:expanded&&cleanView,api,root:get('mapStage')});}catch(error){console.warn('Prospective analytics unavailable',error);}
   if(!cleanView||!api)return;
   const ib=window.IbamaFauna,officialOnly=ib?.enabled()&&!ib.osint();
   window.CleanMapCountryChart?.render({
@@ -259,13 +259,14 @@ window.ObservatoryGlobe=(()=>{
  }
  function init(a){
   api=a;
+  const planarStoryMap={project:([lng,lat])=>{const center=api.map.getCenter().lng;const near=lng+360*Math.round((center-lng)/360);return api.map.latLngToContainerPoint([lat,near]);},getContainer:()=>api.map.getContainer(),on:(event,fn)=>api.map.on(event,fn),off:(event,fn)=>api.map.off(event,fn)};
   window.ObservatoryFloatingCards?.init(get('mapStage'),()=>api.lang());
   window.addEventListener('observatory:floating-cards',()=>{syncRotation();syncStory();});
   story=window.CleanMapStoryCards?.create({
-   root:get('cleanMapStoryLayer'),getMap:()=>globe?.isMapLibre?globe.map:null,
+   root:get('cleanMapStoryLayer'),getMap:()=>mode==='map'?planarStoryMap:globe?.isMapLibre?globe.map:null,
    getRecords:()=>api.filtered().concat(window.IbamaFauna?.filtered()||[]),getLang:()=>api.lang(),getRecord:e=>e.sourceType==='ibama'?{}:api.record(e),
-   countable:e=>e.sourceType==='ibama'||window.CaseContext.countable(e),isVisible:e=>Boolean(globe?.isVisible(e)),
-   isEnabled:()=>minicardsEnabled&&!pointsHidden&&cleanView&&mode==='globe'&&!failed&&!document.hidden&&get('mapDetail').hidden&&get('ibamaDetail').hidden&&!window.ObservatoryFloatingCards?.count()&&api.visible?.()!==false,
+   countable:e=>e.sourceType==='ibama'||window.CaseContext.countable(e),isVisible:e=>mode==='map'?window.GlobeData.valid(e):Boolean(globe?.isVisible(e)),
+   isEnabled:()=>minicardsEnabled&&!pointsHidden&&cleanView&&(mode==='map'||!failed)&&!document.hidden&&get('mapDetail').hidden&&get('ibamaDetail').hidden&&!window.ObservatoryFloatingCards?.count()&&api.visible?.()!==false,
    onOpen:(id,e)=>{if(e?.sourceType==='ibama')window.IbamaFauna?.openById(id);else showCase(id);}
   });
   get('enterCleanView').onclick=()=>setCleanView(true);
