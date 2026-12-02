@@ -1,0 +1,156 @@
+{
+  "id": "tgh-20261130-mx-guadalajara-el-mirador-11-wildlife",
+  "tgh_record_id": "TG-H-20261129-30-AM-MX-JAL-GUADALAJARA11-006",
+  "status": "VALIDATED",
+  "country": "México",
+  "country_code": "MX",
+  "region": "Américas",
+  "event_date": null,
+  "event_end_date": null,
+  "event_date_precision": "unknown",
+  "publication_date": "2026-11-30",
+  "publication_date_precision": "day",
+  "date_role": "publication_only",
+  "coordinates": {
+    "lat": 20.67,
+    "lon": -103.35
+  },
+  "coordinate_precision": "municipality_reference_generalized",
+  "georeference_method": "conservative_reference_coordinates",
+  "is_exact_seizure_position": false,
+  "fauna_groups_aggregated": [
+    "Aves",
+    "Répteis",
+    "Insetos"
+  ],
+  "modal_primary": "Apreensão terrestre perto de feira; possível venda não comprovada pela FGR",
+  "quantity_count": 11,
+  "quantity_kind": "animals",
+  "quantity_qualifier": "exact",
+  "quantity_by_group": {
+    "Aves": 4,
+    "Répteis": 6,
+    "Insetos": 1
+  },
+  "quantity_unassigned": 0,
+  "aggregate_operation": false,
+  "exclude_from_totals": true,
+  "trafficking_evidence_level": "SEIZURE_CONFIRMED_COMMERCIAL_LINK_UNPROVEN",
+  "route_audit_status": "NO_DOCUMENTED_ROUTE",
+  "source_label": "FGR México — comunicado DPE/5461/2026",
+  "source_url": "https://www.fgr.org.mx/es/FGR/Prensa/_rid/61/_mod/story?f=0&ord=desc&p=1&suri=http%3A%2F%2Fwww.FGR.swb%23fgr_Boletin%3A30453",
+  "taxon_text": "3 Amazona finschi; 1 Eupsittula sp.; 2 Leptodeira maculata; 1 Eublepharis macularius; 1 Boa constrictor sigma (identificação policial); 2 iguanas indeterminadas; 1 Brachypelma emilia",
+  "localization_schema_version": 1,
+  "case_context_status": "PT_EN_ES_OSINT_REVIEWED",
+  "source_reconciliation_status": "TG_H_MANIFEST_SOURCE_COMPARISON_2026_12_02",
+  "ingestion_batch": "TG-H-2026-12-02-COORDINATOR-PUBLICATION-APPROVED",
+  "image_url": null,
+  "image_source_url": null,
+  "image_status": "NOT_VALIDATED",
+  "species_conservation_review": {
+    "review_date": "2026-12-02",
+    "records": [
+      {
+        "name": "Amazona finschi",
+        "iucn": "EN (global 2020)",
+        "cites": "I",
+        "cms": "não verificado",
+        "source": "https://doi.org/10.2305/IUCN.UK.2020-3.RLTS.T22686268A179290500.en"
+      },
+      {
+        "name": "Brachypelma emilia",
+        "iucn": "LC segundo revisão TG-H 2018",
+        "cites": "II",
+        "cms": "não verificado",
+        "source": "https://cites.org/eng/app/appendices.php"
+      }
+    ],
+    "policy": "IUCN/CITES específicos de duas espécies; demais status por espécie não verificados."
+  },
+  "context_references": [
+    {
+      "id": "O",
+      "type": "case_source",
+      "label": "FGR México — comunicado DPE/5461/2026",
+      "url": "https://www.fgr.org.mx/es/FGR/Prensa/_rid/61/_mod/story?f=0&ord=desc&p=1&suri=http%3A%2F%2Fwww.FGR.swb%23fgr_Boletin%3A30453"
+    },
+    {
+      "id": "N",
+      "type": "case_source",
+      "label": "Secondary occurrence coverage",
+      "url": "https://www.nmas.com.mx/jalisco/sociedad/aseguran-11-ejemplares-de-fauna-silvestre-en-el-baratillo-en-guadalajara/"
+    },
+    {
+      "id": "N",
+      "type": "case_source",
+      "label": "Secondary occurrence coverage",
+      "url": "https://www.notisistema.com/noticias/investiga-fgr-aseguramiento-de-fauna-silvestre-en-el-baratillo/"
+    },
+    {
+      "id": "T",
+      "type": "technical_source",
+      "label": "IUCN Red List",
+      "url": "https://www.iucnredlist.org/"
+    },
+    {
+      "id": "T",
+      "type": "technical_source",
+      "label": "CITES Appendices",
+      "url": "https://cites.org/eng/app/appendices.php"
+    },
+    {
+      "id": "T",
+      "type": "technical_source",
+      "label": "CMS Species",
+      "url": "https://www.cms.int/species"
+    }
+  ],
+  "context_evidence_audit": {
+    "review_date": "2026-12-02",
+    "categories_present": [
+      "O",
+      "N",
+      "T"
+    ],
+    "no_forced_references": true,
+    "no_route_inference": true,
+    "trade_not_proven": true,
+    "source_case_notes": "Coordinator approved publication 02/12/2026. FGR total 3+1+2+1+1+2+1=11. Grupo=4 aves, 6 répteis, 1 aracnídeo. Não inferir número de espécies a partir de grupo; sem detenções. Aves *Amazona finschi*: IUCN EN/CITES I (NÃO II); *Brachypelma emilia*: IUCN LC/CITES II; CMS não verificado. Ortografia taxonômica da FGR contém erros e requer revisão. No confirmed trade route. Nominal manifest comparison against 1745 files; exhaustive semantic comparison cannot be certified. IUCN/CITES específicos de duas espécies; demais status por espécie não verificados."
+  },
+  "title_pt": "FGR investiga apreensão de 11 animais silvestres perto de El Baratillo em Guadalajara",
+  "title_en": "Mexico's FGR investigates seizure of 11 wild animals near Guadalajara street market",
+  "title_es": "FGR investiga decomiso de 11 animales silvestres cerca de El Baratillo en Guadalajara",
+  "location_label_pt": "Guadalajara, Jalisco, México",
+  "location_label_en": "Guadalajara, Jalisco, Mexico",
+  "location_label_es": "Guadalajara, Jalisco, México",
+  "fauna_label_pt": "3 Amazona finschi; 1 Eupsittula sp.; 2 Leptodeira maculata; 1 Eublepharis macularius; 1 Boa constrictor sigma (identificação policial); 2 iguanas indeterminadas; 1 Brachypelma emilia",
+  "fauna_label_en": "3 Amazona finschi; 1 Eupsittula sp.; 2 Leptodeira maculata; 1 Eublepharis macularius; 1 Boa constrictor sigma (identificação policial); 2 iguanas indeterminadas; 1 Brachypelma emilia",
+  "fauna_label_es": "3 Amazona finschi; 1 Eupsittula sp.; 2 Leptodeira maculata; 1 Eublepharis macularius; 1 Boa constrictor sigma (identificação policial); 2 iguanas indeterminadas; 1 Brachypelma emilia",
+  "taxon_text_pt": "3 Amazona finschi; 1 Eupsittula sp.; 2 Leptodeira maculata; 1 Eublepharis macularius; 1 Boa constrictor sigma (identificação policial); 2 iguanas indeterminadas; 1 Brachypelma emilia",
+  "taxon_text_en": "3 Amazona finschi; 1 Eupsittula sp.; 2 Leptodeira maculata; 1 Eublepharis macularius; 1 Boa constrictor sigma (identificação policial); 2 iguanas indeterminadas; 1 Brachypelma emilia",
+  "taxon_text_es": "3 Amazona finschi; 1 Eupsittula sp.; 2 Leptodeira maculata; 1 Eublepharis macularius; 1 Boa constrictor sigma (identificação policial); 2 iguanas indeterminadas; 1 Brachypelma emilia",
+  "modal_label_pt": "Apreensão terrestre perto de feira; possível venda não comprovada pela FGR",
+  "modal_label_en": "Apreensão terrestre perto de feira; possível venda não comprovada pela FGR",
+  "modal_label_es": "Apreensão terrestre perto de feira; possível venda não comprovada pela FGR",
+  "quantity_label_pt": "11 indivíduos",
+  "quantity_label_en": "11 individuals",
+  "quantity_label_es": "11 individuos",
+  "quantity_note_pt": "11 animais: 4 aves, 6 répteis, 1 aracnídeo. Classificação 'Insetos' é grupo de dashboard, não identidade taxonômica da tarântula. Excluído de métricas de tráfico comercial.",
+  "quantity_note_en": "11 animals: 4 birds, 6 reptiles, 1 arachnid; 'Insects' is a dashboard grouping, not the tarantula's taxonomy. Excluded from trade totals.",
+  "quantity_note_es": "11 animales: 4 aves, 6 reptiles, 1 arácnido; la categoría del panel no define la taxonomía de la tarántula. Excluido de totales comerciales.",
+  "geographic_note_pt": "Coordenadas generalizadas de referência; não são posição exata da apreensão.",
+  "geographic_note_en": "Generalized location reference, not the exact seizure position.",
+  "geographic_note_es": "Referencia geográfica generalizada, no el lugar exacto del decomiso.",
+  "card_text_pt": "Guarda Nacional apresenta à FGR 11 animais silvestres; comércio possível, mas não comprovado oficialmente.",
+  "card_text_en": "National Guard hands 11 wild animals to prosecutors; suspected trade not officially established.",
+  "card_text_es": "Guardia Nacional entrega 11 animales silvestres a la FGR; venta presunta sin confirmación oficial.",
+  "context_pt": "[O] A Fiscalía General de la República do México informou, em comunicado de 30/11/2026, o início de uma investigação após a Guarda Nacional apresentar 11 exemplares encontrados perto de um parque na colônia El Mirador, Guadalajara, sem detenções: três papagaios *Amazona finschi*, uma ave *Eupsittula* não determinada, duas cobras *Leptodeira maculata*, um gecko-leopardo, uma boa, duas iguanas e uma tarântula *Brachypelma emilia*. A N+ noticiou em 01/12 que os animais estavam sendo comercializados nas imediações do mercado El Baratillo; a FGR apenas confirma o achado e a investigação, não identifica vendedores, vendas ou compradores. Um veículo atribui o achado ao domingo, 29/11, mas a fonte oficial não especifica a data da diligência. [T] Status taxonômicos confirmados: *Amazona finschi* — IUCN EN (2020), CITES I; *Brachypelma emilia* — IUCN LC (2018), CITES II; *Leptodeira maculata* — IUCN LC (GBIF/CONABIO). Os demais táxons exigem validação por espécie para aplicação individual de IUCN, CITES e CMS; *Eupsittula* identificado só ao gênero. CMS não verificado para o lote. Análise: a proximidade da feira e a reportagem sobre venda são indícios comerciais, não prova de transação por indivíduo ou procedência. Nenhuma rota documentada. Distinto das apreensões de maio e agosto na mesma região.",
+  "context_en": "[O] On 30 November 2026, Mexico's Federal Attorney General's Office (FGR) reported a new investigation after National Guard officers submitted 11 wild animals found near a park in Guadalajara's El Mirador neighbourhood. FGR listed three *Amazona finschi* parrots, one *Eupsittula* parrot not identified to species, two *Leptodeira maculata* snakes, one leopard gecko, one boa, two unidentified iguanas and one *Brachypelma emilia* tarantula. No one was arrested. N+ reported on 1 December that the animals were being marketed near the El Baratillo street market; FGR itself only confirmed seizure and investigation, not a seller or completed transaction. A local outlet places the encounter on Sunday 29 November, without confirmation of the operational date in the federal release. [T] Confirmed taxon-level statuses: *A. finschi* IUCN EN (2020)/CITES I; *B. emilia* IUCN LC (2018)/CITES II; *L. maculata* IUCN LC in GBIF/CONABIO. Exact listing for remaining taxa or any CMS listing has not been verified; species-level identification is missing for some animals. Analysis: market proximity and the news report suggest trade but do not document individual sales, wildlife extraction sites or routes. This is distinct from the May and August Guadalajara seizures.",
+  "context_es": "[O] La Fiscalía General de la República comunicó el 30/11/2026 una investigación tras la puesta a disposición de once animales localizados por la Guardia Nacional cerca de un parque en la colonia El Mirador de Guadalajara: tres *Amazona finschi*, un ave del género *Eupsittula*, dos serpientes *Leptodeira maculata*, un gecko leopardo, una boa, dos iguanas sin especie determinada y una tarántula *Brachypelma emilia*. No se reportaron detenidos. N+ afirmó el 01/12 que los especímenes se comercializaban cerca del tianguis El Baratillo, pero el comunicado oficial no documenta vendedor, comprador ni venta consumada. Un medio ubica el hallazgo el domingo 29/11, fecha no confirmada por la FGR. [T] Conservación: *A. finschi*, UICN EN (2020), CITES I; *B. emilia*, UICN LC (2018), CITES II; *L. maculata*, UICN LC según GBIF/CONABIO. Las especies incompletamente identificadas requieren revisión de listados IUCN/CITES/CMS individuales; CMS no verificado para el lote. Análisis: el entorno del mercado apoya sospecha comercial, no demuestra transacción, procedencia de captura o ruta. No confundir con incautaciones antiguas de Guadalajara en mayo o agosto.",
+  "route_audit_note_pt": "Não há rota de tráfico documentada.",
+  "route_audit_note_en": "No documented trafficking route.",
+  "route_audit_note_es": "Sin ruta de tráfico documentada.",
+  "references_text_pt": "[O] FGR, DPE/5461/2026, 30/11: https://renadet.fgr.org.mx/es/FGR/Prensa?suri=http%3A%2F%2Fwww.FGR.swb%23fgr_Boletin%3A30453 ; [O] N+ sobre a mesma ocorrência https://www.nmas.com.mx/jalisco/sociedad/aseguran-11-ejemplares-de-fauna-silvestre-en-el-baratillo-en-guadalajara/ ; [O] Notisistema 01/12 https://www.notisistema.com/noticias/investiga-fgr-aseguramiento-de-fauna-silvestre-en-el-baratillo/ ; [T] IUCN *A. finschi*: https://doi.org/10.2305/IUCN.UK.2020-3.RLTS.T22686268A179290500.en ; [T] CITES índice *A. finschi*: https://cites.org/sites/default/files/eng/resources/pub/checklist11/CITES_species_index.pdf ; [T] CITES *B. emilia*: https://cites.org/sites/default/files/vc-files/files/Guide-to-CITES-Tarantulas.pdf ; [T] IUCN *Leptodeira maculata*: https://www.gbif.org/taxon/3TN9N",
+  "references_text_en": "[O] FGR, DPE/5461/2026, 30/11: https://renadet.fgr.org.mx/es/FGR/Prensa?suri=http%3A%2F%2Fwww.FGR.swb%23fgr_Boletin%3A30453 ; [O] N+ sobre a mesma ocorrência https://www.nmas.com.mx/jalisco/sociedad/aseguran-11-ejemplares-de-fauna-silvestre-en-el-baratillo-en-guadalajara/ ; [O] Notisistema 01/12 https://www.notisistema.com/noticias/investiga-fgr-aseguramiento-de-fauna-silvestre-en-el-baratillo/ ; [T] IUCN *A. finschi*: https://doi.org/10.2305/IUCN.UK.2020-3.RLTS.T22686268A179290500.en ; [T] CITES índice *A. finschi*: https://cites.org/sites/default/files/eng/resources/pub/checklist11/CITES_species_index.pdf ; [T] CITES *B. emilia*: https://cites.org/sites/default/files/vc-files/files/Guide-to-CITES-Tarantulas.pdf ; [T] IUCN *Leptodeira maculata*: https://www.gbif.org/taxon/3TN9N",
+  "references_text_es": "[O] FGR, DPE/5461/2026, 30/11: https://renadet.fgr.org.mx/es/FGR/Prensa?suri=http%3A%2F%2Fwww.FGR.swb%23fgr_Boletin%3A30453 ; [O] N+ sobre a mesma ocorrência https://www.nmas.com.mx/jalisco/sociedad/aseguran-11-ejemplares-de-fauna-silvestre-en-el-baratillo-en-guadalajara/ ; [O] Notisistema 01/12 https://www.notisistema.com/noticias/investiga-fgr-aseguramiento-de-fauna-silvestre-en-el-baratillo/ ; [T] IUCN *A. finschi*: https://doi.org/10.2305/IUCN.UK.2020-3.RLTS.T22686268A179290500.en ; [T] CITES índice *A. finschi*: https://cites.org/sites/default/files/eng/resources/pub/checklist11/CITES_species_index.pdf ; [T] CITES *B. emilia*: https://cites.org/sites/default/files/vc-files/files/Guide-to-CITES-Tarantulas.pdf ; [T] IUCN *Leptodeira maculata*: https://www.gbif.org/taxon/3TN9N"
+}
