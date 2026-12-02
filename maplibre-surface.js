@@ -22,7 +22,7 @@ function bindObservatoryAdminBoundaries(map,getTheme,getProvider){
   // Only the CARTO style needs an independent low-zoom Brazil supplement;
   // Maptoolkit's admin source already carries first-order divisions at overview zooms.
   if(getProvider()==='carto'){
-   if(!map.getSource(brazilId))map.addSource(brazilId,{type:'geojson',data:new URL('assets/geography/brazil-admin1-lines.geojson',document.baseURI).href,attribution:'<a href="https://wcsbrintel.github.io/iwt_globalobservatory/">Observatory — existing Brazil ADM1 mesh</a>'});
+   if(!map.getSource(brazilId))map.addSource(brazilId,{type:'geojson',data:new URL('assets/geography/brazil-admin1-lines.geojson',document.baseURI).href});
    if(!map.getLayer(brazilId))map.addLayer({id:brazilId,type:'line',source:brazilId,minzoom:0,maxzoom:4,layout:{'line-join':'round','line-cap':'round'},paint:{'line-color':color,'line-width':width,'line-opacity':['interpolate',['linear'],['zoom'],0,0.52,2,0.76,3.7,0.8,4,0]}},before);
    map.setPaintProperty(brazilId,'line-color',color);
   }
