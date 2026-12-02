@@ -1,0 +1,151 @@
+{
+  "id": "tgh-20261126-cg-sibiti-one-mandrill-attempted-sale",
+  "tgh_record_id": "TG-H-20261126-AF-CG-SIBITI-MANDRILL-002",
+  "status": "VALIDATED",
+  "country": "República do Congo",
+  "country_code": "CG",
+  "region": "África",
+  "event_date": "2026-11-26",
+  "event_end_date": null,
+  "event_date_precision": "day",
+  "publication_date": "2026-11-28",
+  "publication_date_precision": "day",
+  "date_role": "event_and_publication",
+  "coordinates": {
+    "lat": -3.68192,
+    "lon": 13.34985
+  },
+  "coordinate_precision": "town_reference_generalized",
+  "georeference_method": "conservative_reference_coordinates",
+  "is_exact_seizure_position": false,
+  "fauna_groups_aggregated": [
+    "Mamíferos"
+  ],
+  "modal_primary": "Posse e tentativa de comercialização documentadas na imprensa; venda não concluída",
+  "quantity_count": 1,
+  "quantity_kind": "animals",
+  "quantity_qualifier": "exact",
+  "quantity_by_group": {
+    "Mamíferos": 1
+  },
+  "quantity_unassigned": 0,
+  "aggregate_operation": false,
+  "exclude_from_totals": false,
+  "trafficking_evidence_level": "DIRECT_OR_INVESTIGATED_COMMERCIAL_INTENT",
+  "route_audit_status": "NO_DOCUMENTED_ROUTE",
+  "source_label": "Tribune Éco / PALF (relato indireto)",
+  "source_url": "https://www.tribune-eco.cg/deux-individus-interpelles-pour-detention-et-commercialisation-dun-mandrill-vivant-a-sibiti/",
+  "taxon_text": "Mandrillus sphinx, um mandril jovem vivo (identificação jornalística sem laudo molecular)",
+  "localization_schema_version": 1,
+  "case_context_status": "PT_EN_ES_OSINT_REVIEWED",
+  "source_reconciliation_status": "TG_H_MANIFEST_SOURCE_COMPARISON_2026_12_02",
+  "ingestion_batch": "TG-H-2026-12-02-COORDINATOR-PUBLICATION-APPROVED",
+  "image_url": null,
+  "image_source_url": null,
+  "image_status": "NOT_VALIDATED",
+  "species_conservation_review": {
+    "review_date": "2026-12-02",
+    "records": [
+      {
+        "name": "Mandrillus sphinx",
+        "iucn": "VU (IUCN 2022)",
+        "cites": "I",
+        "cms": "não verificado",
+        "source": "https://portals.iucn.org/library/sites/library/files/documents/2024-032-En.pdf"
+      }
+    ],
+    "policy": "IUCN VU, CITES I (apêndices em vigor 05/03/2026), CMS não verificado."
+  },
+  "context_references": [
+    {
+      "id": "O",
+      "type": "case_source",
+      "label": "Tribune Éco / PALF (relato indireto)",
+      "url": "https://www.tribune-eco.cg/deux-individus-interpelles-pour-detention-et-commercialisation-dun-mandrill-vivant-a-sibiti/"
+    },
+    {
+      "id": "N",
+      "type": "case_source",
+      "label": "Secondary occurrence coverage",
+      "url": "https://www.groupecongomedias.com/interpelles-pour-detention-et-commercialisation-dun-mandrill-vivant-a-sibiti/?amp=1"
+    },
+    {
+      "id": "N",
+      "type": "case_source",
+      "label": "Secondary occurrence coverage",
+      "url": "https://www.lhorizonafricain.com/societe/lutte-contre-la-delinquance-faunique-trois-personnes-dont-un-policier-interpellees-avec-un-bebe-mandrill-a-sibiti/"
+    },
+    {
+      "id": "N",
+      "type": "case_source",
+      "label": "Secondary occurrence coverage",
+      "url": "https://lesechos-congobrazza.com/societe/12572-congo-delinquance-faunique-interpelles-pour-detention-et-commercialisation-d-un-mandrill-vivant-a-sibiti"
+    },
+    {
+      "id": "T",
+      "type": "technical_source",
+      "label": "IUCN Red List",
+      "url": "https://www.iucnredlist.org/"
+    },
+    {
+      "id": "T",
+      "type": "technical_source",
+      "label": "CITES Appendices",
+      "url": "https://cites.org/eng/app/appendices.php"
+    },
+    {
+      "id": "T",
+      "type": "technical_source",
+      "label": "CMS Species",
+      "url": "https://www.cms.int/species"
+    }
+  ],
+  "context_evidence_audit": {
+    "review_date": "2026-12-02",
+    "categories_present": [
+      "O",
+      "N",
+      "T"
+    ],
+    "no_forced_references": true,
+    "no_route_inference": true,
+    "trade_not_proven": false,
+    "source_case_notes": "Coordinator approved publication 02/12/2026. Três suspeitos = dois primeiros em flagrante + terceiro que se apresentou; é UMA apreensão de UM mandril, não três animais. Fonte de 28/11 tem título 'dois indivíduos' mas corpo descreve terceiro. Compra anterior em Bambama é alegação, não rota confirmada. Resgate ao santuário em Kouilou não é contrabando. No confirmed trade route. Nominal manifest comparison against 1745 files; exhaustive semantic comparison cannot be certified. IUCN VU, CITES I (apêndices em vigor 05/03/2026), CMS não verificado."
+  },
+  "title_pt": "Três pessoas investigadas após apreensão de um mandril vivo destinado à venda em Sibiti",
+  "title_en": "Three suspects investigated after a live mandrill was seized in an attempted sale in Sibiti",
+  "title_es": "Tres sospechosos investigados tras el decomiso de un mandril vivo destinado a la venta en Sibiti",
+  "location_label_pt": "Sibiti, Lékoumou, República do Congo",
+  "location_label_en": "Sibiti, Lékoumou, Republic of the Congo",
+  "location_label_es": "Sibiti, Lékoumou, República del Congo",
+  "fauna_label_pt": "Mandrillus sphinx, um mandril jovem vivo (identificação jornalística sem laudo molecular)",
+  "fauna_label_en": "Mandrillus sphinx, um mandril jovem vivo (identificação jornalística sem laudo molecular)",
+  "fauna_label_es": "Mandrillus sphinx, um mandril jovem vivo (identificação jornalística sem laudo molecular)",
+  "taxon_text_pt": "Mandrillus sphinx, um mandril jovem vivo (identificação jornalística sem laudo molecular)",
+  "taxon_text_en": "Mandrillus sphinx, um mandril jovem vivo (identificação jornalística sem laudo molecular)",
+  "taxon_text_es": "Mandrillus sphinx, um mandril jovem vivo (identificação jornalística sem laudo molecular)",
+  "modal_label_pt": "Posse e tentativa de comercialização documentadas na imprensa; venda não concluída",
+  "modal_label_en": "Posse e tentativa de comercialização documentadas na imprensa; venda não concluída",
+  "modal_label_es": "Posse e tentativa de comercialização documentadas na imprensa; venda não concluída",
+  "quantity_label_pt": "1 indivíduos",
+  "quantity_label_en": "1 individuals",
+  "quantity_label_es": "1 individuos",
+  "quantity_note_pt": "UM mandril e TRÊS suspeitos; transferência ao santuário é resgate, não rota. Fonte primária PALF pendente.",
+  "quantity_note_en": "ONE mandrill and THREE suspects; sanctuary transfer is rescue, not trafficking. Original PALF release not obtained.",
+  "quantity_note_es": "UN mandril y TRES sospechosos; traslado al santuario es rescate, no ruta. Boletín primario PALF pendiente.",
+  "geographic_note_pt": "Coordenadas generalizadas de referência; não são posição exata da apreensão.",
+  "geographic_note_en": "Generalized location reference, not the exact seizure position.",
+  "geographic_note_es": "Referencia geográfica generalizada, no el lugar exacto del decomiso.",
+  "card_text_pt": "Um mandril vivo apreendido em 26/11; três suspeitos e tentativa de revenda relatada pelo PALF via imprensa.",
+  "card_text_en": "One live mandrill seized on 26 Nov; local reports describe three suspects and an attempted resale.",
+  "card_text_es": "Un mandril vivo decomisado el 26/11; la prensa cita tres sospechosos y una tentativa de reventa.",
+  "context_pt": "[N/O] Em 26/11/2026, agentes da Gendarmerie e da Direção Departamental de Economia Florestal da Lékoumou, com apoio técnico do PALF, detiveram em Sibiti, República do Congo, três pessoas investigadas por posse, circulação e tentativa de comercialização de um mandril (*Mandrillus sphinx*) jovem vivo. Segundo reportagens, duas pessoas estavam inicialmente com o primata; um terceiro suspeito compareceu à polícia posteriormente. A imprensa relata que um investigado alegou ter comprado o animal de caçadores em Bambama, com intenção de revenda, mas não publica prova independente do local de captura, deslocamento, preço ou comprador. O animal foi entregue ao Instituto Jane Goodall/Tchimpounga para cuidados; esse transporte é uma ação de conservação, NÃO rota de tráfico. A audiência de 04/12 era prevista nas notícias, não resultado judicial concluído. [T] Conservação: *M. sphinx* IUCN VU (referência de 2022 consolidada em plano IUCN 2024–2028), CITES Apêndice I, CMS não verificado nas listas oficiais consultadas; proteção integral na legislação congolesa relatada. [I] Uma ocorrência e um animal, com três investigados. Tentativa de venda documentada pela imprensa, mas ainda sem comunicado primário disponível nesta rodada. Não criar fluxo Bambama–Sibiti sem nova comprovação.",
+  "context_en": "[N/O] On 26 November 2026, Gendarmerie and Lékoumou Forestry Economy officials, supported by the PALF wildlife law-enforcement project, detained three suspects in Sibiti, Republic of the Congo, in connection with the possession and attempted sale of one live young mandrill (*Mandrillus sphinx*). Two suspects were initially found with the animal and a third presented himself to officers later, according to local reports. An alleged earlier purchase from hunters in Bambama was attributed to a suspect but the original capture location, actual travel, buyer and price were not independently verified. The mandrill was transferred to the Jane Goodall Institute's Tchimpounga sanctuary for care; this was conservation transport, NOT a trafficking route. A court hearing was expected for 4 December, with no judicial outcome yet available. [T] Conservation: IUCN VU (2022 assessment compiled in the IUCN 2024–28 conservation plan), CITES Appendix I; CMS listing not verified. [I] One animal in one incident, not three seizures. The attempted sale is described in local reporting, but the primary enforcement communiqué remains pending.",
+  "context_es": "[N/O] El 26/11/2026, la Gendarmería y agentes de Economía Forestal de Lékoumou, apoyados por PALF, detuvieron en Sibiti (República del Congo) a tres personas investigadas por posesión y tentativa de venta de un mandril joven vivo (*Mandrillus sphinx*). Dos sospechosos fueron interceptados con el animal y el tercero se presentó posteriormente, según medios locales. La posible compra a cazadores de Bambama fue relatada por un investigado, sin prueba independiente del lugar de captura, ruta, cliente ni precio. El ejemplar fue trasladado al santuario Tchimpounga del Instituto Jane Goodall para recibir cuidados; ese desplazamiento de rescate NO es ruta de tráfico. Se preveía comparecencia judicial el 04/12, sin sentencia disponible. [T] Conservación: UICN VU (evaluación de 2022 recopilada por el plan UICN 2024–2028), CITES Apéndice I, CMS sin verificar. [I] Un caso, un mandril, tres sospechosos. La intención comercial está descrita en la prensa; falta cotejo con el comunicado policial original.",
+  "route_audit_note_pt": "Não há rota de tráfico documentada.",
+  "route_audit_note_en": "No documented trafficking route.",
+  "route_audit_note_es": "Sin ruta de tráfico documentada.",
+  "references_text_pt": "[N] Tribune Éco 28/11 https://www.tribune-eco.cg/deux-individus-interpelles-pour-detention-et-commercialisation-dun-mandrill-vivant-a-sibiti/ ; [N] Opinion Publique 01/12 https://www.opinionpublique.cg/index.php/2026/12/01/lutte-contre-la-delinquance-faunique-trois-personnes-dont-un-policier-interpellees-avec-un-bebe-mandrill-a-sibiti/ ; [N] L'Horizon Africain 02/12 https://www.lhorizonafricain.com/societe/lutte-contre-la-delinquance-faunique-trois-personnes-dont-un-policier-interpellees-avec-un-bebe-mandrill-a-sibiti/ ; [T] IUCN SSC Primate Specialist Group 2024 plan https://portals.iucn.org/library/sites/library/files/documents/2024-032-En.pdf ; [T] CITES https://cites.org/eng/app/appendices.php ; [T] CMS https://www.cms.int/species ; [N/O indireta] Les Échos du Congo-Brazzaville, 30/11, atribuído ao PALF: https://lesechos-congobrazza.com/societe/12572-congo-delinquance-faunique-interpelles-pour-detention-et-commercialisation-d-un-mandrill-vivant-a-sibiti ; [T] CITES vigente desde 05/03/2026: https://cites.org/eng/app/appendices.php",
+  "references_text_en": "[N] Tribune Éco 28/11 https://www.tribune-eco.cg/deux-individus-interpelles-pour-detention-et-commercialisation-dun-mandrill-vivant-a-sibiti/ ; [N] Opinion Publique 01/12 https://www.opinionpublique.cg/index.php/2026/12/01/lutte-contre-la-delinquance-faunique-trois-personnes-dont-un-policier-interpellees-avec-un-bebe-mandrill-a-sibiti/ ; [N] L'Horizon Africain 02/12 https://www.lhorizonafricain.com/societe/lutte-contre-la-delinquance-faunique-trois-personnes-dont-un-policier-interpellees-avec-un-bebe-mandrill-a-sibiti/ ; [T] IUCN SSC Primate Specialist Group 2024 plan https://portals.iucn.org/library/sites/library/files/documents/2024-032-En.pdf ; [T] CITES https://cites.org/eng/app/appendices.php ; [T] CMS https://www.cms.int/species ; [N/O indireta] Les Échos du Congo-Brazzaville, 30/11, atribuído ao PALF: https://lesechos-congobrazza.com/societe/12572-congo-delinquance-faunique-interpelles-pour-detention-et-commercialisation-d-un-mandrill-vivant-a-sibiti ; [T] CITES vigente desde 05/03/2026: https://cites.org/eng/app/appendices.php",
+  "references_text_es": "[N] Tribune Éco 28/11 https://www.tribune-eco.cg/deux-individus-interpelles-pour-detention-et-commercialisation-dun-mandrill-vivant-a-sibiti/ ; [N] Opinion Publique 01/12 https://www.opinionpublique.cg/index.php/2026/12/01/lutte-contre-la-delinquance-faunique-trois-personnes-dont-un-policier-interpellees-avec-un-bebe-mandrill-a-sibiti/ ; [N] L'Horizon Africain 02/12 https://www.lhorizonafricain.com/societe/lutte-contre-la-delinquance-faunique-trois-personnes-dont-un-policier-interpellees-avec-un-bebe-mandrill-a-sibiti/ ; [T] IUCN SSC Primate Specialist Group 2024 plan https://portals.iucn.org/library/sites/library/files/documents/2024-032-En.pdf ; [T] CITES https://cites.org/eng/app/appendices.php ; [T] CMS https://www.cms.int/species ; [N/O indireta] Les Échos du Congo-Brazzaville, 30/11, atribuído ao PALF: https://lesechos-congobrazza.com/societe/12572-congo-delinquance-faunique-interpelles-pour-detention-et-commercialisation-d-un-mandrill-vivant-a-sibiti ; [T] CITES vigente desde 05/03/2026: https://cites.org/eng/app/appendices.php"
+}
