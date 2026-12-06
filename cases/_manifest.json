@@ -2,7 +2,7 @@
   "store_schema": 1,
   "source_file": "cases.json",
   "source_sha256": "a55bb9b4069ee6071a859cc47f4ee410a4c8325eac53ba5937b24af433f1d349",
-  "record_count": 1752,
+  "record_count": 1753,
   "top_level": "object",
   "records_key": "cases",
   "passthrough": {
@@ -2292,7 +2292,8 @@
     "2026/12/tgh-20261202-in-palghar-one-indian-pangolin.json",
     "2026/01/tgh-20260107-br-itapetininga-ten-captive-birds.json",
     "2026/11/tgh-20261122-au-arafura-solander-shark-products-tuna.json",
-    "2026/11/tgh-20261125-br-morrinhos-21-captive-birds.json"
+    "2026/11/tgh-20261125-br-morrinhos-21-captive-birds.json",
+    "2026/12/tgh-20261201-in-gaya-31-live-turtles.json"
   ],
-  "compiled_sha256": "1607ceffda4c74fd71acd8c139c06b24b260f190789eb0043d8c176688f756fe"
+  "compiled_sha256": "2a37ac9480f80dc4e9ff9a083e4bb0a8503f490195d1ae4b3c50b5cd84c0388b"
 }
