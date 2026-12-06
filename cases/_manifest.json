@@ -2,7 +2,7 @@
   "store_schema": 1,
   "source_file": "cases.json",
   "source_sha256": "a55bb9b4069ee6071a859cc47f4ee410a4c8325eac53ba5937b24af433f1d349",
-  "record_count": 1748,
+  "record_count": 1749,
   "top_level": "object",
   "records_key": "cases",
   "passthrough": {
@@ -2288,7 +2288,8 @@
     "2026/11/tgh-20261130-br-lagoa-de-pedras-121-birds.json",
     "2026/11/tgh-20261130-mx-guadalajara-el-mirador-11-wildlife.json",
     "2026/11/tgh-20261126-cg-sibiti-one-mandrill-attempted-sale.json",
-    "2026/11/tgh-20261130-id-lampung-114950-lobster-juveniles.json"
+    "2026/11/tgh-20261130-id-lampung-114950-lobster-juveniles.json",
+    "2026/12/tgh-20261202-in-palghar-one-indian-pangolin.json"
   ],
-  "compiled_sha256": "f5de73a5b47eaa4c55785b528318a87ab4fbbc5a78ffd157a0a27879536625c2"
+  "compiled_sha256": "e1201b65eb8f832da6f3afea58e8f4dbcde2f811266e77a87488a2a4250e87a8"
 }
