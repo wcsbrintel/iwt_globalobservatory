@@ -2,7 +2,7 @@
   "store_schema": 1,
   "source_file": "cases.json",
   "source_sha256": "a55bb9b4069ee6071a859cc47f4ee410a4c8325eac53ba5937b24af433f1d349",
-  "record_count": 1751,
+  "record_count": 1752,
   "top_level": "object",
   "records_key": "cases",
   "passthrough": {
@@ -2291,7 +2291,8 @@
     "2026/11/tgh-20261130-id-lampung-114950-lobster-juveniles.json",
     "2026/12/tgh-20261202-in-palghar-one-indian-pangolin.json",
     "2026/01/tgh-20260107-br-itapetininga-ten-captive-birds.json",
-    "2026/11/tgh-20261122-au-arafura-solander-shark-products-tuna.json"
+    "2026/11/tgh-20261122-au-arafura-solander-shark-products-tuna.json",
+    "2026/11/tgh-20261125-br-morrinhos-21-captive-birds.json"
   ],
-  "compiled_sha256": "85b13bea5f8dfd963906036ec67bcfecfa8bc8983400b85832660d76e14d5075"
+  "compiled_sha256": "1607ceffda4c74fd71acd8c139c06b24b260f190789eb0043d8c176688f756fe"
 }
