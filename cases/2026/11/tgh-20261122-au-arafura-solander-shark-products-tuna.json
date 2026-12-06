@@ -1,0 +1,124 @@
+{
+  "id": "tgh-20261122-au-arafura-solander-shark-products-tuna",
+  "tgh_record_id": "TG-H-AUDIT-20261122-OC-AU-ARAFURA-SOLANDER-001",
+  "status": "VALIDATED",
+  "country": "Austrália",
+  "country_code": "AU",
+  "region": "Oceania",
+  "event_date": "2026-11-22",
+  "event_end_date": null,
+  "event_date_precision": "day",
+  "publication_date": "2026-11-27",
+  "publication_date_precision": "day",
+  "date_role": "event_and_publication",
+  "coordinates": {
+    "lat": -10.8,
+    "lon": 136.4
+  },
+  "coordinate_precision": "sea_area_schematic",
+  "georeference_method": "documented_locality_reference",
+  "is_exact_seizure_position": false,
+  "fauna_groups_aggregated": [
+    "Peixes"
+  ],
+  "modal_primary": "Marítimo",
+  "quantity_count": null,
+  "quantity_kind": "wildlife_products_weight",
+  "quantity_qualifier": "reported_weight",
+  "quantity_by_group": {},
+  "quantity_unassigned": 0,
+  "aggregate_operation": false,
+  "exclude_from_totals": false,
+  "trafficking_evidence_level": "SUSPECTED_ILLEGAL_COMMERCIAL_FISHING",
+  "route_audit_status": "NO_DOCUMENTED_ROUTE",
+  "source_label": "ABF / AFMA",
+  "source_url": "https://www.abf.gov.au/newsroom-subsite/Pages/-Sustained-pressure-leads-to-second-NT-illegal-foreign-fishing-apprehension-in-a-week.aspx",
+  "taxon_text": "Produtos de tubarões e atum; espécies não identificadas",
+  "localization_schema_version": 1,
+  "case_context_status": "PT_EN_ES_OSINT_REVIEWED",
+  "source_reconciliation_status": "TG_H_MANIFEST_LOCALITY_DATE_SOURCE_REVIEW_2026_12_05",
+  "ingestion_batch": "TG-H-2026-12-05-PUBLICATION-APPROVED",
+  "image_url": null,
+  "image_source_url": null,
+  "image_status": "NOT_VALIDATED",
+  "species_conservation_review": {
+    "review_date": "2026-12-05",
+    "records": [],
+    "policy": "Espécies não individualizadas na fonte; não atribuir IUCN, CITES ou CMS por inferência."
+  },
+  "context_references": [
+    {
+      "id": "O",
+      "type": "case_source",
+      "label": "ABF / AFMA",
+      "url": "https://www.abf.gov.au/newsroom-subsite/Pages/-Sustained-pressure-leads-to-second-NT-illegal-foreign-fishing-apprehension-in-a-week.aspx"
+    },
+    {
+      "id": "T",
+      "type": "technical_source",
+      "label": "Geographic reference",
+      "url": "https://www.ntlis.nt.gov.au/placenames/view.jsp?id=11566"
+    }
+  ],
+  "context_evidence_audit": {
+    "review_date": "2026-12-05",
+    "categories_present": [
+      "O",
+      "T"
+    ],
+    "no_forced_references": true,
+    "no_route_inference": true,
+    "trade_not_proven": true,
+    "source_case_notes": "Fonte(s) reaberta(s), data, localidade, quantidade e natureza conferidas. Comparação de nomes/localidade/data no manifesto de 1749 arquivos e distinção de candidatos plausíveis; não constitui auditoria semântica integral de todos os arquivos. Georreferência de referência, não posição exata."
+  },
+  "quantity_components": [
+    {
+      "item": "shark_fins",
+      "weight_kg": 450
+    },
+    {
+      "item": "salted_dried_shark_meat",
+      "weight_kg": 6000
+    },
+    {
+      "item": "tuna",
+      "weight_kg": 100
+    }
+  ],
+  "title_pt": "Segunda interceptação de pesqueiro suspeito de pesca ilegal no mar de Arafura",
+  "location_label_pt": "Mar de Arafura, noroeste de Cape Wessel",
+  "fauna_label_pt": "450 kg de barbatanas; 6 t de carne seca salgada de tubarão; 100 kg de atum",
+  "taxon_text_pt": "Produtos de tubarões e atum; espécies não identificadas",
+  "modal_label_pt": "Pesca comercial marítima sob investigação",
+  "quantity_label_pt": "450 kg de barbatanas; 6 t de carne seca salgada de tubarão; 100 kg de atum",
+  "quantity_note_pt": "Massas por categoria; não converter em número de animais.",
+  "geographic_note_pt": "Marcador esquemático a noroeste do cabo registrado no cadastro territorial; posição exata não publicada.",
+  "card_text_pt": "Em 22/11/2026, autoridades australianas interceptaram um pesqueiro estrangeiro suspeito de pesca ilegal a noroeste de Cape Wessel, no mar de Arafura. A ABF e a AFMA informaram 450 kg de barbatanas, seis toneladas de carne seca salgada de tubarão e 100 kg de atum. A tripulação foi detida por suspeita de infrações pesqueiras. A nota de 27/11 distingue expressamente este evento do ocorrido em 17/11. Espécies, locais exatos de captura, compradores e destino não foram divulgados.",
+  "context_pt": "[O] Em 22/11/2026, autoridades australianas interceptaram um pesqueiro estrangeiro suspeito de pesca ilegal a noroeste de Cape Wessel, no mar de Arafura. A ABF e a AFMA informaram 450 kg de barbatanas, seis toneladas de carne seca salgada de tubarão e 100 kg de atum. A tripulação foi detida por suspeita de infrações pesqueiras. A nota de 27/11 distingue expressamente este evento do ocorrido em 17/11. Espécies, locais exatos de captura, compradores e destino não foram divulgados.",
+  "route_audit_note_pt": "Sem origem de captura e destino comercial comprovados; não desenhar rota.",
+  "references_text_pt": "[O] ABF / AFMA: https://www.abf.gov.au/newsroom-subsite/Pages/-Sustained-pressure-leads-to-second-NT-illegal-foreign-fishing-apprehension-in-a-week.aspx\n[T] Geographic reference: https://www.ntlis.nt.gov.au/placenames/view.jsp?id=11566",
+  "title_en": "Second suspected illegal fishing vessel intercepted in the Arafura Sea",
+  "location_label_en": "Arafura Sea, northwest of Cape Wessel",
+  "fauna_label_en": "450 kg shark fins; 6 t salted dried shark meat; 100 kg tuna",
+  "taxon_text_en": "Shark products and tuna; species unidentified",
+  "modal_label_en": "Suspected illegal commercial fishing at sea",
+  "quantity_label_en": "450 kg shark fins; 6 t salted dried shark meat; 100 kg tuna",
+  "quantity_note_en": "Reported weights by category; no animal count inferred.",
+  "geographic_note_en": "Schematic marker northwest of the cape in the territorial gazetteer; exact position not disclosed.",
+  "card_text_en": "On 22 November 2026, Australian authorities intercepted a suspected illegal foreign fishing vessel northwest of Cape Wessel in the Arafura Sea. ABF and AFMA reported 450 kg of shark fins, six tonnes of salted dried shark meat and 100 kg of tuna. Crew were detained for suspected fisheries offences. The 27 November statement explicitly distinguishes it from the 17 November incident. Species, exact catch locations, buyers and destinations were not disclosed.",
+  "context_en": "[O] On 22 November 2026, Australian authorities intercepted a suspected illegal foreign fishing vessel northwest of Cape Wessel in the Arafura Sea. ABF and AFMA reported 450 kg of shark fins, six tonnes of salted dried shark meat and 100 kg of tuna. Crew were detained for suspected fisheries offences. The 27 November statement explicitly distinguishes it from the 17 November incident. Species, exact catch locations, buyers and destinations were not disclosed.",
+  "route_audit_note_en": "No verified capture origin or commercial destination; do not draw a route.",
+  "references_text_en": "[O] ABF / AFMA: https://www.abf.gov.au/newsroom-subsite/Pages/-Sustained-pressure-leads-to-second-NT-illegal-foreign-fishing-apprehension-in-a-week.aspx\n[T] Geographic reference: https://www.ntlis.nt.gov.au/placenames/view.jsp?id=11566",
+  "title_es": "Segunda interceptación de pesquero sospechoso de pesca ilegal en el mar de Arafura",
+  "location_label_es": "Mar de Arafura, noroeste de Cape Wessel",
+  "fauna_label_es": "450 kg de aletas; 6 t de carne seca salada de tiburón; 100 kg de atún",
+  "taxon_text_es": "Productos de tiburones y atún; especies no identificadas",
+  "modal_label_es": "Presunta pesca comercial marítima ilegal",
+  "quantity_label_es": "450 kg de aletas; 6 t de carne seca salada de tiburón; 100 kg de atún",
+  "quantity_note_es": "Pesos por categoría; no inferir número de animales.",
+  "geographic_note_es": "Marcador esquemático al noroeste del cabo registrado; posición exacta no divulgada.",
+  "card_text_es": "El 22 de noviembre de 2026, las autoridades australianas interceptaron un pesquero extranjero sospechoso de pesca ilegal al noroeste de Cape Wessel, en el mar de Arafura. ABF y AFMA informaron de 450 kg de aletas de tiburón, seis toneladas de carne seca salada de tiburón y 100 kg de atún. Se retuvo a la tripulación por presuntas infracciones pesqueras. El comunicado del 27 de noviembre distingue este episodio del 17 de noviembre. No se divulgaron especies, lugares exactos de captura, compradores ni destinos.",
+  "context_es": "[O] El 22 de noviembre de 2026, las autoridades australianas interceptaron un pesquero extranjero sospechoso de pesca ilegal al noroeste de Cape Wessel, en el mar de Arafura. ABF y AFMA informaron de 450 kg de aletas de tiburón, seis toneladas de carne seca salada de tiburón y 100 kg de atún. Se retuvo a la tripulación por presuntas infracciones pesqueras. El comunicado del 27 de noviembre distingue este episodio del 17 de noviembre. No se divulgaron especies, lugares exactos de captura, compradores ni destinos.",
+  "route_audit_note_es": "Sin origen de captura ni destino comercial comprobados; no trazar ruta.",
+  "references_text_es": "[O] ABF / AFMA: https://www.abf.gov.au/newsroom-subsite/Pages/-Sustained-pressure-leads-to-second-NT-illegal-foreign-fishing-apprehension-in-a-week.aspx\n[T] Geographic reference: https://www.ntlis.nt.gov.au/placenames/view.jsp?id=11566"
+}
