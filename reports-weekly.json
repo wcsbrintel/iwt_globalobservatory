@@ -1,5 +1,26 @@
 [
   {
+    "id": "2026-11-24_2026-11-30",
+    "type": "weekly",
+    "period_start": "2026-11-24",
+    "period_end": "2026-11-30",
+    "year": 2026,
+    "title_pt": "Relatório Semanal | 24–30 de novembro de 2026",
+    "title_en": "Weekly Report | 24–30 November 2026",
+    "title_es": "Informe Semanal | 24–30 de noviembre de 2026",
+    "summary_pt": "Relatório semanal sobre o tráfico de fauna e o comércio ilegal de animais silvestres no mundo. O núcleo de 24–30 de novembro de 2026 reúne 17 ocorrências com data operacional confirmada, em 10 países e territórios, e 115.996 animais em contagem exata, incluindo 114.950 juvenis de lagosta. Cerca de 2.000 filhotes de tartaruga-da-Amazônia são apresentados como estimativa separada, sem somá-los ao total exato. Outros sete registros divulgados na semana são tratados à parte: seis sem dia operacional confirmado e um ocorrido em 23/11, publicado em 24/11 e já referido na edição anterior. O relatório apresenta mapas, rotas documentadas, gráficos, casos de destaque, metodologia, análise e fontes abertas.",
+    "summary_en": "Weekly report on wildlife trafficking and the illegal trade in wild animals worldwide. The 24–30 November 2026 core covers 17 incidents with confirmed operational dates across 10 countries and territories, with 115,996 animals counted exactly, including 114,950 lobster juveniles. Approximately 2,000 Amazon river turtle hatchlings are reported as a separate estimate and excluded from the exact total. Seven additional records published during the week are presented separately: six without confirmed operational dates and one that occurred on 23 November, was reported on 24 November and had already appeared in the previous edition. The report includes maps, documented routes, charts, featured cases, methodology, analysis and open-source references.",
+    "summary_es": "Informe semanal sobre el tráfico de fauna y el comercio ilegal de animales silvestres a escala mundial. El núcleo del 24 al 30 de noviembre de 2026 reúne 17 incidentes con fechas operativas confirmadas en 10 países y territorios, con 115.996 animales contabilizados exactamente, incluidos 114.950 juveniles de langosta. Aproximadamente 2.000 crías de tortuga del Amazonas se presentan como estimación separada y no se suman al total exacto. Otros siete registros publicados durante la semana se analizan por separado: seis sin fecha operativa confirmada y uno ocurrido el 23/11, publicado el 24/11 y ya incluido en la edición anterior. El informe presenta mapas, rutas documentadas, gráficos, casos destacados, metodología, análisis y fuentes abiertas.",
+    "languages": [
+      "pt",
+      "en",
+      "es"
+    ],
+    "doi": "10.5281/zenodo.24805573",
+    "zenodo_url": "https://zenodo.org/records/24805573",
+    "published_at": "2026-12-05"
+  },
+  {
     "id": "2026-11-17_2026-11-23",
     "type": "weekly",
     "period_start": "2026-11-17",
