@@ -1,0 +1,165 @@
+{
+  "id": "tgh-20261202-in-palghar-one-indian-pangolin",
+  "tgh_record_id": "TG-H-20261202-AS-IN-PALGHAR-001",
+  "status": "VALIDATED",
+  "country": "Índia",
+  "country_code": "IN",
+  "region": "Ásia",
+  "event_date": "2026-12-02",
+  "event_end_date": null,
+  "event_date_precision": "day",
+  "publication_date": "2026-12-04",
+  "publication_date_precision": "day",
+  "date_role": "event_and_publication",
+  "coordinates": {
+    "lat": 19.79031,
+    "lon": 73.40125
+  },
+  "coordinate_precision": "town_reference_generalized",
+  "georeference_method": "OSM_GeoNames_locality_reference",
+  "is_exact_seizure_position": false,
+  "fauna_groups_aggregated": [
+    "Mamíferos"
+  ],
+  "modal_primary": "Não informado",
+  "quantity_count": 1,
+  "quantity_kind": "animals",
+  "quantity_qualifier": "exact",
+  "quantity_by_group": {
+    "Mamíferos": 1
+  },
+  "quantity_unassigned": 0,
+  "aggregate_operation": false,
+  "exclude_from_totals": false,
+  "trafficking_evidence_level": "DIRECT_OR_INVESTIGATED_COMMERCIAL_INTENT",
+  "route_audit_status": "NO_DOCUMENTED_ROUTE",
+  "source_label": "Mid-Day / Maharashtra Forest Department (declaração atribuída)",
+  "source_url": "https://www.mid-day.com/mumbai/mumbai-news/article/mumbai-10-arrested-for-attempting-to-traffic-endangered-indian-pangolin-in-palghar-23662577",
+  "taxon_text": "Manis crassicaudata (pangolim-indiano; identificação reportada)",
+  "localization_schema_version": 1,
+  "case_context_status": "PT_EN_ES_OSINT_REVIEWED",
+  "source_reconciliation_status": "TG_H_MANIFEST_SOURCE_COMPARISON_2026_12_05",
+  "ingestion_batch": "TG-H-2026-12-05-COORDINATOR-PUBLICATION-APPROVED",
+  "image_url": null,
+  "image_source_url": null,
+  "image_status": "NOT_VALIDATED",
+  "species_conservation_review": {
+    "review_date": "2026-12-05",
+    "records": [
+      {
+        "name": "Manis crassicaudata",
+        "iucn": "EN",
+        "cites": "I",
+        "source": "https://doi.org/10.2305/IUCN.UK.2019-3.RLTS.T12761A123583998.en",
+        "cites_source": "https://eur-lex.europa.eu/eli/reg/2026/1383/oj"
+      }
+    ],
+    "policy": "Identificação reportada; IUCN EN e CITES I; CMS não confirmado e omitido do registro taxonômico."
+  },
+  "context_references": [
+    {
+      "id": "O",
+      "type": "case_source",
+      "label": "[O]",
+      "url": "https://www.mid-day.com/mumbai/mumbai-news/article/mumbai-10-arrested-for-attempting-to-traffic-endangered-indian-pangolin-in-palghar-23662577"
+    },
+    {
+      "id": "T",
+      "type": "technical_source",
+      "label": "[T]",
+      "url": "https://doi.org/10.2305/IUCN.UK.2019-3.RLTS.T12761A123583998.en"
+    },
+    {
+      "id": "T",
+      "type": "technical_source",
+      "label": "[T]",
+      "url": "https://cites.org/eng/app/appendices.php"
+    },
+    {
+      "id": "S",
+      "type": "scientific_source",
+      "label": "[S]",
+      "url": "https://doi.org/10.1007/s10344-023-01708-9"
+    },
+    {
+      "id": "I",
+      "type": "institutional_source",
+      "label": "[I]  (CoP20 doc 79.1)",
+      "url": "https://cdn.wcs.org/2025/09/21/19/06/04/b29d5f22-9869-488a-8e40-8441e3944e49/CITES%20COP20.B.pdf"
+    },
+    {
+      "id": "N",
+      "type": "analytical_news",
+      "label": "[N]  (news.json: mongabay-2026-07-21-pangolin-dna-trafficking-networks)",
+      "url": "https://news.mongabay.com/short-article/2026/07/pangolin-dna-study-links-local-wild-meat-markets-to-global-trafficking-networks/"
+    },
+    {
+      "id": "T",
+      "type": "technical_source",
+      "label": "[T]",
+      "url": "https://www.traffic.org/publications/reports/indias-pangolins-in-illegal-wildlife-trade-2023/"
+    },
+    {
+      "id": "T",
+      "type": "technical_source",
+      "label": "[T]",
+      "url": "https://eur-lex.europa.eu/eli/reg/2026/1383/oj"
+    },
+    {
+      "id": "T",
+      "type": "technical_source",
+      "label": "[T]",
+      "url": "https://mapcarta.com/14879074"
+    }
+  ],
+  "context_evidence_audit": {
+    "review_date": "2026-12-05",
+    "categories_present": [
+      "O",
+      "S",
+      "I",
+      "N",
+      "T"
+    ],
+    "no_forced_references": true,
+    "no_route_inference": true,
+    "trade_not_proven": false,
+    "source_case_notes": "Single press report with direct quotation from named forest authority and registered investigation; no independent official release or taxonomic report located. Manifest comparison 1748 entries, no matching December record or named locality; semantic audit not exhaustive. Alleged Mirzapur provenance not independently established."
+  },
+  "title_pt": "Dez suspeitos detidos por tentativa de tráfico de um pangolim-indiano em Palghar",
+  "location_label_pt": "Khodala, Palghar, Maharashtra, Índia",
+  "fauna_label_pt": "Manis crassicaudata (pangolim-indiano)",
+  "modal_label_pt": "Não informado",
+  "quantity_label_pt": "1 indivíduo",
+  "quantity_note_pt": "Identificação jornalística; sem laudo independente.",
+  "geographic_note_pt": "Referência generalizada da localidade de Khodala, não ponto exato da ocorrência.",
+  "card_text_pt": "Dez suspeitos detidos em 02/12 por tentativa de tráfico de um pangolim-indiano, segundo autoridade florestal citada pela imprensa.",
+  "route_audit_note_pt": "Sem rota documentada; Mirzapur é origem alegada.",
+  "context_pt": "[O] Em 02/12/2026, o Departamento Florestal de Maharashtra deteve dez pessoas na região de Khodala, distrito de Palghar, sob suspeita de tentativa de tráfico de um pangolim-indiano. A reportagem Mid-Day de 04/12 cita autoridade florestal identificada, que confirmou a investigação e relatou que os suspeitos afirmaram ter trazido o animal de Mirzapur, Uttar Pradesh. O indício não confirma o local de captura, transporte, comprador, finalidade comercial específica ou destino final; a ligação interestadual permanece alegada. Não há laudo taxonômico independente divulgado. [S] Gomez et al. (2023) analisaram 426 apreensões indianas de 1991 a 2022, estimando 8.603 pangolins a partir de animais e derivados; Maharashtra esteve entre os estados com mais ocorrências. Os autores destacam registros crescentes de comércio de pangolins vivos e vieses de fiscalização e notificação. O estudo sustenta a relevância regional, não uma conexão deste caso com redes internacionais. [I] Nas recomendações para a CITES CoP20 (2025), a WCS defendeu medidas mensuráveis contra o tráfico de pangolins, ressaltando lacunas de monitoramento populacional e inteligência; a experiência institucional evidencia a importância de avaliar a cadeia completa e não interpretar apreensões isoladas como medida direta da prevalência. [N] Reportagem da Mongabay de 21/07/2026, catalogada no Observatório, discute como dados genéticos de três outras espécies de pangolim indicaram sobreposição entre áreas de abastecimento de mercados locais e cadeias internacionais. Não estudou M. crassicaudata, nem demonstra relação com Palghar. [T] TRAFFIC/WWF-Índia (2023) documentaram 342 ocorrências de apreensão em 2018–2022, estimando 1.203 pangolins; esse recorte sobrepõe-se parcialmente ao estudo de Gomez et al., portanto não somar. A avaliação IUCN de 2019 (versão 2026-2) classifica *Manis crassicaudata* como EN, com população decrescente; CITES I. Aplicação ao indivíduo é condicional à confirmação de espécie. Prioridades: obter registro oficial, confirmar a identificação, origem alegada e destino, distinguir transporte de captura e não inferir rota internacional ou mercado de escamas a partir de um indivíduo vivo.",
+  "taxon_text_pt": "Manis crassicaudata (pangolim-indiano)",
+  "references_text_pt": "[O] https://www.mid-day.com/mumbai/mumbai-news/article/mumbai-10-arrested-for-attempting-to-traffic-endangered-indian-pangolin-in-palghar-23662577 ; [T] https://doi.org/10.2305/IUCN.UK.2019-3.RLTS.T12761A123583998.en ; [T] https://cites.org/eng/app/appendices.php ; [S] https://doi.org/10.1007/s10344-023-01708-9 ; [I] https://cdn.wcs.org/2025/09/21/19/06/04/b29d5f22-9869-488a-8e40-8441e3944e49/CITES%20COP20.B.pdf (CoP20 doc 79.1) ; [N] https://news.mongabay.com/short-article/2026/07/pangolin-dna-study-links-local-wild-meat-markets-to-global-trafficking-networks/ (news.json: mongabay-2026-07-21-pangolin-dna-trafficking-networks) ; [T] https://www.traffic.org/publications/reports/indias-pangolins-in-illegal-wildlife-trade-2023/ ; [T] https://eur-lex.europa.eu/eli/reg/2026/1383/oj ; [T] https://mapcarta.com/14879074",
+  "title_en": "Ten suspects arrested over attempted trafficking of an Indian pangolin in Palghar",
+  "location_label_en": "Khodala, Palghar, Maharashtra, India",
+  "fauna_label_en": "Manis crassicaudata (Indian pangolin)",
+  "modal_label_en": "Not reported",
+  "quantity_label_en": "1 individual",
+  "quantity_note_en": "Reported identification; no independent taxonomic report.",
+  "geographic_note_en": "Generalized Khodala locality reference, not exact incident coordinates.",
+  "card_text_en": "Ten suspects arrested on 2 December over attempted trafficking of one Indian pangolin, according to a forest official quoted by the press.",
+  "route_audit_note_en": "No documented route; Mirzapur is alleged provenance.",
+  "context_en": "[O] On 2 December 2026, Maharashtra Forest Department officers arrested ten people near Khodala, Palghar district, on suspicion of attempted trafficking of an Indian pangolin. Mid-Day's 4 December report quotes a named forest official who confirmed the investigation and stated that the suspects claimed to have brought the animal from Mirzapur, Uttar Pradesh. This does not establish capture location, transport mode, buyer, specific commercial purpose or final destination; the interstate link remains alleged. No independent taxonomic report was released. [S] Gomez et al. (2023) analysed 426 Indian seizures from 1991 to 2022, estimating 8,603 pangolins from seized animals and derivatives; Maharashtra was among the states reporting most incidents. The authors highlight growing records of live-pangolin trade and enforcement/reporting biases. The study supports regional relevance, not a link between this incident and international networks. [I] In its CITES CoP20 recommendations (2025), WCS advocated measurable measures against pangolin trafficking, highlighting population-monitoring and intelligence gaps. This supports analysing entire supply chains without equating isolated seizures with actual prevalence. [N] Mongabay's 21 July 2026 report, catalogued by the Observatory, discusses genetic evidence of overlapping sourcing areas for domestic and international trade in three other pangolin species. It did not study M. crassicaudata and does not establish a connection to Palghar. [T] TRAFFIC/WWF-India (2023) documented 342 seizure incidents in 2018–2022, estimating 1,203 pangolins; this period partly overlaps Gomez et al., so the figures must not be added. The 2019 IUCN assessment (2026-2 version) classifies *Manis crassicaudata* as EN with a declining population; CITES Appendix I. Application to the specimen is conditional on species verification. Priorities: obtain an official case record, confirm species and alleged provenance and destination, distinguish movement from capture, and avoid inferring an international route or scales market from one live animal.",
+  "taxon_text_en": "Manis crassicaudata (Indian pangolin)",
+  "references_text_en": "[O] https://www.mid-day.com/mumbai/mumbai-news/article/mumbai-10-arrested-for-attempting-to-traffic-endangered-indian-pangolin-in-palghar-23662577 ; [T] https://doi.org/10.2305/IUCN.UK.2019-3.RLTS.T12761A123583998.en ; [T] https://cites.org/eng/app/appendices.php ; [S] https://doi.org/10.1007/s10344-023-01708-9 ; [I] https://cdn.wcs.org/2025/09/21/19/06/04/b29d5f22-9869-488a-8e40-8441e3944e49/CITES%20COP20.B.pdf (CoP20 doc 79.1) ; [N] https://news.mongabay.com/short-article/2026/07/pangolin-dna-study-links-local-wild-meat-markets-to-global-trafficking-networks/ (news.json: mongabay-2026-07-21-pangolin-dna-trafficking-networks) ; [T] https://www.traffic.org/publications/reports/indias-pangolins-in-illegal-wildlife-trade-2023/ ; [T] https://eur-lex.europa.eu/eli/reg/2026/1383/oj ; [T] https://mapcarta.com/14879074",
+  "title_es": "Diez sospechosos detenidos por presunto intento de tráfico de un pangolín indio en Palghar",
+  "location_label_es": "Khodala, Palghar, Maharashtra, India",
+  "fauna_label_es": "Manis crassicaudata (pangolín indio)",
+  "modal_label_es": "No informado",
+  "quantity_label_es": "1 individuo",
+  "quantity_note_es": "Identificación periodística; sin informe taxonómico independiente.",
+  "geographic_note_es": "Referencia generalizada de Khodala, no punto exacto del hecho.",
+  "card_text_es": "Diez sospechosos detenidos el 02/12 por presunto intento de tráfico de un pangolín indio, según una autoridad forestal citada por la prensa.",
+  "route_audit_note_es": "Sin ruta documentada; Mirzapur es procedencia alegada.",
+  "context_es": "[O] El 2 de diciembre de 2026, agentes forestales de Maharashtra detuvieron a diez personas cerca de Khodala, distrito de Palghar, por presunto intento de tráfico de un pangolín indio. Mid-Day, el 4 de diciembre, citó a un funcionario forestal identificado que confirmó la investigación y señaló que los sospechosos afirmaron haber traído al animal de Mirzapur, Uttar Pradesh. Esto no acredita lugar de captura, modalidad de transporte, comprador, finalidad comercial específica ni destino final; el vínculo interestatal sigue siendo alegado. No se divulgó un informe taxonómico independiente. [S] Gomez et al. (2023) analizaron 426 decomisos indios entre 1991 y 2022, estimando 8.603 pangolines a partir de animales y derivados; Maharashtra figuró entre los estados con más incidencias. Los autores destacan el aumento de registros de comercio de pangolines vivos y los sesgos de fiscalización y notificación. El estudio contextualiza la relevancia regional, no una conexión del caso con redes internacionales. [I] En sus recomendaciones para CITES CoP20 (2025), WCS propuso medidas mensurables contra el tráfico de pangolines y destacó las lagunas en monitoreo poblacional e inteligencia. Esto respalda analizar la cadena completa sin equiparar decomisos aislados con prevalencia real. [N] Un reportaje de Mongabay del 21/07/2026, incluido en el Observatorio, examina datos genéticos que muestran solapamiento de áreas de abastecimiento de mercados domésticos e internacionales para otras tres especies de pangolines. No estudió M. crassicaudata ni demuestra vínculos con Palghar. [T] TRAFFIC/WWF-India (2023) documentaron 342 decomisos en 2018–2022, estimando 1.203 pangolines; este período se solapa parcialmente con Gomez et al., por lo que no deben sumarse. La evaluación UICN de 2019 (versión 2026-2) clasifica *Manis crassicaudata* como EN, con población decreciente; CITES I. La aplicación al ejemplar depende de confirmar la especie. Prioridades: obtener el registro oficial, confirmar identificación, procedencia alegada y destino, distinguir transporte de captura y no inferir una ruta internacional o mercado de escamas a partir de un animal vivo.",
+  "taxon_text_es": "Manis crassicaudata (pangolín indio)",
+  "references_text_es": "[O] https://www.mid-day.com/mumbai/mumbai-news/article/mumbai-10-arrested-for-attempting-to-traffic-endangered-indian-pangolin-in-palghar-23662577 ; [T] https://doi.org/10.2305/IUCN.UK.2019-3.RLTS.T12761A123583998.en ; [T] https://cites.org/eng/app/appendices.php ; [S] https://doi.org/10.1007/s10344-023-01708-9 ; [I] https://cdn.wcs.org/2025/09/21/19/06/04/b29d5f22-9869-488a-8e40-8441e3944e49/CITES%20COP20.B.pdf (CoP20 doc 79.1) ; [N] https://news.mongabay.com/short-article/2026/07/pangolin-dna-study-links-local-wild-meat-markets-to-global-trafficking-networks/ (news.json: mongabay-2026-07-21-pangolin-dna-trafficking-networks) ; [T] https://www.traffic.org/publications/reports/indias-pangolins-in-illegal-wildlife-trade-2023/ ; [T] https://eur-lex.europa.eu/eli/reg/2026/1383/oj ; [T] https://mapcarta.com/14879074"
+}
