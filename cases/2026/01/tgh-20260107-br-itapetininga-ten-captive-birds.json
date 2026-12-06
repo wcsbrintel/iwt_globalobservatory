@@ -1,0 +1,119 @@
+{
+  "id": "tgh-20260107-br-itapetininga-ten-captive-birds",
+  "tgh_record_id": "TG-H-PEND-20260107-BR-SP-002",
+  "status": "VALIDATED",
+  "country": "Brasil",
+  "country_code": "BR",
+  "region": "Américas",
+  "event_date": "2026-01-07",
+  "event_end_date": null,
+  "event_date_precision": "day",
+  "publication_date": "2026-01-08",
+  "publication_date_precision": "day",
+  "date_role": "event_and_publication",
+  "coordinates": {
+    "lat": -23.59,
+    "lon": -48.05
+  },
+  "coordinate_precision": "municipality_reference",
+  "georeference_method": "documented_locality_reference",
+  "is_exact_seizure_position": false,
+  "fauna_groups_aggregated": [
+    "Aves"
+  ],
+  "modal_primary": "Não informado",
+  "quantity_count": 10,
+  "quantity_kind": "animals",
+  "quantity_qualifier": "exact",
+  "quantity_by_group": {
+    "Aves": 10
+  },
+  "quantity_unassigned": 0,
+  "aggregate_operation": false,
+  "exclude_from_totals": true,
+  "trafficking_evidence_level": "ILLEGAL_CAPTIVITY_NO_COMMERCIAL_EVIDENCE",
+  "route_audit_status": "NO_DOCUMENTED_ROUTE",
+  "source_label": "PMESP",
+  "source_url": "https://portaldenoticias.policiamilitar.sp.gov.br/policia-militar-ambiental-autua-infrator-por-manutencao-irregular-de-aves-silvestres-em-itapetininga-sp/",
+  "taxon_text": "Aves silvestres nativas; espécies não informadas",
+  "localization_schema_version": 1,
+  "case_context_status": "PT_EN_ES_OSINT_REVIEWED",
+  "source_reconciliation_status": "TG_H_MANIFEST_LOCALITY_DATE_SOURCE_REVIEW_2026_12_05",
+  "ingestion_batch": "TG-H-2026-12-05-PUBLICATION-APPROVED",
+  "image_url": null,
+  "image_source_url": null,
+  "image_status": "NOT_VALIDATED",
+  "species_conservation_review": {
+    "review_date": "2026-12-05",
+    "records": [],
+    "policy": "Espécies não individualizadas na fonte; não atribuir IUCN, CITES ou CMS por inferência."
+  },
+  "context_references": [
+    {
+      "id": "O",
+      "type": "case_source",
+      "label": "PMESP",
+      "url": "https://portaldenoticias.policiamilitar.sp.gov.br/policia-militar-ambiental-autua-infrator-por-manutencao-irregular-de-aves-silvestres-em-itapetininga-sp/"
+    },
+    {
+      "id": "S",
+      "type": "scientific",
+      "label": "Oliveira et al. (2020), Illegal trade of songbirds",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/32228669/"
+    },
+    {
+      "id": "T",
+      "type": "technical_source",
+      "label": "Geographic reference",
+      "url": "https://www.itapetininga.sp.gov.br/cidade"
+    }
+  ],
+  "context_evidence_audit": {
+    "review_date": "2026-12-05",
+    "categories_present": [
+      "O",
+      "S",
+      "T"
+    ],
+    "no_forced_references": true,
+    "no_route_inference": true,
+    "trade_not_proven": true,
+    "source_case_notes": "Fonte(s) reaberta(s), data, localidade, quantidade e natureza conferidas. Comparação de nomes/localidade/data no manifesto de 1749 arquivos e distinção de candidatos plausíveis; não constitui auditoria semântica integral de todos os arquivos. Georreferência de referência, não posição exata."
+  },
+  "title_pt": "Dez aves nativas apreendidas em cativeiro irregular",
+  "location_label_pt": "Itapetininga, São Paulo, Brasil",
+  "fauna_label_pt": "10 aves",
+  "taxon_text_pt": "Aves silvestres nativas; espécies não informadas",
+  "modal_label_pt": "Cativeiro irregular",
+  "quantity_label_pt": "10 aves",
+  "quantity_note_pt": "Quantidade conforme fonte; não somar solturas.",
+  "geographic_note_pt": "Referência municipal, não endereço da apreensão.",
+  "card_text_pt": "Em 07/01/2026, a PM Ambiental apreendeu dez aves nativas mantidas sem autorização em imóvel de Itapetininga/SP, após denúncia. Havia condições inadequadas de higiene e equipamento de captura. As aves aptas foram devolvidas à natureza; essa soltura não constitui outra ocorrência. A guarda irregular é o ilícito documentado; não há prova de venda ou rota comercial.",
+  "context_pt": "[O] Em 07/01/2026, a PM Ambiental apreendeu dez aves nativas mantidas sem autorização em imóvel de Itapetininga/SP, após denúncia. Havia condições inadequadas de higiene e equipamento de captura. As aves aptas foram devolvidas à natureza; essa soltura não constitui outra ocorrência. A guarda irregular é o ilícito documentado; não há prova de venda ou rota comercial. [S] Oliveira et al. (2020) documentaram cadeias de comércio ilegal de aves canoras no Nordeste brasileiro, incluindo a relação entre canto e valor comercial. Trata-se de contexto comparativo, não prova de venda ou origem destes exemplares.",
+  "route_audit_note_pt": "Sem origem de captura e destino comercial comprovados; não desenhar rota.",
+  "references_text_pt": "[O] PMESP: https://portaldenoticias.policiamilitar.sp.gov.br/policia-militar-ambiental-autua-infrator-por-manutencao-irregular-de-aves-silvestres-em-itapetininga-sp/\n[S] Oliveira et al. (2020), Illegal trade of songbirds: https://pubmed.ncbi.nlm.nih.gov/32228669/\n[T] Geographic reference: https://www.itapetininga.sp.gov.br/cidade",
+  "title_en": "Ten native birds seized from unauthorized captivity",
+  "location_label_en": "Itapetininga, São Paulo, Brazil",
+  "fauna_label_en": "10 birds",
+  "taxon_text_en": "Native wild birds; species unreported",
+  "modal_label_en": "Unauthorized captivity",
+  "quantity_label_en": "10 birds",
+  "quantity_note_en": "Count as reported; do not add releases.",
+  "geographic_note_en": "Municipal reference, not the seizure address.",
+  "card_text_en": "On 7 January 2026, São Paulo environmental police seized ten native birds kept without authorization at a property in Itapetininga following a complaint. The birds were kept in unsuitable hygienic conditions; trapping equipment was also found. Birds fit for release were returned to the wild. Unauthorized keeping is the documented offence; no sale or commercial route has been established.",
+  "context_en": "[O] On 7 January 2026, São Paulo environmental police seized ten native birds kept without authorization at a property in Itapetininga following a complaint. The birds were kept in unsuitable hygienic conditions; trapping equipment was also found. Birds fit for release were returned to the wild. Unauthorized keeping is the documented offence; no sale or commercial route has been established. [S] Oliveira et al. (2020) documented illegal songbird trade chains in northeastern Brazil, including the relationship between song and commercial value. This is comparative background, not evidence of a sale or origin for these specimens.",
+  "route_audit_note_en": "No verified capture origin or commercial destination; do not draw a route.",
+  "references_text_en": "[O] PMESP: https://portaldenoticias.policiamilitar.sp.gov.br/policia-militar-ambiental-autua-infrator-por-manutencao-irregular-de-aves-silvestres-em-itapetininga-sp/\n[S] Oliveira et al. (2020), Illegal trade of songbirds: https://pubmed.ncbi.nlm.nih.gov/32228669/\n[T] Geographic reference: https://www.itapetininga.sp.gov.br/cidade",
+  "title_es": "Diez aves nativas decomisadas en cautiverio irregular",
+  "location_label_es": "Itapetininga, São Paulo, Brasil",
+  "fauna_label_es": "10 aves",
+  "taxon_text_es": "Aves silvestres nativas; especies no informadas",
+  "modal_label_es": "Cautiverio irregular",
+  "quantity_label_es": "10 aves",
+  "quantity_note_es": "Cantidad según fuente; no sumar liberaciones.",
+  "geographic_note_es": "Referencia municipal, no dirección del decomiso.",
+  "card_text_es": "El 7 de enero de 2026, la policía ambiental de São Paulo decomisó diez aves nativas mantenidas sin autorización en un inmueble de Itapetininga tras una denuncia. Se observaron condiciones higiénicas inadecuadas y equipo de captura. Las aves aptas fueron liberadas. La tenencia irregular es la infracción documentada; no se ha establecido venta ni ruta comercial.",
+  "context_es": "[O] El 7 de enero de 2026, la policía ambiental de São Paulo decomisó diez aves nativas mantenidas sin autorización en un inmueble de Itapetininga tras una denuncia. Se observaron condiciones higiénicas inadecuadas y equipo de captura. Las aves aptas fueron liberadas. La tenencia irregular es la infracción documentada; no se ha establecido venta ni ruta comercial. [S] Oliveira et al. (2020) documentaron cadenas de comercio ilegal de aves cantoras en el nordeste de Brasil, incluida la relación entre canto y valor comercial. Es contexto comparativo, no prueba de venta ni procedencia de estos ejemplares.",
+  "route_audit_note_es": "Sin origen de captura ni destino comercial comprobados; no trazar ruta.",
+  "references_text_es": "[O] PMESP: https://portaldenoticias.policiamilitar.sp.gov.br/policia-militar-ambiental-autua-infrator-por-manutencao-irregular-de-aves-silvestres-em-itapetininga-sp/\n[S] Oliveira et al. (2020), Illegal trade of songbirds: https://pubmed.ncbi.nlm.nih.gov/32228669/\n[T] Geographic reference: https://www.itapetininga.sp.gov.br/cidade"
+}
