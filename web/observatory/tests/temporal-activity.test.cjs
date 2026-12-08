@@ -119,3 +119,17 @@ test('prospective analysis uses selected cases only, including partial-month eve
  assert.equal(a.visible,2);assert.equal(a.indicators.selected,2);assert.equal(a.indicators.count,2);assert.equal(a.areas.reduce((n,x)=>n+x.n,0),2);assert.equal(a.modeRows[2].reduce((n,x)=>n+x.n,0),2);assert.equal(a.route.pairs.length,1);assert.equal(a.forecast,null);assert.equal(a.months.length,0);
  const filtered=P.analyzeSelection({rows:rows.slice(1),edges,range:{start:'2026-12-02',end:'2026-12-08'},now:'2026-12-08'});assert.equal(filtered.total,1);assert.equal(filtered.areas[0].key,'Indonésia');assert.equal(filtered.route.pairs.length,0);assert.equal(filtered.forecast,null);
 });
+
+// KDE must use every distinct georeferenced record in the active map selection.
+test('hotspot weights equal the map event count, not the count of statistical events or marker locations',()=>{
+ const w={CaseContext:{isRecent:()=>false,countable:e=>!e.exclude_from_totals}};const c=vm.createContext({window:w});
+ for(const file of ['globe-data.js','seizure-hotspots.js'])vm.runInContext(fs.readFileSync(path.join(root,file),'utf8'),c);
+ const rows=[{id:'surabaya-135',lat:-7.2046,lng:112.7397,exclude_from_totals:true},{id:'surabaya-1395',lat:-7.2046,lng:112.7397},{id:'quito',lat:-0.107777,lng:-78.497222,exclude_from_totals:true},{id:'bilbao-azal',lat:43.263,lng:-2.935,exclude_from_totals:true},{id:'bilbao-rib',lat:43.263,lng:-2.935,exclude_from_totals:true},{id:'missing',lat:null,lng:0}];
+ const kde=w.SeizureHotspots.build(rows);
+ assert.equal(kde.total,w.GlobeData.mappedRecords(rows).length);assert.equal(kde.total,5);assert.equal(kde.locations,3);assert.equal(kde.unmapped,1);assert.equal(kde.excluded,0);
+ assert.equal(kde.collection.features.reduce((n,f)=>n+f.properties.event_count,0),5);
+ assert.equal(kde.collection.features.find(f=>f.geometry.coordinates[0]===112.7397).properties.event_count,2);
+ assert.equal(w.SeizureHotspots.build([rows[0],rows[0]]).duplicates,1);
+ assert.equal(w.SeizureHotspots.build(rows.slice(0,1)).total,1);assert.equal(w.SeizureHotspots.build([]).total,0);
+ const ibama=[{id:'notice-1',sourceType:'ibama',lat:1,lng:2},{id:'notice-2',sourceType:'ibama',lat:1,lng:2}];assert.equal(w.SeizureHotspots.build(ibama).collection.features[0].properties.event_count,2);
+});
