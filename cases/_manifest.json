@@ -2,7 +2,7 @@
   "store_schema": 1,
   "source_file": "cases.json",
   "source_sha256": "a55bb9b4069ee6071a859cc47f4ee410a4c8325eac53ba5937b24af433f1d349",
-  "record_count": 1794,
+  "record_count": 1804,
   "top_level": "object",
   "records_key": "cases",
   "passthrough": {
@@ -2334,7 +2334,17 @@
     "2026/11/tgh-20261118-br-rio-claro-three-captive-parrots.json",
     "2026/11/tgh-20261119-br-lajinha-11-captive-birds.json",
     "2026/12/tgh-20261206-in-chapar-suspected-pangolin-products.json",
-    "2026/12/tgh-20261207-ru-turiy-rog-sea-cucumber-suspected-tiger-teeth.json"
+    "2026/12/tgh-20261207-ru-turiy-rog-sea-cucumber-suspected-tiger-teeth.json",
+    "2020/00/tgh-2020-co-bogota-six-poison-frogs-us.json",
+    "2026/01/tgh-20260109-br-eldorado-carajas-two-seed-finches.json",
+    "2026/11/tgh-20261120-mz-maputo-seven-suspected-ivory-pieces.json",
+    "2026/12/tgh-20261201-id-lebak-3726-lobster-juveniles.json",
+    "2026/12/tgh-20261205-in-harirampur-144-flapshell-turtles.json",
+    "2026/12/tgh-20261207-ir-tehran-two-saker-falcons.json",
+    "2026/12/tgh-20261208-bataan-nine-cockatiels.json",
+    "2026/12/tgh-20261208-boa-vista-122-birds.json",
+    "2026/12/tgh-20261208-cosmo-city-ivory-arrest.json",
+    "2026/12/tgh-20261208-surabaya-75-birds.json"
   ],
-  "compiled_sha256": "4e26e7fb97c7e3722b52ee8bffff51876b5a61a47ce66fb529d65a5547b4fa28"
+  "compiled_sha256": "1e7eee1d088cbdc4c050d938aff806bf85962b053c7adaab3fafa38678123c90"
 }

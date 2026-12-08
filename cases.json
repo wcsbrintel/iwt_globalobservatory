@@ -1,6 +1,6 @@
 {
   "schema_version": "1.2",
-  "migration_status": "LIVE_GITHUB_DATA_1794_CASES",
+  "migration_status": "LIVE_GITHUB_DATA_1804_CASES",
   "source_site": {
     "name": "Observatório Global de Tráfico de Animais",
     "live_url": "https://wildlife-trafficking-dashboard.wcs-associa-6434.chatgpt.site",
@@ -10,7 +10,7 @@
   },
   "extracted_from_site_projection_at": "2026-09-22T00:00:00Z",
   "warning": "All 376 records use validated/source-reconciled case structures. PT/EN/ES fields, geodata, structured quantities and route safeguards are maintained. The 2026 sparse-country North Africa/Horn/Levant batch was ingested after full-base deduplication; source quantity discrepancies are preserved explicitly and routes are only rendered where documentary evidence supports them.",
-  "count": 1794,
+  "count": 1804,
   "reconstructed_at": "2026-09-22T08:12:00Z",
   "reconstruction_batches": [
     {
@@ -368,7 +368,7 @@
     "aggregate_flags_reviewed": true,
     "structured_quantities": true,
     "image_source_linkage_new_batch": true,
-    "updated_at": "2026-12-08T12:17:54Z",
+    "updated_at": "2026-12-08T14:02:59Z",
     "latest_ingestion_audit": "audits/2026-10-10-resume-59fd17b.json",
     "note": "Historical audit coverage remains 383 records; the linked latest ingestion audit covers the 28 additions, duplicate merge, date correction and whole-feed structural/UI validation.",
     "last_full_audit_at": "2026-10-10T11:32:58Z"
@@ -532,8 +532,8 @@
       "added_at": "2026-10-10T11:32:58Z"
     }
   ],
-  "updated_at": "2026-12-08T12:17:54Z",
-  "feed_updated_at": "2026-12-08T12:17:54Z",
+  "updated_at": "2026-12-08T14:02:59Z",
+  "feed_updated_at": "2026-12-08T14:02:59Z",
   "cases": [
     {
       "id": "2026-09-13__malkangiri-odisha",
@@ -149605,6 +149605,1439 @@
       "references_text_es": "[O] https://max.ru/customs_rus/AaJPcgrcMDU ; [O] https://www.interfax-russia.ru/far-east/news/tamozhenniki-v-primore-presekli-kontrabandu-zubov-tigra-trepanga-i-zhenshenya ; [O] https://www.tks.ru/crime/2026/12/07/03/tamozhenniki-obnaruzhili-v-benzobake-gruzovika-klyiki-amurskogo-tigra-zhenshen-i-63-kg-trepanga/ ; [S] https://doi.org/10.1111/cobi.70226 ; [I] https://drive.google.com/file/d/1yGo2drjUdOnXhE4RFfYwv5mEIya9Z_g1/view?usp=drivesdk ; [T] https://www.iucnredlist.org/ ; [T] https://cites.org/eng/app/appendices.php ; [T] https://www.cms.int/ ; [T] https://mapcarta.com/N1158916282",
       "occurred_at": null,
       "occurred_at_precision": "unknown"
+    },
+    {
+      "id": "tgh-2020-co-bogota-six-poison-frogs-us",
+      "tgh_record_id": "TG-H-PEND-20261203-US-CO-OO-008",
+      "status": "VALIDATED",
+      "country": "Colômbia",
+      "country_code": "CO",
+      "region": "Américas",
+      "event_date": null,
+      "event_end_date": null,
+      "event_date_precision": "year",
+      "publication_date": null,
+      "publication_date_precision": "year",
+      "date_role": "year_only_sources_no_day",
+      "coordinates": {
+        "lat": 4.7016,
+        "lon": -74.1469
+      },
+      "coordinate_precision": "locality_reference_generalized",
+      "georeference_method": "approximate_locality_reference",
+      "is_exact_seizure_position": false,
+      "fauna_groups_aggregated": [
+        "Anfíbios"
+      ],
+      "modal_primary": "Aéreo",
+      "quantity_count": 6,
+      "quantity_kind": "animals",
+      "quantity_qualifier": "exact",
+      "quantity_by_group": {
+        "Anfíbios": 6
+      },
+      "quantity_unassigned": 0,
+      "aggregate_operation": false,
+      "exclude_from_totals": false,
+      "trafficking_evidence_level": "DIRECT_OR_INVESTIGATED_COMMERCIAL_INTENT",
+      "route_audit_status": "DOCUMENTED_ITINERARY_NO_NEW_ROUTE_FILE",
+      "source_label": "www.traffic.org",
+      "source_url": "https://www.traffic.org/site/assets/files/25935/trafico_ilegal_de_vida_silvestre_en_colombia_october_24_2024-2.pdf",
+      "taxon_text": "3 *Oophaga histrionica*; 3 *Oophaga lehmanni*",
+      "localization_schema_version": 1,
+      "case_context_status": "PT_EN_ES_OSINT_REVIEWED",
+      "source_reconciliation_status": "TG_H_SOURCE_REOPENED_MANIFEST_REVIEW_2026_12_08",
+      "ingestion_batch": "TG-H-2026-12-08-FINAL",
+      "image_url": null,
+      "image_source_url": null,
+      "image_status": "NOT_VALIDATED",
+      "species_conservation_review": {
+        "review_date": "2026-12-08",
+        "records": [
+          {
+            "name": "Oophaga histrionica",
+            "iucn": "CR",
+            "iucn_source": "https://doi.org/10.15468/0qnb58"
+          },
+          {
+            "name": "Oophaga lehmanni",
+            "iucn": "CR",
+            "iucn_source": "https://doi.org/10.15468/0qnb58"
+          }
+        ],
+        "policy": "Documented statuses only; provisional identity noted; no status inferred for unidentified material."
+      },
+      "context_references": [
+        {
+          "id": "O",
+          "type": "case_source",
+          "label": "[O]",
+          "url": "https://www.traffic.org/site/assets/files/25935/trafico_ilegal_de_vida_silvestre_en_colombia_october_24_2024-2.pdf"
+        },
+        {
+          "id": "O",
+          "type": "case_source",
+          "label": "[O]",
+          "url": "https://www.traffic.org/site/assets/files/25935/report-on-wildlife-trafficking-in-colombia_1.pdf"
+        },
+        {
+          "id": "O",
+          "type": "case_source",
+          "label": "[O]",
+          "url": "https://doi.org/10.1111/csp2.13283"
+        },
+        {
+          "id": "I",
+          "type": "institutional_source",
+          "label": "[I]",
+          "url": "https://drive.google.com/file/d/1yGo2drjUdOnXhE4RFfYwv5mEIya9Z_g1/view?usp=drivesdk"
+        }
+      ],
+      "context_evidence_audit": {
+        "review_date": "2026-12-08",
+        "categories_present": [
+          "O",
+          "I"
+        ],
+        "no_forced_references": true,
+        "no_route_inference": true,
+        "trade_not_proven": false,
+        "source_case_notes": "Confronto nominal com manifesto; auditoria semântica integral pendente. Coordenadas aproximadas. Ressalvas na contextualização. Year 2020 of reported seizure and year 2024 of report retained in event_date_precision/publication_date_precision and narrative; null day prevents fabricated calendar date."
+      },
+      "title_pt": "Seis dendrobatídeos interceptados em Bogotá",
+      "location_label_pt": "Aeroporto El Dorado, Bogotá",
+      "fauna_label_pt": "3 *Oophaga histrionica*; 3 *Oophaga lehmanni*",
+      "taxon_text_pt": "3 *Oophaga histrionica*; 3 *Oophaga lehmanni*",
+      "modal_label_pt": "Aéreo",
+      "quantity_label_pt": "6 indivíduos",
+      "quantity_note_pt": "6 indivíduos",
+      "geographic_note_pt": "Referência aproximada da localidade; não posição exata.",
+      "card_text_pt": "Relatório TRAFFIC registra seis rãs em remessa destinada aos EUA em 2020.",
+      "context_pt": "[O] Relatório TRAFFIC registra seis rãs em remessa destinada aos EUA em 2020. Tabela 6 do relatório TRAFFIC, ano 2020, seis espécimes em encomenda. Destino pretendido EUA; não confirma chegada. Dia e mês desconhecidos. Consulta ao trecho indexado; PDF integral não abriu.\n\n[S | CONTEXTO CIENTÍFICO] No acervo científico do Observatório, o estudo “Navigating access and benefit sharing in international trade of endemic species: The case of Colombia's poison frogs (Dendrobatidae)” (2025) apresenta o seguinte resultado de pesquisa: Analisa o comércio internacional de dendrobatídeos endêmicos da Colômbia, incluindo rastreabilidade, estoques fundadores de origem incerta e repartição de benefícios. Discute como a legalização parcial reconfigurou o mercado sem eliminar riscos de origem ilegal. A relação com esta apreensão é apenas temática: o estudo não identifica os indivíduos, o fornecedor, os compradores, o trajeto ou uma rede associada ao fato examinado.\n\n[I | CONTEXTO INSTITUCIONAL] O documento “Policy brief WCS — setembro de 2025”, do repositório institucional WCS Brasil, oferece contexto de políticas, normas e respostas ao crime ambiental dentro de seu escopo. Não constitui laudo desta ocorrência nem prova independente de comércio, procedência, licenciamento, associação criminosa ou enquadramento legal definitivo.\n\n[TG-H | LIMITES DA INFERÊNCIA] A constatação factual permanece restrita às fontes [O]. Referências [S] e [I] não convertem guarda, captura ou transporte irregular em tráfico comercial sem evidência direta. Preservar as quantidades e as datas registradas, não inventar rotas e manter a validação editorial e a deduplicação semântica pendentes. Trata-se de ocorrência histórica: a data de descoberta na triagem não substitui a data do fato.",
+      "route_audit_note_pt": "Bogotá → EUA, destino pretendido; sem confirmação de chegada.",
+      "references_text_pt": "[O] https://www.traffic.org/site/assets/files/25935/trafico_ilegal_de_vida_silvestre_en_colombia_october_24_2024-2.pdf ; [O] https://www.traffic.org/site/assets/files/25935/report-on-wildlife-trafficking-in-colombia_1.pdf ; [O] https://doi.org/10.1111/csp2.13283 ; [I] https://drive.google.com/file/d/1yGo2drjUdOnXhE4RFfYwv5mEIya9Z_g1/view?usp=drivesdk",
+      "title_en": "Six poison frogs intercepted in Bogotá",
+      "location_label_en": "Aeroporto El Dorado, Bogotá",
+      "fauna_label_en": "3 *Oophaga histrionica*; 3 *Oophaga lehmanni*",
+      "taxon_text_en": "3 *Oophaga histrionica*; 3 *Oophaga lehmanni*",
+      "modal_label_en": "Air",
+      "quantity_label_en": "6 individuals",
+      "quantity_note_en": "6 individuals",
+      "geographic_note_en": "Approximate locality reference; not exact position.",
+      "card_text_en": "TRAFFIC reports six frogs in a US-bound parcel intercepted in 2020.",
+      "context_en": "[O] TRAFFIC reports six frogs in a US-bound parcel intercepted in 2020. TRAFFIC Table 6, year 2020, six specimens in a parcel. Intended US destination; arrival not confirmed. Day and month unknown. Indexed extract consulted; full PDF unavailable.\n\n[S | SCIENTIFIC CONTEXT] The Observatory's scientific collection includes “Navigating access and benefit sharing in international trade of endemic species: The case of Colombia's poison frogs (Dendrobatidae)” (2025). Its research summary states: Examines international trade in Colombian endemic poison frogs, including traceability, founder stocks of uncertain origin and benefit sharing. It shows how partial legalization reshaped the market without eliminating risks of illegally sourced animals. This is thematic background only: the study does not identify the specimens, suppliers, buyers, movements, or an alleged network in this individual incident.\n\n[I | INSTITUTIONAL CONTEXT] “WCS policy brief — September 2025”, held in WCS Brazil's institutional collection, provides background on environmental-crime policy, regulation, and responses within the document's scope. It is not a forensic report on this event and does not independently establish trade, provenance, permits, organized networks, or a final legal classification.\n\n[TG-H | EVIDENCE LIMITS] The event-level findings remain confined to [O] sources. [S] and [I] do not turn unlawful possession, capture or carriage into proven commercial trafficking without direct evidence. Preserve reported quantities and dates, infer no routes, and retain pending editorial review and semantic deduplication. This is a historical incident; its rediscovery date does not replace the event date.",
+      "route_audit_note_en": "Bogotá → USA, intended destination; arrival unconfirmed.",
+      "references_text_en": "[O] https://www.traffic.org/site/assets/files/25935/trafico_ilegal_de_vida_silvestre_en_colombia_october_24_2024-2.pdf ; [O] https://www.traffic.org/site/assets/files/25935/report-on-wildlife-trafficking-in-colombia_1.pdf ; [O] https://doi.org/10.1111/csp2.13283 ; [I] https://drive.google.com/file/d/1yGo2drjUdOnXhE4RFfYwv5mEIya9Z_g1/view?usp=drivesdk",
+      "title_es": "Seis dendrobátidos interceptados en Bogotá",
+      "location_label_es": "Aeroporto El Dorado, Bogotá",
+      "fauna_label_es": "3 *Oophaga histrionica*; 3 *Oophaga lehmanni*",
+      "taxon_text_es": "3 *Oophaga histrionica*; 3 *Oophaga lehmanni*",
+      "modal_label_es": "Aéreo",
+      "quantity_label_es": "6 individuos",
+      "quantity_note_es": "6 individuos",
+      "geographic_note_es": "Referencia aproximada de localidad; no posición exacta.",
+      "card_text_es": "TRAFFIC registra seis ranas en envío hacia EE. UU. interceptado en 2020.",
+      "context_es": "[O] TRAFFIC registra seis ranas en envío hacia EE. UU. interceptado en 2020. Tabla 6 de TRAFFIC, año 2020, seis ejemplares en encomienda. Destino previsto EE. UU.; llegada no confirmada. Día y mes desconocidos. Extracto indexado consultado; PDF completo no accesible.\n\n[S | CONTEXTO CIENTÍFICO] El acervo científico del Observatorio incluye “Navigating access and benefit sharing in international trade of endemic species: The case of Colombia's poison frogs (Dendrobatidae)” (2025). Su resumen de investigación señala: Examina el comercio internacional de dendrobátidos endémicos de Colombia, incluida la trazabilidad, poblaciones fundadoras de origen incierto y distribución de beneficios. Muestra cómo la legalización parcial reconfiguró el mercado sin eliminar riesgos de origen ilegal. Es solamente contexto temático: el estudio no identifica ejemplares, proveedores, compradores, trayectos ni una red vinculada con este hecho.\n\n[I | CONTEXTO INSTITUCIONAL] “Informe de políticas WCS — septiembre de 2025”, disponible en el repositorio institucional de WCS Brasil, aporta contexto sobre políticas, normas y respuestas al delito ambiental dentro de su ámbito. No constituye peritaje del caso ni prueba independiente de venta, origen, permisos, redes o calificación jurídica definitiva.\n\n[TG-H | LÍMITES DE INFERENCIA] Los hechos del caso se limitan a las fuentes [O]. Las referencias [S] e [I] no convierten tenencia, captura o transporte irregular en tráfico comercial comprobado sin prueba directa. Conservar cantidades y fechas, no inventar rutas y mantener pendientes la revisión editorial y la deduplicación semántica. Es un hecho histórico: la fecha de redescubrimiento no sustituye la fecha de ocurrencia.",
+      "route_audit_note_es": "Bogotá → EE. UU., destino previsto; llegada no confirmada.",
+      "references_text_es": "[O] https://www.traffic.org/site/assets/files/25935/trafico_ilegal_de_vida_silvestre_en_colombia_october_24_2024-2.pdf ; [O] https://www.traffic.org/site/assets/files/25935/report-on-wildlife-trafficking-in-colombia_1.pdf ; [O] https://doi.org/10.1111/csp2.13283 ; [I] https://drive.google.com/file/d/1yGo2drjUdOnXhE4RFfYwv5mEIya9Z_g1/view?usp=drivesdk",
+      "occurred_at": null,
+      "occurred_at_precision": "year"
+    },
+    {
+      "id": "tgh-20260109-br-eldorado-carajas-two-seed-finches",
+      "tgh_record_id": "TG-H-PEND-20260109-BR-PA-002",
+      "status": "VALIDATED",
+      "country": "Brasil",
+      "country_code": "BR",
+      "region": "Américas",
+      "event_date": "2026-01-09",
+      "event_end_date": null,
+      "event_date_precision": "day",
+      "publication_date": "2026-01-13",
+      "publication_date_precision": "day",
+      "date_role": "event_and_publication",
+      "coordinates": {
+        "lat": -6.10861,
+        "lon": -49.34639
+      },
+      "coordinate_precision": "locality_reference_generalized",
+      "georeference_method": "approximate_locality_reference",
+      "is_exact_seizure_position": false,
+      "fauna_groups_aggregated": [
+        "Aves"
+      ],
+      "modal_primary": "Terrestre",
+      "quantity_count": 2,
+      "quantity_kind": "animals",
+      "quantity_qualifier": "exact",
+      "quantity_by_group": {
+        "Aves": 2
+      },
+      "quantity_unassigned": 0,
+      "aggregate_operation": false,
+      "exclude_from_totals": true,
+      "trafficking_evidence_level": "SUSPECTED_TRAFFICKING_NO_CONFIRMED_SALE",
+      "route_audit_status": "NO_DOCUMENTED_ROUTE",
+      "source_label": "www.gov.br",
+      "source_url": "https://www.gov.br/prf/pt-br/noticias/estaduais/para/2026/janeiro/prf-resgata-aves-silvestres-e-apreende-madeira-ilegal-durante-fiscalizacoes-na-br-155-em-eldorado-dos-carajas-pa",
+      "taxon_text": "*Sporophila angolensis* (curió; sin. *Oryzoborus angolensis*)",
+      "localization_schema_version": 1,
+      "case_context_status": "PT_EN_ES_OSINT_REVIEWED",
+      "source_reconciliation_status": "TG_H_SOURCE_REOPENED_MANIFEST_REVIEW_2026_12_08",
+      "ingestion_batch": "TG-H-2026-12-08-FINAL",
+      "image_url": null,
+      "image_source_url": null,
+      "image_status": "NOT_VALIDATED",
+      "species_conservation_review": {
+        "review_date": "2026-12-08",
+        "records": [
+          {
+            "name": "Sporophila angolensis",
+            "iucn": "LC",
+            "iucn_source": "https://doi.org/10.2305/IUCN.UK.2018-2.RLTS.T22723542A132167022.en",
+            "cites": "II",
+            "cites_source": "https://cites.org/eng/app/appendices.php"
+          }
+        ],
+        "policy": "Documented statuses only; provisional identity noted; no status inferred for unidentified material."
+      },
+      "context_references": [
+        {
+          "id": "O",
+          "type": "case_source",
+          "label": "[O]",
+          "url": "https://www.gov.br/prf/pt-br/noticias/estaduais/para/2026/janeiro/prf-resgata-aves-silvestres-e-apreende-madeira-ilegal-durante-fiscalizacoes-na-br-155-em-eldorado-dos-carajas-pa"
+        },
+        {
+          "id": "O",
+          "type": "case_source",
+          "label": "[O]",
+          "url": "https://debatecarajas.com.br/page/954/?jet_blog_ajax=1&m=0&nocache=1778891436"
+        },
+        {
+          "id": "S",
+          "type": "scientific_source",
+          "label": "[S]",
+          "url": "https://doi.org/10.1017/S095927091200010X"
+        },
+        {
+          "id": "I",
+          "type": "institutional_source",
+          "label": "[I]",
+          "url": "https://drive.google.com/file/d/1QQK_-oncctx8xQNeR78vGdectD_avYuk/view?usp=drivesdk"
+        },
+        {
+          "id": "T",
+          "type": "technical_source",
+          "label": "[T]",
+          "url": "https://www.fapespa.pa.gov.br/wp-content/uploads/2024/03/Eldorado-do-Carajas.pdf"
+        }
+      ],
+      "context_evidence_audit": {
+        "review_date": "2026-12-08",
+        "categories_present": [
+          "O",
+          "S",
+          "I",
+          "T"
+        ],
+        "no_forced_references": true,
+        "no_route_inference": true,
+        "trade_not_proven": true,
+        "source_case_notes": "Confronto nominal com manifesto; auditoria semântica integral pendente. Coordenadas aproximadas. Ressalvas na contextualização."
+      },
+      "title_pt": "Dois curiós resgatados em Eldorado dos Carajás",
+      "location_label_pt": "Eldorado dos Carajás, PA",
+      "fauna_label_pt": "*Sporophila angolensis* (curió; sin. *Oryzoborus angolensis*)",
+      "taxon_text_pt": "*Sporophila angolensis* (curió; sin. *Oryzoborus angolensis*)",
+      "modal_label_pt": "Terrestre",
+      "quantity_label_pt": "2 indivíduos",
+      "quantity_note_pt": "2 indivíduos",
+      "geographic_note_pt": "Referência aproximada da localidade; não posição exata.",
+      "card_text_pt": "PRF resgata dois curiós em fiscalização de trânsito; venda não comprovada.",
+      "context_pt": "[O] PRF resgata dois curiós em fiscalização de trânsito; venda não comprovada. Data conforme registro TG-H; fonte secundária recuperada confirma duas aves e motocicleta. A madeira pertence a outra fiscalização.\n\n[S | CONTEXTO CIENTÍFICO] No acervo científico do Observatório, o estudo “The live bird trade in Brazil and its conservation implications: an overview” (2013) apresenta o seguinte resultado de pesquisa: Panorama do comércio ilegal de aves vivas no Brasil, com pelo menos 295 espécies registradas. Caracteriza redes e implicações para a conservação e discute fiscalização, demanda e educação. Os números correspondem ao levantamento histórico do artigo. A relação com esta apreensão é apenas temática: o estudo não identifica os indivíduos, o fornecedor, os compradores, o trajeto ou uma rede associada ao fato examinado.\n\n[I | CONTEXTO INSTITUCIONAL] O documento “Análise jurídica do tráfico de animais silvestres no Brasil”, do repositório institucional WCS Brasil, oferece contexto de políticas, normas e respostas ao crime ambiental dentro de seu escopo. Não constitui laudo desta ocorrência nem prova independente de comércio, procedência, licenciamento, associação criminosa ou enquadramento legal definitivo.\n\n[TG-H | LIMITES DA INFERÊNCIA] A constatação factual permanece restrita às fontes [O]. Referências [S] e [I] não convertem guarda, captura ou transporte irregular em tráfico comercial sem evidência direta. Preservar as quantidades e as datas registradas, não inventar rotas e manter a validação editorial e a deduplicação semântica pendentes.",
+      "route_audit_note_pt": "Sem rota confirmada.",
+      "references_text_pt": "[O] https://www.gov.br/prf/pt-br/noticias/estaduais/para/2026/janeiro/prf-resgata-aves-silvestres-e-apreende-madeira-ilegal-durante-fiscalizacoes-na-br-155-em-eldorado-dos-carajas-pa ; [O] https://debatecarajas.com.br/page/954/?jet_blog_ajax=1&m=0&nocache=1778891436 ; [S] https://doi.org/10.1017/S095927091200010X ; [I] https://drive.google.com/file/d/1QQK_-oncctx8xQNeR78vGdectD_avYuk/view?usp=drivesdk ; [T] https://www.fapespa.pa.gov.br/wp-content/uploads/2024/03/Eldorado-do-Carajas.pdf",
+      "title_en": "Two seed-finches rescued in Eldorado dos Carajás",
+      "location_label_en": "Eldorado dos Carajás, PA",
+      "fauna_label_en": "*Sporophila angolensis* (chestnut-bellied seed-finch)",
+      "taxon_text_en": "*Sporophila angolensis* (chestnut-bellied seed-finch)",
+      "modal_label_en": "Land",
+      "quantity_label_en": "2 individuals",
+      "quantity_note_en": "2 individuals",
+      "geographic_note_en": "Approximate locality reference; not exact position.",
+      "card_text_en": "Highway police rescue two seed-finches during a traffic check; no sale established.",
+      "context_en": "[O] Highway police rescue two seed-finches during a traffic check; no sale established. Date from TG-H record; recovered secondary report confirms two birds and motorcycle. Timber belongs to a separate incident.\n\n[S | SCIENTIFIC CONTEXT] The Observatory's scientific collection includes “The live bird trade in Brazil and its conservation implications: an overview” (2013). Its research summary states: Overview of illegal live-bird trade in Brazil, with at least 295 species recorded. It characterizes networks and conservation implications and discusses enforcement, demand and education. The figures refer to the article’s historical dataset. This is thematic background only: the study does not identify the specimens, suppliers, buyers, movements, or an alleged network in this individual incident.\n\n[I | INSTITUTIONAL CONTEXT] “Legal analysis of wildlife trafficking in Brazil”, held in WCS Brazil's institutional collection, provides background on environmental-crime policy, regulation, and responses within the document's scope. It is not a forensic report on this event and does not independently establish trade, provenance, permits, organized networks, or a final legal classification.\n\n[TG-H | EVIDENCE LIMITS] The event-level findings remain confined to [O] sources. [S] and [I] do not turn unlawful possession, capture or carriage into proven commercial trafficking without direct evidence. Preserve reported quantities and dates, infer no routes, and retain pending editorial review and semantic deduplication.",
+      "route_audit_note_en": "No confirmed route.",
+      "references_text_en": "[O] https://www.gov.br/prf/pt-br/noticias/estaduais/para/2026/janeiro/prf-resgata-aves-silvestres-e-apreende-madeira-ilegal-durante-fiscalizacoes-na-br-155-em-eldorado-dos-carajas-pa ; [O] https://debatecarajas.com.br/page/954/?jet_blog_ajax=1&m=0&nocache=1778891436 ; [S] https://doi.org/10.1017/S095927091200010X ; [I] https://drive.google.com/file/d/1QQK_-oncctx8xQNeR78vGdectD_avYuk/view?usp=drivesdk ; [T] https://www.fapespa.pa.gov.br/wp-content/uploads/2024/03/Eldorado-do-Carajas.pdf",
+      "title_es": "Dos semilleros rescatados en Eldorado dos Carajás",
+      "location_label_es": "Eldorado dos Carajás, PA",
+      "fauna_label_es": "*Sporophila angolensis* (semillero ventricastaño)",
+      "taxon_text_es": "*Sporophila angolensis* (semillero ventricastaño)",
+      "modal_label_es": "Terrestre",
+      "quantity_label_es": "2 individuos",
+      "quantity_note_es": "2 individuos",
+      "geographic_note_es": "Referencia aproximada de localidad; no posición exacta.",
+      "card_text_es": "Policía vial rescata dos semilleros durante control; venta no demostrada.",
+      "context_es": "[O] Policía vial rescata dos semilleros durante control; venta no demostrada. Fecha del registro TG-H; fuente secundaria recuperada confirma dos aves y motocicleta. La madera corresponde a otro hecho.\n\n[S | CONTEXTO CIENTÍFICO] El acervo científico del Observatorio incluye “The live bird trade in Brazil and its conservation implications: an overview” (2013). Su resumen de investigación señala: Panorama del comercio ilegal de aves vivas en Brasil, con al menos 295 especies registradas. Caracteriza redes e implicaciones para la conservación y analiza fiscalización, demanda y educación. Las cifras corresponden al levantamiento histórico del artículo. Es solamente contexto temático: el estudio no identifica ejemplares, proveedores, compradores, trayectos ni una red vinculada con este hecho.\n\n[I | CONTEXTO INSTITUCIONAL] “Análisis jurídico del tráfico de fauna silvestre en Brasil”, disponible en el repositorio institucional de WCS Brasil, aporta contexto sobre políticas, normas y respuestas al delito ambiental dentro de su ámbito. No constituye peritaje del caso ni prueba independiente de venta, origen, permisos, redes o calificación jurídica definitiva.\n\n[TG-H | LÍMITES DE INFERENCIA] Los hechos del caso se limitan a las fuentes [O]. Las referencias [S] e [I] no convierten tenencia, captura o transporte irregular en tráfico comercial comprobado sin prueba directa. Conservar cantidades y fechas, no inventar rutas y mantener pendientes la revisión editorial y la deduplicación semántica.",
+      "route_audit_note_es": "Sin ruta confirmada.",
+      "references_text_es": "[O] https://www.gov.br/prf/pt-br/noticias/estaduais/para/2026/janeiro/prf-resgata-aves-silvestres-e-apreende-madeira-ilegal-durante-fiscalizacoes-na-br-155-em-eldorado-dos-carajas-pa ; [O] https://debatecarajas.com.br/page/954/?jet_blog_ajax=1&m=0&nocache=1778891436 ; [S] https://doi.org/10.1017/S095927091200010X ; [I] https://drive.google.com/file/d/1QQK_-oncctx8xQNeR78vGdectD_avYuk/view?usp=drivesdk ; [T] https://www.fapespa.pa.gov.br/wp-content/uploads/2024/03/Eldorado-do-Carajas.pdf",
+      "occurred_at": "2026-01-09T00:00:00Z",
+      "occurred_at_precision": "day"
+    },
+    {
+      "id": "tgh-20261120-mz-maputo-seven-suspected-ivory-pieces",
+      "tgh_record_id": "TG-H-AUDIT-20261120-AF-MZ-MAPUTO-IVORY-007",
+      "status": "VALIDATED",
+      "country": "Moçambique",
+      "country_code": "MZ",
+      "region": "África",
+      "event_date": "2026-11-20",
+      "event_end_date": null,
+      "event_date_precision": "day",
+      "publication_date": "2026-11-23",
+      "publication_date_precision": "day",
+      "date_role": "event_and_publication",
+      "coordinates": {
+        "lat": -25.94363,
+        "lon": 32.6206
+      },
+      "coordinate_precision": "locality_reference_generalized",
+      "georeference_method": "approximate_locality_reference",
+      "is_exact_seizure_position": false,
+      "fauna_groups_aggregated": [
+        "Mamíferos"
+      ],
+      "modal_primary": "Não informado",
+      "quantity_count": 7,
+      "quantity_kind": "wildlife_items",
+      "quantity_qualifier": "exact",
+      "quantity_by_group": {
+        "Mamíferos": 7
+      },
+      "quantity_unassigned": 0,
+      "aggregate_operation": false,
+      "exclude_from_totals": true,
+      "trafficking_evidence_level": "SUSPECTED_TRAFFICKING_NO_CONFIRMED_SALE",
+      "route_audit_status": "NO_DOCUMENTED_ROUTE",
+      "source_label": "www.anac.gov.mz",
+      "source_url": "https://www.anac.gov.mz/sete-pontas-de-marfim-apreendidas-na-posse-de-dois-individuos-na-cidade-de-maputo/",
+      "taxon_text": "Suposto marfim; material e espécie pendentes de perícia",
+      "localization_schema_version": 1,
+      "case_context_status": "PT_EN_ES_OSINT_REVIEWED",
+      "source_reconciliation_status": "TG_H_SOURCE_REOPENED_MANIFEST_REVIEW_2026_12_08",
+      "ingestion_batch": "TG-H-2026-12-08-FINAL",
+      "image_url": null,
+      "image_source_url": null,
+      "image_status": "NOT_VALIDATED",
+      "species_conservation_review": {
+        "review_date": "2026-12-08",
+        "records": [],
+        "policy": "Documented statuses only; provisional identity noted; no status inferred for unidentified material."
+      },
+      "context_references": [
+        {
+          "id": "O",
+          "type": "case_source",
+          "label": "[O]",
+          "url": "https://www.anac.gov.mz/sete-pontas-de-marfim-apreendidas-na-posse-de-dois-individuos-na-cidade-de-maputo/"
+        },
+        {
+          "id": "S",
+          "type": "scientific_source",
+          "label": "[S]",
+          "url": "https://doi.org/10.3389/fevo.2025.1533703"
+        },
+        {
+          "id": "I",
+          "type": "institutional_source",
+          "label": "[I]",
+          "url": "https://drive.google.com/file/d/1yGo2drjUdOnXhE4RFfYwv5mEIya9Z_g1/view?usp=drivesdk"
+        },
+        {
+          "id": "T",
+          "type": "technical_source",
+          "label": "[T]",
+          "url": "https://mapcarta.com/W596178055"
+        }
+      ],
+      "context_evidence_audit": {
+        "review_date": "2026-12-08",
+        "categories_present": [
+          "O",
+          "S",
+          "I",
+          "T"
+        ],
+        "no_forced_references": true,
+        "no_route_inference": true,
+        "trade_not_proven": true,
+        "source_case_notes": "Confronto nominal com manifesto; auditoria semântica integral pendente. Coordenadas aproximadas. Ressalvas na contextualização."
+      },
+      "title_pt": "Sete peças de suposto marfim apreendidas em Maputo",
+      "location_label_pt": "Maputo, Baía Mall",
+      "fauna_label_pt": "Suposto marfim; material e espécie pendentes de perícia",
+      "taxon_text_pt": "Suposto marfim; material e espécie pendentes de perícia",
+      "modal_label_pt": "Não informado",
+      "quantity_label_pt": "7 peças suspeitas",
+      "quantity_note_pt": "7 peças suspeitas",
+      "geographic_note_pt": "Referência aproximada da localidade; não posição exata.",
+      "card_text_pt": "ANAC e SERNIC interceptam sete peças suspeitas em investigação de oferta; perícia pendente.",
+      "context_pt": "[O] ANAC e SERNIC interceptam sete peças suspeitas em investigação de oferta; perícia pendente. ANAC confirma apreensão e investigação de oferta a compradores; não confirma composição do material. Sete peças não equivalem a sete elefantes.\n\n[S | CONTEXTO CIENTÍFICO] No acervo científico do Observatório, o estudo “A mammoth task: stable isotope analyses as a tool to prevent illegal trade of elephant ivory” (2025) apresenta o seguinte resultado de pesquisa: Testa isótopos estáveis como ferramenta forense para distinguir marfim de mamute e de elefante, respondendo a uma brecha de lavagem no comércio de marfim. Explora uma abordagem relativamente rápida e de menor custo para fiscalização. A relação com esta apreensão é apenas temática: o estudo não identifica os indivíduos, o fornecedor, os compradores, o trajeto ou uma rede associada ao fato examinado.\n\n[I | CONTEXTO INSTITUCIONAL] O documento “Policy brief WCS — setembro de 2025”, do repositório institucional WCS Brasil, oferece contexto de políticas, normas e respostas ao crime ambiental dentro de seu escopo. Não constitui laudo desta ocorrência nem prova independente de comércio, procedência, licenciamento, associação criminosa ou enquadramento legal definitivo.\n\n[TG-H | LIMITES DA INFERÊNCIA] A constatação factual permanece restrita às fontes [O]. Referências [S] e [I] não convertem guarda, captura ou transporte irregular em tráfico comercial sem evidência direta. Preservar as quantidades e as datas registradas, não inventar rotas e manter a validação editorial e a deduplicação semântica pendentes. Trata-se de ocorrência histórica: a data de descoberta na triagem não substitui a data do fato.",
+      "route_audit_note_pt": "Sem rota confirmada.",
+      "references_text_pt": "[O] https://www.anac.gov.mz/sete-pontas-de-marfim-apreendidas-na-posse-de-dois-individuos-na-cidade-de-maputo/ ; [S] https://doi.org/10.3389/fevo.2025.1533703 ; [I] https://drive.google.com/file/d/1yGo2drjUdOnXhE4RFfYwv5mEIya9Z_g1/view?usp=drivesdk ; [T] https://mapcarta.com/W596178055",
+      "title_en": "Seven suspected ivory pieces seized in Maputo",
+      "location_label_en": "Maputo, Baía Mall",
+      "fauna_label_en": "Suspected ivory; material and species pending forensic testing",
+      "taxon_text_en": "Suspected ivory; material and species pending forensic testing",
+      "modal_label_en": "Not reported",
+      "quantity_label_en": "7 suspected items",
+      "quantity_note_en": "7 suspected items",
+      "geographic_note_en": "Approximate locality reference; not exact position.",
+      "card_text_en": "Authorities seize seven suspected ivory pieces in a sales investigation; testing pending.",
+      "context_en": "[O] Authorities seize seven suspected ivory pieces in a sales investigation; testing pending. ANAC confirms seizure and investigation of offers to buyers; material composition unconfirmed. Seven pieces do not equal seven elephants.\n\n[S | SCIENTIFIC CONTEXT] The Observatory's scientific collection includes “A mammoth task: stable isotope analyses as a tool to prevent illegal trade of elephant ivory” (2025). Its research summary states: Tests stable isotopes as a forensic tool to distinguish mammoth from elephant ivory, addressing a laundering loophole in the ivory trade. It explores a relatively rapid and lower-cost approach for enforcement. This is thematic background only: the study does not identify the specimens, suppliers, buyers, movements, or an alleged network in this individual incident.\n\n[I | INSTITUTIONAL CONTEXT] “WCS policy brief — September 2025”, held in WCS Brazil's institutional collection, provides background on environmental-crime policy, regulation, and responses within the document's scope. It is not a forensic report on this event and does not independently establish trade, provenance, permits, organized networks, or a final legal classification.\n\n[TG-H | EVIDENCE LIMITS] The event-level findings remain confined to [O] sources. [S] and [I] do not turn unlawful possession, capture or carriage into proven commercial trafficking without direct evidence. Preserve reported quantities and dates, infer no routes, and retain pending editorial review and semantic deduplication. This is a historical incident; its rediscovery date does not replace the event date.",
+      "route_audit_note_en": "No confirmed route.",
+      "references_text_en": "[O] https://www.anac.gov.mz/sete-pontas-de-marfim-apreendidas-na-posse-de-dois-individuos-na-cidade-de-maputo/ ; [S] https://doi.org/10.3389/fevo.2025.1533703 ; [I] https://drive.google.com/file/d/1yGo2drjUdOnXhE4RFfYwv5mEIya9Z_g1/view?usp=drivesdk ; [T] https://mapcarta.com/W596178055",
+      "title_es": "Siete piezas de presunto marfil incautadas en Maputo",
+      "location_label_es": "Maputo, Baía Mall",
+      "fauna_label_es": "Presunto marfil; material y especie pendientes de peritaje",
+      "taxon_text_es": "Presunto marfil; material y especie pendientes de peritaje",
+      "modal_label_es": "No informado",
+      "quantity_label_es": "7 piezas sospechosas",
+      "quantity_note_es": "7 piezas sospechosas",
+      "geographic_note_es": "Referencia aproximada de localidad; no posición exacta.",
+      "card_text_es": "Autoridades incautan siete piezas sospechosas en investigación de oferta; peritaje pendiente.",
+      "context_es": "[O] Autoridades incautan siete piezas sospechosas en investigación de oferta; peritaje pendiente. ANAC confirma incautación e investigación de oferta a compradores; composición no confirmada. Siete piezas no equivalen a siete elefantes.\n\n[S | CONTEXTO CIENTÍFICO] El acervo científico del Observatorio incluye “A mammoth task: stable isotope analyses as a tool to prevent illegal trade of elephant ivory” (2025). Su resumen de investigación señala: Prueba isótopos estables como herramienta forense para diferenciar marfil de mamut y de elefante, abordando una brecha de lavado en el comercio de marfil. Explora un enfoque relativamente rápido y de menor costo para la fiscalización. Es solamente contexto temático: el estudio no identifica ejemplares, proveedores, compradores, trayectos ni una red vinculada con este hecho.\n\n[I | CONTEXTO INSTITUCIONAL] “Informe de políticas WCS — septiembre de 2025”, disponible en el repositorio institucional de WCS Brasil, aporta contexto sobre políticas, normas y respuestas al delito ambiental dentro de su ámbito. No constituye peritaje del caso ni prueba independiente de venta, origen, permisos, redes o calificación jurídica definitiva.\n\n[TG-H | LÍMITES DE INFERENCIA] Los hechos del caso se limitan a las fuentes [O]. Las referencias [S] e [I] no convierten tenencia, captura o transporte irregular en tráfico comercial comprobado sin prueba directa. Conservar cantidades y fechas, no inventar rutas y mantener pendientes la revisión editorial y la deduplicación semántica. Es un hecho histórico: la fecha de redescubrimiento no sustituye la fecha de ocurrencia.",
+      "route_audit_note_es": "Sin ruta confirmada.",
+      "references_text_es": "[O] https://www.anac.gov.mz/sete-pontas-de-marfim-apreendidas-na-posse-de-dois-individuos-na-cidade-de-maputo/ ; [S] https://doi.org/10.3389/fevo.2025.1533703 ; [I] https://drive.google.com/file/d/1yGo2drjUdOnXhE4RFfYwv5mEIya9Z_g1/view?usp=drivesdk ; [T] https://mapcarta.com/W596178055",
+      "occurred_at": "2026-11-20T00:00:00Z",
+      "occurred_at_precision": "day"
+    },
+    {
+      "id": "tgh-20261201-id-lebak-3726-lobster-juveniles",
+      "tgh_record_id": "TG-H-PEND-20261201-AS-ID-BANTEN-BBL3726-001",
+      "status": "VALIDATED",
+      "country": "Indonésia",
+      "country_code": "ID",
+      "region": "Ásia",
+      "event_date": "2026-12-01",
+      "event_end_date": null,
+      "event_date_precision": "day",
+      "publication_date": "2026-12-01",
+      "publication_date_precision": "day",
+      "date_role": "event_and_publication",
+      "coordinates": {
+        "lat": -6.65,
+        "lon": 106
+      },
+      "coordinate_precision": "locality_reference_generalized",
+      "georeference_method": "approximate_locality_reference",
+      "is_exact_seizure_position": false,
+      "fauna_groups_aggregated": [
+        "Crustáceos"
+      ],
+      "modal_primary": "Terrestre",
+      "quantity_count": 3726,
+      "quantity_kind": "animals",
+      "quantity_qualifier": "exact",
+      "quantity_by_group": {
+        "Crustáceos": 3726
+      },
+      "quantity_unassigned": 0,
+      "aggregate_operation": false,
+      "exclude_from_totals": true,
+      "trafficking_evidence_level": "SUSPECTED_TRAFFICKING_NO_CONFIRMED_SALE",
+      "route_audit_status": "NO_DOCUMENTED_ROUTE",
+      "source_label": "karantinaindonesia.go.id",
+      "source_url": "https://karantinaindonesia.go.id/berita/3726-benih-bening-lobster-diamankan-karantina-banten-turut-perkuat-pengawasan-sumber-daya-hayati",
+      "taxon_text": "Juvenis de lagosta; espécie não informada",
+      "localization_schema_version": 1,
+      "case_context_status": "PT_EN_ES_OSINT_REVIEWED",
+      "source_reconciliation_status": "TG_H_SOURCE_REOPENED_MANIFEST_REVIEW_2026_12_08",
+      "ingestion_batch": "TG-H-2026-12-08-FINAL",
+      "image_url": null,
+      "image_source_url": null,
+      "image_status": "NOT_VALIDATED",
+      "species_conservation_review": {
+        "review_date": "2026-12-08",
+        "records": [],
+        "policy": "Documented statuses only; provisional identity noted; no status inferred for unidentified material."
+      },
+      "context_references": [
+        {
+          "id": "O",
+          "type": "case_source",
+          "label": "[O]",
+          "url": "https://karantinaindonesia.go.id/berita/3726-benih-bening-lobster-diamankan-karantina-banten-turut-perkuat-pengawasan-sumber-daya-hayati"
+        },
+        {
+          "id": "S",
+          "type": "scientific_source",
+          "label": "[S]",
+          "url": "https://doi.org/10.1007/s10344-025-01990-9"
+        },
+        {
+          "id": "I",
+          "type": "institutional_source",
+          "label": "[I]",
+          "url": "https://drive.google.com/file/d/1yGo2drjUdOnXhE4RFfYwv5mEIya9Z_g1/view?usp=drivesdk"
+        },
+        {
+          "id": "T",
+          "type": "technical_source",
+          "label": "[T]",
+          "url": "https://banten.bpk.go.id/pemerintah-daerah/kabupaten-lebak-2/"
+        }
+      ],
+      "context_evidence_audit": {
+        "review_date": "2026-12-08",
+        "categories_present": [
+          "O",
+          "S",
+          "I",
+          "T"
+        ],
+        "no_forced_references": true,
+        "no_route_inference": true,
+        "trade_not_proven": true,
+        "source_case_notes": "Confronto nominal com manifesto; auditoria semântica integral pendente. Coordenadas aproximadas. Ressalvas na contextualização."
+      },
+      "title_pt": "3.726 juvenis de lagosta recolhidos em Lebak",
+      "location_label_pt": "Kabupaten Lebak, Banten",
+      "fauna_label_pt": "Juvenis de lagosta; espécie não informada",
+      "taxon_text_pt": "Juvenis de lagosta; espécie não informada",
+      "modal_label_pt": "Terrestre",
+      "quantity_label_pt": "3726 indivíduos",
+      "quantity_note_pt": "3726 indivíduos",
+      "geographic_note_pt": "Referência aproximada da localidade; não posição exata.",
+      "card_text_pt": "Autoridades recolhem 3.726 juvenis; suspeita de saída da província sob investigação.",
+      "context_pt": "[O] Autoridades recolhem 3.726 juvenis; suspeita de saída da província sob investigação. A autoridade confirma recolhimento e 20 amostras incluídas no total. Ausência de licença, comprador e destino não demonstrados. Ponto representa o distrito, não a abordagem.\n\n[S | CONTEXTO CIENTÍFICO] No acervo científico do Observatório, o estudo “A review of the threat of unsustainable wildlife trade to global biodiversity and society” (2025) apresenta o seguinte resultado de pesquisa: Revisa motivações, hotspots e consequências do comércio insustentável de fauna para biodiversidade, bem-estar animal, saúde pública e estabilidade social. Propõe prioridades para legislação, financiamento e pesquisa. A relação com esta apreensão é apenas temática: o estudo não identifica os indivíduos, o fornecedor, os compradores, o trajeto ou uma rede associada ao fato examinado.\n\n[I | CONTEXTO INSTITUCIONAL] O documento “Policy brief WCS — setembro de 2025”, do repositório institucional WCS Brasil, oferece contexto de políticas, normas e respostas ao crime ambiental dentro de seu escopo. Não constitui laudo desta ocorrência nem prova independente de comércio, procedência, licenciamento, associação criminosa ou enquadramento legal definitivo.\n\n[TG-H | LIMITES DA INFERÊNCIA] A constatação factual permanece restrita às fontes [O]. Referências [S] e [I] não convertem guarda, captura ou transporte irregular em tráfico comercial sem evidência direta. Preservar as quantidades e as datas registradas, não inventar rotas e manter a validação editorial e a deduplicação semântica pendentes.",
+      "route_audit_note_pt": "Sem rota confirmada.",
+      "references_text_pt": "[O] https://karantinaindonesia.go.id/berita/3726-benih-bening-lobster-diamankan-karantina-banten-turut-perkuat-pengawasan-sumber-daya-hayati ; [S] https://doi.org/10.1007/s10344-025-01990-9 ; [I] https://drive.google.com/file/d/1yGo2drjUdOnXhE4RFfYwv5mEIya9Z_g1/view?usp=drivesdk ; [T] https://banten.bpk.go.id/pemerintah-daerah/kabupaten-lebak-2/",
+      "title_en": "3,726 lobster juveniles intercepted in Lebak",
+      "location_label_en": "Kabupaten Lebak, Banten",
+      "fauna_label_en": "Lobster juveniles; species unreported",
+      "taxon_text_en": "Lobster juveniles; species unreported",
+      "modal_label_en": "Land",
+      "quantity_label_en": "3726 individuals",
+      "quantity_note_en": "3726 individuals",
+      "geographic_note_en": "Approximate locality reference; not exact position.",
+      "card_text_en": "Authorities intercept 3,726 juveniles; suspected removal from the province under investigation.",
+      "context_en": "[O] Authorities intercept 3,726 juveniles; suspected removal from the province under investigation. Authority confirms interception and 20 samples included in the total. Permit status, buyer and destination not established. Point represents district, not interception site.\n\n[S | SCIENTIFIC CONTEXT] The Observatory's scientific collection includes “A review of the threat of unsustainable wildlife trade to global biodiversity and society” (2025). Its research summary states: Reviews motivations, hotspots and consequences of unsustainable wildlife trade for biodiversity, animal welfare, public health and social stability. It proposes priorities for legislation, financing and research. This is thematic background only: the study does not identify the specimens, suppliers, buyers, movements, or an alleged network in this individual incident.\n\n[I | INSTITUTIONAL CONTEXT] “WCS policy brief — September 2025”, held in WCS Brazil's institutional collection, provides background on environmental-crime policy, regulation, and responses within the document's scope. It is not a forensic report on this event and does not independently establish trade, provenance, permits, organized networks, or a final legal classification.\n\n[TG-H | EVIDENCE LIMITS] The event-level findings remain confined to [O] sources. [S] and [I] do not turn unlawful possession, capture or carriage into proven commercial trafficking without direct evidence. Preserve reported quantities and dates, infer no routes, and retain pending editorial review and semantic deduplication.",
+      "route_audit_note_en": "No confirmed route.",
+      "references_text_en": "[O] https://karantinaindonesia.go.id/berita/3726-benih-bening-lobster-diamankan-karantina-banten-turut-perkuat-pengawasan-sumber-daya-hayati ; [S] https://doi.org/10.1007/s10344-025-01990-9 ; [I] https://drive.google.com/file/d/1yGo2drjUdOnXhE4RFfYwv5mEIya9Z_g1/view?usp=drivesdk ; [T] https://banten.bpk.go.id/pemerintah-daerah/kabupaten-lebak-2/",
+      "title_es": "3.726 juveniles de langosta interceptados en Lebak",
+      "location_label_es": "Kabupaten Lebak, Banten",
+      "fauna_label_es": "Juveniles de langosta; especie no indicada",
+      "taxon_text_es": "Juveniles de langosta; especie no indicada",
+      "modal_label_es": "Terrestre",
+      "quantity_label_es": "3726 individuos",
+      "quantity_note_es": "3726 individuos",
+      "geographic_note_es": "Referencia aproximada de localidad; no posición exacta.",
+      "card_text_es": "Autoridades interceptan 3.726 juveniles; presunta salida provincial bajo investigación.",
+      "context_es": "[O] Autoridades interceptan 3.726 juveniles; presunta salida provincial bajo investigación. Autoridad confirma intervención y 20 muestras incluidas en el total. Permiso, comprador y destino no demostrados. Punto representa distrito, no lugar de intervención.\n\n[S | CONTEXTO CIENTÍFICO] El acervo científico del Observatorio incluye “A review of the threat of unsustainable wildlife trade to global biodiversity and society” (2025). Su resumen de investigación señala: Revisa motivaciones, focos y consecuencias del comercio insostenible de fauna para biodiversidad, bienestar animal, salud pública y estabilidad social. Propone prioridades para legislación, financiación e investigación. Es solamente contexto temático: el estudio no identifica ejemplares, proveedores, compradores, trayectos ni una red vinculada con este hecho.\n\n[I | CONTEXTO INSTITUCIONAL] “Informe de políticas WCS — septiembre de 2025”, disponible en el repositorio institucional de WCS Brasil, aporta contexto sobre políticas, normas y respuestas al delito ambiental dentro de su ámbito. No constituye peritaje del caso ni prueba independiente de venta, origen, permisos, redes o calificación jurídica definitiva.\n\n[TG-H | LÍMITES DE INFERENCIA] Los hechos del caso se limitan a las fuentes [O]. Las referencias [S] e [I] no convierten tenencia, captura o transporte irregular en tráfico comercial comprobado sin prueba directa. Conservar cantidades y fechas, no inventar rutas y mantener pendientes la revisión editorial y la deduplicación semántica.",
+      "route_audit_note_es": "Sin ruta confirmada.",
+      "references_text_es": "[O] https://karantinaindonesia.go.id/berita/3726-benih-bening-lobster-diamankan-karantina-banten-turut-perkuat-pengawasan-sumber-daya-hayati ; [S] https://doi.org/10.1007/s10344-025-01990-9 ; [I] https://drive.google.com/file/d/1yGo2drjUdOnXhE4RFfYwv5mEIya9Z_g1/view?usp=drivesdk ; [T] https://banten.bpk.go.id/pemerintah-daerah/kabupaten-lebak-2/",
+      "occurred_at": "2026-12-01T00:00:00Z",
+      "occurred_at_precision": "day"
+    },
+    {
+      "id": "tgh-20261205-in-harirampur-144-flapshell-turtles",
+      "tgh_record_id": "TG-H-20261205-AS-IN-WB-DINAJPUR144-003",
+      "status": "VALIDATED",
+      "country": "Índia",
+      "country_code": "IN",
+      "region": "Ásia",
+      "event_date": "2026-12-05",
+      "event_end_date": null,
+      "event_date_precision": "day",
+      "publication_date": "2026-12-05",
+      "publication_date_precision": "day",
+      "date_role": "event_and_publication",
+      "coordinates": {
+        "lat": 25.3728,
+        "lon": 88.2656
+      },
+      "coordinate_precision": "locality_reference_generalized",
+      "georeference_method": "approximate_locality_reference",
+      "is_exact_seizure_position": false,
+      "fauna_groups_aggregated": [
+        "Répteis"
+      ],
+      "modal_primary": "Terrestre",
+      "quantity_count": 144,
+      "quantity_kind": "animals",
+      "quantity_qualifier": "exact",
+      "quantity_by_group": {
+        "Répteis": 144
+      },
+      "quantity_unassigned": 0,
+      "aggregate_operation": false,
+      "exclude_from_totals": true,
+      "trafficking_evidence_level": "SUSPECTED_TRAFFICKING_NO_CONFIRMED_SALE",
+      "route_audit_status": "NO_DOCUMENTED_ROUTE",
+      "source_label": "www.ind24.tv",
+      "source_url": "https://www.ind24.tv/west-bengal/dakshin-dinajpur-144-indian-flapshell-turtles-seized",
+      "taxon_text": "*Lissemys punctata* (identificação reportada)",
+      "localization_schema_version": 1,
+      "case_context_status": "PT_EN_ES_OSINT_REVIEWED",
+      "source_reconciliation_status": "TG_H_SOURCE_REOPENED_MANIFEST_REVIEW_2026_12_08",
+      "ingestion_batch": "TG-H-2026-12-08-FINAL",
+      "image_url": null,
+      "image_source_url": null,
+      "image_status": "NOT_VALIDATED",
+      "species_conservation_review": {
+        "review_date": "2026-12-08",
+        "records": [
+          {
+            "name": "Lissemys punctata",
+            "iucn": "VU",
+            "iucn_source": "https://doi.org/10.2305/IUCN.UK.2021-1.RLTS.T123802477A3008930.en",
+            "cites": "II",
+            "cites_source": "https://itis.gov/servlet/SingleRpt/SingleRpt?print_version=PRT&search_topic=TSN&search_value=949472&source=to_print"
+          }
+        ],
+        "policy": "Documented statuses only; provisional identity noted; no status inferred for unidentified material."
+      },
+      "context_references": [
+        {
+          "id": "O",
+          "type": "case_source",
+          "label": "[O]",
+          "url": "https://www.ind24.tv/west-bengal/dakshin-dinajpur-144-indian-flapshell-turtles-seized"
+        },
+        {
+          "id": "O",
+          "type": "case_source",
+          "label": "[O]",
+          "url": "https://nitter.cf/spdakshin/status/2129273609080422426"
+        },
+        {
+          "id": "S",
+          "type": "scientific_source",
+          "label": "[S]",
+          "url": "https://doi.org/10.1002/jwmg.70141"
+        },
+        {
+          "id": "I",
+          "type": "institutional_source",
+          "label": "[I]",
+          "url": "https://drive.google.com/file/d/1yGo2drjUdOnXhE4RFfYwv5mEIya9Z_g1/view?usp=drivesdk"
+        },
+        {
+          "id": "T",
+          "type": "technical_source",
+          "label": "[T]",
+          "url": "https://www.iucnredlist.org/"
+        },
+        {
+          "id": "T",
+          "type": "technical_source",
+          "label": "[T]",
+          "url": "https://cites.org/eng/app/appendices.php"
+        },
+        {
+          "id": "T",
+          "type": "technical_source",
+          "label": "[T]",
+          "url": "https://www.cms.int/"
+        },
+        {
+          "id": "T",
+          "type": "technical_source",
+          "label": "[T]",
+          "url": "https://www.mapsofindia.com/villages/west-bengal/dakshin-dinajpur/harirampur/harirampur.html"
+        }
+      ],
+      "context_evidence_audit": {
+        "review_date": "2026-12-08",
+        "categories_present": [
+          "O",
+          "S",
+          "I",
+          "T"
+        ],
+        "no_forced_references": true,
+        "no_route_inference": true,
+        "trade_not_proven": true,
+        "source_case_notes": "Confronto nominal com manifesto; auditoria semântica integral pendente. Coordenadas aproximadas. Ressalvas na contextualização."
+      },
+      "title_pt": "144 tartarugas interceptadas em Harirampur",
+      "location_label_pt": "Harirampur, Dakshin Dinajpur",
+      "fauna_label_pt": "*Lissemys punctata* (identificação reportada)",
+      "taxon_text_pt": "*Lissemys punctata* (identificação reportada)",
+      "modal_label_pt": "Terrestre",
+      "quantity_label_pt": "144 indivíduos",
+      "quantity_note_pt": "144 indivíduos",
+      "geographic_note_pt": "Referência aproximada da localidade; não posição exata.",
+      "card_text_pt": "Polícia intercepta 144 quelônios; possível destinação alimentar sob investigação.",
+      "context_pt": "[O] Polícia intercepta 144 quelônios; possível destinação alimentar sob investigação. Publicação atribuída à polícia distrital corrobora data, quantidade e identificação reportada. Consumo ilegal é hipótese, não venda confirmada.\n\n[S | CONTEXTO CIENTÍFICO] Estudo do acervo científico do Observatório: “Combating the illegal turtle trade using chemical markers” (2026). Síntese: Testa marcadores químicos e isotópicos para diferenciar quelônios retirados da natureza daqueles de cativeiro. É análise geral do fenômeno; não comprova elo direto entre seus dados e os suspeitos ou espécimes deste caso.\n\n[I | CONTEXTO INSTITUCIONAL] O policy brief internacional da WCS (2025), catalogado no acervo institucional do Observatório, fornece quadro de referência para coordenação de fiscalização, legislação e combate ao crime ambiental. Sua menção NÃO representa confirmação independente desta ocorrência, da origem dos animais ou da participação de uma organização criminosa.\n\n[C] Se confirmado Lissemys punctata: IUCN VU (avaliação 2018, publicada 2021), CITES II (registro taxonômico ITIS/TFTSG); CMS não verificado. Aplicação depende de identificação dos 144 espécimes.\n\n[D | LIMITES TG-H] Sem inferir fornecedor, rede, rota além da documentada ou desfecho judicial; fontes S/I são contexto e não provas do evento. Registro para validação editorial; não publicado.",
+      "route_audit_note_pt": "Sem rota confirmada.",
+      "references_text_pt": "[O] https://www.ind24.tv/west-bengal/dakshin-dinajpur-144-indian-flapshell-turtles-seized ; [O] https://nitter.cf/spdakshin/status/2129273609080422426 ; [S] https://doi.org/10.1002/jwmg.70141 ; [I] https://drive.google.com/file/d/1yGo2drjUdOnXhE4RFfYwv5mEIya9Z_g1/view?usp=drivesdk ; [T] https://www.iucnredlist.org/ ; [T] https://cites.org/eng/app/appendices.php ; [T] https://www.cms.int/ ; [T] https://www.mapsofindia.com/villages/west-bengal/dakshin-dinajpur/harirampur/harirampur.html",
+      "title_en": "144 turtles intercepted in Harirampur",
+      "location_label_en": "Harirampur, Dakshin Dinajpur",
+      "fauna_label_en": "*Lissemys punctata* (reported identification)",
+      "taxon_text_en": "*Lissemys punctata* (reported identification)",
+      "modal_label_en": "Land",
+      "quantity_label_en": "144 individuals",
+      "quantity_note_en": "144 individuals",
+      "geographic_note_en": "Approximate locality reference; not exact position.",
+      "card_text_en": "Police intercept 144 turtles; suspected food-market destination under investigation.",
+      "context_en": "[O] Police intercept 144 turtles; suspected food-market destination under investigation. Post attributed to district police corroborates date, count and reported identity. Illegal consumption is alleged, not a confirmed sale.\n\n[S | SCIENTIFIC CONTEXT] Observatory scientific-repository study: “Combating the illegal turtle trade using chemical markers” (2026). Summary: Research concerning forensics and traceability in north america, relevant to wildlife trade surveillance, enforcement and conservation. It provides general context, not direct evidence linking the study to these specimens or suspects.\n\n[I | INSTITUTIONAL CONTEXT] The WCS international environmental-crime policy brief (2025), held in the Observatory's institutional collection, provides a reference for enforcement coordination, regulation and environmental-crime responses. It does NOT independently verify this incident, the animals' origins or involvement by an organized criminal group.\n\n[C] If identified as Lissemys punctata: IUCN VU (2018 assessment, published 2021), CITES II (ITIS/TFTSG taxonomy); CMS unverified. Do not assign this to all 144 without species confirmation.\n\n[D | TG-H LIMITS] Do not infer suppliers, networks, travel beyond documented segments, or judicial outcomes. S/I are background, not event evidence. Pending editorial review; not published.",
+      "route_audit_note_en": "No confirmed route.",
+      "references_text_en": "[O] https://www.ind24.tv/west-bengal/dakshin-dinajpur-144-indian-flapshell-turtles-seized ; [O] https://nitter.cf/spdakshin/status/2129273609080422426 ; [S] https://doi.org/10.1002/jwmg.70141 ; [I] https://drive.google.com/file/d/1yGo2drjUdOnXhE4RFfYwv5mEIya9Z_g1/view?usp=drivesdk ; [T] https://www.iucnredlist.org/ ; [T] https://cites.org/eng/app/appendices.php ; [T] https://www.cms.int/ ; [T] https://www.mapsofindia.com/villages/west-bengal/dakshin-dinajpur/harirampur/harirampur.html",
+      "title_es": "144 tortugas interceptadas en Harirampur",
+      "location_label_es": "Harirampur, Dakshin Dinajpur",
+      "fauna_label_es": "*Lissemys punctata* (identificación reportada)",
+      "taxon_text_es": "*Lissemys punctata* (identificación reportada)",
+      "modal_label_es": "Terrestre",
+      "quantity_label_es": "144 individuos",
+      "quantity_note_es": "144 individuos",
+      "geographic_note_es": "Referencia aproximada de localidad; no posición exacta.",
+      "card_text_es": "Policía intercepta 144 tortugas; posible destino alimentario bajo investigación.",
+      "context_es": "[O] Policía intercepta 144 tortugas; posible destino alimentario bajo investigación. Publicación atribuida a policía distrital corrobora fecha, cantidad e identificación reportada. Consumo ilegal es hipótesis, no venta confirmada.\n\n[S | CONTEXTO CIENTÍFICO] Estudio del repositorio científico del Observatorio: “Combating the illegal turtle trade using chemical markers” (2026). Resumen: Investigación sobre peritaje y trazabilidad en américa del norte, pertinente para el monitoreo del comercio de fauna, la fiscalización y la conservación. Ofrece contexto general, no prueba directa de conexión con los ejemplares o sospechosos.\n\n[I | CONTEXTO INSTITUCIONAL] El informe de políticas internacional de WCS (2025), integrado en el acervo institucional del Observatorio, aporta contexto de coordinación institucional, regulación y lucha contra el delito ambiental. NO verifica de forma independiente el caso, el origen de los animales ni la actuación de un grupo criminal organizado.\n\n[C] Si se confirma Lissemys punctata: IUCN VU (evaluación 2018, publicada 2021), CITES II (ITIS/TFTSG); CMS no verificada. La asignación a los 144 requiere identificación específica.\n\n[D | LÍMITES TG-H] No inferir proveedores, redes, trayectos fuera de los acreditados ni resultados judiciales. S/I son contexto, no prueba del caso. Pendiente de revisión editorial; sin publicar.",
+      "route_audit_note_es": "Sin ruta confirmada.",
+      "references_text_es": "[O] https://www.ind24.tv/west-bengal/dakshin-dinajpur-144-indian-flapshell-turtles-seized ; [O] https://nitter.cf/spdakshin/status/2129273609080422426 ; [S] https://doi.org/10.1002/jwmg.70141 ; [I] https://drive.google.com/file/d/1yGo2drjUdOnXhE4RFfYwv5mEIya9Z_g1/view?usp=drivesdk ; [T] https://www.iucnredlist.org/ ; [T] https://cites.org/eng/app/appendices.php ; [T] https://www.cms.int/ ; [T] https://www.mapsofindia.com/villages/west-bengal/dakshin-dinajpur/harirampur/harirampur.html",
+      "occurred_at": "2026-12-05T00:00:00Z",
+      "occurred_at_precision": "day"
+    },
+    {
+      "id": "tgh-20261207-ir-tehran-two-saker-falcons",
+      "tgh_record_id": "TG-H-20261207-AS-IR-TEHRAN2SAKER-006",
+      "status": "VALIDATED",
+      "country": "Irã",
+      "country_code": "IR",
+      "region": "Ásia",
+      "event_date": null,
+      "event_end_date": null,
+      "event_date_precision": "unknown",
+      "publication_date": "2026-12-07",
+      "publication_date_precision": "day",
+      "date_role": "publication_only",
+      "coordinates": {
+        "lat": 35.76,
+        "lon": 51.33
+      },
+      "coordinate_precision": "locality_reference_generalized",
+      "georeference_method": "approximate_locality_reference",
+      "is_exact_seizure_position": false,
+      "fauna_groups_aggregated": [
+        "Aves"
+      ],
+      "modal_primary": "Não informado",
+      "quantity_count": 2,
+      "quantity_kind": "animals",
+      "quantity_qualifier": "exact",
+      "quantity_by_group": {
+        "Aves": 2
+      },
+      "quantity_unassigned": 0,
+      "aggregate_operation": false,
+      "exclude_from_totals": false,
+      "trafficking_evidence_level": "DIRECT_OR_INVESTIGATED_COMMERCIAL_INTENT",
+      "route_audit_status": "NO_DOCUMENTED_ROUTE",
+      "source_label": "wona.ir",
+      "source_url": "https://wona.ir/news/29rfyd1hth/%D8%AF%D8%B3%D8%AA%DA%AF%DB%8C%D8%B1%DB%8C-%D9%82%D8%A7%DA%86%D8%A7%D9%82%DA%86%DB%8C-%D9%BE%D8%B1%D9%86%D8%AF%DA%AF%D8%A7%D9%86-%D8%B4%DA%A9%D8%A7%D8%B1%DB%8C-%D8%AF%D8%B1-%D8%AA%D9%87%D8%B1%D8%A7%D9%86-%D8%A8%D8%A7-%DA%A9%D8%B4%D9%81-2-%D8%A8%D9%87%D9%84%D9%87-%D8%A8%D8%A7%D9%84%D8%A7%D8%A8%D8%A7%D9%86",
+      "taxon_text": "*Falco cherrug* (falcão-sacre; identificação pelo nome reportado)",
+      "localization_schema_version": 1,
+      "case_context_status": "PT_EN_ES_OSINT_REVIEWED",
+      "source_reconciliation_status": "TG_H_SOURCE_REOPENED_MANIFEST_REVIEW_2026_12_08",
+      "ingestion_batch": "TG-H-2026-12-08-FINAL",
+      "image_url": null,
+      "image_source_url": null,
+      "image_status": "NOT_VALIDATED",
+      "species_conservation_review": {
+        "review_date": "2026-12-08",
+        "records": [
+          {
+            "name": "Falco cherrug",
+            "iucn": "EN",
+            "iucn_source": "https://www.cms.int/species/falco-cherrug",
+            "cms": "I/II",
+            "cms_source": "https://www.cms.int/species/falco-cherrug",
+            "cites": "II",
+            "cites_source": "https://data.jncc.gov.uk/data/7b37cf8b-768d-4923-893f-53c2886404b0/JNCC-Report-381-FINAL-WEB.pdf"
+          }
+        ],
+        "policy": "Documented statuses only; provisional identity noted; no status inferred for unidentified material."
+      },
+      "context_references": [
+        {
+          "id": "O",
+          "type": "case_source",
+          "label": "[O]",
+          "url": "https://wona.ir/news/29rfyd1hth/%D8%AF%D8%B3%D8%AA%DA%AF%DB%8C%D8%B1%DB%8C-%D9%82%D8%A7%DA%86%D8%A7%D9%82%DA%86%DB%8C-%D9%BE%D8%B1%D9%86%D8%AF%DA%AF%D8%A7%D9%86-%D8%B4%DA%A9%D8%A7%D8%B1%DB%8C-%D8%AF%D8%B1-%D8%AA%D9%87%D8%B1%D8%A7%D9%86-%D8%A8%D8%A7-%DA%A9%D8%B4%D9%81-2-%D8%A8%D9%87%D9%84%D9%87-%D8%A8%D8%A7%D9%84%D8%A7%D8%A8%D8%A7%D9%86"
+        },
+        {
+          "id": "O",
+          "type": "case_source",
+          "label": "[O]",
+          "url": "https://s4.soumashop.ir/news/7035545/"
+        },
+        {
+          "id": "S",
+          "type": "scientific_source",
+          "label": "[S]",
+          "url": "https://doi.org/10.1007/s12117-026-09588-6"
+        },
+        {
+          "id": "I",
+          "type": "institutional_source",
+          "label": "[I]",
+          "url": "https://drive.google.com/file/d/1yGo2drjUdOnXhE4RFfYwv5mEIya9Z_g1/view?usp=drivesdk"
+        },
+        {
+          "id": "T",
+          "type": "technical_source",
+          "label": "[T]",
+          "url": "https://www.iucnredlist.org/"
+        },
+        {
+          "id": "T",
+          "type": "technical_source",
+          "label": "[T]",
+          "url": "https://cites.org/eng/app/appendices.php"
+        },
+        {
+          "id": "T",
+          "type": "technical_source",
+          "label": "[T]",
+          "url": "https://www.cms.int/"
+        }
+      ],
+      "context_evidence_audit": {
+        "review_date": "2026-12-08",
+        "categories_present": [
+          "O",
+          "S",
+          "I",
+          "T"
+        ],
+        "no_forced_references": true,
+        "no_route_inference": true,
+        "trade_not_proven": false,
+        "source_case_notes": "Confronto nominal com manifesto; auditoria semântica integral pendente. Coordenadas aproximadas. Ressalvas na contextualização."
+      },
+      "title_pt": "Dois falcões-sacre apreendidos em Teerã",
+      "location_label_pt": "Teerã (Pounak)",
+      "fauna_label_pt": "*Falco cherrug* (falcão-sacre; identificação pelo nome reportado)",
+      "taxon_text_pt": "*Falco cherrug* (falcão-sacre; identificação pelo nome reportado)",
+      "modal_label_pt": "Não informado",
+      "quantity_label_pt": "2 indivíduos",
+      "quantity_note_pt": "2 indivíduos",
+      "geographic_note_pt": "Referência aproximada da localidade; não posição exata.",
+      "card_text_pt": "Guarda ambiental recupera dois falcões em investigação de comércio clandestino.",
+      "context_pt": "[O] Guarda ambiental recupera dois falcões em investigação de comércio clandestino. Mehr reproduz declaração de autoridade em 07/12; data exata da apreensão não informada. 54 capuzes são acessórios, não animais; aves encaminhadas à reabilitação.\n\n[S | CONTEXTO CIENTÍFICO] Estudo do acervo científico do Observatório: “Countering organised wildlife trafficking: insights from law enforcement personnel on challenges and opportunities” (2026). Síntese: Baseia-se em entrevistas com 112 profissionais de fiscalização e especialistas para identificar desafios e oportunidades no enfrentamento ao tráfico organizado de fauna. Aborda cooperação, corrupção, capacidade institucional e convergência criminal. É análise geral do fenômeno; não comprova elo direto entre seus dados e os suspeitos ou espécimes deste caso.\n\n[I | CONTEXTO INSTITUCIONAL] O policy brief internacional da WCS (2025), catalogado no acervo institucional do Observatório, fornece quadro de referência para coordenação de fiscalização, legislação e combate ao crime ambiental. Sua menção NÃO representa confirmação independente desta ocorrência, da origem dos animais ou da participação de uma organização criminosa.\n\n[C] Falco cherrug: IUCN EN (2021); CITES II; CMS I e II (conforme portal CMS), com particularidade: população da Mongólia no Apêndice II em vez do I. Não há evidência de que as aves tenham vindo da Mongólia.\n\n[D | LIMITES TG-H] Sem inferir fornecedor, rede, rota além da documentada ou desfecho judicial; fontes S/I são contexto e não provas do evento. Registro para validação editorial; não publicado.",
+      "route_audit_note_pt": "Sem rota confirmada.",
+      "references_text_pt": "[O] https://wona.ir/news/29rfyd1hth/%D8%AF%D8%B3%D8%AA%DA%AF%DB%8C%D8%B1%DB%8C-%D9%82%D8%A7%DA%86%D8%A7%D9%82%DA%86%DB%8C-%D9%BE%D8%B1%D9%86%D8%AF%DA%AF%D8%A7%D9%86-%D8%B4%DA%A9%D8%A7%D8%B1%DB%8C-%D8%AF%D8%B1-%D8%AA%D9%87%D8%B1%D8%A7%D9%86-%D8%A8%D8%A7-%DA%A9%D8%B4%D9%81-2-%D8%A8%D9%87%D9%84%D9%87-%D8%A8%D8%A7%D9%84%D8%A7%D8%A8%D8%A7%D9%86 ; [O] https://s4.soumashop.ir/news/7035545/ ; [S] https://doi.org/10.1007/s12117-026-09588-6 ; [I] https://drive.google.com/file/d/1yGo2drjUdOnXhE4RFfYwv5mEIya9Z_g1/view?usp=drivesdk ; [T] https://www.iucnredlist.org/ ; [T] https://cites.org/eng/app/appendices.php ; [T] https://www.cms.int/",
+      "title_en": "Two saker falcons seized in Tehran",
+      "location_label_en": "Teerã (Pounak)",
+      "fauna_label_en": "*Falco cherrug* (saker falcon; reported common name)",
+      "taxon_text_en": "*Falco cherrug* (saker falcon; reported common name)",
+      "modal_label_en": "Not reported",
+      "quantity_label_en": "2 individuals",
+      "quantity_note_en": "2 individuals",
+      "geographic_note_en": "Approximate locality reference; not exact position.",
+      "card_text_en": "Environmental guards recover two falcons in suspected illegal trade investigation.",
+      "context_en": "[O] Environmental guards recover two falcons in suspected illegal trade investigation. Mehr reports an official statement on 7 December; seizure date unspecified. 54 hoods are accessories, not animals; birds transferred for rehabilitation.\n\n[S | SCIENTIFIC CONTEXT] Observatory scientific-repository study: “Countering organised wildlife trafficking: insights from law enforcement personnel on challenges and opportunities” (2026). Summary: Draws on interviews with 112 enforcement personnel and experts to identify challenges and opportunities in countering organized wildlife trafficking. It addresses cooperation, corruption, institutional capacity and crime convergence. It provides general context, not direct evidence linking the study to these specimens or suspects.\n\n[I | INSTITUTIONAL CONTEXT] The WCS international environmental-crime policy brief (2025), held in the Observatory's institutional collection, provides a reference for enforcement coordination, regulation and environmental-crime responses. It does NOT independently verify this incident, the animals' origins or involvement by an organized criminal group.\n\n[C] Falco cherrug: IUCN EN (2021), CITES II, CMS Appendices I and II (the Mongolian population has an Appendix-II exception). There is no evidence that these birds came from Mongolia.\n\n[D | TG-H LIMITS] Do not infer suppliers, networks, travel beyond documented segments, or judicial outcomes. S/I are background, not event evidence. Pending editorial review; not published.",
+      "route_audit_note_en": "No confirmed route.",
+      "references_text_en": "[O] https://wona.ir/news/29rfyd1hth/%D8%AF%D8%B3%D8%AA%DA%AF%DB%8C%D8%B1%DB%8C-%D9%82%D8%A7%DA%86%D8%A7%D9%82%DA%86%DB%8C-%D9%BE%D8%B1%D9%86%D8%AF%DA%AF%D8%A7%D9%86-%D8%B4%DA%A9%D8%A7%D8%B1%DB%8C-%D8%AF%D8%B1-%D8%AA%D9%87%D8%B1%D8%A7%D9%86-%D8%A8%D8%A7-%DA%A9%D8%B4%D9%81-2-%D8%A8%D9%87%D9%84%D9%87-%D8%A8%D8%A7%D9%84%D8%A7%D8%A8%D8%A7%D9%86 ; [O] https://s4.soumashop.ir/news/7035545/ ; [S] https://doi.org/10.1007/s12117-026-09588-6 ; [I] https://drive.google.com/file/d/1yGo2drjUdOnXhE4RFfYwv5mEIya9Z_g1/view?usp=drivesdk ; [T] https://www.iucnredlist.org/ ; [T] https://cites.org/eng/app/appendices.php ; [T] https://www.cms.int/",
+      "title_es": "Dos halcones sacres incautados en Teherán",
+      "location_label_es": "Teerã (Pounak)",
+      "fauna_label_es": "*Falco cherrug* (halcón sacre; nombre común reportado)",
+      "taxon_text_es": "*Falco cherrug* (halcón sacre; nombre común reportado)",
+      "modal_label_es": "No informado",
+      "quantity_label_es": "2 individuos",
+      "quantity_note_es": "2 individuos",
+      "geographic_note_es": "Referencia aproximada de localidad; no posición exacta.",
+      "card_text_es": "Guardia ambiental recupera dos halcones en investigación de comercio clandestino.",
+      "context_es": "[O] Guardia ambiental recupera dos halcones en investigación de comercio clandestino. Mehr reproduce declaración oficial el 07/12; fecha exacta no indicada. 54 caperuzas son accesorios, no animales; aves trasladadas a rehabilitación.\n\n[S | CONTEXTO CIENTÍFICO] Estudio del repositorio científico del Observatorio: “Countering organised wildlife trafficking: insights from law enforcement personnel on challenges and opportunities” (2026). Resumen: Se basa en entrevistas con 112 profesionales de control y expertos para identificar desafíos y oportunidades frente al tráfico organizado de fauna. Aborda cooperación, corrupción, capacidad institucional y convergencia criminal. Ofrece contexto general, no prueba directa de conexión con los ejemplares o sospechosos.\n\n[I | CONTEXTO INSTITUCIONAL] El informe de políticas internacional de WCS (2025), integrado en el acervo institucional del Observatorio, aporta contexto de coordinación institucional, regulación y lucha contra el delito ambiental. NO verifica de forma independiente el caso, el origen de los animales ni la actuación de un grupo criminal organizado.\n\n[C] Falco cherrug: IUCN EN (2021), CITES II, CMS Apéndices I y II (excepción para la población de Mongolia, Apéndice II). No hay prueba de procedencia mongola.\n\n[D | LÍMITES TG-H] No inferir proveedores, redes, trayectos fuera de los acreditados ni resultados judiciales. S/I son contexto, no prueba del caso. Pendiente de revisión editorial; sin publicar.",
+      "route_audit_note_es": "Sin ruta confirmada.",
+      "references_text_es": "[O] https://wona.ir/news/29rfyd1hth/%D8%AF%D8%B3%D8%AA%DA%AF%DB%8C%D8%B1%DB%8C-%D9%82%D8%A7%DA%86%D8%A7%D9%82%DA%86%DB%8C-%D9%BE%D8%B1%D9%86%D8%AF%DA%AF%D8%A7%D9%86-%D8%B4%DA%A9%D8%A7%D8%B1%DB%8C-%D8%AF%D8%B1-%D8%AA%D9%87%D8%B1%D8%A7%D9%86-%D8%A8%D8%A7-%DA%A9%D8%B4%D9%81-2-%D8%A8%D9%87%D9%84%D9%87-%D8%A8%D8%A7%D9%84%D8%A7%D8%A8%D8%A7%D9%86 ; [O] https://s4.soumashop.ir/news/7035545/ ; [S] https://doi.org/10.1007/s12117-026-09588-6 ; [I] https://drive.google.com/file/d/1yGo2drjUdOnXhE4RFfYwv5mEIya9Z_g1/view?usp=drivesdk ; [T] https://www.iucnredlist.org/ ; [T] https://cites.org/eng/app/appendices.php ; [T] https://www.cms.int/",
+      "occurred_at": null,
+      "occurred_at_precision": "unknown"
+    },
+    {
+      "id": "tgh-20261208-bataan-nine-cockatiels",
+      "tgh_record_id": "TG-H-PEND-20261208-AS-PH-BATAAN9COCKATIELS-001",
+      "status": "VALIDATED",
+      "country": "Filipinas",
+      "country_code": "PH",
+      "region": "Ásia",
+      "event_date": null,
+      "event_end_date": null,
+      "event_date_precision": "unknown",
+      "publication_date": "2026-12-08",
+      "publication_date_precision": "day",
+      "date_role": "publication_only",
+      "coordinates": {
+        "lat": 14.43,
+        "lon": 120.49
+      },
+      "coordinate_precision": "generalized_locality_reference",
+      "georeference_method": "municipality_or_port_reference",
+      "is_exact_seizure_position": false,
+      "fauna_groups_aggregated": [
+        "Aves"
+      ],
+      "modal_primary": "Não informado",
+      "quantity_count": 9,
+      "quantity_kind": "animals",
+      "quantity_qualifier": "exact",
+      "quantity_by_group": {
+        "Aves": 9
+      },
+      "quantity_unassigned": 0,
+      "aggregate_operation": false,
+      "exclude_from_totals": true,
+      "trafficking_evidence_level": "TRADE_NOT_PROVEN_OR_PENDING",
+      "route_audit_status": "NO_DOCUMENTED_ROUTE",
+      "source_label": "angpahayaganph.com",
+      "source_url": "https://angpahayaganph.com/2026/12/08/denr-takes-custody-of-nine-cockatiels-rescued-in-bataan-wildlife-operation/",
+      "taxon_text": "9 calopsitas (*Nymphicus hollandicus*), identificação expressa no comunicado do DENR",
+      "localization_schema_version": 1,
+      "case_context_status": "PT_EN_ES_OSINT_REVIEWED",
+      "source_reconciliation_status": "TG_H_MANIFEST_PLACE_DATE_QUANTITY_REVIEW_2026_12_08",
+      "ingestion_batch": "TG-H-2026-12-08-USER_PUBLICATION_REQUEST",
+      "image_url": null,
+      "image_source_url": null,
+      "image_status": "NOT_VALIDATED",
+      "species_conservation_review": {
+        "review_date": "2026-12-08",
+        "records": [],
+        "policy": "Species statuses are conditional; see localized contexts and sources."
+      },
+      "context_references": [
+        {
+          "id": "O",
+          "type": "case_source",
+          "label": "[O]",
+          "url": "https://angpahayaganph.com/2026/12/08/denr-takes-custody-of-nine-cockatiels-rescued-in-bataan-wildlife-operation/"
+        },
+        {
+          "id": "O",
+          "type": "case_source",
+          "label": "[O]",
+          "url": "https://kuryentenews.com/article/bataan-denr-takes-custody-of-9-seized-cockatiels-86324"
+        },
+        {
+          "id": "S",
+          "type": "scientific_source",
+          "label": "[S]",
+          "url": "https://doi.org/10.1007/s10344-025-01990-9"
+        },
+        {
+          "id": "I",
+          "type": "institutional_source",
+          "label": "[I]",
+          "url": "https://drive.google.com/file/d/1yGo2drjUdOnXhE4RFfYwv5mEIya9Z_g1/view"
+        },
+        {
+          "id": "T",
+          "type": "technical_source",
+          "label": "[T]",
+          "url": "https://doi.org/10.2305/IUCN.UK.2018-2.RLTS.T22684828A132056250.en"
+        },
+        {
+          "id": "T",
+          "type": "technical_source",
+          "label": "[T]",
+          "url": "https://cites.org/eng/app/appendices.php"
+        },
+        {
+          "id": "T",
+          "type": "technical_source",
+          "label": "[T]",
+          "url": "https://www.cms.int/es/node/342"
+        }
+      ],
+      "context_evidence_audit": {
+        "review_date": "2026-12-08",
+        "categories_present": [
+          "O",
+          "S",
+          "I",
+          "T"
+        ],
+        "no_forced_references": true,
+        "no_route_inference": true,
+        "trade_not_proven": true,
+        "source_case_notes": "Contextualized record; publication authorized, evidence limits and exclusion from totals preserved."
+      },
+      "title_pt": "Nove calopsitas apreendidas em Bataan",
+      "location_label_pt": "Mariveles, Bataan, Filipinas",
+      "fauna_label_pt": "Aves",
+      "taxon_text_pt": "9 calopsitas (*Nymphicus hollandicus*), identificação expressa no comunicado do DENR",
+      "modal_label_pt": "Não informado",
+      "quantity_label_pt": "9 calopsitas",
+      "quantity_note_pt": "9 calopsitas",
+      "geographic_note_pt": "Localização aproximada; nenhuma rota de tráfico inferida.",
+      "card_text_pt": "Nove calopsitas apreendidas em Bataan. 9 calopsitas.",
+      "context_pt": "[O | OBSERVADO] Em comunicado do DENR Central Luzon divulgado pela imprensa em 08/12/2026, nove calopsitas (*Nymphicus hollandicus*) foram entregues à unidade CENRO Bagac após operação de flagrante preparado (“entrapment”) conduzida pela Polícia Marítima de Bataan–Mariveles em investigação de comércio ilegal de fauna, com suspeita de infração à lei filipina Republic Act 9147. As nove aves foram encaminhadas para cuidado e abrigo temporário em iniciativa de manejo com Zoobic Safari. A fonte não informa a data precisa do flagrante, preço, compradores, origem dos animais nem sentença. Não converter data da entrega ou da divulgação automaticamente em data da apreensão. Não confundir com quatro calopsitas apreendidas em Iba, Zambales, em julho/agosto de 2026.\n[S | SCIENTIFIC] A revisão “A review of the threat of unsustainable wildlife trade to global biodiversity and society” (2025) contextualiza riscos e efeitos do comércio, mas não oferece prova de procedência, autores ou rota para as nove aves de Bataan.\n[I | INSTITUCIONAL] O policy brief da WCS (2025) examina respostas à posse, ao transporte e ao comércio irregular de fauna. O DENR e a polícia local constituem as fontes institucionais diretas do caso; WCS não confirma diretamente o flagrante.\n[T | CONSERVAÇÃO] *Nymphicus hollandicus*: IUCN global LC (avaliação BirdLife 2018); espécie expressamente EXCLUÍDA dos apêndices CITES apesar da inclusão da maioria dos Psittaciformes; CMS: inscrição específica não confirmada. Estar fora da CITES NÃO afasta aplicação da legislação filipina (RA 9147).\n[D | LIMITES] Data de apreensão não determinada; publicação 08/12/2026; sem rota física ou transação concluída documentada. Elegibilidade condicionada à validação editorial.",
+      "route_audit_note_pt": "Localização aproximada; nenhuma rota de tráfico inferida.",
+      "references_text_pt": "[O | DENR reproduzido] https://angpahayaganph.com/2026/12/08/denr-takes-custody-of-nine-cockatiels-rescued-in-bataan-wildlife-operation/ ; [O | conferência] https://kuryentenews.com/article/bataan-denr-takes-custody-of-9-seized-cockatiels-86324 ; [S] https://doi.org/10.1007/s10344-025-01990-9 ; [I] https://drive.google.com/file/d/1yGo2drjUdOnXhE4RFfYwv5mEIya9Z_g1/view ; [T/IUCN] https://doi.org/10.2305/IUCN.UK.2018-2.RLTS.T22684828A132056250.en ; [T/CITES] https://cites.org/eng/app/appendices.php ; [T/CMS] https://www.cms.int/es/node/342",
+      "title_en": "Nine cockatiels seized in Bataan",
+      "location_label_en": "Mariveles, Bataan, Philippines",
+      "fauna_label_en": "Birds",
+      "taxon_text_en": "9 calopsitas (*Nymphicus hollandicus*), identificação expressa no comunicado do DENR",
+      "modal_label_en": "Not reported",
+      "quantity_label_en": "9 cockatiels",
+      "quantity_note_en": "9 cockatiels",
+      "geographic_note_en": "Approximate locality; no trafficking route inferred.",
+      "card_text_en": "Nine cockatiels seized in Bataan. 9 cockatiels.",
+      "context_en": "[O | OBSERVED] A DENR Central Luzon release carried by Philippine outlets on 8 December 2026 states that nine cockatiels (*Nymphicus hollandicus*) were handed to CENRO Bagac after a Bataan Maritime Police entrapment operation in Mariveles targeting suspected illegal wildlife trading under Republic Act 9147. The birds were placed in temporary care through a wildlife management initiative involving Zoobic Safari. The exact operation/seizure date, provenance, seller, price and any final court ruling were NOT provided. Publication or custody-transfer dates must not be substituted for the seizure date. This is not the earlier four-cockatiel case in Iba, Zambales in July/August 2026.\n[S | SCIENTIFIC] A 2025 review on threats from unsustainable wildlife trade provides general context, not evidence tying any supplier, buyer or trade route to these nine birds.\n[I | INSTITUTIONAL] WCS's 2025 policy brief discusses enforcement responses to unauthorized wildlife trade. DENR and police statements are the case-level institutional evidence, not the WCS brief.\n[T | CONSERVATION] *Nymphicus hollandicus*: global IUCN LC (BirdLife assessment 2018); explicitly EXCLUDED from the CITES Appendices despite the general Psittaciformes listing; CMS species listing not individually confirmed. Absence from CITES does not invalidate Philippine law RA 9147.\n[D | LIMITS] Event date unknown, report published 8 December; no proven final buyer, exact transport route, or completed sale. Editorial approval pending.",
+      "route_audit_note_en": "Approximate locality; no trafficking route inferred.",
+      "references_text_en": "[O | DENR reproduzido] https://angpahayaganph.com/2026/12/08/denr-takes-custody-of-nine-cockatiels-rescued-in-bataan-wildlife-operation/ ; [O | conferência] https://kuryentenews.com/article/bataan-denr-takes-custody-of-9-seized-cockatiels-86324 ; [S] https://doi.org/10.1007/s10344-025-01990-9 ; [I] https://drive.google.com/file/d/1yGo2drjUdOnXhE4RFfYwv5mEIya9Z_g1/view ; [T/IUCN] https://doi.org/10.2305/IUCN.UK.2018-2.RLTS.T22684828A132056250.en ; [T/CITES] https://cites.org/eng/app/appendices.php ; [T/CMS] https://www.cms.int/es/node/342",
+      "title_es": "Nueve ninfas incautadas en Bataan",
+      "location_label_es": "Mariveles, Bataan, Filipinas",
+      "fauna_label_es": "Aves",
+      "taxon_text_es": "9 calopsitas (*Nymphicus hollandicus*), identificação expressa no comunicado do DENR",
+      "modal_label_es": "No informado",
+      "quantity_label_es": "9 cacatúas ninfa",
+      "quantity_note_es": "9 cacatúas ninfa",
+      "geographic_note_es": "Localidad aproximada, sin ruta de tráfico inferida.",
+      "card_text_es": "Nueve ninfas incautadas en Bataan. 9 cacatúas ninfa.",
+      "context_es": "[O | OBSERVADO] Según un comunicado del DENR Central Luzon divulgado el 8 de diciembre de 2026, nueve cacatúas ninfa (*Nymphicus hollandicus*) fueron entregadas a CENRO Bagac después de una operación policial de compra simulada (“entrapment”) en Mariveles, Bataan, vinculada a una presunta infracción de la Ley filipina 9147 sobre comercio ilegal de fauna. Las aves quedaron bajo cuidados temporales junto con Zoobic Safari. No se publicó la fecha exacta de incautación, procedencia, comprador, precio ni fallo judicial. La fecha de publicación o entrega NO sustituye la del decomiso. Es un caso diferente de cuatro ninfas incautadas en Iba, Zambales, meses antes.\n[S | SCIENTIFIC] Una revisión de 2025 sobre comercio insostenible ofrece contexto general, sin demostrar proveedor, destinatario ni ruta del caso.\n[I | INSTITUCIONAL] El documento de políticas WCS 2025 es contexto normativo; las fuentes directas son DENR y la policía marítima.\n[T | CONSERVACIÓN] *Nymphicus hollandicus*: UICN global LC (BirdLife, evaluación 2018); EXCLUIDA expresamente de CITES pese a la lista genérica de psitaciformes; CMS sin verificación individual. La exclusión de CITES no impide aplicación de la Ley 9147.\n[D | LÍMITES] Día del decomiso no acreditado, publicación 08/12; sin venta consumada ni ruta documentada; revisión editorial pendiente.",
+      "route_audit_note_es": "Localidad aproximada, sin ruta de tráfico inferida.",
+      "references_text_es": "[O | DENR reproduzido] https://angpahayaganph.com/2026/12/08/denr-takes-custody-of-nine-cockatiels-rescued-in-bataan-wildlife-operation/ ; [O | conferência] https://kuryentenews.com/article/bataan-denr-takes-custody-of-9-seized-cockatiels-86324 ; [S] https://doi.org/10.1007/s10344-025-01990-9 ; [I] https://drive.google.com/file/d/1yGo2drjUdOnXhE4RFfYwv5mEIya9Z_g1/view ; [T/IUCN] https://doi.org/10.2305/IUCN.UK.2018-2.RLTS.T22684828A132056250.en ; [T/CITES] https://cites.org/eng/app/appendices.php ; [T/CMS] https://www.cms.int/es/node/342",
+      "occurred_at": null,
+      "occurred_at_precision": "unknown"
+    },
+    {
+      "id": "tgh-20261208-boa-vista-122-birds",
+      "tgh_record_id": "TG-H-20261206-AM-BR-RR-BOAVISTA122-001",
+      "status": "VALIDATED",
+      "country": "Brasil",
+      "country_code": "BR",
+      "region": "Américas",
+      "event_date": "2026-12-06",
+      "event_end_date": null,
+      "event_date_precision": "day",
+      "publication_date": "2026-12-07",
+      "publication_date_precision": "day",
+      "date_role": "event_and_publication",
+      "coordinates": {
+        "lat": 2.8235,
+        "lon": -60.6758
+      },
+      "coordinate_precision": "generalized_locality_reference",
+      "georeference_method": "municipality_or_port_reference",
+      "is_exact_seizure_position": false,
+      "fauna_groups_aggregated": [
+        "Aves"
+      ],
+      "modal_primary": "Aéreo",
+      "quantity_count": 122,
+      "quantity_kind": "animals",
+      "quantity_qualifier": "exact",
+      "quantity_by_group": {
+        "Aves": 122
+      },
+      "quantity_unassigned": 0,
+      "aggregate_operation": false,
+      "exclude_from_totals": false,
+      "trafficking_evidence_level": "DIRECT_OR_INVESTIGATED_COMMERCIAL_INTENT",
+      "route_audit_status": "NO_DOCUMENTED_ROUTE",
+      "source_label": "www.gov.br",
+      "source_url": "https://www.gov.br/pf/pt-br/assuntos/noticias/2026/12/pf-apreende-122-canarios-da-terra-e-prende-homem-por-trafico-de-animais-no-aeroporto-de-boa-vista-rr",
+      "taxon_text": "122 aves chamadas canários-da-terra pela PF; provável Sicalis flaveola, identificação científica a confirmar",
+      "localization_schema_version": 1,
+      "case_context_status": "PT_EN_ES_OSINT_REVIEWED",
+      "source_reconciliation_status": "TG_H_MANIFEST_PLACE_DATE_QUANTITY_REVIEW_2026_12_08",
+      "ingestion_batch": "TG-H-2026-12-08-USER_PUBLICATION_REQUEST",
+      "image_url": null,
+      "image_source_url": null,
+      "image_status": "NOT_VALIDATED",
+      "species_conservation_review": {
+        "review_date": "2026-12-08",
+        "records": [],
+        "policy": "Species statuses are conditional; see localized contexts and sources."
+      },
+      "context_references": [
+        {
+          "id": "O",
+          "type": "case_source",
+          "label": "[O]",
+          "url": "https://www.gov.br/pf/pt-br/assuntos/noticias/2026/12/pf-apreende-122-canarios-da-terra-e-prende-homem-por-trafico-de-animais-no-aeroporto-de-boa-vista-rr"
+        },
+        {
+          "id": "S",
+          "type": "scientific_source",
+          "label": "[S]",
+          "url": "https://doi.org/10.1017/S095927091200010X"
+        },
+        {
+          "id": "I",
+          "type": "institutional_source",
+          "label": "[I]",
+          "url": "https://drive.google.com/file/d/1yGo2drjUdOnXhE4RFfYwv5mEIya9Z_g1/view"
+        },
+        {
+          "id": "T",
+          "type": "technical_source",
+          "label": "[T]",
+          "url": "https://doi.org/10.2305/IUCN.UK.2018-2.RLTS.T22723346A132162254.en"
+        },
+        {
+          "id": "T",
+          "type": "technical_source",
+          "label": "[T]",
+          "url": "https://cites.org/eng/app/appendices.php"
+        },
+        {
+          "id": "T",
+          "type": "technical_source",
+          "label": "[T]",
+          "url": "https://www.cms.int/"
+        }
+      ],
+      "context_evidence_audit": {
+        "review_date": "2026-12-08",
+        "categories_present": [
+          "O",
+          "S",
+          "I",
+          "T"
+        ],
+        "no_forced_references": true,
+        "no_route_inference": true,
+        "trade_not_proven": false,
+        "source_case_notes": "Contextualized record; publication authorized, evidence limits and exclusion from totals preserved."
+      },
+      "title_pt": "122 aves apreendidas no aeroporto de Boa Vista",
+      "location_label_pt": "Aeroporto de Boa Vista, Brasil",
+      "fauna_label_pt": "Aves",
+      "taxon_text_pt": "122 aves chamadas canários-da-terra pela PF; provável Sicalis flaveola, identificação científica a confirmar",
+      "modal_label_pt": "Aéreo",
+      "quantity_label_pt": "122 aves (2 mortas)",
+      "quantity_note_pt": "122 aves (2 mortas)",
+      "geographic_note_pt": "Localização aproximada; nenhuma rota de tráfico inferida.",
+      "card_text_pt": "122 aves apreendidas no aeroporto de Boa Vista. 122 aves (2 mortas).",
+      "context_pt": "[O] A PF descreve transporte clandestino aéreo em mala sem condições adequadas de alimentação e espaço, com dois óbitos entre as 122 aves e prisão em flagrante. A conexão com mercado comprador, itinerário de voo, local de captura e destino final NÃO foi divulgada; o local conhecido é o aeroporto de Boa Vista. A reportagem usa o nome comum “canário-da-terra”, sem laudo científico individual.\n\n[S] A revisão “The live bird trade in Brazil and its conservation implications: an overview” (Alves, Lima e Araujo, 2013) catalogou ao menos 295 espécies de aves no comércio ilegal brasileiro e distinguiu vendas locais de circulação para mercados distantes. Esses padrões são contexto para a importância de fiscalização aeroportuária; não comprovam a rota ou a rede deste flagrante.\n\n[I] O policy brief da WCS (setembro de 2025) examina propostas da ONU para criminalizar posse, transporte e comércio de fauna obtida sem autorização, inclusive fora dos anexos CITES. Esse enquadramento é contextual e não substitui as imputações registradas pela PF.\n\n[T | CONSERVAÇÃO] Caso a identificação como *Sicalis flaveola* seja confirmada, IUCN global LC (avaliação 2018); CITES e CMS sem apêndice individual confirmado na consulta desta rodada. Não inferir status de uma ave apenas pelo nome popular.",
+      "route_audit_note_pt": "Localização aproximada; nenhuma rota de tráfico inferida.",
+      "references_text_pt": "[O] https://www.gov.br/pf/pt-br/assuntos/noticias/2026/12/pf-apreende-122-canarios-da-terra-e-prende-homem-por-trafico-de-animais-no-aeroporto-de-boa-vista-rr ; [S] https://doi.org/10.1017/S095927091200010X ; [I] https://drive.google.com/file/d/1yGo2drjUdOnXhE4RFfYwv5mEIya9Z_g1/view ; [T | IUCN] https://doi.org/10.2305/IUCN.UK.2018-2.RLTS.T22723346A132162254.en ; [T | CITES] https://cites.org/eng/app/appendices.php ; [T | CMS] https://www.cms.int/",
+      "title_en": "122 birds seized at Boa Vista airport",
+      "location_label_en": "Boa Vista Airport, Brazil",
+      "fauna_label_en": "Birds",
+      "taxon_text_en": "122 aves chamadas canários-da-terra pela PF; provável Sicalis flaveola, identificação científica a confirmar",
+      "modal_label_en": "Air",
+      "quantity_label_en": "122 birds (2 dead)",
+      "quantity_note_en": "122 birds (2 dead)",
+      "geographic_note_en": "Approximate locality; no trafficking route inferred.",
+      "card_text_en": "122 birds seized at Boa Vista airport. 122 birds (2 dead).",
+      "context_en": "[O] Federal Police reported clandestine air carriage inside a suitcase, inadequate space and food, and two deaths among 122 seized birds. An arrest on suspected wildlife trafficking was recorded. The actual flight itinerary, capture locations, buyer, and final destination were not released; Boa Vista airport is the verified location. “Saffron finch” is a provisional interpretation of the Portuguese common name, not a specimen-by-specimen identification.\n\n[S] Alves, Lima and Araujo's 2013 review, “The live bird trade in Brazil and its conservation implications: an overview,” recorded at least 295 bird species in Brazilian illegal markets and distinguished local sales from distribution to distant markets. It provides relevant context for airport control but no proven route or trafficking network for this case.\n\n[I] WCS's September 2025 policy brief discusses UN recommendations to criminalize unauthorized possession, transport, and trade in wildlife, including non-CITES taxa. This is policy context, not a substitute for the actual Police report or a judicial determination.\n\n[T | CONSERVATION] If confirmed as *Sicalis flaveola*, the global IUCN status is LC (2018 assessment); CITES and CMS appendix status was not individually confirmed in this review. Vernacular names should not substitute for specimen identification.",
+      "route_audit_note_en": "Approximate locality; no trafficking route inferred.",
+      "references_text_en": "[O] https://www.gov.br/pf/pt-br/assuntos/noticias/2026/12/pf-apreende-122-canarios-da-terra-e-prende-homem-por-trafico-de-animais-no-aeroporto-de-boa-vista-rr ; [S] https://doi.org/10.1017/S095927091200010X ; [I] https://drive.google.com/file/d/1yGo2drjUdOnXhE4RFfYwv5mEIya9Z_g1/view ; [T | IUCN] https://doi.org/10.2305/IUCN.UK.2018-2.RLTS.T22723346A132162254.en ; [T | CITES] https://cites.org/eng/app/appendices.php ; [T | CMS] https://www.cms.int/",
+      "title_es": "122 aves incautadas en el aeropuerto de Boa Vista",
+      "location_label_es": "Aeropuerto de Boa Vista, Brasil",
+      "fauna_label_es": "Aves",
+      "taxon_text_es": "122 aves chamadas canários-da-terra pela PF; provável Sicalis flaveola, identificação científica a confirmar",
+      "modal_label_es": "Aéreo",
+      "quantity_label_es": "122 aves (2 muertas)",
+      "quantity_note_es": "122 aves (2 muertas)",
+      "geographic_note_es": "Localidad aproximada, sin ruta de tráfico inferida.",
+      "card_text_es": "122 aves incautadas en el aeropuerto de Boa Vista. 122 aves (2 muertas).",
+      "context_es": "[O] La Policía Federal reportó transporte aéreo clandestino en una maleta, sin espacio ni alimentación adecuados, y dos aves muertas entre 122 decomisadas. Se produjo detención en flagrancia por presunto tráfico de fauna. No se informaron ruta de vuelo, captura, compradores ni destino final; el punto acreditado es el aeropuerto de Boa Vista. El nombre común «canario de la tierra» no constituye identificación científica de cada ejemplar.\n\n[S] La revisión “The live bird trade in Brazil and its conservation implications: an overview” (Alves, Lima y Araujo, 2013) documentó al menos 295 especies de aves en el comercio ilegal brasileño y diferenció mercados locales de redistribución distante. Aporta contexto para la vigilancia aeroportuaria, sin probar una ruta o red de este caso.\n\n[I] El informe de políticas de WCS de septiembre de 2025 aborda recomendaciones de la ONU para tipificar la tenencia, el transporte y el comercio de fauna sin autorización, incluso especies no incluidas en CITES. Es contexto normativo, no prueba de responsabilidad judicial.\n\n[T | CONSERVACIÓN] Si se confirma *Sicalis flaveola*, IUCN global LC (evaluación de 2018); no se verificó individualmente inscripción en CITES o CMS. No asignar clasificación definitiva basándose solamente en el nombre vulgar.",
+      "route_audit_note_es": "Localidad aproximada, sin ruta de tráfico inferida.",
+      "references_text_es": "[O] https://www.gov.br/pf/pt-br/assuntos/noticias/2026/12/pf-apreende-122-canarios-da-terra-e-prende-homem-por-trafico-de-animais-no-aeroporto-de-boa-vista-rr ; [S] https://doi.org/10.1017/S095927091200010X ; [I] https://drive.google.com/file/d/1yGo2drjUdOnXhE4RFfYwv5mEIya9Z_g1/view ; [T | IUCN] https://doi.org/10.2305/IUCN.UK.2018-2.RLTS.T22723346A132162254.en ; [T | CITES] https://cites.org/eng/app/appendices.php ; [T | CMS] https://www.cms.int/",
+      "occurred_at": "2026-12-06T00:00:00Z",
+      "occurred_at_precision": "day"
+    },
+    {
+      "id": "tgh-20261208-cosmo-city-ivory-arrest",
+      "tgh_record_id": "TG-H-20261205-AF-ZA-COSMOCITY-IVORY-WANTED-001",
+      "status": "VALIDATED",
+      "country": "África do Sul",
+      "country_code": "ZA",
+      "region": "África",
+      "event_date": "2026-12-05",
+      "event_end_date": null,
+      "event_date_precision": "day",
+      "publication_date": "2026-12-07",
+      "publication_date_precision": "day",
+      "date_role": "event_and_publication",
+      "coordinates": {
+        "lat": -26.028,
+        "lon": 27.923
+      },
+      "coordinate_precision": "generalized_locality_reference",
+      "georeference_method": "municipality_or_port_reference",
+      "is_exact_seizure_position": false,
+      "fauna_groups_aggregated": [
+        "Mamíferos"
+      ],
+      "modal_primary": "Não informado",
+      "quantity_count": null,
+      "quantity_kind": "not_reported",
+      "quantity_qualifier": "not_reported",
+      "quantity_by_group": {},
+      "quantity_unassigned": 0,
+      "aggregate_operation": false,
+      "exclude_from_totals": true,
+      "trafficking_evidence_level": "INVESTIGATION_ONLY_NO_NEW_SEIZURE",
+      "route_audit_status": "NO_DOCUMENTED_ROUTE",
+      "source_label": "www.saps.gov.za",
+      "source_url": "https://www.saps.gov.za/newsroom/msspeechdetail.php?nid=72868",
+      "taxon_text": "Marfim de elefante sem material ou táxon apreendido na ação atual; Loxodonta spp. apenas referência contextual",
+      "localization_schema_version": 1,
+      "case_context_status": "PT_EN_ES_OSINT_REVIEWED",
+      "source_reconciliation_status": "TG_H_MANIFEST_PLACE_DATE_QUANTITY_REVIEW_2026_12_08",
+      "ingestion_batch": "TG-H-2026-12-08-USER_PUBLICATION_REQUEST",
+      "image_url": null,
+      "image_source_url": null,
+      "image_status": "NOT_VALIDATED",
+      "species_conservation_review": {
+        "review_date": "2026-12-08",
+        "records": [],
+        "policy": "Species statuses are conditional; see localized contexts and sources."
+      },
+      "context_references": [
+        {
+          "id": "O",
+          "type": "case_source",
+          "label": "[O]",
+          "url": "https://www.saps.gov.za/newsroom/msspeechdetail.php?nid=72868"
+        },
+        {
+          "id": "O",
+          "type": "case_source",
+          "label": "[O]",
+          "url": "https://www.timeslive.co.za/news/south-africa/2026-12-07-malawi-fugitive-chancy-kaunda-appears-in-randburg-court/"
+        },
+        {
+          "id": "O",
+          "type": "case_source",
+          "label": "[O]",
+          "url": "https://www.enca.com/news-top-stories/fugitive-interpol-red-notice-arrested-joburg"
+        },
+        {
+          "id": "S",
+          "type": "scientific_source",
+          "label": "[S]",
+          "url": "https://doi.org/10.1007/s13280-021-01675-y"
+        },
+        {
+          "id": "I",
+          "type": "institutional_source",
+          "label": "[I]",
+          "url": "https://drive.google.com/file/d/1yGo2drjUdOnXhE4RFfYwv5mEIya9Z_g1/view"
+        },
+        {
+          "id": "T",
+          "type": "technical_source",
+          "label": "[T]",
+          "url": "https://www.iucnredlist.org/"
+        },
+        {
+          "id": "T",
+          "type": "technical_source",
+          "label": "[T]",
+          "url": "https://cites.org/eng/prog/terrestrial_fauna/elephants"
+        },
+        {
+          "id": "T",
+          "type": "technical_source",
+          "label": "[T]",
+          "url": "https://www.cms.int/species/loxodonta-africana"
+        }
+      ],
+      "context_evidence_audit": {
+        "review_date": "2026-12-08",
+        "categories_present": [
+          "O",
+          "S",
+          "I",
+          "T"
+        ],
+        "no_forced_references": true,
+        "no_route_inference": true,
+        "trade_not_proven": true,
+        "source_case_notes": "Contextualized record; publication authorized, evidence limits and exclusion from totals preserved."
+      },
+      "title_pt": "Prisão ligada a investigação histórica de marfim",
+      "location_label_pt": "Cosmo City, Joanesburgo",
+      "fauna_label_pt": "Mamíferos",
+      "taxon_text_pt": "Marfim de elefante sem material ou táxon apreendido na ação atual; Loxodonta spp. apenas referência contextual",
+      "modal_label_pt": "Não informado",
+      "quantity_label_pt": "Sem apreensão de animais",
+      "quantity_note_pt": "Sem apreensão de animais",
+      "geographic_note_pt": "Localização aproximada; nenhuma rota de tráfico inferida.",
+      "card_text_pt": "Prisão ligada a investigação histórica de marfim. Sem apreensão de animais.",
+      "context_pt": "[O | OBSERVADO] Em 05/12/2026 a unidade Hawks/DPCI, em cooperação com a Interpol, prendeu em Cosmo City (Joanesburgo) um procurado malauiano relacionado a uma notificação vermelha. Ele compareceu ao Tribunal de Magistrados de Randburg em 07/12; a próxima audiência, sobre verificação de endereço, liberdade sob fiança e procedimentos de possível extradição, foi marcada para 17/12. Segundo comunicado da SAPS reproduzido por TimesLIVE, eNCA e outros veículos, as suspeitas de contrabando de produtos, entre eles marfim, referem-se a 2002–2013 em países do leste e sul africano. NÃO houve apreensão de marfim ou fauna informada na prisão de 2026, nem foram divulgadas quantidades, espécies, rotas individuais ou decisão judicial de mérito. A notificação vermelha não equivale a mandado de prisão internacional, e as alegações não são condenação. Não apresentar Malawi e Tanzânia como rota documentada de produtos.\n\n[S | SCIENTIFIC] “Illegal wildlife trade and other organised crime: A scoping review” (2022) examina a diversidade de vínculos descritos na literatura entre comércio ilegal de fauna e outras modalidades de crime. O estudo não identifica esta investigação e não prova que o detido integra rede específica ou praticou os fatos imputados.\n\n[I | INSTITUCIONAL] O policy brief WCS de setembro de 2025 discute recomendações multilaterais sobre criminalização, cooperação e inteligência na repressão de delitos contra a fauna. É contexto de política pública, não fonte de imputação factual.\n\n[T | CONSERVAÇÃO] As fontes policiais citam apenas “marfim” em alegações HISTÓRICAS, sem material confiscado em 05/12 e sem identificação de espécie. IUCN para lote: não aplicável. Referências condicionais, sem atribuição ao evento: elefante-africano-de-savana *Loxodonta africana*, EN (IUCN 2022); elefante-da-floresta *Loxodonta cyclotis*, CR; CITES I para a maioria das populações de *Loxodonta*, com populações específicas da África austral em II sob anotações; CMS II para o táxon *L. africana* e listagem de *L. cyclotis* a conferir. Não criar quantitativos nem rotas de marfim.",
+      "route_audit_note_pt": "Localização aproximada; nenhuma rota de tráfico inferida.",
+      "references_text_pt": "[O | SAPS] https://www.saps.gov.za/newsroom/msspeechdetail.php?nid=72868 ; [O | imprensa] https://www.timeslive.co.za/news/south-africa/2026-12-07-malawi-fugitive-chancy-kaunda-appears-in-randburg-court/ ; [O] https://www.enca.com/news-top-stories/fugitive-interpol-red-notice-arrested-joburg ; [S] https://doi.org/10.1007/s13280-021-01675-y ; [I] https://drive.google.com/file/d/1yGo2drjUdOnXhE4RFfYwv5mEIya9Z_g1/view ; [T | IUCN] https://www.iucnredlist.org/ ; [T | CITES] https://cites.org/eng/prog/terrestrial_fauna/elephants ; [T | CMS] https://www.cms.int/species/loxodonta-africana",
+      "title_en": "Arrest in historical ivory investigation",
+      "location_label_en": "Cosmo City, Johannesburg",
+      "fauna_label_en": "Mammals",
+      "taxon_text_en": "Marfim de elefante sem material ou táxon apreendido na ação atual; Loxodonta spp. apenas referência contextual",
+      "modal_label_en": "Not reported",
+      "quantity_label_en": "No animals seized",
+      "quantity_note_en": "No animals seized",
+      "geographic_note_en": "Approximate locality; no trafficking route inferred.",
+      "card_text_en": "Arrest in historical ivory investigation. No animals seized.",
+      "context_en": "[O | OBSERVED] On 5 December 2026 South Africa's Hawks/DPCI arrested a Malawian fugitive sought through an Interpol Red Notice in Cosmo City, Johannesburg. He appeared before Randburg Magistrates' Court on 7 December, and an address, bail and extradition-related hearing was postponed to 17 December. According to the police account reported by TimesLIVE and eNCA, he is sought over alleged contraband smuggling, including ivory, across East and Southern Africa between 2002 and 2013. NO ivory or animals were reported seized during the 2026 arrest. Species, quantities, item-specific origins and routes, and a merits conviction are not established. An Interpol Red Notice is not itself an international arrest warrant; allegations are not proof of guilt. Malawi or Tanzania as jurisdictions cannot be converted into a mapped ivory route.\n\n[S | SCIENTIFIC] “Illegal wildlife trade and other organised crime: A scoping review” (2022) surveys possible intersections between wildlife crimes and other criminality. It neither identifies this person nor proves a specific network or the alleged crimes.\n\n[I | INSTITUTIONAL] WCS's September 2025 environmental-crime policy brief provides general background on international enforcement cooperation and intelligence. It is not primary evidence of the reported allegations.\n\n[T | CONSERVATION] Historical ivory allegations without confirmed confiscated material on 5 December do not allow specimen-specific IUCN, CITES or CMS classification. As reference only: *Loxodonta africana* IUCN EN (2022), *L. cyclotis* CR; CITES varies between Appendix I and annotated Appendix-II populations; CMS Appendix II for *L. africana*, individual *L. cyclotis* CMS listing not reconfirmed. No new animal count.",
+      "route_audit_note_en": "Approximate locality; no trafficking route inferred.",
+      "references_text_en": "[O | SAPS] https://www.saps.gov.za/newsroom/msspeechdetail.php?nid=72868 ; [O | imprensa] https://www.timeslive.co.za/news/south-africa/2026-12-07-malawi-fugitive-chancy-kaunda-appears-in-randburg-court/ ; [O] https://www.enca.com/news-top-stories/fugitive-interpol-red-notice-arrested-joburg ; [S] https://doi.org/10.1007/s13280-021-01675-y ; [I] https://drive.google.com/file/d/1yGo2drjUdOnXhE4RFfYwv5mEIya9Z_g1/view ; [T | IUCN] https://www.iucnredlist.org/ ; [T | CITES] https://cites.org/eng/prog/terrestrial_fauna/elephants ; [T | CMS] https://www.cms.int/species/loxodonta-africana",
+      "title_es": "Detención en investigación histórica de marfil",
+      "location_label_es": "Cosmo City, Johannesburgo",
+      "fauna_label_es": "Mamíferos",
+      "taxon_text_es": "Marfim de elefante sem material ou táxon apreendido na ação atual; Loxodonta spp. apenas referência contextual",
+      "modal_label_es": "No informado",
+      "quantity_label_es": "Sin animales incautados",
+      "quantity_note_es": "Sin animales incautados",
+      "geographic_note_es": "Localidad aproximada, sin ruta de tráfico inferida.",
+      "card_text_es": "Detención en investigación histórica de marfil. Sin animales incautados.",
+      "context_es": "[O | OBSERVADO] El 5 de diciembre de 2026, los Hawks/DPCI de Sudáfrica detuvieron en Cosmo City (Johannesburgo) a un ciudadano de Malawi buscado mediante notificación roja de Interpol. Compareció ante el tribunal de Randburg el 7 de diciembre y se aplazó hasta el 17 la audiencia relativa a domicilio, fianza y posible extradición. Según el informe policial citado por TimesLIVE y eNCA, se investiga su supuesta participación en contrabando, incluido marfil, entre 2002 y 2013 en el este y sur de África. NO se informó de incautación de marfil ni animales al detenerlo en 2026; no se documentan especies, cantidades, rutas específicas ni condena sobre los hechos imputados. La notificación roja no equivale a una orden internacional de captura. Malawi y Tanzania son jurisdicciones citadas, no una ruta demostrada.\n\n[S | SCIENTIFIC] La revisión “Illegal wildlife trade and other organised crime: A scoping review” (2022) analiza vínculos posibles entre delitos de fauna y otras actividades criminales; no demuestra la participación de este detenido ni una red específica.\n\n[I | INSTITUCIONAL] El informe WCS de septiembre de 2025 aporta contexto sobre cooperación internacional, investigación y política penal ambiental, sin probar los hechos del caso.\n\n[T | CONSERVACIÓN] Las alegaciones históricas de marfil no incluyen material incautado en diciembre de 2026 ni identificación de especie. Categorías de referencia condicionadas: *Loxodonta africana* EN (UICN 2022), *L. cyclotis* CR; CITES I, excepto algunas poblaciones bajo II con anotaciones; CMS II para *L. africana*, sin confirmación individual de CMS para *L. cyclotis*. No sumar animales ni trazar rutas.",
+      "route_audit_note_es": "Localidad aproximada, sin ruta de tráfico inferida.",
+      "references_text_es": "[O | SAPS] https://www.saps.gov.za/newsroom/msspeechdetail.php?nid=72868 ; [O | imprensa] https://www.timeslive.co.za/news/south-africa/2026-12-07-malawi-fugitive-chancy-kaunda-appears-in-randburg-court/ ; [O] https://www.enca.com/news-top-stories/fugitive-interpol-red-notice-arrested-joburg ; [S] https://doi.org/10.1007/s13280-021-01675-y ; [I] https://drive.google.com/file/d/1yGo2drjUdOnXhE4RFfYwv5mEIya9Z_g1/view ; [T | IUCN] https://www.iucnredlist.org/ ; [T | CITES] https://cites.org/eng/prog/terrestrial_fauna/elephants ; [T | CMS] https://www.cms.int/species/loxodonta-africana",
+      "occurred_at": "2026-12-05T00:00:00Z",
+      "occurred_at_precision": "day"
+    },
+    {
+      "id": "tgh-20261208-surabaya-75-birds",
+      "tgh_record_id": "TG-H-20261207-AS-ID-SBY-SULAWESI75-008",
+      "status": "VALIDATED",
+      "country": "Indonésia",
+      "country_code": "ID",
+      "region": "Ásia",
+      "event_date": "2026-12-07",
+      "event_end_date": null,
+      "event_date_precision": "day",
+      "publication_date": "2026-12-08",
+      "publication_date_precision": "day",
+      "date_role": "event_and_publication",
+      "coordinates": {
+        "lat": -7.2046,
+        "lon": 112.7397
+      },
+      "coordinate_precision": "generalized_locality_reference",
+      "georeference_method": "municipality_or_port_reference",
+      "is_exact_seizure_position": false,
+      "fauna_groups_aggregated": [
+        "Aves"
+      ],
+      "modal_primary": "Marítimo/rodoviário",
+      "quantity_count": 75,
+      "quantity_kind": "animals",
+      "quantity_qualifier": "exact",
+      "quantity_by_group": {
+        "Aves": 75
+      },
+      "quantity_unassigned": 0,
+      "aggregate_operation": false,
+      "exclude_from_totals": true,
+      "trafficking_evidence_level": "TRADE_NOT_PROVEN_OR_PENDING",
+      "route_audit_status": "NO_DOCUMENTED_ROUTE",
+      "source_label": "karantinaindonesia.go.id",
+      "source_url": "https://karantinaindonesia.go.id/berita/75-burung-asal-sulawesi-selatan-digagalkan-masuk-surabaya-sopir-truk-diamankan-26",
+      "taxon_text": "6 nuri bayan hijau (psitacídeos sem espécie confirmada); 8 rangkong mini (calau não identificado definitivamente); 61 jalak reo-reo sem identificação taxonômica",
+      "localization_schema_version": 1,
+      "case_context_status": "PT_EN_ES_OSINT_REVIEWED",
+      "source_reconciliation_status": "TG_H_MANIFEST_PLACE_DATE_QUANTITY_REVIEW_2026_12_08",
+      "ingestion_batch": "TG-H-2026-12-08-USER_PUBLICATION_REQUEST",
+      "image_url": null,
+      "image_source_url": null,
+      "image_status": "NOT_VALIDATED",
+      "species_conservation_review": {
+        "review_date": "2026-12-08",
+        "records": [],
+        "policy": "Species statuses are conditional; see localized contexts and sources."
+      },
+      "context_references": [
+        {
+          "id": "O",
+          "type": "case_source",
+          "label": "[O]",
+          "url": "https://karantinaindonesia.go.id/berita/75-burung-asal-sulawesi-selatan-digagalkan-masuk-surabaya-sopir-truk-diamankan-26"
+        },
+        {
+          "id": "S",
+          "type": "scientific_source",
+          "label": "[S]",
+          "url": "https://doi.org/10.1017/S0030605323001667"
+        },
+        {
+          "id": "I",
+          "type": "institutional_source",
+          "label": "[I]",
+          "url": "https://drive.google.com/file/d/1yGo2drjUdOnXhE4RFfYwv5mEIya9Z_g1/view"
+        },
+        {
+          "id": "T",
+          "type": "technical_source",
+          "label": "[T]",
+          "url": "https://www.iucnredlist.org/"
+        },
+        {
+          "id": "T",
+          "type": "technical_source",
+          "label": "[T]",
+          "url": "https://cites.org/eng/app/appendices.php"
+        },
+        {
+          "id": "T",
+          "type": "technical_source",
+          "label": "[T]",
+          "url": "https://www.cms.int/es/node/342"
+        },
+        {
+          "id": "T",
+          "type": "technical_source",
+          "label": "[T]",
+          "url": "https://rangkong.org/en/faq"
+        }
+      ],
+      "context_evidence_audit": {
+        "review_date": "2026-12-08",
+        "categories_present": [
+          "O",
+          "S",
+          "I",
+          "T"
+        ],
+        "no_forced_references": true,
+        "no_route_inference": true,
+        "trade_not_proven": true,
+        "source_case_notes": "Contextualized record; publication authorized, evidence limits and exclusion from totals preserved."
+      },
+      "title_pt": "75 aves apreendidas em Surabaya",
+      "location_label_pt": "Porto Tanjung Perak, Surabaya",
+      "fauna_label_pt": "Aves",
+      "taxon_text_pt": "6 nuri bayan hijau (psitacídeos sem espécie confirmada); 8 rangkong mini (calau não identificado definitivamente); 61 jalak reo-reo sem identificação taxonômica",
+      "modal_label_pt": "Marítimo/rodoviário",
+      "quantity_label_pt": "75 aves (6+8+61)",
+      "quantity_note_pt": "75 aves (6+8+61)",
+      "geographic_note_pt": "Localização aproximada; nenhuma rota de tráfico inferida.",
+      "card_text_pt": "75 aves apreendidas em Surabaya. 75 aves (6+8+61).",
+      "context_pt": "[O | OBSERVADO] Em 07/12/2026, cerca de 17h30 WIB, equipes de Quarentena de Java Oriental e polícia do porto Tanjung Perak fiscalizaram o navio KM Dharma Kencana 7 no cais Jamrud Utara, Surabaya. Em caixas de madeira num caminhão, localizaram 75 aves que seriam transportadas sem documentos de quarentena exigidos: seis “nuri bayan hijau”, oito “rangkong mini” e 61 “jalak reo-reo” (contagem preliminar 6+8+61=75). A agência suspeita procedência de Sulawesi do Sul, que NÃO estabelece local de captura. O motorista foi encaminhado à polícia; o lote ficou com a quarentena para identificação/avaliação sanitária. Não há prova divulgada de negociação, comprador, destino após Surabaya ou identificação científica final. Essa é a remessa de 07/12 e não corresponde aos lotes independentes de 135 ou 1.395 aves apreendidos no mesmo porto em 05/12, nem às 190 aves apreendidas em agosto.\n[S | SCIENTIFIC] O estudo “Online illegal wildlife trade in Indonesia: strengthening the regulatory framework and law enforcement” (2025), presente no repositório científico do Observatório, contextualiza fiscalização e fragilidades de rastreabilidade da fauna no país; como trata principalmente do comércio online, NÃO demonstra que esta remessa portuária foi vendida online ou integra qualquer rede estudada.\n[I | INSTITUCIONAL] O policy brief da WCS (setembro/2025) examina políticas para repressão à posse, transporte e venda de fauna sem autorização e coordenação interinstitucional; NÃO é fonte factual da remessa de Surabaya.\n[T | CONSERVAÇÃO] “Nuri bayan hijau” é nome vernacular de psitacídeo, sem identificação de espécie confirmada; IUCN e CMS indeterminadas; CITES II apenas como referência geral para muitos Psittaciformes, dependente da identificação. “Rangkong mini” poderá referir-se a *Rhabdotorrhinus exarhatus* (= *Penelopides exarhatus*) na região: IUCN VU, CITES II, apenas hipótese sem laudo; CMS não confirmado. “Jalak reo-reo” permanece sem binômio científico: IUCN/CITES/CMS indeterminados. Essas categorias não substituem identificação oficial dos espécimes.\n[D | LIMITES] Comércio e origem de captura não estabelecidos; rota somente trecho de chegada documentado e possível ponto de expedição assinalado como suspeita; publicação sujeita à aprovação editorial.",
+      "route_audit_note_pt": "Localização aproximada; nenhuma rota de tráfico inferida.",
+      "references_text_pt": "[O] https://karantinaindonesia.go.id/berita/75-burung-asal-sulawesi-selatan-digagalkan-masuk-surabaya-sopir-truk-diamankan-26 ; [S] https://doi.org/10.1017/S0030605323001667 ; [I] https://drive.google.com/file/d/1yGo2drjUdOnXhE4RFfYwv5mEIya9Z_g1/view ; [T/IUCN] https://www.iucnredlist.org/ ; [T/CITES] https://cites.org/eng/app/appendices.php ; [T/CMS] https://www.cms.int/es/node/342 ; [T/nome local] https://rangkong.org/en/faq",
+      "title_en": "75 birds seized in Surabaya",
+      "location_label_en": "Tanjung Perak port, Surabaya",
+      "fauna_label_en": "Birds",
+      "taxon_text_en": "6 nuri bayan hijau (psitacídeos sem espécie confirmada); 8 rangkong mini (calau não identificado definitivamente); 61 jalak reo-reo sem identificação taxonômica",
+      "modal_label_en": "Sea/road",
+      "quantity_label_en": "75 birds (6+8+61)",
+      "quantity_note_en": "75 birds (6+8+61)",
+      "geographic_note_en": "Approximate locality; no trafficking route inferred.",
+      "card_text_en": "75 birds seized in Surabaya. 75 birds (6+8+61).",
+      "context_en": "[O | OBSERVED] On 7 December 2026, around 17:30 WIB, East Java quarantine officers and harbour police inspected KM Dharma Kencana 7 at Jamrud Utara, Tanjung Perak Port, Surabaya. They found 75 birds in wooden boxes inside a lorry, allegedly transported without required quarantine documents: six “nuri bayan hijau” (green parrots, species unconfirmed), eight “rangkong mini” (small hornbills) and 61 “jalak reo-reo” (unresolved local identification). Officials suspect South Sulawesi as a dispatch point, NOT a verified wild-capture origin. The driver was questioned and the birds were taken for identification and health assessment. No buyer, proven sale, final destination or definitive taxonomic inspection was reported. This 7 December incident is distinct from the 135-bird and 1,395-bird consignments seized in the same port on 5 December and an August seizure of 190 birds.\n[S | SCIENTIFIC] A 2025 study on Indonesian online illegal wildlife trade provides general context on enforcement and traceability. It does NOT establish an online sale or criminal network in this physical-port incident.\n[I | INSTITUTIONAL] WCS's September 2025 policy brief provides international context on illicit possession, transport and commerce; it is not an event-level source.\n[T | CONSERVATION] “Nuri bayan hijau” is a vernacular parrot name without confirmed scientific identification; species-specific IUCN and CMS are undetermined, and CITES II remains a conditional Psittaciformes reference. “Rangkong mini” might refer to *Rhabdotorrhinus exarhatus* (syn. *Penelopides exarhatus*): IUCN VU, CITES II, conditional on identification, CMS unconfirmed. The 61 “jalak reo-reo” are not assigned to a scientific taxon: IUCN/CITES/CMS undetermined.\n[D | LIMITS] No verified sale or exact capture origin; editorial and semantic deduplication review pending.",
+      "route_audit_note_en": "Approximate locality; no trafficking route inferred.",
+      "references_text_en": "[O] https://karantinaindonesia.go.id/berita/75-burung-asal-sulawesi-selatan-digagalkan-masuk-surabaya-sopir-truk-diamankan-26 ; [S] https://doi.org/10.1017/S0030605323001667 ; [I] https://drive.google.com/file/d/1yGo2drjUdOnXhE4RFfYwv5mEIya9Z_g1/view ; [T/IUCN] https://www.iucnredlist.org/ ; [T/CITES] https://cites.org/eng/app/appendices.php ; [T/CMS] https://www.cms.int/es/node/342 ; [T/nome local] https://rangkong.org/en/faq",
+      "title_es": "75 aves incautadas en Surabaya",
+      "location_label_es": "Puerto Tanjung Perak, Surabaya",
+      "fauna_label_es": "Aves",
+      "taxon_text_es": "6 nuri bayan hijau (psitacídeos sem espécie confirmada); 8 rangkong mini (calau não identificado definitivamente); 61 jalak reo-reo sem identificação taxonômica",
+      "modal_label_es": "Marítimo/carretera",
+      "quantity_label_es": "75 aves (6+8+61)",
+      "quantity_note_es": "75 aves (6+8+61)",
+      "geographic_note_es": "Localidad aproximada, sin ruta de tráfico inferida.",
+      "card_text_es": "75 aves incautadas en Surabaya. 75 aves (6+8+61).",
+      "context_es": "[O | OBSERVADO] El 7 de diciembre de 2026, hacia las 17:30 WIB, agentes de cuarentena de Java Oriental y policías del puerto Tanjung Perak inspeccionaron el buque KM Dharma Kencana 7 en Jamrud Utara, Surabaya. Hallaron 75 aves en cajas de madera dentro de un camión sin los documentos sanitarios requeridos: seis “nuri bayan hijau” (loros de pico grande), ocho “rangkong mini” (cálaos pequeños) y 61 “jalak reo-reo” (nombre local no resuelto). La presunta procedencia de Sulawesi del Sur no acredita lugar de captura. El conductor fue remitido a la policía y el lote se trasladó a cuarentena para identificar especies y comprobar su salud. No se probaron venta, comprador, destino posterior ni taxonomía definitiva. Es un envío distinto de los de 135 y 1.395 aves del 5/12 y de las 190 aves decomisadas en agosto.\n[S | SCIENTIFIC] Un estudio de 2025 sobre comercio ilegal online de fauna en Indonesia contextualiza vigilancia y trazabilidad, pero NO acredita venta por internet ni redes vinculadas al caso.\n[I | INSTITUCIONAL] El documento de políticas WCS de septiembre de 2025 aporta marco normativo y de colaboración, sin ser prueba del episodio.\n[T | CONSERVACIÓN] “Nuri bayan hijau” es un nombre vernáculo de psitácido sin especie científica confirmada; UICN y CMS indeterminados, CITES II solo como referencia condicional de Psittaciformes. “Rangkong mini” podría ser *Rhabdotorrhinus exarhatus* (= *Penelopides exarhatus*): UICN VU, CITES II, solo condicional a identificación; CMS sin verificar. “Jalak reo-reo” sin especie corroborada: UICN/CITES/CMS indeterminados.\n[D | LÍMITES] No se demostró compra-venta ni captura de origen. Revisión y deduplicación documentadas con reservas.",
+      "route_audit_note_es": "Localidad aproximada, sin ruta de tráfico inferida.",
+      "references_text_es": "[O] https://karantinaindonesia.go.id/berita/75-burung-asal-sulawesi-selatan-digagalkan-masuk-surabaya-sopir-truk-diamankan-26 ; [S] https://doi.org/10.1017/S0030605323001667 ; [I] https://drive.google.com/file/d/1yGo2drjUdOnXhE4RFfYwv5mEIya9Z_g1/view ; [T/IUCN] https://www.iucnredlist.org/ ; [T/CITES] https://cites.org/eng/app/appendices.php ; [T/CMS] https://www.cms.int/es/node/342 ; [T/nome local] https://rangkong.org/en/faq",
+      "occurred_at": "2026-12-07T00:00:00Z",
+      "occurred_at_precision": "day"
     }
   ]
 }
