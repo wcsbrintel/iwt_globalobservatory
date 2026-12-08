@@ -2,7 +2,7 @@
   "store_schema": 1,
   "source_file": "cases.json",
   "source_sha256": "a55bb9b4069ee6071a859cc47f4ee410a4c8325eac53ba5937b24af433f1d349",
-  "record_count": 1767,
+  "record_count": 1775,
   "top_level": "object",
   "records_key": "cases",
   "passthrough": {
@@ -2307,7 +2307,15 @@
     "2026/12/tgh-20261205-id-surabaya-135-songbirds.json",
     "2026/12/tgh-20261205-id-surabaya-1395-birds.json",
     "2026/12/tgh-20261206-br-salvador-lobato-90-wild-birds.json",
-    "2026/12/tgh-20261206-es-bizkaia-rib-tool-98-ivory-pieces.json"
+    "2026/12/tgh-20261206-es-bizkaia-rib-tool-98-ivory-pieces.json",
+    "2025/05/tgh-20250520-us-san-ysidro-17-parrots.json",
+    "2025/07/tgh-20250725-ec-quito-2460-live-crabs.json",
+    "2026/01/tgh-20260122-br-bauru-one-red-footed-tortoise.json",
+    "2026/01/tgh-20260123-br-aracatuba-captive-birds.json",
+    "2026/01/tgh-20260125-br-ribeira-two-captive-birds.json",
+    "2026/03/tgh-20260301-br-picos-saffron-finches.json",
+    "2026/03/tgh-20260309-br-curitiba-one-captive-boa.json",
+    "2026/03/tgh-20260317-br-quiterianopolis-four-captive-birds.json"
   ],
-  "compiled_sha256": "17a9c98614fdc698ca7c0c746173be4654d77dfff5be8ae15ac51672c9dd4252"
+  "compiled_sha256": "ce67e6be1d9c66e07588a6fa7a3d6e4400a99ddd7e8a2cd2ccfc4a386b0fc91b"
 }
