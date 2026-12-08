@@ -1,0 +1,126 @@
+{
+  "id": "tgh-20180827-us-miami-galapagos-tortoise-parcel",
+  "tgh_record_id": "TG-H-PEND-20261203-US-EC-001",
+  "status": "VALIDATED",
+  "country": "Estados Unidos",
+  "country_code": "US",
+  "region": "Américas",
+  "event_date": "2018-08-27",
+  "event_end_date": null,
+  "event_date_precision": "day",
+  "publication_date": "2019-11-07",
+  "publication_date_precision": "day",
+  "date_role": "event_and_publication",
+  "coordinates": {
+    "lat": 25.762,
+    "lon": -80.192
+  },
+  "coordinate_precision": "locality_reference_generalized",
+  "georeference_method": "approximate_locality_reference",
+  "is_exact_seizure_position": false,
+  "fauna_groups_aggregated": [
+    "Répteis"
+  ],
+  "modal_primary": "Não informado",
+  "quantity_count": 1,
+  "quantity_kind": "animals",
+  "quantity_qualifier": "exact",
+  "quantity_by_group": {
+    "Répteis": 1
+  },
+  "quantity_unassigned": 0,
+  "aggregate_operation": false,
+  "exclude_from_totals": false,
+  "trafficking_evidence_level": "DIRECT_OR_INVESTIGATED_COMMERCIAL_INTENT",
+  "route_audit_status": "DOCUMENTED_CONTEXT_NO_NEW_ROUTE_FILE",
+  "source_label": "www.justice.gov",
+  "source_url": "https://www.justice.gov/usao-sdfl/pr/nevada-resident-pled-guilty-and-was-sentenced-miami-trafficking-endangered-galapagos",
+  "taxon_text": "*Chelonoidis* spp. (tartaruga-gigante de Galápagos; fonte usa C. niger)",
+  "localization_schema_version": 1,
+  "case_context_status": "PT_EN_ES_OSINT_REVIEWED",
+  "source_reconciliation_status": "TG_H_SOURCE_REOPENED_MANIFEST_REVIEW_2026_12_08",
+  "ingestion_batch": "TG-H-2026-12-08-HISTORICAL-3",
+  "image_url": null,
+  "image_source_url": null,
+  "image_status": "NOT_VALIDATED",
+  "species_conservation_review": {
+    "review_date": "2026-12-08",
+    "records": [],
+    "policy": "Documented statuses only; unverified statuses omitted. Galápagos taxon unresolved below species complex; no extinct status assigned to living specimen."
+  },
+  "context_references": [
+    {
+      "id": "O",
+      "type": "case_source",
+      "label": "[O]",
+      "url": "https://www.justice.gov/usao-sdfl/pr/nevada-resident-pled-guilty-and-was-sentenced-miami-trafficking-endangered-galapagos"
+    },
+    {
+      "id": "S",
+      "type": "scientific_source",
+      "label": "[S]",
+      "url": "https://doi.org/10.1038/s41467-020-18523-4"
+    },
+    {
+      "id": "I",
+      "type": "institutional_source",
+      "label": "[I]",
+      "url": "https://drive.google.com/file/d/1yGo2drjUdOnXhE4RFfYwv5mEIya9Z_g1/view?usp=drivesdk"
+    },
+    {
+      "id": "T",
+      "type": "technical_source",
+      "label": "[T]",
+      "url": "https://itis.gov/servlet/SingleRpt/SingleRpt?search_topic=TSN&search_value=1233203"
+    }
+  ],
+  "context_evidence_audit": {
+    "review_date": "2026-12-08",
+    "categories_present": [
+      "O",
+      "S",
+      "I",
+      "T"
+    ],
+    "no_forced_references": true,
+    "no_route_inference": true,
+    "trade_not_proven": false,
+    "source_case_notes": "Fonte reaberta; confronto nominal com manifesto; auditoria semântica integral não concluída."
+  },
+  "title_pt": "Tráfico doméstico de tartaruga de Galápagos em Miami",
+  "location_label_pt": "Miami, Florida",
+  "fauna_label_pt": "*Chelonoidis* spp. (tartaruga-gigante de Galápagos; fonte usa C. niger)",
+  "taxon_text_pt": "*Chelonoidis* spp. (tartaruga-gigante de Galápagos; fonte usa C. niger)",
+  "modal_label_pt": "Não informado",
+  "quantity_label_pt": "1 indivíduos",
+  "quantity_note_pt": "1 indivíduos",
+  "geographic_note_pt": "Referência aproximada da localidade; não posição exata.",
+  "card_text_pt": "Autoridades identificam uma tartaruga em remessa doméstica; condenação em 2019.",
+  "context_pt": "[O] DOJ confirma identificação da remessa em Miami em 27/08/2018, entrega em Nevada em 28/08 e condenação em 07/11/2019. O nome C. niger é empregado em sentido amplo; não se atribui categoria EX ao animal vivo.\n\n[O] 1 tartaruga de Galápagos (Chelonoidis niger) adquirida ilegalmente em criadouro da Flórida, transferida ao USFWS Ressalva: Espécie endêmica do Equador, mas origem comercial doméstica na Flórida; nenhuma importação do Equador comprovada. Não satisfaz rota internacional.\n\n[S | CONTEXTO CIENTÍFICO] No acervo científico do Observatório, o estudo “Thousands of reptile species threatened by under-regulated global trade” (2020) apresenta o seguinte resultado de pesquisa: Combina ofertas online e bases de comércio internacional para avaliar a exploração de répteis. Evidencia lacunas de regulação e vulnerabilidade de espécies recém-descritas. Comércio não regulado não é tratado automaticamente como ilegal. A relação com esta apreensão é apenas temática: o estudo não identifica os indivíduos, o fornecedor, os compradores, o trajeto ou uma rede associada ao fato examinado.\n\n[I | CONTEXTO INSTITUCIONAL] O documento “Policy brief WCS — setembro de 2025”, do repositório institucional WCS Brasil, oferece contexto de políticas, normas e respostas ao crime ambiental dentro de seu escopo. Não constitui laudo desta ocorrência nem prova independente de comércio, procedência, licenciamento, associação criminosa ou enquadramento legal definitivo.\n\n[TG-H | LIMITES DA INFERÊNCIA] A constatação factual permanece restrita às fontes [O]. Referências [S] e [I] não convertem guarda, captura ou transporte irregular em tráfico comercial sem evidência direta. Preservar as quantidades e as datas registradas, não inventar rotas e manter a validação editorial e a deduplicação semântica pendentes. Trata-se de ocorrência histórica: a data de descoberta na triagem não substitui a data do fato.",
+  "route_audit_note_pt": "Flórida → Nevada, transporte doméstico documentado.",
+  "references_text_pt": "[O] https://www.justice.gov/usao-sdfl/pr/nevada-resident-pled-guilty-and-was-sentenced-miami-trafficking-endangered-galapagos ; [S] https://doi.org/10.1038/s41467-020-18523-4 ; [I] https://drive.google.com/file/d/1yGo2drjUdOnXhE4RFfYwv5mEIya9Z_g1/view?usp=drivesdk ; [T] https://itis.gov/servlet/SingleRpt/SingleRpt?search_topic=TSN&search_value=1233203",
+  "title_en": "Domestic Galápagos tortoise trafficking in Miami",
+  "location_label_en": "Miami, Florida",
+  "fauna_label_en": "*Chelonoidis* spp. (Galápagos giant tortoise; source uses C. niger)",
+  "taxon_text_en": "*Chelonoidis* spp. (Galápagos giant tortoise; source uses C. niger)",
+  "modal_label_en": "Not reported",
+  "quantity_label_en": "1 individuals",
+  "quantity_note_en": "1 individuals",
+  "geographic_note_en": "Approximate locality reference; not exact position.",
+  "card_text_en": "Authorities identify one tortoise in domestic shipment; conviction in 2019.",
+  "context_en": "[O] DOJ confirms inspection in Miami on 27 August 2018, delivery in Nevada on 28 August and conviction on 7 November 2019. C. niger is used broadly; no EX status assigned to the living animal.\n\n[O] In August 2018, a reported Galápagos tortoise (Chelonoidis niger) was acquired illegally in Florida and transferred to Nevada, then to USFWS custody. The case concerns domestic commerce in the United States, not proven importation from Ecuador; the date of custody transfer is unclear.\n\n[S | SCIENTIFIC CONTEXT] The Observatory's scientific collection includes “Thousands of reptile species threatened by under-regulated global trade” (2020). Its research summary states: Combines online listings and international-trade databases to assess reptile exploitation. It highlights regulatory gaps and vulnerability of newly described species. Under-regulated trade is not automatically treated as illegal. This is thematic background only: the study does not identify the specimens, suppliers, buyers, movements, or an alleged network in this individual incident.\n\n[I | INSTITUTIONAL CONTEXT] “WCS policy brief — September 2025”, held in WCS Brazil's institutional collection, provides background on environmental-crime policy, regulation, and responses within the document's scope. It is not a forensic report on this event and does not independently establish trade, provenance, permits, organized networks, or a final legal classification.\n\n[TG-H | EVIDENCE LIMITS] The event-level findings remain confined to [O] sources. [S] and [I] do not turn unlawful possession, capture or carriage into proven commercial trafficking without direct evidence. Preserve reported quantities and dates, infer no routes, and retain pending editorial review and semantic deduplication. This is a historical incident; its rediscovery date does not replace the event date.",
+  "route_audit_note_en": "Florida → Nevada, documented domestic shipment.",
+  "references_text_en": "[O] https://www.justice.gov/usao-sdfl/pr/nevada-resident-pled-guilty-and-was-sentenced-miami-trafficking-endangered-galapagos ; [S] https://doi.org/10.1038/s41467-020-18523-4 ; [I] https://drive.google.com/file/d/1yGo2drjUdOnXhE4RFfYwv5mEIya9Z_g1/view?usp=drivesdk ; [T] https://itis.gov/servlet/SingleRpt/SingleRpt?search_topic=TSN&search_value=1233203",
+  "title_es": "Tráfico doméstico de tortuga de Galápagos en Miami",
+  "location_label_es": "Miami, Florida",
+  "fauna_label_es": "*Chelonoidis* spp. (tortuga gigante de Galápagos; fuente usa C. niger)",
+  "taxon_text_es": "*Chelonoidis* spp. (tortuga gigante de Galápagos; fuente usa C. niger)",
+  "modal_label_es": "No informado",
+  "quantity_label_es": "1 individuos",
+  "quantity_note_es": "1 individuos",
+  "geographic_note_es": "Referencia aproximada de localidad; no posición exacta.",
+  "card_text_es": "Autoridades identifican una tortuga en envío doméstico; condena en 2019.",
+  "context_es": "[O] DOJ confirma inspección en Miami el 27/08/2018, entrega en Nevada el 28/08 y condena el 07/11/2019. C. niger se usa en sentido amplio; no se asigna EX al animal vivo.\n\n[O] En agosto de 2018, una tortuga de Galápagos identificada como Chelonoidis niger fue adquirida ilegalmente en Florida y trasladada a Nevada, posteriormente bajo custodia de USFWS. Se trata de comercio interno en EE. UU., no de importación demostrada desde Ecuador; no se precisa la fecha de entrega a la autoridad.\n\n[S | CONTEXTO CIENTÍFICO] El acervo científico del Observatorio incluye “Thousands of reptile species threatened by under-regulated global trade” (2020). Su resumen de investigación señala: Combina ofertas en línea y bases de comercio internacional para evaluar la explotación de reptiles. Evidencia vacíos regulatorios y vulnerabilidad de especies recién descritas. El comercio insuficientemente regulado no se trata automáticamente como ilegal. Es solamente contexto temático: el estudio no identifica ejemplares, proveedores, compradores, trayectos ni una red vinculada con este hecho.\n\n[I | CONTEXTO INSTITUCIONAL] “Informe de políticas WCS — septiembre de 2025”, disponible en el repositorio institucional de WCS Brasil, aporta contexto sobre políticas, normas y respuestas al delito ambiental dentro de su ámbito. No constituye peritaje del caso ni prueba independiente de venta, origen, permisos, redes o calificación jurídica definitiva.\n\n[TG-H | LÍMITES DE INFERENCIA] Los hechos del caso se limitan a las fuentes [O]. Las referencias [S] e [I] no convierten tenencia, captura o transporte irregular en tráfico comercial comprobado sin prueba directa. Conservar cantidades y fechas, no inventar rutas y mantener pendientes la revisión editorial y la deduplicación semántica. Es un hecho histórico: la fecha de redescubrimiento no sustituye la fecha de ocurrencia.",
+  "route_audit_note_es": "Florida → Nevada, envío doméstico documentado.",
+  "references_text_es": "[O] https://www.justice.gov/usao-sdfl/pr/nevada-resident-pled-guilty-and-was-sentenced-miami-trafficking-endangered-galapagos ; [S] https://doi.org/10.1038/s41467-020-18523-4 ; [I] https://drive.google.com/file/d/1yGo2drjUdOnXhE4RFfYwv5mEIya9Z_g1/view?usp=drivesdk ; [T] https://itis.gov/servlet/SingleRpt/SingleRpt?search_topic=TSN&search_value=1233203"
+}

@@ -1,0 +1,131 @@
+{
+  "id": "tgh-20260320-br-aruja-five-seedeaters",
+  "tgh_record_id": "TG-H-PEND-20260320-BR-SP-ARUJA-005",
+  "status": "VALIDATED",
+  "country": "Brasil",
+  "country_code": "BR",
+  "region": "Américas",
+  "event_date": "2026-03-20",
+  "event_end_date": null,
+  "event_date_precision": "day",
+  "publication_date": "2026-03-23",
+  "publication_date_precision": "day",
+  "date_role": "event_and_publication",
+  "coordinates": {
+    "lat": -23.396,
+    "lon": -46.32
+  },
+  "coordinate_precision": "locality_reference_generalized",
+  "georeference_method": "approximate_locality_reference",
+  "is_exact_seizure_position": false,
+  "fauna_groups_aggregated": [
+    "Aves"
+  ],
+  "modal_primary": "Terrestre",
+  "quantity_count": 5,
+  "quantity_kind": "animals",
+  "quantity_qualifier": "exact",
+  "quantity_by_group": {
+    "Aves": 5
+  },
+  "quantity_unassigned": 0,
+  "aggregate_operation": false,
+  "exclude_from_totals": true,
+  "trafficking_evidence_level": "SUSPECTED_TRAFFICKING_NO_CONFIRMED_SALE",
+  "route_audit_status": "DOCUMENTED_CONTEXT_NO_NEW_ROUTE_FILE",
+  "source_label": "www.arujareporter.com.br",
+  "source_url": "https://www.arujareporter.com.br/prf-apreende-aves-silvestres-em-caminhao-na-dutra-em-aruja/",
+  "taxon_text": "*Sporophila nigricollis* (baiano)",
+  "localization_schema_version": 1,
+  "case_context_status": "PT_EN_ES_OSINT_REVIEWED",
+  "source_reconciliation_status": "TG_H_SOURCE_REOPENED_MANIFEST_REVIEW_2026_12_08",
+  "ingestion_batch": "TG-H-2026-12-08-HISTORICAL-3",
+  "image_url": null,
+  "image_source_url": null,
+  "image_status": "NOT_VALIDATED",
+  "species_conservation_review": {
+    "review_date": "2026-12-08",
+    "records": [
+      {
+        "name": "Sporophila nigricollis",
+        "iucn": "LC",
+        "iucn_source": "https://doi.org/10.15468/0qnb58"
+      }
+    ],
+    "policy": "Documented statuses only; unverified statuses omitted. Galápagos taxon unresolved below species complex; no extinct status assigned to living specimen."
+  },
+  "context_references": [
+    {
+      "id": "O",
+      "type": "case_source",
+      "label": "[O]",
+      "url": "https://www.arujareporter.com.br/prf-apreende-aves-silvestres-em-caminhao-na-dutra-em-aruja/"
+    },
+    {
+      "id": "O",
+      "type": "case_source",
+      "label": "[O]",
+      "url": "https://www.gov.br/prf/pt-br/noticias/estaduais/sao-paulo/prf-apreende-aves-silvestres-transportadas-irregularmente-na-dutra-em-aruja-sp"
+    },
+    {
+      "id": "S",
+      "type": "scientific_source",
+      "label": "[S]",
+      "url": "https://doi.org/10.20873/2025_jul_17288"
+    },
+    {
+      "id": "I",
+      "type": "institutional_source",
+      "label": "[I]",
+      "url": "https://drive.google.com/file/d/1QQK_-oncctx8xQNeR78vGdectD_avYuk/view?usp=drivesdk"
+    }
+  ],
+  "context_evidence_audit": {
+    "review_date": "2026-12-08",
+    "categories_present": [
+      "O",
+      "S",
+      "I"
+    ],
+    "no_forced_references": true,
+    "no_route_inference": true,
+    "trade_not_proven": true,
+    "source_case_notes": "Fonte reaberta; confronto nominal com manifesto; auditoria semântica integral não concluída."
+  },
+  "title_pt": "Cinco aves em transporte irregular em Arujá",
+  "location_label_pt": "Arujá, SP",
+  "fauna_label_pt": "*Sporophila nigricollis* (baiano)",
+  "taxon_text_pt": "*Sporophila nigricollis* (baiano)",
+  "modal_label_pt": "Terrestre",
+  "quantity_label_pt": "5 indivíduos",
+  "quantity_note_pt": "5 indivíduos",
+  "geographic_note_pt": "Referência aproximada da localidade; não posição exata.",
+  "card_text_pt": "PRF apreende cinco papa-capins; condutor declara deslocamento de Goiás para Bahia.",
+  "context_pt": "[O] PRF apreendeu cinco pássaros identificados como Sporophila nigricollis em gaiola dentro de caminhão. Ressalva: Condutor informou transporte de Goiás para Bahia, mas notícia não atribui venda, compradores, preço, encomenda ou finalidade comercial aos cinco pássaros. O transporte irregular não equivale a venda comprovada.\n\n[S | CONTEXTO CIENTÍFICO] No acervo científico do Observatório, o estudo “Caracterização dos dados oficiais sobre a apreensão de animais ilegais pela Polícia Rodoviária Federal do Brasil” (2025) apresenta o seguinte resultado de pesquisa: Analisa dados oficiais da Polícia Rodoviária Federal sobre apreensões de animais no Brasil. Destaca limitações de identificação taxonômica e a necessidade de qualificar bases de dados usadas para compreender o tráfico. A relação com esta apreensão é apenas temática: o estudo não identifica os indivíduos, o fornecedor, os compradores, o trajeto ou uma rede associada ao fato examinado.\n\n[I | CONTEXTO INSTITUCIONAL] O documento “Análise jurídica do tráfico de animais silvestres no Brasil”, do repositório institucional WCS Brasil, oferece contexto de políticas, normas e respostas ao crime ambiental dentro de seu escopo. Não constitui laudo desta ocorrência nem prova independente de comércio, procedência, licenciamento, associação criminosa ou enquadramento legal definitivo.\n\n[TG-H | LIMITES DA INFERÊNCIA] A constatação factual permanece restrita às fontes [O]. Referências [S] e [I] não convertem guarda, captura ou transporte irregular em tráfico comercial sem evidência direta. Preservar as quantidades e as datas registradas, não inventar rotas e manter a validação editorial e a deduplicação semântica pendentes.",
+  "route_audit_note_pt": "Origem e destino declarados; venda não demonstrada.",
+  "references_text_pt": "[O] https://www.arujareporter.com.br/prf-apreende-aves-silvestres-em-caminhao-na-dutra-em-aruja/ ; [O] https://www.gov.br/prf/pt-br/noticias/estaduais/sao-paulo/prf-apreende-aves-silvestres-transportadas-irregularmente-na-dutra-em-aruja-sp ; [S] https://doi.org/10.20873/2025_jul_17288 ; [I] https://drive.google.com/file/d/1QQK_-oncctx8xQNeR78vGdectD_avYuk/view?usp=drivesdk",
+  "title_en": "Five birds in unauthorized transport in Arujá",
+  "location_label_en": "Arujá, SP",
+  "fauna_label_en": "*Sporophila nigricollis* (yellow-bellied seedeater)",
+  "taxon_text_en": "*Sporophila nigricollis* (yellow-bellied seedeater)",
+  "modal_label_en": "Land",
+  "quantity_label_en": "5 individuals",
+  "quantity_note_en": "5 individuals",
+  "geographic_note_en": "Approximate locality reference; not exact position.",
+  "card_text_en": "Police seize five seedeaters; driver reports travel from Goiás to Bahia.",
+  "context_en": "[O] On 20 March 2026, highway police seized five birds reported as Sporophila nigricollis in a truck on BR-116 in Arujá. The driver's account of travel from Goiás to Bahia is a stated itinerary, not proof of a commercial route. Irregular transport does not establish a completed sale.\n\n[S | SCIENTIFIC CONTEXT] The Observatory's scientific collection includes “Caracterização dos dados oficiais sobre a apreensão de animais ilegais pela Polícia Rodoviária Federal do Brasil” (2025). Its research summary states: Analyzes Brazilian Federal Highway Police data on wildlife seizures. It highlights taxonomic-identification limitations and the need to improve official data used to understand trafficking patterns. This is thematic background only: the study does not identify the specimens, suppliers, buyers, movements, or an alleged network in this individual incident.\n\n[I | INSTITUTIONAL CONTEXT] “Legal analysis of wildlife trafficking in Brazil”, held in WCS Brazil's institutional collection, provides background on environmental-crime policy, regulation, and responses within the document's scope. It is not a forensic report on this event and does not independently establish trade, provenance, permits, organized networks, or a final legal classification.\n\n[TG-H | EVIDENCE LIMITS] The event-level findings remain confined to [O] sources. [S] and [I] do not turn unlawful possession, capture or carriage into proven commercial trafficking without direct evidence. Preserve reported quantities and dates, infer no routes, and retain pending editorial review and semantic deduplication.",
+  "route_audit_note_en": "Declared origin and destination; no sale established.",
+  "references_text_en": "[O] https://www.arujareporter.com.br/prf-apreende-aves-silvestres-em-caminhao-na-dutra-em-aruja/ ; [O] https://www.gov.br/prf/pt-br/noticias/estaduais/sao-paulo/prf-apreende-aves-silvestres-transportadas-irregularmente-na-dutra-em-aruja-sp ; [S] https://doi.org/10.20873/2025_jul_17288 ; [I] https://drive.google.com/file/d/1QQK_-oncctx8xQNeR78vGdectD_avYuk/view?usp=drivesdk",
+  "title_es": "Cinco aves en transporte irregular en Arujá",
+  "location_label_es": "Arujá, SP",
+  "fauna_label_es": "*Sporophila nigricollis* (semillero ventriamarillo)",
+  "taxon_text_es": "*Sporophila nigricollis* (semillero ventriamarillo)",
+  "modal_label_es": "Terrestre",
+  "quantity_label_es": "5 individuos",
+  "quantity_note_es": "5 individuos",
+  "geographic_note_es": "Referencia aproximada de localidad; no posición exacta.",
+  "card_text_es": "Policía incauta cinco semilleros; conductor declara viaje de Goiás a Bahía.",
+  "context_es": "[O] El 20 de marzo de 2026, la policía de carreteras decomisó cinco aves identificadas como Sporophila nigricollis en un camión en la BR-116 de Arujá. El viaje declarado por el conductor de Goiás a Bahía no demuestra una ruta comercial. El transporte irregular no demuestra una venta.\n\n[S | CONTEXTO CIENTÍFICO] El acervo científico del Observatorio incluye “Caracterização dos dados oficiais sobre a apreensão de animais ilegais pela Polícia Rodoviária Federal do Brasil” (2025). Su resumen de investigación señala: Analiza datos de la Policía Rodoviaria Federal de Brasil sobre decomisos de fauna. Destaca limitaciones de identificación taxonómica y la necesidad de mejorar las bases oficiales utilizadas para comprender el tráfico. Es solamente contexto temático: el estudio no identifica ejemplares, proveedores, compradores, trayectos ni una red vinculada con este hecho.\n\n[I | CONTEXTO INSTITUCIONAL] “Análisis jurídico del tráfico de fauna silvestre en Brasil”, disponible en el repositorio institucional de WCS Brasil, aporta contexto sobre políticas, normas y respuestas al delito ambiental dentro de su ámbito. No constituye peritaje del caso ni prueba independiente de venta, origen, permisos, redes o calificación jurídica definitiva.\n\n[TG-H | LÍMITES DE INFERENCIA] Los hechos del caso se limitan a las fuentes [O]. Las referencias [S] e [I] no convierten tenencia, captura o transporte irregular en tráfico comercial comprobado sin prueba directa. Conservar cantidades y fechas, no inventar rutas y mantener pendientes la revisión editorial y la deduplicación semántica.",
+  "route_audit_note_es": "Origen y destino declarados; venta no demostrada.",
+  "references_text_es": "[O] https://www.arujareporter.com.br/prf-apreende-aves-silvestres-em-caminhao-na-dutra-em-aruja/ ; [O] https://www.gov.br/prf/pt-br/noticias/estaduais/sao-paulo/prf-apreende-aves-silvestres-transportadas-irregularmente-na-dutra-em-aruja-sp ; [S] https://doi.org/10.20873/2025_jul_17288 ; [I] https://drive.google.com/file/d/1QQK_-oncctx8xQNeR78vGdectD_avYuk/view?usp=drivesdk"
+}
