@@ -2,7 +2,7 @@
   "store_schema": 1,
   "source_file": "cases.json",
   "source_sha256": "a55bb9b4069ee6071a859cc47f4ee410a4c8325eac53ba5937b24af433f1d349",
-  "record_count": 1781,
+  "record_count": 1794,
   "top_level": "object",
   "records_key": "cases",
   "passthrough": {
@@ -2321,7 +2321,20 @@
     "2026/01/tgh-20260114-br-joinville-two-captive-birds.json",
     "2026/03/tgh-20260318-br-quilombo-eight-captive-birds.json",
     "2026/11/tgh-20261121-br-caxias-do-sul-four-wild-birds.json",
-    "2026/12/tgh-20261204-in-mumbai-bandra-two-yellow-anacondas.json"
+    "2026/12/tgh-20261204-in-mumbai-bandra-two-yellow-anacondas.json",
+    "2018/08/tgh-20180827-us-miami-galapagos-tortoise-parcel.json",
+    "2018/12/tgh-201812-us-seattle-250-tarantulas.json",
+    "2025/06/tgh-20250625-us-otay-mesa-14-toucans.json",
+    "2026/03/tgh-20260320-br-aruja-five-seedeaters.json",
+    "2026/03/tgh-20260320-br-cuiaba-herpetos-29-animals.json",
+    "2026/03/tgh-20260323-br-novo-repartimento-two-seed-finches.json",
+    "2026/10/tgh-202610-ir-tehran-ten-spider-tailed-vipers.json",
+    "2026/10/tgh-20261021-cn-zhuhai-22-turtle-coral-items.json",
+    "2026/11/tgh-20261105-in-sonapur-two-elephant-tusks.json",
+    "2026/11/tgh-20261118-br-rio-claro-three-captive-parrots.json",
+    "2026/11/tgh-20261119-br-lajinha-11-captive-birds.json",
+    "2026/12/tgh-20261206-in-chapar-suspected-pangolin-products.json",
+    "2026/12/tgh-20261207-ru-turiy-rog-sea-cucumber-suspected-tiger-teeth.json"
   ],
-  "compiled_sha256": "ea4068af1f9ec43d95bc0db8228ab9b9ff1f53b77325fa3cf027b000413bd90a"
+  "compiled_sha256": "4e26e7fb97c7e3722b52ee8bffff51876b5a61a47ce66fb529d65a5547b4fa28"
 }
