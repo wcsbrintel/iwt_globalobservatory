@@ -1,0 +1,165 @@
+{
+  "id": "tgh-20261207-ru-turiy-rog-sea-cucumber-suspected-tiger-teeth",
+  "tgh_record_id": "TG-H-20261207-AS-RU-PRIMORYE-TURIYROG-007",
+  "status": "VALIDATED",
+  "country": "Rússia",
+  "country_code": "RU",
+  "region": "Ásia",
+  "event_date": null,
+  "event_end_date": null,
+  "event_date_precision": "unknown",
+  "publication_date": "2026-12-07",
+  "publication_date_precision": "day",
+  "date_role": "publication_only",
+  "coordinates": {
+    "lat": 45.26219,
+    "lon": 131.97816
+  },
+  "coordinate_precision": "locality_reference_generalized",
+  "georeference_method": "documented_locality_reference",
+  "is_exact_seizure_position": false,
+  "fauna_groups_aggregated": [
+    "Mamíferos",
+    "Equinodermos"
+  ],
+  "modal_primary": "Terrestre",
+  "quantity_count": null,
+  "quantity_kind": "wildlife_products_weight",
+  "quantity_qualifier": "unknown",
+  "quantity_by_group": {},
+  "quantity_unassigned": 0,
+  "aggregate_operation": false,
+  "exclude_from_totals": true,
+  "trafficking_evidence_level": "SUSPECTED_TRAFFICKING_NO_CONFIRMED_SALE",
+  "route_audit_status": "NO_DOCUMENTED_ROUTE",
+  "source_label": "max.ru",
+  "source_url": "https://max.ru/customs_rus/AaJPcgrcMDU",
+  "taxon_text": "Holothuroidea spp.; dentes atribuídos a tigre (identificação pericial pendente)",
+  "localization_schema_version": 1,
+  "case_context_status": "PT_EN_ES_OSINT_REVIEWED",
+  "source_reconciliation_status": "TG_H_SOURCE_REOPENED_MANIFEST_REVIEW_2026_12_08",
+  "ingestion_batch": "TG-H-2026-12-08-HISTORICAL-4",
+  "image_url": null,
+  "image_source_url": null,
+  "image_status": "NOT_VALIDATED",
+  "species_conservation_review": {
+    "review_date": "2026-12-08",
+    "records": [],
+    "policy": "Use documented catalogue status; missing statuses remain unverified; no species assignment to unidentified products."
+  },
+  "context_references": [
+    {
+      "id": "O",
+      "type": "case_source",
+      "label": "[O]",
+      "url": "https://max.ru/customs_rus/AaJPcgrcMDU"
+    },
+    {
+      "id": "O",
+      "type": "case_source",
+      "label": "[O]",
+      "url": "https://www.interfax-russia.ru/far-east/news/tamozhenniki-v-primore-presekli-kontrabandu-zubov-tigra-trepanga-i-zhenshenya"
+    },
+    {
+      "id": "O",
+      "type": "case_source",
+      "label": "[O]",
+      "url": "https://www.tks.ru/crime/2026/12/07/03/tamozhenniki-obnaruzhili-v-benzobake-gruzovika-klyiki-amurskogo-tigra-zhenshen-i-63-kg-trepanga/"
+    },
+    {
+      "id": "S",
+      "type": "scientific_source",
+      "label": "[S]",
+      "url": "https://doi.org/10.1111/cobi.70226"
+    },
+    {
+      "id": "I",
+      "type": "institutional_source",
+      "label": "[I]",
+      "url": "https://drive.google.com/file/d/1yGo2drjUdOnXhE4RFfYwv5mEIya9Z_g1/view?usp=drivesdk"
+    },
+    {
+      "id": "T",
+      "type": "technical_source",
+      "label": "[T]",
+      "url": "https://www.iucnredlist.org/"
+    },
+    {
+      "id": "T",
+      "type": "technical_source",
+      "label": "[T]",
+      "url": "https://cites.org/eng/app/appendices.php"
+    },
+    {
+      "id": "T",
+      "type": "technical_source",
+      "label": "[T]",
+      "url": "https://www.cms.int/"
+    },
+    {
+      "id": "T",
+      "type": "technical_source",
+      "label": "[T]",
+      "url": "https://mapcarta.com/N1158916282"
+    }
+  ],
+  "context_evidence_audit": {
+    "review_date": "2026-12-08",
+    "categories_present": [
+      "O",
+      "S",
+      "I",
+      "T"
+    ],
+    "no_forced_references": true,
+    "no_route_inference": true,
+    "trade_not_proven": true,
+    "source_case_notes": "Fonte reaberta e confronto nominal no manifesto; auditoria semântica integral não concluída."
+  },
+  "quantity_components": [
+    {
+      "item": "dried_sea_cucumbers",
+      "weight_kg": 63
+    },
+    {
+      "item": "suspected_tiger_teeth",
+      "count": 4
+    }
+  ],
+  "title_pt": "Produtos de fauna interceptados em Turiy Rog",
+  "location_label_pt": "Turiy Rog, Primorsky Krai",
+  "fauna_label_pt": "Holothuroidea spp.; dentes atribuídos a tigre (identificação pericial pendente)",
+  "taxon_text_pt": "Holothuroidea spp.; dentes atribuídos a tigre (identificação pericial pendente)",
+  "modal_label_pt": "Terrestre",
+  "quantity_label_pt": "63 kg; 4 dentes suspeitos",
+  "quantity_note_pt": "63 kg de pepinos-do-mar e quatro dentes suspeitos são unidades distintas. Dez raízes de ginseng não integram a fauna. Destino China informado; dia operacional desconhecido.",
+  "geographic_note_pt": "Referência aproximada da localidade, não posição exata.",
+  "card_text_pt": "Alfândega apreende 63 kg de pepinos-do-mar e quatro dentes atribuídos a tigre; perícia pendente.",
+  "context_pt": "[O] Alfândega apreende 63 kg de pepinos-do-mar e quatro dentes atribuídos a tigre; perícia pendente. 63 kg de pepinos-do-mar e quatro dentes suspeitos são unidades distintas. Dez raízes de ginseng não integram a fauna. Destino China informado; dia operacional desconhecido.\n\n[S | CONTEXTO CIENTÍFICO] Estudo do acervo científico do Observatório: “Role of transit countries in global illegal wildlife trade” (2026). Síntese: Analisa funções de países de trânsito nas rotas internacionais de tráfico de animais. É análise geral do fenômeno; não comprova elo direto entre seus dados e os suspeitos ou espécimes deste caso.\n\n[I | CONTEXTO INSTITUCIONAL] O policy brief internacional da WCS (2025), catalogado no acervo institucional do Observatório, fornece quadro de referência para coordenação de fiscalização, legislação e combate ao crime ambiental. Sua menção NÃO representa confirmação independente desta ocorrência, da origem dos animais ou da participação de uma organização criminosa.\n\n[C] Para dentes se confirmados como Panthera tigris: IUCN EN (2022), CITES I; CMS não verificado. Para os 63 kg de trepang, espécie indeterminada; IUCN, CITES e CMS INDETERMINADOS, sem extrapolação por 'pepino-do-mar'.\n\n[D | LIMITES TG-H] Sem inferir fornecedor, rede, rota além da documentada ou desfecho judicial; fontes S/I são contexto e não provas do evento. Registro para validação editorial; não publicado.",
+  "route_audit_note_pt": "Destino China declarado pela alfândega; sem origem da captura.",
+  "references_text_pt": "[O] https://max.ru/customs_rus/AaJPcgrcMDU ; [O] https://www.interfax-russia.ru/far-east/news/tamozhenniki-v-primore-presekli-kontrabandu-zubov-tigra-trepanga-i-zhenshenya ; [O] https://www.tks.ru/crime/2026/12/07/03/tamozhenniki-obnaruzhili-v-benzobake-gruzovika-klyiki-amurskogo-tigra-zhenshen-i-63-kg-trepanga/ ; [S] https://doi.org/10.1111/cobi.70226 ; [I] https://drive.google.com/file/d/1yGo2drjUdOnXhE4RFfYwv5mEIya9Z_g1/view?usp=drivesdk ; [T] https://www.iucnredlist.org/ ; [T] https://cites.org/eng/app/appendices.php ; [T] https://www.cms.int/ ; [T] https://mapcarta.com/N1158916282",
+  "title_en": "Wildlife products intercepted at Turiy Rog",
+  "location_label_en": "Turiy Rog, Primorsky Krai",
+  "fauna_label_en": "Holothuroidea spp.; suspected tiger teeth (identification pending)",
+  "taxon_text_en": "Holothuroidea spp.; suspected tiger teeth (identification pending)",
+  "modal_label_en": "Land",
+  "quantity_label_en": "63 kg; 4 suspected teeth",
+  "quantity_note_en": "63 kg of sea cucumbers and four suspected teeth are separate units. Ten ginseng roots excluded from wildlife. Destination China reported; exact incident date unknown.",
+  "geographic_note_en": "Approximate locality reference, not exact position.",
+  "card_text_en": "Customs seize 63 kg of sea cucumbers and four suspected tiger teeth; testing pending.",
+  "context_en": "[O] Customs seize 63 kg of sea cucumbers and four suspected tiger teeth; testing pending. 63 kg of sea cucumbers and four suspected teeth are separate units. Ten ginseng roots excluded from wildlife. Destination China reported; exact incident date unknown.\n\n[S | SCIENTIFIC CONTEXT] Observatory scientific-repository study: “Role of transit countries in global illegal wildlife trade” (2026). Summary: Research concerning networks and crime scripts in global / international, relevant to wildlife trade surveillance, enforcement and conservation. It provides general context, not direct evidence linking the study to these specimens or suspects.\n\n[I | INSTITUTIONAL CONTEXT] The WCS international environmental-crime policy brief (2025), held in the Observatory's institutional collection, provides a reference for enforcement coordination, regulation and environmental-crime responses. It does NOT independently verify this incident, the animals' origins or involvement by an organized criminal group.\n\n[C] If the teeth are Panthera tigris: IUCN EN (2022), CITES I; CMS unverified. The 63 kg of sea cucumbers are unidentified to species, so no species-specific IUCN, CITES or CMS listing is assigned.\n\n[D | TG-H LIMITS] Do not infer suppliers, networks, travel beyond documented segments, or judicial outcomes. S/I are background, not event evidence. Pending editorial review; not published.",
+  "route_audit_note_en": "China destination reported by customs; capture origin unknown.",
+  "references_text_en": "[O] https://max.ru/customs_rus/AaJPcgrcMDU ; [O] https://www.interfax-russia.ru/far-east/news/tamozhenniki-v-primore-presekli-kontrabandu-zubov-tigra-trepanga-i-zhenshenya ; [O] https://www.tks.ru/crime/2026/12/07/03/tamozhenniki-obnaruzhili-v-benzobake-gruzovika-klyiki-amurskogo-tigra-zhenshen-i-63-kg-trepanga/ ; [S] https://doi.org/10.1111/cobi.70226 ; [I] https://drive.google.com/file/d/1yGo2drjUdOnXhE4RFfYwv5mEIya9Z_g1/view?usp=drivesdk ; [T] https://www.iucnredlist.org/ ; [T] https://cites.org/eng/app/appendices.php ; [T] https://www.cms.int/ ; [T] https://mapcarta.com/N1158916282",
+  "title_es": "Productos de fauna interceptados en Turiy Rog",
+  "location_label_es": "Turiy Rog, Primorsky Krai",
+  "fauna_label_es": "Holothuroidea spp.; dientes atribuidos a tigre (identificación pendiente)",
+  "taxon_text_es": "Holothuroidea spp.; dientes atribuidos a tigre (identificación pendiente)",
+  "modal_label_es": "Terrestre",
+  "quantity_label_es": "63 kg; 4 dientes sospechosos",
+  "quantity_note_es": "63 kg de pepinos de mar y cuatro dientes sospechosos son unidades distintas. Diez raíces de ginseng excluidas de fauna. Destino China indicado; día exacto desconocido.",
+  "geographic_note_es": "Referencia aproximada de localidad, no posición exacta.",
+  "card_text_es": "Aduana incauta 63 kg de pepinos de mar y cuatro dientes atribuidos a tigre; peritaje pendiente.",
+  "context_es": "[O] Aduana incauta 63 kg de pepinos de mar y cuatro dientes atribuidos a tigre; peritaje pendiente. 63 kg de pepinos de mar y cuatro dientes sospechosos son unidades distintas. Diez raíces de ginseng excluidas de fauna. Destino China indicado; día exacto desconocido.\n\n[S | CONTEXTO CIENTÍFICO] Estudio del repositorio científico del Observatorio: “Role of transit countries in global illegal wildlife trade” (2026). Resumen: Investigación sobre redes y crime scripts en global / internacional, pertinente para el monitoreo del comercio de fauna, la fiscalización y la conservación. Ofrece contexto general, no prueba directa de conexión con los ejemplares o sospechosos.\n\n[I | CONTEXTO INSTITUCIONAL] El informe de políticas internacional de WCS (2025), integrado en el acervo institucional del Observatorio, aporta contexto de coordinación institucional, regulación y lucha contra el delito ambiental. NO verifica de forma independiente el caso, el origen de los animales ni la actuación de un grupo criminal organizado.\n\n[C] Si los dientes se confirman como Panthera tigris: IUCN EN (2022), CITES I; CMS no verificada. Los 63 kg de pepinos de mar carecen de identificación específica; IUCN, CITES y CMS indeterminados.\n\n[D | LÍMITES TG-H] No inferir proveedores, redes, trayectos fuera de los acreditados ni resultados judiciales. S/I son contexto, no prueba del caso. Pendiente de revisión editorial; sin publicar.",
+  "route_audit_note_es": "Destino China informado por aduana; origen de captura desconocido.",
+  "references_text_es": "[O] https://max.ru/customs_rus/AaJPcgrcMDU ; [O] https://www.interfax-russia.ru/far-east/news/tamozhenniki-v-primore-presekli-kontrabandu-zubov-tigra-trepanga-i-zhenshenya ; [O] https://www.tks.ru/crime/2026/12/07/03/tamozhenniki-obnaruzhili-v-benzobake-gruzovika-klyiki-amurskogo-tigra-zhenshen-i-63-kg-trepanga/ ; [S] https://doi.org/10.1111/cobi.70226 ; [I] https://drive.google.com/file/d/1yGo2drjUdOnXhE4RFfYwv5mEIya9Z_g1/view?usp=drivesdk ; [T] https://www.iucnredlist.org/ ; [T] https://cites.org/eng/app/appendices.php ; [T] https://www.cms.int/ ; [T] https://mapcarta.com/N1158916282"
+}

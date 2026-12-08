@@ -1,0 +1,156 @@
+{
+  "id": "tgh-20260320-br-cuiaba-herpetos-29-animals",
+  "tgh_record_id": "TG-H-PEND-20260320-BR-MT-HERPETOS-002",
+  "status": "VALIDATED",
+  "country": "Brasil",
+  "country_code": "BR",
+  "region": "Américas",
+  "event_date": "2026-03-20",
+  "event_end_date": null,
+  "event_date_precision": "day",
+  "publication_date": "2026-03-23",
+  "publication_date_precision": "day",
+  "date_role": "event_and_publication",
+  "coordinates": {
+    "lat": -15.5987,
+    "lon": -56.0991
+  },
+  "coordinate_precision": "locality_reference_generalized",
+  "georeference_method": "documented_locality_reference",
+  "is_exact_seizure_position": false,
+  "fauna_groups_aggregated": [
+    "Répteis",
+    "Aracnídeos"
+  ],
+  "modal_primary": "Não informado",
+  "quantity_count": 29,
+  "quantity_kind": "animals",
+  "quantity_qualifier": "exact",
+  "quantity_by_group": {
+    "Répteis": 23,
+    "Aracnídeos": 6
+  },
+  "quantity_unassigned": 0,
+  "aggregate_operation": false,
+  "exclude_from_totals": true,
+  "trafficking_evidence_level": "SUSPECTED_TRAFFICKING_NO_CONFIRMED_SALE",
+  "route_audit_status": "NO_DOCUMENTED_ROUTE",
+  "source_label": "www.sonoticias.com.br",
+  "source_url": "https://www.sonoticias.com.br/policia/policia-deflagra-operacao-contra-biologo-que-mantinha-mais-de-50-animais-exoticos-em-mato-grosso/",
+  "taxon_text": "11 *Eublepharis macularius*; 6 *Pandinus imperator*; 3 *Pantherophis guttatus*; 2 *Lampropeltis triangulum*; 4 *Boa constrictor*; 3 *Epicrates* spp.",
+  "localization_schema_version": 1,
+  "case_context_status": "PT_EN_ES_OSINT_REVIEWED",
+  "source_reconciliation_status": "TG_H_SOURCE_REOPENED_MANIFEST_REVIEW_2026_12_08",
+  "ingestion_batch": "TG-H-2026-12-08-HISTORICAL-4",
+  "image_url": null,
+  "image_source_url": null,
+  "image_status": "NOT_VALIDATED",
+  "species_conservation_review": {
+    "review_date": "2026-12-08",
+    "records": [
+      {
+        "name": "Eublepharis macularius",
+        "iucn": "LC",
+        "iucn_source": "https://doi.org/10.15468/0qnb58"
+      },
+      {
+        "name": "Pandinus imperator"
+      },
+      {
+        "name": "Pantherophis guttatus",
+        "iucn": "LC",
+        "iucn_source": "https://doi.org/10.15468/0qnb58"
+      },
+      {
+        "name": "Lampropeltis triangulum"
+      },
+      {
+        "name": "Boa constrictor",
+        "iucn": "LC",
+        "iucn_source": "https://doi.org/10.15468/0qnb58"
+      }
+    ],
+    "policy": "Use documented catalogue status; missing statuses remain unverified; no species assignment to unidentified products."
+  },
+  "context_references": [
+    {
+      "id": "O",
+      "type": "case_source",
+      "label": "[O]",
+      "url": "https://www.sonoticias.com.br/policia/policia-deflagra-operacao-contra-biologo-que-mantinha-mais-de-50-animais-exoticos-em-mato-grosso/"
+    },
+    {
+      "id": "O",
+      "type": "case_source",
+      "label": "[O]",
+      "url": "https://www.agenciadanoticia.com.br/mato-grosso/noticia/143793/operacao-policial-desmantela-cativeiro-ilegal-com-quase-60-animais-exoticos-em-cuiaba"
+    },
+    {
+      "id": "S",
+      "type": "scientific_source",
+      "label": "[S]",
+      "url": "https://doi.org/10.1038/s41467-020-18523-4"
+    },
+    {
+      "id": "I",
+      "type": "institutional_source",
+      "label": "[I]",
+      "url": "https://drive.google.com/file/d/1QQK_-oncctx8xQNeR78vGdectD_avYuk/view?usp=drivesdk"
+    },
+    {
+      "id": "T",
+      "type": "technical_source",
+      "label": "[T]",
+      "url": "https://mapcarta.com/pt/Cuiab%C3%A1"
+    }
+  ],
+  "context_evidence_audit": {
+    "review_date": "2026-12-08",
+    "categories_present": [
+      "O",
+      "S",
+      "I",
+      "T"
+    ],
+    "no_forced_references": true,
+    "no_route_inference": true,
+    "trade_not_proven": true,
+    "source_case_notes": "Fonte reaberta e confronto nominal no manifesto; auditoria semântica integral não concluída."
+  },
+  "title_pt": "Operação Herpetos: 29 animais apreendidos em Cuiabá",
+  "location_label_pt": "Cuiabá, MT (Santa Marta)",
+  "fauna_label_pt": "11 *Eublepharis macularius*; 6 *Pandinus imperator*; 3 *Pantherophis guttatus*; 2 *Lampropeltis triangulum*; 4 *Boa constrictor*; 3 *Epicrates* spp.",
+  "taxon_text_pt": "11 *Eublepharis macularius*; 6 *Pandinus imperator*; 3 *Pantherophis guttatus*; 2 *Lampropeltis triangulum*; 4 *Boa constrictor*; 3 *Epicrates* spp.",
+  "modal_label_pt": "Não informado",
+  "quantity_label_pt": "29 indivíduos",
+  "quantity_note_pt": "23 répteis e 6 aracnídeos apreendidos; os outros 29 não somados. Origem e eventual comércio sob investigação.",
+  "geographic_note_pt": "Referência aproximada da localidade, não posição exata.",
+  "card_text_pt": "Dos 58 animais encontrados, 29 foram apreendidos por falta de identificação legal.",
+  "context_pt": "[O] Dos 58 animais encontrados, 29 foram apreendidos por falta de identificação legal. 23 répteis e 6 aracnídeos apreendidos; os outros 29 não somados. Origem e eventual comércio sob investigação.\n\n[S | CONTEXTO CIENTÍFICO] No acervo científico do Observatório, o estudo “Thousands of reptile species threatened by under-regulated global trade” (2020) apresenta o seguinte resultado de pesquisa: Combina ofertas online e bases de comércio internacional para avaliar a exploração de répteis. Evidencia lacunas de regulação e vulnerabilidade de espécies recém-descritas. Comércio não regulado não é tratado automaticamente como ilegal. A relação com esta apreensão é apenas temática: o estudo não identifica os indivíduos, o fornecedor, os compradores, o trajeto ou uma rede associada ao fato examinado.\n\n[I | CONTEXTO INSTITUCIONAL] O documento “Análise jurídica do tráfico de animais silvestres no Brasil”, do repositório institucional WCS Brasil, oferece contexto de políticas, normas e respostas ao crime ambiental dentro de seu escopo. Não constitui laudo desta ocorrência nem prova independente de comércio, procedência, licenciamento, associação criminosa ou enquadramento legal definitivo.\n\n[TG-H | LIMITES DA INFERÊNCIA] A constatação factual permanece restrita às fontes [O]. Referências [S] e [I] não convertem guarda, captura ou transporte irregular em tráfico comercial sem evidência direta. Preservar as quantidades e as datas registradas, não inventar rotas e manter a validação editorial e a deduplicação semântica pendentes.",
+  "route_audit_note_pt": "Sem rota confirmada.",
+  "references_text_pt": "[O] https://www.sonoticias.com.br/policia/policia-deflagra-operacao-contra-biologo-que-mantinha-mais-de-50-animais-exoticos-em-mato-grosso/ ; [O] https://www.agenciadanoticia.com.br/mato-grosso/noticia/143793/operacao-policial-desmantela-cativeiro-ilegal-com-quase-60-animais-exoticos-em-cuiaba ; [S] https://doi.org/10.1038/s41467-020-18523-4 ; [I] https://drive.google.com/file/d/1QQK_-oncctx8xQNeR78vGdectD_avYuk/view?usp=drivesdk ; [T] https://mapcarta.com/pt/Cuiab%C3%A1",
+  "title_en": "Operation Herpetos: 29 animals seized in Cuiabá",
+  "location_label_en": "Cuiabá, MT (Santa Marta)",
+  "fauna_label_en": "11 *Eublepharis macularius*; 6 *Pandinus imperator*; 3 *Pantherophis guttatus*; 2 *Lampropeltis triangulum*; 4 *Boa constrictor*; 3 *Epicrates* spp.",
+  "taxon_text_en": "11 *Eublepharis macularius*; 6 *Pandinus imperator*; 3 *Pantherophis guttatus*; 2 *Lampropeltis triangulum*; 4 *Boa constrictor*; 3 *Epicrates* spp.",
+  "modal_label_en": "Not reported",
+  "quantity_label_en": "29 individuals",
+  "quantity_note_en": "23 reptiles and 6 arachnids seized; the other 29 are not added. Origin and possible trade remain under investigation.",
+  "geographic_note_en": "Approximate locality reference, not exact position.",
+  "card_text_en": "Of 58 animals found, 29 were seized for lacking legal identification.",
+  "context_en": "[O] Of 58 animals found, 29 were seized for lacking legal identification. 23 reptiles and 6 arachnids seized; the other 29 are not added. Origin and possible trade remain under investigation.\n\n[S | SCIENTIFIC CONTEXT] The Observatory's scientific collection includes “Thousands of reptile species threatened by under-regulated global trade” (2020). Its research summary states: Combines online listings and international-trade databases to assess reptile exploitation. It highlights regulatory gaps and vulnerability of newly described species. Under-regulated trade is not automatically treated as illegal. This is thematic background only: the study does not identify the specimens, suppliers, buyers, movements, or an alleged network in this individual incident.\n\n[I | INSTITUTIONAL CONTEXT] “Legal analysis of wildlife trafficking in Brazil”, held in WCS Brazil's institutional collection, provides background on environmental-crime policy, regulation, and responses within the document's scope. It is not a forensic report on this event and does not independently establish trade, provenance, permits, organized networks, or a final legal classification.\n\n[TG-H | EVIDENCE LIMITS] The event-level findings remain confined to [O] sources. [S] and [I] do not turn unlawful possession, capture or carriage into proven commercial trafficking without direct evidence. Preserve reported quantities and dates, infer no routes, and retain pending editorial review and semantic deduplication.",
+  "route_audit_note_en": "No confirmed route.",
+  "references_text_en": "[O] https://www.sonoticias.com.br/policia/policia-deflagra-operacao-contra-biologo-que-mantinha-mais-de-50-animais-exoticos-em-mato-grosso/ ; [O] https://www.agenciadanoticia.com.br/mato-grosso/noticia/143793/operacao-policial-desmantela-cativeiro-ilegal-com-quase-60-animais-exoticos-em-cuiaba ; [S] https://doi.org/10.1038/s41467-020-18523-4 ; [I] https://drive.google.com/file/d/1QQK_-oncctx8xQNeR78vGdectD_avYuk/view?usp=drivesdk ; [T] https://mapcarta.com/pt/Cuiab%C3%A1",
+  "title_es": "Operación Herpetos: 29 animales incautados en Cuiabá",
+  "location_label_es": "Cuiabá, MT (Santa Marta)",
+  "fauna_label_es": "11 *Eublepharis macularius*; 6 *Pandinus imperator*; 3 *Pantherophis guttatus*; 2 *Lampropeltis triangulum*; 4 *Boa constrictor*; 3 *Epicrates* spp.",
+  "taxon_text_es": "11 *Eublepharis macularius*; 6 *Pandinus imperator*; 3 *Pantherophis guttatus*; 2 *Lampropeltis triangulum*; 4 *Boa constrictor*; 3 *Epicrates* spp.",
+  "modal_label_es": "No informado",
+  "quantity_label_es": "29 individuos",
+  "quantity_note_es": "23 reptiles y 6 arácnidos incautados; no se suman los otros 29. Origen y eventual comercio bajo investigación.",
+  "geographic_note_es": "Referencia aproximada de localidad, no posición exacta.",
+  "card_text_es": "De 58 animales hallados, 29 fueron incautados por falta de identificación.",
+  "context_es": "[O] De 58 animales hallados, 29 fueron incautados por falta de identificación. 23 reptiles y 6 arácnidos incautados; no se suman los otros 29. Origen y eventual comercio bajo investigación.\n\n[S | CONTEXTO CIENTÍFICO] El acervo científico del Observatorio incluye “Thousands of reptile species threatened by under-regulated global trade” (2020). Su resumen de investigación señala: Combina ofertas en línea y bases de comercio internacional para evaluar la explotación de reptiles. Evidencia vacíos regulatorios y vulnerabilidad de especies recién descritas. El comercio insuficientemente regulado no se trata automáticamente como ilegal. Es solamente contexto temático: el estudio no identifica ejemplares, proveedores, compradores, trayectos ni una red vinculada con este hecho.\n\n[I | CONTEXTO INSTITUCIONAL] “Análisis jurídico del tráfico de fauna silvestre en Brasil”, disponible en el repositorio institucional de WCS Brasil, aporta contexto sobre políticas, normas y respuestas al delito ambiental dentro de su ámbito. No constituye peritaje del caso ni prueba independiente de venta, origen, permisos, redes o calificación jurídica definitiva.\n\n[TG-H | LÍMITES DE INFERENCIA] Los hechos del caso se limitan a las fuentes [O]. Las referencias [S] e [I] no convierten tenencia, captura o transporte irregular en tráfico comercial comprobado sin prueba directa. Conservar cantidades y fechas, no inventar rutas y mantener pendientes la revisión editorial y la deduplicación semántica.",
+  "route_audit_note_es": "Sin ruta confirmada.",
+  "references_text_es": "[O] https://www.sonoticias.com.br/policia/policia-deflagra-operacao-contra-biologo-que-mantinha-mais-de-50-animais-exoticos-em-mato-grosso/ ; [O] https://www.agenciadanoticia.com.br/mato-grosso/noticia/143793/operacao-policial-desmantela-cativeiro-ilegal-com-quase-60-animais-exoticos-em-cuiaba ; [S] https://doi.org/10.1038/s41467-020-18523-4 ; [I] https://drive.google.com/file/d/1QQK_-oncctx8xQNeR78vGdectD_avYuk/view?usp=drivesdk ; [T] https://mapcarta.com/pt/Cuiab%C3%A1"
+}

@@ -1,0 +1,146 @@
+{
+  "id": "tgh-20261118-br-rio-claro-three-captive-parrots",
+  "tgh_record_id": "TG-H-PEND-20261118-BR-011",
+  "status": "VALIDATED",
+  "country": "Brasil",
+  "country_code": "BR",
+  "region": "Américas",
+  "event_date": "2026-11-18",
+  "event_end_date": null,
+  "event_date_precision": "day",
+  "publication_date": "2026-11-19",
+  "publication_date_precision": "day",
+  "date_role": "event_and_publication",
+  "coordinates": {
+    "lat": -22.41,
+    "lon": -47.5604
+  },
+  "coordinate_precision": "locality_reference_generalized",
+  "georeference_method": "documented_locality_reference",
+  "is_exact_seizure_position": false,
+  "fauna_groups_aggregated": [
+    "Aves"
+  ],
+  "modal_primary": "Não informado",
+  "quantity_count": 3,
+  "quantity_kind": "animals",
+  "quantity_qualifier": "exact",
+  "quantity_by_group": {
+    "Aves": 3
+  },
+  "quantity_unassigned": 0,
+  "aggregate_operation": false,
+  "exclude_from_totals": true,
+  "trafficking_evidence_level": "SUSPECTED_TRAFFICKING_NO_CONFIRMED_SALE",
+  "route_audit_status": "NO_DOCUMENTED_ROUTE",
+  "source_label": "www.reporternaressi.com.br",
+  "source_url": "https://www.reporternaressi.com.br/noticias/pm-ambiepolicia-militar-ambiental-celebra-o-dia-da-bandeira-com-solenidade-civica-e-reforca-compromisso-com-a-preservacaontal.html",
+  "taxon_text": "*Amazona aestiva* (papagaio-verdadeiro)",
+  "localization_schema_version": 1,
+  "case_context_status": "PT_EN_ES_OSINT_REVIEWED",
+  "source_reconciliation_status": "TG_H_SOURCE_REOPENED_MANIFEST_REVIEW_2026_12_08",
+  "ingestion_batch": "TG-H-2026-12-08-HISTORICAL-4",
+  "image_url": null,
+  "image_source_url": null,
+  "image_status": "NOT_VALIDATED",
+  "species_conservation_review": {
+    "review_date": "2026-12-08",
+    "records": [
+      {
+        "name": "Amazona aestiva",
+        "iucn": "NT",
+        "iucn_source": "https://doi.org/10.15468/0qnb58",
+        "cites": "II",
+        "cites_source": "https://cites.org/eng/app/appendices.php"
+      }
+    ],
+    "policy": "Use documented catalogue status; missing statuses remain unverified; no species assignment to unidentified products."
+  },
+  "context_references": [
+    {
+      "id": "O",
+      "type": "case_source",
+      "label": "[O]",
+      "url": "https://www.reporternaressi.com.br/noticias/pm-ambiepolicia-militar-ambiental-celebra-o-dia-da-bandeira-com-solenidade-civica-e-reforca-compromisso-com-a-preservacaontal.html"
+    },
+    {
+      "id": "O",
+      "type": "case_source",
+      "label": "[O]",
+      "url": "https://pirassununguense.com.br/policia-ambiental-aplica-multas-por-degradacao-de-vegetacao-nativa-e-manutencao-irregular-de-papagaios-em-rio-claro/"
+    },
+    {
+      "id": "S",
+      "type": "scientific_source",
+      "label": "[S]",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/32228669/"
+    },
+    {
+      "id": "S",
+      "type": "scientific_source",
+      "label": "[S]",
+      "url": "https://doi.org/10.1080/17440572.2012.700180"
+    },
+    {
+      "id": "I",
+      "type": "institutional_source",
+      "label": "[I]",
+      "url": "https://drive.google.com/file/d/1QQK_-oncctx8xQNeR78vGdectD_avYuk/view?usp=drivesdk"
+    },
+    {
+      "id": "T",
+      "type": "technical_source",
+      "label": "[T]",
+      "url": "https://mapcarta.com/pt/24990718"
+    }
+  ],
+  "context_evidence_audit": {
+    "review_date": "2026-12-08",
+    "categories_present": [
+      "O",
+      "S",
+      "I",
+      "T"
+    ],
+    "no_forced_references": true,
+    "no_route_inference": true,
+    "trade_not_proven": true,
+    "source_case_notes": "Fonte reaberta e confronto nominal no manifesto; auditoria semântica integral não concluída."
+  },
+  "title_pt": "Três papagaios mantidos irregularmente em Rio Claro",
+  "location_label_pt": "Rio Claro, SP (zona rural)",
+  "fauna_label_pt": "*Amazona aestiva* (papagaio-verdadeiro)",
+  "taxon_text_pt": "*Amazona aestiva* (papagaio-verdadeiro)",
+  "modal_label_pt": "Não informado",
+  "quantity_label_pt": "3 indivíduos",
+  "quantity_note_pt": "Três aves identificadas, mantidas com fiel depositário; não descrever como retirada física.",
+  "geographic_note_pt": "Referência aproximada da localidade, não posição exata.",
+  "card_text_pt": "Fiscalização registra três papagaios sem licença; aves ficam com fiel depositário.",
+  "context_pt": "[O] Fiscalização registra três papagaios sem licença; aves ficam com fiel depositário. Três aves identificadas, mantidas com fiel depositário; não descrever como retirada física.\n\n[S | CONTEXTO CIENTÍFICO] No acervo científico do Observatório, o estudo “The illegal parrot trade: a literature review” (2012) apresenta o seguinte resultado de pesquisa: Revisão sobre captura ilegal de psitacídeos, intermediários e vendedores, com foco neotropical. Examina oportunidades de captura, diferenças de vulnerabilidade entre espécies e a importância dos mercados domésticos para orientar prevenção. A relação com esta apreensão é apenas temática: o estudo não identifica os indivíduos, o fornecedor, os compradores, o trajeto ou uma rede associada ao fato examinado.\n\n[I | CONTEXTO INSTITUCIONAL] O documento “Análise jurídica do tráfico de animais silvestres no Brasil”, do repositório institucional WCS Brasil, oferece contexto de políticas, normas e respostas ao crime ambiental dentro de seu escopo. Não constitui laudo desta ocorrência nem prova independente de comércio, procedência, licenciamento, associação criminosa ou enquadramento legal definitivo.\n\n[TG-H | LIMITES DA INFERÊNCIA] A constatação factual permanece restrita às fontes [O]. Referências [S] e [I] não convertem guarda, captura ou transporte irregular em tráfico comercial sem evidência direta. Preservar as quantidades e as datas registradas, não inventar rotas e manter a validação editorial e a deduplicação semântica pendentes.",
+  "route_audit_note_pt": "Sem rota confirmada.",
+  "references_text_pt": "[O] https://www.reporternaressi.com.br/noticias/pm-ambiepolicia-militar-ambiental-celebra-o-dia-da-bandeira-com-solenidade-civica-e-reforca-compromisso-com-a-preservacaontal.html ; [O] https://pirassununguense.com.br/policia-ambiental-aplica-multas-por-degradacao-de-vegetacao-nativa-e-manutencao-irregular-de-papagaios-em-rio-claro/ ; [S] https://pubmed.ncbi.nlm.nih.gov/32228669/ ; [S] https://doi.org/10.1080/17440572.2012.700180 ; [I] https://drive.google.com/file/d/1QQK_-oncctx8xQNeR78vGdectD_avYuk/view?usp=drivesdk ; [T] https://mapcarta.com/pt/24990718",
+  "title_en": "Three parrots kept unlawfully in Rio Claro",
+  "location_label_en": "Rio Claro, SP (zona rural)",
+  "fauna_label_en": "*Amazona aestiva* (turquoise-fronted amazon)",
+  "taxon_text_en": "*Amazona aestiva* (turquoise-fronted amazon)",
+  "modal_label_en": "Not reported",
+  "quantity_label_en": "3 individuals",
+  "quantity_note_en": "Three birds identified, left in custodial care; physical removal not established.",
+  "geographic_note_en": "Approximate locality reference, not exact position.",
+  "card_text_en": "Inspection finds three unlicensed parrots; birds remain in custodial care.",
+  "context_en": "[O] Inspection finds three unlicensed parrots; birds remain in custodial care. Three birds identified, left in custodial care; physical removal not established.\n\n[S | SCIENTIFIC CONTEXT] The Observatory's scientific collection includes “The illegal parrot trade: a literature review” (2012). Its research summary states: Review of illegal parrot capture, intermediaries and sellers, with a Neotropical focus. It examines capture opportunities, differences in species vulnerability and the importance of domestic markets for prevention. This is thematic background only: the study does not identify the specimens, suppliers, buyers, movements, or an alleged network in this individual incident.\n\n[I | INSTITUTIONAL CONTEXT] “Legal analysis of wildlife trafficking in Brazil”, held in WCS Brazil's institutional collection, provides background on environmental-crime policy, regulation, and responses within the document's scope. It is not a forensic report on this event and does not independently establish trade, provenance, permits, organized networks, or a final legal classification.\n\n[TG-H | EVIDENCE LIMITS] The event-level findings remain confined to [O] sources. [S] and [I] do not turn unlawful possession, capture or carriage into proven commercial trafficking without direct evidence. Preserve reported quantities and dates, infer no routes, and retain pending editorial review and semantic deduplication.",
+  "route_audit_note_en": "No confirmed route.",
+  "references_text_en": "[O] https://www.reporternaressi.com.br/noticias/pm-ambiepolicia-militar-ambiental-celebra-o-dia-da-bandeira-com-solenidade-civica-e-reforca-compromisso-com-a-preservacaontal.html ; [O] https://pirassununguense.com.br/policia-ambiental-aplica-multas-por-degradacao-de-vegetacao-nativa-e-manutencao-irregular-de-papagaios-em-rio-claro/ ; [S] https://pubmed.ncbi.nlm.nih.gov/32228669/ ; [S] https://doi.org/10.1080/17440572.2012.700180 ; [I] https://drive.google.com/file/d/1QQK_-oncctx8xQNeR78vGdectD_avYuk/view?usp=drivesdk ; [T] https://mapcarta.com/pt/24990718",
+  "title_es": "Tres loros mantenidos irregularmente en Rio Claro",
+  "location_label_es": "Rio Claro, SP (zona rural)",
+  "fauna_label_es": "*Amazona aestiva* (loro hablador)",
+  "taxon_text_es": "*Amazona aestiva* (loro hablador)",
+  "modal_label_es": "No informado",
+  "quantity_label_es": "3 individuos",
+  "quantity_note_es": "Tres aves identificadas, quedan bajo custodia; no se acredita retirada física.",
+  "geographic_note_es": "Referencia aproximada de localidad, no posición exacta.",
+  "card_text_es": "Fiscalización registra tres loros sin permiso; quedan bajo custodia.",
+  "context_es": "[O] Fiscalización registra tres loros sin permiso; quedan bajo custodia. Tres aves identificadas, quedan bajo custodia; no se acredita retirada física.\n\n[S | CONTEXTO CIENTÍFICO] El acervo científico del Observatorio incluye “The illegal parrot trade: a literature review” (2012). Su resumen de investigación señala: Revisión sobre captura ilegal de psitácidos, intermediarios y vendedores, con enfoque neotropical. Examina oportunidades de captura, diferencias de vulnerabilidad entre especies y la importancia de los mercados domésticos para orientar la prevención. Es solamente contexto temático: el estudio no identifica ejemplares, proveedores, compradores, trayectos ni una red vinculada con este hecho.\n\n[I | CONTEXTO INSTITUCIONAL] “Análisis jurídico del tráfico de fauna silvestre en Brasil”, disponible en el repositorio institucional de WCS Brasil, aporta contexto sobre políticas, normas y respuestas al delito ambiental dentro de su ámbito. No constituye peritaje del caso ni prueba independiente de venta, origen, permisos, redes o calificación jurídica definitiva.\n\n[TG-H | LÍMITES DE INFERENCIA] Los hechos del caso se limitan a las fuentes [O]. Las referencias [S] e [I] no convierten tenencia, captura o transporte irregular en tráfico comercial comprobado sin prueba directa. Conservar cantidades y fechas, no inventar rutas y mantener pendientes la revisión editorial y la deduplicación semántica.",
+  "route_audit_note_es": "Sin ruta confirmada.",
+  "references_text_es": "[O] https://www.reporternaressi.com.br/noticias/pm-ambiepolicia-militar-ambiental-celebra-o-dia-da-bandeira-com-solenidade-civica-e-reforca-compromisso-com-a-preservacaontal.html ; [O] https://pirassununguense.com.br/policia-ambiental-aplica-multas-por-degradacao-de-vegetacao-nativa-e-manutencao-irregular-de-papagaios-em-rio-claro/ ; [S] https://pubmed.ncbi.nlm.nih.gov/32228669/ ; [S] https://doi.org/10.1080/17440572.2012.700180 ; [I] https://drive.google.com/file/d/1QQK_-oncctx8xQNeR78vGdectD_avYuk/view?usp=drivesdk ; [T] https://mapcarta.com/pt/24990718"
+}
