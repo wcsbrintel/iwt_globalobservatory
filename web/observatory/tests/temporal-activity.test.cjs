@@ -67,3 +67,18 @@ test('The time dialog supports publication-only, occurrence-only and combination
  T.reset();
  assert.equal(T.state().preset,'all');
 });
+
+// Display counts must match the markers even when statistical totals exclude records.
+test('map and country summary count all 11 displayed events, not only six countable events',()=>{
+ const w={CaseContext:{isRecent:()=>false}};const c=vm.createContext({window:w});
+ for(const file of ['globe-data.js','clean-map-country-chart.js'])vm.runInContext(fs.readFileSync(path.join(root,file),'utf8'),c,{filename:file});
+ const data=Array.from({length:11},(_,i)=>({id:'osint-'+i,country:i<7?'Brasil':'Indonésia',lat:i<2?0:i,lng:0,date:'2026-12-07',exclude_from_totals:i>=6}));
+ const invalid={id:'missing',country:'Brasil',lat:null,lng:0};const mapped=w.GlobeData.mappedRecords([...data,invalid]);
+ assert.equal(data.filter(e=>!e.exclude_from_totals).length,6);
+ assert.equal(mapped.length,11);assert.equal(w.GlobeData.exactGroups(mapped).reduce((n,g)=>n+g.members.length,0),11);
+ assert.equal(w.CleanMapCountryChart.summarize(mapped).total,11);
+ const official=[{id:'official-1',sourceType:'ibama',country:'Brasil',uf:'AM',lat:0,lng:0}];
+ assert.equal(w.CleanMapCountryChart.summarize(w.GlobeData.mappedRecords(data,official)).total,12);
+ assert.equal(w.GlobeData.mappedRecords(data.slice(0,3),[]).length,3);
+ assert.equal(w.GlobeData.mappedRecords([],official).length,1);
+});

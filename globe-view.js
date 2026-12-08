@@ -211,10 +211,10 @@ window.ObservatoryGlobe=(()=>{
    try{window.ProspectiveIntelligence?.sync({active:expanded&&cleanView,api,root:get('mapStage')});}catch(error){console.warn('Prospective analytics unavailable',error);}
   if(!cleanView||!api)return;
   const ib=window.IbamaFauna,officialOnly=ib?.enabled()&&!ib.osint();
+  const displayed=window.GlobeData.mappedRecords(api.filtered(),ib?.filtered()||[]);
   window.CleanMapCountryChart?.render({
-   root:get('cleanCountryChart'),records:officialOnly?ib.filtered().map(e=>({...e,country:e.uf})):api.filtered(),lang:api.lang(),officialOnly,
-   countable:officialOnly?()=>true:window.CaseContext.countable,
-   countryLabel:e=>officialOnly?e.country:api.record(e).country,
+   root:get('cleanCountryChart'),records:officialOnly?displayed.map(e=>({...e,country:e.uf})):displayed,lang:api.lang(),officialOnly,
+   countryLabel:e=>officialOnly?e.country:e.sourceType==='ibama'?(window.CountryNames?.label('Brasil',api.lang())||'Brasil'):api.record(e).country,
    limit:!expanded?4:window.matchMedia('(max-width:650px)').matches?5:8
   });
  }

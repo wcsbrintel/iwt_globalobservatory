@@ -33,6 +33,8 @@ window.GlobeData=(()=>{
   for(const g of sites.values())g.members.sort((a,b)=>Number(window.CaseContext.isRecent(b))-Number(window.CaseContext.isRecent(a))||String(b.date||'').localeCompare(String(a.date||'')));
   return [...sites.values()].sort((a,b)=>Number(a.recent)-Number(b.recent));
  }
+ // Display counts use the same valid-coordinate records as the map, independent of statistical eligibility.
+ function mappedRecords(osint=[],official=[]){return [...osint,...official].filter(valid);}
  function routes(records){return window.DocumentedRoutes?.segments(records)||[];}
- return {valid,visible,cluster,exactGroups,routes};
+ return {valid,visible,cluster,exactGroups,mappedRecords,routes};
 })();
