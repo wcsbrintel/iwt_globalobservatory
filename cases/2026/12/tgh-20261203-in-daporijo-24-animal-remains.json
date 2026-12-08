@@ -1,0 +1,140 @@
+{
+  "id": "tgh-20261203-in-daporijo-24-animal-remains",
+  "tgh_record_id": "TG-H-20261203-AS-IN-DAPORIJO24-001",
+  "status": "VALIDATED",
+  "country": "Índia",
+  "country_code": "IN",
+  "region": "Ásia",
+  "event_date": "2026-12-03",
+  "event_end_date": null,
+  "event_date_precision": "day",
+  "publication_date": "2026-12-04",
+  "publication_date_precision": "day",
+  "date_role": "event_and_publication",
+  "coordinates": {
+    "lat": 27.98434,
+    "lon": 94.21905
+  },
+  "coordinate_precision": "locality_reference_generalized",
+  "georeference_method": "documented_locality_reference",
+  "is_exact_seizure_position": false,
+  "fauna_groups_aggregated": [
+    "Mamíferos",
+    "Aves"
+  ],
+  "modal_primary": "Comércio local",
+  "quantity_count": 24,
+  "quantity_kind": "animals",
+  "quantity_qualifier": "exact",
+  "quantity_by_group": {
+    "Mamíferos": 20,
+    "Aves": 4
+  },
+  "quantity_unassigned": 0,
+  "aggregate_operation": false,
+  "exclude_from_totals": false,
+  "trafficking_evidence_level": "DIRECT_OR_INVESTIGATED_COMMERCIAL_INTENT",
+  "route_audit_status": "NO_DOCUMENTED_ROUTE",
+  "source_label": "demo.arunachaltimes.in",
+  "source_url": "https://demo.arunachaltimes.in/article/wild-animal-carcasses-seized",
+  "taxon_text": "Mamíferos e aves; identificação jornalística de oito grupos",
+  "localization_schema_version": 1,
+  "case_context_status": "PT_EN_ES_OSINT_REVIEWED",
+  "source_reconciliation_status": "TG_H_MANIFEST_LOCALITY_DATE_SOURCE_REVIEW_2026_12_07",
+  "ingestion_batch": "TG-H-2026-12-07-PUBLICATION-APPROVED",
+  "image_url": null,
+  "image_source_url": null,
+  "image_status": "NOT_VALIDATED",
+  "species_conservation_review": {
+    "review_date": "2026-12-07",
+    "records": [],
+    "policy": "Atribuir status somente aos táxons identificados e às fontes verificadas; demais categorias IUCN/CITES/CMS não determinadas. Não presumir espécies a partir dos nomes populares."
+  },
+  "context_references": [
+    {
+      "id": "O",
+      "type": "case_source",
+      "label": "[O]",
+      "url": "https://demo.arunachaltimes.in/article/wild-animal-carcasses-seized"
+    },
+    {
+      "id": "T",
+      "type": "technical_source",
+      "label": "[T] Geographic reference",
+      "url": "https://mapcarta.com/29210258"
+    },
+    {
+      "id": "O",
+      "type": "case_source",
+      "label": "[O]",
+      "url": "https://hubnetwork.in/wildlife-trade-crackdown-in-arunachal-pradesh-remains-of-eight-species-seized-in-daporijo/"
+    },
+    {
+      "id": "O",
+      "type": "case_source",
+      "label": "[O]",
+      "url": "https://northeasttoday.in/northeast/arunachal-pradesh/arunachal-major-crackdown-on-illegal-wildlife-trade-in-daporijo-remains-of-24-wild-animals-seized/"
+    },
+    {
+      "id": "N",
+      "type": "analytical_news",
+      "label": "[N]",
+      "url": "https://archive.arunachaltimes.in/index.php/2025/01/05/forest-officials-seize-carcasses-of-wild-animals-birds/"
+    },
+    {
+      "id": "S",
+      "type": "scientific_source",
+      "label": "[S]",
+      "url": "https://doi.org/10.1017/S0030605313000252"
+    }
+  ],
+  "context_evidence_audit": {
+    "review_date": "2026-12-07",
+    "categories_present": [
+      "O",
+      "T",
+      "N",
+      "S"
+    ],
+    "no_forced_references": true,
+    "no_route_inference": true,
+    "trade_not_proven": false,
+    "source_case_notes": "Revisão documental da TG-H e confronto nominal/data/localidade com manifesto de 1753 registros; não constitui auditoria semântica integral. Coordenadas referenciais; sem rota canônica inferida."
+  },
+  "title_pt": "Fiscalização apreende restos de 24 animais de oito grupos taxonômicos em mercado de Daporijo",
+  "location_label_pt": "Mercado de Daporijo, Arunachal Pradesh, Índia",
+  "fauna_label_pt": "Mamíferos e aves; identificação jornalística de oito grupos",
+  "taxon_text_pt": "Mamíferos e aves; identificação jornalística de oito grupos",
+  "modal_label_pt": "Comércio local",
+  "quantity_label_pt": "Restos de 24 animais; não vivos",
+  "quantity_note_pt": "Restos de 24 animais; não vivos",
+  "geographic_note_pt": "Referência geográfica da localidade, não posição exata da apreensão.",
+  "card_text_pt": "[O] Em 03/12, o Departamento Florestal de Arunachal Pradesh fiscalizou o mercado de Daporijo e apreendeu restos atribuídos a 24 animais de oito grupos, em ação contra suposta venda ilegal. Os restos foram destruídos. Não há informação sobre fornecedores, compradores, preço ou origem. [N] Uma fiscalização anterior no mesmo município, noticiada em janeiro de 2025, já indicava dificuldades de controle do comércio de carne silvestre. ",
+  "context_pt": "[O] Em 03/12, o Departamento Florestal de Arunachal Pradesh fiscalizou o mercado de Daporijo e apreendeu restos atribuídos a 24 animais de oito grupos, em ação contra suposta venda ilegal. Os restos foram destruídos. Não há informação sobre fornecedores, compradores, preço ou origem. [N] Uma fiscalização anterior no mesmo município, noticiada em janeiro de 2025, já indicava dificuldades de controle do comércio de carne silvestre. [S] Pesquisa regional documenta o papel de preferências por carne silvestre e práticas de caça; contexto, não vínculo com os investigados. Relevância: comércio físico de fauna; lacuna: cadeia de abastecimento e identificação pericial.",
+  "route_audit_note_pt": "Sem rota canônica inferida; origem de captura e destino comercial não presumidos.",
+  "references_text_pt": "[O] https://demo.arunachaltimes.in/article/wild-animal-carcasses-seized ; [T] Geographic reference https://mapcarta.com/29210258 ; [O] https://hubnetwork.in/wildlife-trade-crackdown-in-arunachal-pradesh-remains-of-eight-species-seized-in-daporijo/ ; [O] https://northeasttoday.in/northeast/arunachal-pradesh/arunachal-major-crackdown-on-illegal-wildlife-trade-in-daporijo-remains-of-24-wild-animals-seized/ ; [N] https://archive.arunachaltimes.in/index.php/2025/01/05/forest-officials-seize-carcasses-of-wild-animals-birds/ ; [S] https://doi.org/10.1017/S0030605313000252",
+  "title_en": "Remains of 24 wild animals seized at Daporijo market",
+  "location_label_en": "Mercado de Daporijo, Arunachal Pradesh, India",
+  "fauna_label_en": "Mammals and birds; eight reported taxonomic groups",
+  "taxon_text_en": "Mammals and birds; eight reported taxonomic groups",
+  "modal_label_en": "Local trade",
+  "quantity_label_en": "Remains of 24 animals; not live",
+  "quantity_note_en": "Remains of 24 animals; not live",
+  "geographic_note_en": "Generalized locality reference, not the exact seizure position.",
+  "card_text_en": "[O] On 3 December, the Arunachal Pradesh Forest Department inspected Daporijo market and seized remains attributed to 24 animals in eight groups during an operation targeting suspected illegal sales. The remains were destroyed. Suppliers, buyers, prices and origins were not reported. [N] Earlier enforcement in the same town, reported in January 2025, described difficulties controlling wild meat trade. ",
+  "context_en": "[O] On 3 December, the Arunachal Pradesh Forest Department inspected Daporijo market and seized remains attributed to 24 animals in eight groups during an operation targeting suspected illegal sales. The remains were destroyed. Suppliers, buyers, prices and origins were not reported. [N] Earlier enforcement in the same town, reported in January 2025, described difficulties controlling wild meat trade. [S] Regional research documents wild meat preferences and hunting practices; it provides context, not evidence linking the suspects. Relevance: physical wildlife markets; gaps: supply chain and forensic identification.",
+  "route_audit_note_en": "No inferred canonical route; capture origin and commercial destination are not assumed.",
+  "references_text_en": "[O] https://demo.arunachaltimes.in/article/wild-animal-carcasses-seized ; [T] Geographic reference https://mapcarta.com/29210258 ; [O] https://hubnetwork.in/wildlife-trade-crackdown-in-arunachal-pradesh-remains-of-eight-species-seized-in-daporijo/ ; [O] https://northeasttoday.in/northeast/arunachal-pradesh/arunachal-major-crackdown-on-illegal-wildlife-trade-in-daporijo-remains-of-24-wild-animals-seized/ ; [N] https://archive.arunachaltimes.in/index.php/2025/01/05/forest-officials-seize-carcasses-of-wild-animals-birds/ ; [S] https://doi.org/10.1017/S0030605313000252",
+  "title_es": "Incautan restos de 24 animales silvestres en el mercado de Daporijo",
+  "location_label_es": "Mercado de Daporijo, Arunachal Pradesh, India",
+  "fauna_label_es": "Mamíferos y aves; ocho grupos taxonómicos reportados",
+  "taxon_text_es": "Mamíferos y aves; ocho grupos taxonómicos reportados",
+  "modal_label_es": "Comercio local",
+  "quantity_label_es": "Restos de 24 animales; no vivos",
+  "quantity_note_es": "Restos de 24 animales; no vivos",
+  "geographic_note_es": "Referencia geográfica de la localidad, no posición exacta del decomiso.",
+  "card_text_es": "[O] El 3 de diciembre, el Departamento Forestal de Arunachal Pradesh inspeccionó el mercado de Daporijo e incautó restos atribuidos a 24 animales de ocho grupos, en un operativo contra la presunta venta ilegal. Los restos fueron destruidos. No se informaron proveedores, compradores, precios ni origen. [N] Una intervención anterior en la localidad, divulgada en enero de 2025, describió dificultades para controlar el comercio de carne silvestre. ",
+  "context_es": "[O] El 3 de diciembre, el Departamento Forestal de Arunachal Pradesh inspeccionó el mercado de Daporijo e incautó restos atribuidos a 24 animales de ocho grupos, en un operativo contra la presunta venta ilegal. Los restos fueron destruidos. No se informaron proveedores, compradores, precios ni origen. [N] Una intervención anterior en la localidad, divulgada en enero de 2025, describió dificultades para controlar el comercio de carne silvestre. [S] Investigaciones regionales documentan preferencias por carne silvestre y prácticas de caza; constituyen contexto, no prueba de vínculos. Relevancia: mercados físicos; vacíos: abastecimiento e identificación pericial.",
+  "route_audit_note_es": "Sin ruta canónica inferida; no se presume origen de captura ni destino comercial.",
+  "references_text_es": "[O] https://demo.arunachaltimes.in/article/wild-animal-carcasses-seized ; [T] Geographic reference https://mapcarta.com/29210258 ; [O] https://hubnetwork.in/wildlife-trade-crackdown-in-arunachal-pradesh-remains-of-eight-species-seized-in-daporijo/ ; [O] https://northeasttoday.in/northeast/arunachal-pradesh/arunachal-major-crackdown-on-illegal-wildlife-trade-in-daporijo-remains-of-24-wild-animals-seized/ ; [N] https://archive.arunachaltimes.in/index.php/2025/01/05/forest-officials-seize-carcasses-of-wild-animals-birds/ ; [S] https://doi.org/10.1017/S0030605313000252"
+}

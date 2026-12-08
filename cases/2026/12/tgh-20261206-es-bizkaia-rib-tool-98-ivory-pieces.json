@@ -1,0 +1,156 @@
+{
+  "id": "tgh-20261206-es-bizkaia-rib-tool-98-ivory-pieces",
+  "tgh_record_id": "TG-H-20261206-EU-ES-BIZKAIA-RIBTOOL98-001",
+  "status": "VALIDATED",
+  "country": "Espanha",
+  "country_code": "ES",
+  "region": "Europa",
+  "event_date": null,
+  "event_end_date": null,
+  "event_date_precision": "unknown",
+  "publication_date": "2026-12-06",
+  "publication_date_precision": "day",
+  "date_role": "publication_only",
+  "coordinates": {
+    "lat": 43.263,
+    "lon": -2.935
+  },
+  "coordinate_precision": "locality_reference_generalized",
+  "georeference_method": "documented_locality_reference",
+  "is_exact_seizure_position": false,
+  "fauna_groups_aggregated": [
+    "Mamíferos"
+  ],
+  "modal_primary": "Comércio eletrônico",
+  "quantity_count": 98,
+  "quantity_kind": "wildlife_items",
+  "quantity_qualifier": "exact",
+  "quantity_by_group": {
+    "Mamíferos": 98
+  },
+  "quantity_unassigned": 0,
+  "aggregate_operation": false,
+  "exclude_from_totals": true,
+  "trafficking_evidence_level": "DIRECT_OR_INVESTIGATED_COMMERCIAL_INTENT",
+  "route_audit_status": "NO_DOCUMENTED_ROUTE",
+  "source_label": "web.guardiacivil.es",
+  "source_url": "https://web.guardiacivil.es/es/destacados/noticias/La-Guardia-Civil-investiga-a-dos-personas-en-Bizkaia-por-traficar-con-98-piezas-de-marfil-de-elefante-un-animal-en-peligro-de-extincion/",
+  "taxon_text": "Marfim de elefante; espécie não identificada",
+  "localization_schema_version": 1,
+  "case_context_status": "PT_EN_ES_OSINT_REVIEWED",
+  "source_reconciliation_status": "TG_H_MANIFEST_LOCALITY_DATE_SOURCE_REVIEW_2026_12_07",
+  "ingestion_batch": "TG-H-2026-12-07-PUBLICATION-APPROVED",
+  "image_url": null,
+  "image_source_url": null,
+  "image_status": "NOT_VALIDATED",
+  "species_conservation_review": {
+    "review_date": "2026-12-07",
+    "records": [],
+    "policy": "Atribuir status somente aos táxons identificados e às fontes verificadas; demais categorias IUCN/CITES/CMS não determinadas. Não presumir espécies a partir dos nomes populares."
+  },
+  "context_references": [
+    {
+      "id": "O",
+      "type": "case_source",
+      "label": "[O]",
+      "url": "https://web.guardiacivil.es/es/destacados/noticias/La-Guardia-Civil-investiga-a-dos-personas-en-Bizkaia-por-traficar-con-98-piezas-de-marfil-de-elefante-un-animal-en-peligro-de-extincion/"
+    },
+    {
+      "id": "T",
+      "type": "technical_source",
+      "label": "[T] Geographic reference",
+      "url": "https://en.wikipedia.org/wiki/Bilbao"
+    },
+    {
+      "id": "O",
+      "type": "case_source",
+      "label": "[O]",
+      "url": "https://cadenaser.com/euskadi/2026/12/06/investigan-a-dos-personas-en-bizkaia-por-traficar-con-98-piezas-de-marfil-de-elefante-radio-bilbao/?outputType=amp"
+    },
+    {
+      "id": "O",
+      "type": "case_source",
+      "label": "[O]",
+      "url": "https://malaysia.news.yahoo.com/spanish-police-seize-98-smuggled-121211481.html"
+    },
+    {
+      "id": "S",
+      "type": "scientific_source",
+      "label": "[S]",
+      "url": "https://doi.org/10.3389/fevo.2025.1533703"
+    },
+    {
+      "id": "I",
+      "type": "institutional_source",
+      "label": "[I]",
+      "url": "https://drive.google.com/file/d/1yGo2drjUdOnXhE4RFfYwv5mEIya9Z_g1/view?usp=drivesdk"
+    },
+    {
+      "id": "T",
+      "type": "technical_source",
+      "label": "[T]",
+      "url": "https://cites.org/eng/app/appendices.php"
+    },
+    {
+      "id": "T",
+      "type": "technical_source",
+      "label": "[T]",
+      "url": "https://www.iucnredlist.org/"
+    },
+    {
+      "id": "T",
+      "type": "technical_source",
+      "label": "[T]",
+      "url": "https://www.cms.int/species"
+    }
+  ],
+  "context_evidence_audit": {
+    "review_date": "2026-12-07",
+    "categories_present": [
+      "O",
+      "T",
+      "S",
+      "I"
+    ],
+    "no_forced_references": true,
+    "no_route_inference": true,
+    "trade_not_proven": false,
+    "source_case_notes": "Revisão documental da TG-H e confronto nominal/data/localidade com manifesto de 1753 registros; não constitui auditoria semântica integral. Coordenadas referenciais; sem rota canônica inferida."
+  },
+  "title_pt": "Operação Rib-Tool 2026: Guardia Civil apreende 98 figuras de marfim de elefante anunciadas pela internet",
+  "location_label_pt": "Bizkaia, Espanha (referência administrativa Bilbao)",
+  "fauna_label_pt": "Marfim de elefante; espécie não identificada",
+  "taxon_text_pt": "Marfim de elefante; espécie não identificada",
+  "modal_label_pt": "Comércio eletrônico",
+  "quantity_label_pt": "98 peças, não elefantes",
+  "quantity_note_pt": "98 peças, não elefantes",
+  "geographic_note_pt": "Referência administrativa de Bilbao, não município do flagrante, que não foi divulgado.",
+  "card_text_pt": "[O] Em 06/12/2026, a Guardia Civil divulgou a investigação Rib-Tool 2026, conduzida pela UCOMA em Bizkaia, após localizar 116 anúncios de figuras policromadas e de motivos asiáticos em portais online. A verificação do material identificou 98 figuras de marfim de elefante sem documentação e permissões para venda legal; duas pessoas são investigadas. O valor comercial total informado é superior a €7 mil, não o valor de vendas consumadas. O processo é acompanhado pela seção de instrução nº8 em Bilbao. Nem espécie individual de elefante, nem peso, origem, importação, cliente ou dia do flagrante foram publicados. 116 anúncios ≠ 98 peças ≠ número de animais, e motivos asiáticos NÃO demonstram exportação para a Ásia. Trata-se de operação distinta de Azal (105 troféus, um investigado, seção nº9).",
+  "context_pt": "[O] Em 06/12/2026, a Guardia Civil divulgou a investigação Rib-Tool 2026, conduzida pela UCOMA em Bizkaia, após localizar 116 anúncios de figuras policromadas e de motivos asiáticos em portais online. A verificação do material identificou 98 figuras de marfim de elefante sem documentação e permissões para venda legal; duas pessoas são investigadas. O valor comercial total informado é superior a €7 mil, não o valor de vendas consumadas. O processo é acompanhado pela seção de instrução nº8 em Bilbao. Nem espécie individual de elefante, nem peso, origem, importação, cliente ou dia do flagrante foram publicados. 116 anúncios ≠ 98 peças ≠ número de animais, e motivos asiáticos NÃO demonstram exportação para a Ásia. Trata-se de operação distinta de Azal (105 troféus, um investigado, seção nº9).\n\n[S | CONTEXTO CIENTÍFICO] O estudo “A mammoth task: stable isotope analyses as a tool to prevent illegal trade of elephant ivory” (2025), presente no repositório Scientific do Observatório, sintetiza: Testa isótopos estáveis como ferramenta forense para distinguir marfim de mamute e de elefante, respondendo a uma brecha de lavagem no comércio de marfim. Explora uma abordagem relativamente rápida e de menor custo para fiscalização. Esse resultado é contexto metodológico, sem comprovar a procedência, vendas ou participantes do caso.\n\n[I | CONTEXTO INSTITUCIONAL] O policy brief WCS de setembro de 2025, catalogado como documento institucional do Observatório, discute respostas e coordenação ao crime ambiental; não é fonte policial do episódio. A Guardia Civil é a fonte institucional direta do flagrante [O].\n\n[T | IUCN/CITES/CMS] Material verificado como marfim de elefante, mas sem laudo que discrimine espécies ou países de origem: status por peça INDETERMINADO. Referências condicionais: Loxodonta africana EN IUCN 2022, CITES I exceto populações de Botsuana, Namíbia, África do Sul e Zimbábue em II sob anotação; CMS II. Elephas maximus EN, CITES I; CMS I para Elephas maximus indicus. Não assumir que qualquer das 98 peças procede de uma dessas espécies/populações sem exame taxonômico e de procedência.\n\n[D | LIMITES] Não incorporar a métricas de ocorrência datada de 01–07/12: sabe-se a data de publicação, não da apreensão. Sem rotas sem prova. Aprovação editorial e deduplicação semântica pendentes; não publicar.",
+  "route_audit_note_pt": "Sem rota canônica inferida; origem de captura e destino comercial não presumidos.",
+  "references_text_pt": "[O] https://web.guardiacivil.es/es/destacados/noticias/La-Guardia-Civil-investiga-a-dos-personas-en-Bizkaia-por-traficar-con-98-piezas-de-marfil-de-elefante-un-animal-en-peligro-de-extincion/ ; [T] Geographic reference https://en.wikipedia.org/wiki/Bilbao ; [O] https://cadenaser.com/euskadi/2026/12/06/investigan-a-dos-personas-en-bizkaia-por-traficar-con-98-piezas-de-marfil-de-elefante-radio-bilbao/?outputType=amp ; [O] https://malaysia.news.yahoo.com/spanish-police-seize-98-smuggled-121211481.html ; [S] https://doi.org/10.3389/fevo.2025.1533703 ; [I] https://drive.google.com/file/d/1yGo2drjUdOnXhE4RFfYwv5mEIya9Z_g1/view?usp=drivesdk ; [T] https://cites.org/eng/app/appendices.php ; [T] https://www.iucnredlist.org/ ; [T] https://www.cms.int/species",
+  "title_en": "98 elephant ivory pieces seized in Operation Rib-Tool",
+  "location_label_en": "Bizkaia, Spain (referência administrativa Bilbao)",
+  "fauna_label_en": "Elephant ivory; species unidentified",
+  "taxon_text_en": "Elephant ivory; species unidentified",
+  "modal_label_en": "Online trade",
+  "quantity_label_en": "98 pieces, not elephants",
+  "quantity_note_en": "98 pieces, not elephants",
+  "geographic_note_en": "Bilbao administrative reference, not the undisclosed incident municipality.",
+  "card_text_en": "[O] On 6 December 2026, Spain's Guardia Civil described UCOMA's Rib-Tool 2026 investigation in Bizkaia, initiated after detecting 116 web advertisements for painted ivory-style figures with Asian decorative themes. Subsequent checks verified 98 elephant-ivory items lacking documentation and permits for lawful sale, with two people under investigation. Their reported combined market value exceeded €7,000; no completed sale amount was established. The case is before Bilbao investigating court section 8. Individual elephant species, weight, provenance, overseas route, buyer and the seizure day were not disclosed. Advertisements, items and individual elephants are distinct units, and Asian motifs do not prove an Asian destination. This is separate from Azal (105 pieces, one investigated person, section 9).",
+  "context_en": "[O] On 6 December 2026, Spain's Guardia Civil described UCOMA's Rib-Tool 2026 investigation in Bizkaia, initiated after detecting 116 web advertisements for painted ivory-style figures with Asian decorative themes. Subsequent checks verified 98 elephant-ivory items lacking documentation and permits for lawful sale, with two people under investigation. Their reported combined market value exceeded €7,000; no completed sale amount was established. The case is before Bilbao investigating court section 8. Individual elephant species, weight, provenance, overseas route, buyer and the seizure day were not disclosed. Advertisements, items and individual elephants are distinct units, and Asian motifs do not prove an Asian destination. This is separate from Azal (105 pieces, one investigated person, section 9).\n\n[S | SCIENTIFIC CONTEXT] “A mammoth task: stable isotope analyses as a tool to prevent illegal trade of elephant ivory” (2025) in the Observatory's Scientific repository states: Tests stable isotopes as a forensic tool to distinguish mammoth from elephant ivory, addressing a laundering loophole in the ivory trade. It explores a relatively rapid and lower-cost approach for enforcement. This is methodological background, not proof of provenance, sales or participants in the event.\n\n[I | INSTITUTIONAL CONTEXT] WCS's September 2025 policy brief in the Observatory's institutional collection discusses responses and cooperation against environmental crime; it is not a law-enforcement source for this event. The Guardia Civil is the official [O] source.\n\n[T | IUCN/CITES/CMS] All 98 items are reported to be elephant ivory but species and source populations were not assigned. Conditional references: Loxodonta africana IUCN EN (2022), CITES I except Botswana/Namibia/South Africa/Zimbabwe Appendix-II populations subject to annotation, CMS II. Elephas maximus EN, CITES I; CMS I applies to Elephas maximus indicus. These statuses do NOT identify the origin of any specific item.\n\n[D | LIMITATIONS] Do not count as an incident occurring on 1–7 December: only publication date is known. Do not infer routes. Editorial approval and semantic deduplication pending; do not publish.",
+  "route_audit_note_en": "No inferred canonical route; capture origin and commercial destination are not assumed.",
+  "references_text_en": "[O] https://web.guardiacivil.es/es/destacados/noticias/La-Guardia-Civil-investiga-a-dos-personas-en-Bizkaia-por-traficar-con-98-piezas-de-marfil-de-elefante-un-animal-en-peligro-de-extincion/ ; [T] Geographic reference https://en.wikipedia.org/wiki/Bilbao ; [O] https://cadenaser.com/euskadi/2026/12/06/investigan-a-dos-personas-en-bizkaia-por-traficar-con-98-piezas-de-marfil-de-elefante-radio-bilbao/?outputType=amp ; [O] https://malaysia.news.yahoo.com/spanish-police-seize-98-smuggled-121211481.html ; [S] https://doi.org/10.3389/fevo.2025.1533703 ; [I] https://drive.google.com/file/d/1yGo2drjUdOnXhE4RFfYwv5mEIya9Z_g1/view?usp=drivesdk ; [T] https://cites.org/eng/app/appendices.php ; [T] https://www.iucnredlist.org/ ; [T] https://www.cms.int/species",
+  "title_es": "Incautan 98 piezas de marfil en operación Rib-Tool",
+  "location_label_es": "Bizkaia, España (referência administrativa Bilbao)",
+  "fauna_label_es": "Marfil de elefante; especie no identificada",
+  "taxon_text_es": "Marfil de elefante; especie no identificada",
+  "modal_label_es": "Comercio electrónico",
+  "quantity_label_es": "98 piezas, no elefantes",
+  "quantity_note_es": "98 piezas, no elefantes",
+  "geographic_note_es": "Referencia administrativa de Bilbao, no municipio del hecho, que no se divulgó.",
+  "card_text_es": "[O] El 6 de diciembre de 2026, la Guardia Civil difundió la operación Rib-Tool 2026, de la UCOMA en Bizkaia, tras detectar 116 anuncios de figuras policromadas con motivos asiáticos en plataformas de internet. Las verificaciones confirmaron 98 piezas de marfil de elefante sin documentos y permisos de venta legal; dos personas están investigadas. El valor comercial estimado supera 7.000 €, no es una facturación demostrada. El procedimiento corresponde a la sección de instrucción 8 de Bilbao. No se informaron especie individual de elefante, peso, origen, importación, comprador ni día del decomiso. Anuncios, piezas y animales son unidades diferentes; la decoración asiática no demuestra exportación a Asia. Operación distinta de Azal (105 piezas, un investigado, sección 9).",
+  "context_es": "[O] El 6 de diciembre de 2026, la Guardia Civil difundió la operación Rib-Tool 2026, de la UCOMA en Bizkaia, tras detectar 116 anuncios de figuras policromadas con motivos asiáticos en plataformas de internet. Las verificaciones confirmaron 98 piezas de marfil de elefante sin documentos y permisos de venta legal; dos personas están investigadas. El valor comercial estimado supera 7.000 €, no es una facturación demostrada. El procedimiento corresponde a la sección de instrucción 8 de Bilbao. No se informaron especie individual de elefante, peso, origen, importación, comprador ni día del decomiso. Anuncios, piezas y animales son unidades diferentes; la decoración asiática no demuestra exportación a Asia. Operación distinta de Azal (105 piezas, un investigado, sección 9).\n\n[S | CONTEXTO CIENTÍFICO] “A mammoth task: stable isotope analyses as a tool to prevent illegal trade of elephant ivory” (2025), en el repositorio Scientific del Observatorio, señala: Prueba isótopos estables como herramienta forense para diferenciar marfil de mamut y de elefante, abordando una brecha de lavado en el comercio de marfil. Explora un enfoque relativamente rápido y de menor costo para la fiscalización. Constituye contexto metodológico, sin probar origen, ventas o participantes del caso.\n\n[I | CONTEXTO INSTITUCIONAL] El informe de políticas WCS de septiembre de 2025, del repositorio institucional, contextualiza respuestas al delito ambiental; no es fuente policial de este episodio. La Guardia Civil es la fuente oficial [O].\n\n[T | IUCN/CITES/CMS] Las 98 piezas se identificaron como marfil de elefante, sin asignación de especies ni poblaciones de origen. Referencias condicionales: Loxodonta africana EN UICN 2022, CITES I salvo poblaciones de Botsuana/Namibia/Sudáfrica/Zimbabue en II con anotación, CMS II. Elephas maximus EN, CITES I; CMS I para Elephas maximus indicus. No atribuir estas categorías a una pieza sin análisis.\n\n[D | LÍMITES] No contabilizar como hecho ocurrido entre el 1 y el 7 de diciembre: solo se conoce la fecha de publicación. No inferir rutas. Aprobación editorial y deduplicación pendientes; no publicar.",
+  "route_audit_note_es": "Sin ruta canónica inferida; no se presume origen de captura ni destino comercial.",
+  "references_text_es": "[O] https://web.guardiacivil.es/es/destacados/noticias/La-Guardia-Civil-investiga-a-dos-personas-en-Bizkaia-por-traficar-con-98-piezas-de-marfil-de-elefante-un-animal-en-peligro-de-extincion/ ; [T] Geographic reference https://en.wikipedia.org/wiki/Bilbao ; [O] https://cadenaser.com/euskadi/2026/12/06/investigan-a-dos-personas-en-bizkaia-por-traficar-con-98-piezas-de-marfil-de-elefante-radio-bilbao/?outputType=amp ; [O] https://malaysia.news.yahoo.com/spanish-police-seize-98-smuggled-121211481.html ; [S] https://doi.org/10.3389/fevo.2025.1533703 ; [I] https://drive.google.com/file/d/1yGo2drjUdOnXhE4RFfYwv5mEIya9Z_g1/view?usp=drivesdk ; [T] https://cites.org/eng/app/appendices.php ; [T] https://www.iucnredlist.org/ ; [T] https://www.cms.int/species"
+}

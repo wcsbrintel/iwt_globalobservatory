@@ -1,0 +1,140 @@
+{
+  "id": "tgh-20261121-nl-schiphol-26-vallarta-mud-turtles",
+  "tgh_record_id": "TG-H-PEND-20261121-EU-NL-SCHIP-004",
+  "status": "VALIDATED",
+  "country": "Países Baixos",
+  "country_code": "NL",
+  "region": "Europa",
+  "event_date": "2026-11-21",
+  "event_end_date": null,
+  "event_date_precision": "day",
+  "publication_date": "2026-11-27",
+  "publication_date_precision": "day",
+  "date_role": "event_and_publication",
+  "coordinates": {
+    "lat": 52.3086,
+    "lon": 4.7639
+  },
+  "coordinate_precision": "locality_reference_generalized",
+  "georeference_method": "documented_locality_reference",
+  "is_exact_seizure_position": false,
+  "fauna_groups_aggregated": [
+    "Répteis"
+  ],
+  "modal_primary": "Aéreo",
+  "quantity_count": 26,
+  "quantity_kind": "animals",
+  "quantity_qualifier": "exact",
+  "quantity_by_group": {
+    "Répteis": 26
+  },
+  "quantity_unassigned": 0,
+  "aggregate_operation": false,
+  "exclude_from_totals": false,
+  "trafficking_evidence_level": "DIRECT_OR_INVESTIGATED_COMMERCIAL_INTENT",
+  "route_audit_status": "DOCUMENTED_ITINERARY_NO_NEW_ROUTE_FILE",
+  "source_label": "www.nvwa.nl",
+  "source_url": "https://www.nvwa.nl/actueel/nieuws/2026/11/27/nvwa-neemt-zeer-zeldzame-schildpadden-in-beslag-op-schiphol",
+  "taxon_text": "Kinosternon vogti (tartaruga-de-lama-de-Vallarta)",
+  "localization_schema_version": 1,
+  "case_context_status": "PT_EN_ES_OSINT_REVIEWED",
+  "source_reconciliation_status": "TG_H_MANIFEST_LOCALITY_DATE_SOURCE_REVIEW_2026_12_07",
+  "ingestion_batch": "TG-H-2026-12-07-PUBLICATION-APPROVED",
+  "image_url": null,
+  "image_source_url": null,
+  "image_status": "NOT_VALIDATED",
+  "species_conservation_review": {
+    "review_date": "2026-12-07",
+    "records": [
+      {
+        "name": "Kinosternon vogti",
+        "iucn": "CR",
+        "cites": "I",
+        "source": "https://www.nvwa.nl/actueel/nieuws/2026/11/27/nvwa-neemt-zeer-zeldzame-schildpadden-in-beslag-op-schiphol",
+        "cites_source": "https://www.nvwa.nl/actueel/nieuws/2026/11/27/nvwa-neemt-zeer-zeldzame-schildpadden-in-beslag-op-schiphol"
+      }
+    ],
+    "policy": "Atribuir status somente aos táxons identificados e às fontes verificadas; demais categorias IUCN/CITES/CMS não determinadas. Não presumir espécies a partir dos nomes populares."
+  },
+  "context_references": [
+    {
+      "id": "O",
+      "type": "case_source",
+      "label": "[O]",
+      "url": "https://www.nvwa.nl/actueel/nieuws/2026/11/27/nvwa-neemt-zeer-zeldzame-schildpadden-in-beslag-op-schiphol"
+    },
+    {
+      "id": "T",
+      "type": "technical_source",
+      "label": "[T] Geographic reference",
+      "url": "https://en.wikipedia.org/wiki/Amsterdam_Airport_Schiphol"
+    },
+    {
+      "id": "O",
+      "type": "case_source",
+      "label": "[O]",
+      "url": "https://www.internazionale.it/ultime-notizie-reuters/2026/11/27/dutch-authorities-seize-critically-endangered-turtles-at-schiphol-airport"
+    },
+    {
+      "id": "S",
+      "type": "scientific_source",
+      "label": "[S]",
+      "url": "https://doi.org/10.1038/s41467-020-18523-4"
+    },
+    {
+      "id": "I",
+      "type": "institutional_source",
+      "label": "[I]",
+      "url": "https://drive.google.com/file/d/1yGo2drjUdOnXhE4RFfYwv5mEIya9Z_g1/view?usp=drivesdk"
+    }
+  ],
+  "context_evidence_audit": {
+    "review_date": "2026-12-07",
+    "categories_present": [
+      "O",
+      "T",
+      "S",
+      "I"
+    ],
+    "no_forced_references": true,
+    "no_route_inference": true,
+    "trade_not_proven": false,
+    "source_case_notes": "Revisão documental da TG-H e confronto nominal/data/localidade com manifesto de 1753 registros; não constitui auditoria semântica integral. Coordenadas referenciais; sem rota canônica inferida."
+  },
+  "title_pt": "NVWA revela 26 tartarugas-de-lama-de-Vallarta (*Kinosternon vogti*) ocultas na bagagem de passageiro do México via Schiphol rumo a Hong Kong; prisão.",
+  "location_label_pt": "Aeroporto Schiphol, Países Baixos",
+  "fauna_label_pt": "Kinosternon vogti (tartaruga-de-lama-de-Vallarta)",
+  "taxon_text_pt": "Kinosternon vogti (tartaruga-de-lama-de-Vallarta)",
+  "modal_label_pt": "Aéreo",
+  "quantity_label_pt": "26 indivíduos vivos",
+  "quantity_note_pt": "26 indivíduos vivos",
+  "geographic_note_pt": "Referência geográfica da localidade, não posição exata da apreensão.",
+  "card_text_pt": "[O] A NVWA confirmou em 27/11 que a apreensão de 26 Kinosternon vogti ocorreu em 21/11, em Schiphol, durante viagem México–Hong Kong. Todos sobreviveram; a captura silvestre no México é suspeita, não comprovada. A autoridade confirma CR (IUCN) e CITES I. A estimativa de cerca de 300 indivíduos na natureza é da NVWA e não deve ser tratada como censo exato.",
+  "context_pt": "[O] A NVWA confirmou em 27/11 que a apreensão de 26 Kinosternon vogti ocorreu em 21/11, em Schiphol, durante viagem México–Hong Kong. Todos sobreviveram; a captura silvestre no México é suspeita, não comprovada. A autoridade confirma CR (IUCN) e CITES I. A estimativa de cerca de 300 indivíduos na natureza é da NVWA e não deve ser tratada como censo exato.\n\n\n\n[S | CONTEXTO CIENTÍFICO] No acervo científico do Observatório, o estudo “Thousands of reptile species threatened by under-regulated global trade” (2020) apresenta o seguinte resultado de pesquisa: Combina ofertas online e bases de comércio internacional para avaliar a exploração de répteis. Evidencia lacunas de regulação e vulnerabilidade de espécies recém-descritas. Comércio não regulado não é tratado automaticamente como ilegal. A relação com esta apreensão é apenas temática: o estudo não identifica os indivíduos, o fornecedor, os compradores, o trajeto ou uma rede associada ao fato examinado.\n\n[I | CONTEXTO INSTITUCIONAL] O documento “Policy brief WCS — setembro de 2025”, do repositório institucional WCS Brasil, oferece contexto de políticas, normas e respostas ao crime ambiental dentro de seu escopo. Não constitui laudo desta ocorrência nem prova independente de comércio, procedência, licenciamento, associação criminosa ou enquadramento legal definitivo.\n\n[TG-H | LIMITES DA INFERÊNCIA] A constatação factual permanece restrita às fontes [O]. Referências [S] e [I] não convertem guarda, captura ou transporte irregular em tráfico comercial sem evidência direta. Preservar as quantidades e as datas registradas, não inventar rotas e manter a validação editorial e a deduplicação semântica pendentes. Trata-se de ocorrência histórica: a data de descoberta na triagem não substitui a data do fato.",
+  "route_audit_note_pt": "Itinerário documentado México → Schiphol → Hong Kong (destino pretendido); local de captura apenas suspeito. Sem novo arquivo de rota nesta etapa.",
+  "references_text_pt": "[O] https://www.nvwa.nl/actueel/nieuws/2026/11/27/nvwa-neemt-zeer-zeldzame-schildpadden-in-beslag-op-schiphol ; [T] Geographic reference https://en.wikipedia.org/wiki/Amsterdam_Airport_Schiphol ; [O] https://www.internazionale.it/ultime-notizie-reuters/2026/11/27/dutch-authorities-seize-critically-endangered-turtles-at-schiphol-airport ; [S] https://doi.org/10.1038/s41467-020-18523-4 ; [I] https://drive.google.com/file/d/1yGo2drjUdOnXhE4RFfYwv5mEIya9Z_g1/view?usp=drivesdk",
+  "title_en": "26 critically endangered Vallarta mud turtles seized at Schiphol",
+  "location_label_en": "Aeroporto Schiphol, Netherlands",
+  "fauna_label_en": "Kinosternon vogti (Vallarta mud turtle)",
+  "taxon_text_en": "Kinosternon vogti (Vallarta mud turtle)",
+  "modal_label_en": "Air",
+  "quantity_label_en": "26 live individuals",
+  "quantity_note_en": "26 live individuals",
+  "geographic_note_en": "Generalized locality reference, not the exact seizure position.",
+  "card_text_en": "[O] On 27 November the NVWA confirmed that 26 Kinosternon vogti were seized on 21 November at Schiphol, in transit from Mexico to Hong Kong. All survived; wild capture in Mexico is suspected, not established. The authority confirms IUCN CR and CITES Appendix I. Its estimate of about 300 wild individuals is not an exact census.",
+  "context_en": "[O] On 27 November the NVWA confirmed that 26 Kinosternon vogti were seized on 21 November at Schiphol, in transit from Mexico to Hong Kong. All survived; wild capture in Mexico is suspected, not established. The authority confirms IUCN CR and CITES Appendix I. Its estimate of about 300 wild individuals is not an exact census.\n\n\n\n[S | SCIENTIFIC CONTEXT] The Observatory's scientific collection includes “Thousands of reptile species threatened by under-regulated global trade” (2020). Its research summary states: Combines online listings and international-trade databases to assess reptile exploitation. It highlights regulatory gaps and vulnerability of newly described species. Under-regulated trade is not automatically treated as illegal. This is thematic background only: the study does not identify the specimens, suppliers, buyers, movements, or an alleged network in this individual incident.\n\n[I | INSTITUTIONAL CONTEXT] “WCS policy brief — September 2025”, held in WCS Brazil's institutional collection, provides background on environmental-crime policy, regulation, and responses within the document's scope. It is not a forensic report on this event and does not independently establish trade, provenance, permits, organized networks, or a final legal classification.\n\n[TG-H | EVIDENCE LIMITS] The event-level findings remain confined to [O] sources. [S] and [I] do not turn unlawful possession, capture or carriage into proven commercial trafficking without direct evidence. Preserve reported quantities and dates, infer no routes, and retain pending editorial review and semantic deduplication. This is a historical incident; its rediscovery date does not replace the event date.",
+  "route_audit_note_en": "Documented itinerary Mexico → Schiphol → Hong Kong (intended destination); capture origin only suspected. No new route file in this batch.",
+  "references_text_en": "[O] https://www.nvwa.nl/actueel/nieuws/2026/11/27/nvwa-neemt-zeer-zeldzame-schildpadden-in-beslag-op-schiphol ; [T] Geographic reference https://en.wikipedia.org/wiki/Amsterdam_Airport_Schiphol ; [O] https://www.internazionale.it/ultime-notizie-reuters/2026/11/27/dutch-authorities-seize-critically-endangered-turtles-at-schiphol-airport ; [S] https://doi.org/10.1038/s41467-020-18523-4 ; [I] https://drive.google.com/file/d/1yGo2drjUdOnXhE4RFfYwv5mEIya9Z_g1/view?usp=drivesdk",
+  "title_es": "Incautan 26 tortugas de Vallarta en peligro crítico en Schiphol",
+  "location_label_es": "Aeroporto Schiphol, Países Bajos",
+  "fauna_label_es": "Kinosternon vogti (tortuga de Vallarta)",
+  "taxon_text_es": "Kinosternon vogti (tortuga de Vallarta)",
+  "modal_label_es": "Aéreo",
+  "quantity_label_es": "26 individuos vivos",
+  "quantity_note_es": "26 individuos vivos",
+  "geographic_note_es": "Referencia geográfica de la localidad, no posición exacta del decomiso.",
+  "card_text_es": "[O] La NVWA confirmó el 27/11 que el decomiso de 26 Kinosternon vogti ocurrió el 21/11 en Schiphol, durante un viaje México–Hong Kong. Todos sobrevivieron; la extracción silvestre en México es sospechada, no probada. La autoridad confirma CR (UICN) y CITES I. Su estimación de unos 300 individuos silvestres no es un censo exacto.",
+  "context_es": "[O] La NVWA confirmó el 27/11 que el decomiso de 26 Kinosternon vogti ocurrió el 21/11 en Schiphol, durante un viaje México–Hong Kong. Todos sobrevivieron; la extracción silvestre en México es sospechada, no probada. La autoridad confirma CR (UICN) y CITES I. Su estimación de unos 300 individuos silvestres no es un censo exacto.\n\n\n\n[S | CONTEXTO CIENTÍFICO] El acervo científico del Observatorio incluye “Thousands of reptile species threatened by under-regulated global trade” (2020). Su resumen de investigación señala: Combina ofertas en línea y bases de comercio internacional para evaluar la explotación de reptiles. Evidencia vacíos regulatorios y vulnerabilidad de especies recién descritas. El comercio insuficientemente regulado no se trata automáticamente como ilegal. Es solamente contexto temático: el estudio no identifica ejemplares, proveedores, compradores, trayectos ni una red vinculada con este hecho.\n\n[I | CONTEXTO INSTITUCIONAL] “Informe de políticas WCS — septiembre de 2025”, disponible en el repositorio institucional de WCS Brasil, aporta contexto sobre políticas, normas y respuestas al delito ambiental dentro de su ámbito. No constituye peritaje del caso ni prueba independiente de venta, origen, permisos, redes o calificación jurídica definitiva.\n\n[TG-H | LÍMITES DE INFERENCIA] Los hechos del caso se limitan a las fuentes [O]. Las referencias [S] e [I] no convierten tenencia, captura o transporte irregular en tráfico comercial comprobado sin prueba directa. Conservar cantidades y fechas, no inventar rutas y mantener pendientes la revisión editorial y la deduplicación semántica. Es un hecho histórico: la fecha de redescubrimiento no sustituye la fecha de ocurrencia.",
+  "route_audit_note_es": "Itinerario documentado México → Schiphol → Hong Kong (destino previsto); captura solo sospechada. Sin nuevo archivo de ruta en este lote.",
+  "references_text_es": "[O] https://www.nvwa.nl/actueel/nieuws/2026/11/27/nvwa-neemt-zeer-zeldzame-schildpadden-in-beslag-op-schiphol ; [T] Geographic reference https://en.wikipedia.org/wiki/Amsterdam_Airport_Schiphol ; [O] https://www.internazionale.it/ultime-notizie-reuters/2026/11/27/dutch-authorities-seize-critically-endangered-turtles-at-schiphol-airport ; [S] https://doi.org/10.1038/s41467-020-18523-4 ; [I] https://drive.google.com/file/d/1yGo2drjUdOnXhE4RFfYwv5mEIya9Z_g1/view?usp=drivesdk"
+}

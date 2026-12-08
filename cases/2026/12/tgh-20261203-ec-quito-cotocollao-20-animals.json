@@ -1,0 +1,128 @@
+{
+  "id": "tgh-20261203-ec-quito-cotocollao-20-animals",
+  "tgh_record_id": "TG-H-PEND-20261203-AM-EC-COTOCOLLAO20-001",
+  "status": "VALIDATED",
+  "country": "Equador",
+  "country_code": "EC",
+  "region": "Américas",
+  "event_date": null,
+  "event_end_date": null,
+  "event_date_precision": "unknown",
+  "publication_date": "2026-12-03",
+  "publication_date_precision": "day",
+  "date_role": "publication_only",
+  "coordinates": {
+    "lat": -0.107777,
+    "lon": -78.497222
+  },
+  "coordinate_precision": "locality_reference_generalized",
+  "georeference_method": "documented_locality_reference",
+  "is_exact_seizure_position": false,
+  "fauna_groups_aggregated": [
+    "Répteis",
+    "Anfíbios"
+  ],
+  "modal_primary": "Comércio local",
+  "quantity_count": 20,
+  "quantity_kind": "animals",
+  "quantity_qualifier": "exact",
+  "quantity_by_group": {
+    "Répteis": 3,
+    "Anfíbios": 17
+  },
+  "quantity_unassigned": 0,
+  "aggregate_operation": false,
+  "exclude_from_totals": true,
+  "trafficking_evidence_level": "DIRECT_OR_INVESTIGATED_COMMERCIAL_INTENT",
+  "route_audit_status": "NO_DOCUMENTED_ROUTE",
+  "source_label": "www.elhoy.com",
+  "source_url": "https://www.elhoy.com/seguridad/quito-y-el-trafico-fauna-silvestre-20-animales-fueron-retenidos-cotocollao-n5329569",
+  "taxon_text": "3 tartarugas-charapas e 17 rãs africanas; espécies não confirmadas",
+  "localization_schema_version": 1,
+  "case_context_status": "PT_EN_ES_OSINT_REVIEWED",
+  "source_reconciliation_status": "TG_H_MANIFEST_LOCALITY_DATE_SOURCE_REVIEW_2026_12_07",
+  "ingestion_batch": "TG-H-2026-12-07-PUBLICATION-APPROVED",
+  "image_url": null,
+  "image_source_url": null,
+  "image_status": "NOT_VALIDATED",
+  "species_conservation_review": {
+    "review_date": "2026-12-07",
+    "records": [],
+    "policy": "Atribuir status somente aos táxons identificados e às fontes verificadas; demais categorias IUCN/CITES/CMS não determinadas. Não presumir espécies a partir dos nomes populares."
+  },
+  "context_references": [
+    {
+      "id": "O",
+      "type": "case_source",
+      "label": "[O]",
+      "url": "https://www.elhoy.com/seguridad/quito-y-el-trafico-fauna-silvestre-20-animales-fueron-retenidos-cotocollao-n5329569"
+    },
+    {
+      "id": "T",
+      "type": "technical_source",
+      "label": "[T] Geographic reference",
+      "url": "https://aireambiente.quito.gob.ec/Modules/Maps/SiteDisplay.aspx?id=da0e2ba0-92ab-4703-80b3-825144c34659&nav="
+    },
+    {
+      "id": "S",
+      "type": "scientific_source",
+      "label": "[S]",
+      "url": "https://doi.org/10.3390/d16080490"
+    },
+    {
+      "id": "I",
+      "type": "institutional_source",
+      "label": "[I]",
+      "url": "https://quitoinforma.quito.gob.ec/2020/11/04/zoo-de-quito-impulsa-campana-de-sensibilizacion-contra-el-trafico-y-la-mascotizacion-de-tortugas/"
+    }
+  ],
+  "context_evidence_audit": {
+    "review_date": "2026-12-07",
+    "categories_present": [
+      "O",
+      "T",
+      "S",
+      "I"
+    ],
+    "no_forced_references": true,
+    "no_route_inference": true,
+    "trade_not_proven": false,
+    "source_case_notes": "Revisão documental da TG-H e confronto nominal/data/localidade com manifesto de 1753 registros; não constitui auditoria semântica integral. Coordenadas referenciais; sem rota canônica inferida."
+  },
+  "title_pt": "Polícia e autoridade ambiental retêm 20 animais em estabelecimento sem autorização de comercialização",
+  "location_label_pt": "Cotocollao, Quito, Equador",
+  "fauna_label_pt": "3 tartarugas-charapas e 17 rãs africanas; espécies não confirmadas",
+  "taxon_text_pt": "3 tartarugas-charapas e 17 rãs africanas; espécies não confirmadas",
+  "modal_label_pt": "Comércio local",
+  "quantity_label_pt": "20 indivíduos",
+  "quantity_note_pt": "20 indivíduos",
+  "geographic_note_pt": "Referência geográfica da localidade, não posição exata da apreensão.",
+  "card_text_pt": "[O] Notícia de 03/12 descreve ação da UPMA e técnicos ambientais em estabelecimento de Cotocollao, Quito, sem autorização para comercializar a fauna encontrada: três tartarugas-charapas e 17 rãs africanas. Uma pessoa foi detida. ",
+  "context_pt": "[O] Notícia de 03/12 descreve ação da UPMA e técnicos ambientais em estabelecimento de Cotocollao, Quito, sem autorização para comercializar a fauna encontrada: três tartarugas-charapas e 17 rãs africanas. Uma pessoa foi detida. [S] Estudo equatoriano de 2024 documenta a frequência de quelônios em registros de tráfico/guarda ilegal recebidos por clínica de Guayaquil. [I] Campanha do Município de Quito alerta contra o comércio e a manutenção de tartarugas como pets. São contextos temáticos, sem vínculo demonstrado com esta ocorrência. Relevância: fiscalização de comércio formal aparente; lacunas: data do fato, identificação taxonômica, licenças, origem e fornecedores.",
+  "route_audit_note_pt": "Sem rota canônica inferida; origem de captura e destino comercial não presumidos.",
+  "references_text_pt": "[O] https://www.elhoy.com/seguridad/quito-y-el-trafico-fauna-silvestre-20-animales-fueron-retenidos-cotocollao-n5329569 ; [T] Geographic reference https://aireambiente.quito.gob.ec/Modules/Maps/SiteDisplay.aspx?id=da0e2ba0-92ab-4703-80b3-825144c34659&nav= ; [S] https://doi.org/10.3390/d16080490 ; [I] https://quitoinforma.quito.gob.ec/2020/11/04/zoo-de-quito-impulsa-campana-de-sensibilizacion-contra-el-trafico-y-la-mascotizacion-de-tortugas/",
+  "title_en": "20 animals seized from unlicensed wildlife retailer in Quito",
+  "location_label_en": "Cotocollao, Quito, Ecuador",
+  "fauna_label_en": "3 charapa turtles and 17 African frogs; species unconfirmed",
+  "taxon_text_en": "3 charapa turtles and 17 African frogs; species unconfirmed",
+  "modal_label_en": "Local trade",
+  "quantity_label_en": "20 individuals",
+  "quantity_note_en": "20 individuals",
+  "geographic_note_en": "Generalized locality reference, not the exact seizure position.",
+  "card_text_en": "[O] A 3 December report describes an operation by UPMA and environmental officers at a Cotocollao, Quito establishment lacking authorization to sell the wildlife found: three charapa turtles and 17 African frogs. One person was detained. ",
+  "context_en": "[O] A 3 December report describes an operation by UPMA and environmental officers at a Cotocollao, Quito establishment lacking authorization to sell the wildlife found: three charapa turtles and 17 African frogs. One person was detained. [S] A 2024 Ecuadorian study documents the prominence of turtles in trafficking/illegal pet-keeping records received by a Guayaquil clinic. [I] A Quito municipal campaign warns against turtle trade and keeping them as pets. These are thematic references, not links to the incident. Relevance: inspection of apparently formal retail; gaps: incident date, taxonomic identification, permits, origins and suppliers.",
+  "route_audit_note_en": "No inferred canonical route; capture origin and commercial destination are not assumed.",
+  "references_text_en": "[O] https://www.elhoy.com/seguridad/quito-y-el-trafico-fauna-silvestre-20-animales-fueron-retenidos-cotocollao-n5329569 ; [T] Geographic reference https://aireambiente.quito.gob.ec/Modules/Maps/SiteDisplay.aspx?id=da0e2ba0-92ab-4703-80b3-825144c34659&nav= ; [S] https://doi.org/10.3390/d16080490 ; [I] https://quitoinforma.quito.gob.ec/2020/11/04/zoo-de-quito-impulsa-campana-de-sensibilizacion-contra-el-trafico-y-la-mascotizacion-de-tortugas/",
+  "title_es": "Retienen 20 animales en comercio no autorizado en Quito",
+  "location_label_es": "Cotocollao, Quito, Ecuador",
+  "fauna_label_es": "3 tortugas charapas y 17 ranas africanas; especies no confirmadas",
+  "taxon_text_es": "3 tortugas charapas y 17 ranas africanas; especies no confirmadas",
+  "modal_label_es": "Comercio local",
+  "quantity_label_es": "20 individuos",
+  "quantity_note_es": "20 individuos",
+  "geographic_note_es": "Referencia geográfica de la localidad, no posición exacta del decomiso.",
+  "card_text_es": "[O] Una noticia del 3 de diciembre describe un operativo de la UPMA y técnicos ambientales en un establecimiento de Cotocollao, Quito, sin autorización para comercializar la fauna encontrada: tres tortugas charapas y 17 ranas africanas. Una persona fue aprehendida. ",
+  "context_es": "[O] Una noticia del 3 de diciembre describe un operativo de la UPMA y técnicos ambientales en un establecimiento de Cotocollao, Quito, sin autorización para comercializar la fauna encontrada: tres tortugas charapas y 17 ranas africanas. Una persona fue aprehendida. [S] Un estudio ecuatoriano de 2024 documenta la frecuencia de quelonios en registros de tráfico y tenencia ilegal recibidos por una clínica de Guayaquil. [I] Una campaña municipal de Quito advierte contra el comercio y la mascotización de tortugas. Referencias temáticas, no vínculos probados. Relevancia: control del comercio minorista; vacíos: fecha del hecho, taxonomía, permisos, origen y proveedores.",
+  "route_audit_note_es": "Sin ruta canónica inferida; no se presume origen de captura ni destino comercial.",
+  "references_text_es": "[O] https://www.elhoy.com/seguridad/quito-y-el-trafico-fauna-silvestre-20-animales-fueron-retenidos-cotocollao-n5329569 ; [T] Geographic reference https://aireambiente.quito.gob.ec/Modules/Maps/SiteDisplay.aspx?id=da0e2ba0-92ab-4703-80b3-825144c34659&nav= ; [S] https://doi.org/10.3390/d16080490 ; [I] https://quitoinforma.quito.gob.ec/2020/11/04/zoo-de-quito-impulsa-campana-de-sensibilizacion-contra-el-trafico-y-la-mascotizacion-de-tortugas/"
+}
