@@ -5,7 +5,7 @@
   "country": "Estados Unidos",
   "country_code": "US",
   "region": "Américas",
-  "event_date": "2018-12",
+  "event_date": null,
   "event_end_date": null,
   "event_date_precision": "month",
   "publication_date": "2020-09-16",
