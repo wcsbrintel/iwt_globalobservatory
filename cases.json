@@ -368,7 +368,7 @@
     "aggregate_flags_reviewed": true,
     "structured_quantities": true,
     "image_source_linkage_new_batch": true,
-    "updated_at": "2026-12-08T03:31:48Z",
+    "updated_at": "2026-12-08T03:41:01Z",
     "latest_ingestion_audit": "audits/2026-10-10-resume-59fd17b.json",
     "note": "Historical audit coverage remains 383 records; the linked latest ingestion audit covers the 28 additions, duplicate merge, date correction and whole-feed structural/UI validation.",
     "last_full_audit_at": "2026-10-10T11:32:58Z"
@@ -532,8 +532,8 @@
       "added_at": "2026-10-10T11:32:58Z"
     }
   ],
-  "updated_at": "2026-12-08T03:31:48Z",
-  "feed_updated_at": "2026-12-08T03:31:48Z",
+  "updated_at": "2026-12-08T03:41:01Z",
+  "feed_updated_at": "2026-12-08T03:41:01Z",
   "cases": [
     {
       "id": "2026-09-13__malkangiri-odisha",
@@ -143736,7 +143736,7 @@
       "route_audit_status": "NO_DOCUMENTED_ROUTE",
       "source_label": "www.iat.pr.gov.br",
       "source_url": "https://www.iat.pr.gov.br/Noticia/Operacao-entre-IAT-e-PCPR-resgata-42-aves-de-cativeiro-em-Assis-Chateaubriand",
-      "taxon_text": "42 aves silvestres; sete táxons reportados",
+      "taxon_text": "*Coryphospingus cucullatus*; *Sicalis flaveola*; *Molothrus bonariensis*; *Agelaioides badius*; *Patagioenas picazuro*; *Rauenia bonariensis*; *Myiopsitta monachus*; identificação pelo IAT; quantidades por espécie não informadas",
       "localization_schema_version": 1,
       "case_context_status": "PT_EN_ES_OSINT_REVIEWED",
       "source_reconciliation_status": "TG_H_MANIFEST_LOCALITY_DATE_SOURCE_REVIEW_2026_12_07",
@@ -143746,7 +143746,56 @@
       "image_status": "NOT_VALIDATED",
       "species_conservation_review": {
         "review_date": "2026-12-07",
-        "records": [],
+        "records": [
+          {
+            "name": "Coryphospingus cucullatus",
+            "identification_source": "https://www.iat.pr.gov.br/Noticia/Operacao-entre-IAT-e-PCPR-resgata-42-aves-de-cativeiro-em-Assis-Chateaubriand",
+            "iucn": "LC",
+            "iucn_source": "https://doi.org/10.15468/0qnb58",
+            "source": "https://doi.org/10.15468/0qnb58"
+          },
+          {
+            "name": "Sicalis flaveola",
+            "identification_source": "https://www.iat.pr.gov.br/Noticia/Operacao-entre-IAT-e-PCPR-resgata-42-aves-de-cativeiro-em-Assis-Chateaubriand",
+            "iucn": "LC",
+            "iucn_source": "https://doi.org/10.15468/0qnb58",
+            "source": "https://doi.org/10.15468/0qnb58"
+          },
+          {
+            "name": "Molothrus bonariensis",
+            "identification_source": "https://www.iat.pr.gov.br/Noticia/Operacao-entre-IAT-e-PCPR-resgata-42-aves-de-cativeiro-em-Assis-Chateaubriand",
+            "iucn": "LC",
+            "iucn_source": "https://doi.org/10.15468/0qnb58",
+            "source": "https://doi.org/10.15468/0qnb58"
+          },
+          {
+            "name": "Agelaioides badius",
+            "identification_source": "https://www.iat.pr.gov.br/Noticia/Operacao-entre-IAT-e-PCPR-resgata-42-aves-de-cativeiro-em-Assis-Chateaubriand",
+            "iucn": "LC",
+            "iucn_source": "https://datazone.birdlife.org/species/factsheet/greyish-baywing-agelaioides-badius",
+            "source": "https://datazone.birdlife.org/species/factsheet/greyish-baywing-agelaioides-badius"
+          },
+          {
+            "name": "Patagioenas picazuro",
+            "identification_source": "https://www.iat.pr.gov.br/Noticia/Operacao-entre-IAT-e-PCPR-resgata-42-aves-de-cativeiro-em-Assis-Chateaubriand",
+            "iucn": "LC",
+            "iucn_source": "https://doi.org/10.15468/0qnb58",
+            "source": "https://doi.org/10.15468/0qnb58"
+          },
+          {
+            "name": "Rauenia bonariensis",
+            "identification_source": "https://www.iat.pr.gov.br/Noticia/Operacao-entre-IAT-e-PCPR-resgata-42-aves-de-cativeiro-em-Assis-Chateaubriand"
+          },
+          {
+            "name": "Myiopsitta monachus",
+            "identification_source": "https://www.iat.pr.gov.br/Noticia/Operacao-entre-IAT-e-PCPR-resgata-42-aves-de-cativeiro-em-Assis-Chateaubriand",
+            "iucn": "LC",
+            "iucn_source": "https://doi.org/10.15468/0qnb58",
+            "source": "https://doi.org/10.15468/0qnb58",
+            "cites": "II",
+            "cites_source": "https://cites.org/eng/app/appendices.php"
+          }
+        ],
         "policy": "Atribuir status somente aos táxons identificados e às fontes verificadas; demais categorias IUCN/CITES/CMS não determinadas. Não presumir espécies a partir dos nomes populares."
       },
       "context_references": [
@@ -143803,7 +143852,7 @@
       "title_pt": "IAT e Polícia Civil apreendem 42 aves em cativeiro domiciliar sem documentação; incluem canário-da-terra, chupim, asa-de-telha, tico-tico-rei e caturrita.",
       "location_label_pt": "Assis Chateaubriand, Paraná, Brasil",
       "fauna_label_pt": "42 aves silvestres; sete táxons reportados",
-      "taxon_text_pt": "42 aves silvestres; sete táxons reportados",
+      "taxon_text_pt": "*Coryphospingus cucullatus*; *Sicalis flaveola*; *Molothrus bonariensis*; *Agelaioides badius*; *Patagioenas picazuro*; *Rauenia bonariensis*; *Myiopsitta monachus*; identificação pelo IAT; quantidades por espécie não informadas",
       "modal_label_pt": "Não informado",
       "quantity_label_pt": "42 indivíduos",
       "quantity_note_pt": "42 indivíduos",
@@ -143815,7 +143864,7 @@
       "title_en": "42 birds seized from illegal captivity in Assis Chateaubriand",
       "location_label_en": "Assis Chateaubriand, Paraná, Brazil",
       "fauna_label_en": "42 wild birds; seven reported taxa",
-      "taxon_text_en": "42 wild birds; seven reported taxa",
+      "taxon_text_en": "*Coryphospingus cucullatus*; *Sicalis flaveola*; *Molothrus bonariensis*; *Agelaioides badius*; *Patagioenas picazuro*; *Rauenia bonariensis*; *Myiopsitta monachus*; identified by IAT; quantities by species unreported",
       "modal_label_en": "Not reported",
       "quantity_label_en": "42 individuals",
       "quantity_note_en": "42 individuals",
@@ -143827,7 +143876,7 @@
       "title_es": "Incautan 42 aves en cautiverio irregular en Assis Chateaubriand",
       "location_label_es": "Assis Chateaubriand, Paraná, Brasil",
       "fauna_label_es": "42 aves silvestres; siete taxones reportados",
-      "taxon_text_es": "42 aves silvestres; siete taxones reportados",
+      "taxon_text_es": "*Coryphospingus cucullatus*; *Sicalis flaveola*; *Molothrus bonariensis*; *Agelaioides badius*; *Patagioenas picazuro*; *Rauenia bonariensis*; *Myiopsitta monachus*; identificación por IAT; cantidades por especie no informadas",
       "modal_label_es": "No informado",
       "quantity_label_es": "42 individuos",
       "quantity_note_es": "42 individuos",
@@ -144160,7 +144209,9 @@
             "iucn": "CR",
             "cites": "I",
             "source": "https://www.nvwa.nl/actueel/nieuws/2026/11/27/nvwa-neemt-zeer-zeldzame-schildpadden-in-beslag-op-schiphol",
-            "cites_source": "https://www.nvwa.nl/actueel/nieuws/2026/11/27/nvwa-neemt-zeer-zeldzame-schildpadden-in-beslag-op-schiphol"
+            "cites_source": "https://www.nvwa.nl/actueel/nieuws/2026/11/27/nvwa-neemt-zeer-zeldzame-schildpadden-in-beslag-op-schiphol",
+            "identification_source": "https://www.nvwa.nl/actueel/nieuws/2026/11/27/nvwa-neemt-zeer-zeldzame-schildpadden-in-beslag-op-schiphol",
+            "iucn_source": "https://www.nvwa.nl/actueel/nieuws/2026/11/27/nvwa-neemt-zeer-zeldzame-schildpadden-in-beslag-op-schiphol"
           }
         ],
         "policy": "Atribuir status somente aos táxons identificados e às fontes verificadas; demais categorias IUCN/CITES/CMS não determinadas. Não presumir espécies a partir dos nomes populares."
@@ -144441,7 +144492,9 @@
             "name": "Cichla pinima",
             "iucn": "LC",
             "source": "https://www.fishbase.org/summary/Cichla_pinima.html",
-            "note": "Identificação reportada; referência secundária da IUCN."
+            "note": "Identificação reportada; referência secundária da IUCN.",
+            "identification_source": "https://pescaecia.com.br/batalhao-ambiental-apreende-45-kg-de-tucunare-pinima-durante-fiscalizacao-em-feira-de-manaus/",
+            "iucn_source": "https://www.fishbase.org/summary/Cichla_pinima.html"
           }
         ],
         "policy": "Atribuir status somente aos táxons identificados e às fontes verificadas; demais categorias IUCN/CITES/CMS não determinadas. Não presumir espécies a partir dos nomes populares."
@@ -144989,7 +145042,7 @@
       "route_audit_status": "NO_DOCUMENTED_ROUTE",
       "source_label": "demo.arunachaltimes.in",
       "source_url": "https://demo.arunachaltimes.in/article/wild-animal-carcasses-seized",
-      "taxon_text": "Mamíferos e aves; identificação jornalística de oito grupos",
+      "taxon_text": "*Hystrix indica*; *Paradoxurus hermaphroditus*; *Ratufa bicolor*; *Lophura leucomelanos*; *Arborophila rufogularis*; *Callosciurus erythraeus*; *Muntiacus muntjak*; esquilos-voadores sem identificação científica; nomes reportados, não periciados",
       "localization_schema_version": 1,
       "case_context_status": "PT_EN_ES_OSINT_REVIEWED",
       "source_reconciliation_status": "TG_H_MANIFEST_LOCALITY_DATE_SOURCE_REVIEW_2026_12_07",
@@ -144999,7 +145052,61 @@
       "image_status": "NOT_VALIDATED",
       "species_conservation_review": {
         "review_date": "2026-12-07",
-        "records": [],
+        "records": [
+          {
+            "name": "Hystrix indica",
+            "identification_source": "https://northeasttoday.in/northeast/arunachal-pradesh/arunachal-major-crackdown-on-illegal-wildlife-trade-in-daporijo-remains-of-24-wild-animals-seized/",
+            "iucn": "LC",
+            "iucn_source": "https://animaldiversity.org/accounts/Hystrix_indica/",
+            "source": "https://animaldiversity.org/accounts/Hystrix_indica/"
+          },
+          {
+            "name": "Paradoxurus hermaphroditus",
+            "identification_source": "https://northeasttoday.in/northeast/arunachal-pradesh/arunachal-major-crackdown-on-illegal-wildlife-trade-in-daporijo-remains-of-24-wild-animals-seized/",
+            "iucn": "LC",
+            "iucn_source": "https://animaldiversity.org/accounts/Paradoxurus_hermaphroditus/",
+            "source": "https://animaldiversity.org/accounts/Paradoxurus_hermaphroditus/",
+            "cites": "III",
+            "cites_source": "https://cites.org/sites/default/files/eng/app/2024/E-Appendices-2024-11-25.pdf",
+            "note": "India; check current listing before legal use"
+          },
+          {
+            "name": "Ratufa bicolor",
+            "identification_source": "https://northeasttoday.in/northeast/arunachal-pradesh/arunachal-major-crackdown-on-illegal-wildlife-trade-in-daporijo-remains-of-24-wild-animals-seized/",
+            "iucn": "NT",
+            "iucn_source": "https://www.mammaldiversity.org/taxon/1001607/",
+            "source": "https://www.mammaldiversity.org/taxon/1001607/",
+            "cites": "II",
+            "cites_source": "https://www.itis.gov/servlet/SingleRpt/SingleRpt?search_topic=TSN&search_value=632411",
+            "note": "Taxonomic split; Indian reported identification requires re-examination; Ratufa spp.; reported identification requires re-examination"
+          },
+          {
+            "name": "Lophura leucomelanos",
+            "identification_source": "https://northeasttoday.in/northeast/arunachal-pradesh/arunachal-major-crackdown-on-illegal-wildlife-trade-in-daporijo-remains-of-24-wild-animals-seized/"
+          },
+          {
+            "name": "Arborophila rufogularis",
+            "identification_source": "https://northeasttoday.in/northeast/arunachal-pradesh/arunachal-major-crackdown-on-illegal-wildlife-trade-in-daporijo-remains-of-24-wild-animals-seized/",
+            "iucn": "LC",
+            "iucn_source": "https://datazone.birdlife.org/site/factsheet/15090-doi-phukha",
+            "source": "https://datazone.birdlife.org/site/factsheet/15090-doi-phukha"
+          },
+          {
+            "name": "Callosciurus erythraeus",
+            "identification_source": "https://northeasttoday.in/northeast/arunachal-pradesh/arunachal-major-crackdown-on-illegal-wildlife-trade-in-daporijo-remains-of-24-wild-animals-seized/",
+            "iucn": "LC",
+            "iucn_source": "https://doi.org/10.1644/902.1",
+            "source": "https://doi.org/10.1644/902.1"
+          },
+          {
+            "name": "Muntiacus muntjak",
+            "identification_source": "https://northeasttoday.in/northeast/arunachal-pradesh/arunachal-major-crackdown-on-illegal-wildlife-trade-in-daporijo-remains-of-24-wild-animals-seized/",
+            "iucn": "LC",
+            "iucn_source": "https://animaldiversity.org/accounts/Muntiacus_muntjak/",
+            "source": "https://animaldiversity.org/accounts/Muntiacus_muntjak/",
+            "note": "Reported name; taxonomic delimitation in India requires review"
+          }
+        ],
         "policy": "Atribuir status somente aos táxons identificados e às fontes verificadas; demais categorias IUCN/CITES/CMS não determinadas. Não presumir espécies a partir dos nomes populares."
       },
       "context_references": [
@@ -145056,7 +145163,7 @@
       "title_pt": "Fiscalização apreende restos de 24 animais de oito grupos taxonômicos em mercado de Daporijo",
       "location_label_pt": "Mercado de Daporijo, Arunachal Pradesh, Índia",
       "fauna_label_pt": "Mamíferos e aves; identificação jornalística de oito grupos",
-      "taxon_text_pt": "Mamíferos e aves; identificação jornalística de oito grupos",
+      "taxon_text_pt": "*Hystrix indica*; *Paradoxurus hermaphroditus*; *Ratufa bicolor*; *Lophura leucomelanos*; *Arborophila rufogularis*; *Callosciurus erythraeus*; *Muntiacus muntjak*; esquilos-voadores sem identificação científica; nomes reportados, não periciados",
       "modal_label_pt": "Comércio local",
       "quantity_label_pt": "Restos de 24 animais; não vivos",
       "quantity_note_pt": "Restos de 24 animais; não vivos",
@@ -145068,7 +145175,7 @@
       "title_en": "Remains of 24 wild animals seized at Daporijo market",
       "location_label_en": "Mercado de Daporijo, Arunachal Pradesh, India",
       "fauna_label_en": "Mammals and birds; eight reported taxonomic groups",
-      "taxon_text_en": "Mammals and birds; eight reported taxonomic groups",
+      "taxon_text_en": "*Hystrix indica*; *Paradoxurus hermaphroditus*; *Ratufa bicolor*; *Lophura leucomelanos*; *Arborophila rufogularis*; *Callosciurus erythraeus*; *Muntiacus muntjak*; flying squirrels not scientifically identified; reported names, not forensic IDs",
       "modal_label_en": "Local trade",
       "quantity_label_en": "Remains of 24 animals; not live",
       "quantity_note_en": "Remains of 24 animals; not live",
@@ -145080,7 +145187,7 @@
       "title_es": "Incautan restos de 24 animales silvestres en el mercado de Daporijo",
       "location_label_es": "Mercado de Daporijo, Arunachal Pradesh, India",
       "fauna_label_es": "Mamíferos y aves; ocho grupos taxonómicos reportados",
-      "taxon_text_es": "Mamíferos y aves; ocho grupos taxonómicos reportados",
+      "taxon_text_es": "*Hystrix indica*; *Paradoxurus hermaphroditus*; *Ratufa bicolor*; *Lophura leucomelanos*; *Arborophila rufogularis*; *Callosciurus erythraeus*; *Muntiacus muntjak*; ardillas voladoras sin identificación científica; nombres reportados, sin peritaje",
       "modal_label_es": "Comercio local",
       "quantity_label_es": "Restos de 24 animales; no vivos",
       "quantity_note_es": "Restos de 24 animales; no vivos",
@@ -145281,7 +145388,7 @@
       "route_audit_status": "NO_DOCUMENTED_ROUTE",
       "source_label": "bbksdajawatimur.id",
       "source_url": "https://bbksdajawatimur.id/1395-burung-diamankan-di-tanjung-perak-nyaris-separuh-ditemukan-mati",
-      "taxon_text": "Chloropsis sonnerati zosterops; Chloropsis cyanopogon cyanopogon; Loriculus galgulus; outras aves",
+      "taxon_text": "*Chloropsis sonnerati*; *Chloropsis cyanopogon*; *Loriculus galgulus*; identificação preliminar; demais aves não identificadas",
       "localization_schema_version": 1,
       "case_context_status": "PT_EN_ES_OSINT_REVIEWED",
       "source_reconciliation_status": "TG_H_MANIFEST_LOCALITY_DATE_SOURCE_REVIEW_2026_12_07",
@@ -145295,20 +145402,28 @@
           {
             "name": "Chloropsis sonnerati",
             "iucn": "EN",
-            "source": "https://www.iucnredlist.org/",
-            "note": "Referência condicional; identificação preliminar."
+            "source": "https://doi.org/10.15468/0qnb58",
+            "note": "Referência condicional; identificação preliminar.",
+            "identification_source": "https://bbksdajawatimur.id/1395-burung-diamankan-di-tanjung-perak-nyaris-separuh-ditemukan-mati",
+            "iucn_source": "https://doi.org/10.15468/0qnb58"
           },
           {
             "name": "Chloropsis cyanopogon",
             "iucn": "NT",
-            "source": "https://www.iucnredlist.org/",
-            "note": "Referência condicional; ficha específica pendente."
+            "source": "https://doi.org/10.15468/0qnb58",
+            "note": "Referência condicional; ficha específica pendente.",
+            "identification_source": "https://bbksdajawatimur.id/1395-burung-diamankan-di-tanjung-perak-nyaris-separuh-ditemukan-mati",
+            "iucn_source": "https://doi.org/10.15468/0qnb58"
           },
           {
             "name": "Loriculus galgulus",
             "cites": "II",
             "cites_source": "https://cites.org/eng/app/appendices.php",
-            "note": "Identificação preliminar."
+            "note": "Identificação preliminar.",
+            "identification_source": "https://bbksdajawatimur.id/1395-burung-diamankan-di-tanjung-perak-nyaris-separuh-ditemukan-mati",
+            "iucn": "LC",
+            "iucn_source": "https://doi.org/10.15468/0qnb58",
+            "source": "https://doi.org/10.15468/0qnb58"
           }
         ],
         "policy": "Atribuir status somente aos táxons identificados e às fontes verificadas; demais categorias IUCN/CITES/CMS não determinadas. Não presumir espécies a partir dos nomes populares."
@@ -145379,7 +145494,7 @@
       "title_pt": "Polícia e BBKSDA interceptam 1.395 aves em 70 caixas; 697 mortas e 698 vivas",
       "location_label_pt": "Porto Tanjung Perak, Surabaya, Indonésia",
       "fauna_label_pt": "Chloropsis sonnerati zosterops; Chloropsis cyanopogon cyanopogon; Loriculus galgulus; outras aves",
-      "taxon_text_pt": "Chloropsis sonnerati zosterops; Chloropsis cyanopogon cyanopogon; Loriculus galgulus; outras aves",
+      "taxon_text_pt": "*Chloropsis sonnerati*; *Chloropsis cyanopogon*; *Loriculus galgulus*; identificação preliminar; demais aves não identificadas",
       "modal_label_pt": "Marítimo",
       "quantity_label_pt": "1.395 aves (698 vivas; 697 mortas)",
       "quantity_note_pt": "1.395 aves (698 vivas; 697 mortas)",
@@ -145391,7 +145506,7 @@
       "title_en": "1,395 birds intercepted at Surabaya port",
       "location_label_en": "Porto Tanjung Perak, Surabaya, Indonesia",
       "fauna_label_en": "Chloropsis sonnerati zosterops; Chloropsis cyanopogon cyanopogon; Loriculus galgulus; other birds",
-      "taxon_text_en": "Chloropsis sonnerati zosterops; Chloropsis cyanopogon cyanopogon; Loriculus galgulus; other birds",
+      "taxon_text_en": "*Chloropsis sonnerati*; *Chloropsis cyanopogon*; *Loriculus galgulus*; preliminary identification; other birds unidentified",
       "modal_label_en": "Maritime",
       "quantity_label_en": "1,395 birds (698 alive; 697 dead)",
       "quantity_note_en": "1,395 birds (698 alive; 697 dead)",
@@ -145403,7 +145518,7 @@
       "title_es": "Interceptan 1.395 aves en el puerto de Surabaya",
       "location_label_es": "Porto Tanjung Perak, Surabaya, Indonesia",
       "fauna_label_es": "Chloropsis sonnerati zosterops; Chloropsis cyanopogon cyanopogon; Loriculus galgulus; otras aves",
-      "taxon_text_es": "Chloropsis sonnerati zosterops; Chloropsis cyanopogon cyanopogon; Loriculus galgulus; otras aves",
+      "taxon_text_es": "*Chloropsis sonnerati*; *Chloropsis cyanopogon*; *Loriculus galgulus*; identificación preliminar; demás aves no identificadas",
       "modal_label_es": "Marítimo",
       "quantity_label_es": "1.395 aves (698 vivas; 697 muertas)",
       "quantity_note_es": "1.395 aves (698 vivas; 697 muertas)",
