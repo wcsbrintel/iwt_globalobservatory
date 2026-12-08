@@ -1,0 +1,144 @@
+{
+  "id": "tgh-20261208-bataan-nine-cockatiels",
+  "tgh_record_id": "TG-H-PEND-20261208-AS-PH-BATAAN9COCKATIELS-001",
+  "status": "VALIDATED",
+  "country": "Filipinas",
+  "country_code": "PH",
+  "region": "Ásia",
+  "event_date": null,
+  "event_end_date": null,
+  "event_date_precision": "unknown",
+  "publication_date": "2026-12-08",
+  "publication_date_precision": "day",
+  "date_role": "publication_only",
+  "coordinates": {
+    "lat": 14.43,
+    "lon": 120.49
+  },
+  "coordinate_precision": "generalized_locality_reference",
+  "georeference_method": "municipality_or_port_reference",
+  "is_exact_seizure_position": false,
+  "fauna_groups_aggregated": [
+    "Aves"
+  ],
+  "modal_primary": "Não informado",
+  "quantity_count": 9,
+  "quantity_kind": "animals",
+  "quantity_qualifier": "exact",
+  "quantity_by_group": {
+    "Aves": 9
+  },
+  "quantity_unassigned": 0,
+  "aggregate_operation": false,
+  "exclude_from_totals": true,
+  "trafficking_evidence_level": "TRADE_NOT_PROVEN_OR_PENDING",
+  "route_audit_status": "NO_DOCUMENTED_ROUTE",
+  "source_label": "angpahayaganph.com",
+  "source_url": "https://angpahayaganph.com/2026/12/08/denr-takes-custody-of-nine-cockatiels-rescued-in-bataan-wildlife-operation/",
+  "taxon_text": "9 calopsitas (*Nymphicus hollandicus*), identificação expressa no comunicado do DENR",
+  "localization_schema_version": 1,
+  "case_context_status": "PT_EN_ES_OSINT_REVIEWED",
+  "source_reconciliation_status": "TG_H_MANIFEST_PLACE_DATE_QUANTITY_REVIEW_2026_12_08",
+  "ingestion_batch": "TG-H-2026-12-08-USER_PUBLICATION_REQUEST",
+  "image_url": null,
+  "image_source_url": null,
+  "image_status": "NOT_VALIDATED",
+  "species_conservation_review": {
+    "review_date": "2026-12-08",
+    "records": [],
+    "policy": "Species statuses are conditional; see localized contexts and sources."
+  },
+  "context_references": [
+    {
+      "id": "O",
+      "type": "case_source",
+      "label": "[O]",
+      "url": "https://angpahayaganph.com/2026/12/08/denr-takes-custody-of-nine-cockatiels-rescued-in-bataan-wildlife-operation/"
+    },
+    {
+      "id": "O",
+      "type": "case_source",
+      "label": "[O]",
+      "url": "https://kuryentenews.com/article/bataan-denr-takes-custody-of-9-seized-cockatiels-86324"
+    },
+    {
+      "id": "S",
+      "type": "scientific_source",
+      "label": "[S]",
+      "url": "https://doi.org/10.1007/s10344-025-01990-9"
+    },
+    {
+      "id": "I",
+      "type": "institutional_source",
+      "label": "[I]",
+      "url": "https://drive.google.com/file/d/1yGo2drjUdOnXhE4RFfYwv5mEIya9Z_g1/view"
+    },
+    {
+      "id": "T",
+      "type": "technical_source",
+      "label": "[T]",
+      "url": "https://doi.org/10.2305/IUCN.UK.2018-2.RLTS.T22684828A132056250.en"
+    },
+    {
+      "id": "T",
+      "type": "technical_source",
+      "label": "[T]",
+      "url": "https://cites.org/eng/app/appendices.php"
+    },
+    {
+      "id": "T",
+      "type": "technical_source",
+      "label": "[T]",
+      "url": "https://www.cms.int/es/node/342"
+    }
+  ],
+  "context_evidence_audit": {
+    "review_date": "2026-12-08",
+    "categories_present": [
+      "O",
+      "S",
+      "I",
+      "T"
+    ],
+    "no_forced_references": true,
+    "no_route_inference": true,
+    "trade_not_proven": true,
+    "source_case_notes": "Contextualized record; publication authorized, evidence limits and exclusion from totals preserved."
+  },
+  "title_pt": "Nove calopsitas apreendidas em Bataan",
+  "location_label_pt": "Mariveles, Bataan, Filipinas",
+  "fauna_label_pt": "Aves",
+  "taxon_text_pt": "9 calopsitas (*Nymphicus hollandicus*), identificação expressa no comunicado do DENR",
+  "modal_label_pt": "Não informado",
+  "quantity_label_pt": "9 calopsitas",
+  "quantity_note_pt": "9 calopsitas",
+  "geographic_note_pt": "Localização aproximada; nenhuma rota de tráfico inferida.",
+  "card_text_pt": "Nove calopsitas apreendidas em Bataan. 9 calopsitas.",
+  "context_pt": "[O | OBSERVADO] Em comunicado do DENR Central Luzon divulgado pela imprensa em 08/12/2026, nove calopsitas (*Nymphicus hollandicus*) foram entregues à unidade CENRO Bagac após operação de flagrante preparado (“entrapment”) conduzida pela Polícia Marítima de Bataan–Mariveles em investigação de comércio ilegal de fauna, com suspeita de infração à lei filipina Republic Act 9147. As nove aves foram encaminhadas para cuidado e abrigo temporário em iniciativa de manejo com Zoobic Safari. A fonte não informa a data precisa do flagrante, preço, compradores, origem dos animais nem sentença. Não converter data da entrega ou da divulgação automaticamente em data da apreensão. Não confundir com quatro calopsitas apreendidas em Iba, Zambales, em julho/agosto de 2026.\n[S | SCIENTIFIC] A revisão “A review of the threat of unsustainable wildlife trade to global biodiversity and society” (2025) contextualiza riscos e efeitos do comércio, mas não oferece prova de procedência, autores ou rota para as nove aves de Bataan.\n[I | INSTITUCIONAL] O policy brief da WCS (2025) examina respostas à posse, ao transporte e ao comércio irregular de fauna. O DENR e a polícia local constituem as fontes institucionais diretas do caso; WCS não confirma diretamente o flagrante.\n[T | CONSERVAÇÃO] *Nymphicus hollandicus*: IUCN global LC (avaliação BirdLife 2018); espécie expressamente EXCLUÍDA dos apêndices CITES apesar da inclusão da maioria dos Psittaciformes; CMS: inscrição específica não confirmada. Estar fora da CITES NÃO afasta aplicação da legislação filipina (RA 9147).\n[D | LIMITES] Data de apreensão não determinada; publicação 08/12/2026; sem rota física ou transação concluída documentada. Elegibilidade condicionada à validação editorial.",
+  "route_audit_note_pt": "Localização aproximada; nenhuma rota de tráfico inferida.",
+  "references_text_pt": "[O | DENR reproduzido] https://angpahayaganph.com/2026/12/08/denr-takes-custody-of-nine-cockatiels-rescued-in-bataan-wildlife-operation/ ; [O | conferência] https://kuryentenews.com/article/bataan-denr-takes-custody-of-9-seized-cockatiels-86324 ; [S] https://doi.org/10.1007/s10344-025-01990-9 ; [I] https://drive.google.com/file/d/1yGo2drjUdOnXhE4RFfYwv5mEIya9Z_g1/view ; [T/IUCN] https://doi.org/10.2305/IUCN.UK.2018-2.RLTS.T22684828A132056250.en ; [T/CITES] https://cites.org/eng/app/appendices.php ; [T/CMS] https://www.cms.int/es/node/342",
+  "title_en": "Nine cockatiels seized in Bataan",
+  "location_label_en": "Mariveles, Bataan, Philippines",
+  "fauna_label_en": "Birds",
+  "taxon_text_en": "9 calopsitas (*Nymphicus hollandicus*), identificação expressa no comunicado do DENR",
+  "modal_label_en": "Not reported",
+  "quantity_label_en": "9 cockatiels",
+  "quantity_note_en": "9 cockatiels",
+  "geographic_note_en": "Approximate locality; no trafficking route inferred.",
+  "card_text_en": "Nine cockatiels seized in Bataan. 9 cockatiels.",
+  "context_en": "[O | OBSERVED] A DENR Central Luzon release carried by Philippine outlets on 8 December 2026 states that nine cockatiels (*Nymphicus hollandicus*) were handed to CENRO Bagac after a Bataan Maritime Police entrapment operation in Mariveles targeting suspected illegal wildlife trading under Republic Act 9147. The birds were placed in temporary care through a wildlife management initiative involving Zoobic Safari. The exact operation/seizure date, provenance, seller, price and any final court ruling were NOT provided. Publication or custody-transfer dates must not be substituted for the seizure date. This is not the earlier four-cockatiel case in Iba, Zambales in July/August 2026.\n[S | SCIENTIFIC] A 2025 review on threats from unsustainable wildlife trade provides general context, not evidence tying any supplier, buyer or trade route to these nine birds.\n[I | INSTITUTIONAL] WCS's 2025 policy brief discusses enforcement responses to unauthorized wildlife trade. DENR and police statements are the case-level institutional evidence, not the WCS brief.\n[T | CONSERVATION] *Nymphicus hollandicus*: global IUCN LC (BirdLife assessment 2018); explicitly EXCLUDED from the CITES Appendices despite the general Psittaciformes listing; CMS species listing not individually confirmed. Absence from CITES does not invalidate Philippine law RA 9147.\n[D | LIMITS] Event date unknown, report published 8 December; no proven final buyer, exact transport route, or completed sale. Editorial approval pending.",
+  "route_audit_note_en": "Approximate locality; no trafficking route inferred.",
+  "references_text_en": "[O | DENR reproduzido] https://angpahayaganph.com/2026/12/08/denr-takes-custody-of-nine-cockatiels-rescued-in-bataan-wildlife-operation/ ; [O | conferência] https://kuryentenews.com/article/bataan-denr-takes-custody-of-9-seized-cockatiels-86324 ; [S] https://doi.org/10.1007/s10344-025-01990-9 ; [I] https://drive.google.com/file/d/1yGo2drjUdOnXhE4RFfYwv5mEIya9Z_g1/view ; [T/IUCN] https://doi.org/10.2305/IUCN.UK.2018-2.RLTS.T22684828A132056250.en ; [T/CITES] https://cites.org/eng/app/appendices.php ; [T/CMS] https://www.cms.int/es/node/342",
+  "title_es": "Nueve ninfas incautadas en Bataan",
+  "location_label_es": "Mariveles, Bataan, Filipinas",
+  "fauna_label_es": "Aves",
+  "taxon_text_es": "9 calopsitas (*Nymphicus hollandicus*), identificação expressa no comunicado do DENR",
+  "modal_label_es": "No informado",
+  "quantity_label_es": "9 cacatúas ninfa",
+  "quantity_note_es": "9 cacatúas ninfa",
+  "geographic_note_es": "Localidad aproximada, sin ruta de tráfico inferida.",
+  "card_text_es": "Nueve ninfas incautadas en Bataan. 9 cacatúas ninfa.",
+  "context_es": "[O | OBSERVADO] Según un comunicado del DENR Central Luzon divulgado el 8 de diciembre de 2026, nueve cacatúas ninfa (*Nymphicus hollandicus*) fueron entregadas a CENRO Bagac después de una operación policial de compra simulada (“entrapment”) en Mariveles, Bataan, vinculada a una presunta infracción de la Ley filipina 9147 sobre comercio ilegal de fauna. Las aves quedaron bajo cuidados temporales junto con Zoobic Safari. No se publicó la fecha exacta de incautación, procedencia, comprador, precio ni fallo judicial. La fecha de publicación o entrega NO sustituye la del decomiso. Es un caso diferente de cuatro ninfas incautadas en Iba, Zambales, meses antes.\n[S | SCIENTIFIC] Una revisión de 2025 sobre comercio insostenible ofrece contexto general, sin demostrar proveedor, destinatario ni ruta del caso.\n[I | INSTITUCIONAL] El documento de políticas WCS 2025 es contexto normativo; las fuentes directas son DENR y la policía marítima.\n[T | CONSERVACIÓN] *Nymphicus hollandicus*: UICN global LC (BirdLife, evaluación 2018); EXCLUIDA expresamente de CITES pese a la lista genérica de psitaciformes; CMS sin verificación individual. La exclusión de CITES no impide aplicación de la Ley 9147.\n[D | LÍMITES] Día del decomiso no acreditado, publicación 08/12; sin venta consumada ni ruta documentada; revisión editorial pendiente.",
+  "route_audit_note_es": "Localidad aproximada, sin ruta de tráfico inferida.",
+  "references_text_es": "[O | DENR reproduzido] https://angpahayaganph.com/2026/12/08/denr-takes-custody-of-nine-cockatiels-rescued-in-bataan-wildlife-operation/ ; [O | conferência] https://kuryentenews.com/article/bataan-denr-takes-custody-of-9-seized-cockatiels-86324 ; [S] https://doi.org/10.1007/s10344-025-01990-9 ; [I] https://drive.google.com/file/d/1yGo2drjUdOnXhE4RFfYwv5mEIya9Z_g1/view ; [T/IUCN] https://doi.org/10.2305/IUCN.UK.2018-2.RLTS.T22684828A132056250.en ; [T/CITES] https://cites.org/eng/app/appendices.php ; [T/CMS] https://www.cms.int/es/node/342"
+}
