@@ -1,0 +1,138 @@
+{
+  "id": "tgh-20261208-boa-vista-122-birds",
+  "tgh_record_id": "TG-H-20261206-AM-BR-RR-BOAVISTA122-001",
+  "status": "VALIDATED",
+  "country": "Brasil",
+  "country_code": "BR",
+  "region": "Américas",
+  "event_date": "2026-12-06",
+  "event_end_date": null,
+  "event_date_precision": "day",
+  "publication_date": "2026-12-07",
+  "publication_date_precision": "day",
+  "date_role": "event_and_publication",
+  "coordinates": {
+    "lat": 2.8235,
+    "lon": -60.6758
+  },
+  "coordinate_precision": "generalized_locality_reference",
+  "georeference_method": "municipality_or_port_reference",
+  "is_exact_seizure_position": false,
+  "fauna_groups_aggregated": [
+    "Aves"
+  ],
+  "modal_primary": "Aéreo",
+  "quantity_count": 122,
+  "quantity_kind": "animals",
+  "quantity_qualifier": "exact",
+  "quantity_by_group": {
+    "Aves": 122
+  },
+  "quantity_unassigned": 0,
+  "aggregate_operation": false,
+  "exclude_from_totals": false,
+  "trafficking_evidence_level": "DIRECT_OR_INVESTIGATED_COMMERCIAL_INTENT",
+  "route_audit_status": "NO_DOCUMENTED_ROUTE",
+  "source_label": "www.gov.br",
+  "source_url": "https://www.gov.br/pf/pt-br/assuntos/noticias/2026/12/pf-apreende-122-canarios-da-terra-e-prende-homem-por-trafico-de-animais-no-aeroporto-de-boa-vista-rr",
+  "taxon_text": "122 aves chamadas canários-da-terra pela PF; provável Sicalis flaveola, identificação científica a confirmar",
+  "localization_schema_version": 1,
+  "case_context_status": "PT_EN_ES_OSINT_REVIEWED",
+  "source_reconciliation_status": "TG_H_MANIFEST_PLACE_DATE_QUANTITY_REVIEW_2026_12_08",
+  "ingestion_batch": "TG-H-2026-12-08-USER_PUBLICATION_REQUEST",
+  "image_url": null,
+  "image_source_url": null,
+  "image_status": "NOT_VALIDATED",
+  "species_conservation_review": {
+    "review_date": "2026-12-08",
+    "records": [],
+    "policy": "Species statuses are conditional; see localized contexts and sources."
+  },
+  "context_references": [
+    {
+      "id": "O",
+      "type": "case_source",
+      "label": "[O]",
+      "url": "https://www.gov.br/pf/pt-br/assuntos/noticias/2026/12/pf-apreende-122-canarios-da-terra-e-prende-homem-por-trafico-de-animais-no-aeroporto-de-boa-vista-rr"
+    },
+    {
+      "id": "S",
+      "type": "scientific_source",
+      "label": "[S]",
+      "url": "https://doi.org/10.1017/S095927091200010X"
+    },
+    {
+      "id": "I",
+      "type": "institutional_source",
+      "label": "[I]",
+      "url": "https://drive.google.com/file/d/1yGo2drjUdOnXhE4RFfYwv5mEIya9Z_g1/view"
+    },
+    {
+      "id": "T",
+      "type": "technical_source",
+      "label": "[T]",
+      "url": "https://doi.org/10.2305/IUCN.UK.2018-2.RLTS.T22723346A132162254.en"
+    },
+    {
+      "id": "T",
+      "type": "technical_source",
+      "label": "[T]",
+      "url": "https://cites.org/eng/app/appendices.php"
+    },
+    {
+      "id": "T",
+      "type": "technical_source",
+      "label": "[T]",
+      "url": "https://www.cms.int/"
+    }
+  ],
+  "context_evidence_audit": {
+    "review_date": "2026-12-08",
+    "categories_present": [
+      "O",
+      "S",
+      "I",
+      "T"
+    ],
+    "no_forced_references": true,
+    "no_route_inference": true,
+    "trade_not_proven": false,
+    "source_case_notes": "Contextualized record; publication authorized, evidence limits and exclusion from totals preserved."
+  },
+  "title_pt": "122 aves apreendidas no aeroporto de Boa Vista",
+  "location_label_pt": "Aeroporto de Boa Vista, Brasil",
+  "fauna_label_pt": "Aves",
+  "taxon_text_pt": "122 aves chamadas canários-da-terra pela PF; provável Sicalis flaveola, identificação científica a confirmar",
+  "modal_label_pt": "Aéreo",
+  "quantity_label_pt": "122 aves (2 mortas)",
+  "quantity_note_pt": "122 aves (2 mortas)",
+  "geographic_note_pt": "Localização aproximada; nenhuma rota de tráfico inferida.",
+  "card_text_pt": "122 aves apreendidas no aeroporto de Boa Vista. 122 aves (2 mortas).",
+  "context_pt": "[O] A PF descreve transporte clandestino aéreo em mala sem condições adequadas de alimentação e espaço, com dois óbitos entre as 122 aves e prisão em flagrante. A conexão com mercado comprador, itinerário de voo, local de captura e destino final NÃO foi divulgada; o local conhecido é o aeroporto de Boa Vista. A reportagem usa o nome comum “canário-da-terra”, sem laudo científico individual.\n\n[S] A revisão “The live bird trade in Brazil and its conservation implications: an overview” (Alves, Lima e Araujo, 2013) catalogou ao menos 295 espécies de aves no comércio ilegal brasileiro e distinguiu vendas locais de circulação para mercados distantes. Esses padrões são contexto para a importância de fiscalização aeroportuária; não comprovam a rota ou a rede deste flagrante.\n\n[I] O policy brief da WCS (setembro de 2025) examina propostas da ONU para criminalizar posse, transporte e comércio de fauna obtida sem autorização, inclusive fora dos anexos CITES. Esse enquadramento é contextual e não substitui as imputações registradas pela PF.\n\n[T | CONSERVAÇÃO] Caso a identificação como *Sicalis flaveola* seja confirmada, IUCN global LC (avaliação 2018); CITES e CMS sem apêndice individual confirmado na consulta desta rodada. Não inferir status de uma ave apenas pelo nome popular.",
+  "route_audit_note_pt": "Localização aproximada; nenhuma rota de tráfico inferida.",
+  "references_text_pt": "[O] https://www.gov.br/pf/pt-br/assuntos/noticias/2026/12/pf-apreende-122-canarios-da-terra-e-prende-homem-por-trafico-de-animais-no-aeroporto-de-boa-vista-rr ; [S] https://doi.org/10.1017/S095927091200010X ; [I] https://drive.google.com/file/d/1yGo2drjUdOnXhE4RFfYwv5mEIya9Z_g1/view ; [T | IUCN] https://doi.org/10.2305/IUCN.UK.2018-2.RLTS.T22723346A132162254.en ; [T | CITES] https://cites.org/eng/app/appendices.php ; [T | CMS] https://www.cms.int/",
+  "title_en": "122 birds seized at Boa Vista airport",
+  "location_label_en": "Boa Vista Airport, Brazil",
+  "fauna_label_en": "Birds",
+  "taxon_text_en": "122 aves chamadas canários-da-terra pela PF; provável Sicalis flaveola, identificação científica a confirmar",
+  "modal_label_en": "Air",
+  "quantity_label_en": "122 birds (2 dead)",
+  "quantity_note_en": "122 birds (2 dead)",
+  "geographic_note_en": "Approximate locality; no trafficking route inferred.",
+  "card_text_en": "122 birds seized at Boa Vista airport. 122 birds (2 dead).",
+  "context_en": "[O] Federal Police reported clandestine air carriage inside a suitcase, inadequate space and food, and two deaths among 122 seized birds. An arrest on suspected wildlife trafficking was recorded. The actual flight itinerary, capture locations, buyer, and final destination were not released; Boa Vista airport is the verified location. “Saffron finch” is a provisional interpretation of the Portuguese common name, not a specimen-by-specimen identification.\n\n[S] Alves, Lima and Araujo's 2013 review, “The live bird trade in Brazil and its conservation implications: an overview,” recorded at least 295 bird species in Brazilian illegal markets and distinguished local sales from distribution to distant markets. It provides relevant context for airport control but no proven route or trafficking network for this case.\n\n[I] WCS's September 2025 policy brief discusses UN recommendations to criminalize unauthorized possession, transport, and trade in wildlife, including non-CITES taxa. This is policy context, not a substitute for the actual Police report or a judicial determination.\n\n[T | CONSERVATION] If confirmed as *Sicalis flaveola*, the global IUCN status is LC (2018 assessment); CITES and CMS appendix status was not individually confirmed in this review. Vernacular names should not substitute for specimen identification.",
+  "route_audit_note_en": "Approximate locality; no trafficking route inferred.",
+  "references_text_en": "[O] https://www.gov.br/pf/pt-br/assuntos/noticias/2026/12/pf-apreende-122-canarios-da-terra-e-prende-homem-por-trafico-de-animais-no-aeroporto-de-boa-vista-rr ; [S] https://doi.org/10.1017/S095927091200010X ; [I] https://drive.google.com/file/d/1yGo2drjUdOnXhE4RFfYwv5mEIya9Z_g1/view ; [T | IUCN] https://doi.org/10.2305/IUCN.UK.2018-2.RLTS.T22723346A132162254.en ; [T | CITES] https://cites.org/eng/app/appendices.php ; [T | CMS] https://www.cms.int/",
+  "title_es": "122 aves incautadas en el aeropuerto de Boa Vista",
+  "location_label_es": "Aeropuerto de Boa Vista, Brasil",
+  "fauna_label_es": "Aves",
+  "taxon_text_es": "122 aves chamadas canários-da-terra pela PF; provável Sicalis flaveola, identificação científica a confirmar",
+  "modal_label_es": "Aéreo",
+  "quantity_label_es": "122 aves (2 muertas)",
+  "quantity_note_es": "122 aves (2 muertas)",
+  "geographic_note_es": "Localidad aproximada, sin ruta de tráfico inferida.",
+  "card_text_es": "122 aves incautadas en el aeropuerto de Boa Vista. 122 aves (2 muertas).",
+  "context_es": "[O] La Policía Federal reportó transporte aéreo clandestino en una maleta, sin espacio ni alimentación adecuados, y dos aves muertas entre 122 decomisadas. Se produjo detención en flagrancia por presunto tráfico de fauna. No se informaron ruta de vuelo, captura, compradores ni destino final; el punto acreditado es el aeropuerto de Boa Vista. El nombre común «canario de la tierra» no constituye identificación científica de cada ejemplar.\n\n[S] La revisión “The live bird trade in Brazil and its conservation implications: an overview” (Alves, Lima y Araujo, 2013) documentó al menos 295 especies de aves en el comercio ilegal brasileño y diferenció mercados locales de redistribución distante. Aporta contexto para la vigilancia aeroportuaria, sin probar una ruta o red de este caso.\n\n[I] El informe de políticas de WCS de septiembre de 2025 aborda recomendaciones de la ONU para tipificar la tenencia, el transporte y el comercio de fauna sin autorización, incluso especies no incluidas en CITES. Es contexto normativo, no prueba de responsabilidad judicial.\n\n[T | CONSERVACIÓN] Si se confirma *Sicalis flaveola*, IUCN global LC (evaluación de 2018); no se verificó individualmente inscripción en CITES o CMS. No asignar clasificación definitiva basándose solamente en el nombre vulgar.",
+  "route_audit_note_es": "Localidad aproximada, sin ruta de tráfico inferida.",
+  "references_text_es": "[O] https://www.gov.br/pf/pt-br/assuntos/noticias/2026/12/pf-apreende-122-canarios-da-terra-e-prende-homem-por-trafico-de-animais-no-aeroporto-de-boa-vista-rr ; [S] https://doi.org/10.1017/S095927091200010X ; [I] https://drive.google.com/file/d/1yGo2drjUdOnXhE4RFfYwv5mEIya9Z_g1/view ; [T | IUCN] https://doi.org/10.2305/IUCN.UK.2018-2.RLTS.T22723346A132162254.en ; [T | CITES] https://cites.org/eng/app/appendices.php ; [T | CMS] https://www.cms.int/"
+}
