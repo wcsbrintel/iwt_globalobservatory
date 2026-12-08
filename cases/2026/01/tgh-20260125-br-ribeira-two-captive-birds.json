@@ -1,0 +1,132 @@
+{
+  "id": "tgh-20260125-br-ribeira-two-captive-birds",
+  "tgh_record_id": "TG-H-PEND-20260125-BR-SP-006",
+  "status": "VALIDATED",
+  "country": "Brasil",
+  "country_code": "BR",
+  "region": "Américas",
+  "event_date": "2026-01-25",
+  "event_end_date": null,
+  "event_date_precision": "day",
+  "publication_date": "2026-01-26",
+  "publication_date_precision": "day",
+  "date_role": "event_and_publication",
+  "coordinates": {
+    "lat": -24.66,
+    "lon": -49.01
+  },
+  "coordinate_precision": "locality_reference_generalized",
+  "georeference_method": "documented_locality_reference",
+  "is_exact_seizure_position": false,
+  "fauna_groups_aggregated": [
+    "Aves"
+  ],
+  "modal_primary": "Não informado",
+  "quantity_count": 2,
+  "quantity_kind": "animals",
+  "quantity_qualifier": "exact",
+  "quantity_by_group": {
+    "Aves": 2
+  },
+  "quantity_unassigned": 0,
+  "aggregate_operation": false,
+  "exclude_from_totals": true,
+  "trafficking_evidence_level": "SUSPECTED_TRAFFICKING_NO_CONFIRMED_SALE",
+  "route_audit_status": "NO_DOCUMENTED_ROUTE",
+  "source_label": "portaldenoticias.policiamilitar.sp.gov.br",
+  "source_url": "https://portaldenoticias.policiamilitar.sp.gov.br/policia-militar-ambiental-flagra-manutencao-irregular-de-aves-silvestres-e-arma-de-fogo-na-zona-rural-de-ribeira-sp/",
+  "taxon_text": "Azulão e curió; identificação científica não confirmada",
+  "localization_schema_version": 1,
+  "case_context_status": "PT_EN_ES_OSINT_REVIEWED",
+  "source_reconciliation_status": "TG_H_SOURCE_REOPENED_MANIFEST_REVIEW_2026_12_08",
+  "ingestion_batch": "TG-H-2026-12-08-HISTORICAL",
+  "image_url": null,
+  "image_source_url": null,
+  "image_status": "NOT_VALIDATED",
+  "species_conservation_review": {
+    "review_date": "2026-12-08",
+    "records": [],
+    "policy": "Status do catálogo auditado somente para identificação sustentada; CMS não determinado quando ausente."
+  },
+  "context_references": [
+    {
+      "id": "O",
+      "type": "case_source",
+      "label": "[O]",
+      "url": "https://portaldenoticias.policiamilitar.sp.gov.br/policia-militar-ambiental-flagra-manutencao-irregular-de-aves-silvestres-e-arma-de-fogo-na-zona-rural-de-ribeira-sp/"
+    },
+    {
+      "id": "S",
+      "type": "scientific_source",
+      "label": "[S]",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/32228669/"
+    },
+    {
+      "id": "S",
+      "type": "scientific_source",
+      "label": "[S]",
+      "url": "https://doi.org/10.1017/S095927091200010X"
+    },
+    {
+      "id": "I",
+      "type": "institutional_source",
+      "label": "[I]",
+      "url": "https://drive.google.com/file/d/1QQK_-oncctx8xQNeR78vGdectD_avYuk/view?usp=drivesdk"
+    },
+    {
+      "id": "T",
+      "type": "technical_source",
+      "label": "[T] Geographic reference",
+      "url": "https://geoftp.ibge.gov.br/cartas_e_mapas/mapas_municipais/colecao_de_mapas_municipais/2022/SP/ribeira/A0_3542800_MM.pdf"
+    }
+  ],
+  "context_evidence_audit": {
+    "review_date": "2026-12-08",
+    "categories_present": [
+      "O",
+      "S",
+      "I",
+      "T"
+    ],
+    "no_forced_references": true,
+    "no_route_inference": true,
+    "trade_not_proven": true,
+    "source_case_notes": "Fonte primária reaberta; confronto nominal com manifesto; auditoria semântica integral não realizada."
+  },
+  "title_pt": "Duas aves resgatadas de cativeiro irregular em Ribeira",
+  "location_label_pt": "Ribeira, SP, Brasil",
+  "fauna_label_pt": "Azulão e curió; identificação científica não confirmada",
+  "taxon_text_pt": "Azulão e curió; identificação científica não confirmada",
+  "modal_label_pt": "Não informado",
+  "quantity_label_pt": "2 indivíduos",
+  "quantity_note_pt": "2 indivíduos",
+  "geographic_note_pt": "Referência da localidade, não posição exata da ocorrência.",
+  "card_text_pt": "Um azulão e um curió mantidos sem autorização foram devolvidos à natureza.",
+  "context_pt": "[O] PM Ambiental identifica um azulão e um curió mantidos irregularmente com arma de fogo no imóvel Ressalva: Posse sem licença e armas não provam tráfico comercial de aves; aves soltas após ação A guarda irregular é o ilícito documentado; não há prova de venda ou rota comercial.\n\n[S | CONTEXTO CIENTÍFICO] No acervo científico do Observatório, o estudo “The live bird trade in Brazil and its conservation implications: an overview” (2013) apresenta o seguinte resultado de pesquisa: Panorama do comércio ilegal de aves vivas no Brasil, com pelo menos 295 espécies registradas. Caracteriza redes e implicações para a conservação e discute fiscalização, demanda e educação. Os números correspondem ao levantamento histórico do artigo. A relação com esta apreensão é apenas temática: o estudo não identifica os indivíduos, o fornecedor, os compradores, o trajeto ou uma rede associada ao fato examinado.\n\n[I | CONTEXTO INSTITUCIONAL] O documento “Análise jurídica do tráfico de animais silvestres no Brasil”, do repositório institucional WCS Brasil, oferece contexto de políticas, normas e respostas ao crime ambiental dentro de seu escopo. Não constitui laudo desta ocorrência nem prova independente de comércio, procedência, licenciamento, associação criminosa ou enquadramento legal definitivo.\n\n[TG-H | LIMITES DA INFERÊNCIA] A constatação factual permanece restrita às fontes [O]. Referências [S] e [I] não convertem guarda, captura ou transporte irregular em tráfico comercial sem evidência direta. Preservar as quantidades e as datas registradas, não inventar rotas e manter a validação editorial e a deduplicação semântica integral não concluída.",
+  "route_audit_note_pt": "Sem rota documentada.",
+  "references_text_pt": "[O] https://portaldenoticias.policiamilitar.sp.gov.br/policia-militar-ambiental-flagra-manutencao-irregular-de-aves-silvestres-e-arma-de-fogo-na-zona-rural-de-ribeira-sp/ ; [S] https://pubmed.ncbi.nlm.nih.gov/32228669/ ; [S] https://doi.org/10.1017/S095927091200010X ; [I] https://drive.google.com/file/d/1QQK_-oncctx8xQNeR78vGdectD_avYuk/view?usp=drivesdk ; [T] Geographic reference https://geoftp.ibge.gov.br/cartas_e_mapas/mapas_municipais/colecao_de_mapas_municipais/2022/SP/ribeira/A0_3542800_MM.pdf",
+  "title_en": "Two birds rescued from illegal captivity in Ribeira",
+  "location_label_en": "Ribeira, SP, Brazil",
+  "fauna_label_en": "Grosbeak and seed-finch; scientific identification unconfirmed",
+  "taxon_text_en": "Grosbeak and seed-finch; scientific identification unconfirmed",
+  "modal_label_en": "Not reported",
+  "quantity_label_en": "2 individuals",
+  "quantity_note_en": "2 individuals",
+  "geographic_note_en": "Locality reference, not exact incident position.",
+  "card_text_en": "A grosbeak and a seed-finch kept without permits were returned to the wild.",
+  "context_en": "[O] On 25 January 2026, environmental police identified two birds, an azulão and a curió, kept irregularly at a property in Ribeira. The birds were later released. No wildlife transaction is documented. Unauthorized keeping is the documented offence; no sale or commercial route has been established.\n\n[S | SCIENTIFIC CONTEXT] The Observatory's scientific collection includes “The live bird trade in Brazil and its conservation implications: an overview” (2013). Its research summary states: Overview of illegal live-bird trade in Brazil, with at least 295 species recorded. It characterizes networks and conservation implications and discusses enforcement, demand and education. The figures refer to the article’s historical dataset. This is thematic background only: the study does not identify the specimens, suppliers, buyers, movements, or an alleged network in this individual incident.\n\n[I | INSTITUTIONAL CONTEXT] “Legal analysis of wildlife trafficking in Brazil”, held in WCS Brazil's institutional collection, provides background on environmental-crime policy, regulation, and responses within the document's scope. It is not a forensic report on this event and does not independently establish trade, provenance, permits, organized networks, or a final legal classification.\n\n[TG-H | EVIDENCE LIMITS] The event-level findings remain confined to [O] sources. [S] and [I] do not turn unlawful possession, capture or carriage into proven commercial trafficking without direct evidence. Preserve reported quantities and dates, infer no routes, and retain pending editorial review and semantic deduplication.",
+  "route_audit_note_en": "No documented route.",
+  "references_text_en": "[O] https://portaldenoticias.policiamilitar.sp.gov.br/policia-militar-ambiental-flagra-manutencao-irregular-de-aves-silvestres-e-arma-de-fogo-na-zona-rural-de-ribeira-sp/ ; [S] https://pubmed.ncbi.nlm.nih.gov/32228669/ ; [S] https://doi.org/10.1017/S095927091200010X ; [I] https://drive.google.com/file/d/1QQK_-oncctx8xQNeR78vGdectD_avYuk/view?usp=drivesdk ; [T] Geographic reference https://geoftp.ibge.gov.br/cartas_e_mapas/mapas_municipais/colecao_de_mapas_municipais/2022/SP/ribeira/A0_3542800_MM.pdf",
+  "title_es": "Dos aves rescatadas de cautiverio irregular en Ribeira",
+  "location_label_es": "Ribeira, SP, Brasil",
+  "fauna_label_es": "Picogrueso y semillero; identificación científica no confirmada",
+  "taxon_text_es": "Picogrueso y semillero; identificación científica no confirmada",
+  "modal_label_es": "No informado",
+  "quantity_label_es": "2 individuos",
+  "quantity_note_es": "2 individuos",
+  "geographic_note_es": "Referencia de localidad, no posición exacta del hecho.",
+  "card_text_es": "Un picogrueso y un semillero mantenidos sin permiso fueron liberados.",
+  "context_es": "[O] El 25 de enero de 2026, la policía ambiental identificó dos aves, un azulão y un curió, mantenidas irregularmente en un inmueble de Ribeira. Se liberaron posteriormente. No se documenta una transacción de fauna. La tenencia irregular es la infracción documentada; no se ha establecido venta ni ruta comercial.\n\n[S | CONTEXTO CIENTÍFICO] El acervo científico del Observatorio incluye “The live bird trade in Brazil and its conservation implications: an overview” (2013). Su resumen de investigación señala: Panorama del comercio ilegal de aves vivas en Brasil, con al menos 295 especies registradas. Caracteriza redes e implicaciones para la conservación y analiza fiscalización, demanda y educación. Las cifras corresponden al levantamiento histórico del artículo. Es solamente contexto temático: el estudio no identifica ejemplares, proveedores, compradores, trayectos ni una red vinculada con este hecho.\n\n[I | CONTEXTO INSTITUCIONAL] “Análisis jurídico del tráfico de fauna silvestre en Brasil”, disponible en el repositorio institucional de WCS Brasil, aporta contexto sobre políticas, normas y respuestas al delito ambiental dentro de su ámbito. No constituye peritaje del caso ni prueba independiente de venta, origen, permisos, redes o calificación jurídica definitiva.\n\n[TG-H | LÍMITES DE INFERENCIA] Los hechos del caso se limitan a las fuentes [O]. Las referencias [S] e [I] no convierten tenencia, captura o transporte irregular en tráfico comercial comprobado sin prueba directa. Conservar cantidades y fechas, no inventar rutas y mantener pendientes la revisión editorial y la deduplicación semántica.",
+  "route_audit_note_es": "Sin ruta documentada.",
+  "references_text_es": "[O] https://portaldenoticias.policiamilitar.sp.gov.br/policia-militar-ambiental-flagra-manutencao-irregular-de-aves-silvestres-e-arma-de-fogo-na-zona-rural-de-ribeira-sp/ ; [S] https://pubmed.ncbi.nlm.nih.gov/32228669/ ; [S] https://doi.org/10.1017/S095927091200010X ; [I] https://drive.google.com/file/d/1QQK_-oncctx8xQNeR78vGdectD_avYuk/view?usp=drivesdk ; [T] Geographic reference https://geoftp.ibge.gov.br/cartas_e_mapas/mapas_municipais/colecao_de_mapas_municipais/2022/SP/ribeira/A0_3542800_MM.pdf"
+}

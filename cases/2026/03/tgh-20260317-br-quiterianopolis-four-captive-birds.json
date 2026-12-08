@@ -1,0 +1,132 @@
+{
+  "id": "tgh-20260317-br-quiterianopolis-four-captive-birds",
+  "tgh_record_id": "TG-H-PEND-20260317-BR-CE-QUIT-006",
+  "status": "VALIDATED",
+  "country": "Brasil",
+  "country_code": "BR",
+  "region": "Américas",
+  "event_date": "2026-03-17",
+  "event_end_date": null,
+  "event_date_precision": "day",
+  "publication_date": "2026-03-18",
+  "publication_date_precision": "day",
+  "date_role": "event_and_publication",
+  "coordinates": {
+    "lat": -5.843056,
+    "lon": -40.700833
+  },
+  "coordinate_precision": "locality_reference_generalized",
+  "georeference_method": "documented_locality_reference",
+  "is_exact_seizure_position": false,
+  "fauna_groups_aggregated": [
+    "Aves"
+  ],
+  "modal_primary": "Não informado",
+  "quantity_count": 4,
+  "quantity_kind": "animals",
+  "quantity_qualifier": "exact",
+  "quantity_by_group": {
+    "Aves": 4
+  },
+  "quantity_unassigned": 0,
+  "aggregate_operation": false,
+  "exclude_from_totals": true,
+  "trafficking_evidence_level": "SUSPECTED_TRAFFICKING_NO_CONFIRMED_SALE",
+  "route_audit_status": "NO_DOCUMENTED_ROUTE",
+  "source_label": "www.ce.gov.br",
+  "source_url": "https://www.ce.gov.br/2026/03/18/forcas-de-seguranca-capturam-suspeito-em-flagrante-por-abandono-e-maus-tratos-a-animais-em-quiterianopolis/",
+  "taxon_text": "Aves silvestres; espécies não informadas",
+  "localization_schema_version": 1,
+  "case_context_status": "PT_EN_ES_OSINT_REVIEWED",
+  "source_reconciliation_status": "TG_H_SOURCE_REOPENED_MANIFEST_REVIEW_2026_12_08",
+  "ingestion_batch": "TG-H-2026-12-08-HISTORICAL",
+  "image_url": null,
+  "image_source_url": null,
+  "image_status": "NOT_VALIDATED",
+  "species_conservation_review": {
+    "review_date": "2026-12-08",
+    "records": [],
+    "policy": "Status do catálogo auditado somente para identificação sustentada; CMS não determinado quando ausente."
+  },
+  "context_references": [
+    {
+      "id": "O",
+      "type": "case_source",
+      "label": "[O]",
+      "url": "https://www.ce.gov.br/2026/03/18/forcas-de-seguranca-capturam-suspeito-em-flagrante-por-abandono-e-maus-tratos-a-animais-em-quiterianopolis/"
+    },
+    {
+      "id": "S",
+      "type": "scientific_source",
+      "label": "[S]",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/32228669/"
+    },
+    {
+      "id": "S",
+      "type": "scientific_source",
+      "label": "[S]",
+      "url": "https://doi.org/10.1017/S095927091200010X"
+    },
+    {
+      "id": "I",
+      "type": "institutional_source",
+      "label": "[I]",
+      "url": "https://drive.google.com/file/d/1QQK_-oncctx8xQNeR78vGdectD_avYuk/view?usp=drivesdk"
+    },
+    {
+      "id": "T",
+      "type": "technical_source",
+      "label": "[T] Geographic reference",
+      "url": "https://www.ipece.ce.gov.br/wp-content/uploads/sites/45/2018/09/Quiterianopolis_2007.pdf"
+    }
+  ],
+  "context_evidence_audit": {
+    "review_date": "2026-12-08",
+    "categories_present": [
+      "O",
+      "S",
+      "I",
+      "T"
+    ],
+    "no_forced_references": true,
+    "no_route_inference": true,
+    "trade_not_proven": true,
+    "source_case_notes": "Fonte primária reaberta; confronto nominal com manifesto; auditoria semântica integral não realizada."
+  },
+  "title_pt": "Quatro aves apreendidas em cativeiro irregular em Quiterianópolis",
+  "location_label_pt": "Quiterianópolis, CE (zona rural), Brasil",
+  "fauna_label_pt": "Aves silvestres; espécies não informadas",
+  "taxon_text_pt": "Aves silvestres; espécies não informadas",
+  "modal_label_pt": "Não informado",
+  "quantity_label_pt": "4 indivíduos",
+  "quantity_note_pt": "4 indivíduos",
+  "geographic_note_pt": "Referência da localidade, não posição exata da ocorrência.",
+  "card_text_pt": "Polícia apreende quatro aves silvestres mantidas em gaiolas; venda não demonstrada.",
+  "context_pt": "[O] PC/PMCE apreende quatro aves silvestres em cativeiro em ocorrência que envolveu maus-tratos a uma cadela doméstica. Ressalva: Notícia oficial documenta posse ilegal de quatro aves e maus-tratos, sem oferta, cliente ou transporte comercial de fauna. A guarda irregular é o ilícito documentado; não há prova de venda ou rota comercial.\n\n[S | CONTEXTO CIENTÍFICO] No acervo científico do Observatório, o estudo “The live bird trade in Brazil and its conservation implications: an overview” (2013) apresenta o seguinte resultado de pesquisa: Panorama do comércio ilegal de aves vivas no Brasil, com pelo menos 295 espécies registradas. Caracteriza redes e implicações para a conservação e discute fiscalização, demanda e educação. Os números correspondem ao levantamento histórico do artigo. A relação com esta apreensão é apenas temática: o estudo não identifica os indivíduos, o fornecedor, os compradores, o trajeto ou uma rede associada ao fato examinado.\n\n[I | CONTEXTO INSTITUCIONAL] O documento “Análise jurídica do tráfico de animais silvestres no Brasil”, do repositório institucional WCS Brasil, oferece contexto de políticas, normas e respostas ao crime ambiental dentro de seu escopo. Não constitui laudo desta ocorrência nem prova independente de comércio, procedência, licenciamento, associação criminosa ou enquadramento legal definitivo.\n\n[TG-H | LIMITES DA INFERÊNCIA] A constatação factual permanece restrita às fontes [O]. Referências [S] e [I] não convertem guarda, captura ou transporte irregular em tráfico comercial sem evidência direta. Preservar as quantidades e as datas registradas, não inventar rotas e manter a validação editorial e a deduplicação semântica integral não concluída.",
+  "route_audit_note_pt": "Sem rota documentada.",
+  "references_text_pt": "[O] https://www.ce.gov.br/2026/03/18/forcas-de-seguranca-capturam-suspeito-em-flagrante-por-abandono-e-maus-tratos-a-animais-em-quiterianopolis/ ; [S] https://pubmed.ncbi.nlm.nih.gov/32228669/ ; [S] https://doi.org/10.1017/S095927091200010X ; [I] https://drive.google.com/file/d/1QQK_-oncctx8xQNeR78vGdectD_avYuk/view?usp=drivesdk ; [T] Geographic reference https://www.ipece.ce.gov.br/wp-content/uploads/sites/45/2018/09/Quiterianopolis_2007.pdf",
+  "title_en": "Four birds seized from illegal captivity in Quiterianópolis",
+  "location_label_en": "Quiterianópolis, CE (zona rural), Brazil",
+  "fauna_label_en": "Wild birds; species unreported",
+  "taxon_text_en": "Wild birds; species unreported",
+  "modal_label_en": "Not reported",
+  "quantity_label_en": "4 individuals",
+  "quantity_note_en": "4 individuals",
+  "geographic_note_en": "Locality reference, not exact incident position.",
+  "card_text_en": "Police seize four wild birds kept in cages; no sale established.",
+  "context_en": "[O] On 17 March 2026, police recovered four illegally captive wild birds in rural Quiterianópolis during an investigation involving mistreatment of a domestic dog. The dog is outside the wildlife count. Unauthorized keeping is the documented offence; no sale or commercial route has been established.\n\n[S | SCIENTIFIC CONTEXT] The Observatory's scientific collection includes “The live bird trade in Brazil and its conservation implications: an overview” (2013). Its research summary states: Overview of illegal live-bird trade in Brazil, with at least 295 species recorded. It characterizes networks and conservation implications and discusses enforcement, demand and education. The figures refer to the article’s historical dataset. This is thematic background only: the study does not identify the specimens, suppliers, buyers, movements, or an alleged network in this individual incident.\n\n[I | INSTITUTIONAL CONTEXT] “Legal analysis of wildlife trafficking in Brazil”, held in WCS Brazil's institutional collection, provides background on environmental-crime policy, regulation, and responses within the document's scope. It is not a forensic report on this event and does not independently establish trade, provenance, permits, organized networks, or a final legal classification.\n\n[TG-H | EVIDENCE LIMITS] The event-level findings remain confined to [O] sources. [S] and [I] do not turn unlawful possession, capture or carriage into proven commercial trafficking without direct evidence. Preserve reported quantities and dates, infer no routes, and retain pending editorial review and semantic deduplication.",
+  "route_audit_note_en": "No documented route.",
+  "references_text_en": "[O] https://www.ce.gov.br/2026/03/18/forcas-de-seguranca-capturam-suspeito-em-flagrante-por-abandono-e-maus-tratos-a-animais-em-quiterianopolis/ ; [S] https://pubmed.ncbi.nlm.nih.gov/32228669/ ; [S] https://doi.org/10.1017/S095927091200010X ; [I] https://drive.google.com/file/d/1QQK_-oncctx8xQNeR78vGdectD_avYuk/view?usp=drivesdk ; [T] Geographic reference https://www.ipece.ce.gov.br/wp-content/uploads/sites/45/2018/09/Quiterianopolis_2007.pdf",
+  "title_es": "Cuatro aves incautadas en cautiverio irregular en Quiterianópolis",
+  "location_label_es": "Quiterianópolis, CE (zona rural), Brasil",
+  "fauna_label_es": "Aves silvestres; especies no informadas",
+  "taxon_text_es": "Aves silvestres; especies no informadas",
+  "modal_label_es": "No informado",
+  "quantity_label_es": "4 individuos",
+  "quantity_note_es": "4 individuos",
+  "geographic_note_es": "Referencia de localidad, no posición exacta del hecho.",
+  "card_text_es": "Policía incauta cuatro aves silvestres mantenidas en jaulas; venta no demostrada.",
+  "context_es": "[O] El 17 de marzo de 2026, la policía recuperó cuatro aves silvestres en cautiverio ilegal en la zona rural de Quiterianópolis durante una investigación por maltrato a una perra doméstica. La perra no integra el recuento de fauna silvestre. La tenencia irregular es la infracción documentada; no se ha establecido venta ni ruta comercial.\n\n[S | CONTEXTO CIENTÍFICO] El acervo científico del Observatorio incluye “The live bird trade in Brazil and its conservation implications: an overview” (2013). Su resumen de investigación señala: Panorama del comercio ilegal de aves vivas en Brasil, con al menos 295 especies registradas. Caracteriza redes e implicaciones para la conservación y analiza fiscalización, demanda y educación. Las cifras corresponden al levantamiento histórico del artículo. Es solamente contexto temático: el estudio no identifica ejemplares, proveedores, compradores, trayectos ni una red vinculada con este hecho.\n\n[I | CONTEXTO INSTITUCIONAL] “Análisis jurídico del tráfico de fauna silvestre en Brasil”, disponible en el repositorio institucional de WCS Brasil, aporta contexto sobre políticas, normas y respuestas al delito ambiental dentro de su ámbito. No constituye peritaje del caso ni prueba independiente de venta, origen, permisos, redes o calificación jurídica definitiva.\n\n[TG-H | LÍMITES DE INFERENCIA] Los hechos del caso se limitan a las fuentes [O]. Las referencias [S] e [I] no convierten tenencia, captura o transporte irregular en tráfico comercial comprobado sin prueba directa. Conservar cantidades y fechas, no inventar rutas y mantener pendientes la revisión editorial y la deduplicación semántica.",
+  "route_audit_note_es": "Sin ruta documentada.",
+  "references_text_es": "[O] https://www.ce.gov.br/2026/03/18/forcas-de-seguranca-capturam-suspeito-em-flagrante-por-abandono-e-maus-tratos-a-animais-em-quiterianopolis/ ; [S] https://pubmed.ncbi.nlm.nih.gov/32228669/ ; [S] https://doi.org/10.1017/S095927091200010X ; [I] https://drive.google.com/file/d/1QQK_-oncctx8xQNeR78vGdectD_avYuk/view?usp=drivesdk ; [T] Geographic reference https://www.ipece.ce.gov.br/wp-content/uploads/sites/45/2018/09/Quiterianopolis_2007.pdf"
+}

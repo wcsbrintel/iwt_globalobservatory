@@ -1,0 +1,133 @@
+{
+  "id": "tgh-20260122-br-bauru-one-red-footed-tortoise",
+  "tgh_record_id": "TG-H-PEND-20260122-BR-SP-005",
+  "status": "VALIDATED",
+  "country": "Brasil",
+  "country_code": "BR",
+  "region": "Américas",
+  "event_date": "2026-01-22",
+  "event_end_date": null,
+  "event_date_precision": "day",
+  "publication_date": "2026-01-23",
+  "publication_date_precision": "day",
+  "date_role": "event_and_publication",
+  "coordinates": {
+    "lat": -22.315,
+    "lon": -49.061
+  },
+  "coordinate_precision": "locality_reference_generalized",
+  "georeference_method": "documented_locality_reference",
+  "is_exact_seizure_position": false,
+  "fauna_groups_aggregated": [
+    "Répteis"
+  ],
+  "modal_primary": "Não informado",
+  "quantity_count": 1,
+  "quantity_kind": "animals",
+  "quantity_qualifier": "exact",
+  "quantity_by_group": {
+    "Répteis": 1
+  },
+  "quantity_unassigned": 0,
+  "aggregate_operation": false,
+  "exclude_from_totals": true,
+  "trafficking_evidence_level": "SUSPECTED_TRAFFICKING_NO_CONFIRMED_SALE",
+  "route_audit_status": "NO_DOCUMENTED_ROUTE",
+  "source_label": "portaldenoticias.policiamilitar.sp.gov.br",
+  "source_url": "https://portaldenoticias.policiamilitar.sp.gov.br/policia-militar-ambiental-flagra-clinica-veterinaria-clandestina-em-bauru/",
+  "taxon_text": "*Chelonoidis carbonarius* (jabuti-piranga; nome comum reportado)",
+  "localization_schema_version": 1,
+  "case_context_status": "PT_EN_ES_OSINT_REVIEWED",
+  "source_reconciliation_status": "TG_H_SOURCE_REOPENED_MANIFEST_REVIEW_2026_12_08",
+  "ingestion_batch": "TG-H-2026-12-08-HISTORICAL",
+  "image_url": null,
+  "image_source_url": null,
+  "image_status": "NOT_VALIDATED",
+  "species_conservation_review": {
+    "review_date": "2026-12-08",
+    "records": [
+      {
+        "name": "Chelonoidis carbonarius",
+        "cites": "II",
+        "cites_source": "https://cites.org/eng/app/appendices.php",
+        "note": "Common-name equivalence; source does not supply binomial."
+      }
+    ],
+    "policy": "Status do catálogo auditado somente para identificação sustentada; CMS não determinado quando ausente."
+  },
+  "context_references": [
+    {
+      "id": "O",
+      "type": "case_source",
+      "label": "[O]",
+      "url": "https://portaldenoticias.policiamilitar.sp.gov.br/policia-militar-ambiental-flagra-clinica-veterinaria-clandestina-em-bauru/"
+    },
+    {
+      "id": "S",
+      "type": "scientific_source",
+      "label": "[S]",
+      "url": "https://doi.org/10.1038/s41467-020-18523-4"
+    },
+    {
+      "id": "I",
+      "type": "institutional_source",
+      "label": "[I]",
+      "url": "https://drive.google.com/file/d/1QQK_-oncctx8xQNeR78vGdectD_avYuk/view?usp=drivesdk"
+    },
+    {
+      "id": "T",
+      "type": "technical_source",
+      "label": "[T] Geographic reference",
+      "url": "https://ungegn.un.org/dashboard/cities/details?id=843"
+    }
+  ],
+  "context_evidence_audit": {
+    "review_date": "2026-12-08",
+    "categories_present": [
+      "O",
+      "S",
+      "I",
+      "T"
+    ],
+    "no_forced_references": true,
+    "no_route_inference": true,
+    "trade_not_proven": true,
+    "source_case_notes": "Fonte primária reaberta; confronto nominal com manifesto; auditoria semântica integral não realizada."
+  },
+  "title_pt": "Jabuti-piranga apreendido em clínica clandestina em Bauru",
+  "location_label_pt": "Bauru, SP, Brasil",
+  "fauna_label_pt": "*Chelonoidis carbonarius* (jabuti-piranga; nome comum reportado)",
+  "taxon_text_pt": "*Chelonoidis carbonarius* (jabuti-piranga; nome comum reportado)",
+  "modal_label_pt": "Não informado",
+  "quantity_label_pt": "1 indivíduos",
+  "quantity_note_pt": "1 indivíduos",
+  "geographic_note_pt": "Referência da localidade, não posição exata da ocorrência.",
+  "card_text_pt": "PM Ambiental apreende um jabuti-piranga mantido sem licença; venda não comprovada.",
+  "context_pt": "[O] Ação encontra uma jabuti-piranga entre 40 gatos e cinco cães em clínica veterinária clandestina Ressalva: Maus-tratos e posse não autorizada de um quelônio; sem indícios específicos de comercialização de fauna A guarda irregular é o ilícito documentado; não há prova de venda ou rota comercial.\n\n[S | CONTEXTO CIENTÍFICO] No acervo científico do Observatório, o estudo “Thousands of reptile species threatened by under-regulated global trade” (2020) apresenta o seguinte resultado de pesquisa: Combina ofertas online e bases de comércio internacional para avaliar a exploração de répteis. Evidencia lacunas de regulação e vulnerabilidade de espécies recém-descritas. Comércio não regulado não é tratado automaticamente como ilegal. A relação com esta apreensão é apenas temática: o estudo não identifica os indivíduos, o fornecedor, os compradores, o trajeto ou uma rede associada ao fato examinado.\n\n[I | CONTEXTO INSTITUCIONAL] O documento “Análise jurídica do tráfico de animais silvestres no Brasil”, do repositório institucional WCS Brasil, oferece contexto de políticas, normas e respostas ao crime ambiental dentro de seu escopo. Não constitui laudo desta ocorrência nem prova independente de comércio, procedência, licenciamento, associação criminosa ou enquadramento legal definitivo.\n\n[TG-H | LIMITES DA INFERÊNCIA] A constatação factual permanece restrita às fontes [O]. Referências [S] e [I] não convertem guarda, captura ou transporte irregular em tráfico comercial sem evidência direta. Preservar as quantidades e as datas registradas, não inventar rotas e manter a validação editorial e a deduplicação semântica integral não concluída.",
+  "route_audit_note_pt": "Sem rota documentada.",
+  "references_text_pt": "[O] https://portaldenoticias.policiamilitar.sp.gov.br/policia-militar-ambiental-flagra-clinica-veterinaria-clandestina-em-bauru/ ; [S] https://doi.org/10.1038/s41467-020-18523-4 ; [I] https://drive.google.com/file/d/1QQK_-oncctx8xQNeR78vGdectD_avYuk/view?usp=drivesdk ; [T] Geographic reference https://ungegn.un.org/dashboard/cities/details?id=843",
+  "title_en": "Red-footed tortoise seized at unlicensed clinic in Bauru",
+  "location_label_en": "Bauru, SP, Brazil",
+  "fauna_label_en": "*Chelonoidis carbonarius* (red-footed tortoise; reported common name)",
+  "taxon_text_en": "*Chelonoidis carbonarius* (red-footed tortoise; reported common name)",
+  "modal_label_en": "Not reported",
+  "quantity_label_en": "1 individuals",
+  "quantity_note_en": "1 individuals",
+  "geographic_note_en": "Locality reference, not exact incident position.",
+  "card_text_en": "Police seize a red-footed tortoise kept without a permit; no sale established.",
+  "context_en": "[O] On 22 January 2026, a red-footed tortoise was found in an unlicensed veterinary clinic in Bauru alongside 40 cats and five dogs. Only the tortoise is recorded as wild fauna; its scientific identification needs confirmation. Unauthorized keeping is the documented offence; no sale or commercial route has been established.\n\n[S | SCIENTIFIC CONTEXT] The Observatory's scientific collection includes “Thousands of reptile species threatened by under-regulated global trade” (2020). Its research summary states: Combines online listings and international-trade databases to assess reptile exploitation. It highlights regulatory gaps and vulnerability of newly described species. Under-regulated trade is not automatically treated as illegal. This is thematic background only: the study does not identify the specimens, suppliers, buyers, movements, or an alleged network in this individual incident.\n\n[I | INSTITUTIONAL CONTEXT] “Legal analysis of wildlife trafficking in Brazil”, held in WCS Brazil's institutional collection, provides background on environmental-crime policy, regulation, and responses within the document's scope. It is not a forensic report on this event and does not independently establish trade, provenance, permits, organized networks, or a final legal classification.\n\n[TG-H | EVIDENCE LIMITS] The event-level findings remain confined to [O] sources. [S] and [I] do not turn unlawful possession, capture or carriage into proven commercial trafficking without direct evidence. Preserve reported quantities and dates, infer no routes, and retain pending editorial review and semantic deduplication.",
+  "route_audit_note_en": "No documented route.",
+  "references_text_en": "[O] https://portaldenoticias.policiamilitar.sp.gov.br/policia-militar-ambiental-flagra-clinica-veterinaria-clandestina-em-bauru/ ; [S] https://doi.org/10.1038/s41467-020-18523-4 ; [I] https://drive.google.com/file/d/1QQK_-oncctx8xQNeR78vGdectD_avYuk/view?usp=drivesdk ; [T] Geographic reference https://ungegn.un.org/dashboard/cities/details?id=843",
+  "title_es": "Tortuga de patas rojas incautada en clínica clandestina en Bauru",
+  "location_label_es": "Bauru, SP, Brasil",
+  "fauna_label_es": "*Chelonoidis carbonarius* (tortuga de patas rojas; nombre común reportado)",
+  "taxon_text_es": "*Chelonoidis carbonarius* (tortuga de patas rojas; nombre común reportado)",
+  "modal_label_es": "No informado",
+  "quantity_label_es": "1 individuos",
+  "quantity_note_es": "1 individuos",
+  "geographic_note_es": "Referencia de localidad, no posición exacta del hecho.",
+  "card_text_es": "Policía incauta una tortuga de patas rojas mantenida sin permiso; venta no demostrada.",
+  "context_es": "[O] El 22 de enero de 2026, se encontró una tortuga terrestre (jabuti-piranga) en una clínica veterinaria clandestina en Bauru junto a 40 gatos y cinco perros. Solo se registra el quelonio como fauna silvestre; debe confirmarse su identificación científica. La tenencia irregular es la infracción documentada; no se ha establecido venta ni ruta comercial.\n\n[S | CONTEXTO CIENTÍFICO] El acervo científico del Observatorio incluye “Thousands of reptile species threatened by under-regulated global trade” (2020). Su resumen de investigación señala: Combina ofertas en línea y bases de comercio internacional para evaluar la explotación de reptiles. Evidencia vacíos regulatorios y vulnerabilidad de especies recién descritas. El comercio insuficientemente regulado no se trata automáticamente como ilegal. Es solamente contexto temático: el estudio no identifica ejemplares, proveedores, compradores, trayectos ni una red vinculada con este hecho.\n\n[I | CONTEXTO INSTITUCIONAL] “Análisis jurídico del tráfico de fauna silvestre en Brasil”, disponible en el repositorio institucional de WCS Brasil, aporta contexto sobre políticas, normas y respuestas al delito ambiental dentro de su ámbito. No constituye peritaje del caso ni prueba independiente de venta, origen, permisos, redes o calificación jurídica definitiva.\n\n[TG-H | LÍMITES DE INFERENCIA] Los hechos del caso se limitan a las fuentes [O]. Las referencias [S] e [I] no convierten tenencia, captura o transporte irregular en tráfico comercial comprobado sin prueba directa. Conservar cantidades y fechas, no inventar rutas y mantener pendientes la revisión editorial y la deduplicación semántica.",
+  "route_audit_note_es": "Sin ruta documentada.",
+  "references_text_es": "[O] https://portaldenoticias.policiamilitar.sp.gov.br/policia-militar-ambiental-flagra-clinica-veterinaria-clandestina-em-bauru/ ; [S] https://doi.org/10.1038/s41467-020-18523-4 ; [I] https://drive.google.com/file/d/1QQK_-oncctx8xQNeR78vGdectD_avYuk/view?usp=drivesdk ; [T] Geographic reference https://ungegn.un.org/dashboard/cities/details?id=843"
+}

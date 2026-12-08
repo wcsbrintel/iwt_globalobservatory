@@ -1,0 +1,126 @@
+{
+  "id": "tgh-20260309-br-curitiba-one-captive-boa",
+  "tgh_record_id": "TG-H-PEND-20260309-BR-PR-005",
+  "status": "VALIDATED",
+  "country": "Brasil",
+  "country_code": "BR",
+  "region": "Américas",
+  "event_date": "2026-03-09",
+  "event_end_date": null,
+  "event_date_precision": "day",
+  "publication_date": "2026-03-10",
+  "publication_date_precision": "day",
+  "date_role": "event_and_publication",
+  "coordinates": {
+    "lat": -25.43,
+    "lon": -49.270833
+  },
+  "coordinate_precision": "locality_reference_generalized",
+  "georeference_method": "documented_locality_reference",
+  "is_exact_seizure_position": false,
+  "fauna_groups_aggregated": [
+    "Répteis"
+  ],
+  "modal_primary": "Não informado",
+  "quantity_count": 1,
+  "quantity_kind": "animals",
+  "quantity_qualifier": "exact",
+  "quantity_by_group": {
+    "Répteis": 1
+  },
+  "quantity_unassigned": 0,
+  "aggregate_operation": false,
+  "exclude_from_totals": true,
+  "trafficking_evidence_level": "SUSPECTED_TRAFFICKING_NO_CONFIRMED_SALE",
+  "route_audit_status": "NO_DOCUMENTED_ROUTE",
+  "source_label": "www.policiacivil.pr.gov.br",
+  "source_url": "https://www.policiacivil.pr.gov.br/Noticia/PCPR-prende-homem-por-trafico-de-drogas-e-apreende-animal-silvestre-durante-operacao-em",
+  "taxon_text": "Jiboia; identificação científica não confirmada",
+  "localization_schema_version": 1,
+  "case_context_status": "PT_EN_ES_OSINT_REVIEWED",
+  "source_reconciliation_status": "TG_H_SOURCE_REOPENED_MANIFEST_REVIEW_2026_12_08",
+  "ingestion_batch": "TG-H-2026-12-08-HISTORICAL",
+  "image_url": null,
+  "image_source_url": null,
+  "image_status": "NOT_VALIDATED",
+  "species_conservation_review": {
+    "review_date": "2026-12-08",
+    "records": [],
+    "policy": "Status do catálogo auditado somente para identificação sustentada; CMS não determinado quando ausente."
+  },
+  "context_references": [
+    {
+      "id": "O",
+      "type": "case_source",
+      "label": "[O]",
+      "url": "https://www.policiacivil.pr.gov.br/Noticia/PCPR-prende-homem-por-trafico-de-drogas-e-apreende-animal-silvestre-durante-operacao-em"
+    },
+    {
+      "id": "S",
+      "type": "scientific_source",
+      "label": "[S]",
+      "url": "https://doi.org/10.1038/s41467-020-18523-4"
+    },
+    {
+      "id": "I",
+      "type": "institutional_source",
+      "label": "[I]",
+      "url": "https://drive.google.com/file/d/1QQK_-oncctx8xQNeR78vGdectD_avYuk/view?usp=drivesdk"
+    },
+    {
+      "id": "T",
+      "type": "technical_source",
+      "label": "[T] Geographic reference",
+      "url": "https://www.curitiba.pr.gov.br/conteudo/perfil-da-cidade-de-curitiba/174"
+    }
+  ],
+  "context_evidence_audit": {
+    "review_date": "2026-12-08",
+    "categories_present": [
+      "O",
+      "S",
+      "I",
+      "T"
+    ],
+    "no_forced_references": true,
+    "no_route_inference": true,
+    "trade_not_proven": true,
+    "source_case_notes": "Fonte primária reaberta; confronto nominal com manifesto; auditoria semântica integral não realizada."
+  },
+  "title_pt": "Jiboia apreendida em cativeiro irregular em Curitiba",
+  "location_label_pt": "Curitiba, PR, Brasil",
+  "fauna_label_pt": "Jiboia; identificação científica não confirmada",
+  "taxon_text_pt": "Jiboia; identificação científica não confirmada",
+  "modal_label_pt": "Não informado",
+  "quantity_label_pt": "1 indivíduos",
+  "quantity_note_pt": "1 indivíduos",
+  "geographic_note_pt": "Referência da localidade, não posição exata da ocorrência.",
+  "card_text_pt": "IAT apreende uma jiboia sem documentação durante operação policial; venda não comprovada.",
+  "context_pt": "[O] PCPR apreende uma jiboia mantida sem autorização durante operação principal contra tráfico de drogas. Ressalva: O delito de tráfico citado pela polícia é de entorpecentes; a jiboia foi apreendida por posse irregular, sem indício documentado de compra/venda de fauna. Não confundir os crimes. A guarda irregular é o ilícito documentado; não há prova de venda ou rota comercial.\n\n[S | CONTEXTO CIENTÍFICO] No acervo científico do Observatório, o estudo “Thousands of reptile species threatened by under-regulated global trade” (2020) apresenta o seguinte resultado de pesquisa: Combina ofertas online e bases de comércio internacional para avaliar a exploração de répteis. Evidencia lacunas de regulação e vulnerabilidade de espécies recém-descritas. Comércio não regulado não é tratado automaticamente como ilegal. A relação com esta apreensão é apenas temática: o estudo não identifica os indivíduos, o fornecedor, os compradores, o trajeto ou uma rede associada ao fato examinado.\n\n[I | CONTEXTO INSTITUCIONAL] O documento “Análise jurídica do tráfico de animais silvestres no Brasil”, do repositório institucional WCS Brasil, oferece contexto de políticas, normas e respostas ao crime ambiental dentro de seu escopo. Não constitui laudo desta ocorrência nem prova independente de comércio, procedência, licenciamento, associação criminosa ou enquadramento legal definitivo.\n\n[TG-H | LIMITES DA INFERÊNCIA] A constatação factual permanece restrita às fontes [O]. Referências [S] e [I] não convertem guarda, captura ou transporte irregular em tráfico comercial sem evidência direta. Preservar as quantidades e as datas registradas, não inventar rotas e manter a validação editorial e a deduplicação semântica integral não concluída.",
+  "route_audit_note_pt": "Sem rota documentada.",
+  "references_text_pt": "[O] https://www.policiacivil.pr.gov.br/Noticia/PCPR-prende-homem-por-trafico-de-drogas-e-apreende-animal-silvestre-durante-operacao-em ; [S] https://doi.org/10.1038/s41467-020-18523-4 ; [I] https://drive.google.com/file/d/1QQK_-oncctx8xQNeR78vGdectD_avYuk/view?usp=drivesdk ; [T] Geographic reference https://www.curitiba.pr.gov.br/conteudo/perfil-da-cidade-de-curitiba/174",
+  "title_en": "Boa seized from illegal captivity in Curitiba",
+  "location_label_en": "Curitiba, PR, Brazil",
+  "fauna_label_en": "Boa; scientific identification unconfirmed",
+  "taxon_text_en": "Boa; scientific identification unconfirmed",
+  "modal_label_en": "Not reported",
+  "quantity_label_en": "1 individuals",
+  "quantity_note_en": "1 individuals",
+  "geographic_note_en": "Locality reference, not exact incident position.",
+  "card_text_en": "IAT seizes an undocumented captive boa during police action; no sale established.",
+  "context_en": "[O] On 9 March 2026, Paraná Civil Police seized one boa kept without authorization in a Curitiba residence during a narcotics operation. No evidence of a wildlife sale was recorded. Unauthorized keeping is the documented offence; no sale or commercial route has been established.\n\n[S | SCIENTIFIC CONTEXT] The Observatory's scientific collection includes “Thousands of reptile species threatened by under-regulated global trade” (2020). Its research summary states: Combines online listings and international-trade databases to assess reptile exploitation. It highlights regulatory gaps and vulnerability of newly described species. Under-regulated trade is not automatically treated as illegal. This is thematic background only: the study does not identify the specimens, suppliers, buyers, movements, or an alleged network in this individual incident.\n\n[I | INSTITUTIONAL CONTEXT] “Legal analysis of wildlife trafficking in Brazil”, held in WCS Brazil's institutional collection, provides background on environmental-crime policy, regulation, and responses within the document's scope. It is not a forensic report on this event and does not independently establish trade, provenance, permits, organized networks, or a final legal classification.\n\n[TG-H | EVIDENCE LIMITS] The event-level findings remain confined to [O] sources. [S] and [I] do not turn unlawful possession, capture or carriage into proven commercial trafficking without direct evidence. Preserve reported quantities and dates, infer no routes, and retain pending editorial review and semantic deduplication.",
+  "route_audit_note_en": "No documented route.",
+  "references_text_en": "[O] https://www.policiacivil.pr.gov.br/Noticia/PCPR-prende-homem-por-trafico-de-drogas-e-apreende-animal-silvestre-durante-operacao-em ; [S] https://doi.org/10.1038/s41467-020-18523-4 ; [I] https://drive.google.com/file/d/1QQK_-oncctx8xQNeR78vGdectD_avYuk/view?usp=drivesdk ; [T] Geographic reference https://www.curitiba.pr.gov.br/conteudo/perfil-da-cidade-de-curitiba/174",
+  "title_es": "Boa incautada en cautiverio irregular en Curitiba",
+  "location_label_es": "Curitiba, PR, Brasil",
+  "fauna_label_es": "Boa; identificación científica no confirmada",
+  "taxon_text_es": "Boa; identificación científica no confirmada",
+  "modal_label_es": "No informado",
+  "quantity_label_es": "1 individuos",
+  "quantity_note_es": "1 individuos",
+  "geographic_note_es": "Referencia de localidad, no posición exacta del hecho.",
+  "card_text_es": "IAT incauta una boa sin documentación en operativo policial; venta no demostrada.",
+  "context_es": "[O] El 9 de marzo de 2026, la Policía Civil de Paraná decomisó una boa mantenida sin autorización en una vivienda de Curitiba durante una operación antidrogas. No se documentó venta de fauna. La tenencia irregular es la infracción documentada; no se ha establecido venta ni ruta comercial.\n\n[S | CONTEXTO CIENTÍFICO] El acervo científico del Observatorio incluye “Thousands of reptile species threatened by under-regulated global trade” (2020). Su resumen de investigación señala: Combina ofertas en línea y bases de comercio internacional para evaluar la explotación de reptiles. Evidencia vacíos regulatorios y vulnerabilidad de especies recién descritas. El comercio insuficientemente regulado no se trata automáticamente como ilegal. Es solamente contexto temático: el estudio no identifica ejemplares, proveedores, compradores, trayectos ni una red vinculada con este hecho.\n\n[I | CONTEXTO INSTITUCIONAL] “Análisis jurídico del tráfico de fauna silvestre en Brasil”, disponible en el repositorio institucional de WCS Brasil, aporta contexto sobre políticas, normas y respuestas al delito ambiental dentro de su ámbito. No constituye peritaje del caso ni prueba independiente de venta, origen, permisos, redes o calificación jurídica definitiva.\n\n[TG-H | LÍMITES DE INFERENCIA] Los hechos del caso se limitan a las fuentes [O]. Las referencias [S] e [I] no convierten tenencia, captura o transporte irregular en tráfico comercial comprobado sin prueba directa. Conservar cantidades y fechas, no inventar rutas y mantener pendientes la revisión editorial y la deduplicación semántica.",
+  "route_audit_note_es": "Sin ruta documentada.",
+  "references_text_es": "[O] https://www.policiacivil.pr.gov.br/Noticia/PCPR-prende-homem-por-trafico-de-drogas-e-apreende-animal-silvestre-durante-operacao-em ; [S] https://doi.org/10.1038/s41467-020-18523-4 ; [I] https://drive.google.com/file/d/1QQK_-oncctx8xQNeR78vGdectD_avYuk/view?usp=drivesdk ; [T] Geographic reference https://www.curitiba.pr.gov.br/conteudo/perfil-da-cidade-de-curitiba/174"
+}
