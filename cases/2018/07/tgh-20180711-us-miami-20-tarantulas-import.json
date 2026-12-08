@@ -1,0 +1,119 @@
+{
+  "id": "tgh-20180711-us-miami-20-tarantulas-import",
+  "tgh_record_id": "TG-H-PEND-20261203-US-BR-MIA-007",
+  "status": "VALIDATED",
+  "country": "Estados Unidos",
+  "country_code": "US",
+  "region": "Américas",
+  "event_date": null,
+  "event_end_date": null,
+  "event_date_precision": "unknown",
+  "publication_date": "2022-09-28",
+  "publication_date_precision": "day",
+  "date_role": "publication_only",
+  "coordinates": {
+    "lat": 25.762,
+    "lon": -80.192
+  },
+  "coordinate_precision": "locality_reference_generalized",
+  "georeference_method": "municipal_reference_approximate",
+  "is_exact_seizure_position": false,
+  "fauna_groups_aggregated": [
+    "Aracnídeos"
+  ],
+  "modal_primary": "Não informado",
+  "quantity_count": 20,
+  "quantity_kind": "animals",
+  "quantity_qualifier": "exact",
+  "quantity_by_group": {
+    "Aracnídeos": 20
+  },
+  "quantity_unassigned": 0,
+  "aggregate_operation": false,
+  "exclude_from_totals": true,
+  "trafficking_evidence_level": "SUSPECTED_TRAFFICKING_NO_CONFIRMED_SALE",
+  "route_audit_status": "DOCUMENTED_ITINERARY_NO_NEW_ROUTE_FILE",
+  "source_label": "law.justia.com",
+  "source_url": "https://law.justia.com/cases/federal/district-courts/district-of-columbia/dcdce/1%3A2021cv02391/235434/18/",
+  "taxon_text": "Tarântulas; espécies não informadas",
+  "localization_schema_version": 1,
+  "case_context_status": "PT_EN_ES_OSINT_REVIEWED",
+  "source_reconciliation_status": "TG_H_SOURCE_REOPENED_MANIFEST_REVIEW_2026_12_08",
+  "ingestion_batch": "TG-H-2026-12-08-HISTORICAL-2",
+  "image_url": null,
+  "image_source_url": null,
+  "image_status": "NOT_VALIDATED",
+  "species_conservation_review": {
+    "review_date": "2026-12-08",
+    "records": [],
+    "policy": "Status only where documented; absent CMS not inferred."
+  },
+  "context_references": [
+    {
+      "id": "O",
+      "type": "case_source",
+      "label": "[O]",
+      "url": "https://law.justia.com/cases/federal/district-courts/district-of-columbia/dcdce/1%3A2021cv02391/235434/18/"
+    },
+    {
+      "id": "S",
+      "type": "scientific_source",
+      "label": "[S]",
+      "url": "https://doi.org/10.1038/s42003-022-03374-0"
+    },
+    {
+      "id": "I",
+      "type": "institutional_source",
+      "label": "[I]",
+      "url": "https://drive.google.com/file/d/1yGo2drjUdOnXhE4RFfYwv5mEIya9Z_g1/view?usp=drivesdk"
+    }
+  ],
+  "context_evidence_audit": {
+    "review_date": "2026-12-08",
+    "categories_present": [
+      "O",
+      "S",
+      "I"
+    ],
+    "no_forced_references": true,
+    "no_route_inference": true,
+    "trade_not_proven": true,
+    "source_case_notes": "Fonte reaberta; confronto nominal com manifesto; auditoria semântica integral pendente; coordenadas de referência aproximadas."
+  },
+  "title_pt": "Vinte tarântulas confiscadas após importação em Miami",
+  "location_label_pt": "Miami, Florida, EUA",
+  "fauna_label_pt": "Tarântulas; espécies não informadas",
+  "taxon_text_pt": "Tarântulas; espécies não informadas",
+  "modal_label_pt": "Não informado",
+  "quantity_label_pt": "20 indivíduos",
+  "quantity_note_pt": "20 indivíduos",
+  "geographic_note_pt": "Referência aproximada da localidade; não posição exata.",
+  "card_text_pt": "USFWS apreende 20 tarântulas importadas da Dinamarca; origem dos parentais contestada.",
+  "context_pt": "[O] Importação em 11/07/2018; apreensão comunicada em 17/07. O USFWS alegou origem ilícita dos parentais no Brasil. A decisão de 2022 extinguiu a ação por questão jurisdicional, sem decidir o mérito. Dia da apreensão não estabelecido.\n\n[O] 20 tarântulas vivas importadas comercialmente da Dinamarca; USFWS apreendeu e confiscou sob Lacey Act por origem ilegal dos parentais no Brasil. Ressalva: Rota Dinamarca–EUA confirmada; vínculo ancestral brasileiro declarado pelo USFWS e transcrito em processo federal. Espécies e data da exportação original do Brasil não informadas; tribunal julgou questão processual, não mérito.\n\n[S | CONTEXTO CIENTÍFICO] No acervo científico do Observatório, o estudo “Searching the web builds fuller picture of arachnid trade” (2022) apresenta o seguinte resultado de pesquisa: Integra buscas online e registros de comércio para revelar a extensão do mercado de aracnídeos. Identifica 1.264 espécies comercializadas e lacunas de monitoramento e proteção. O estudo abrange comércio de fauna, sem classificar todas as transações como ilegais. A relação com esta apreensão é apenas temática: o estudo não identifica os indivíduos, o fornecedor, os compradores, o trajeto ou uma rede associada ao fato examinado.\n\n[I | CONTEXTO INSTITUCIONAL] O documento “Policy brief WCS — setembro de 2025”, do repositório institucional WCS Brasil, oferece contexto de políticas, normas e respostas ao crime ambiental dentro de seu escopo. Não constitui laudo desta ocorrência nem prova independente de comércio, procedência, licenciamento, associação criminosa ou enquadramento legal definitivo.\n\n[TG-H | LIMITES DA INFERÊNCIA] A constatação factual permanece restrita às fontes [O]. Referências [S] e [I] não convertem guarda, captura ou transporte irregular em tráfico comercial sem evidência direta. Preservar as quantidades e as datas registradas, não inventar rotas e manter a validação editorial e a deduplicação semântica pendentes. Trata-se de ocorrência histórica: a data de descoberta na triagem não substitui a data do fato.",
+  "route_audit_note_pt": "Dinamarca → EUA: importação documentada; Brasil refere-se aos parentais.",
+  "references_text_pt": "[O] https://law.justia.com/cases/federal/district-courts/district-of-columbia/dcdce/1%3A2021cv02391/235434/18/ ; [S] https://doi.org/10.1038/s42003-022-03374-0 ; [I] https://drive.google.com/file/d/1yGo2drjUdOnXhE4RFfYwv5mEIya9Z_g1/view?usp=drivesdk",
+  "title_en": "Twenty tarantulas forfeited after import into Miami",
+  "location_label_en": "Miami, Florida, USA",
+  "fauna_label_en": "Tarantulas; species unreported",
+  "taxon_text_en": "Tarantulas; species unreported",
+  "modal_label_en": "Not reported",
+  "quantity_label_en": "20 individuals",
+  "quantity_note_en": "20 individuals",
+  "geographic_note_en": "Approximate locality reference; not exact position.",
+  "card_text_en": "USFWS seizes 20 tarantulas imported from Denmark; parental origin disputed.",
+  "context_en": "[O] Imported on 11 July 2018; seizure communicated on 17 July. USFWS alleged illicit Brazilian parental stock. The 2022 decision dismissed the challenge on jurisdictional grounds without deciding the merits. Exact seizure day unknown.\n\n[O] In July 2018, USFWS confiscated 20 live tarantulas imported commercially from Denmark to Miami, according to a federal court record. The authority alleged unlawful provenance of parent stock from Brazil. The court decision was procedural; species and original Brazilian export date remain unknown.\n\n[S | SCIENTIFIC CONTEXT] The Observatory's scientific collection includes “Searching the web builds fuller picture of arachnid trade” (2022). Its research summary states: Combines online searches and trade records to reveal the extent of the arachnid market. It identifies 1,264 traded species and gaps in monitoring and protection. The study covers wildlife trade without classifying all transactions as illegal. This is thematic background only: the study does not identify the specimens, suppliers, buyers, movements, or an alleged network in this individual incident.\n\n[I | INSTITUTIONAL CONTEXT] “WCS policy brief — September 2025”, held in WCS Brazil's institutional collection, provides background on environmental-crime policy, regulation, and responses within the document's scope. It is not a forensic report on this event and does not independently establish trade, provenance, permits, organized networks, or a final legal classification.\n\n[TG-H | EVIDENCE LIMITS] The event-level findings remain confined to [O] sources. [S] and [I] do not turn unlawful possession, capture or carriage into proven commercial trafficking without direct evidence. Preserve reported quantities and dates, infer no routes, and retain pending editorial review and semantic deduplication. This is a historical incident; its rediscovery date does not replace the event date.",
+  "route_audit_note_en": "Denmark → USA: documented import; Brazil refers to parental stock.",
+  "references_text_en": "[O] https://law.justia.com/cases/federal/district-courts/district-of-columbia/dcdce/1%3A2021cv02391/235434/18/ ; [S] https://doi.org/10.1038/s42003-022-03374-0 ; [I] https://drive.google.com/file/d/1yGo2drjUdOnXhE4RFfYwv5mEIya9Z_g1/view?usp=drivesdk",
+  "title_es": "Veinte tarántulas confiscadas tras importación en Miami",
+  "location_label_es": "Miami, Florida, EE. UU.",
+  "fauna_label_es": "Tarántulas; especies no informadas",
+  "taxon_text_es": "Tarántulas; especies no informadas",
+  "modal_label_es": "No informado",
+  "quantity_label_es": "20 individuos",
+  "quantity_note_es": "20 individuos",
+  "geographic_note_es": "Referencia aproximada de localidad; no posición exacta.",
+  "card_text_es": "USFWS incauta 20 tarántulas importadas de Dinamarca; origen parental controvertido.",
+  "context_es": "[O] Importación el 11/07/2018; incautación comunicada el 17/07. USFWS alegó origen ilícito de parentales brasileños. La decisión de 2022 desestimó la demanda por jurisdicción, sin resolver el fondo. Día de incautación desconocido.\n\n[O] En julio de 2018, USFWS confiscó 20 tarántulas vivas importadas comercialmente de Dinamarca a Miami, según un expediente judicial federal. La autoridad alegó procedencia ilegal de los parentales de Brasil. La decisión judicial fue procesal; se desconocen las especies y la fecha de exportación brasileña original.\n\n[S | CONTEXTO CIENTÍFICO] El acervo científico del Observatorio incluye “Searching the web builds fuller picture of arachnid trade” (2022). Su resumen de investigación señala: Integra búsquedas en línea y registros de comercio para revelar la extensión del mercado de arácnidos. Identifica 1.264 especies comercializadas y vacíos de monitoreo y protección. El estudio abarca comercio de fauna sin clasificar todas las transacciones como ilegales. Es solamente contexto temático: el estudio no identifica ejemplares, proveedores, compradores, trayectos ni una red vinculada con este hecho.\n\n[I | CONTEXTO INSTITUCIONAL] “Informe de políticas WCS — septiembre de 2025”, disponible en el repositorio institucional de WCS Brasil, aporta contexto sobre políticas, normas y respuestas al delito ambiental dentro de su ámbito. No constituye peritaje del caso ni prueba independiente de venta, origen, permisos, redes o calificación jurídica definitiva.\n\n[TG-H | LÍMITES DE INFERENCIA] Los hechos del caso se limitan a las fuentes [O]. Las referencias [S] e [I] no convierten tenencia, captura o transporte irregular en tráfico comercial comprobado sin prueba directa. Conservar cantidades y fechas, no inventar rutas y mantener pendientes la revisión editorial y la deduplicación semántica. Es un hecho histórico: la fecha de redescubrimiento no sustituye la fecha de ocurrencia.",
+  "route_audit_note_es": "Dinamarca → EE. UU.: importación documentada; Brasil corresponde a parentales.",
+  "references_text_es": "[O] https://law.justia.com/cases/federal/district-courts/district-of-columbia/dcdce/1%3A2021cv02391/235434/18/ ; [S] https://doi.org/10.1038/s42003-022-03374-0 ; [I] https://drive.google.com/file/d/1yGo2drjUdOnXhE4RFfYwv5mEIya9Z_g1/view?usp=drivesdk"
+}

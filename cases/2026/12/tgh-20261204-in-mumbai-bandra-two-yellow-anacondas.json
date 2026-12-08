@@ -1,0 +1,159 @@
+{
+  "id": "tgh-20261204-in-mumbai-bandra-two-yellow-anacondas",
+  "tgh_record_id": "TG-H-20261204-AS-IN-MH-BANDRA2ANACONDAS-004",
+  "status": "VALIDATED",
+  "country": "Índia",
+  "country_code": "IN",
+  "region": "Ásia",
+  "event_date": "2026-12-04",
+  "event_end_date": null,
+  "event_date_precision": "day",
+  "publication_date": "2026-12-07",
+  "publication_date_precision": "day",
+  "date_role": "event_and_publication",
+  "coordinates": {
+    "lat": 19.062,
+    "lon": 72.841
+  },
+  "coordinate_precision": "locality_reference_generalized",
+  "georeference_method": "municipal_reference_approximate",
+  "is_exact_seizure_position": false,
+  "fauna_groups_aggregated": [
+    "Répteis"
+  ],
+  "modal_primary": "Terrestre",
+  "quantity_count": 2,
+  "quantity_kind": "animals",
+  "quantity_qualifier": "exact",
+  "quantity_by_group": {
+    "Répteis": 2
+  },
+  "quantity_unassigned": 0,
+  "aggregate_operation": false,
+  "exclude_from_totals": true,
+  "trafficking_evidence_level": "SUSPECTED_TRAFFICKING_NO_CONFIRMED_SALE",
+  "route_audit_status": "NO_DOCUMENTED_ROUTE",
+  "source_label": "indianexpress.com",
+  "source_url": "https://indianexpress.com/article/cities/mumbai/mumbai-bandra-terminus-south-american-live-anacondas-smuggling-10994821/",
+  "taxon_text": "*Eunectes notaeus* (anaconda-amarela; identificação referencial)",
+  "localization_schema_version": 1,
+  "case_context_status": "PT_EN_ES_OSINT_REVIEWED",
+  "source_reconciliation_status": "TG_H_SOURCE_REOPENED_MANIFEST_REVIEW_2026_12_08",
+  "ingestion_batch": "TG-H-2026-12-08-HISTORICAL-2",
+  "image_url": null,
+  "image_source_url": null,
+  "image_status": "NOT_VALIDATED",
+  "species_conservation_review": {
+    "review_date": "2026-12-08",
+    "records": [
+      {
+        "name": "Eunectes notaeus",
+        "cites": "II",
+        "cites_source": "https://cites.org/sites/default/files/eng/prog/Livelihoods/case_studies/2022/CITES_%26_livelihoods_fact_sheet_Yellow_Anaconda_Argentina.pdf",
+        "iucn": "LC",
+        "iucn_source": "https://cites.org/sites/default/files/eng/prog/Livelihoods/case_studies/2022/CITES_%26_livelihoods_fact_sheet_Yellow_Anaconda_Argentina.pdf",
+        "note": "Provisional common-name identification; 2022 reference."
+      }
+    ],
+    "policy": "Status only where documented; absent CMS not inferred."
+  },
+  "context_references": [
+    {
+      "id": "O",
+      "type": "case_source",
+      "label": "[O]",
+      "url": "https://indianexpress.com/article/cities/mumbai/mumbai-bandra-terminus-south-american-live-anacondas-smuggling-10994821/"
+    },
+    {
+      "id": "O",
+      "type": "case_source",
+      "label": "[O]",
+      "url": "https://www.hindustantimes.com/cities/mumbai-news/man-arrested-with-two-yellow-anacondas-aboard-garib-rath-at-bandra-terminus-railway-staff-foil-smuggling-bid-101796584786484.html"
+    },
+    {
+      "id": "S",
+      "type": "scientific_source",
+      "label": "[S]",
+      "url": "https://doi.org/10.1038/s41467-020-18523-4"
+    },
+    {
+      "id": "I",
+      "type": "institutional_source",
+      "label": "[I]",
+      "url": "https://drive.google.com/file/d/1yGo2drjUdOnXhE4RFfYwv5mEIya9Z_g1/view?usp=drivesdk"
+    },
+    {
+      "id": "T",
+      "type": "technical_source",
+      "label": "[T]",
+      "url": "https://www.iucnredlist.org/"
+    },
+    {
+      "id": "T",
+      "type": "technical_source",
+      "label": "[T]",
+      "url": "https://cites.org/eng/app/appendices.php"
+    },
+    {
+      "id": "T",
+      "type": "technical_source",
+      "label": "[T]",
+      "url": "https://www.cms.int/"
+    },
+    {
+      "id": "I",
+      "type": "institutional_source",
+      "label": "[I]",
+      "url": "https://cites.org/sites/default/files/eng/prog/Livelihoods/case_studies/2022/CITES_%26_livelihoods_fact_sheet_Yellow_Anaconda_Argentina.pdf"
+    }
+  ],
+  "context_evidence_audit": {
+    "review_date": "2026-12-08",
+    "categories_present": [
+      "O",
+      "S",
+      "I",
+      "T"
+    ],
+    "no_forced_references": true,
+    "no_route_inference": true,
+    "trade_not_proven": true,
+    "source_case_notes": "Fonte reaberta; confronto nominal com manifesto; auditoria semântica integral pendente; coordenadas de referência aproximadas."
+  },
+  "title_pt": "Duas anacondas-amarelas interceptadas em Mumbai",
+  "location_label_pt": "Mumbai, Bandra Terminus, Índia",
+  "fauna_label_pt": "*Eunectes notaeus* (anaconda-amarela; identificação referencial)",
+  "taxon_text_pt": "*Eunectes notaeus* (anaconda-amarela; identificação referencial)",
+  "modal_label_pt": "Terrestre",
+  "quantity_label_pt": "2 indivíduos",
+  "quantity_note_pt": "2 indivíduos",
+  "geographic_note_pt": "Referência aproximada da localidade; não posição exata.",
+  "card_text_pt": "Autoridades recuperam duas anacondas vivas na estação; transporte sob investigação.",
+  "context_pt": "[O] Deslocamento Delhi–Mumbai alegado; não há comprovação de importação internacional. Identificação científica referencial.\n\n[O] Em 04/12/2026, dois animais descritos como anacondas-amarelas foram encontrados numa caixa dentro de bolsa na estação Bandra Terminus, Mumbai. Um homem que recolheria os répteis teria fugido após fiscalização de bilhete; funcionários acionaram agente florestal, e foi instaurado procedimento policial. A imprensa informa que a remessa chegou no trem Garib Rath Express, de Delhi, mas não publicou documentação sobre importação ao país, origem de captura, fornecedor, comprador nem transação. Autoridades também investigam eventual participação de empregados do serviço ferroviário. A distribuição natural sul-americana não comprova que os indivíduos vieram diretamente da América do Sul.\n\n[S | CONTEXTO CIENTÍFICO] Estudo do acervo científico do Observatório: “Thousands of reptile species threatened by under-regulated global trade” (2020). Síntese: Combina ofertas online e bases de comércio internacional para avaliar a exploração de répteis. Evidencia lacunas de regulação e vulnerabilidade de espécies recém-descritas. Comércio não regulado não é tratado automaticamente como ilegal. É análise geral do fenômeno; não comprova elo direto entre seus dados e os suspeitos ou espécimes deste caso.\n\n[I | CONTEXTO INSTITUCIONAL] O policy brief internacional da WCS (2025), catalogado no acervo institucional do Observatório, fornece quadro de referência para coordenação de fiscalização, legislação e combate ao crime ambiental. Sua menção NÃO representa confirmação independente desta ocorrência, da origem dos animais ou da participação de uma organização criminosa.\n\n[C] Identificação reportada como 'yellow anaconda' e somente condicional a Eunectes notaeus. CITES II para E. notaeus; classificação IUCN global atual e CMS não verificadas de modo conclusivo nesta rodada.\n\n[D | LIMITES TG-H] Sem inferir fornecedor, rede, rota além da documentada ou desfecho judicial; fontes S/I são contexto e não provas do evento. Registro para validação editorial; não publicado.",
+  "route_audit_note_pt": "Sem rota confirmada.",
+  "references_text_pt": "[O] https://indianexpress.com/article/cities/mumbai/mumbai-bandra-terminus-south-american-live-anacondas-smuggling-10994821/ ; [O] https://www.hindustantimes.com/cities/mumbai-news/man-arrested-with-two-yellow-anacondas-aboard-garib-rath-at-bandra-terminus-railway-staff-foil-smuggling-bid-101796584786484.html ; [S] https://doi.org/10.1038/s41467-020-18523-4 ; [I] https://drive.google.com/file/d/1yGo2drjUdOnXhE4RFfYwv5mEIya9Z_g1/view?usp=drivesdk ; [T] https://www.iucnredlist.org/ ; [T] https://cites.org/eng/app/appendices.php ; [T] https://www.cms.int/ ; [I] https://cites.org/sites/default/files/eng/prog/Livelihoods/case_studies/2022/CITES_%26_livelihoods_fact_sheet_Yellow_Anaconda_Argentina.pdf",
+  "title_en": "Two yellow anacondas intercepted in Mumbai",
+  "location_label_en": "Mumbai, Bandra Terminus, India",
+  "fauna_label_en": "*Eunectes notaeus* (yellow anaconda; provisional identification)",
+  "taxon_text_en": "*Eunectes notaeus* (yellow anaconda; provisional identification)",
+  "modal_label_en": "Land",
+  "quantity_label_en": "2 individuals",
+  "quantity_note_en": "2 individuals",
+  "geographic_note_en": "Approximate locality reference; not exact position.",
+  "card_text_en": "Officials recover two live anacondas at railway station; suspected smuggling investigated.",
+  "context_en": "[O] Delhi–Mumbai travel alleged; international import not established. Provisional species identification.\n\n[O] On 4 December 2026, two reptiles described as yellow anacondas were found boxed inside a bag at Bandra Terminus, Mumbai. A man who had arrived to collect them reportedly attempted to flee a ticket inspection. Rail staff alerted a forest officer and an official case was registered. News reports link the animals to a Garib Rath Express train from Delhi, but document no overseas importation, capture origin, supplier, eventual buyer or completed sale. Railway staff involvement is under investigation, not proven. The snakes' South American natural range is not evidence of the shipment's actual source.\n\n[S | SCIENTIFIC CONTEXT] Observatory scientific-repository study: “Thousands of reptile species threatened by under-regulated global trade” (2020). Summary: Combines online listings and international-trade databases to assess reptile exploitation. It highlights regulatory gaps and vulnerability of newly described species. Under-regulated trade is not automatically treated as illegal. It provides general context, not direct evidence linking the study to these specimens or suspects.\n\n[I | INSTITUTIONAL CONTEXT] The WCS international environmental-crime policy brief (2025), held in the Observatory's institutional collection, provides a reference for enforcement coordination, regulation and environmental-crime responses. It does NOT independently verify this incident, the animals' origins or involvement by an organized criminal group.\n\n[C] The vernacular 'yellow anaconda' provisionally points to Eunectes notaeus. CITES II for E. notaeus; the current global IUCN category and CMS listing were not conclusively verified.\n\n[D | TG-H LIMITS] Do not infer suppliers, networks, travel beyond documented segments, or judicial outcomes. S/I are background, not event evidence. Pending editorial review; not published.",
+  "route_audit_note_en": "No confirmed route.",
+  "references_text_en": "[O] https://indianexpress.com/article/cities/mumbai/mumbai-bandra-terminus-south-american-live-anacondas-smuggling-10994821/ ; [O] https://www.hindustantimes.com/cities/mumbai-news/man-arrested-with-two-yellow-anacondas-aboard-garib-rath-at-bandra-terminus-railway-staff-foil-smuggling-bid-101796584786484.html ; [S] https://doi.org/10.1038/s41467-020-18523-4 ; [I] https://drive.google.com/file/d/1yGo2drjUdOnXhE4RFfYwv5mEIya9Z_g1/view?usp=drivesdk ; [T] https://www.iucnredlist.org/ ; [T] https://cites.org/eng/app/appendices.php ; [T] https://www.cms.int/ ; [I] https://cites.org/sites/default/files/eng/prog/Livelihoods/case_studies/2022/CITES_%26_livelihoods_fact_sheet_Yellow_Anaconda_Argentina.pdf",
+  "title_es": "Dos anacondas amarillas interceptadas en Mumbai",
+  "location_label_es": "Mumbai, Bandra Terminus, India",
+  "fauna_label_es": "*Eunectes notaeus* (anaconda amarilla; identificación provisional)",
+  "taxon_text_es": "*Eunectes notaeus* (anaconda amarilla; identificación provisional)",
+  "modal_label_es": "Terrestre",
+  "quantity_label_es": "2 individuos",
+  "quantity_note_es": "2 individuos",
+  "geographic_note_es": "Referencia aproximada de localidad; no posición exacta.",
+  "card_text_es": "Autoridades recuperan dos anacondas vivas en estación; contrabando bajo investigación.",
+  "context_es": "[O] Desplazamiento Delhi–Mumbai alegado; importación internacional no demostrada. Identificación provisional.\n\n[O] El 4 de diciembre de 2026, dos reptiles descritos como anacondas amarillas fueron encontrados en una caja dentro de una bolsa en Bandra Terminus, Bombay. Un hombre que acudiría a recogerlos habría intentado huir durante el control de billetes. Personal ferroviario avisó a un agente forestal y se inició una causa. La prensa asocia el envío a un tren Garib Rath Express procedente de Delhi, pero no documenta importación internacional, origen de captura, proveedor, comprador ni venta consumada. La participación de empleados ferroviarios está bajo investigación. La distribución natural sudamericana no establece procedencia del lote.\n\n[S | CONTEXTO CIENTÍFICO] Estudio del repositorio científico del Observatorio: “Thousands of reptile species threatened by under-regulated global trade” (2020). Resumen: Combina ofertas en línea y bases de comercio internacional para evaluar la explotación de reptiles. Evidencia vacíos regulatorios y vulnerabilidad de especies recién descritas. El comercio insuficientemente regulado no se trata automáticamente como ilegal. Ofrece contexto general, no prueba directa de conexión con los ejemplares o sospechosos.\n\n[I | CONTEXTO INSTITUCIONAL] El informe de políticas internacional de WCS (2025), integrado en el acervo institucional del Observatorio, aporta contexto de coordinación institucional, regulación y lucha contra el delito ambiental. NO verifica de forma independiente el caso, el origen de los animales ni la actuación de un grupo criminal organizado.\n\n[C] El nombre 'anaconda amarilla' apunta de modo provisional a Eunectes notaeus. CITES II para E. notaeus; la categoría global IUCN vigente y CMS no se verificaron de forma concluyente.\n\n[D | LÍMITES TG-H] No inferir proveedores, redes, trayectos fuera de los acreditados ni resultados judiciales. S/I son contexto, no prueba del caso. Pendiente de revisión editorial; sin publicar.",
+  "route_audit_note_es": "Sin ruta confirmada.",
+  "references_text_es": "[O] https://indianexpress.com/article/cities/mumbai/mumbai-bandra-terminus-south-american-live-anacondas-smuggling-10994821/ ; [O] https://www.hindustantimes.com/cities/mumbai-news/man-arrested-with-two-yellow-anacondas-aboard-garib-rath-at-bandra-terminus-railway-staff-foil-smuggling-bid-101796584786484.html ; [S] https://doi.org/10.1038/s41467-020-18523-4 ; [I] https://drive.google.com/file/d/1yGo2drjUdOnXhE4RFfYwv5mEIya9Z_g1/view?usp=drivesdk ; [T] https://www.iucnredlist.org/ ; [T] https://cites.org/eng/app/appendices.php ; [T] https://www.cms.int/ ; [I] https://cites.org/sites/default/files/eng/prog/Livelihoods/case_studies/2022/CITES_%26_livelihoods_fact_sheet_Yellow_Anaconda_Argentina.pdf"
+}

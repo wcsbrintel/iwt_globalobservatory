@@ -1,0 +1,125 @@
+{
+  "id": "tgh-20260114-br-joinville-two-captive-birds",
+  "tgh_record_id": "TG-H-PEND-20260114-BR-SC-002",
+  "status": "VALIDATED",
+  "country": "Brasil",
+  "country_code": "BR",
+  "region": "Américas",
+  "event_date": "2026-01-14",
+  "event_end_date": null,
+  "event_date_precision": "day",
+  "publication_date": "2026-01-15",
+  "publication_date_precision": "day",
+  "date_role": "event_and_publication",
+  "coordinates": {
+    "lat": -26.304,
+    "lon": -48.846
+  },
+  "coordinate_precision": "locality_reference_generalized",
+  "georeference_method": "municipal_reference_approximate",
+  "is_exact_seizure_position": false,
+  "fauna_groups_aggregated": [
+    "Aves"
+  ],
+  "modal_primary": "Não informado",
+  "quantity_count": 2,
+  "quantity_kind": "animals",
+  "quantity_qualifier": "exact",
+  "quantity_by_group": {
+    "Aves": 2
+  },
+  "quantity_unassigned": 0,
+  "aggregate_operation": false,
+  "exclude_from_totals": true,
+  "trafficking_evidence_level": "SUSPECTED_TRAFFICKING_NO_CONFIRMED_SALE",
+  "route_audit_status": "NO_DOCUMENTED_ROUTE",
+  "source_label": "jornalrazao.com",
+  "source_url": "https://jornalrazao.com/seguranca/perseguicao-arma-e-trafico-homem-foge-da-pm-joga-drogas-pelo-telhado-e-acaba-preso-em-joinville",
+  "taxon_text": "Trinca-ferros; espécie não confirmada",
+  "localization_schema_version": 1,
+  "case_context_status": "PT_EN_ES_OSINT_REVIEWED",
+  "source_reconciliation_status": "TG_H_SOURCE_REOPENED_MANIFEST_REVIEW_2026_12_08",
+  "ingestion_batch": "TG-H-2026-12-08-HISTORICAL-2",
+  "image_url": null,
+  "image_source_url": null,
+  "image_status": "NOT_VALIDATED",
+  "species_conservation_review": {
+    "review_date": "2026-12-08",
+    "records": [],
+    "policy": "Status only where documented; absent CMS not inferred."
+  },
+  "context_references": [
+    {
+      "id": "O",
+      "type": "case_source",
+      "label": "[O]",
+      "url": "https://jornalrazao.com/seguranca/perseguicao-arma-e-trafico-homem-foge-da-pm-joga-drogas-pelo-telhado-e-acaba-preso-em-joinville"
+    },
+    {
+      "id": "S",
+      "type": "scientific_source",
+      "label": "[S]",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/32228669/"
+    },
+    {
+      "id": "S",
+      "type": "scientific_source",
+      "label": "[S]",
+      "url": "https://doi.org/10.1017/S095927091200010X"
+    },
+    {
+      "id": "I",
+      "type": "institutional_source",
+      "label": "[I]",
+      "url": "https://drive.google.com/file/d/1QQK_-oncctx8xQNeR78vGdectD_avYuk/view?usp=drivesdk"
+    }
+  ],
+  "context_evidence_audit": {
+    "review_date": "2026-12-08",
+    "categories_present": [
+      "O",
+      "S",
+      "I"
+    ],
+    "no_forced_references": true,
+    "no_route_inference": true,
+    "trade_not_proven": true,
+    "source_case_notes": "Fonte reaberta; confronto nominal com manifesto; auditoria semântica integral pendente; coordenadas de referência aproximadas."
+  },
+  "title_pt": "Dois trinca-ferros em cativeiro irregular em Joinville",
+  "location_label_pt": "Joinville, SC (Comasa), Brasil",
+  "fauna_label_pt": "Trinca-ferros; espécie não confirmada",
+  "taxon_text_pt": "Trinca-ferros; espécie não confirmada",
+  "modal_label_pt": "Não informado",
+  "quantity_label_pt": "2 indivíduos",
+  "quantity_note_pt": "2 indivíduos",
+  "geographic_note_pt": "Referência aproximada da localidade; não posição exata.",
+  "card_text_pt": "Polícia encontra dois trinca-ferros sem autorização durante ação antidrogas.",
+  "context_pt": "[O] Polícia encontra dois trinca-ferros sem autorização em residência durante flagrante de tráfico de drogas e arma Ressalva: Tráfico explicitado na manchete é de entorpecentes, não de aves; nenhum anúncio, vendedor de fauna, preço ou comprador das aves foi documentado A guarda irregular é o ilícito documentado; não há prova de venda ou rota comercial.\n\n[S | CONTEXTO CIENTÍFICO] No acervo científico do Observatório, o estudo “The live bird trade in Brazil and its conservation implications: an overview” (2013) apresenta o seguinte resultado de pesquisa: Panorama do comércio ilegal de aves vivas no Brasil, com pelo menos 295 espécies registradas. Caracteriza redes e implicações para a conservação e discute fiscalização, demanda e educação. Os números correspondem ao levantamento histórico do artigo. A relação com esta apreensão é apenas temática: o estudo não identifica os indivíduos, o fornecedor, os compradores, o trajeto ou uma rede associada ao fato examinado.\n\n[I | CONTEXTO INSTITUCIONAL] O documento “Análise jurídica do tráfico de animais silvestres no Brasil”, do repositório institucional WCS Brasil, oferece contexto de políticas, normas e respostas ao crime ambiental dentro de seu escopo. Não constitui laudo desta ocorrência nem prova independente de comércio, procedência, licenciamento, associação criminosa ou enquadramento legal definitivo.\n\n[TG-H | LIMITES DA INFERÊNCIA] A constatação factual permanece restrita às fontes [O]. Referências [S] e [I] não convertem guarda, captura ou transporte irregular em tráfico comercial sem evidência direta. Preservar as quantidades e as datas registradas, não inventar rotas e manter a validação editorial e a deduplicação semântica pendentes.",
+  "route_audit_note_pt": "Sem rota confirmada.",
+  "references_text_pt": "[O] https://jornalrazao.com/seguranca/perseguicao-arma-e-trafico-homem-foge-da-pm-joga-drogas-pelo-telhado-e-acaba-preso-em-joinville ; [S] https://pubmed.ncbi.nlm.nih.gov/32228669/ ; [S] https://doi.org/10.1017/S095927091200010X ; [I] https://drive.google.com/file/d/1QQK_-oncctx8xQNeR78vGdectD_avYuk/view?usp=drivesdk",
+  "title_en": "Two saltators in illegal captivity in Joinville",
+  "location_label_en": "Joinville, SC (Comasa), Brazil",
+  "fauna_label_en": "Saltators; species unconfirmed",
+  "taxon_text_en": "Saltators; species unconfirmed",
+  "modal_label_en": "Not reported",
+  "quantity_label_en": "2 individuals",
+  "quantity_note_en": "2 individuals",
+  "geographic_note_en": "Approximate locality reference; not exact position.",
+  "card_text_en": "Police find two unauthorized captive saltators during a drug investigation.",
+  "context_en": "[O] On 14 January 2026, police found two unauthorized captive birds (trinca-ferros) in a residence in Joinville during a narcotics investigation. The birds' commercial origin was not established. Unauthorized keeping is the documented offence; no sale or commercial route has been established.\n\n[S | SCIENTIFIC CONTEXT] The Observatory's scientific collection includes “The live bird trade in Brazil and its conservation implications: an overview” (2013). Its research summary states: Overview of illegal live-bird trade in Brazil, with at least 295 species recorded. It characterizes networks and conservation implications and discusses enforcement, demand and education. The figures refer to the article’s historical dataset. This is thematic background only: the study does not identify the specimens, suppliers, buyers, movements, or an alleged network in this individual incident.\n\n[I | INSTITUTIONAL CONTEXT] “Legal analysis of wildlife trafficking in Brazil”, held in WCS Brazil's institutional collection, provides background on environmental-crime policy, regulation, and responses within the document's scope. It is not a forensic report on this event and does not independently establish trade, provenance, permits, organized networks, or a final legal classification.\n\n[TG-H | EVIDENCE LIMITS] The event-level findings remain confined to [O] sources. [S] and [I] do not turn unlawful possession, capture or carriage into proven commercial trafficking without direct evidence. Preserve reported quantities and dates, infer no routes, and retain pending editorial review and semantic deduplication.",
+  "route_audit_note_en": "No confirmed route.",
+  "references_text_en": "[O] https://jornalrazao.com/seguranca/perseguicao-arma-e-trafico-homem-foge-da-pm-joga-drogas-pelo-telhado-e-acaba-preso-em-joinville ; [S] https://pubmed.ncbi.nlm.nih.gov/32228669/ ; [S] https://doi.org/10.1017/S095927091200010X ; [I] https://drive.google.com/file/d/1QQK_-oncctx8xQNeR78vGdectD_avYuk/view?usp=drivesdk",
+  "title_es": "Dos saltadores en cautiverio irregular en Joinville",
+  "location_label_es": "Joinville, SC (Comasa), Brasil",
+  "fauna_label_es": "Saltadores; especie no confirmada",
+  "taxon_text_es": "Saltadores; especie no confirmada",
+  "modal_label_es": "No informado",
+  "quantity_label_es": "2 individuos",
+  "quantity_note_es": "2 individuos",
+  "geographic_note_es": "Referencia aproximada de localidad; no posición exacta.",
+  "card_text_es": "Policía halla dos saltadores sin autorización durante operativo antidrogas.",
+  "context_es": "[O] El 14 de enero de 2026, la policía encontró dos aves (trinca-ferros) mantenidas sin autorización en una vivienda de Joinville durante una investigación de drogas. No se estableció su origen comercial. La tenencia irregular es la infracción documentada; no se ha establecido venta ni ruta comercial.\n\n[S | CONTEXTO CIENTÍFICO] El acervo científico del Observatorio incluye “The live bird trade in Brazil and its conservation implications: an overview” (2013). Su resumen de investigación señala: Panorama del comercio ilegal de aves vivas en Brasil, con al menos 295 especies registradas. Caracteriza redes e implicaciones para la conservación y analiza fiscalización, demanda y educación. Las cifras corresponden al levantamiento histórico del artículo. Es solamente contexto temático: el estudio no identifica ejemplares, proveedores, compradores, trayectos ni una red vinculada con este hecho.\n\n[I | CONTEXTO INSTITUCIONAL] “Análisis jurídico del tráfico de fauna silvestre en Brasil”, disponible en el repositorio institucional de WCS Brasil, aporta contexto sobre políticas, normas y respuestas al delito ambiental dentro de su ámbito. No constituye peritaje del caso ni prueba independiente de venta, origen, permisos, redes o calificación jurídica definitiva.\n\n[TG-H | LÍMITES DE INFERENCIA] Los hechos del caso se limitan a las fuentes [O]. Las referencias [S] e [I] no convierten tenencia, captura o transporte irregular en tráfico comercial comprobado sin prueba directa. Conservar cantidades y fechas, no inventar rutas y mantener pendientes la revisión editorial y la deduplicación semántica.",
+  "route_audit_note_es": "Sin ruta confirmada.",
+  "references_text_es": "[O] https://jornalrazao.com/seguranca/perseguicao-arma-e-trafico-homem-foge-da-pm-joga-drogas-pelo-telhado-e-acaba-preso-em-joinville ; [S] https://pubmed.ncbi.nlm.nih.gov/32228669/ ; [S] https://doi.org/10.1017/S095927091200010X ; [I] https://drive.google.com/file/d/1QQK_-oncctx8xQNeR78vGdectD_avYuk/view?usp=drivesdk"
+}
