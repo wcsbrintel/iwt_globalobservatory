@@ -110,3 +110,12 @@ test('minicard rotation is fair across unequal source pools and identical IDs',(
  assert.equal(new Set(second).size,rows.length);
  assert.equal(rotation.next([rows[2]]).id,'2');assert.equal(rotation.next([]),null);
 });
+
+test('prospective analysis uses selected cases only, including partial-month events and documented routes',()=>{
+ const w={};vm.runInNewContext(fs.readFileSync(path.join(root,'prospective-core.js'),'utf8'),{window:w});const P=w.ProspectiveCore;
+ const rows=[{id:'one',country:'Brasil',groups:['Aves'],mode:'air',day:'2026-12-03',indicatorDay:'2026-12-03',indicatorMonth:'2026-12',countable:true},{id:'two',country:'Indonésia',groups:['Aves'],mode:'sea',day:'2026-12-05',indicatorDay:'2026-12-05',indicatorMonth:'2026-12',countable:false}];
+ const edges=[{eventId:'one',from:'A',to:'B',direction:'forward'},{eventId:'outside',from:'X',to:'Y',direction:'forward'}];
+ const a=P.analyzeSelection({rows,edges,range:{start:'2026-12-02',end:'2026-12-08'},now:'2026-12-08'});
+ assert.equal(a.visible,2);assert.equal(a.indicators.selected,2);assert.equal(a.indicators.count,2);assert.equal(a.areas.reduce((n,x)=>n+x.n,0),2);assert.equal(a.modeRows[2].reduce((n,x)=>n+x.n,0),2);assert.equal(a.route.pairs.length,1);assert.equal(a.forecast,null);assert.equal(a.months.length,0);
+ const filtered=P.analyzeSelection({rows:rows.slice(1),edges,range:{start:'2026-12-02',end:'2026-12-08'},now:'2026-12-08'});assert.equal(filtered.total,1);assert.equal(filtered.areas[0].key,'Indonésia');assert.equal(filtered.route.pairs.length,0);assert.equal(filtered.forecast,null);
+});

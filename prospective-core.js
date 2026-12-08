@@ -68,5 +68,22 @@ function analyze({rows,visible,edges,history=24,horizon=90,now,coverageStart,dis
  const modeRows=[tally(recentRows,r=>r.mode),tally(priorRows,r=>r.mode),tally(histRows,r=>r.mode)];
  return {visible:visible.length,total:rows.length,undated:s.undated,historyCount:histRows.length,months:m,season,groupSeason,areas,modeRows,route:routes(histRows,edges),visibleRoute:routes(visible,edges),recent:sum(recent),prior:sum(prior),trend:prior.length===3&&sum(prior)>0?(sum(recent)/sum(prior)-1)*100:null,anomaly,forecast:disableForecast?null:forecast(m,horizon)};
 }
-return Object.freeze({analyze,series,indicators,seasonal,forecast,routes,dedup,tally});
+// Only the active map population. Statistical models retain countability safeguards.
+function analyzeSelection({rows=[],edges=[],range=null,now,horizon=90,basis='occurrence',disableForecast=false}={}){
+ const unique=new Map();for(const r of rows){if(!r||r.id==null)continue;const id=String(r.canonicalId||r.id);if(!unique.has(id))unique.set(id,{...r,id:String(r.id)});}
+ const selected=[...unique.values()],displayed=selected.map(r=>({...r,countable:true}));
+ const today=validDay(now)?now:new Date().toISOString().slice(0,10);
+ const start=validDay(range?.start)?range.start:null,end=validDay(range?.end)&&range.end<today?range.end:today;
+ const firstFull=start?(start.endsWith('-01')?start:monthKey(monthIndex(start)+1)+'-01'):undefined;
+ const lastDay=new Date(Date.UTC(Number(end.slice(0,4)),Number(end.slice(5,7)),0)).getUTCDate();
+ const modelNow=Number(end.slice(8))===lastDay?monthKey(monthIndex(end)+1)+'-01':end;
+ const modelRows=selected.filter(r=>r.countable===true&&validDay(r.day)&&(!start||r.day>=start)&&r.day<=end&&(!firstFull||r.day>=firstFull));
+ const model=analyze({rows:modelRows,visible:modelRows,edges,history:0,horizon,now:modelNow,coverageStart:firstFull,disableForecast:disableForecast||end<today});
+ const areaModel=new Map(model.areas.map(x=>[x.key,x]));
+ const areas=tally(displayed,r=>r.country).map(x=>({...x,recent:areaModel.get(x.key)?.recent||0,prior:areaModel.get(x.key)?.prior||0}));
+ const route=routes(displayed,edges);
+ const indicatorsResult=indicators(displayed,{visible:displayed,history:0,now:today,coverageStart:start||undefined,coverageEnd:end,basis});
+ return {...model,total:selected.length,visible:selected.length,undated:selected.filter(r=>!validDay(r.day)).length,areas,modeRows:[model.modeRows[0],model.modeRows[1],tally(displayed,r=>r.mode)],route,visibleRoute:route,indicators:indicatorsResult,excludedFromModel:selected.filter(r=>r.countable!==true).length};
+}
+return Object.freeze({analyze,analyzeSelection,series,indicators,seasonal,forecast,routes,dedup,tally});
 });
