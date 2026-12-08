@@ -133,3 +133,12 @@ test('hotspot weights equal the map event count, not the count of statistical ev
  assert.equal(w.SeizureHotspots.build(rows.slice(0,1)).total,1);assert.equal(w.SeizureHotspots.build([]).total,0);
  const ibama=[{id:'notice-1',sourceType:'ibama',lat:1,lng:2},{id:'notice-2',sourceType:'ibama',lat:1,lng:2}];assert.equal(w.SeizureHotspots.build(ibama).collection.features[0].properties.event_count,2);
 });
+
+test('LIGHT and DARK globes share the identical cached starfield',()=>{
+ const canvas={style:{}},container={style:{}},host={style:{},clientWidth:800,clientHeight:600};let frames=0,stars=0;
+ const map={getCanvas:()=>canvas,getCanvasContainer:()=>container,on:()=>{}};
+ const document={createElement:()=>({getContext:()=>({scale(){},beginPath(){},arc(){stars++;},fill(){}}),toDataURL:()=>{frames++;return 'data:image/png;base64,stars';}})};
+ const source=fs.readFileSync(path.join(root,'maplibre-surface.js'),'utf8'),w={devicePixelRatio:1};const c=vm.createContext({window:w,document});
+ vm.runInContext(source,c);const space=c.createObservatoryGlobeSpace(host,map);const image=host.style.backgroundImage;
+ assert.ok(stars>0);assert.ok(image.includes('data:image/png'));assert.equal(host.style.backgroundColor,'#05070d');space.setTheme('light');assert.equal(host.style.backgroundColor,'#05070d');assert.equal(host.style.backgroundImage,image);assert.equal(canvas.style.backgroundColor,'transparent');assert.equal(container.style.backgroundColor,'transparent');space.setTheme('dark');assert.equal(host.style.backgroundImage,image);assert.equal(frames,1);
+});

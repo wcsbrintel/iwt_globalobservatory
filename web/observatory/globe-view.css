@@ -411,13 +411,14 @@
 }
 
 
-/* Fix LIGHT GLOBE space outside the sphere, including its transparent canvas.
-   Scope to the GLOBE, never recolor the MAP (2D) basemap. */
-.map-view-card[data-active-map-mode="globe"][data-globe-theme="light"] .map-stage,
-.map-view-card[data-globe-theme="light"] #globe,
-.map-view-card[data-globe-theme="light"] #globe .maplibregl-canvas-container,
-.map-view-card[data-globe-theme="light"] #globe .maplibregl-canvas{
- background-color:#e8e8e8;
+/* Shared space backdrop for GLOBE DARK and LIGHT only. */
+.map-view-card[data-active-map-mode="globe"] .map-stage,
+.map-view-card #globe{
+ background-color:#05070d;
+}
+.map-view-card #globe .maplibregl-canvas-container,
+.map-view-card #globe .maplibregl-canvas{
+ background-color:transparent;
 }
 
 /* Story-card typography: no line clamps, ellipses or hidden copy.
