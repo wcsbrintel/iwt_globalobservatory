@@ -1,0 +1,148 @@
+{
+  "id": "tgh-20261208-cosmo-city-ivory-arrest",
+  "tgh_record_id": "TG-H-20261205-AF-ZA-COSMOCITY-IVORY-WANTED-001",
+  "status": "VALIDATED",
+  "country": "África do Sul",
+  "country_code": "ZA",
+  "region": "África",
+  "event_date": "2026-12-05",
+  "event_end_date": null,
+  "event_date_precision": "day",
+  "publication_date": "2026-12-07",
+  "publication_date_precision": "day",
+  "date_role": "event_and_publication",
+  "coordinates": {
+    "lat": -26.028,
+    "lon": 27.923
+  },
+  "coordinate_precision": "generalized_locality_reference",
+  "georeference_method": "municipality_or_port_reference",
+  "is_exact_seizure_position": false,
+  "fauna_groups_aggregated": [
+    "Mamíferos"
+  ],
+  "modal_primary": "Não informado",
+  "quantity_count": null,
+  "quantity_kind": "not_reported",
+  "quantity_qualifier": "not_reported",
+  "quantity_by_group": {},
+  "quantity_unassigned": 0,
+  "aggregate_operation": false,
+  "exclude_from_totals": true,
+  "trafficking_evidence_level": "INVESTIGATION_ONLY_NO_NEW_SEIZURE",
+  "route_audit_status": "NO_DOCUMENTED_ROUTE",
+  "source_label": "www.saps.gov.za",
+  "source_url": "https://www.saps.gov.za/newsroom/msspeechdetail.php?nid=72868",
+  "taxon_text": "Marfim de elefante sem material ou táxon apreendido na ação atual; Loxodonta spp. apenas referência contextual",
+  "localization_schema_version": 1,
+  "case_context_status": "PT_EN_ES_OSINT_REVIEWED",
+  "source_reconciliation_status": "TG_H_MANIFEST_PLACE_DATE_QUANTITY_REVIEW_2026_12_08",
+  "ingestion_batch": "TG-H-2026-12-08-USER_PUBLICATION_REQUEST",
+  "image_url": null,
+  "image_source_url": null,
+  "image_status": "NOT_VALIDATED",
+  "species_conservation_review": {
+    "review_date": "2026-12-08",
+    "records": [],
+    "policy": "Species statuses are conditional; see localized contexts and sources."
+  },
+  "context_references": [
+    {
+      "id": "O",
+      "type": "case_source",
+      "label": "[O]",
+      "url": "https://www.saps.gov.za/newsroom/msspeechdetail.php?nid=72868"
+    },
+    {
+      "id": "O",
+      "type": "case_source",
+      "label": "[O]",
+      "url": "https://www.timeslive.co.za/news/south-africa/2026-12-07-malawi-fugitive-chancy-kaunda-appears-in-randburg-court/"
+    },
+    {
+      "id": "O",
+      "type": "case_source",
+      "label": "[O]",
+      "url": "https://www.enca.com/news-top-stories/fugitive-interpol-red-notice-arrested-joburg"
+    },
+    {
+      "id": "S",
+      "type": "scientific_source",
+      "label": "[S]",
+      "url": "https://doi.org/10.1007/s13280-021-01675-y"
+    },
+    {
+      "id": "I",
+      "type": "institutional_source",
+      "label": "[I]",
+      "url": "https://drive.google.com/file/d/1yGo2drjUdOnXhE4RFfYwv5mEIya9Z_g1/view"
+    },
+    {
+      "id": "T",
+      "type": "technical_source",
+      "label": "[T]",
+      "url": "https://www.iucnredlist.org/"
+    },
+    {
+      "id": "T",
+      "type": "technical_source",
+      "label": "[T]",
+      "url": "https://cites.org/eng/prog/terrestrial_fauna/elephants"
+    },
+    {
+      "id": "T",
+      "type": "technical_source",
+      "label": "[T]",
+      "url": "https://www.cms.int/species/loxodonta-africana"
+    }
+  ],
+  "context_evidence_audit": {
+    "review_date": "2026-12-08",
+    "categories_present": [
+      "O",
+      "S",
+      "I",
+      "T"
+    ],
+    "no_forced_references": true,
+    "no_route_inference": true,
+    "trade_not_proven": true,
+    "source_case_notes": "Contextualized record; publication authorized, evidence limits and exclusion from totals preserved."
+  },
+  "title_pt": "Prisão ligada a investigação histórica de marfim",
+  "location_label_pt": "Cosmo City, Joanesburgo",
+  "fauna_label_pt": "Mamíferos",
+  "taxon_text_pt": "Marfim de elefante sem material ou táxon apreendido na ação atual; Loxodonta spp. apenas referência contextual",
+  "modal_label_pt": "Não informado",
+  "quantity_label_pt": "Sem apreensão de animais",
+  "quantity_note_pt": "Sem apreensão de animais",
+  "geographic_note_pt": "Localização aproximada; nenhuma rota de tráfico inferida.",
+  "card_text_pt": "Prisão ligada a investigação histórica de marfim. Sem apreensão de animais.",
+  "context_pt": "[O | OBSERVADO] Em 05/12/2026 a unidade Hawks/DPCI, em cooperação com a Interpol, prendeu em Cosmo City (Joanesburgo) um procurado malauiano relacionado a uma notificação vermelha. Ele compareceu ao Tribunal de Magistrados de Randburg em 07/12; a próxima audiência, sobre verificação de endereço, liberdade sob fiança e procedimentos de possível extradição, foi marcada para 17/12. Segundo comunicado da SAPS reproduzido por TimesLIVE, eNCA e outros veículos, as suspeitas de contrabando de produtos, entre eles marfim, referem-se a 2002–2013 em países do leste e sul africano. NÃO houve apreensão de marfim ou fauna informada na prisão de 2026, nem foram divulgadas quantidades, espécies, rotas individuais ou decisão judicial de mérito. A notificação vermelha não equivale a mandado de prisão internacional, e as alegações não são condenação. Não apresentar Malawi e Tanzânia como rota documentada de produtos.\n\n[S | SCIENTIFIC] “Illegal wildlife trade and other organised crime: A scoping review” (2022) examina a diversidade de vínculos descritos na literatura entre comércio ilegal de fauna e outras modalidades de crime. O estudo não identifica esta investigação e não prova que o detido integra rede específica ou praticou os fatos imputados.\n\n[I | INSTITUCIONAL] O policy brief WCS de setembro de 2025 discute recomendações multilaterais sobre criminalização, cooperação e inteligência na repressão de delitos contra a fauna. É contexto de política pública, não fonte de imputação factual.\n\n[T | CONSERVAÇÃO] As fontes policiais citam apenas “marfim” em alegações HISTÓRICAS, sem material confiscado em 05/12 e sem identificação de espécie. IUCN para lote: não aplicável. Referências condicionais, sem atribuição ao evento: elefante-africano-de-savana *Loxodonta africana*, EN (IUCN 2022); elefante-da-floresta *Loxodonta cyclotis*, CR; CITES I para a maioria das populações de *Loxodonta*, com populações específicas da África austral em II sob anotações; CMS II para o táxon *L. africana* e listagem de *L. cyclotis* a conferir. Não criar quantitativos nem rotas de marfim.",
+  "route_audit_note_pt": "Localização aproximada; nenhuma rota de tráfico inferida.",
+  "references_text_pt": "[O | SAPS] https://www.saps.gov.za/newsroom/msspeechdetail.php?nid=72868 ; [O | imprensa] https://www.timeslive.co.za/news/south-africa/2026-12-07-malawi-fugitive-chancy-kaunda-appears-in-randburg-court/ ; [O] https://www.enca.com/news-top-stories/fugitive-interpol-red-notice-arrested-joburg ; [S] https://doi.org/10.1007/s13280-021-01675-y ; [I] https://drive.google.com/file/d/1yGo2drjUdOnXhE4RFfYwv5mEIya9Z_g1/view ; [T | IUCN] https://www.iucnredlist.org/ ; [T | CITES] https://cites.org/eng/prog/terrestrial_fauna/elephants ; [T | CMS] https://www.cms.int/species/loxodonta-africana",
+  "title_en": "Arrest in historical ivory investigation",
+  "location_label_en": "Cosmo City, Johannesburg",
+  "fauna_label_en": "Mammals",
+  "taxon_text_en": "Marfim de elefante sem material ou táxon apreendido na ação atual; Loxodonta spp. apenas referência contextual",
+  "modal_label_en": "Not reported",
+  "quantity_label_en": "No animals seized",
+  "quantity_note_en": "No animals seized",
+  "geographic_note_en": "Approximate locality; no trafficking route inferred.",
+  "card_text_en": "Arrest in historical ivory investigation. No animals seized.",
+  "context_en": "[O | OBSERVED] On 5 December 2026 South Africa's Hawks/DPCI arrested a Malawian fugitive sought through an Interpol Red Notice in Cosmo City, Johannesburg. He appeared before Randburg Magistrates' Court on 7 December, and an address, bail and extradition-related hearing was postponed to 17 December. According to the police account reported by TimesLIVE and eNCA, he is sought over alleged contraband smuggling, including ivory, across East and Southern Africa between 2002 and 2013. NO ivory or animals were reported seized during the 2026 arrest. Species, quantities, item-specific origins and routes, and a merits conviction are not established. An Interpol Red Notice is not itself an international arrest warrant; allegations are not proof of guilt. Malawi or Tanzania as jurisdictions cannot be converted into a mapped ivory route.\n\n[S | SCIENTIFIC] “Illegal wildlife trade and other organised crime: A scoping review” (2022) surveys possible intersections between wildlife crimes and other criminality. It neither identifies this person nor proves a specific network or the alleged crimes.\n\n[I | INSTITUTIONAL] WCS's September 2025 environmental-crime policy brief provides general background on international enforcement cooperation and intelligence. It is not primary evidence of the reported allegations.\n\n[T | CONSERVATION] Historical ivory allegations without confirmed confiscated material on 5 December do not allow specimen-specific IUCN, CITES or CMS classification. As reference only: *Loxodonta africana* IUCN EN (2022), *L. cyclotis* CR; CITES varies between Appendix I and annotated Appendix-II populations; CMS Appendix II for *L. africana*, individual *L. cyclotis* CMS listing not reconfirmed. No new animal count.",
+  "route_audit_note_en": "Approximate locality; no trafficking route inferred.",
+  "references_text_en": "[O | SAPS] https://www.saps.gov.za/newsroom/msspeechdetail.php?nid=72868 ; [O | imprensa] https://www.timeslive.co.za/news/south-africa/2026-12-07-malawi-fugitive-chancy-kaunda-appears-in-randburg-court/ ; [O] https://www.enca.com/news-top-stories/fugitive-interpol-red-notice-arrested-joburg ; [S] https://doi.org/10.1007/s13280-021-01675-y ; [I] https://drive.google.com/file/d/1yGo2drjUdOnXhE4RFfYwv5mEIya9Z_g1/view ; [T | IUCN] https://www.iucnredlist.org/ ; [T | CITES] https://cites.org/eng/prog/terrestrial_fauna/elephants ; [T | CMS] https://www.cms.int/species/loxodonta-africana",
+  "title_es": "Detención en investigación histórica de marfil",
+  "location_label_es": "Cosmo City, Johannesburgo",
+  "fauna_label_es": "Mamíferos",
+  "taxon_text_es": "Marfim de elefante sem material ou táxon apreendido na ação atual; Loxodonta spp. apenas referência contextual",
+  "modal_label_es": "No informado",
+  "quantity_label_es": "Sin animales incautados",
+  "quantity_note_es": "Sin animales incautados",
+  "geographic_note_es": "Localidad aproximada, sin ruta de tráfico inferida.",
+  "card_text_es": "Detención en investigación histórica de marfil. Sin animales incautados.",
+  "context_es": "[O | OBSERVADO] El 5 de diciembre de 2026, los Hawks/DPCI de Sudáfrica detuvieron en Cosmo City (Johannesburgo) a un ciudadano de Malawi buscado mediante notificación roja de Interpol. Compareció ante el tribunal de Randburg el 7 de diciembre y se aplazó hasta el 17 la audiencia relativa a domicilio, fianza y posible extradición. Según el informe policial citado por TimesLIVE y eNCA, se investiga su supuesta participación en contrabando, incluido marfil, entre 2002 y 2013 en el este y sur de África. NO se informó de incautación de marfil ni animales al detenerlo en 2026; no se documentan especies, cantidades, rutas específicas ni condena sobre los hechos imputados. La notificación roja no equivale a una orden internacional de captura. Malawi y Tanzania son jurisdicciones citadas, no una ruta demostrada.\n\n[S | SCIENTIFIC] La revisión “Illegal wildlife trade and other organised crime: A scoping review” (2022) analiza vínculos posibles entre delitos de fauna y otras actividades criminales; no demuestra la participación de este detenido ni una red específica.\n\n[I | INSTITUCIONAL] El informe WCS de septiembre de 2025 aporta contexto sobre cooperación internacional, investigación y política penal ambiental, sin probar los hechos del caso.\n\n[T | CONSERVACIÓN] Las alegaciones históricas de marfil no incluyen material incautado en diciembre de 2026 ni identificación de especie. Categorías de referencia condicionadas: *Loxodonta africana* EN (UICN 2022), *L. cyclotis* CR; CITES I, excepto algunas poblaciones bajo II con anotaciones; CMS II para *L. africana*, sin confirmación individual de CMS para *L. cyclotis*. No sumar animales ni trazar rutas.",
+  "route_audit_note_es": "Localidad aproximada, sin ruta de tráfico inferida.",
+  "references_text_es": "[O | SAPS] https://www.saps.gov.za/newsroom/msspeechdetail.php?nid=72868 ; [O | imprensa] https://www.timeslive.co.za/news/south-africa/2026-12-07-malawi-fugitive-chancy-kaunda-appears-in-randburg-court/ ; [O] https://www.enca.com/news-top-stories/fugitive-interpol-red-notice-arrested-joburg ; [S] https://doi.org/10.1007/s13280-021-01675-y ; [I] https://drive.google.com/file/d/1yGo2drjUdOnXhE4RFfYwv5mEIya9Z_g1/view ; [T | IUCN] https://www.iucnredlist.org/ ; [T | CITES] https://cites.org/eng/prog/terrestrial_fauna/elephants ; [T | CMS] https://www.cms.int/species/loxodonta-africana"
+}
