@@ -283,8 +283,8 @@ window.ObservatoryGlobe=(()=>{
   window.addEventListener('observatory:floating-cards',()=>{syncRotation();syncStory();});
   story=window.CleanMapStoryCards?.create({
    root:get('cleanMapStoryLayer'),getMap:()=>mode==='map'?planarStoryMap:globe?.isMapLibre?globe.map:null,
-   getRecords:()=>api.filtered().concat(window.IbamaFauna?.filtered()||[]),getLang:()=>api.lang(),getRecord:e=>e.sourceType==='ibama'?{}:api.record(e),
-   countable:e=>e.sourceType==='ibama'||window.CaseContext.countable(e),isVisible:e=>mode==='map'?window.GlobeData.valid(e):Boolean(globe?.isVisible(e)),
+   getRecords:()=>window.GlobeData.mappedRecords(api.filtered(),window.IbamaFauna?.filtered()||[]),getLang:()=>api.lang(),getRecord:e=>e.sourceType==='ibama'?{}:api.record(e),
+   isVisible:e=>mode==='map'?window.GlobeData.valid(e):Boolean(globe?.isVisible(e)),
    isEnabled:()=>minicardsEnabled&&!pointsHidden&&cleanView&&(mode==='map'||!failed)&&!document.hidden&&get('mapDetail').hidden&&get('ibamaDetail').hidden&&!window.ObservatoryFloatingCards?.count()&&api.visible?.()!==false,
    onOpen:(id,e)=>{if(e?.sourceType==='ibama')window.IbamaFauna?.openById(id);else showCase(id);}
   });

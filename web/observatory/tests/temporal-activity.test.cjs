@@ -88,3 +88,25 @@ test('case species conservation reviews fill catalog gaps without replacing veri
  S.ingestCaseReviews([{species_conservation_review:{records:[{name:'Kinosternon vogti',iucn:'CR',source:'https://example.org/redlist',cites:'I',cites_source:'https://example.org/cites'},{name:'Aves spp.',cites:'I',cites_source:'https://example.org/cites'}]}}]);
  assert.equal(S.get('Kinosternon vogti').iucn.value,'CR');assert.equal(S.get('Kinosternon vogti').cites.values[0],'I');assert.equal(S.matches(['Kinosternon vogti'],'',{iucn:'CR',cites:'I',cms:''}),true);assert.equal(S.get('Aves spp.'),undefined);assert.equal(S.get('Kinosternon vogti').cms,undefined);
 });
+
+// Exact-coordinate groups do not collapse the independent minicard rotation.
+test('minicards rotate through every visible member of a shared marker, including statistical exclusions',()=>{
+ const w={};vm.runInNewContext(fs.readFileSync(path.join(root,'clean-map-story-cards.js'),'utf8'),{window:w});
+ const S=w.CleanMapStoryCards,rotation=S.createRotation();
+ const birds=[{id:'surabaya-135',lat:-7.2046,lng:112.7397,event_date:'2026-12-05',exclude_from_totals:true},{id:'surabaya-1395',lat:-7.2046,lng:112.7397,event_date:'2026-12-05',exclude_from_totals:false}];
+ assert.equal(S.candidates(birds).length,2);
+ const ids=Array.from({length:2},()=>rotation.next(birds).id);
+ assert.equal(new Set(ids).size,2);assert.ok(ids.includes('surabaya-135'));assert.ok(ids.includes('surabaya-1395'));
+ assert.notEqual(rotation.next(birds).id,ids[1]);
+});
+test('minicard rotation is fair across unequal source pools and identical IDs',()=>{
+ const w={};vm.runInNewContext(fs.readFileSync(path.join(root,'clean-map-story-cards.js'),'utf8'),{window:w});
+ const S=w.CleanMapStoryCards,rotation=S.createRotation();
+ const rows=[...Array.from({length:7},(_,i)=>({id:String(i),lat:1,lng:2,exclude_from_totals:i%2===0})),{id:'0',sourceType:'ibama',lat:1,lng:2}];
+ const key=e=>(e.sourceType||'osint')+':'+e.id;
+ const first=Array.from({length:rows.length},()=>key(rotation.next(rows)));
+ assert.equal(new Set(first).size,rows.length);
+ const second=Array.from({length:rows.length},()=>key(rotation.next(rows)));
+ assert.equal(new Set(second).size,rows.length);
+ assert.equal(rotation.next([rows[2]]).id,'2');assert.equal(rotation.next([]),null);
+});

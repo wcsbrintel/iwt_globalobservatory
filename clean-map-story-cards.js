@@ -1,4 +1,4 @@
-/* Single connected mini-card for clean GLOBE only. Never alters event feeds or map layers. */
+/* Single connected mini-card for clean MAP/GLOBE. Never alters event feeds or map layers. */
 window.CleanMapStoryCards=(()=>{
  'use strict';
  const duration=12000;
@@ -11,6 +11,28 @@ window.CleanMapStoryCards=(()=>{
  const isGeo=e=>e&&Number.isFinite(e.lat)&&Number.isFinite(e.lng)&&Math.abs(e.lat)<=90&&Math.abs(e.lng)<=180;
  function candidates(records,countable=()=>true){
   return (records||[]).filter(e=>isGeo(e)&&countable(e)&&e.id!=null);
+ }
+ // Record identity is independent of the marker's coordinates and the statistical totals.
+ const source=e=>e.sourceType==='ibama'?'ibama':'osint';
+ const recordKey=e=>source(e)+':'+String(e.id);
+ function createRotation(){
+  const served=new Map();let turn=0,last=null;
+  const sameSite=e=>last&&e.lat===last.lat&&e.lng===last.lng;
+  function next(records){
+   // Least recently shown first, so continuously visible records cannot starve.
+   // Among unseen records prefer another member of the same marker, then alternate
+   // source when possible. Dates only break ties; no source or site owns the cursor.
+   const pool=[...new Map(candidates(records).map(e=>[recordKey(e),e])).values()];
+   pool.sort((a,b)=>(served.get(recordKey(a))||0)-(served.get(recordKey(b))||0)
+    ||Number(Boolean(sameSite(b)))-Number(Boolean(sameSite(a)))
+    ||Number(Boolean(last&&source(a)===source(last)))-Number(Boolean(last&&source(b)===source(last)))
+    ||String(b.event_date||b.day||b.publication_date||'').localeCompare(String(a.event_date||a.day||a.publication_date||''))
+    ||recordKey(a).localeCompare(recordKey(b)));
+   const selected=pool[0]||null;
+   if(selected){served.set(recordKey(selected),++turn);last=selected;}
+   return selected;
+  }
+  return Object.freeze({next});
  }
  function dateValue(value,lang){
   if(typeof value!=='string'||!/^\d{4}-\d{2}-\d{2}$/.test(value))return '—';
@@ -57,7 +79,7 @@ window.CleanMapStoryCards=(()=>{
    return {x:p.x,y:p.y,width:w,height:h};
   }catch{return null;}
  }
- function create({root,getMap,getRecords,getLang,getRecord,countable,isVisible,isEnabled,onOpen}){
+ function create({root,getMap,getRecords,getLang,getRecord,isVisible,isEnabled,onOpen}){
   if(!root)return Object.freeze({sync(){},refresh(){},hasVisibleCard:()=>false,stop(){}});
   const card=root.querySelector('#cleanMapStoryCard');
   const svg=root.querySelector('#cleanMapStoryLines');
@@ -73,8 +95,8 @@ window.CleanMapStoryCards=(()=>{
    fauna:root.querySelector('#cleanMapStoryFauna'),
    quantity:root.querySelector('#cleanMapStoryQuantity')
   };
-  let map=null,active=null,lastId=null,cursor=0,timer=0,delay=0,running=false;
-  let visible=false,lastSource=null;
+  let map=null,active=null,timer=0,delay=0,running=false;
+  let visible=false;const rotation=createRotation();
   function hide(){
    visible=false;
    card.classList.remove('is-visible');
@@ -135,20 +157,10 @@ window.CleanMapStoryCards=(()=>{
   }
   function choose(){
    if(!running||!map)return;
-   const eligible=candidates(getRecords(),countable).filter(e=>point(e,map,isVisible));
-   if(!eligible.length){active=null;hide();return;}
-   const source=e=>e.sourceType==='ibama'?'ibama':'osint';
-   const alternating=eligible.filter(e=>source(e)!==lastSource);const pool=alternating.length?alternating:eligible;
-   pool.sort((a,b)=>String(b.event_date||b.day||b.publication_date||'').localeCompare(String(a.event_date||a.day||a.publication_date||''))||String(a.id).localeCompare(String(b.id)));
-   let next=null;
-   for(let i=0;i<pool.length;i++){
-    const candidate=pool[(cursor+i)%pool.length];
-    if(candidate.id!==lastId||pool.length===1){
-     next=candidate;cursor=(cursor+i+1);break;
-    }
-   }
-   if(!next)next=pool[0];
-   active=next;lastId=next.id;lastSource=source(next);
+   const eligible=candidates(getRecords()).filter(e=>point(e,map,isVisible));
+   const next=rotation.next(eligible);
+   if(!next){active=null;hide();return;}
+   active=next;
    fill(next);
    updateGeometry();
   }
@@ -182,13 +194,13 @@ window.CleanMapStoryCards=(()=>{
   function refresh(){
    if(!running)return;
    if(!isEnabled()){stop();return;}
-   const records=candidates(getRecords(),countable);
-   const matching=active&&records.find(e=>e.id===active.id);
+   const records=candidates(getRecords());
+   const matching=active&&records.find(e=>recordKey(e)===recordKey(active));
    if(active&&!matching){choose();return;}
    if(matching){active=matching;fill(active);updateGeometry();}
    else if(!active)choose();
   }
   return Object.freeze({sync,refresh,stop,hasVisibleCard:()=>running&&visible});
  }
- return Object.freeze({create,candidates,format,point});
+ return Object.freeze({create,candidates,createRotation,format,point});
 })();
