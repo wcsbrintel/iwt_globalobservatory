@@ -1,0 +1,144 @@
+{
+  "id": "tgh-20261208-surabaya-75-birds",
+  "tgh_record_id": "TG-H-20261207-AS-ID-SBY-SULAWESI75-008",
+  "status": "VALIDATED",
+  "country": "Indonésia",
+  "country_code": "ID",
+  "region": "Ásia",
+  "event_date": "2026-12-07",
+  "event_end_date": null,
+  "event_date_precision": "day",
+  "publication_date": "2026-12-08",
+  "publication_date_precision": "day",
+  "date_role": "event_and_publication",
+  "coordinates": {
+    "lat": -7.2046,
+    "lon": 112.7397
+  },
+  "coordinate_precision": "generalized_locality_reference",
+  "georeference_method": "municipality_or_port_reference",
+  "is_exact_seizure_position": false,
+  "fauna_groups_aggregated": [
+    "Aves"
+  ],
+  "modal_primary": "Marítimo/rodoviário",
+  "quantity_count": 75,
+  "quantity_kind": "animals",
+  "quantity_qualifier": "exact",
+  "quantity_by_group": {
+    "Aves": 75
+  },
+  "quantity_unassigned": 0,
+  "aggregate_operation": false,
+  "exclude_from_totals": true,
+  "trafficking_evidence_level": "TRADE_NOT_PROVEN_OR_PENDING",
+  "route_audit_status": "NO_DOCUMENTED_ROUTE",
+  "source_label": "karantinaindonesia.go.id",
+  "source_url": "https://karantinaindonesia.go.id/berita/75-burung-asal-sulawesi-selatan-digagalkan-masuk-surabaya-sopir-truk-diamankan-26",
+  "taxon_text": "6 nuri bayan hijau (psitacídeos sem espécie confirmada); 8 rangkong mini (calau não identificado definitivamente); 61 jalak reo-reo sem identificação taxonômica",
+  "localization_schema_version": 1,
+  "case_context_status": "PT_EN_ES_OSINT_REVIEWED",
+  "source_reconciliation_status": "TG_H_MANIFEST_PLACE_DATE_QUANTITY_REVIEW_2026_12_08",
+  "ingestion_batch": "TG-H-2026-12-08-USER_PUBLICATION_REQUEST",
+  "image_url": null,
+  "image_source_url": null,
+  "image_status": "NOT_VALIDATED",
+  "species_conservation_review": {
+    "review_date": "2026-12-08",
+    "records": [],
+    "policy": "Species statuses are conditional; see localized contexts and sources."
+  },
+  "context_references": [
+    {
+      "id": "O",
+      "type": "case_source",
+      "label": "[O]",
+      "url": "https://karantinaindonesia.go.id/berita/75-burung-asal-sulawesi-selatan-digagalkan-masuk-surabaya-sopir-truk-diamankan-26"
+    },
+    {
+      "id": "S",
+      "type": "scientific_source",
+      "label": "[S]",
+      "url": "https://doi.org/10.1017/S0030605323001667"
+    },
+    {
+      "id": "I",
+      "type": "institutional_source",
+      "label": "[I]",
+      "url": "https://drive.google.com/file/d/1yGo2drjUdOnXhE4RFfYwv5mEIya9Z_g1/view"
+    },
+    {
+      "id": "T",
+      "type": "technical_source",
+      "label": "[T]",
+      "url": "https://www.iucnredlist.org/"
+    },
+    {
+      "id": "T",
+      "type": "technical_source",
+      "label": "[T]",
+      "url": "https://cites.org/eng/app/appendices.php"
+    },
+    {
+      "id": "T",
+      "type": "technical_source",
+      "label": "[T]",
+      "url": "https://www.cms.int/es/node/342"
+    },
+    {
+      "id": "T",
+      "type": "technical_source",
+      "label": "[T]",
+      "url": "https://rangkong.org/en/faq"
+    }
+  ],
+  "context_evidence_audit": {
+    "review_date": "2026-12-08",
+    "categories_present": [
+      "O",
+      "S",
+      "I",
+      "T"
+    ],
+    "no_forced_references": true,
+    "no_route_inference": true,
+    "trade_not_proven": true,
+    "source_case_notes": "Contextualized record; publication authorized, evidence limits and exclusion from totals preserved."
+  },
+  "title_pt": "75 aves apreendidas em Surabaya",
+  "location_label_pt": "Porto Tanjung Perak, Surabaya",
+  "fauna_label_pt": "Aves",
+  "taxon_text_pt": "6 nuri bayan hijau (psitacídeos sem espécie confirmada); 8 rangkong mini (calau não identificado definitivamente); 61 jalak reo-reo sem identificação taxonômica",
+  "modal_label_pt": "Marítimo/rodoviário",
+  "quantity_label_pt": "75 aves (6+8+61)",
+  "quantity_note_pt": "75 aves (6+8+61)",
+  "geographic_note_pt": "Localização aproximada; nenhuma rota de tráfico inferida.",
+  "card_text_pt": "75 aves apreendidas em Surabaya. 75 aves (6+8+61).",
+  "context_pt": "[O | OBSERVADO] Em 07/12/2026, cerca de 17h30 WIB, equipes de Quarentena de Java Oriental e polícia do porto Tanjung Perak fiscalizaram o navio KM Dharma Kencana 7 no cais Jamrud Utara, Surabaya. Em caixas de madeira num caminhão, localizaram 75 aves que seriam transportadas sem documentos de quarentena exigidos: seis “nuri bayan hijau”, oito “rangkong mini” e 61 “jalak reo-reo” (contagem preliminar 6+8+61=75). A agência suspeita procedência de Sulawesi do Sul, que NÃO estabelece local de captura. O motorista foi encaminhado à polícia; o lote ficou com a quarentena para identificação/avaliação sanitária. Não há prova divulgada de negociação, comprador, destino após Surabaya ou identificação científica final. Essa é a remessa de 07/12 e não corresponde aos lotes independentes de 135 ou 1.395 aves apreendidos no mesmo porto em 05/12, nem às 190 aves apreendidas em agosto.\n[S | SCIENTIFIC] O estudo “Online illegal wildlife trade in Indonesia: strengthening the regulatory framework and law enforcement” (2025), presente no repositório científico do Observatório, contextualiza fiscalização e fragilidades de rastreabilidade da fauna no país; como trata principalmente do comércio online, NÃO demonstra que esta remessa portuária foi vendida online ou integra qualquer rede estudada.\n[I | INSTITUCIONAL] O policy brief da WCS (setembro/2025) examina políticas para repressão à posse, transporte e venda de fauna sem autorização e coordenação interinstitucional; NÃO é fonte factual da remessa de Surabaya.\n[T | CONSERVAÇÃO] “Nuri bayan hijau” é nome vernacular de psitacídeo, sem identificação de espécie confirmada; IUCN e CMS indeterminadas; CITES II apenas como referência geral para muitos Psittaciformes, dependente da identificação. “Rangkong mini” poderá referir-se a *Rhabdotorrhinus exarhatus* (= *Penelopides exarhatus*) na região: IUCN VU, CITES II, apenas hipótese sem laudo; CMS não confirmado. “Jalak reo-reo” permanece sem binômio científico: IUCN/CITES/CMS indeterminados. Essas categorias não substituem identificação oficial dos espécimes.\n[D | LIMITES] Comércio e origem de captura não estabelecidos; rota somente trecho de chegada documentado e possível ponto de expedição assinalado como suspeita; publicação sujeita à aprovação editorial.",
+  "route_audit_note_pt": "Localização aproximada; nenhuma rota de tráfico inferida.",
+  "references_text_pt": "[O] https://karantinaindonesia.go.id/berita/75-burung-asal-sulawesi-selatan-digagalkan-masuk-surabaya-sopir-truk-diamankan-26 ; [S] https://doi.org/10.1017/S0030605323001667 ; [I] https://drive.google.com/file/d/1yGo2drjUdOnXhE4RFfYwv5mEIya9Z_g1/view ; [T/IUCN] https://www.iucnredlist.org/ ; [T/CITES] https://cites.org/eng/app/appendices.php ; [T/CMS] https://www.cms.int/es/node/342 ; [T/nome local] https://rangkong.org/en/faq",
+  "title_en": "75 birds seized in Surabaya",
+  "location_label_en": "Tanjung Perak port, Surabaya",
+  "fauna_label_en": "Birds",
+  "taxon_text_en": "6 nuri bayan hijau (psitacídeos sem espécie confirmada); 8 rangkong mini (calau não identificado definitivamente); 61 jalak reo-reo sem identificação taxonômica",
+  "modal_label_en": "Sea/road",
+  "quantity_label_en": "75 birds (6+8+61)",
+  "quantity_note_en": "75 birds (6+8+61)",
+  "geographic_note_en": "Approximate locality; no trafficking route inferred.",
+  "card_text_en": "75 birds seized in Surabaya. 75 birds (6+8+61).",
+  "context_en": "[O | OBSERVED] On 7 December 2026, around 17:30 WIB, East Java quarantine officers and harbour police inspected KM Dharma Kencana 7 at Jamrud Utara, Tanjung Perak Port, Surabaya. They found 75 birds in wooden boxes inside a lorry, allegedly transported without required quarantine documents: six “nuri bayan hijau” (green parrots, species unconfirmed), eight “rangkong mini” (small hornbills) and 61 “jalak reo-reo” (unresolved local identification). Officials suspect South Sulawesi as a dispatch point, NOT a verified wild-capture origin. The driver was questioned and the birds were taken for identification and health assessment. No buyer, proven sale, final destination or definitive taxonomic inspection was reported. This 7 December incident is distinct from the 135-bird and 1,395-bird consignments seized in the same port on 5 December and an August seizure of 190 birds.\n[S | SCIENTIFIC] A 2025 study on Indonesian online illegal wildlife trade provides general context on enforcement and traceability. It does NOT establish an online sale or criminal network in this physical-port incident.\n[I | INSTITUTIONAL] WCS's September 2025 policy brief provides international context on illicit possession, transport and commerce; it is not an event-level source.\n[T | CONSERVATION] “Nuri bayan hijau” is a vernacular parrot name without confirmed scientific identification; species-specific IUCN and CMS are undetermined, and CITES II remains a conditional Psittaciformes reference. “Rangkong mini” might refer to *Rhabdotorrhinus exarhatus* (syn. *Penelopides exarhatus*): IUCN VU, CITES II, conditional on identification, CMS unconfirmed. The 61 “jalak reo-reo” are not assigned to a scientific taxon: IUCN/CITES/CMS undetermined.\n[D | LIMITS] No verified sale or exact capture origin; editorial and semantic deduplication review pending.",
+  "route_audit_note_en": "Approximate locality; no trafficking route inferred.",
+  "references_text_en": "[O] https://karantinaindonesia.go.id/berita/75-burung-asal-sulawesi-selatan-digagalkan-masuk-surabaya-sopir-truk-diamankan-26 ; [S] https://doi.org/10.1017/S0030605323001667 ; [I] https://drive.google.com/file/d/1yGo2drjUdOnXhE4RFfYwv5mEIya9Z_g1/view ; [T/IUCN] https://www.iucnredlist.org/ ; [T/CITES] https://cites.org/eng/app/appendices.php ; [T/CMS] https://www.cms.int/es/node/342 ; [T/nome local] https://rangkong.org/en/faq",
+  "title_es": "75 aves incautadas en Surabaya",
+  "location_label_es": "Puerto Tanjung Perak, Surabaya",
+  "fauna_label_es": "Aves",
+  "taxon_text_es": "6 nuri bayan hijau (psitacídeos sem espécie confirmada); 8 rangkong mini (calau não identificado definitivamente); 61 jalak reo-reo sem identificação taxonômica",
+  "modal_label_es": "Marítimo/carretera",
+  "quantity_label_es": "75 aves (6+8+61)",
+  "quantity_note_es": "75 aves (6+8+61)",
+  "geographic_note_es": "Localidad aproximada, sin ruta de tráfico inferida.",
+  "card_text_es": "75 aves incautadas en Surabaya. 75 aves (6+8+61).",
+  "context_es": "[O | OBSERVADO] El 7 de diciembre de 2026, hacia las 17:30 WIB, agentes de cuarentena de Java Oriental y policías del puerto Tanjung Perak inspeccionaron el buque KM Dharma Kencana 7 en Jamrud Utara, Surabaya. Hallaron 75 aves en cajas de madera dentro de un camión sin los documentos sanitarios requeridos: seis “nuri bayan hijau” (loros de pico grande), ocho “rangkong mini” (cálaos pequeños) y 61 “jalak reo-reo” (nombre local no resuelto). La presunta procedencia de Sulawesi del Sur no acredita lugar de captura. El conductor fue remitido a la policía y el lote se trasladó a cuarentena para identificar especies y comprobar su salud. No se probaron venta, comprador, destino posterior ni taxonomía definitiva. Es un envío distinto de los de 135 y 1.395 aves del 5/12 y de las 190 aves decomisadas en agosto.\n[S | SCIENTIFIC] Un estudio de 2025 sobre comercio ilegal online de fauna en Indonesia contextualiza vigilancia y trazabilidad, pero NO acredita venta por internet ni redes vinculadas al caso.\n[I | INSTITUCIONAL] El documento de políticas WCS de septiembre de 2025 aporta marco normativo y de colaboración, sin ser prueba del episodio.\n[T | CONSERVACIÓN] “Nuri bayan hijau” es un nombre vernáculo de psitácido sin especie científica confirmada; UICN y CMS indeterminados, CITES II solo como referencia condicional de Psittaciformes. “Rangkong mini” podría ser *Rhabdotorrhinus exarhatus* (= *Penelopides exarhatus*): UICN VU, CITES II, solo condicional a identificación; CMS sin verificar. “Jalak reo-reo” sin especie corroborada: UICN/CITES/CMS indeterminados.\n[D | LÍMITES] No se demostró compra-venta ni captura de origen. Revisión y deduplicación documentadas con reservas.",
+  "route_audit_note_es": "Localidad aproximada, sin ruta de tráfico inferida.",
+  "references_text_es": "[O] https://karantinaindonesia.go.id/berita/75-burung-asal-sulawesi-selatan-digagalkan-masuk-surabaya-sopir-truk-diamankan-26 ; [S] https://doi.org/10.1017/S0030605323001667 ; [I] https://drive.google.com/file/d/1yGo2drjUdOnXhE4RFfYwv5mEIya9Z_g1/view ; [T/IUCN] https://www.iucnredlist.org/ ; [T/CITES] https://cites.org/eng/app/appendices.php ; [T/CMS] https://www.cms.int/es/node/342 ; [T/nome local] https://rangkong.org/en/faq"
+}
