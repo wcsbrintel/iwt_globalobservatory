@@ -7,8 +7,8 @@
   "web/observatory/assets/js/publications-data.js": "f28a75b757823302131b44c53df93b95212f66fd5f9a337fab7fbd348d716087",
   "web/observatory/documented-routes.js": "abb95db92cdf621424d4b2de14d3ec209876ad768ced0c0ed04a3aed51723996",
   "web/observatory/globe-data.js": "63603c0588c4d2094d2bb9d2de6815e6fdfd8b2ae5ed7ae7f983e0c653d2bd9a",
-  "web/observatory/globe-view.css": "eb5147e173bc4435b660138a5d3ec47a95ffe8361f1d6974f10a2dbd116249cb",
-  "web/observatory/globe-view.js": "7376d20229c290fdba24d094f3db9fcab92016d792978f36394e0f6a477d6118",
+  "web/observatory/globe-view.css": "7cb78bab9b3ed46bbdf89f268dd7cb78645465c13ff6ac9a9bc049373bf34112",
+  "web/observatory/globe-view.js": "9be52b3171b7aa0e0bc118ab6946148b9e955ff8be79df9a524897b740b90715",
   "web/observatory/institutional-reports.js": "92076e1dc9b8c9912d56b4d8b9e7ee0760f214f2d91faab1f76f2779124b0b26",
   "web/observatory/maplibre-surface.js": "b543d0e3a44071d82708d0e378cac06e1c9d72a618d07cc944f44e3dc3426c31",
   "web/observatory/observatory-logo.png": "9fd8de0666b41c6c7a36fe37fe8335f470556ed76a9a4747bd1d307fe5b999b1",
@@ -27,5 +27,6 @@
   "web/restricted/secure.js": "2f3329b55e722099929975f32a31f88dd495e845f9758cb3bac398ed81d84948",
   "web/observatory/scientific-text.js": "26c68b8658aee4d5a4e9b59a82ee5fa8aa1c6ff0d849851faa3d3a6cecc2da86",
   "web/observatory/live.js": "723809ce49d96826e02d543d4b6bc3daab56904819e033bf81a778f5474b7acc",
-  "web/observatory/index.html": "32e8d0377cab098c8d796170e1ada9a6d1203c67dd56e7a603dd7aa4500eca86"
+  "web/observatory/index.html": "8d8e135508a01a6098184c9004014f34ba6d7bdcd6b225abba6198f56ec81223",
+  "web/observatory/live-search.js": "aa17d5fd446512cd939d79759ba92b6dcf8013f527c93bb4e322c82eea0ad7b7"
 }

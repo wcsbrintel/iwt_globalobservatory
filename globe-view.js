@@ -128,9 +128,27 @@ window.ObservatoryGlobe=(()=>{
   const card=get('mapViewCard');card.setAttribute('data-map-theme',themes.map);card.setAttribute('data-globe-theme',themes.globe);
   card.setAttribute('data-clean-chart-theme',themes[mode]);card.setAttribute('data-active-map-mode',mode);get('mapTheme').value=themes[mode];window.DocumentedRouteMap?.setTheme(themes.map);window.ObservatoryBasemap?.setTheme(themes.map);globe?.setTheme?.(themes.globe);if(globe)globe.pathColor(()=>window.DocumentedRoutes.visual(themes.globe).globeColor);
  }
+ // Presentation-only collapse: preserve every selected filter, route and analysis state.
+ function syncCleanCollapse(){
+  const panel=get('cleanMapControls'),toggle=get('cleanControlsCollapse');
+  if(!panel||!toggle)return;
+  const collapsed=panel.classList.contains('controls-collapsed');
+  const words=({pt:['Recolher controles','Expandir controles'],en:['Collapse controls','Expand controls'],es:['Contraer controles','Expandir controles']})[api.lang()]||['Collapse controls','Expand controls'];
+  toggle.textContent=collapsed?'▽':'△';
+  toggle.title=words[collapsed?1:0];toggle.setAttribute('aria-label',toggle.title);
+  toggle.setAttribute('aria-expanded',String(!collapsed));
+ }
+ function initCleanCollapse(){
+  const panel=get('cleanMapControls');if(!panel||get('cleanControlsCollapse'))return;
+  const toggle=document.createElement('button');toggle.type='button';toggle.id='cleanControlsCollapse';toggle.className='clean-controls-collapse';
+  toggle.setAttribute('aria-controls','cleanMapControls');
+  toggle.onclick=()=>{panel.classList.toggle('controls-collapsed');syncCleanCollapse();};
+  panel.prepend(toggle);syncCleanCollapse();
+ }
  function localize(){
   if(!api)return;
   const l=t();
+  syncCleanCollapse();
   get('mapTheme').setAttribute('aria-label',l.theme);get('mapThemeLabel').textContent=l.theme;
   get('mapThemeDark').textContent=l.dark;get('mapThemeLight').textContent=l.light;applyTheme();
   button('expandMap',expanded?'↙ '+l.exit:'⛶ '+l.expand,()=>setExpanded(!expanded));
@@ -247,7 +265,7 @@ window.ObservatoryGlobe=(()=>{
   localize();
   syncRotation();
   resize();
-  if(focus)(cleanView?get('exitCleanView'):get('enterCleanView')).focus({preventScroll:true});
+  if(focus)(cleanView?(get('cleanMapControls').classList.contains('controls-collapsed')?get('cleanControlsCollapse'):get('exitCleanView')):get('enterCleanView')).focus({preventScroll:true});
  }
  function setExpanded(next,{startup=false}={}){
   if(expanded===next)return;
@@ -259,6 +277,7 @@ window.ObservatoryGlobe=(()=>{
  }
  function init(a){
   api=a;
+  initCleanCollapse();
   const planarStoryMap={project:([lng,lat])=>{const center=api.map.getCenter().lng;const near=lng+360*Math.round((center-lng)/360);return api.map.latLngToContainerPoint([lat,near]);},getContainer:()=>api.map.getContainer(),on:(event,fn)=>api.map.on(event,fn),off:(event,fn)=>api.map.off(event,fn)};
   window.ObservatoryFloatingCards?.init(get('mapStage'),()=>api.lang());
   window.addEventListener('observatory:floating-cards',()=>{syncRotation();syncStory();});
@@ -282,8 +301,8 @@ window.ObservatoryGlobe=(()=>{
   get('globe').addEventListener('pointerdown',()=>suspendRotation(4500),{passive:true});
    get('globe').addEventListener('wheel',()=>suspendRotation(3000),{passive:true});
    get('globe').tabIndex=0;get('globe').onkeydown=e=>{if(!globe)return;const p=globe.pointOfView();if(['ArrowLeft','ArrowRight','ArrowUp','ArrowDown','+','-'].includes(e.key)){e.preventDefault();suspendRotation(3500);if(e.key==='+')zoomBy(.8);else if(e.key==='-')zoomBy(1.2);else globe.pointOfView({...p,lng:p.lng+(e.key==='ArrowRight'?10:e.key==='ArrowLeft'?-10:0),lat:Math.max(-85,Math.min(85,p.lat+(e.key==='ArrowUp'?10:e.key==='ArrowDown'?-10:0)))},duration());}};
-  document.addEventListener('keydown',e=>{if(document.querySelector('dialog[open]'))return;if(e.key==='Escape'){if(get('ibamaDetail')&&!get('ibamaDetail').hidden){e.preventDefault();window.IbamaFauna?.close();}else if(!get('mapDetail').hidden){e.preventDefault();closeDetail();}else if(cleanView&&!get('mapFiltersHost').hidden){e.preventDefault();setFilterOpen(false);get('cleanFilters').focus({preventScroll:true});}else if(cleanView){e.preventDefault();setCleanView(false);}else if(expanded)setExpanded(false);}if(cleanView&&e.key==='Tab'&&(expanded||get('mapViewCard').contains(document.activeElement))){
-   const nodes=[get('exitCleanView'),get('cleanFilters'),get('cleanRotate'),get('cleanHotspots'),get('cleanRoutes'),get('cleanPoints'),get('cleanMultiCards'),get('cleanCloseAllCards'),get('cleanMinicards'),get('language'),...get('mapFiltersHost').querySelectorAll('button,select,input,a[href],[tabindex="0"]'),get('prospectiveToggle'),...document.querySelectorAll('#prospectiveRoot button,#prospectiveRoot input,#prospectiveRoot select')];
+  document.addEventListener('keydown',e=>{if(document.querySelector('dialog[open]'))return;if(e.key==='Escape'){if(get('ibamaDetail')&&!get('ibamaDetail').hidden){e.preventDefault();window.IbamaFauna?.close();}else if(!get('mapDetail').hidden){e.preventDefault();closeDetail();}else if(cleanView&&!get('mapFiltersHost').hidden){e.preventDefault();setFilterOpen(false);(get('cleanMapControls').classList.contains('controls-collapsed')?get('cleanControlsCollapse'):get('cleanFilters')).focus({preventScroll:true});}else if(cleanView){e.preventDefault();setCleanView(false);}else if(expanded)setExpanded(false);}if(cleanView&&e.key==='Tab'&&(expanded||get('mapViewCard').contains(document.activeElement))){
+   const nodes=[get('cleanControlsCollapse'),get('exitCleanView'),get('cleanFilters'),get('cleanRotate'),get('cleanHotspots'),get('cleanRoutes'),get('cleanPoints'),get('cleanMultiCards'),get('cleanCloseAllCards'),get('cleanMinicards'),get('language'),...get('mapFiltersHost').querySelectorAll('button,select,input,a[href],[tabindex="0"]'),get('prospectiveToggle'),...document.querySelectorAll('#prospectiveRoot button,#prospectiveRoot input,#prospectiveRoot select')];
    if(get('ibamaDetail')&&!get('ibamaDetail').hidden)nodes.push(...get('ibamaDetail').querySelectorAll('button,a[href],summary'));
    nodes.push(...get('mapStage').querySelectorAll('.floating-event-card button,.floating-event-card a[href],.floating-event-card header'));if(!get('mapDetail').hidden)nodes.push(...get('mapDetail').querySelectorAll('button,a[href],select,input,[tabindex="0"]'));
    else if(story?.hasVisibleCard())nodes.push(get('cleanMapStoryCard'));

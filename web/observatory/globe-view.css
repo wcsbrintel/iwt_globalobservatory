@@ -568,3 +568,10 @@
 .maptoolkit-copyright a{white-space:nowrap;text-decoration:underline;text-underline-offset:2px}
 .map-view-card[data-active-map-mode="map"][data-map-provider="maptoolkit"] .leaflet-control-attribution,.map-view-card[data-active-map-mode="globe"][data-globe-provider="maptoolkit"] .maplibregl-ctrl-attrib{margin-bottom:32px}
 @media(max-width:420px){.maptoolkit-required-credit{gap:4px;padding-inline:4px}.maptoolkit-copyright{font-size:10px}}
+
+/* Compact disclosure for the entire right-side control block; keep selected options intact. */
+.map-stage .clean-map-controls .clean-controls-collapse{position:static;align-self:flex-end;display:grid;place-items:center;width:30px;height:24px;min-height:0;padding:0;border:1px solid var(--pi-border);border-radius:5px;background:var(--pi-panel);color:var(--pi-text);font:500 15px/1 system-ui,sans-serif;cursor:pointer;box-shadow:none;opacity:.88;flex:none}
+.map-stage .clean-map-controls .clean-controls-collapse:hover,.map-stage .clean-map-controls .clean-controls-collapse:focus-visible{opacity:1}
+.map-stage .clean-map-controls .clean-controls-collapse[aria-expanded="true"]{border-color:var(--pi-border);box-shadow:none}
+.map-stage .clean-map-controls.controls-collapsed{width:max-content;gap:0;overflow:visible}
+.map-stage .clean-map-controls.controls-collapsed>:not(.clean-controls-collapse){display:none!important}
