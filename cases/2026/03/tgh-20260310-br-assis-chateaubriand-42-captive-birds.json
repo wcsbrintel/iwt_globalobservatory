@@ -35,7 +35,7 @@
   "route_audit_status": "NO_DOCUMENTED_ROUTE",
   "source_label": "www.iat.pr.gov.br",
   "source_url": "https://www.iat.pr.gov.br/Noticia/Operacao-entre-IAT-e-PCPR-resgata-42-aves-de-cativeiro-em-Assis-Chateaubriand",
-  "taxon_text": "42 aves silvestres; sete táxons reportados",
+  "taxon_text": "*Coryphospingus cucullatus*; *Sicalis flaveola*; *Molothrus bonariensis*; *Agelaioides badius*; *Patagioenas picazuro*; *Rauenia bonariensis*; *Myiopsitta monachus*; identificação pelo IAT; quantidades por espécie não informadas",
   "localization_schema_version": 1,
   "case_context_status": "PT_EN_ES_OSINT_REVIEWED",
   "source_reconciliation_status": "TG_H_MANIFEST_LOCALITY_DATE_SOURCE_REVIEW_2026_12_07",
@@ -45,7 +45,56 @@
   "image_status": "NOT_VALIDATED",
   "species_conservation_review": {
     "review_date": "2026-12-07",
-    "records": [],
+    "records": [
+      {
+        "name": "Coryphospingus cucullatus",
+        "identification_source": "https://www.iat.pr.gov.br/Noticia/Operacao-entre-IAT-e-PCPR-resgata-42-aves-de-cativeiro-em-Assis-Chateaubriand",
+        "iucn": "LC",
+        "iucn_source": "https://doi.org/10.15468/0qnb58",
+        "source": "https://doi.org/10.15468/0qnb58"
+      },
+      {
+        "name": "Sicalis flaveola",
+        "identification_source": "https://www.iat.pr.gov.br/Noticia/Operacao-entre-IAT-e-PCPR-resgata-42-aves-de-cativeiro-em-Assis-Chateaubriand",
+        "iucn": "LC",
+        "iucn_source": "https://doi.org/10.15468/0qnb58",
+        "source": "https://doi.org/10.15468/0qnb58"
+      },
+      {
+        "name": "Molothrus bonariensis",
+        "identification_source": "https://www.iat.pr.gov.br/Noticia/Operacao-entre-IAT-e-PCPR-resgata-42-aves-de-cativeiro-em-Assis-Chateaubriand",
+        "iucn": "LC",
+        "iucn_source": "https://doi.org/10.15468/0qnb58",
+        "source": "https://doi.org/10.15468/0qnb58"
+      },
+      {
+        "name": "Agelaioides badius",
+        "identification_source": "https://www.iat.pr.gov.br/Noticia/Operacao-entre-IAT-e-PCPR-resgata-42-aves-de-cativeiro-em-Assis-Chateaubriand",
+        "iucn": "LC",
+        "iucn_source": "https://datazone.birdlife.org/species/factsheet/greyish-baywing-agelaioides-badius",
+        "source": "https://datazone.birdlife.org/species/factsheet/greyish-baywing-agelaioides-badius"
+      },
+      {
+        "name": "Patagioenas picazuro",
+        "identification_source": "https://www.iat.pr.gov.br/Noticia/Operacao-entre-IAT-e-PCPR-resgata-42-aves-de-cativeiro-em-Assis-Chateaubriand",
+        "iucn": "LC",
+        "iucn_source": "https://doi.org/10.15468/0qnb58",
+        "source": "https://doi.org/10.15468/0qnb58"
+      },
+      {
+        "name": "Rauenia bonariensis",
+        "identification_source": "https://www.iat.pr.gov.br/Noticia/Operacao-entre-IAT-e-PCPR-resgata-42-aves-de-cativeiro-em-Assis-Chateaubriand"
+      },
+      {
+        "name": "Myiopsitta monachus",
+        "identification_source": "https://www.iat.pr.gov.br/Noticia/Operacao-entre-IAT-e-PCPR-resgata-42-aves-de-cativeiro-em-Assis-Chateaubriand",
+        "iucn": "LC",
+        "iucn_source": "https://doi.org/10.15468/0qnb58",
+        "source": "https://doi.org/10.15468/0qnb58",
+        "cites": "II",
+        "cites_source": "https://cites.org/eng/app/appendices.php"
+      }
+    ],
     "policy": "Atribuir status somente aos táxons identificados e às fontes verificadas; demais categorias IUCN/CITES/CMS não determinadas. Não presumir espécies a partir dos nomes populares."
   },
   "context_references": [
@@ -102,7 +151,7 @@
   "title_pt": "IAT e Polícia Civil apreendem 42 aves em cativeiro domiciliar sem documentação; incluem canário-da-terra, chupim, asa-de-telha, tico-tico-rei e caturrita.",
   "location_label_pt": "Assis Chateaubriand, Paraná, Brasil",
   "fauna_label_pt": "42 aves silvestres; sete táxons reportados",
-  "taxon_text_pt": "42 aves silvestres; sete táxons reportados",
+  "taxon_text_pt": "*Coryphospingus cucullatus*; *Sicalis flaveola*; *Molothrus bonariensis*; *Agelaioides badius*; *Patagioenas picazuro*; *Rauenia bonariensis*; *Myiopsitta monachus*; identificação pelo IAT; quantidades por espécie não informadas",
   "modal_label_pt": "Não informado",
   "quantity_label_pt": "42 indivíduos",
   "quantity_note_pt": "42 indivíduos",
@@ -114,7 +163,7 @@
   "title_en": "42 birds seized from illegal captivity in Assis Chateaubriand",
   "location_label_en": "Assis Chateaubriand, Paraná, Brazil",
   "fauna_label_en": "42 wild birds; seven reported taxa",
-  "taxon_text_en": "42 wild birds; seven reported taxa",
+  "taxon_text_en": "*Coryphospingus cucullatus*; *Sicalis flaveola*; *Molothrus bonariensis*; *Agelaioides badius*; *Patagioenas picazuro*; *Rauenia bonariensis*; *Myiopsitta monachus*; identified by IAT; quantities by species unreported",
   "modal_label_en": "Not reported",
   "quantity_label_en": "42 individuals",
   "quantity_note_en": "42 individuals",
@@ -126,7 +175,7 @@
   "title_es": "Incautan 42 aves en cautiverio irregular en Assis Chateaubriand",
   "location_label_es": "Assis Chateaubriand, Paraná, Brasil",
   "fauna_label_es": "42 aves silvestres; siete taxones reportados",
-  "taxon_text_es": "42 aves silvestres; siete taxones reportados",
+  "taxon_text_es": "*Coryphospingus cucullatus*; *Sicalis flaveola*; *Molothrus bonariensis*; *Agelaioides badius*; *Patagioenas picazuro*; *Rauenia bonariensis*; *Myiopsitta monachus*; identificación por IAT; cantidades por especie no informadas",
   "modal_label_es": "No informado",
   "quantity_label_es": "42 individuos",
   "quantity_note_es": "42 individuos",

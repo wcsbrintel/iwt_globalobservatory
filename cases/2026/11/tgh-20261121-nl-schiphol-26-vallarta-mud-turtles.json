@@ -51,7 +51,9 @@
         "iucn": "CR",
         "cites": "I",
         "source": "https://www.nvwa.nl/actueel/nieuws/2026/11/27/nvwa-neemt-zeer-zeldzame-schildpadden-in-beslag-op-schiphol",
-        "cites_source": "https://www.nvwa.nl/actueel/nieuws/2026/11/27/nvwa-neemt-zeer-zeldzame-schildpadden-in-beslag-op-schiphol"
+        "cites_source": "https://www.nvwa.nl/actueel/nieuws/2026/11/27/nvwa-neemt-zeer-zeldzame-schildpadden-in-beslag-op-schiphol",
+        "identification_source": "https://www.nvwa.nl/actueel/nieuws/2026/11/27/nvwa-neemt-zeer-zeldzame-schildpadden-in-beslag-op-schiphol",
+        "iucn_source": "https://www.nvwa.nl/actueel/nieuws/2026/11/27/nvwa-neemt-zeer-zeldzame-schildpadden-in-beslag-op-schiphol"
       }
     ],
     "policy": "Atribuir status somente aos táxons identificados e às fontes verificadas; demais categorias IUCN/CITES/CMS não determinadas. Não presumir espécies a partir dos nomes populares."

@@ -50,7 +50,9 @@
         "name": "Cichla pinima",
         "iucn": "LC",
         "source": "https://www.fishbase.org/summary/Cichla_pinima.html",
-        "note": "Identificação reportada; referência secundária da IUCN."
+        "note": "Identificação reportada; referência secundária da IUCN.",
+        "identification_source": "https://pescaecia.com.br/batalhao-ambiental-apreende-45-kg-de-tucunare-pinima-durante-fiscalizacao-em-feira-de-manaus/",
+        "iucn_source": "https://www.fishbase.org/summary/Cichla_pinima.html"
       }
     ],
     "policy": "Atribuir status somente aos táxons identificados e às fontes verificadas; demais categorias IUCN/CITES/CMS não determinadas. Não presumir espécies a partir dos nomes populares."

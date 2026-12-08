@@ -82,3 +82,9 @@ test('map and country summary count all 11 displayed events, not only six counta
  assert.equal(w.GlobeData.mappedRecords(data.slice(0,3),[]).length,3);
  assert.equal(w.GlobeData.mappedRecords([],official).length,1);
 });
+
+test('case species conservation reviews fill catalog gaps without replacing verified global entries',()=>{
+ const w={IbamaTaxonomy:{norm:s=>s.toLowerCase(),canonicalName:s=>s},ObservatoryConservationSeed:{schema_version:1,records:{}}};const c=vm.createContext({window:w});vm.runInContext(fs.readFileSync(path.join(root,'species-conservation.js'),'utf8'),c);const S=w.ObservatoryConservation;
+ S.ingestCaseReviews([{species_conservation_review:{records:[{name:'Kinosternon vogti',iucn:'CR',source:'https://example.org/redlist',cites:'I',cites_source:'https://example.org/cites'},{name:'Aves spp.',cites:'I',cites_source:'https://example.org/cites'}]}}]);
+ assert.equal(S.get('Kinosternon vogti').iucn.value,'CR');assert.equal(S.get('Kinosternon vogti').cites.values[0],'I');assert.equal(S.matches(['Kinosternon vogti'],'',{iucn:'CR',cites:'I',cms:''}),true);assert.equal(S.get('Aves spp.'),undefined);assert.equal(S.get('Kinosternon vogti').cms,undefined);
+});

@@ -35,7 +35,7 @@
   "route_audit_status": "NO_DOCUMENTED_ROUTE",
   "source_label": "bbksdajawatimur.id",
   "source_url": "https://bbksdajawatimur.id/1395-burung-diamankan-di-tanjung-perak-nyaris-separuh-ditemukan-mati",
-  "taxon_text": "Chloropsis sonnerati zosterops; Chloropsis cyanopogon cyanopogon; Loriculus galgulus; outras aves",
+  "taxon_text": "*Chloropsis sonnerati*; *Chloropsis cyanopogon*; *Loriculus galgulus*; identificação preliminar; demais aves não identificadas",
   "localization_schema_version": 1,
   "case_context_status": "PT_EN_ES_OSINT_REVIEWED",
   "source_reconciliation_status": "TG_H_MANIFEST_LOCALITY_DATE_SOURCE_REVIEW_2026_12_07",
@@ -49,20 +49,28 @@
       {
         "name": "Chloropsis sonnerati",
         "iucn": "EN",
-        "source": "https://www.iucnredlist.org/",
-        "note": "Referência condicional; identificação preliminar."
+        "source": "https://doi.org/10.15468/0qnb58",
+        "note": "Referência condicional; identificação preliminar.",
+        "identification_source": "https://bbksdajawatimur.id/1395-burung-diamankan-di-tanjung-perak-nyaris-separuh-ditemukan-mati",
+        "iucn_source": "https://doi.org/10.15468/0qnb58"
       },
       {
         "name": "Chloropsis cyanopogon",
         "iucn": "NT",
-        "source": "https://www.iucnredlist.org/",
-        "note": "Referência condicional; ficha específica pendente."
+        "source": "https://doi.org/10.15468/0qnb58",
+        "note": "Referência condicional; ficha específica pendente.",
+        "identification_source": "https://bbksdajawatimur.id/1395-burung-diamankan-di-tanjung-perak-nyaris-separuh-ditemukan-mati",
+        "iucn_source": "https://doi.org/10.15468/0qnb58"
       },
       {
         "name": "Loriculus galgulus",
         "cites": "II",
         "cites_source": "https://cites.org/eng/app/appendices.php",
-        "note": "Identificação preliminar."
+        "note": "Identificação preliminar.",
+        "identification_source": "https://bbksdajawatimur.id/1395-burung-diamankan-di-tanjung-perak-nyaris-separuh-ditemukan-mati",
+        "iucn": "LC",
+        "iucn_source": "https://doi.org/10.15468/0qnb58",
+        "source": "https://doi.org/10.15468/0qnb58"
       }
     ],
     "policy": "Atribuir status somente aos táxons identificados e às fontes verificadas; demais categorias IUCN/CITES/CMS não determinadas. Não presumir espécies a partir dos nomes populares."
@@ -133,7 +141,7 @@
   "title_pt": "Polícia e BBKSDA interceptam 1.395 aves em 70 caixas; 697 mortas e 698 vivas",
   "location_label_pt": "Porto Tanjung Perak, Surabaya, Indonésia",
   "fauna_label_pt": "Chloropsis sonnerati zosterops; Chloropsis cyanopogon cyanopogon; Loriculus galgulus; outras aves",
-  "taxon_text_pt": "Chloropsis sonnerati zosterops; Chloropsis cyanopogon cyanopogon; Loriculus galgulus; outras aves",
+  "taxon_text_pt": "*Chloropsis sonnerati*; *Chloropsis cyanopogon*; *Loriculus galgulus*; identificação preliminar; demais aves não identificadas",
   "modal_label_pt": "Marítimo",
   "quantity_label_pt": "1.395 aves (698 vivas; 697 mortas)",
   "quantity_note_pt": "1.395 aves (698 vivas; 697 mortas)",
@@ -145,7 +153,7 @@
   "title_en": "1,395 birds intercepted at Surabaya port",
   "location_label_en": "Porto Tanjung Perak, Surabaya, Indonesia",
   "fauna_label_en": "Chloropsis sonnerati zosterops; Chloropsis cyanopogon cyanopogon; Loriculus galgulus; other birds",
-  "taxon_text_en": "Chloropsis sonnerati zosterops; Chloropsis cyanopogon cyanopogon; Loriculus galgulus; other birds",
+  "taxon_text_en": "*Chloropsis sonnerati*; *Chloropsis cyanopogon*; *Loriculus galgulus*; preliminary identification; other birds unidentified",
   "modal_label_en": "Maritime",
   "quantity_label_en": "1,395 birds (698 alive; 697 dead)",
   "quantity_note_en": "1,395 birds (698 alive; 697 dead)",
@@ -157,7 +165,7 @@
   "title_es": "Interceptan 1.395 aves en el puerto de Surabaya",
   "location_label_es": "Porto Tanjung Perak, Surabaya, Indonesia",
   "fauna_label_es": "Chloropsis sonnerati zosterops; Chloropsis cyanopogon cyanopogon; Loriculus galgulus; otras aves",
-  "taxon_text_es": "Chloropsis sonnerati zosterops; Chloropsis cyanopogon cyanopogon; Loriculus galgulus; otras aves",
+  "taxon_text_es": "*Chloropsis sonnerati*; *Chloropsis cyanopogon*; *Loriculus galgulus*; identificación preliminar; demás aves no identificadas",
   "modal_label_es": "Marítimo",
   "quantity_label_es": "1.395 aves (698 vivas; 697 muertas)",
   "quantity_note_es": "1.395 aves (698 vivas; 697 muertas)",

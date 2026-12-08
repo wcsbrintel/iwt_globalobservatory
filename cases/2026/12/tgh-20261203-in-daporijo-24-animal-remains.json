@@ -37,7 +37,7 @@
   "route_audit_status": "NO_DOCUMENTED_ROUTE",
   "source_label": "demo.arunachaltimes.in",
   "source_url": "https://demo.arunachaltimes.in/article/wild-animal-carcasses-seized",
-  "taxon_text": "Mamíferos e aves; identificação jornalística de oito grupos",
+  "taxon_text": "*Hystrix indica*; *Paradoxurus hermaphroditus*; *Ratufa bicolor*; *Lophura leucomelanos*; *Arborophila rufogularis*; *Callosciurus erythraeus*; *Muntiacus muntjak*; esquilos-voadores sem identificação científica; nomes reportados, não periciados",
   "localization_schema_version": 1,
   "case_context_status": "PT_EN_ES_OSINT_REVIEWED",
   "source_reconciliation_status": "TG_H_MANIFEST_LOCALITY_DATE_SOURCE_REVIEW_2026_12_07",
@@ -47,7 +47,61 @@
   "image_status": "NOT_VALIDATED",
   "species_conservation_review": {
     "review_date": "2026-12-07",
-    "records": [],
+    "records": [
+      {
+        "name": "Hystrix indica",
+        "identification_source": "https://northeasttoday.in/northeast/arunachal-pradesh/arunachal-major-crackdown-on-illegal-wildlife-trade-in-daporijo-remains-of-24-wild-animals-seized/",
+        "iucn": "LC",
+        "iucn_source": "https://animaldiversity.org/accounts/Hystrix_indica/",
+        "source": "https://animaldiversity.org/accounts/Hystrix_indica/"
+      },
+      {
+        "name": "Paradoxurus hermaphroditus",
+        "identification_source": "https://northeasttoday.in/northeast/arunachal-pradesh/arunachal-major-crackdown-on-illegal-wildlife-trade-in-daporijo-remains-of-24-wild-animals-seized/",
+        "iucn": "LC",
+        "iucn_source": "https://animaldiversity.org/accounts/Paradoxurus_hermaphroditus/",
+        "source": "https://animaldiversity.org/accounts/Paradoxurus_hermaphroditus/",
+        "cites": "III",
+        "cites_source": "https://cites.org/sites/default/files/eng/app/2024/E-Appendices-2024-11-25.pdf",
+        "note": "India; check current listing before legal use"
+      },
+      {
+        "name": "Ratufa bicolor",
+        "identification_source": "https://northeasttoday.in/northeast/arunachal-pradesh/arunachal-major-crackdown-on-illegal-wildlife-trade-in-daporijo-remains-of-24-wild-animals-seized/",
+        "iucn": "NT",
+        "iucn_source": "https://www.mammaldiversity.org/taxon/1001607/",
+        "source": "https://www.mammaldiversity.org/taxon/1001607/",
+        "cites": "II",
+        "cites_source": "https://www.itis.gov/servlet/SingleRpt/SingleRpt?search_topic=TSN&search_value=632411",
+        "note": "Taxonomic split; Indian reported identification requires re-examination; Ratufa spp.; reported identification requires re-examination"
+      },
+      {
+        "name": "Lophura leucomelanos",
+        "identification_source": "https://northeasttoday.in/northeast/arunachal-pradesh/arunachal-major-crackdown-on-illegal-wildlife-trade-in-daporijo-remains-of-24-wild-animals-seized/"
+      },
+      {
+        "name": "Arborophila rufogularis",
+        "identification_source": "https://northeasttoday.in/northeast/arunachal-pradesh/arunachal-major-crackdown-on-illegal-wildlife-trade-in-daporijo-remains-of-24-wild-animals-seized/",
+        "iucn": "LC",
+        "iucn_source": "https://datazone.birdlife.org/site/factsheet/15090-doi-phukha",
+        "source": "https://datazone.birdlife.org/site/factsheet/15090-doi-phukha"
+      },
+      {
+        "name": "Callosciurus erythraeus",
+        "identification_source": "https://northeasttoday.in/northeast/arunachal-pradesh/arunachal-major-crackdown-on-illegal-wildlife-trade-in-daporijo-remains-of-24-wild-animals-seized/",
+        "iucn": "LC",
+        "iucn_source": "https://doi.org/10.1644/902.1",
+        "source": "https://doi.org/10.1644/902.1"
+      },
+      {
+        "name": "Muntiacus muntjak",
+        "identification_source": "https://northeasttoday.in/northeast/arunachal-pradesh/arunachal-major-crackdown-on-illegal-wildlife-trade-in-daporijo-remains-of-24-wild-animals-seized/",
+        "iucn": "LC",
+        "iucn_source": "https://animaldiversity.org/accounts/Muntiacus_muntjak/",
+        "source": "https://animaldiversity.org/accounts/Muntiacus_muntjak/",
+        "note": "Reported name; taxonomic delimitation in India requires review"
+      }
+    ],
     "policy": "Atribuir status somente aos táxons identificados e às fontes verificadas; demais categorias IUCN/CITES/CMS não determinadas. Não presumir espécies a partir dos nomes populares."
   },
   "context_references": [
@@ -104,7 +158,7 @@
   "title_pt": "Fiscalização apreende restos de 24 animais de oito grupos taxonômicos em mercado de Daporijo",
   "location_label_pt": "Mercado de Daporijo, Arunachal Pradesh, Índia",
   "fauna_label_pt": "Mamíferos e aves; identificação jornalística de oito grupos",
-  "taxon_text_pt": "Mamíferos e aves; identificação jornalística de oito grupos",
+  "taxon_text_pt": "*Hystrix indica*; *Paradoxurus hermaphroditus*; *Ratufa bicolor*; *Lophura leucomelanos*; *Arborophila rufogularis*; *Callosciurus erythraeus*; *Muntiacus muntjak*; esquilos-voadores sem identificação científica; nomes reportados, não periciados",
   "modal_label_pt": "Comércio local",
   "quantity_label_pt": "Restos de 24 animais; não vivos",
   "quantity_note_pt": "Restos de 24 animais; não vivos",
@@ -116,7 +170,7 @@
   "title_en": "Remains of 24 wild animals seized at Daporijo market",
   "location_label_en": "Mercado de Daporijo, Arunachal Pradesh, India",
   "fauna_label_en": "Mammals and birds; eight reported taxonomic groups",
-  "taxon_text_en": "Mammals and birds; eight reported taxonomic groups",
+  "taxon_text_en": "*Hystrix indica*; *Paradoxurus hermaphroditus*; *Ratufa bicolor*; *Lophura leucomelanos*; *Arborophila rufogularis*; *Callosciurus erythraeus*; *Muntiacus muntjak*; flying squirrels not scientifically identified; reported names, not forensic IDs",
   "modal_label_en": "Local trade",
   "quantity_label_en": "Remains of 24 animals; not live",
   "quantity_note_en": "Remains of 24 animals; not live",
@@ -128,7 +182,7 @@
   "title_es": "Incautan restos de 24 animales silvestres en el mercado de Daporijo",
   "location_label_es": "Mercado de Daporijo, Arunachal Pradesh, India",
   "fauna_label_es": "Mamíferos y aves; ocho grupos taxonómicos reportados",
-  "taxon_text_es": "Mamíferos y aves; ocho grupos taxonómicos reportados",
+  "taxon_text_es": "*Hystrix indica*; *Paradoxurus hermaphroditus*; *Ratufa bicolor*; *Lophura leucomelanos*; *Arborophila rufogularis*; *Callosciurus erythraeus*; *Muntiacus muntjak*; ardillas voladoras sin identificación científica; nombres reportados, sin peritaje",
   "modal_label_es": "Comercio local",
   "quantity_label_es": "Restos de 24 animales; no vivos",
   "quantity_note_es": "Restos de 24 animales; no vivos",

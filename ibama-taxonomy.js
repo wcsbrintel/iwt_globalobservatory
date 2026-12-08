@@ -39,6 +39,7 @@ function osintCatalog(rows,known=new Set()){
  for(const e of rows)for(const n of markedNames(e.taxon_text||e.taxon))genera.add(n.split(' ')[0].toLowerCase());
  for(const e of rows){
   const raw=String(e.taxon_text||e.taxon||''),found=new Set(markedNames(raw));
+  for(const v of e.species_conservation_review?.records||[])if(typeof v?.name==='string'&&/^([A-Z][a-z]+) [a-z][a-z-]+$/.test(v.name)&&raw.replace(/\*/g,'').includes(v.name))found.add(v.name);
   // Unmarked names are recovered only with corroborated genera, not arbitrary two-word phrases.
   for(const m of raw.replace(/\*[^*\r\n]+\*/g,' ').matchAll(/\b([A-Z][a-z]+|[A-Z]{2,})\s+([a-z][a-z-]+|[A-Z]{2,})\b/g)){
    const before=raw; // The marked parser handles explicit uncertain IDs separately.
