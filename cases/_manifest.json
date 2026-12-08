@@ -2,7 +2,7 @@
   "store_schema": 1,
   "source_file": "cases.json",
   "source_sha256": "a55bb9b4069ee6071a859cc47f4ee410a4c8325eac53ba5937b24af433f1d349",
-  "record_count": 1753,
+  "record_count": 1767,
   "top_level": "object",
   "records_key": "cases",
   "passthrough": {
@@ -2293,7 +2293,21 @@
     "2026/01/tgh-20260107-br-itapetininga-ten-captive-birds.json",
     "2026/11/tgh-20261122-au-arafura-solander-shark-products-tuna.json",
     "2026/11/tgh-20261125-br-morrinhos-21-captive-birds.json",
-    "2026/12/tgh-20261201-in-gaya-31-live-turtles.json"
+    "2026/12/tgh-20261201-in-gaya-31-live-turtles.json",
+    "2026/03/tgh-20260310-br-assis-chateaubriand-42-captive-birds.json",
+    "2026/03/tgh-20260310-br-casa-branca-21-captive-birds.json",
+    "2026/03/tgh-20260325-br-guaratingueta-six-captive-birds.json",
+    "2026/11/tgh-20261121-nl-schiphol-26-vallarta-mud-turtles.json",
+    "2026/11/tgh-20261122-br-vila-velha-aribiri-14-wild-birds.json",
+    "2026/12/tgh-20261202-br-manaus-moderna-15-cichla-pinima.json",
+    "2026/12/tgh-20261202-br-sao-bernardo-vila-marchi-36-wild-birds.json",
+    "2026/12/tgh-20261203-ec-quito-cotocollao-20-animals.json",
+    "2026/12/tgh-20261203-es-bilbao-azal-105-wildlife-items.json",
+    "2026/12/tgh-20261203-in-daporijo-24-animal-remains.json",
+    "2026/12/tgh-20261205-id-surabaya-135-songbirds.json",
+    "2026/12/tgh-20261205-id-surabaya-1395-birds.json",
+    "2026/12/tgh-20261206-br-salvador-lobato-90-wild-birds.json",
+    "2026/12/tgh-20261206-es-bizkaia-rib-tool-98-ivory-pieces.json"
   ],
-  "compiled_sha256": "2a37ac9480f80dc4e9ff9a083e4bb0a8503f490195d1ae4b3c50b5cd84c0388b"
+  "compiled_sha256": "ce2f75d5d2f9bb97c0b9c53377481e5e428c722d4cbc4f5cb0d1d69593585959"
 }
