@@ -1,0 +1,126 @@
+{
+  "id": "tgh-20261201-id-lebak-3726-lobster-juveniles",
+  "tgh_record_id": "TG-H-PEND-20261201-AS-ID-BANTEN-BBL3726-001",
+  "status": "VALIDATED",
+  "country": "Indonésia",
+  "country_code": "ID",
+  "region": "Ásia",
+  "event_date": "2026-12-01",
+  "event_end_date": null,
+  "event_date_precision": "day",
+  "publication_date": "2026-12-01",
+  "publication_date_precision": "day",
+  "date_role": "event_and_publication",
+  "coordinates": {
+    "lat": -6.65,
+    "lon": 106
+  },
+  "coordinate_precision": "locality_reference_generalized",
+  "georeference_method": "approximate_locality_reference",
+  "is_exact_seizure_position": false,
+  "fauna_groups_aggregated": [
+    "Crustáceos"
+  ],
+  "modal_primary": "Terrestre",
+  "quantity_count": 3726,
+  "quantity_kind": "animals",
+  "quantity_qualifier": "exact",
+  "quantity_by_group": {
+    "Crustáceos": 3726
+  },
+  "quantity_unassigned": 0,
+  "aggregate_operation": false,
+  "exclude_from_totals": true,
+  "trafficking_evidence_level": "SUSPECTED_TRAFFICKING_NO_CONFIRMED_SALE",
+  "route_audit_status": "NO_DOCUMENTED_ROUTE",
+  "source_label": "karantinaindonesia.go.id",
+  "source_url": "https://karantinaindonesia.go.id/berita/3726-benih-bening-lobster-diamankan-karantina-banten-turut-perkuat-pengawasan-sumber-daya-hayati",
+  "taxon_text": "Juvenis de lagosta; espécie não informada",
+  "localization_schema_version": 1,
+  "case_context_status": "PT_EN_ES_OSINT_REVIEWED",
+  "source_reconciliation_status": "TG_H_SOURCE_REOPENED_MANIFEST_REVIEW_2026_12_08",
+  "ingestion_batch": "TG-H-2026-12-08-FINAL",
+  "image_url": null,
+  "image_source_url": null,
+  "image_status": "NOT_VALIDATED",
+  "species_conservation_review": {
+    "review_date": "2026-12-08",
+    "records": [],
+    "policy": "Documented statuses only; provisional identity noted; no status inferred for unidentified material."
+  },
+  "context_references": [
+    {
+      "id": "O",
+      "type": "case_source",
+      "label": "[O]",
+      "url": "https://karantinaindonesia.go.id/berita/3726-benih-bening-lobster-diamankan-karantina-banten-turut-perkuat-pengawasan-sumber-daya-hayati"
+    },
+    {
+      "id": "S",
+      "type": "scientific_source",
+      "label": "[S]",
+      "url": "https://doi.org/10.1007/s10344-025-01990-9"
+    },
+    {
+      "id": "I",
+      "type": "institutional_source",
+      "label": "[I]",
+      "url": "https://drive.google.com/file/d/1yGo2drjUdOnXhE4RFfYwv5mEIya9Z_g1/view?usp=drivesdk"
+    },
+    {
+      "id": "T",
+      "type": "technical_source",
+      "label": "[T]",
+      "url": "https://banten.bpk.go.id/pemerintah-daerah/kabupaten-lebak-2/"
+    }
+  ],
+  "context_evidence_audit": {
+    "review_date": "2026-12-08",
+    "categories_present": [
+      "O",
+      "S",
+      "I",
+      "T"
+    ],
+    "no_forced_references": true,
+    "no_route_inference": true,
+    "trade_not_proven": true,
+    "source_case_notes": "Confronto nominal com manifesto; auditoria semântica integral pendente. Coordenadas aproximadas. Ressalvas na contextualização."
+  },
+  "title_pt": "3.726 juvenis de lagosta recolhidos em Lebak",
+  "location_label_pt": "Kabupaten Lebak, Banten",
+  "fauna_label_pt": "Juvenis de lagosta; espécie não informada",
+  "taxon_text_pt": "Juvenis de lagosta; espécie não informada",
+  "modal_label_pt": "Terrestre",
+  "quantity_label_pt": "3726 indivíduos",
+  "quantity_note_pt": "3726 indivíduos",
+  "geographic_note_pt": "Referência aproximada da localidade; não posição exata.",
+  "card_text_pt": "Autoridades recolhem 3.726 juvenis; suspeita de saída da província sob investigação.",
+  "context_pt": "[O] Autoridades recolhem 3.726 juvenis; suspeita de saída da província sob investigação. A autoridade confirma recolhimento e 20 amostras incluídas no total. Ausência de licença, comprador e destino não demonstrados. Ponto representa o distrito, não a abordagem.\n\n[S | CONTEXTO CIENTÍFICO] No acervo científico do Observatório, o estudo “A review of the threat of unsustainable wildlife trade to global biodiversity and society” (2025) apresenta o seguinte resultado de pesquisa: Revisa motivações, hotspots e consequências do comércio insustentável de fauna para biodiversidade, bem-estar animal, saúde pública e estabilidade social. Propõe prioridades para legislação, financiamento e pesquisa. A relação com esta apreensão é apenas temática: o estudo não identifica os indivíduos, o fornecedor, os compradores, o trajeto ou uma rede associada ao fato examinado.\n\n[I | CONTEXTO INSTITUCIONAL] O documento “Policy brief WCS — setembro de 2025”, do repositório institucional WCS Brasil, oferece contexto de políticas, normas e respostas ao crime ambiental dentro de seu escopo. Não constitui laudo desta ocorrência nem prova independente de comércio, procedência, licenciamento, associação criminosa ou enquadramento legal definitivo.\n\n[TG-H | LIMITES DA INFERÊNCIA] A constatação factual permanece restrita às fontes [O]. Referências [S] e [I] não convertem guarda, captura ou transporte irregular em tráfico comercial sem evidência direta. Preservar as quantidades e as datas registradas, não inventar rotas e manter a validação editorial e a deduplicação semântica pendentes.",
+  "route_audit_note_pt": "Sem rota confirmada.",
+  "references_text_pt": "[O] https://karantinaindonesia.go.id/berita/3726-benih-bening-lobster-diamankan-karantina-banten-turut-perkuat-pengawasan-sumber-daya-hayati ; [S] https://doi.org/10.1007/s10344-025-01990-9 ; [I] https://drive.google.com/file/d/1yGo2drjUdOnXhE4RFfYwv5mEIya9Z_g1/view?usp=drivesdk ; [T] https://banten.bpk.go.id/pemerintah-daerah/kabupaten-lebak-2/",
+  "title_en": "3,726 lobster juveniles intercepted in Lebak",
+  "location_label_en": "Kabupaten Lebak, Banten",
+  "fauna_label_en": "Lobster juveniles; species unreported",
+  "taxon_text_en": "Lobster juveniles; species unreported",
+  "modal_label_en": "Land",
+  "quantity_label_en": "3726 individuals",
+  "quantity_note_en": "3726 individuals",
+  "geographic_note_en": "Approximate locality reference; not exact position.",
+  "card_text_en": "Authorities intercept 3,726 juveniles; suspected removal from the province under investigation.",
+  "context_en": "[O] Authorities intercept 3,726 juveniles; suspected removal from the province under investigation. Authority confirms interception and 20 samples included in the total. Permit status, buyer and destination not established. Point represents district, not interception site.\n\n[S | SCIENTIFIC CONTEXT] The Observatory's scientific collection includes “A review of the threat of unsustainable wildlife trade to global biodiversity and society” (2025). Its research summary states: Reviews motivations, hotspots and consequences of unsustainable wildlife trade for biodiversity, animal welfare, public health and social stability. It proposes priorities for legislation, financing and research. This is thematic background only: the study does not identify the specimens, suppliers, buyers, movements, or an alleged network in this individual incident.\n\n[I | INSTITUTIONAL CONTEXT] “WCS policy brief — September 2025”, held in WCS Brazil's institutional collection, provides background on environmental-crime policy, regulation, and responses within the document's scope. It is not a forensic report on this event and does not independently establish trade, provenance, permits, organized networks, or a final legal classification.\n\n[TG-H | EVIDENCE LIMITS] The event-level findings remain confined to [O] sources. [S] and [I] do not turn unlawful possession, capture or carriage into proven commercial trafficking without direct evidence. Preserve reported quantities and dates, infer no routes, and retain pending editorial review and semantic deduplication.",
+  "route_audit_note_en": "No confirmed route.",
+  "references_text_en": "[O] https://karantinaindonesia.go.id/berita/3726-benih-bening-lobster-diamankan-karantina-banten-turut-perkuat-pengawasan-sumber-daya-hayati ; [S] https://doi.org/10.1007/s10344-025-01990-9 ; [I] https://drive.google.com/file/d/1yGo2drjUdOnXhE4RFfYwv5mEIya9Z_g1/view?usp=drivesdk ; [T] https://banten.bpk.go.id/pemerintah-daerah/kabupaten-lebak-2/",
+  "title_es": "3.726 juveniles de langosta interceptados en Lebak",
+  "location_label_es": "Kabupaten Lebak, Banten",
+  "fauna_label_es": "Juveniles de langosta; especie no indicada",
+  "taxon_text_es": "Juveniles de langosta; especie no indicada",
+  "modal_label_es": "Terrestre",
+  "quantity_label_es": "3726 individuos",
+  "quantity_note_es": "3726 individuos",
+  "geographic_note_es": "Referencia aproximada de localidad; no posición exacta.",
+  "card_text_es": "Autoridades interceptan 3.726 juveniles; presunta salida provincial bajo investigación.",
+  "context_es": "[O] Autoridades interceptan 3.726 juveniles; presunta salida provincial bajo investigación. Autoridad confirma intervención y 20 muestras incluidas en el total. Permiso, comprador y destino no demostrados. Punto representa distrito, no lugar de intervención.\n\n[S | CONTEXTO CIENTÍFICO] El acervo científico del Observatorio incluye “A review of the threat of unsustainable wildlife trade to global biodiversity and society” (2025). Su resumen de investigación señala: Revisa motivaciones, focos y consecuencias del comercio insostenible de fauna para biodiversidad, bienestar animal, salud pública y estabilidad social. Propone prioridades para legislación, financiación e investigación. Es solamente contexto temático: el estudio no identifica ejemplares, proveedores, compradores, trayectos ni una red vinculada con este hecho.\n\n[I | CONTEXTO INSTITUCIONAL] “Informe de políticas WCS — septiembre de 2025”, disponible en el repositorio institucional de WCS Brasil, aporta contexto sobre políticas, normas y respuestas al delito ambiental dentro de su ámbito. No constituye peritaje del caso ni prueba independiente de venta, origen, permisos, redes o calificación jurídica definitiva.\n\n[TG-H | LÍMITES DE INFERENCIA] Los hechos del caso se limitan a las fuentes [O]. Las referencias [S] e [I] no convierten tenencia, captura o transporte irregular en tráfico comercial comprobado sin prueba directa. Conservar cantidades y fechas, no inventar rutas y mantener pendientes la revisión editorial y la deduplicación semántica.",
+  "route_audit_note_es": "Sin ruta confirmada.",
+  "references_text_es": "[O] https://karantinaindonesia.go.id/berita/3726-benih-bening-lobster-diamankan-karantina-banten-turut-perkuat-pengawasan-sumber-daya-hayati ; [S] https://doi.org/10.1007/s10344-025-01990-9 ; [I] https://drive.google.com/file/d/1yGo2drjUdOnXhE4RFfYwv5mEIya9Z_g1/view?usp=drivesdk ; [T] https://banten.bpk.go.id/pemerintah-daerah/kabupaten-lebak-2/"
+}

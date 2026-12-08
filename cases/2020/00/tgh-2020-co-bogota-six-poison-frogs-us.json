@@ -1,0 +1,135 @@
+{
+  "id": "tgh-2020-co-bogota-six-poison-frogs-us",
+  "tgh_record_id": "TG-H-PEND-20261203-US-CO-OO-008",
+  "status": "VALIDATED",
+  "country": "Colômbia",
+  "country_code": "CO",
+  "region": "Américas",
+  "event_date": "2020",
+  "event_end_date": null,
+  "event_date_precision": "year",
+  "publication_date": "2024",
+  "publication_date_precision": "year",
+  "date_role": "event_and_publication",
+  "coordinates": {
+    "lat": 4.7016,
+    "lon": -74.1469
+  },
+  "coordinate_precision": "locality_reference_generalized",
+  "georeference_method": "approximate_locality_reference",
+  "is_exact_seizure_position": false,
+  "fauna_groups_aggregated": [
+    "Anfíbios"
+  ],
+  "modal_primary": "Aéreo",
+  "quantity_count": 6,
+  "quantity_kind": "animals",
+  "quantity_qualifier": "exact",
+  "quantity_by_group": {
+    "Anfíbios": 6
+  },
+  "quantity_unassigned": 0,
+  "aggregate_operation": false,
+  "exclude_from_totals": false,
+  "trafficking_evidence_level": "DIRECT_OR_INVESTIGATED_COMMERCIAL_INTENT",
+  "route_audit_status": "DOCUMENTED_ITINERARY_NO_NEW_ROUTE_FILE",
+  "source_label": "www.traffic.org",
+  "source_url": "https://www.traffic.org/site/assets/files/25935/trafico_ilegal_de_vida_silvestre_en_colombia_october_24_2024-2.pdf",
+  "taxon_text": "3 *Oophaga histrionica*; 3 *Oophaga lehmanni*",
+  "localization_schema_version": 1,
+  "case_context_status": "PT_EN_ES_OSINT_REVIEWED",
+  "source_reconciliation_status": "TG_H_SOURCE_REOPENED_MANIFEST_REVIEW_2026_12_08",
+  "ingestion_batch": "TG-H-2026-12-08-FINAL",
+  "image_url": null,
+  "image_source_url": null,
+  "image_status": "NOT_VALIDATED",
+  "species_conservation_review": {
+    "review_date": "2026-12-08",
+    "records": [
+      {
+        "name": "Oophaga histrionica",
+        "iucn": "CR",
+        "iucn_source": "https://doi.org/10.15468/0qnb58"
+      },
+      {
+        "name": "Oophaga lehmanni",
+        "iucn": "CR",
+        "iucn_source": "https://doi.org/10.15468/0qnb58"
+      }
+    ],
+    "policy": "Documented statuses only; provisional identity noted; no status inferred for unidentified material."
+  },
+  "context_references": [
+    {
+      "id": "O",
+      "type": "case_source",
+      "label": "[O]",
+      "url": "https://www.traffic.org/site/assets/files/25935/trafico_ilegal_de_vida_silvestre_en_colombia_october_24_2024-2.pdf"
+    },
+    {
+      "id": "O",
+      "type": "case_source",
+      "label": "[O]",
+      "url": "https://www.traffic.org/site/assets/files/25935/report-on-wildlife-trafficking-in-colombia_1.pdf"
+    },
+    {
+      "id": "O",
+      "type": "case_source",
+      "label": "[O]",
+      "url": "https://doi.org/10.1111/csp2.13283"
+    },
+    {
+      "id": "I",
+      "type": "institutional_source",
+      "label": "[I]",
+      "url": "https://drive.google.com/file/d/1yGo2drjUdOnXhE4RFfYwv5mEIya9Z_g1/view?usp=drivesdk"
+    }
+  ],
+  "context_evidence_audit": {
+    "review_date": "2026-12-08",
+    "categories_present": [
+      "O",
+      "I"
+    ],
+    "no_forced_references": true,
+    "no_route_inference": true,
+    "trade_not_proven": false,
+    "source_case_notes": "Confronto nominal com manifesto; auditoria semântica integral pendente. Coordenadas aproximadas. Ressalvas na contextualização."
+  },
+  "title_pt": "Seis dendrobatídeos interceptados em Bogotá",
+  "location_label_pt": "Aeroporto El Dorado, Bogotá",
+  "fauna_label_pt": "3 *Oophaga histrionica*; 3 *Oophaga lehmanni*",
+  "taxon_text_pt": "3 *Oophaga histrionica*; 3 *Oophaga lehmanni*",
+  "modal_label_pt": "Aéreo",
+  "quantity_label_pt": "6 indivíduos",
+  "quantity_note_pt": "6 indivíduos",
+  "geographic_note_pt": "Referência aproximada da localidade; não posição exata.",
+  "card_text_pt": "Relatório TRAFFIC registra seis rãs em remessa destinada aos EUA em 2020.",
+  "context_pt": "[O] Relatório TRAFFIC registra seis rãs em remessa destinada aos EUA em 2020. Tabela 6 do relatório TRAFFIC, ano 2020, seis espécimes em encomenda. Destino pretendido EUA; não confirma chegada. Dia e mês desconhecidos. Consulta ao trecho indexado; PDF integral não abriu.\n\n[S | CONTEXTO CIENTÍFICO] No acervo científico do Observatório, o estudo “Navigating access and benefit sharing in international trade of endemic species: The case of Colombia's poison frogs (Dendrobatidae)” (2025) apresenta o seguinte resultado de pesquisa: Analisa o comércio internacional de dendrobatídeos endêmicos da Colômbia, incluindo rastreabilidade, estoques fundadores de origem incerta e repartição de benefícios. Discute como a legalização parcial reconfigurou o mercado sem eliminar riscos de origem ilegal. A relação com esta apreensão é apenas temática: o estudo não identifica os indivíduos, o fornecedor, os compradores, o trajeto ou uma rede associada ao fato examinado.\n\n[I | CONTEXTO INSTITUCIONAL] O documento “Policy brief WCS — setembro de 2025”, do repositório institucional WCS Brasil, oferece contexto de políticas, normas e respostas ao crime ambiental dentro de seu escopo. Não constitui laudo desta ocorrência nem prova independente de comércio, procedência, licenciamento, associação criminosa ou enquadramento legal definitivo.\n\n[TG-H | LIMITES DA INFERÊNCIA] A constatação factual permanece restrita às fontes [O]. Referências [S] e [I] não convertem guarda, captura ou transporte irregular em tráfico comercial sem evidência direta. Preservar as quantidades e as datas registradas, não inventar rotas e manter a validação editorial e a deduplicação semântica pendentes. Trata-se de ocorrência histórica: a data de descoberta na triagem não substitui a data do fato.",
+  "route_audit_note_pt": "Bogotá → EUA, destino pretendido; sem confirmação de chegada.",
+  "references_text_pt": "[O] https://www.traffic.org/site/assets/files/25935/trafico_ilegal_de_vida_silvestre_en_colombia_october_24_2024-2.pdf ; [O] https://www.traffic.org/site/assets/files/25935/report-on-wildlife-trafficking-in-colombia_1.pdf ; [O] https://doi.org/10.1111/csp2.13283 ; [I] https://drive.google.com/file/d/1yGo2drjUdOnXhE4RFfYwv5mEIya9Z_g1/view?usp=drivesdk",
+  "title_en": "Six poison frogs intercepted in Bogotá",
+  "location_label_en": "Aeroporto El Dorado, Bogotá",
+  "fauna_label_en": "3 *Oophaga histrionica*; 3 *Oophaga lehmanni*",
+  "taxon_text_en": "3 *Oophaga histrionica*; 3 *Oophaga lehmanni*",
+  "modal_label_en": "Air",
+  "quantity_label_en": "6 individuals",
+  "quantity_note_en": "6 individuals",
+  "geographic_note_en": "Approximate locality reference; not exact position.",
+  "card_text_en": "TRAFFIC reports six frogs in a US-bound parcel intercepted in 2020.",
+  "context_en": "[O] TRAFFIC reports six frogs in a US-bound parcel intercepted in 2020. TRAFFIC Table 6, year 2020, six specimens in a parcel. Intended US destination; arrival not confirmed. Day and month unknown. Indexed extract consulted; full PDF unavailable.\n\n[S | SCIENTIFIC CONTEXT] The Observatory's scientific collection includes “Navigating access and benefit sharing in international trade of endemic species: The case of Colombia's poison frogs (Dendrobatidae)” (2025). Its research summary states: Examines international trade in Colombian endemic poison frogs, including traceability, founder stocks of uncertain origin and benefit sharing. It shows how partial legalization reshaped the market without eliminating risks of illegally sourced animals. This is thematic background only: the study does not identify the specimens, suppliers, buyers, movements, or an alleged network in this individual incident.\n\n[I | INSTITUTIONAL CONTEXT] “WCS policy brief — September 2025”, held in WCS Brazil's institutional collection, provides background on environmental-crime policy, regulation, and responses within the document's scope. It is not a forensic report on this event and does not independently establish trade, provenance, permits, organized networks, or a final legal classification.\n\n[TG-H | EVIDENCE LIMITS] The event-level findings remain confined to [O] sources. [S] and [I] do not turn unlawful possession, capture or carriage into proven commercial trafficking without direct evidence. Preserve reported quantities and dates, infer no routes, and retain pending editorial review and semantic deduplication. This is a historical incident; its rediscovery date does not replace the event date.",
+  "route_audit_note_en": "Bogotá → USA, intended destination; arrival unconfirmed.",
+  "references_text_en": "[O] https://www.traffic.org/site/assets/files/25935/trafico_ilegal_de_vida_silvestre_en_colombia_october_24_2024-2.pdf ; [O] https://www.traffic.org/site/assets/files/25935/report-on-wildlife-trafficking-in-colombia_1.pdf ; [O] https://doi.org/10.1111/csp2.13283 ; [I] https://drive.google.com/file/d/1yGo2drjUdOnXhE4RFfYwv5mEIya9Z_g1/view?usp=drivesdk",
+  "title_es": "Seis dendrobátidos interceptados en Bogotá",
+  "location_label_es": "Aeroporto El Dorado, Bogotá",
+  "fauna_label_es": "3 *Oophaga histrionica*; 3 *Oophaga lehmanni*",
+  "taxon_text_es": "3 *Oophaga histrionica*; 3 *Oophaga lehmanni*",
+  "modal_label_es": "Aéreo",
+  "quantity_label_es": "6 individuos",
+  "quantity_note_es": "6 individuos",
+  "geographic_note_es": "Referencia aproximada de localidad; no posición exacta.",
+  "card_text_es": "TRAFFIC registra seis ranas en envío hacia EE. UU. interceptado en 2020.",
+  "context_es": "[O] TRAFFIC registra seis ranas en envío hacia EE. UU. interceptado en 2020. Tabla 6 de TRAFFIC, año 2020, seis ejemplares en encomienda. Destino previsto EE. UU.; llegada no confirmada. Día y mes desconocidos. Extracto indexado consultado; PDF completo no accesible.\n\n[S | CONTEXTO CIENTÍFICO] El acervo científico del Observatorio incluye “Navigating access and benefit sharing in international trade of endemic species: The case of Colombia's poison frogs (Dendrobatidae)” (2025). Su resumen de investigación señala: Examina el comercio internacional de dendrobátidos endémicos de Colombia, incluida la trazabilidad, poblaciones fundadoras de origen incierto y distribución de beneficios. Muestra cómo la legalización parcial reconfiguró el mercado sin eliminar riesgos de origen ilegal. Es solamente contexto temático: el estudio no identifica ejemplares, proveedores, compradores, trayectos ni una red vinculada con este hecho.\n\n[I | CONTEXTO INSTITUCIONAL] “Informe de políticas WCS — septiembre de 2025”, disponible en el repositorio institucional de WCS Brasil, aporta contexto sobre políticas, normas y respuestas al delito ambiental dentro de su ámbito. No constituye peritaje del caso ni prueba independiente de venta, origen, permisos, redes o calificación jurídica definitiva.\n\n[TG-H | LÍMITES DE INFERENCIA] Los hechos del caso se limitan a las fuentes [O]. Las referencias [S] e [I] no convierten tenencia, captura o transporte irregular en tráfico comercial comprobado sin prueba directa. Conservar cantidades y fechas, no inventar rutas y mantener pendientes la revisión editorial y la deduplicación semántica. Es un hecho histórico: la fecha de redescubrimiento no sustituye la fecha de ocurrencia.",
+  "route_audit_note_es": "Bogotá → EE. UU., destino previsto; llegada no confirmada.",
+  "references_text_es": "[O] https://www.traffic.org/site/assets/files/25935/trafico_ilegal_de_vida_silvestre_en_colombia_october_24_2024-2.pdf ; [O] https://www.traffic.org/site/assets/files/25935/report-on-wildlife-trafficking-in-colombia_1.pdf ; [O] https://doi.org/10.1111/csp2.13283 ; [I] https://drive.google.com/file/d/1yGo2drjUdOnXhE4RFfYwv5mEIya9Z_g1/view?usp=drivesdk"
+}
