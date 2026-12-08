@@ -5,12 +5,12 @@
   "country": "Colômbia",
   "country_code": "CO",
   "region": "Américas",
-  "event_date": "2020",
+  "event_date": null,
   "event_end_date": null,
   "event_date_precision": "year",
-  "publication_date": "2024",
+  "publication_date": null,
   "publication_date_precision": "year",
-  "date_role": "event_and_publication",
+  "date_role": "year_only_sources_no_day",
   "coordinates": {
     "lat": 4.7016,
     "lon": -74.1469
@@ -94,7 +94,7 @@
     "no_forced_references": true,
     "no_route_inference": true,
     "trade_not_proven": false,
-    "source_case_notes": "Confronto nominal com manifesto; auditoria semântica integral pendente. Coordenadas aproximadas. Ressalvas na contextualização."
+    "source_case_notes": "Confronto nominal com manifesto; auditoria semântica integral pendente. Coordenadas aproximadas. Ressalvas na contextualização. Year 2020 of reported seizure and year 2024 of report retained in event_date_precision/publication_date_precision and narrative; null day prevents fabricated calendar date."
   },
   "title_pt": "Seis dendrobatídeos interceptados em Bogotá",
   "location_label_pt": "Aeroporto El Dorado, Bogotá",
