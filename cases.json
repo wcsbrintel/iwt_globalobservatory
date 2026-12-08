@@ -1,6 +1,6 @@
 {
   "schema_version": "1.2",
-  "migration_status": "LIVE_GITHUB_DATA_1775_CASES",
+  "migration_status": "LIVE_GITHUB_DATA_1781_CASES",
   "source_site": {
     "name": "Observatório Global de Tráfico de Animais",
     "live_url": "https://wildlife-trafficking-dashboard.wcs-associa-6434.chatgpt.site",
@@ -10,7 +10,7 @@
   },
   "extracted_from_site_projection_at": "2026-09-22T00:00:00Z",
   "warning": "All 376 records use validated/source-reconciled case structures. PT/EN/ES fields, geodata, structured quantities and route safeguards are maintained. The 2026 sparse-country North Africa/Horn/Levant batch was ingested after full-base deduplication; source quantity discrepancies are preserved explicitly and routes are only rendered where documentary evidence supports them.",
-  "count": 1775,
+  "count": 1781,
   "reconstructed_at": "2026-09-22T08:12:00Z",
   "reconstruction_batches": [
     {
@@ -368,7 +368,7 @@
     "aggregate_flags_reviewed": true,
     "structured_quantities": true,
     "image_source_linkage_new_batch": true,
-    "updated_at": "2026-12-08T04:44:59Z",
+    "updated_at": "2026-12-08T04:56:54Z",
     "latest_ingestion_audit": "audits/2026-10-10-resume-59fd17b.json",
     "note": "Historical audit coverage remains 383 records; the linked latest ingestion audit covers the 28 additions, duplicate merge, date correction and whole-feed structural/UI validation.",
     "last_full_audit_at": "2026-10-10T11:32:58Z"
@@ -532,8 +532,8 @@
       "added_at": "2026-10-10T11:32:58Z"
     }
   ],
-  "updated_at": "2026-12-08T04:44:59Z",
-  "feed_updated_at": "2026-12-08T04:44:59Z",
+  "updated_at": "2026-12-08T04:56:54Z",
+  "feed_updated_at": "2026-12-08T04:56:54Z",
   "cases": [
     {
       "id": "2026-09-13__malkangiri-odisha",
@@ -146937,6 +146937,815 @@
       "route_audit_note_es": "Sin ruta documentada.",
       "references_text_es": "[O] https://www.ce.gov.br/2026/03/18/forcas-de-seguranca-capturam-suspeito-em-flagrante-por-abandono-e-maus-tratos-a-animais-em-quiterianopolis/ ; [S] https://pubmed.ncbi.nlm.nih.gov/32228669/ ; [S] https://doi.org/10.1017/S095927091200010X ; [I] https://drive.google.com/file/d/1QQK_-oncctx8xQNeR78vGdectD_avYuk/view?usp=drivesdk ; [T] Geographic reference https://www.ipece.ce.gov.br/wp-content/uploads/sites/45/2018/09/Quiterianopolis_2007.pdf",
       "occurred_at": "2026-03-17T00:00:00Z",
+      "occurred_at_precision": "day"
+    },
+    {
+      "id": "tgh-20180711-us-miami-20-tarantulas-import",
+      "tgh_record_id": "TG-H-PEND-20261203-US-BR-MIA-007",
+      "status": "VALIDATED",
+      "country": "Estados Unidos",
+      "country_code": "US",
+      "region": "Américas",
+      "event_date": null,
+      "event_end_date": null,
+      "event_date_precision": "unknown",
+      "publication_date": "2022-09-28",
+      "publication_date_precision": "day",
+      "date_role": "publication_only",
+      "coordinates": {
+        "lat": 25.762,
+        "lon": -80.192
+      },
+      "coordinate_precision": "locality_reference_generalized",
+      "georeference_method": "municipal_reference_approximate",
+      "is_exact_seizure_position": false,
+      "fauna_groups_aggregated": [
+        "Aracnídeos"
+      ],
+      "modal_primary": "Não informado",
+      "quantity_count": 20,
+      "quantity_kind": "animals",
+      "quantity_qualifier": "exact",
+      "quantity_by_group": {
+        "Aracnídeos": 20
+      },
+      "quantity_unassigned": 0,
+      "aggregate_operation": false,
+      "exclude_from_totals": true,
+      "trafficking_evidence_level": "SUSPECTED_TRAFFICKING_NO_CONFIRMED_SALE",
+      "route_audit_status": "DOCUMENTED_ITINERARY_NO_NEW_ROUTE_FILE",
+      "source_label": "law.justia.com",
+      "source_url": "https://law.justia.com/cases/federal/district-courts/district-of-columbia/dcdce/1%3A2021cv02391/235434/18/",
+      "taxon_text": "Tarântulas; espécies não informadas",
+      "localization_schema_version": 1,
+      "case_context_status": "PT_EN_ES_OSINT_REVIEWED",
+      "source_reconciliation_status": "TG_H_SOURCE_REOPENED_MANIFEST_REVIEW_2026_12_08",
+      "ingestion_batch": "TG-H-2026-12-08-HISTORICAL-2",
+      "image_url": null,
+      "image_source_url": null,
+      "image_status": "NOT_VALIDATED",
+      "species_conservation_review": {
+        "review_date": "2026-12-08",
+        "records": [],
+        "policy": "Status only where documented; absent CMS not inferred."
+      },
+      "context_references": [
+        {
+          "id": "O",
+          "type": "case_source",
+          "label": "[O]",
+          "url": "https://law.justia.com/cases/federal/district-courts/district-of-columbia/dcdce/1%3A2021cv02391/235434/18/"
+        },
+        {
+          "id": "S",
+          "type": "scientific_source",
+          "label": "[S]",
+          "url": "https://doi.org/10.1038/s42003-022-03374-0"
+        },
+        {
+          "id": "I",
+          "type": "institutional_source",
+          "label": "[I]",
+          "url": "https://drive.google.com/file/d/1yGo2drjUdOnXhE4RFfYwv5mEIya9Z_g1/view?usp=drivesdk"
+        }
+      ],
+      "context_evidence_audit": {
+        "review_date": "2026-12-08",
+        "categories_present": [
+          "O",
+          "S",
+          "I"
+        ],
+        "no_forced_references": true,
+        "no_route_inference": true,
+        "trade_not_proven": true,
+        "source_case_notes": "Fonte reaberta; confronto nominal com manifesto; auditoria semântica integral pendente; coordenadas de referência aproximadas."
+      },
+      "title_pt": "Vinte tarântulas confiscadas após importação em Miami",
+      "location_label_pt": "Miami, Florida, EUA",
+      "fauna_label_pt": "Tarântulas; espécies não informadas",
+      "taxon_text_pt": "Tarântulas; espécies não informadas",
+      "modal_label_pt": "Não informado",
+      "quantity_label_pt": "20 indivíduos",
+      "quantity_note_pt": "20 indivíduos",
+      "geographic_note_pt": "Referência aproximada da localidade; não posição exata.",
+      "card_text_pt": "USFWS apreende 20 tarântulas importadas da Dinamarca; origem dos parentais contestada.",
+      "context_pt": "[O] Importação em 11/07/2018; apreensão comunicada em 17/07. O USFWS alegou origem ilícita dos parentais no Brasil. A decisão de 2022 extinguiu a ação por questão jurisdicional, sem decidir o mérito. Dia da apreensão não estabelecido.\n\n[O] 20 tarântulas vivas importadas comercialmente da Dinamarca; USFWS apreendeu e confiscou sob Lacey Act por origem ilegal dos parentais no Brasil. Ressalva: Rota Dinamarca–EUA confirmada; vínculo ancestral brasileiro declarado pelo USFWS e transcrito em processo federal. Espécies e data da exportação original do Brasil não informadas; tribunal julgou questão processual, não mérito.\n\n[S | CONTEXTO CIENTÍFICO] No acervo científico do Observatório, o estudo “Searching the web builds fuller picture of arachnid trade” (2022) apresenta o seguinte resultado de pesquisa: Integra buscas online e registros de comércio para revelar a extensão do mercado de aracnídeos. Identifica 1.264 espécies comercializadas e lacunas de monitoramento e proteção. O estudo abrange comércio de fauna, sem classificar todas as transações como ilegais. A relação com esta apreensão é apenas temática: o estudo não identifica os indivíduos, o fornecedor, os compradores, o trajeto ou uma rede associada ao fato examinado.\n\n[I | CONTEXTO INSTITUCIONAL] O documento “Policy brief WCS — setembro de 2025”, do repositório institucional WCS Brasil, oferece contexto de políticas, normas e respostas ao crime ambiental dentro de seu escopo. Não constitui laudo desta ocorrência nem prova independente de comércio, procedência, licenciamento, associação criminosa ou enquadramento legal definitivo.\n\n[TG-H | LIMITES DA INFERÊNCIA] A constatação factual permanece restrita às fontes [O]. Referências [S] e [I] não convertem guarda, captura ou transporte irregular em tráfico comercial sem evidência direta. Preservar as quantidades e as datas registradas, não inventar rotas e manter a validação editorial e a deduplicação semântica pendentes. Trata-se de ocorrência histórica: a data de descoberta na triagem não substitui a data do fato.",
+      "route_audit_note_pt": "Dinamarca → EUA: importação documentada; Brasil refere-se aos parentais.",
+      "references_text_pt": "[O] https://law.justia.com/cases/federal/district-courts/district-of-columbia/dcdce/1%3A2021cv02391/235434/18/ ; [S] https://doi.org/10.1038/s42003-022-03374-0 ; [I] https://drive.google.com/file/d/1yGo2drjUdOnXhE4RFfYwv5mEIya9Z_g1/view?usp=drivesdk",
+      "title_en": "Twenty tarantulas forfeited after import into Miami",
+      "location_label_en": "Miami, Florida, USA",
+      "fauna_label_en": "Tarantulas; species unreported",
+      "taxon_text_en": "Tarantulas; species unreported",
+      "modal_label_en": "Not reported",
+      "quantity_label_en": "20 individuals",
+      "quantity_note_en": "20 individuals",
+      "geographic_note_en": "Approximate locality reference; not exact position.",
+      "card_text_en": "USFWS seizes 20 tarantulas imported from Denmark; parental origin disputed.",
+      "context_en": "[O] Imported on 11 July 2018; seizure communicated on 17 July. USFWS alleged illicit Brazilian parental stock. The 2022 decision dismissed the challenge on jurisdictional grounds without deciding the merits. Exact seizure day unknown.\n\n[O] In July 2018, USFWS confiscated 20 live tarantulas imported commercially from Denmark to Miami, according to a federal court record. The authority alleged unlawful provenance of parent stock from Brazil. The court decision was procedural; species and original Brazilian export date remain unknown.\n\n[S | SCIENTIFIC CONTEXT] The Observatory's scientific collection includes “Searching the web builds fuller picture of arachnid trade” (2022). Its research summary states: Combines online searches and trade records to reveal the extent of the arachnid market. It identifies 1,264 traded species and gaps in monitoring and protection. The study covers wildlife trade without classifying all transactions as illegal. This is thematic background only: the study does not identify the specimens, suppliers, buyers, movements, or an alleged network in this individual incident.\n\n[I | INSTITUTIONAL CONTEXT] “WCS policy brief — September 2025”, held in WCS Brazil's institutional collection, provides background on environmental-crime policy, regulation, and responses within the document's scope. It is not a forensic report on this event and does not independently establish trade, provenance, permits, organized networks, or a final legal classification.\n\n[TG-H | EVIDENCE LIMITS] The event-level findings remain confined to [O] sources. [S] and [I] do not turn unlawful possession, capture or carriage into proven commercial trafficking without direct evidence. Preserve reported quantities and dates, infer no routes, and retain pending editorial review and semantic deduplication. This is a historical incident; its rediscovery date does not replace the event date.",
+      "route_audit_note_en": "Denmark → USA: documented import; Brazil refers to parental stock.",
+      "references_text_en": "[O] https://law.justia.com/cases/federal/district-courts/district-of-columbia/dcdce/1%3A2021cv02391/235434/18/ ; [S] https://doi.org/10.1038/s42003-022-03374-0 ; [I] https://drive.google.com/file/d/1yGo2drjUdOnXhE4RFfYwv5mEIya9Z_g1/view?usp=drivesdk",
+      "title_es": "Veinte tarántulas confiscadas tras importación en Miami",
+      "location_label_es": "Miami, Florida, EE. UU.",
+      "fauna_label_es": "Tarántulas; especies no informadas",
+      "taxon_text_es": "Tarántulas; especies no informadas",
+      "modal_label_es": "No informado",
+      "quantity_label_es": "20 individuos",
+      "quantity_note_es": "20 individuos",
+      "geographic_note_es": "Referencia aproximada de localidad; no posición exacta.",
+      "card_text_es": "USFWS incauta 20 tarántulas importadas de Dinamarca; origen parental controvertido.",
+      "context_es": "[O] Importación el 11/07/2018; incautación comunicada el 17/07. USFWS alegó origen ilícito de parentales brasileños. La decisión de 2022 desestimó la demanda por jurisdicción, sin resolver el fondo. Día de incautación desconocido.\n\n[O] En julio de 2018, USFWS confiscó 20 tarántulas vivas importadas comercialmente de Dinamarca a Miami, según un expediente judicial federal. La autoridad alegó procedencia ilegal de los parentales de Brasil. La decisión judicial fue procesal; se desconocen las especies y la fecha de exportación brasileña original.\n\n[S | CONTEXTO CIENTÍFICO] El acervo científico del Observatorio incluye “Searching the web builds fuller picture of arachnid trade” (2022). Su resumen de investigación señala: Integra búsquedas en línea y registros de comercio para revelar la extensión del mercado de arácnidos. Identifica 1.264 especies comercializadas y vacíos de monitoreo y protección. El estudio abarca comercio de fauna sin clasificar todas las transacciones como ilegales. Es solamente contexto temático: el estudio no identifica ejemplares, proveedores, compradores, trayectos ni una red vinculada con este hecho.\n\n[I | CONTEXTO INSTITUCIONAL] “Informe de políticas WCS — septiembre de 2025”, disponible en el repositorio institucional de WCS Brasil, aporta contexto sobre políticas, normas y respuestas al delito ambiental dentro de su ámbito. No constituye peritaje del caso ni prueba independiente de venta, origen, permisos, redes o calificación jurídica definitiva.\n\n[TG-H | LÍMITES DE INFERENCIA] Los hechos del caso se limitan a las fuentes [O]. Las referencias [S] e [I] no convierten tenencia, captura o transporte irregular en tráfico comercial comprobado sin prueba directa. Conservar cantidades y fechas, no inventar rutas y mantener pendientes la revisión editorial y la deduplicación semántica. Es un hecho histórico: la fecha de redescubrimiento no sustituye la fecha de ocurrencia.",
+      "route_audit_note_es": "Dinamarca → EE. UU.: importación documentada; Brasil corresponde a parentales.",
+      "references_text_es": "[O] https://law.justia.com/cases/federal/district-courts/district-of-columbia/dcdce/1%3A2021cv02391/235434/18/ ; [S] https://doi.org/10.1038/s42003-022-03374-0 ; [I] https://drive.google.com/file/d/1yGo2drjUdOnXhE4RFfYwv5mEIya9Z_g1/view?usp=drivesdk",
+      "occurred_at": null,
+      "occurred_at_precision": "unknown"
+    },
+    {
+      "id": "tgh-20260104-br-maraba-two-wild-birds",
+      "tgh_record_id": "TG-H-PEND-20260104-BR-PA-001",
+      "status": "VALIDATED",
+      "country": "Brasil",
+      "country_code": "BR",
+      "region": "Américas",
+      "event_date": "2026-01-04",
+      "event_end_date": null,
+      "event_date_precision": "day",
+      "publication_date": "2026-01-06",
+      "publication_date_precision": "day",
+      "date_role": "event_and_publication",
+      "coordinates": {
+        "lat": -5.368,
+        "lon": -49.117
+      },
+      "coordinate_precision": "locality_reference_generalized",
+      "georeference_method": "municipal_reference_approximate",
+      "is_exact_seizure_position": false,
+      "fauna_groups_aggregated": [
+        "Aves"
+      ],
+      "modal_primary": "Terrestre",
+      "quantity_count": 2,
+      "quantity_kind": "animals",
+      "quantity_qualifier": "exact",
+      "quantity_by_group": {
+        "Aves": 2
+      },
+      "quantity_unassigned": 0,
+      "aggregate_operation": false,
+      "exclude_from_totals": true,
+      "trafficking_evidence_level": "SUSPECTED_TRAFFICKING_NO_CONFIRMED_SALE",
+      "route_audit_status": "NO_DOCUMENTED_ROUTE",
+      "source_label": "www.gazetacarajas.com",
+      "source_url": "https://www.gazetacarajas.com/noticia/prf-resgata-duas-aves-silvestres-durante-fiscalizacao-na-br-155-em-maraba",
+      "taxon_text": "*Sporophila lineola* (bigodinho); *Sporophila angolensis* (curió)",
+      "localization_schema_version": 1,
+      "case_context_status": "PT_EN_ES_OSINT_REVIEWED",
+      "source_reconciliation_status": "TG_H_SOURCE_REOPENED_MANIFEST_REVIEW_2026_12_08",
+      "ingestion_batch": "TG-H-2026-12-08-HISTORICAL-2",
+      "image_url": null,
+      "image_source_url": null,
+      "image_status": "NOT_VALIDATED",
+      "species_conservation_review": {
+        "review_date": "2026-12-08",
+        "records": [
+          {
+            "name": "Sporophila lineola",
+            "iucn": "LC",
+            "iucn_source": "https://doi.org/10.15468/0qnb58"
+          },
+          {
+            "name": "Sporophila angolensis",
+            "iucn": "LC",
+            "iucn_source": "https://doi.org/10.2305/IUCN.UK.2018-2.RLTS.T22723542A132167022.en",
+            "cites": "II",
+            "cites_source": "https://cites.org/eng/app/appendices.php"
+          }
+        ],
+        "policy": "Status only where documented; absent CMS not inferred."
+      },
+      "context_references": [
+        {
+          "id": "O",
+          "type": "case_source",
+          "label": "[O]",
+          "url": "https://www.gazetacarajas.com/noticia/prf-resgata-duas-aves-silvestres-durante-fiscalizacao-na-br-155-em-maraba"
+        },
+        {
+          "id": "O",
+          "type": "case_source",
+          "label": "[O]",
+          "url": "https://ed.dol.com.br/carajas/noticias/931692/prf-resgata-aves-silvestres-transportadas-ilegalmente-em-motocicleta-na-br-155"
+        },
+        {
+          "id": "S",
+          "type": "scientific_source",
+          "label": "[S]",
+          "url": "https://doi.org/10.20873/2025_jul_17288"
+        },
+        {
+          "id": "I",
+          "type": "institutional_source",
+          "label": "[I]",
+          "url": "https://drive.google.com/file/d/1QQK_-oncctx8xQNeR78vGdectD_avYuk/view?usp=drivesdk"
+        }
+      ],
+      "context_evidence_audit": {
+        "review_date": "2026-12-08",
+        "categories_present": [
+          "O",
+          "S",
+          "I"
+        ],
+        "no_forced_references": true,
+        "no_route_inference": true,
+        "trade_not_proven": true,
+        "source_case_notes": "Fonte reaberta; confronto nominal com manifesto; auditoria semântica integral pendente; coordenadas de referência aproximadas."
+      },
+      "title_pt": "Duas aves interceptadas em transporte irregular em Marabá",
+      "location_label_pt": "Marabá, PA (BR-155), Brasil",
+      "fauna_label_pt": "*Sporophila lineola* (bigodinho); *Sporophila angolensis* (curió)",
+      "taxon_text_pt": "*Sporophila lineola* (bigodinho); *Sporophila angolensis* (curió)",
+      "modal_label_pt": "Terrestre",
+      "quantity_label_pt": "2 indivíduos",
+      "quantity_note_pt": "2 indivíduos",
+      "geographic_note_pt": "Referência aproximada da localidade; não posição exata.",
+      "card_text_pt": "PRF resgata um bigodinho e um curió transportados sem autorização.",
+      "context_pt": "[O] PRF apreendeu duas aves silvestres, bigodinho (Sporophila lineola) e curió (Sporophila angolensis), transportadas em gaiolas em motocicleta sem anilha ou autorização. Ressalva: Posse e transporte irregulares documentados, sem oferta, venda, comprador ou finalidade comercial; não classificar automaticamente como tráfico de fauna. O transporte irregular não equivale a venda comprovada.\n\n[S | CONTEXTO CIENTÍFICO] No acervo científico do Observatório, o estudo “Caracterização dos dados oficiais sobre a apreensão de animais ilegais pela Polícia Rodoviária Federal do Brasil” (2025) apresenta o seguinte resultado de pesquisa: Analisa dados oficiais da Polícia Rodoviária Federal sobre apreensões de animais no Brasil. Destaca limitações de identificação taxonômica e a necessidade de qualificar bases de dados usadas para compreender o tráfico. A relação com esta apreensão é apenas temática: o estudo não identifica os indivíduos, o fornecedor, os compradores, o trajeto ou uma rede associada ao fato examinado.\n\n[I | CONTEXTO INSTITUCIONAL] O documento “Análise jurídica do tráfico de animais silvestres no Brasil”, do repositório institucional WCS Brasil, oferece contexto de políticas, normas e respostas ao crime ambiental dentro de seu escopo. Não constitui laudo desta ocorrência nem prova independente de comércio, procedência, licenciamento, associação criminosa ou enquadramento legal definitivo.\n\n[TG-H | LIMITES DA INFERÊNCIA] A constatação factual permanece restrita às fontes [O]. Referências [S] e [I] não convertem guarda, captura ou transporte irregular em tráfico comercial sem evidência direta. Preservar as quantidades e as datas registradas, não inventar rotas e manter a validação editorial e a deduplicação semântica pendentes.",
+      "route_audit_note_pt": "Sem rota confirmada.",
+      "references_text_pt": "[O] https://www.gazetacarajas.com/noticia/prf-resgata-duas-aves-silvestres-durante-fiscalizacao-na-br-155-em-maraba ; [O] https://ed.dol.com.br/carajas/noticias/931692/prf-resgata-aves-silvestres-transportadas-ilegalmente-em-motocicleta-na-br-155 ; [S] https://doi.org/10.20873/2025_jul_17288 ; [I] https://drive.google.com/file/d/1QQK_-oncctx8xQNeR78vGdectD_avYuk/view?usp=drivesdk",
+      "title_en": "Two wild birds intercepted in illegal transport in Marabá",
+      "location_label_en": "Marabá, PA (BR-155), Brazil",
+      "fauna_label_en": "*Sporophila lineola* (lined seedeater); *Sporophila angolensis* (chestnut-bellied seed-finch)",
+      "taxon_text_en": "*Sporophila lineola* (lined seedeater); *Sporophila angolensis* (chestnut-bellied seed-finch)",
+      "modal_label_en": "Land",
+      "quantity_label_en": "2 individuals",
+      "quantity_note_en": "2 individuals",
+      "geographic_note_en": "Approximate locality reference; not exact position.",
+      "card_text_en": "Federal Highway Police rescue two songbirds transported without authorization.",
+      "context_en": "[O] On 4 January 2026, highway police recovered two wild birds carried without authorization on a motorcycle on BR-155 near Marabá, reported as Sporophila lineola and Sporophila angolensis. No buyer or destination was identified. Irregular transport does not establish a completed sale.\n\n[S | SCIENTIFIC CONTEXT] The Observatory's scientific collection includes “Caracterização dos dados oficiais sobre a apreensão de animais ilegais pela Polícia Rodoviária Federal do Brasil” (2025). Its research summary states: Analyzes Brazilian Federal Highway Police data on wildlife seizures. It highlights taxonomic-identification limitations and the need to improve official data used to understand trafficking patterns. This is thematic background only: the study does not identify the specimens, suppliers, buyers, movements, or an alleged network in this individual incident.\n\n[I | INSTITUTIONAL CONTEXT] “Legal analysis of wildlife trafficking in Brazil”, held in WCS Brazil's institutional collection, provides background on environmental-crime policy, regulation, and responses within the document's scope. It is not a forensic report on this event and does not independently establish trade, provenance, permits, organized networks, or a final legal classification.\n\n[TG-H | EVIDENCE LIMITS] The event-level findings remain confined to [O] sources. [S] and [I] do not turn unlawful possession, capture or carriage into proven commercial trafficking without direct evidence. Preserve reported quantities and dates, infer no routes, and retain pending editorial review and semantic deduplication.",
+      "route_audit_note_en": "No confirmed route.",
+      "references_text_en": "[O] https://www.gazetacarajas.com/noticia/prf-resgata-duas-aves-silvestres-durante-fiscalizacao-na-br-155-em-maraba ; [O] https://ed.dol.com.br/carajas/noticias/931692/prf-resgata-aves-silvestres-transportadas-ilegalmente-em-motocicleta-na-br-155 ; [S] https://doi.org/10.20873/2025_jul_17288 ; [I] https://drive.google.com/file/d/1QQK_-oncctx8xQNeR78vGdectD_avYuk/view?usp=drivesdk",
+      "title_es": "Dos aves interceptadas en transporte irregular en Marabá",
+      "location_label_es": "Marabá, PA (BR-155), Brasil",
+      "fauna_label_es": "*Sporophila lineola* (bigotudo); *Sporophila angolensis* (semillero ventricastaño)",
+      "taxon_text_es": "*Sporophila lineola* (bigotudo); *Sporophila angolensis* (semillero ventricastaño)",
+      "modal_label_es": "Terrestre",
+      "quantity_label_es": "2 individuos",
+      "quantity_note_es": "2 individuos",
+      "geographic_note_es": "Referencia aproximada de localidad; no posición exacta.",
+      "card_text_es": "Policía vial rescata dos aves canoras transportadas sin autorización.",
+      "context_es": "[O] El 4 de enero de 2026, la policía de carreteras recuperó dos aves silvestres transportadas sin autorización en motocicleta en la BR-155 cerca de Marabá, identificadas en la fuente como Sporophila lineola y Sporophila angolensis. No se identificó comprador ni destino. El transporte irregular no demuestra una venta.\n\n[S | CONTEXTO CIENTÍFICO] El acervo científico del Observatorio incluye “Caracterização dos dados oficiais sobre a apreensão de animais ilegais pela Polícia Rodoviária Federal do Brasil” (2025). Su resumen de investigación señala: Analiza datos de la Policía Rodoviaria Federal de Brasil sobre decomisos de fauna. Destaca limitaciones de identificación taxonómica y la necesidad de mejorar las bases oficiales utilizadas para comprender el tráfico. Es solamente contexto temático: el estudio no identifica ejemplares, proveedores, compradores, trayectos ni una red vinculada con este hecho.\n\n[I | CONTEXTO INSTITUCIONAL] “Análisis jurídico del tráfico de fauna silvestre en Brasil”, disponible en el repositorio institucional de WCS Brasil, aporta contexto sobre políticas, normas y respuestas al delito ambiental dentro de su ámbito. No constituye peritaje del caso ni prueba independiente de venta, origen, permisos, redes o calificación jurídica definitiva.\n\n[TG-H | LÍMITES DE INFERENCIA] Los hechos del caso se limitan a las fuentes [O]. Las referencias [S] e [I] no convierten tenencia, captura o transporte irregular en tráfico comercial comprobado sin prueba directa. Conservar cantidades y fechas, no inventar rutas y mantener pendientes la revisión editorial y la deduplicación semántica.",
+      "route_audit_note_es": "Sin ruta confirmada.",
+      "references_text_es": "[O] https://www.gazetacarajas.com/noticia/prf-resgata-duas-aves-silvestres-durante-fiscalizacao-na-br-155-em-maraba ; [O] https://ed.dol.com.br/carajas/noticias/931692/prf-resgata-aves-silvestres-transportadas-ilegalmente-em-motocicleta-na-br-155 ; [S] https://doi.org/10.20873/2025_jul_17288 ; [I] https://drive.google.com/file/d/1QQK_-oncctx8xQNeR78vGdectD_avYuk/view?usp=drivesdk",
+      "occurred_at": "2026-01-04T00:00:00Z",
+      "occurred_at_precision": "day"
+    },
+    {
+      "id": "tgh-20260114-br-joinville-two-captive-birds",
+      "tgh_record_id": "TG-H-PEND-20260114-BR-SC-002",
+      "status": "VALIDATED",
+      "country": "Brasil",
+      "country_code": "BR",
+      "region": "Américas",
+      "event_date": "2026-01-14",
+      "event_end_date": null,
+      "event_date_precision": "day",
+      "publication_date": "2026-01-15",
+      "publication_date_precision": "day",
+      "date_role": "event_and_publication",
+      "coordinates": {
+        "lat": -26.304,
+        "lon": -48.846
+      },
+      "coordinate_precision": "locality_reference_generalized",
+      "georeference_method": "municipal_reference_approximate",
+      "is_exact_seizure_position": false,
+      "fauna_groups_aggregated": [
+        "Aves"
+      ],
+      "modal_primary": "Não informado",
+      "quantity_count": 2,
+      "quantity_kind": "animals",
+      "quantity_qualifier": "exact",
+      "quantity_by_group": {
+        "Aves": 2
+      },
+      "quantity_unassigned": 0,
+      "aggregate_operation": false,
+      "exclude_from_totals": true,
+      "trafficking_evidence_level": "SUSPECTED_TRAFFICKING_NO_CONFIRMED_SALE",
+      "route_audit_status": "NO_DOCUMENTED_ROUTE",
+      "source_label": "jornalrazao.com",
+      "source_url": "https://jornalrazao.com/seguranca/perseguicao-arma-e-trafico-homem-foge-da-pm-joga-drogas-pelo-telhado-e-acaba-preso-em-joinville",
+      "taxon_text": "Trinca-ferros; espécie não confirmada",
+      "localization_schema_version": 1,
+      "case_context_status": "PT_EN_ES_OSINT_REVIEWED",
+      "source_reconciliation_status": "TG_H_SOURCE_REOPENED_MANIFEST_REVIEW_2026_12_08",
+      "ingestion_batch": "TG-H-2026-12-08-HISTORICAL-2",
+      "image_url": null,
+      "image_source_url": null,
+      "image_status": "NOT_VALIDATED",
+      "species_conservation_review": {
+        "review_date": "2026-12-08",
+        "records": [],
+        "policy": "Status only where documented; absent CMS not inferred."
+      },
+      "context_references": [
+        {
+          "id": "O",
+          "type": "case_source",
+          "label": "[O]",
+          "url": "https://jornalrazao.com/seguranca/perseguicao-arma-e-trafico-homem-foge-da-pm-joga-drogas-pelo-telhado-e-acaba-preso-em-joinville"
+        },
+        {
+          "id": "S",
+          "type": "scientific_source",
+          "label": "[S]",
+          "url": "https://pubmed.ncbi.nlm.nih.gov/32228669/"
+        },
+        {
+          "id": "S",
+          "type": "scientific_source",
+          "label": "[S]",
+          "url": "https://doi.org/10.1017/S095927091200010X"
+        },
+        {
+          "id": "I",
+          "type": "institutional_source",
+          "label": "[I]",
+          "url": "https://drive.google.com/file/d/1QQK_-oncctx8xQNeR78vGdectD_avYuk/view?usp=drivesdk"
+        }
+      ],
+      "context_evidence_audit": {
+        "review_date": "2026-12-08",
+        "categories_present": [
+          "O",
+          "S",
+          "I"
+        ],
+        "no_forced_references": true,
+        "no_route_inference": true,
+        "trade_not_proven": true,
+        "source_case_notes": "Fonte reaberta; confronto nominal com manifesto; auditoria semântica integral pendente; coordenadas de referência aproximadas."
+      },
+      "title_pt": "Dois trinca-ferros em cativeiro irregular em Joinville",
+      "location_label_pt": "Joinville, SC (Comasa), Brasil",
+      "fauna_label_pt": "Trinca-ferros; espécie não confirmada",
+      "taxon_text_pt": "Trinca-ferros; espécie não confirmada",
+      "modal_label_pt": "Não informado",
+      "quantity_label_pt": "2 indivíduos",
+      "quantity_note_pt": "2 indivíduos",
+      "geographic_note_pt": "Referência aproximada da localidade; não posição exata.",
+      "card_text_pt": "Polícia encontra dois trinca-ferros sem autorização durante ação antidrogas.",
+      "context_pt": "[O] Polícia encontra dois trinca-ferros sem autorização em residência durante flagrante de tráfico de drogas e arma Ressalva: Tráfico explicitado na manchete é de entorpecentes, não de aves; nenhum anúncio, vendedor de fauna, preço ou comprador das aves foi documentado A guarda irregular é o ilícito documentado; não há prova de venda ou rota comercial.\n\n[S | CONTEXTO CIENTÍFICO] No acervo científico do Observatório, o estudo “The live bird trade in Brazil and its conservation implications: an overview” (2013) apresenta o seguinte resultado de pesquisa: Panorama do comércio ilegal de aves vivas no Brasil, com pelo menos 295 espécies registradas. Caracteriza redes e implicações para a conservação e discute fiscalização, demanda e educação. Os números correspondem ao levantamento histórico do artigo. A relação com esta apreensão é apenas temática: o estudo não identifica os indivíduos, o fornecedor, os compradores, o trajeto ou uma rede associada ao fato examinado.\n\n[I | CONTEXTO INSTITUCIONAL] O documento “Análise jurídica do tráfico de animais silvestres no Brasil”, do repositório institucional WCS Brasil, oferece contexto de políticas, normas e respostas ao crime ambiental dentro de seu escopo. Não constitui laudo desta ocorrência nem prova independente de comércio, procedência, licenciamento, associação criminosa ou enquadramento legal definitivo.\n\n[TG-H | LIMITES DA INFERÊNCIA] A constatação factual permanece restrita às fontes [O]. Referências [S] e [I] não convertem guarda, captura ou transporte irregular em tráfico comercial sem evidência direta. Preservar as quantidades e as datas registradas, não inventar rotas e manter a validação editorial e a deduplicação semântica pendentes.",
+      "route_audit_note_pt": "Sem rota confirmada.",
+      "references_text_pt": "[O] https://jornalrazao.com/seguranca/perseguicao-arma-e-trafico-homem-foge-da-pm-joga-drogas-pelo-telhado-e-acaba-preso-em-joinville ; [S] https://pubmed.ncbi.nlm.nih.gov/32228669/ ; [S] https://doi.org/10.1017/S095927091200010X ; [I] https://drive.google.com/file/d/1QQK_-oncctx8xQNeR78vGdectD_avYuk/view?usp=drivesdk",
+      "title_en": "Two saltators in illegal captivity in Joinville",
+      "location_label_en": "Joinville, SC (Comasa), Brazil",
+      "fauna_label_en": "Saltators; species unconfirmed",
+      "taxon_text_en": "Saltators; species unconfirmed",
+      "modal_label_en": "Not reported",
+      "quantity_label_en": "2 individuals",
+      "quantity_note_en": "2 individuals",
+      "geographic_note_en": "Approximate locality reference; not exact position.",
+      "card_text_en": "Police find two unauthorized captive saltators during a drug investigation.",
+      "context_en": "[O] On 14 January 2026, police found two unauthorized captive birds (trinca-ferros) in a residence in Joinville during a narcotics investigation. The birds' commercial origin was not established. Unauthorized keeping is the documented offence; no sale or commercial route has been established.\n\n[S | SCIENTIFIC CONTEXT] The Observatory's scientific collection includes “The live bird trade in Brazil and its conservation implications: an overview” (2013). Its research summary states: Overview of illegal live-bird trade in Brazil, with at least 295 species recorded. It characterizes networks and conservation implications and discusses enforcement, demand and education. The figures refer to the article’s historical dataset. This is thematic background only: the study does not identify the specimens, suppliers, buyers, movements, or an alleged network in this individual incident.\n\n[I | INSTITUTIONAL CONTEXT] “Legal analysis of wildlife trafficking in Brazil”, held in WCS Brazil's institutional collection, provides background on environmental-crime policy, regulation, and responses within the document's scope. It is not a forensic report on this event and does not independently establish trade, provenance, permits, organized networks, or a final legal classification.\n\n[TG-H | EVIDENCE LIMITS] The event-level findings remain confined to [O] sources. [S] and [I] do not turn unlawful possession, capture or carriage into proven commercial trafficking without direct evidence. Preserve reported quantities and dates, infer no routes, and retain pending editorial review and semantic deduplication.",
+      "route_audit_note_en": "No confirmed route.",
+      "references_text_en": "[O] https://jornalrazao.com/seguranca/perseguicao-arma-e-trafico-homem-foge-da-pm-joga-drogas-pelo-telhado-e-acaba-preso-em-joinville ; [S] https://pubmed.ncbi.nlm.nih.gov/32228669/ ; [S] https://doi.org/10.1017/S095927091200010X ; [I] https://drive.google.com/file/d/1QQK_-oncctx8xQNeR78vGdectD_avYuk/view?usp=drivesdk",
+      "title_es": "Dos saltadores en cautiverio irregular en Joinville",
+      "location_label_es": "Joinville, SC (Comasa), Brasil",
+      "fauna_label_es": "Saltadores; especie no confirmada",
+      "taxon_text_es": "Saltadores; especie no confirmada",
+      "modal_label_es": "No informado",
+      "quantity_label_es": "2 individuos",
+      "quantity_note_es": "2 individuos",
+      "geographic_note_es": "Referencia aproximada de localidad; no posición exacta.",
+      "card_text_es": "Policía halla dos saltadores sin autorización durante operativo antidrogas.",
+      "context_es": "[O] El 14 de enero de 2026, la policía encontró dos aves (trinca-ferros) mantenidas sin autorización en una vivienda de Joinville durante una investigación de drogas. No se estableció su origen comercial. La tenencia irregular es la infracción documentada; no se ha establecido venta ni ruta comercial.\n\n[S | CONTEXTO CIENTÍFICO] El acervo científico del Observatorio incluye “The live bird trade in Brazil and its conservation implications: an overview” (2013). Su resumen de investigación señala: Panorama del comercio ilegal de aves vivas en Brasil, con al menos 295 especies registradas. Caracteriza redes e implicaciones para la conservación y analiza fiscalización, demanda y educación. Las cifras corresponden al levantamiento histórico del artículo. Es solamente contexto temático: el estudio no identifica ejemplares, proveedores, compradores, trayectos ni una red vinculada con este hecho.\n\n[I | CONTEXTO INSTITUCIONAL] “Análisis jurídico del tráfico de fauna silvestre en Brasil”, disponible en el repositorio institucional de WCS Brasil, aporta contexto sobre políticas, normas y respuestas al delito ambiental dentro de su ámbito. No constituye peritaje del caso ni prueba independiente de venta, origen, permisos, redes o calificación jurídica definitiva.\n\n[TG-H | LÍMITES DE INFERENCIA] Los hechos del caso se limitan a las fuentes [O]. Las referencias [S] e [I] no convierten tenencia, captura o transporte irregular en tráfico comercial comprobado sin prueba directa. Conservar cantidades y fechas, no inventar rutas y mantener pendientes la revisión editorial y la deduplicación semántica.",
+      "route_audit_note_es": "Sin ruta confirmada.",
+      "references_text_es": "[O] https://jornalrazao.com/seguranca/perseguicao-arma-e-trafico-homem-foge-da-pm-joga-drogas-pelo-telhado-e-acaba-preso-em-joinville ; [S] https://pubmed.ncbi.nlm.nih.gov/32228669/ ; [S] https://doi.org/10.1017/S095927091200010X ; [I] https://drive.google.com/file/d/1QQK_-oncctx8xQNeR78vGdectD_avYuk/view?usp=drivesdk",
+      "occurred_at": "2026-01-14T00:00:00Z",
+      "occurred_at_precision": "day"
+    },
+    {
+      "id": "tgh-20260318-br-quilombo-eight-captive-birds",
+      "tgh_record_id": "TG-H-PEND-20260318-BR-SC-003",
+      "status": "VALIDATED",
+      "country": "Brasil",
+      "country_code": "BR",
+      "region": "Américas",
+      "event_date": "2026-03-18",
+      "event_end_date": null,
+      "event_date_precision": "day",
+      "publication_date": "2026-03-19",
+      "publication_date_precision": "day",
+      "date_role": "event_and_publication",
+      "coordinates": {
+        "lat": -26.726,
+        "lon": -52.724
+      },
+      "coordinate_precision": "locality_reference_generalized",
+      "georeference_method": "municipal_reference_approximate",
+      "is_exact_seizure_position": false,
+      "fauna_groups_aggregated": [
+        "Aves"
+      ],
+      "modal_primary": "Não informado",
+      "quantity_count": 8,
+      "quantity_kind": "animals",
+      "quantity_qualifier": "exact",
+      "quantity_by_group": {
+        "Aves": 8
+      },
+      "quantity_unassigned": 0,
+      "aggregate_operation": false,
+      "exclude_from_totals": true,
+      "trafficking_evidence_level": "SUSPECTED_TRAFFICKING_NO_CONFIRMED_SALE",
+      "route_audit_status": "NO_DOCUMENTED_ROUTE",
+      "source_label": "pm.sc.gov.br",
+      "source_url": "https://pm.sc.gov.br/ambiental/noticias/aves-silvestres-sao-encontradas-em-cativeiro-no-municipio-de-quilombo",
+      "taxon_text": "3 azulões, 3 trinca-ferros, 1 cardeal, 1 pintassilgo",
+      "localization_schema_version": 1,
+      "case_context_status": "PT_EN_ES_OSINT_REVIEWED",
+      "source_reconciliation_status": "TG_H_SOURCE_REOPENED_MANIFEST_REVIEW_2026_12_08",
+      "ingestion_batch": "TG-H-2026-12-08-HISTORICAL-2",
+      "image_url": null,
+      "image_source_url": null,
+      "image_status": "NOT_VALIDATED",
+      "species_conservation_review": {
+        "review_date": "2026-12-08",
+        "records": [],
+        "policy": "Status only where documented; absent CMS not inferred."
+      },
+      "context_references": [
+        {
+          "id": "O",
+          "type": "case_source",
+          "label": "[O]",
+          "url": "https://pm.sc.gov.br/ambiental/noticias/aves-silvestres-sao-encontradas-em-cativeiro-no-municipio-de-quilombo"
+        },
+        {
+          "id": "O",
+          "type": "case_source",
+          "label": "[O]",
+          "url": "https://pm.sc.gov.br/noticias/aves-silvestres-sao-encontradas-em-cativeiro-no-municipio-de-quilombo"
+        },
+        {
+          "id": "S",
+          "type": "scientific_source",
+          "label": "[S]",
+          "url": "https://pubmed.ncbi.nlm.nih.gov/32228669/"
+        },
+        {
+          "id": "S",
+          "type": "scientific_source",
+          "label": "[S]",
+          "url": "https://doi.org/10.1017/S095927091200010X"
+        },
+        {
+          "id": "I",
+          "type": "institutional_source",
+          "label": "[I]",
+          "url": "https://drive.google.com/file/d/1QQK_-oncctx8xQNeR78vGdectD_avYuk/view?usp=drivesdk"
+        }
+      ],
+      "context_evidence_audit": {
+        "review_date": "2026-12-08",
+        "categories_present": [
+          "O",
+          "S",
+          "I"
+        ],
+        "no_forced_references": true,
+        "no_route_inference": true,
+        "trade_not_proven": true,
+        "source_case_notes": "Fonte reaberta; confronto nominal com manifesto; auditoria semântica integral pendente; coordenadas de referência aproximadas."
+      },
+      "title_pt": "Oito aves resgatadas em Quilombo",
+      "location_label_pt": "Quilombo, SC, Brasil",
+      "fauna_label_pt": "3 azulões, 3 trinca-ferros, 1 cardeal, 1 pintassilgo",
+      "taxon_text_pt": "3 azulões, 3 trinca-ferros, 1 cardeal, 1 pintassilgo",
+      "modal_label_pt": "Não informado",
+      "quantity_label_pt": "8 indivíduos",
+      "quantity_note_pt": "8 indivíduos",
+      "geographic_note_pt": "Referência aproximada da localidade; não posição exata.",
+      "card_text_pt": "Polícia Ambiental apreende oito aves nativas mantidas sem autorização e as solta.",
+      "context_pt": "[O] PMA apreende oito aves nativas em gaiolas (três azulões, três trinca-ferros, um cardeal, um pintassilgo). Ressalva: Infração de cativeiro irregular confirmada, nenhuma oferta, pagamento, comprador ou transporte comercial. Soltura posterior não é ocorrência de tráfico. A guarda irregular é o ilícito documentado; não há prova de venda ou rota comercial.\n\n[S | CONTEXTO CIENTÍFICO] No acervo científico do Observatório, o estudo “The live bird trade in Brazil and its conservation implications: an overview” (2013) apresenta o seguinte resultado de pesquisa: Panorama do comércio ilegal de aves vivas no Brasil, com pelo menos 295 espécies registradas. Caracteriza redes e implicações para a conservação e discute fiscalização, demanda e educação. Os números correspondem ao levantamento histórico do artigo. A relação com esta apreensão é apenas temática: o estudo não identifica os indivíduos, o fornecedor, os compradores, o trajeto ou uma rede associada ao fato examinado.\n\n[I | CONTEXTO INSTITUCIONAL] O documento “Análise jurídica do tráfico de animais silvestres no Brasil”, do repositório institucional WCS Brasil, oferece contexto de políticas, normas e respostas ao crime ambiental dentro de seu escopo. Não constitui laudo desta ocorrência nem prova independente de comércio, procedência, licenciamento, associação criminosa ou enquadramento legal definitivo.\n\n[TG-H | LIMITES DA INFERÊNCIA] A constatação factual permanece restrita às fontes [O]. Referências [S] e [I] não convertem guarda, captura ou transporte irregular em tráfico comercial sem evidência direta. Preservar as quantidades e as datas registradas, não inventar rotas e manter a validação editorial e a deduplicação semântica pendentes.",
+      "route_audit_note_pt": "Sem rota confirmada.",
+      "references_text_pt": "[O] https://pm.sc.gov.br/ambiental/noticias/aves-silvestres-sao-encontradas-em-cativeiro-no-municipio-de-quilombo ; [O] https://pm.sc.gov.br/noticias/aves-silvestres-sao-encontradas-em-cativeiro-no-municipio-de-quilombo ; [S] https://pubmed.ncbi.nlm.nih.gov/32228669/ ; [S] https://doi.org/10.1017/S095927091200010X ; [I] https://drive.google.com/file/d/1QQK_-oncctx8xQNeR78vGdectD_avYuk/view?usp=drivesdk",
+      "title_en": "Eight birds rescued in Quilombo",
+      "location_label_en": "Quilombo, SC, Brazil",
+      "fauna_label_en": "3 grosbeaks, 3 saltators, 1 cardinal, 1 siskin",
+      "taxon_text_en": "3 grosbeaks, 3 saltators, 1 cardinal, 1 siskin",
+      "modal_label_en": "Not reported",
+      "quantity_label_en": "8 individuals",
+      "quantity_note_en": "8 individuals",
+      "geographic_note_en": "Approximate locality reference; not exact position.",
+      "card_text_en": "Environmental police seize eight unauthorized captive native birds and release them.",
+      "context_en": "[O] On 18 March 2026, environmental police recovered eight native birds in cages in Quilombo: three azulões, three trinca-ferros, one cardeal and one pintassilgo. Their later release does not constitute a new seizure. Unauthorized keeping is the documented offence; no sale or commercial route has been established.\n\n[S | SCIENTIFIC CONTEXT] The Observatory's scientific collection includes “The live bird trade in Brazil and its conservation implications: an overview” (2013). Its research summary states: Overview of illegal live-bird trade in Brazil, with at least 295 species recorded. It characterizes networks and conservation implications and discusses enforcement, demand and education. The figures refer to the article’s historical dataset. This is thematic background only: the study does not identify the specimens, suppliers, buyers, movements, or an alleged network in this individual incident.\n\n[I | INSTITUTIONAL CONTEXT] “Legal analysis of wildlife trafficking in Brazil”, held in WCS Brazil's institutional collection, provides background on environmental-crime policy, regulation, and responses within the document's scope. It is not a forensic report on this event and does not independently establish trade, provenance, permits, organized networks, or a final legal classification.\n\n[TG-H | EVIDENCE LIMITS] The event-level findings remain confined to [O] sources. [S] and [I] do not turn unlawful possession, capture or carriage into proven commercial trafficking without direct evidence. Preserve reported quantities and dates, infer no routes, and retain pending editorial review and semantic deduplication.",
+      "route_audit_note_en": "No confirmed route.",
+      "references_text_en": "[O] https://pm.sc.gov.br/ambiental/noticias/aves-silvestres-sao-encontradas-em-cativeiro-no-municipio-de-quilombo ; [O] https://pm.sc.gov.br/noticias/aves-silvestres-sao-encontradas-em-cativeiro-no-municipio-de-quilombo ; [S] https://pubmed.ncbi.nlm.nih.gov/32228669/ ; [S] https://doi.org/10.1017/S095927091200010X ; [I] https://drive.google.com/file/d/1QQK_-oncctx8xQNeR78vGdectD_avYuk/view?usp=drivesdk",
+      "title_es": "Ocho aves rescatadas en Quilombo",
+      "location_label_es": "Quilombo, SC, Brasil",
+      "fauna_label_es": "3 picogruesos, 3 saltadores, 1 cardenal, 1 jilguero",
+      "taxon_text_es": "3 picogruesos, 3 saltadores, 1 cardenal, 1 jilguero",
+      "modal_label_es": "No informado",
+      "quantity_label_es": "8 individuos",
+      "quantity_note_es": "8 individuos",
+      "geographic_note_es": "Referencia aproximada de localidad; no posición exacta.",
+      "card_text_es": "Policía ambiental incauta ocho aves nativas sin autorización y las libera.",
+      "context_es": "[O] El 18 de marzo de 2026, la policía ambiental recuperó ocho aves nativas en jaulas en Quilombo: tres azulões, tres trinca-ferros, un cardeal y un pintassilgo. Su liberación posterior no constituye otro decomiso. La tenencia irregular es la infracción documentada; no se ha establecido venta ni ruta comercial.\n\n[S | CONTEXTO CIENTÍFICO] El acervo científico del Observatorio incluye “The live bird trade in Brazil and its conservation implications: an overview” (2013). Su resumen de investigación señala: Panorama del comercio ilegal de aves vivas en Brasil, con al menos 295 especies registradas. Caracteriza redes e implicaciones para la conservación y analiza fiscalización, demanda y educación. Las cifras corresponden al levantamiento histórico del artículo. Es solamente contexto temático: el estudio no identifica ejemplares, proveedores, compradores, trayectos ni una red vinculada con este hecho.\n\n[I | CONTEXTO INSTITUCIONAL] “Análisis jurídico del tráfico de fauna silvestre en Brasil”, disponible en el repositorio institucional de WCS Brasil, aporta contexto sobre políticas, normas y respuestas al delito ambiental dentro de su ámbito. No constituye peritaje del caso ni prueba independiente de venta, origen, permisos, redes o calificación jurídica definitiva.\n\n[TG-H | LÍMITES DE INFERENCIA] Los hechos del caso se limitan a las fuentes [O]. Las referencias [S] e [I] no convierten tenencia, captura o transporte irregular en tráfico comercial comprobado sin prueba directa. Conservar cantidades y fechas, no inventar rutas y mantener pendientes la revisión editorial y la deduplicación semántica.",
+      "route_audit_note_es": "Sin ruta confirmada.",
+      "references_text_es": "[O] https://pm.sc.gov.br/ambiental/noticias/aves-silvestres-sao-encontradas-em-cativeiro-no-municipio-de-quilombo ; [O] https://pm.sc.gov.br/noticias/aves-silvestres-sao-encontradas-em-cativeiro-no-municipio-de-quilombo ; [S] https://pubmed.ncbi.nlm.nih.gov/32228669/ ; [S] https://doi.org/10.1017/S095927091200010X ; [I] https://drive.google.com/file/d/1QQK_-oncctx8xQNeR78vGdectD_avYuk/view?usp=drivesdk",
+      "occurred_at": "2026-03-18T00:00:00Z",
+      "occurred_at_precision": "day"
+    },
+    {
+      "id": "tgh-20261121-br-caxias-do-sul-four-wild-birds",
+      "tgh_record_id": "TG-H-PEND-20261121-BR-001",
+      "status": "VALIDATED",
+      "country": "Brasil",
+      "country_code": "BR",
+      "region": "Américas",
+      "event_date": "2026-11-21",
+      "event_end_date": null,
+      "event_date_precision": "day",
+      "publication_date": "2026-11-21",
+      "publication_date_precision": "day",
+      "date_role": "event_and_publication",
+      "coordinates": {
+        "lat": -29.168,
+        "lon": -51.179
+      },
+      "coordinate_precision": "locality_reference_generalized",
+      "georeference_method": "municipal_reference_approximate",
+      "is_exact_seizure_position": false,
+      "fauna_groups_aggregated": [
+        "Aves"
+      ],
+      "modal_primary": "Não informado",
+      "quantity_count": 4,
+      "quantity_kind": "animals",
+      "quantity_qualifier": "exact",
+      "quantity_by_group": {
+        "Aves": 4
+      },
+      "quantity_unassigned": 0,
+      "aggregate_operation": false,
+      "exclude_from_totals": true,
+      "trafficking_evidence_level": "SUSPECTED_TRAFFICKING_NO_CONFIRMED_SALE",
+      "route_audit_status": "NO_DOCUMENTED_ROUTE",
+      "source_label": "leouve.com.br",
+      "source_url": "https://leouve.com.br/seguranca/policia/homem-e-preso-durante-captura-ilegal-de-aves-silvestres-em-caxias-do-sul/",
+      "taxon_text": "2 canários-da-terra, 1 trinca-ferro, 1 papagaio",
+      "localization_schema_version": 1,
+      "case_context_status": "PT_EN_ES_OSINT_REVIEWED",
+      "source_reconciliation_status": "TG_H_SOURCE_REOPENED_MANIFEST_REVIEW_2026_12_08",
+      "ingestion_batch": "TG-H-2026-12-08-HISTORICAL-2",
+      "image_url": null,
+      "image_source_url": null,
+      "image_status": "NOT_VALIDATED",
+      "species_conservation_review": {
+        "review_date": "2026-12-08",
+        "records": [],
+        "policy": "Status only where documented; absent CMS not inferred."
+      },
+      "context_references": [
+        {
+          "id": "O",
+          "type": "case_source",
+          "label": "[O]",
+          "url": "https://leouve.com.br/seguranca/policia/homem-e-preso-durante-captura-ilegal-de-aves-silvestres-em-caxias-do-sul/"
+        },
+        {
+          "id": "S",
+          "type": "scientific_source",
+          "label": "[S]",
+          "url": "https://pubmed.ncbi.nlm.nih.gov/32228669/"
+        },
+        {
+          "id": "S",
+          "type": "scientific_source",
+          "label": "[S]",
+          "url": "https://doi.org/10.1017/S095927091200010X"
+        },
+        {
+          "id": "I",
+          "type": "institutional_source",
+          "label": "[I]",
+          "url": "https://drive.google.com/file/d/1QQK_-oncctx8xQNeR78vGdectD_avYuk/view?usp=drivesdk"
+        }
+      ],
+      "context_evidence_audit": {
+        "review_date": "2026-12-08",
+        "categories_present": [
+          "O",
+          "S",
+          "I"
+        ],
+        "no_forced_references": true,
+        "no_route_inference": true,
+        "trade_not_proven": true,
+        "source_case_notes": "Fonte reaberta; confronto nominal com manifesto; auditoria semântica integral pendente; coordenadas de referência aproximadas."
+      },
+      "title_pt": "Quatro aves resgatadas em Caxias do Sul",
+      "location_label_pt": "Caxias do Sul, RS, Brasil",
+      "fauna_label_pt": "2 canários-da-terra, 1 trinca-ferro, 1 papagaio",
+      "taxon_text_pt": "2 canários-da-terra, 1 trinca-ferro, 1 papagaio",
+      "modal_label_pt": "Não informado",
+      "quantity_label_pt": "4 indivíduos",
+      "quantity_note_pt": "4 indivíduos",
+      "geographic_note_pt": "Referência aproximada da localidade; não posição exata.",
+      "card_text_pt": "Guarda Municipal apreende quatro aves em ação contra captura e posse ilegais.",
+      "context_pt": "[O] Quatro aves capturadas/mantidas sem autorização; gaiolas e armadilhas Ressalva: A matéria descreve captura e cativeiro irregular, sem negociação/venda/entrega demonstrada A guarda irregular é o ilícito documentado; não há prova de venda ou rota comercial.\n\n[S | CONTEXTO CIENTÍFICO] No acervo científico do Observatório, o estudo “The live bird trade in Brazil and its conservation implications: an overview” (2013) apresenta o seguinte resultado de pesquisa: Panorama do comércio ilegal de aves vivas no Brasil, com pelo menos 295 espécies registradas. Caracteriza redes e implicações para a conservação e discute fiscalização, demanda e educação. Os números correspondem ao levantamento histórico do artigo. A relação com esta apreensão é apenas temática: o estudo não identifica os indivíduos, o fornecedor, os compradores, o trajeto ou uma rede associada ao fato examinado.\n\n[I | CONTEXTO INSTITUCIONAL] O documento “Análise jurídica do tráfico de animais silvestres no Brasil”, do repositório institucional WCS Brasil, oferece contexto de políticas, normas e respostas ao crime ambiental dentro de seu escopo. Não constitui laudo desta ocorrência nem prova independente de comércio, procedência, licenciamento, associação criminosa ou enquadramento legal definitivo.\n\n[TG-H | LIMITES DA INFERÊNCIA] A constatação factual permanece restrita às fontes [O]. Referências [S] e [I] não convertem guarda, captura ou transporte irregular em tráfico comercial sem evidência direta. Preservar as quantidades e as datas registradas, não inventar rotas e manter a validação editorial e a deduplicação semântica pendentes.",
+      "route_audit_note_pt": "Sem rota confirmada.",
+      "references_text_pt": "[O] https://leouve.com.br/seguranca/policia/homem-e-preso-durante-captura-ilegal-de-aves-silvestres-em-caxias-do-sul/ ; [S] https://pubmed.ncbi.nlm.nih.gov/32228669/ ; [S] https://doi.org/10.1017/S095927091200010X ; [I] https://drive.google.com/file/d/1QQK_-oncctx8xQNeR78vGdectD_avYuk/view?usp=drivesdk",
+      "title_en": "Four wild birds rescued in Caxias do Sul",
+      "location_label_en": "Caxias do Sul, RS, Brazil",
+      "fauna_label_en": "2 saffron finches, 1 saltator, 1 parrot",
+      "taxon_text_en": "2 saffron finches, 1 saltator, 1 parrot",
+      "modal_label_en": "Not reported",
+      "quantity_label_en": "4 individuals",
+      "quantity_note_en": "4 individuals",
+      "geographic_note_en": "Approximate locality reference; not exact position.",
+      "card_text_en": "Municipal guards seize four birds following illegal capture and possession.",
+      "context_en": "[O] On 21 November 2026, four wild birds were found during an enforcement action in Caxias do Sul, with unauthorized capture/keeping and trapping equipment reported. Unauthorized keeping is the documented offence; no sale or commercial route has been established.\n\n[S | SCIENTIFIC CONTEXT] The Observatory's scientific collection includes “The live bird trade in Brazil and its conservation implications: an overview” (2013). Its research summary states: Overview of illegal live-bird trade in Brazil, with at least 295 species recorded. It characterizes networks and conservation implications and discusses enforcement, demand and education. The figures refer to the article’s historical dataset. This is thematic background only: the study does not identify the specimens, suppliers, buyers, movements, or an alleged network in this individual incident.\n\n[I | INSTITUTIONAL CONTEXT] “Legal analysis of wildlife trafficking in Brazil”, held in WCS Brazil's institutional collection, provides background on environmental-crime policy, regulation, and responses within the document's scope. It is not a forensic report on this event and does not independently establish trade, provenance, permits, organized networks, or a final legal classification.\n\n[TG-H | EVIDENCE LIMITS] The event-level findings remain confined to [O] sources. [S] and [I] do not turn unlawful possession, capture or carriage into proven commercial trafficking without direct evidence. Preserve reported quantities and dates, infer no routes, and retain pending editorial review and semantic deduplication.",
+      "route_audit_note_en": "No confirmed route.",
+      "references_text_en": "[O] https://leouve.com.br/seguranca/policia/homem-e-preso-durante-captura-ilegal-de-aves-silvestres-em-caxias-do-sul/ ; [S] https://pubmed.ncbi.nlm.nih.gov/32228669/ ; [S] https://doi.org/10.1017/S095927091200010X ; [I] https://drive.google.com/file/d/1QQK_-oncctx8xQNeR78vGdectD_avYuk/view?usp=drivesdk",
+      "title_es": "Cuatro aves rescatadas en Caxias do Sul",
+      "location_label_es": "Caxias do Sul, RS, Brasil",
+      "fauna_label_es": "2 jilgueros dorados, 1 saltador, 1 loro",
+      "taxon_text_es": "2 jilgueros dorados, 1 saltador, 1 loro",
+      "modal_label_es": "No informado",
+      "quantity_label_es": "4 individuos",
+      "quantity_note_es": "4 individuos",
+      "geographic_note_es": "Referencia aproximada de localidad; no posición exacta.",
+      "card_text_es": "Guardia municipal incauta cuatro aves por captura y tenencia ilegales.",
+      "context_es": "[O] El 21 de noviembre de 2026, se encontraron cuatro aves silvestres durante una actuación en Caxias do Sul, con captura y tenencia sin autorización y equipos de captura. La tenencia irregular es la infracción documentada; no se ha establecido venta ni ruta comercial.\n\n[S | CONTEXTO CIENTÍFICO] El acervo científico del Observatorio incluye “The live bird trade in Brazil and its conservation implications: an overview” (2013). Su resumen de investigación señala: Panorama del comercio ilegal de aves vivas en Brasil, con al menos 295 especies registradas. Caracteriza redes e implicaciones para la conservación y analiza fiscalización, demanda y educación. Las cifras corresponden al levantamiento histórico del artículo. Es solamente contexto temático: el estudio no identifica ejemplares, proveedores, compradores, trayectos ni una red vinculada con este hecho.\n\n[I | CONTEXTO INSTITUCIONAL] “Análisis jurídico del tráfico de fauna silvestre en Brasil”, disponible en el repositorio institucional de WCS Brasil, aporta contexto sobre políticas, normas y respuestas al delito ambiental dentro de su ámbito. No constituye peritaje del caso ni prueba independiente de venta, origen, permisos, redes o calificación jurídica definitiva.\n\n[TG-H | LÍMITES DE INFERENCIA] Los hechos del caso se limitan a las fuentes [O]. Las referencias [S] e [I] no convierten tenencia, captura o transporte irregular en tráfico comercial comprobado sin prueba directa. Conservar cantidades y fechas, no inventar rutas y mantener pendientes la revisión editorial y la deduplicación semántica.",
+      "route_audit_note_es": "Sin ruta confirmada.",
+      "references_text_es": "[O] https://leouve.com.br/seguranca/policia/homem-e-preso-durante-captura-ilegal-de-aves-silvestres-em-caxias-do-sul/ ; [S] https://pubmed.ncbi.nlm.nih.gov/32228669/ ; [S] https://doi.org/10.1017/S095927091200010X ; [I] https://drive.google.com/file/d/1QQK_-oncctx8xQNeR78vGdectD_avYuk/view?usp=drivesdk",
+      "occurred_at": "2026-11-21T00:00:00Z",
+      "occurred_at_precision": "day"
+    },
+    {
+      "id": "tgh-20261204-in-mumbai-bandra-two-yellow-anacondas",
+      "tgh_record_id": "TG-H-20261204-AS-IN-MH-BANDRA2ANACONDAS-004",
+      "status": "VALIDATED",
+      "country": "Índia",
+      "country_code": "IN",
+      "region": "Ásia",
+      "event_date": "2026-12-04",
+      "event_end_date": null,
+      "event_date_precision": "day",
+      "publication_date": "2026-12-07",
+      "publication_date_precision": "day",
+      "date_role": "event_and_publication",
+      "coordinates": {
+        "lat": 19.062,
+        "lon": 72.841
+      },
+      "coordinate_precision": "locality_reference_generalized",
+      "georeference_method": "municipal_reference_approximate",
+      "is_exact_seizure_position": false,
+      "fauna_groups_aggregated": [
+        "Répteis"
+      ],
+      "modal_primary": "Terrestre",
+      "quantity_count": 2,
+      "quantity_kind": "animals",
+      "quantity_qualifier": "exact",
+      "quantity_by_group": {
+        "Répteis": 2
+      },
+      "quantity_unassigned": 0,
+      "aggregate_operation": false,
+      "exclude_from_totals": true,
+      "trafficking_evidence_level": "SUSPECTED_TRAFFICKING_NO_CONFIRMED_SALE",
+      "route_audit_status": "NO_DOCUMENTED_ROUTE",
+      "source_label": "indianexpress.com",
+      "source_url": "https://indianexpress.com/article/cities/mumbai/mumbai-bandra-terminus-south-american-live-anacondas-smuggling-10994821/",
+      "taxon_text": "*Eunectes notaeus* (anaconda-amarela; identificação referencial)",
+      "localization_schema_version": 1,
+      "case_context_status": "PT_EN_ES_OSINT_REVIEWED",
+      "source_reconciliation_status": "TG_H_SOURCE_REOPENED_MANIFEST_REVIEW_2026_12_08",
+      "ingestion_batch": "TG-H-2026-12-08-HISTORICAL-2",
+      "image_url": null,
+      "image_source_url": null,
+      "image_status": "NOT_VALIDATED",
+      "species_conservation_review": {
+        "review_date": "2026-12-08",
+        "records": [
+          {
+            "name": "Eunectes notaeus",
+            "cites": "II",
+            "cites_source": "https://cites.org/sites/default/files/eng/prog/Livelihoods/case_studies/2022/CITES_%26_livelihoods_fact_sheet_Yellow_Anaconda_Argentina.pdf",
+            "iucn": "LC",
+            "iucn_source": "https://cites.org/sites/default/files/eng/prog/Livelihoods/case_studies/2022/CITES_%26_livelihoods_fact_sheet_Yellow_Anaconda_Argentina.pdf",
+            "note": "Provisional common-name identification; 2022 reference."
+          }
+        ],
+        "policy": "Status only where documented; absent CMS not inferred."
+      },
+      "context_references": [
+        {
+          "id": "O",
+          "type": "case_source",
+          "label": "[O]",
+          "url": "https://indianexpress.com/article/cities/mumbai/mumbai-bandra-terminus-south-american-live-anacondas-smuggling-10994821/"
+        },
+        {
+          "id": "O",
+          "type": "case_source",
+          "label": "[O]",
+          "url": "https://www.hindustantimes.com/cities/mumbai-news/man-arrested-with-two-yellow-anacondas-aboard-garib-rath-at-bandra-terminus-railway-staff-foil-smuggling-bid-101796584786484.html"
+        },
+        {
+          "id": "S",
+          "type": "scientific_source",
+          "label": "[S]",
+          "url": "https://doi.org/10.1038/s41467-020-18523-4"
+        },
+        {
+          "id": "I",
+          "type": "institutional_source",
+          "label": "[I]",
+          "url": "https://drive.google.com/file/d/1yGo2drjUdOnXhE4RFfYwv5mEIya9Z_g1/view?usp=drivesdk"
+        },
+        {
+          "id": "T",
+          "type": "technical_source",
+          "label": "[T]",
+          "url": "https://www.iucnredlist.org/"
+        },
+        {
+          "id": "T",
+          "type": "technical_source",
+          "label": "[T]",
+          "url": "https://cites.org/eng/app/appendices.php"
+        },
+        {
+          "id": "T",
+          "type": "technical_source",
+          "label": "[T]",
+          "url": "https://www.cms.int/"
+        },
+        {
+          "id": "I",
+          "type": "institutional_source",
+          "label": "[I]",
+          "url": "https://cites.org/sites/default/files/eng/prog/Livelihoods/case_studies/2022/CITES_%26_livelihoods_fact_sheet_Yellow_Anaconda_Argentina.pdf"
+        }
+      ],
+      "context_evidence_audit": {
+        "review_date": "2026-12-08",
+        "categories_present": [
+          "O",
+          "S",
+          "I",
+          "T"
+        ],
+        "no_forced_references": true,
+        "no_route_inference": true,
+        "trade_not_proven": true,
+        "source_case_notes": "Fonte reaberta; confronto nominal com manifesto; auditoria semântica integral pendente; coordenadas de referência aproximadas."
+      },
+      "title_pt": "Duas anacondas-amarelas interceptadas em Mumbai",
+      "location_label_pt": "Mumbai, Bandra Terminus, Índia",
+      "fauna_label_pt": "*Eunectes notaeus* (anaconda-amarela; identificação referencial)",
+      "taxon_text_pt": "*Eunectes notaeus* (anaconda-amarela; identificação referencial)",
+      "modal_label_pt": "Terrestre",
+      "quantity_label_pt": "2 indivíduos",
+      "quantity_note_pt": "2 indivíduos",
+      "geographic_note_pt": "Referência aproximada da localidade; não posição exata.",
+      "card_text_pt": "Autoridades recuperam duas anacondas vivas na estação; transporte sob investigação.",
+      "context_pt": "[O] Deslocamento Delhi–Mumbai alegado; não há comprovação de importação internacional. Identificação científica referencial.\n\n[O] Em 04/12/2026, dois animais descritos como anacondas-amarelas foram encontrados numa caixa dentro de bolsa na estação Bandra Terminus, Mumbai. Um homem que recolheria os répteis teria fugido após fiscalização de bilhete; funcionários acionaram agente florestal, e foi instaurado procedimento policial. A imprensa informa que a remessa chegou no trem Garib Rath Express, de Delhi, mas não publicou documentação sobre importação ao país, origem de captura, fornecedor, comprador nem transação. Autoridades também investigam eventual participação de empregados do serviço ferroviário. A distribuição natural sul-americana não comprova que os indivíduos vieram diretamente da América do Sul.\n\n[S | CONTEXTO CIENTÍFICO] Estudo do acervo científico do Observatório: “Thousands of reptile species threatened by under-regulated global trade” (2020). Síntese: Combina ofertas online e bases de comércio internacional para avaliar a exploração de répteis. Evidencia lacunas de regulação e vulnerabilidade de espécies recém-descritas. Comércio não regulado não é tratado automaticamente como ilegal. É análise geral do fenômeno; não comprova elo direto entre seus dados e os suspeitos ou espécimes deste caso.\n\n[I | CONTEXTO INSTITUCIONAL] O policy brief internacional da WCS (2025), catalogado no acervo institucional do Observatório, fornece quadro de referência para coordenação de fiscalização, legislação e combate ao crime ambiental. Sua menção NÃO representa confirmação independente desta ocorrência, da origem dos animais ou da participação de uma organização criminosa.\n\n[C] Identificação reportada como 'yellow anaconda' e somente condicional a Eunectes notaeus. CITES II para E. notaeus; classificação IUCN global atual e CMS não verificadas de modo conclusivo nesta rodada.\n\n[D | LIMITES TG-H] Sem inferir fornecedor, rede, rota além da documentada ou desfecho judicial; fontes S/I são contexto e não provas do evento. Registro para validação editorial; não publicado.",
+      "route_audit_note_pt": "Sem rota confirmada.",
+      "references_text_pt": "[O] https://indianexpress.com/article/cities/mumbai/mumbai-bandra-terminus-south-american-live-anacondas-smuggling-10994821/ ; [O] https://www.hindustantimes.com/cities/mumbai-news/man-arrested-with-two-yellow-anacondas-aboard-garib-rath-at-bandra-terminus-railway-staff-foil-smuggling-bid-101796584786484.html ; [S] https://doi.org/10.1038/s41467-020-18523-4 ; [I] https://drive.google.com/file/d/1yGo2drjUdOnXhE4RFfYwv5mEIya9Z_g1/view?usp=drivesdk ; [T] https://www.iucnredlist.org/ ; [T] https://cites.org/eng/app/appendices.php ; [T] https://www.cms.int/ ; [I] https://cites.org/sites/default/files/eng/prog/Livelihoods/case_studies/2022/CITES_%26_livelihoods_fact_sheet_Yellow_Anaconda_Argentina.pdf",
+      "title_en": "Two yellow anacondas intercepted in Mumbai",
+      "location_label_en": "Mumbai, Bandra Terminus, India",
+      "fauna_label_en": "*Eunectes notaeus* (yellow anaconda; provisional identification)",
+      "taxon_text_en": "*Eunectes notaeus* (yellow anaconda; provisional identification)",
+      "modal_label_en": "Land",
+      "quantity_label_en": "2 individuals",
+      "quantity_note_en": "2 individuals",
+      "geographic_note_en": "Approximate locality reference; not exact position.",
+      "card_text_en": "Officials recover two live anacondas at railway station; suspected smuggling investigated.",
+      "context_en": "[O] Delhi–Mumbai travel alleged; international import not established. Provisional species identification.\n\n[O] On 4 December 2026, two reptiles described as yellow anacondas were found boxed inside a bag at Bandra Terminus, Mumbai. A man who had arrived to collect them reportedly attempted to flee a ticket inspection. Rail staff alerted a forest officer and an official case was registered. News reports link the animals to a Garib Rath Express train from Delhi, but document no overseas importation, capture origin, supplier, eventual buyer or completed sale. Railway staff involvement is under investigation, not proven. The snakes' South American natural range is not evidence of the shipment's actual source.\n\n[S | SCIENTIFIC CONTEXT] Observatory scientific-repository study: “Thousands of reptile species threatened by under-regulated global trade” (2020). Summary: Combines online listings and international-trade databases to assess reptile exploitation. It highlights regulatory gaps and vulnerability of newly described species. Under-regulated trade is not automatically treated as illegal. It provides general context, not direct evidence linking the study to these specimens or suspects.\n\n[I | INSTITUTIONAL CONTEXT] The WCS international environmental-crime policy brief (2025), held in the Observatory's institutional collection, provides a reference for enforcement coordination, regulation and environmental-crime responses. It does NOT independently verify this incident, the animals' origins or involvement by an organized criminal group.\n\n[C] The vernacular 'yellow anaconda' provisionally points to Eunectes notaeus. CITES II for E. notaeus; the current global IUCN category and CMS listing were not conclusively verified.\n\n[D | TG-H LIMITS] Do not infer suppliers, networks, travel beyond documented segments, or judicial outcomes. S/I are background, not event evidence. Pending editorial review; not published.",
+      "route_audit_note_en": "No confirmed route.",
+      "references_text_en": "[O] https://indianexpress.com/article/cities/mumbai/mumbai-bandra-terminus-south-american-live-anacondas-smuggling-10994821/ ; [O] https://www.hindustantimes.com/cities/mumbai-news/man-arrested-with-two-yellow-anacondas-aboard-garib-rath-at-bandra-terminus-railway-staff-foil-smuggling-bid-101796584786484.html ; [S] https://doi.org/10.1038/s41467-020-18523-4 ; [I] https://drive.google.com/file/d/1yGo2drjUdOnXhE4RFfYwv5mEIya9Z_g1/view?usp=drivesdk ; [T] https://www.iucnredlist.org/ ; [T] https://cites.org/eng/app/appendices.php ; [T] https://www.cms.int/ ; [I] https://cites.org/sites/default/files/eng/prog/Livelihoods/case_studies/2022/CITES_%26_livelihoods_fact_sheet_Yellow_Anaconda_Argentina.pdf",
+      "title_es": "Dos anacondas amarillas interceptadas en Mumbai",
+      "location_label_es": "Mumbai, Bandra Terminus, India",
+      "fauna_label_es": "*Eunectes notaeus* (anaconda amarilla; identificación provisional)",
+      "taxon_text_es": "*Eunectes notaeus* (anaconda amarilla; identificación provisional)",
+      "modal_label_es": "Terrestre",
+      "quantity_label_es": "2 individuos",
+      "quantity_note_es": "2 individuos",
+      "geographic_note_es": "Referencia aproximada de localidad; no posición exacta.",
+      "card_text_es": "Autoridades recuperan dos anacondas vivas en estación; contrabando bajo investigación.",
+      "context_es": "[O] Desplazamiento Delhi–Mumbai alegado; importación internacional no demostrada. Identificación provisional.\n\n[O] El 4 de diciembre de 2026, dos reptiles descritos como anacondas amarillas fueron encontrados en una caja dentro de una bolsa en Bandra Terminus, Bombay. Un hombre que acudiría a recogerlos habría intentado huir durante el control de billetes. Personal ferroviario avisó a un agente forestal y se inició una causa. La prensa asocia el envío a un tren Garib Rath Express procedente de Delhi, pero no documenta importación internacional, origen de captura, proveedor, comprador ni venta consumada. La participación de empleados ferroviarios está bajo investigación. La distribución natural sudamericana no establece procedencia del lote.\n\n[S | CONTEXTO CIENTÍFICO] Estudio del repositorio científico del Observatorio: “Thousands of reptile species threatened by under-regulated global trade” (2020). Resumen: Combina ofertas en línea y bases de comercio internacional para evaluar la explotación de reptiles. Evidencia vacíos regulatorios y vulnerabilidad de especies recién descritas. El comercio insuficientemente regulado no se trata automáticamente como ilegal. Ofrece contexto general, no prueba directa de conexión con los ejemplares o sospechosos.\n\n[I | CONTEXTO INSTITUCIONAL] El informe de políticas internacional de WCS (2025), integrado en el acervo institucional del Observatorio, aporta contexto de coordinación institucional, regulación y lucha contra el delito ambiental. NO verifica de forma independiente el caso, el origen de los animales ni la actuación de un grupo criminal organizado.\n\n[C] El nombre 'anaconda amarilla' apunta de modo provisional a Eunectes notaeus. CITES II para E. notaeus; la categoría global IUCN vigente y CMS no se verificaron de forma concluyente.\n\n[D | LÍMITES TG-H] No inferir proveedores, redes, trayectos fuera de los acreditados ni resultados judiciales. S/I son contexto, no prueba del caso. Pendiente de revisión editorial; sin publicar.",
+      "route_audit_note_es": "Sin ruta confirmada.",
+      "references_text_es": "[O] https://indianexpress.com/article/cities/mumbai/mumbai-bandra-terminus-south-american-live-anacondas-smuggling-10994821/ ; [O] https://www.hindustantimes.com/cities/mumbai-news/man-arrested-with-two-yellow-anacondas-aboard-garib-rath-at-bandra-terminus-railway-staff-foil-smuggling-bid-101796584786484.html ; [S] https://doi.org/10.1038/s41467-020-18523-4 ; [I] https://drive.google.com/file/d/1yGo2drjUdOnXhE4RFfYwv5mEIya9Z_g1/view?usp=drivesdk ; [T] https://www.iucnredlist.org/ ; [T] https://cites.org/eng/app/appendices.php ; [T] https://www.cms.int/ ; [I] https://cites.org/sites/default/files/eng/prog/Livelihoods/case_studies/2022/CITES_%26_livelihoods_fact_sheet_Yellow_Anaconda_Argentina.pdf",
+      "occurred_at": "2026-12-04T00:00:00Z",
       "occurred_at_precision": "day"
     }
   ]

@@ -2,7 +2,7 @@
   "store_schema": 1,
   "source_file": "cases.json",
   "source_sha256": "a55bb9b4069ee6071a859cc47f4ee410a4c8325eac53ba5937b24af433f1d349",
-  "record_count": 1775,
+  "record_count": 1781,
   "top_level": "object",
   "records_key": "cases",
   "passthrough": {
@@ -2315,7 +2315,13 @@
     "2026/01/tgh-20260125-br-ribeira-two-captive-birds.json",
     "2026/03/tgh-20260301-br-picos-saffron-finches.json",
     "2026/03/tgh-20260309-br-curitiba-one-captive-boa.json",
-    "2026/03/tgh-20260317-br-quiterianopolis-four-captive-birds.json"
+    "2026/03/tgh-20260317-br-quiterianopolis-four-captive-birds.json",
+    "2018/07/tgh-20180711-us-miami-20-tarantulas-import.json",
+    "2026/01/tgh-20260104-br-maraba-two-wild-birds.json",
+    "2026/01/tgh-20260114-br-joinville-two-captive-birds.json",
+    "2026/03/tgh-20260318-br-quilombo-eight-captive-birds.json",
+    "2026/11/tgh-20261121-br-caxias-do-sul-four-wild-birds.json",
+    "2026/12/tgh-20261204-in-mumbai-bandra-two-yellow-anacondas.json"
   ],
-  "compiled_sha256": "ce67e6be1d9c66e07588a6fa7a3d6e4400a99ddd7e8a2cd2ccfc4a386b0fc91b"
+  "compiled_sha256": "ea4068af1f9ec43d95bc0db8228ab9b9ff1f53b77325fa3cf027b000413bd90a"
 }
