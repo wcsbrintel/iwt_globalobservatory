@@ -13,13 +13,14 @@
     "conservation": {
       "iucn": 226,
       "cites": 81,
-      "cms": 1
+      "cms": 4
     },
     "all3": 1,
     "conservation_candidates": 3,
     "group_review": 23,
     "genus_only": 3,
-    "domestic_review": 7
+    "domestic_review": 7,
+    "direct_cms_2026": 4
   },
   "records": [
     {
@@ -424,7 +425,19 @@
       "group": null,
       "gbif_key": null,
       "taxonomy_status": null,
-      "conservation": null
+      "conservation": {
+        "cms": {
+          "values": [
+            "II"
+          ],
+          "source": "https://www.cms.int/sites/default/files/basic_page_documents/revised-appendices_cop15_e.pdf",
+          "reference": "CMS COP15 revised Appendices, pages 12",
+          "effective_from": "2026-06-27",
+          "checked_on": "2026-12-08",
+          "verification": "explicit_species_listing"
+        }
+      },
+      "cms_name_verification": "explicit_species_name_in_official_appendices"
     },
     {
       "original": "Amazona vinacea",
@@ -1130,7 +1143,19 @@
       "group": null,
       "gbif_key": null,
       "taxonomy_status": null,
-      "conservation": null
+      "conservation": {
+        "cms": {
+          "values": [
+            "I"
+          ],
+          "source": "https://www.cms.int/sites/default/files/basic_page_documents/revised-appendices_cop15_e.pdf",
+          "reference": "CMS COP15 revised Appendices, pages 4",
+          "effective_from": "2026-06-27",
+          "checked_on": "2026-12-08",
+          "verification": "explicit_species_listing"
+        }
+      },
+      "cms_name_verification": "explicit_species_name_in_official_appendices"
     },
     {
       "original": "Brotogeris tirica",
@@ -4166,11 +4191,15 @@
             "I",
             "II"
           ],
-          "source": "https://www.cms.int/en/species/appendix-i-ii-cms",
-          "reference": "CMS Appendices(1).pdf, p. 1, 8",
-          "verification": "Confirmed in official appendices supplied for audit"
+          "source": "https://www.cms.int/sites/default/files/basic_page_documents/revised-appendices_cop15_e.pdf",
+          "reference": "CMS COP15 revised Appendices, pages 1",
+          "effective_from": "2026-06-27",
+          "checked_on": "2026-12-08",
+          "verification": "explicit_species_listing",
+          "note": "Asterisk denotes Appendix II inclusion; Appendix I name explicit."
         }
-      }
+      },
+      "cms_name_verification": "explicit_species_name_in_official_appendices"
     },
     {
       "original": "Pantherophis guttatus",
@@ -6034,7 +6063,20 @@
       "group": null,
       "gbif_key": null,
       "taxonomy_status": null,
-      "conservation": null
+      "conservation": {
+        "cms": {
+          "values": [
+            "I",
+            "II"
+          ],
+          "source": "https://www.cms.int/sites/default/files/basic_page_documents/revised-appendices_cop15_e.pdf",
+          "reference": "CMS COP15 revised Appendices, pages 5, 14",
+          "effective_from": "2026-06-27",
+          "checked_on": "2026-12-08",
+          "verification": "explicit_species_listing"
+        }
+      },
+      "cms_name_verification": "explicit_species_name_in_official_appendices"
     },
     {
       "original": "Sporophila collaris",
@@ -7127,5 +7169,32 @@
     }
   ],
   "extended_taxonomy_source": "https://github.com/wcsbrintel/iwt_globalobservatory/blob/ibama-data/ibama-fauna/species-registry.json",
-  "extended_taxonomy_sha": "66c8450c9ec7f8b334ede28a3bd7858ff81775a6"
+  "extended_taxonomy_sha": "66c8450c9ec7f8b334ede28a3bd7858ff81775a6",
+  "reference_protocol": {
+    "checked_on": "2026-12-08",
+    "cites": {
+      "priority": "https://www.speciesplus.net/species",
+      "official": "https://cites.org/eng/app/appendices.php",
+      "version_effective_from": "2026-03-05",
+      "status": "individual_reverification_pending"
+    },
+    "cms": {
+      "priority": "https://www.speciesplus.net/species",
+      "official": "https://www.cms.int/species/appendix-i-ii-cms",
+      "version_effective_from": "2026-06-27",
+      "status": "partial_direct_verification"
+    },
+    "iucn": {
+      "priority": "https://www.iucnredlist.org",
+      "version": "2026-1",
+      "release_date": "2026-07-09",
+      "status": "individual_reverification_pending"
+    },
+    "notes": [
+      "No absence inferred from failed search or missing catalog field.",
+      "Family-level CMS listings require applicability to migratory species and annotations; do not automatically assign to all family members.",
+      "No IUCN category inherited by domestic forms or genus-only records.",
+      "No taxonomy resolution inferred solely from appearance in a convention list."
+    ]
+  }
 }
