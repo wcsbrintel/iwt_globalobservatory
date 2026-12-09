@@ -1,0 +1,6905 @@
+{
+  "schema_version": 1,
+  "status": "staging_only",
+  "taxonomy_source": "https://github.com/wcsbrintel/iwt_globalobservatory/blob/taxonomy-data/species-registry.json",
+  "taxonomy_sha": "8314af3a77ae68f465a0463267fb95f12271af1f",
+  "conservation_source": "https://github.com/wcsbrintel/iwt_globalobservatory/blob/conservation-data/species-status.json",
+  "conservation_sha": "8af04ad80859c8dd6a8d54a63ae66cbc55d832e0",
+  "summary": {
+    "names": 555,
+    "exact": 216,
+    "pending": 339,
+    "changed": 10,
+    "conservation": {
+      "iucn": 210,
+      "cites": 76,
+      "cms": 1
+    },
+    "all3": 1
+  },
+  "records": [
+    {
+      "original": "Aburria jacutinga",
+      "match_status": "pending",
+      "accepted": null,
+      "group": null,
+      "gbif_key": null,
+      "taxonomy_status": null,
+      "conservation": null
+    },
+    {
+      "original": "Agapornis canus",
+      "match_status": "pending",
+      "accepted": null,
+      "group": null,
+      "gbif_key": null,
+      "taxonomy_status": null,
+      "conservation": null
+    },
+    {
+      "original": "Agapornis fischeri",
+      "match_status": "existing_exact_registry_match",
+      "accepted": "Agapornis fischeri",
+      "group": "Aves",
+      "gbif_key": 2479544,
+      "taxonomy_status": "ACCEPTED",
+      "conservation": {
+        "iucn": {
+          "value": "NT",
+          "source": "https://doi.org/10.15468/0qnb58",
+          "version": "GBIF IUCN Red List archive"
+        }
+      }
+    },
+    {
+      "original": "Agapornis nigrigenis",
+      "match_status": "pending",
+      "accepted": null,
+      "group": null,
+      "gbif_key": null,
+      "taxonomy_status": null,
+      "conservation": null
+    },
+    {
+      "original": "Agapornis personatus",
+      "match_status": "existing_exact_registry_match",
+      "accepted": "Agapornis personatus",
+      "group": "Aves",
+      "gbif_key": 2479553,
+      "taxonomy_status": "ACCEPTED",
+      "conservation": {
+        "iucn": {
+          "value": "LC",
+          "source": "https://doi.org/10.15468/0qnb58",
+          "version": "GBIF IUCN Red List archive"
+        },
+        "cites": {
+          "values": [
+            "II"
+          ],
+          "source": "https://cites.org/eng/app/appendices.php",
+          "reference": "CITES Appendices(1).pdf, p. 32",
+          "verification": "Confirmed in official appendices supplied for audit"
+        }
+      }
+    },
+    {
+      "original": "Agapornis roseicollis",
+      "match_status": "existing_exact_registry_match",
+      "accepted": "Agapornis roseicollis",
+      "group": "Aves",
+      "gbif_key": 9770031,
+      "taxonomy_status": "ACCEPTED",
+      "conservation": {
+        "iucn": {
+          "value": "LC",
+          "source": "https://doi.org/10.15468/0qnb58",
+          "version": "GBIF IUCN Red List archive"
+        }
+      }
+    },
+    {
+      "original": "Agapornis swindernianus",
+      "match_status": "pending",
+      "accepted": null,
+      "group": null,
+      "gbif_key": null,
+      "taxonomy_status": null,
+      "conservation": null
+    },
+    {
+      "original": "Agelasticus thilius",
+      "match_status": "pending",
+      "accepted": null,
+      "group": null,
+      "gbif_key": null,
+      "taxonomy_status": null,
+      "conservation": null
+    },
+    {
+      "original": "Alipiopsitta xanthops",
+      "match_status": "pending",
+      "accepted": null,
+      "group": null,
+      "gbif_key": null,
+      "taxonomy_status": null,
+      "conservation": null
+    },
+    {
+      "original": "Alouatta caraya",
+      "match_status": "existing_exact_registry_match",
+      "accepted": "Alouatta caraya",
+      "group": "Mamíferos",
+      "gbif_key": 2436652,
+      "taxonomy_status": "ACCEPTED",
+      "conservation": {
+        "iucn": {
+          "value": "NT",
+          "source": "https://doi.org/10.15468/0qnb58",
+          "version": "GBIF IUCN Red List archive"
+        },
+        "cites": {
+          "values": [
+            "II"
+          ],
+          "source": "https://cites.org/eng/app/appendices.php",
+          "reference": "CITES Appendices(1).pdf, p. 18",
+          "verification": "Confirmed in official appendices supplied for audit"
+        }
+      }
+    },
+    {
+      "original": "Alouatta guariba",
+      "match_status": "pending",
+      "accepted": null,
+      "group": null,
+      "gbif_key": null,
+      "taxonomy_status": null,
+      "conservation": null
+    },
+    {
+      "original": "Alouatta palliata",
+      "match_status": "pending",
+      "accepted": null,
+      "group": null,
+      "gbif_key": null,
+      "taxonomy_status": null,
+      "conservation": null
+    },
+    {
+      "original": "Amazona aestiva",
+      "match_status": "existing_exact_registry_match",
+      "accepted": "Amazona aestiva",
+      "group": "Aves",
+      "gbif_key": 2479662,
+      "taxonomy_status": "ACCEPTED",
+      "conservation": {
+        "iucn": {
+          "value": "NT",
+          "source": "https://doi.org/10.15468/0qnb58",
+          "version": "GBIF IUCN Red List archive"
+        },
+        "cites": {
+          "values": [
+            "II"
+          ],
+          "source": "https://cites.org/eng/app/appendices.php",
+          "reference": "CITES Appendices(1).pdf, p. 32",
+          "verification": "Confirmed in official appendices supplied for audit"
+        }
+      }
+    },
+    {
+      "original": "Amazona agilis",
+      "match_status": "existing_exact_registry_match",
+      "accepted": "Amazona agilis",
+      "group": "Aves",
+      "gbif_key": 2479641,
+      "taxonomy_status": "ACCEPTED",
+      "conservation": {
+        "iucn": {
+          "value": "EN",
+          "source": "https://doi.org/10.15468/0qnb58",
+          "version": "GBIF IUCN Red List archive"
+        },
+        "cites": {
+          "values": [
+            "II"
+          ],
+          "source": "https://cites.org/eng/app/appendices.php",
+          "reference": "CITES Appendices(1).pdf, p. 32",
+          "verification": "Confirmed in official appendices supplied for audit"
+        }
+      }
+    },
+    {
+      "original": "Amazona albifrons",
+      "match_status": "existing_exact_registry_match",
+      "accepted": "Amazona albifrons",
+      "group": "Aves",
+      "gbif_key": 2479618,
+      "taxonomy_status": "ACCEPTED",
+      "conservation": {
+        "iucn": {
+          "value": "LC",
+          "source": "https://doi.org/10.15468/0qnb58",
+          "version": "GBIF IUCN Red List archive"
+        }
+      }
+    },
+    {
+      "original": "Amazona amazonica",
+      "match_status": "existing_exact_registry_match",
+      "accepted": "Amazona amazonica",
+      "group": "Aves",
+      "gbif_key": 2479666,
+      "taxonomy_status": "ACCEPTED",
+      "conservation": {
+        "iucn": {
+          "value": "LC",
+          "source": "https://doi.org/10.15468/0qnb58",
+          "version": "GBIF IUCN Red List archive"
+        },
+        "cites": {
+          "values": [
+            "II"
+          ],
+          "source": "https://cites.org/eng/app/appendices.php",
+          "reference": "CITES Appendices(1).pdf, p. 32",
+          "verification": "Confirmed in official appendices supplied for audit"
+        }
+      }
+    },
+    {
+      "original": "Amazona autumnalis",
+      "match_status": "existing_exact_registry_match",
+      "accepted": "Amazona autumnalis",
+      "group": "Aves",
+      "gbif_key": 2479623,
+      "taxonomy_status": "ACCEPTED",
+      "conservation": {
+        "iucn": {
+          "value": "LC",
+          "source": "https://doi.org/10.15468/0qnb58",
+          "version": "GBIF IUCN Red List archive"
+        },
+        "cites": {
+          "values": [
+            "II"
+          ],
+          "source": "https://cites.org/eng/app/appendices.php",
+          "reference": "CITES Appendices(1).pdf, p. 32",
+          "verification": "Confirmed in official appendices supplied for audit"
+        }
+      }
+    },
+    {
+      "original": "Amazona barbadensis",
+      "match_status": "pending",
+      "accepted": null,
+      "group": null,
+      "gbif_key": null,
+      "taxonomy_status": null,
+      "conservation": null
+    },
+    {
+      "original": "Amazona brasiliensis",
+      "match_status": "existing_exact_registry_match",
+      "accepted": "Amazona brasiliensis",
+      "group": "Aves",
+      "gbif_key": 2479630,
+      "taxonomy_status": "ACCEPTED",
+      "conservation": {
+        "iucn": {
+          "value": "NT",
+          "source": "https://doi.org/10.15468/0qnb58",
+          "version": "GBIF IUCN Red List archive"
+        }
+      }
+    },
+    {
+      "original": "Amazona collaria",
+      "match_status": "pending",
+      "accepted": null,
+      "group": null,
+      "gbif_key": null,
+      "taxonomy_status": null,
+      "conservation": null
+    },
+    {
+      "original": "Amazona farinosa",
+      "match_status": "existing_exact_registry_match",
+      "accepted": "Amazona farinosa",
+      "group": "Aves",
+      "gbif_key": 2479606,
+      "taxonomy_status": "ACCEPTED",
+      "conservation": {
+        "iucn": {
+          "value": "LC",
+          "source": "https://doi.org/10.15468/0qnb58",
+          "version": "GBIF IUCN Red List archive"
+        },
+        "cites": {
+          "values": [
+            "II"
+          ],
+          "source": "https://cites.org/eng/app/appendices.php",
+          "reference": "CITES Appendices(1).pdf, p. 32",
+          "verification": "Confirmed in official appendices supplied for audit"
+        }
+      }
+    },
+    {
+      "original": "Amazona festiva",
+      "match_status": "existing_exact_registry_match",
+      "accepted": "Amazona festiva",
+      "group": "Aves",
+      "gbif_key": 2479652,
+      "taxonomy_status": "ACCEPTED",
+      "conservation": {
+        "iucn": {
+          "value": "LC",
+          "source": "https://doi.org/10.15468/0qnb58",
+          "version": "GBIF IUCN Red List archive"
+        },
+        "cites": {
+          "values": [
+            "II"
+          ],
+          "source": "https://cites.org/eng/app/appendices.php",
+          "reference": "CITES Appendices(1).pdf, p. 32",
+          "verification": "Confirmed in official appendices supplied for audit"
+        }
+      }
+    },
+    {
+      "original": "Amazona ochrocephala",
+      "match_status": "existing_exact_registry_match",
+      "accepted": "Amazona ochrocephala",
+      "group": "Aves",
+      "gbif_key": 2479612,
+      "taxonomy_status": "ACCEPTED",
+      "conservation": {
+        "iucn": {
+          "value": "LC",
+          "source": "https://doi.org/10.15468/0qnb58",
+          "version": "GBIF IUCN Red List archive"
+        },
+        "cites": {
+          "values": [
+            "II"
+          ],
+          "source": "https://cites.org/eng/app/appendices.php",
+          "reference": "CITES Appendices(1).pdf, p. 32",
+          "verification": "Confirmed in official appendices supplied for audit"
+        }
+      }
+    },
+    {
+      "original": "Amazona pretrei",
+      "match_status": "existing_exact_registry_match",
+      "accepted": "Amazona pretrei",
+      "group": "Aves",
+      "gbif_key": 2479639,
+      "taxonomy_status": "ACCEPTED",
+      "conservation": {
+        "iucn": {
+          "value": "VU",
+          "source": "https://doi.org/10.15468/0qnb58",
+          "version": "GBIF IUCN Red List archive"
+        }
+      }
+    },
+    {
+      "original": "Amazona rhodocorytha",
+      "match_status": "existing_exact_registry_match",
+      "accepted": "Amazona rhodocorytha",
+      "group": "Aves",
+      "gbif_key": 2479660,
+      "taxonomy_status": "ACCEPTED",
+      "conservation": {
+        "iucn": {
+          "value": "VU",
+          "source": "https://doi.org/10.15468/0qnb58",
+          "version": "GBIF IUCN Red List archive"
+        },
+        "cites": {
+          "values": [
+            "I"
+          ],
+          "source": "https://cites.org/eng/app/appendices.php",
+          "reference": "CITES Appendices(1).pdf, p. 33",
+          "verification": "Confirmed in official appendices supplied for audit"
+        }
+      }
+    },
+    {
+      "original": "Amazona tucumana",
+      "match_status": "pending",
+      "accepted": null,
+      "group": null,
+      "gbif_key": null,
+      "taxonomy_status": null,
+      "conservation": null
+    },
+    {
+      "original": "Amazona vinacea",
+      "match_status": "existing_exact_registry_match",
+      "accepted": "Amazona vinacea",
+      "group": "Aves",
+      "gbif_key": 2479617,
+      "taxonomy_status": "ACCEPTED",
+      "conservation": {
+        "iucn": {
+          "value": "EN",
+          "source": "https://doi.org/10.15468/0qnb58",
+          "version": "GBIF IUCN Red List archive"
+        },
+        "cites": {
+          "values": [
+            "I"
+          ],
+          "source": "https://cites.org/eng/app/appendices.php",
+          "reference": "CITES Appendices(1).pdf, p. 33",
+          "verification": "Confirmed in official appendices supplied for audit"
+        }
+      }
+    },
+    {
+      "original": "Amazonetta brasiliensis",
+      "match_status": "existing_exact_registry_match",
+      "accepted": "Amazonetta brasiliensis",
+      "group": "Aves",
+      "gbif_key": 2498411,
+      "taxonomy_status": "ACCEPTED",
+      "conservation": {
+        "iucn": {
+          "value": "LC",
+          "source": "https://doi.org/10.15468/0qnb58",
+          "version": "GBIF IUCN Red List archive"
+        }
+      }
+    },
+    {
+      "original": "Ammodramus aurifrons",
+      "match_status": "existing_exact_registry_match",
+      "accepted": "Ammodramus aurifrons",
+      "group": "Aves",
+      "gbif_key": 2491298,
+      "taxonomy_status": "ACCEPTED",
+      "conservation": {
+        "iucn": {
+          "value": "LC",
+          "source": "https://doi.org/10.15468/0qnb58",
+          "version": "GBIF IUCN Red List archive"
+        }
+      }
+    },
+    {
+      "original": "Ammodramus humeralis",
+      "match_status": "existing_exact_registry_match",
+      "accepted": "Ammodramus humeralis",
+      "group": "Aves",
+      "gbif_key": 2491303,
+      "taxonomy_status": "ACCEPTED",
+      "conservation": {
+        "iucn": {
+          "value": "LC",
+          "source": "https://doi.org/10.15468/0qnb58",
+          "version": "GBIF IUCN Red List archive"
+        }
+      }
+    },
+    {
+      "original": "Anhinga anhinga",
+      "match_status": "pending",
+      "accepted": null,
+      "group": null,
+      "gbif_key": null,
+      "taxonomy_status": null,
+      "conservation": null
+    },
+    {
+      "original": "Anilius scytale",
+      "match_status": "existing_exact_registry_match",
+      "accepted": "Anilius scytale",
+      "group": "Fauna não especificada",
+      "gbif_key": 2451673,
+      "taxonomy_status": "ACCEPTED",
+      "conservation": {
+        "iucn": {
+          "value": "LC",
+          "source": "https://doi.org/10.15468/0qnb58",
+          "version": "GBIF IUCN Red List archive"
+        }
+      }
+    },
+    {
+      "original": "Anodorhynchus hyacinthinus",
+      "match_status": "existing_exact_registry_match",
+      "accepted": "Anodorhynchus hyacinthinus",
+      "group": "Aves",
+      "gbif_key": 2479359,
+      "taxonomy_status": "ACCEPTED",
+      "conservation": {
+        "iucn": {
+          "value": "VU",
+          "source": "https://doi.org/10.15468/0qnb58",
+          "version": "GBIF IUCN Red List archive"
+        },
+        "cites": {
+          "values": [
+            "I",
+            "II"
+          ],
+          "source": "https://cites.org/eng/app/appendices.php",
+          "reference": "CITES Appendices(1).pdf, p. 32, 33",
+          "verification": "Confirmed in official appendices supplied for audit"
+        }
+      }
+    },
+    {
+      "original": "Anotosaura vanzolinia",
+      "match_status": "pending",
+      "accepted": null,
+      "group": null,
+      "gbif_key": null,
+      "taxonomy_status": null,
+      "conservation": null
+    },
+    {
+      "original": "Antilophia galeata",
+      "match_status": "existing_exact_registry_match",
+      "accepted": "Antilophia galeata",
+      "group": "Aves",
+      "gbif_key": 2487617,
+      "taxonomy_status": "ACCEPTED",
+      "conservation": {
+        "iucn": {
+          "value": "LC",
+          "source": "https://doi.org/10.15468/0qnb58",
+          "version": "GBIF IUCN Red List archive"
+        }
+      }
+    },
+    {
+      "original": "Aonyx capensis",
+      "match_status": "pending",
+      "accepted": null,
+      "group": null,
+      "gbif_key": null,
+      "taxonomy_status": null,
+      "conservation": null
+    },
+    {
+      "original": "Aotus zonalis",
+      "match_status": "pending",
+      "accepted": null,
+      "group": null,
+      "gbif_key": null,
+      "taxonomy_status": null,
+      "conservation": null
+    },
+    {
+      "original": "Apostolepis assimilis",
+      "match_status": "pending",
+      "accepted": null,
+      "group": null,
+      "gbif_key": null,
+      "taxonomy_status": null,
+      "conservation": null
+    },
+    {
+      "original": "Ara ambiguus",
+      "match_status": "pending",
+      "accepted": null,
+      "group": null,
+      "gbif_key": null,
+      "taxonomy_status": null,
+      "conservation": null
+    },
+    {
+      "original": "Ara ararauna",
+      "match_status": "existing_exact_registry_match",
+      "accepted": "Ara ararauna",
+      "group": "Aves",
+      "gbif_key": 5959231,
+      "taxonomy_status": "ACCEPTED",
+      "conservation": {
+        "iucn": {
+          "value": "LC",
+          "source": "https://doi.org/10.15468/0qnb58",
+          "version": "GBIF IUCN Red List archive"
+        },
+        "cites": {
+          "values": [
+            "II"
+          ],
+          "source": "https://cites.org/eng/app/appendices.php",
+          "reference": "CITES Appendices(1).pdf, p. 32",
+          "verification": "Confirmed in official appendices supplied for audit"
+        }
+      }
+    },
+    {
+      "original": "Ara atwoodi",
+      "match_status": "pending",
+      "accepted": null,
+      "group": null,
+      "gbif_key": null,
+      "taxonomy_status": null,
+      "conservation": null
+    },
+    {
+      "original": "Ara chloropterus",
+      "match_status": "existing_exact_registry_match",
+      "accepted": "Ara chloropterus",
+      "group": "Aves",
+      "gbif_key": 5959225,
+      "taxonomy_status": "ACCEPTED",
+      "conservation": {
+        "iucn": {
+          "value": "LC",
+          "source": "https://datazone.birdlife.org/species/factsheet/red-and-green-macaw-ara-chloropterus",
+          "reference": "Avaliação global BirdLife 2021. Consulta: 2026-11-28.",
+          "verification": "Documentary audit 2026-11-28"
+        },
+        "cites": {
+          "values": [
+            "II"
+          ],
+          "source": "https://cites.org/eng/app/appendices.php",
+          "reference": "CITES Appendices(1).pdf, p. 32",
+          "verification": "Confirmed in official appendices supplied for audit"
+        }
+      }
+    },
+    {
+      "original": "Ara macao",
+      "match_status": "existing_exact_registry_match",
+      "accepted": "Ara macao",
+      "group": "Aves",
+      "gbif_key": 5959227,
+      "taxonomy_status": "ACCEPTED",
+      "conservation": {
+        "iucn": {
+          "value": "LC",
+          "source": "https://doi.org/10.15468/0qnb58",
+          "version": "GBIF IUCN Red List archive"
+        },
+        "cites": {
+          "values": [
+            "I"
+          ],
+          "source": "https://cites.org/eng/app/appendices.php",
+          "reference": "CITES Appendices(1).pdf, p. 33",
+          "verification": "Confirmed in official appendices supplied for audit"
+        }
+      }
+    },
+    {
+      "original": "Aramides saracura",
+      "match_status": "existing_exact_registry_match",
+      "accepted": "Aramides saracura",
+      "group": "Aves",
+      "gbif_key": 2474658,
+      "taxonomy_status": "ACCEPTED",
+      "conservation": {
+        "iucn": {
+          "value": "LC",
+          "source": "https://doi.org/10.15468/0qnb58",
+          "version": "GBIF IUCN Red List archive"
+        }
+      }
+    },
+    {
+      "original": "Aratinga auricapillus",
+      "match_status": "pending",
+      "accepted": null,
+      "group": null,
+      "gbif_key": null,
+      "taxonomy_status": null,
+      "conservation": null
+    },
+    {
+      "original": "Aratinga canicularis",
+      "match_status": "pending",
+      "accepted": null,
+      "group": null,
+      "gbif_key": null,
+      "taxonomy_status": null,
+      "conservation": null
+    },
+    {
+      "original": "Aratinga chloroptera",
+      "match_status": "existing_exact_registry_match",
+      "accepted": "Aratinga chloroptera",
+      "group": "Aves",
+      "gbif_key": 2479142,
+      "taxonomy_status": "ACCEPTED",
+      "conservation": {
+        "cites": {
+          "values": [
+            "II"
+          ],
+          "source": "https://cites.org/eng/app/appendices.php",
+          "reference": "CITES Appendices(1).pdf, p. 32",
+          "verification": "Confirmed in official appendices supplied for audit"
+        }
+      }
+    },
+    {
+      "original": "Aratinga erythrogenys",
+      "match_status": "pending",
+      "accepted": null,
+      "group": null,
+      "gbif_key": null,
+      "taxonomy_status": null,
+      "conservation": null
+    },
+    {
+      "original": "Aratinga jandaya",
+      "match_status": "existing_exact_registry_match",
+      "accepted": "Aratinga jandaya",
+      "group": "Aves",
+      "gbif_key": 2479106,
+      "taxonomy_status": "ACCEPTED",
+      "conservation": {
+        "iucn": {
+          "value": "LC",
+          "source": "https://doi.org/10.15468/0qnb58",
+          "version": "GBIF IUCN Red List archive"
+        },
+        "cites": {
+          "values": [
+            "II"
+          ],
+          "source": "https://cites.org/eng/app/appendices.php",
+          "reference": "CITES Appendices(1).pdf, p. 32",
+          "verification": "Confirmed in official appendices supplied for audit"
+        }
+      }
+    },
+    {
+      "original": "Aratinga pertinax",
+      "match_status": "pending",
+      "accepted": null,
+      "group": null,
+      "gbif_key": null,
+      "taxonomy_status": null,
+      "conservation": null
+    },
+    {
+      "original": "Aratinga solstitialis",
+      "match_status": "existing_exact_registry_match",
+      "accepted": "Aratinga solstitialis",
+      "group": "Aves",
+      "gbif_key": 2479158,
+      "taxonomy_status": "ACCEPTED",
+      "conservation": {
+        "iucn": {
+          "value": "EN",
+          "source": "https://doi.org/10.15468/0qnb58",
+          "version": "GBIF IUCN Red List archive"
+        },
+        "cites": {
+          "values": [
+            "II"
+          ],
+          "source": "https://cites.org/eng/app/appendices.php",
+          "reference": "CITES Appendices(1).pdf, p. 32",
+          "verification": "Confirmed in official appendices supplied for audit"
+        }
+      }
+    },
+    {
+      "original": "Arremon aurantiirostris",
+      "match_status": "pending",
+      "accepted": null,
+      "group": null,
+      "gbif_key": null,
+      "taxonomy_status": null,
+      "conservation": null
+    },
+    {
+      "original": "Arremon brunneinucha",
+      "match_status": "pending",
+      "accepted": null,
+      "group": null,
+      "gbif_key": null,
+      "taxonomy_status": null,
+      "conservation": null
+    },
+    {
+      "original": "Arremon castaneiceps",
+      "match_status": "pending",
+      "accepted": null,
+      "group": null,
+      "gbif_key": null,
+      "taxonomy_status": null,
+      "conservation": null
+    },
+    {
+      "original": "Arremon crassirostris",
+      "match_status": "pending",
+      "accepted": null,
+      "group": null,
+      "gbif_key": null,
+      "taxonomy_status": null,
+      "conservation": null
+    },
+    {
+      "original": "Arremon flavirostris",
+      "match_status": "pending",
+      "accepted": null,
+      "group": null,
+      "gbif_key": null,
+      "taxonomy_status": null,
+      "conservation": null
+    },
+    {
+      "original": "Arremon schlegeli",
+      "match_status": "pending",
+      "accepted": null,
+      "group": null,
+      "gbif_key": null,
+      "taxonomy_status": null,
+      "conservation": null
+    },
+    {
+      "original": "Arremon semitorquatus",
+      "match_status": "pending",
+      "accepted": null,
+      "group": null,
+      "gbif_key": null,
+      "taxonomy_status": null,
+      "conservation": null
+    },
+    {
+      "original": "Arremon taciturnus",
+      "match_status": "pending",
+      "accepted": null,
+      "group": null,
+      "gbif_key": null,
+      "taxonomy_status": null,
+      "conservation": null
+    },
+    {
+      "original": "Arremon torquatus",
+      "match_status": "pending",
+      "accepted": null,
+      "group": null,
+      "gbif_key": null,
+      "taxonomy_status": null,
+      "conservation": null
+    },
+    {
+      "original": "Arremonops chloronotus",
+      "match_status": "pending",
+      "accepted": null,
+      "group": null,
+      "gbif_key": null,
+      "taxonomy_status": null,
+      "conservation": null
+    },
+    {
+      "original": "Arremonops conirostris",
+      "match_status": "pending",
+      "accepted": null,
+      "group": null,
+      "gbif_key": null,
+      "taxonomy_status": null,
+      "conservation": null
+    },
+    {
+      "original": "Arremonops rufivirgatus",
+      "match_status": "pending",
+      "accepted": null,
+      "group": null,
+      "gbif_key": null,
+      "taxonomy_status": null,
+      "conservation": null
+    },
+    {
+      "original": "Arremonops tocuyensis",
+      "match_status": "pending",
+      "accepted": null,
+      "group": null,
+      "gbif_key": null,
+      "taxonomy_status": null,
+      "conservation": null
+    },
+    {
+      "original": "Asio clamator",
+      "match_status": "pending",
+      "accepted": null,
+      "group": null,
+      "gbif_key": null,
+      "taxonomy_status": null,
+      "conservation": null
+    },
+    {
+      "original": "Ateles chamek",
+      "match_status": "pending",
+      "accepted": null,
+      "group": null,
+      "gbif_key": null,
+      "taxonomy_status": null,
+      "conservation": null
+    },
+    {
+      "original": "Ateles geoffroyi",
+      "match_status": "existing_exact_registry_match",
+      "accepted": "Ateles geoffroyi",
+      "group": "Mamíferos",
+      "gbif_key": 2436643,
+      "taxonomy_status": "ACCEPTED",
+      "conservation": {
+        "iucn": {
+          "value": "EN",
+          "source": "https://doi.org/10.15468/0qnb58",
+          "version": "GBIF IUCN Red List archive"
+        }
+      }
+    },
+    {
+      "original": "Ateles marginatus",
+      "match_status": "pending",
+      "accepted": null,
+      "group": null,
+      "gbif_key": null,
+      "taxonomy_status": null,
+      "conservation": null
+    },
+    {
+      "original": "Athene cunicularia",
+      "match_status": "pending",
+      "accepted": null,
+      "group": null,
+      "gbif_key": null,
+      "taxonomy_status": null,
+      "conservation": null
+    },
+    {
+      "original": "Atractus albuquerquei",
+      "match_status": "pending",
+      "accepted": null,
+      "group": null,
+      "gbif_key": null,
+      "taxonomy_status": null,
+      "conservation": null
+    },
+    {
+      "original": "Auxis thazard",
+      "match_status": "pending",
+      "accepted": null,
+      "group": null,
+      "gbif_key": null,
+      "taxonomy_status": null,
+      "conservation": null
+    },
+    {
+      "original": "Balearica pavonina",
+      "match_status": "pending",
+      "accepted": null,
+      "group": null,
+      "gbif_key": null,
+      "taxonomy_status": null,
+      "conservation": null
+    },
+    {
+      "original": "Blastocerus dichotomus",
+      "match_status": "existing_exact_registry_match",
+      "accepted": "Blastocerus dichotomus",
+      "group": "Mamíferos",
+      "gbif_key": 2440963,
+      "taxonomy_status": "ACCEPTED",
+      "conservation": {
+        "iucn": {
+          "value": "VU",
+          "source": "https://doi.org/10.15468/0qnb58",
+          "version": "GBIF IUCN Red List archive"
+        },
+        "cites": {
+          "values": [
+            "I"
+          ],
+          "source": "https://cites.org/eng/app/appendices.php",
+          "reference": "CITES Appendices(1).pdf, p. 7",
+          "verification": "Confirmed in official appendices supplied for audit"
+        }
+      }
+    },
+    {
+      "original": "Boa constrictor",
+      "match_status": "existing_exact_registry_match",
+      "accepted": "Boa constrictor",
+      "group": "Fauna não especificada",
+      "gbif_key": 2464899,
+      "taxonomy_status": "ACCEPTED",
+      "conservation": {
+        "iucn": {
+          "value": "LC",
+          "source": "https://doi.org/10.15468/0qnb58",
+          "version": "GBIF IUCN Red List archive"
+        }
+      }
+    },
+    {
+      "original": "Bos taurus",
+      "match_status": "existing_exact_registry_match",
+      "accepted": "Bos taurus",
+      "group": "Mamíferos",
+      "gbif_key": 2441022,
+      "taxonomy_status": "ACCEPTED",
+      "conservation": {}
+    },
+    {
+      "original": "Bothrops brazili",
+      "match_status": "pending",
+      "accepted": null,
+      "group": null,
+      "gbif_key": null,
+      "taxonomy_status": null,
+      "conservation": null
+    },
+    {
+      "original": "Bothrops cotiara",
+      "match_status": "pending",
+      "accepted": null,
+      "group": null,
+      "gbif_key": null,
+      "taxonomy_status": null,
+      "conservation": null
+    },
+    {
+      "original": "Bothrops jararaca",
+      "match_status": "pending",
+      "accepted": null,
+      "group": null,
+      "gbif_key": null,
+      "taxonomy_status": null,
+      "conservation": null
+    },
+    {
+      "original": "Bothrops moojeni",
+      "match_status": "pending",
+      "accepted": null,
+      "group": null,
+      "gbif_key": null,
+      "taxonomy_status": null,
+      "conservation": null
+    },
+    {
+      "original": "Brotogeris chiriri",
+      "match_status": "existing_exact_registry_match",
+      "accepted": "Brotogeris chiriri",
+      "group": "Aves",
+      "gbif_key": 2479583,
+      "taxonomy_status": "ACCEPTED",
+      "conservation": {
+        "iucn": {
+          "value": "LC",
+          "source": "https://doi.org/10.15468/0qnb58",
+          "version": "GBIF IUCN Red List archive"
+        },
+        "cites": {
+          "values": [
+            "II"
+          ],
+          "source": "https://cites.org/eng/app/appendices.php",
+          "reference": "CITES Appendices(1).pdf, p. 32",
+          "verification": "Confirmed in official appendices supplied for audit"
+        }
+      }
+    },
+    {
+      "original": "Brotogeris jugularis",
+      "match_status": "pending",
+      "accepted": null,
+      "group": null,
+      "gbif_key": null,
+      "taxonomy_status": null,
+      "conservation": null
+    },
+    {
+      "original": "Brotogeris pyrrhoptera",
+      "match_status": "pending",
+      "accepted": null,
+      "group": null,
+      "gbif_key": null,
+      "taxonomy_status": null,
+      "conservation": null
+    },
+    {
+      "original": "Brotogeris tirica",
+      "match_status": "existing_exact_registry_match",
+      "accepted": "Brotogeris tirica",
+      "group": "Aves",
+      "gbif_key": 2479562,
+      "taxonomy_status": "ACCEPTED",
+      "conservation": {
+        "iucn": {
+          "value": "LC",
+          "source": "https://doi.org/10.15468/0qnb58",
+          "version": "GBIF IUCN Red List archive"
+        },
+        "cites": {
+          "values": [
+            "II"
+          ],
+          "source": "https://cites.org/eng/app/appendices.php",
+          "reference": "CITES Appendices(1).pdf, p. 32",
+          "verification": "Confirmed in official appendices supplied for audit"
+        }
+      }
+    },
+    {
+      "original": "Bubo africanus",
+      "match_status": "pending",
+      "accepted": null,
+      "group": null,
+      "gbif_key": null,
+      "taxonomy_status": null,
+      "conservation": null
+    },
+    {
+      "original": "Bubo capensis",
+      "match_status": "pending",
+      "accepted": null,
+      "group": null,
+      "gbif_key": null,
+      "taxonomy_status": null,
+      "conservation": null
+    },
+    {
+      "original": "Buthraupis montana",
+      "match_status": "pending",
+      "accepted": null,
+      "group": null,
+      "gbif_key": null,
+      "taxonomy_status": null,
+      "conservation": null
+    },
+    {
+      "original": "Cacicus cela",
+      "match_status": "existing_exact_registry_match",
+      "accepted": "Cacicus cela",
+      "group": "Aves",
+      "gbif_key": 5229832,
+      "taxonomy_status": "ACCEPTED",
+      "conservation": {
+        "iucn": {
+          "value": "LC",
+          "source": "https://doi.org/10.15468/0qnb58",
+          "version": "GBIF IUCN Red List archive"
+        }
+      }
+    },
+    {
+      "original": "Cacicus chrysopterus",
+      "match_status": "pending",
+      "accepted": null,
+      "group": null,
+      "gbif_key": null,
+      "taxonomy_status": null,
+      "conservation": null
+    },
+    {
+      "original": "Cacicus haemorrhous",
+      "match_status": "pending",
+      "accepted": null,
+      "group": null,
+      "gbif_key": null,
+      "taxonomy_status": null,
+      "conservation": null
+    },
+    {
+      "original": "Cacicus solitarius",
+      "match_status": "existing_exact_registry_match",
+      "accepted": "Cacicus solitarius",
+      "group": "Aves",
+      "gbif_key": 5229826,
+      "taxonomy_status": "ACCEPTED",
+      "conservation": {
+        "iucn": {
+          "value": "LC",
+          "source": "https://doi.org/10.15468/0qnb58",
+          "version": "GBIF IUCN Red List archive"
+        }
+      }
+    },
+    {
+      "original": "Caiman crocodilus",
+      "match_status": "existing_exact_registry_match",
+      "accepted": "Caiman crocodilus",
+      "group": "Fauna não especificada",
+      "gbif_key": 8953936,
+      "taxonomy_status": "ACCEPTED",
+      "conservation": {
+        "iucn": {
+          "value": "LC",
+          "source": "https://doi.org/10.15468/0qnb58",
+          "version": "GBIF IUCN Red List archive"
+        }
+      }
+    },
+    {
+      "original": "Caiman latirostris",
+      "match_status": "existing_exact_registry_match",
+      "accepted": "Caiman latirostris",
+      "group": "Fauna não especificada",
+      "gbif_key": 5846511,
+      "taxonomy_status": "ACCEPTED",
+      "conservation": {
+        "iucn": {
+          "value": "LC",
+          "source": "https://doi.org/10.15468/0qnb58",
+          "version": "GBIF IUCN Red List archive"
+        }
+      }
+    },
+    {
+      "original": "Caiman yacare",
+      "match_status": "existing_exact_registry_match",
+      "accepted": "Caiman yacare",
+      "group": "Fauna não especificada",
+      "gbif_key": 5220210,
+      "taxonomy_status": "ACCEPTED",
+      "conservation": {
+        "iucn": {
+          "value": "LC",
+          "source": "https://doi.org/10.15468/0qnb58",
+          "version": "GBIF IUCN Red List archive"
+        },
+        "cites": {
+          "values": [
+            "II"
+          ],
+          "source": "https://cites.org/eng/app/appendices.php",
+          "reference": "CITES Appendices(1).pdf, p. 35",
+          "verification": "Confirmed in official appendices supplied for audit"
+        }
+      }
+    },
+    {
+      "original": "Callichthys callichthys",
+      "match_status": "pending",
+      "accepted": null,
+      "group": null,
+      "gbif_key": null,
+      "taxonomy_status": null,
+      "conservation": null
+    },
+    {
+      "original": "Callithrix aurita",
+      "match_status": "pending",
+      "accepted": null,
+      "group": null,
+      "gbif_key": null,
+      "taxonomy_status": null,
+      "conservation": null
+    },
+    {
+      "original": "Callithrix flaviceps",
+      "match_status": "pending",
+      "accepted": null,
+      "group": null,
+      "gbif_key": null,
+      "taxonomy_status": null,
+      "conservation": null
+    },
+    {
+      "original": "Callithrix geoffroyi",
+      "match_status": "existing_exact_registry_match",
+      "accepted": "Callithrix geoffroyi",
+      "group": "Mamíferos",
+      "gbif_key": 5219539,
+      "taxonomy_status": "ACCEPTED",
+      "conservation": {
+        "iucn": {
+          "value": "LC",
+          "source": "https://doi.org/10.15468/0qnb58",
+          "version": "GBIF IUCN Red List archive"
+        }
+      }
+    },
+    {
+      "original": "Callithrix jacchus",
+      "match_status": "existing_exact_registry_match",
+      "accepted": "Callithrix jacchus",
+      "group": "Mamíferos",
+      "gbif_key": 5219542,
+      "taxonomy_status": "ACCEPTED",
+      "conservation": {
+        "iucn": {
+          "value": "LC",
+          "source": "https://doi.org/10.15468/0qnb58",
+          "version": "GBIF IUCN Red List archive"
+        },
+        "cites": {
+          "values": [
+            "II"
+          ],
+          "source": "https://cites.org/eng/app/appendices.php",
+          "reference": "CITES Appendices(1).pdf, p. 18",
+          "verification": "Confirmed in official appendices supplied for audit"
+        }
+      }
+    },
+    {
+      "original": "Callithrix penicillata",
+      "match_status": "existing_exact_registry_match",
+      "accepted": "Callithrix penicillata",
+      "group": "Mamíferos",
+      "gbif_key": 5219541,
+      "taxonomy_status": "ACCEPTED",
+      "conservation": {
+        "iucn": {
+          "value": "LC",
+          "source": "https://doi.org/10.15468/0qnb58",
+          "version": "GBIF IUCN Red List archive"
+        },
+        "cites": {
+          "values": [
+            "II"
+          ],
+          "source": "https://cites.org/eng/app/appendices.php",
+          "reference": "CITES Appendices(1).pdf, p. 18",
+          "verification": "Confirmed in official appendices supplied for audit"
+        }
+      }
+    },
+    {
+      "original": "Calyptura cristata",
+      "match_status": "pending",
+      "accepted": null,
+      "group": null,
+      "gbif_key": null,
+      "taxonomy_status": null,
+      "conservation": null
+    },
+    {
+      "original": "Campephilus melanoleucos",
+      "match_status": "pending",
+      "accepted": null,
+      "group": null,
+      "gbif_key": null,
+      "taxonomy_status": null,
+      "conservation": null
+    },
+    {
+      "original": "Campephilus robustus",
+      "match_status": "pending",
+      "accepted": null,
+      "group": null,
+      "gbif_key": null,
+      "taxonomy_status": null,
+      "conservation": null
+    },
+    {
+      "original": "Campylorhynchus turdinus",
+      "match_status": "pending",
+      "accepted": null,
+      "group": null,
+      "gbif_key": null,
+      "taxonomy_status": null,
+      "conservation": null
+    },
+    {
+      "original": "Canis familiaris",
+      "match_status": "existing_exact_registry_match",
+      "accepted": "Canis lupus",
+      "group": "Mamíferos",
+      "gbif_key": 6164210,
+      "taxonomy_status": "SYNONYM",
+      "conservation": {
+        "iucn": {
+          "value": "LC",
+          "source": "https://doi.org/10.15468/0qnb58",
+          "version": "GBIF IUCN Red List archive"
+        }
+      }
+    },
+    {
+      "original": "Caracara plancus",
+      "match_status": "existing_exact_registry_match",
+      "accepted": "Caracara plancus",
+      "group": "Aves",
+      "gbif_key": 2480989,
+      "taxonomy_status": "ACCEPTED",
+      "conservation": {
+        "iucn": {
+          "value": "LC",
+          "source": "https://doi.org/10.15468/0qnb58",
+          "version": "GBIF IUCN Red List archive"
+        },
+        "cites": {
+          "values": [
+            "II"
+          ],
+          "source": "https://cites.org/eng/app/appendices.php",
+          "reference": "CITES Appendices(1).pdf, p. 24",
+          "verification": "Confirmed in official appendices supplied for audit"
+        }
+      }
+    },
+    {
+      "original": "Cardinalis phoeniceus",
+      "match_status": "existing_exact_registry_match",
+      "accepted": "Cardinalis phoeniceus",
+      "group": "Aves",
+      "gbif_key": 2490404,
+      "taxonomy_status": "ACCEPTED",
+      "conservation": {
+        "iucn": {
+          "value": "LC",
+          "source": "https://doi.org/10.15468/0qnb58",
+          "version": "GBIF IUCN Red List archive"
+        }
+      }
+    },
+    {
+      "original": "Carduelis carduelis",
+      "match_status": "existing_exact_registry_match",
+      "accepted": "Carduelis carduelis",
+      "group": "Aves",
+      "gbif_key": 2494686,
+      "taxonomy_status": "ACCEPTED",
+      "conservation": {
+        "iucn": {
+          "value": "LC",
+          "source": "https://doi.org/10.15468/0qnb58",
+          "version": "GBIF IUCN Red List archive"
+        }
+      }
+    },
+    {
+      "original": "Carduelis cucullata",
+      "match_status": "existing_exact_registry_match",
+      "accepted": "Spinus cucullatus",
+      "group": "Aves",
+      "gbif_key": 5845578,
+      "taxonomy_status": "SYNONYM",
+      "conservation": {
+        "iucn": {
+          "value": "EN",
+          "source": "https://doi.org/10.15468/0qnb58",
+          "version": "GBIF IUCN Red List archive"
+        },
+        "cites": {
+          "values": [
+            "I"
+          ],
+          "source": "https://cites.org/eng/app/appendices.php",
+          "reference": "CITES Appendices(1).pdf, p. 29",
+          "verification": "Confirmed in official appendices supplied for audit"
+        }
+      }
+    },
+    {
+      "original": "Carduelis magellanica",
+      "match_status": "pending",
+      "accepted": null,
+      "group": null,
+      "gbif_key": null,
+      "taxonomy_status": null,
+      "conservation": null
+    },
+    {
+      "original": "Carduelis yarrellii",
+      "match_status": "pending",
+      "accepted": null,
+      "group": null,
+      "gbif_key": null,
+      "taxonomy_status": null,
+      "conservation": null
+    },
+    {
+      "original": "Cariama cristata",
+      "match_status": "pending",
+      "accepted": null,
+      "group": null,
+      "gbif_key": null,
+      "taxonomy_status": null,
+      "conservation": null
+    },
+    {
+      "original": "Catamenia homochroa",
+      "match_status": "existing_exact_registry_match",
+      "accepted": "Catamenia homochroa",
+      "group": "Aves",
+      "gbif_key": 2491193,
+      "taxonomy_status": "ACCEPTED",
+      "conservation": {
+        "iucn": {
+          "value": "LC",
+          "source": "https://doi.org/10.15468/0qnb58",
+          "version": "GBIF IUCN Red List archive"
+        }
+      }
+    },
+    {
+      "original": "Catharus minimus",
+      "match_status": "pending",
+      "accepted": null,
+      "group": null,
+      "gbif_key": null,
+      "taxonomy_status": null,
+      "conservation": null
+    },
+    {
+      "original": "Cavia porcellus",
+      "match_status": "pending",
+      "accepted": null,
+      "group": null,
+      "gbif_key": null,
+      "taxonomy_status": null,
+      "conservation": null
+    },
+    {
+      "original": "Cavia tschudii",
+      "match_status": "pending",
+      "accepted": null,
+      "group": null,
+      "gbif_key": null,
+      "taxonomy_status": null,
+      "conservation": null
+    },
+    {
+      "original": "Cerdocyon thous",
+      "match_status": "pending",
+      "accepted": null,
+      "group": null,
+      "gbif_key": null,
+      "taxonomy_status": null,
+      "conservation": null
+    },
+    {
+      "original": "Cervus elaphus",
+      "match_status": "existing_exact_registry_match",
+      "accepted": "Cervus elaphus",
+      "group": "Mamíferos",
+      "gbif_key": 2440958,
+      "taxonomy_status": "ACCEPTED",
+      "conservation": {
+        "iucn": {
+          "value": "LC",
+          "source": "https://doi.org/10.15468/0qnb58",
+          "version": "GBIF IUCN Red List archive"
+        }
+      }
+    },
+    {
+      "original": "Chaetophractus nationi",
+      "match_status": "pending",
+      "accepted": null,
+      "group": null,
+      "gbif_key": null,
+      "taxonomy_status": null,
+      "conservation": null
+    },
+    {
+      "original": "Chaetophractus vellerosus",
+      "match_status": "pending",
+      "accepted": null,
+      "group": null,
+      "gbif_key": null,
+      "taxonomy_status": null,
+      "conservation": null
+    },
+    {
+      "original": "Chaetophractus villosus",
+      "match_status": "pending",
+      "accepted": null,
+      "group": null,
+      "gbif_key": null,
+      "taxonomy_status": null,
+      "conservation": null
+    },
+    {
+      "original": "Chelonoidis carbonaria",
+      "match_status": "pending",
+      "accepted": null,
+      "group": null,
+      "gbif_key": null,
+      "taxonomy_status": null,
+      "conservation": null
+    },
+    {
+      "original": "Chelonoidis chilensis",
+      "match_status": "pending",
+      "accepted": null,
+      "group": null,
+      "gbif_key": null,
+      "taxonomy_status": null,
+      "conservation": null
+    },
+    {
+      "original": "Chelonoidis denticulata",
+      "match_status": "pending",
+      "accepted": null,
+      "group": null,
+      "gbif_key": null,
+      "taxonomy_status": null,
+      "conservation": null
+    },
+    {
+      "original": "Chelonoidis nigra",
+      "match_status": "existing_exact_registry_match",
+      "accepted": "Chelonoidis niger",
+      "group": "Fauna não especificada",
+      "gbif_key": 9527499,
+      "taxonomy_status": "SYNONYM",
+      "conservation": {
+        "iucn": {
+          "value": "EX",
+          "source": "https://doi.org/10.15468/0qnb58",
+          "version": "GBIF IUCN Red List archive"
+        }
+      }
+    },
+    {
+      "original": "Chironius carinatus",
+      "match_status": "pending",
+      "accepted": null,
+      "group": null,
+      "gbif_key": null,
+      "taxonomy_status": null,
+      "conservation": null
+    },
+    {
+      "original": "Chiroxiphia caudata",
+      "match_status": "pending",
+      "accepted": null,
+      "group": null,
+      "gbif_key": null,
+      "taxonomy_status": null,
+      "conservation": null
+    },
+    {
+      "original": "Chiroxiphia pareola",
+      "match_status": "pending",
+      "accepted": null,
+      "group": null,
+      "gbif_key": null,
+      "taxonomy_status": null,
+      "conservation": null
+    },
+    {
+      "original": "Chlorophanes spiza",
+      "match_status": "pending",
+      "accepted": null,
+      "group": null,
+      "gbif_key": null,
+      "taxonomy_status": null,
+      "conservation": null
+    },
+    {
+      "original": "Chlorothraupis carmioli",
+      "match_status": "pending",
+      "accepted": null,
+      "group": null,
+      "gbif_key": null,
+      "taxonomy_status": null,
+      "conservation": null
+    },
+    {
+      "original": "Chlorothraupis olivacea",
+      "match_status": "pending",
+      "accepted": null,
+      "group": null,
+      "gbif_key": null,
+      "taxonomy_status": null,
+      "conservation": null
+    },
+    {
+      "original": "Chondrohierax uncinatus",
+      "match_status": "pending",
+      "accepted": null,
+      "group": null,
+      "gbif_key": null,
+      "taxonomy_status": null,
+      "conservation": null
+    },
+    {
+      "original": "Chrysocyon brachyurus",
+      "match_status": "pending",
+      "accepted": null,
+      "group": null,
+      "gbif_key": null,
+      "taxonomy_status": null,
+      "conservation": null
+    },
+    {
+      "original": "Chrysomus ruficapillus",
+      "match_status": "pending",
+      "accepted": null,
+      "group": null,
+      "gbif_key": null,
+      "taxonomy_status": null,
+      "conservation": null
+    },
+    {
+      "original": "Cichla pleiozona",
+      "match_status": "pending",
+      "accepted": null,
+      "group": null,
+      "gbif_key": null,
+      "taxonomy_status": null,
+      "conservation": null
+    },
+    {
+      "original": "Cichlopsis leucogenys",
+      "match_status": "pending",
+      "accepted": null,
+      "group": null,
+      "gbif_key": null,
+      "taxonomy_status": null,
+      "conservation": null
+    },
+    {
+      "original": "Cissopis leverianus",
+      "match_status": "pending",
+      "accepted": null,
+      "group": null,
+      "gbif_key": null,
+      "taxonomy_status": null,
+      "conservation": null
+    },
+    {
+      "original": "Cnemidophorus nativo",
+      "match_status": "pending",
+      "accepted": null,
+      "group": null,
+      "gbif_key": null,
+      "taxonomy_status": null,
+      "conservation": null
+    },
+    {
+      "original": "Coendou nycthemera",
+      "match_status": "pending",
+      "accepted": null,
+      "group": null,
+      "gbif_key": null,
+      "taxonomy_status": null,
+      "conservation": null
+    },
+    {
+      "original": "Coereba flaveola",
+      "match_status": "existing_exact_registry_match",
+      "accepted": "Coereba flaveola",
+      "group": "Aves",
+      "gbif_key": 2493744,
+      "taxonomy_status": "ACCEPTED",
+      "conservation": {
+        "iucn": {
+          "value": "LC",
+          "source": "https://doi.org/10.15468/0qnb58",
+          "version": "GBIF IUCN Red List archive"
+        }
+      }
+    },
+    {
+      "original": "Colaptes campestris",
+      "match_status": "pending",
+      "accepted": null,
+      "group": null,
+      "gbif_key": null,
+      "taxonomy_status": null,
+      "conservation": null
+    },
+    {
+      "original": "Colaptes melanochloros",
+      "match_status": "pending",
+      "accepted": null,
+      "group": null,
+      "gbif_key": null,
+      "taxonomy_status": null,
+      "conservation": null
+    },
+    {
+      "original": "Columba albinucha",
+      "match_status": "pending",
+      "accepted": null,
+      "group": null,
+      "gbif_key": null,
+      "taxonomy_status": null,
+      "conservation": null
+    },
+    {
+      "original": "Columba livia",
+      "match_status": "pending",
+      "accepted": null,
+      "group": null,
+      "gbif_key": null,
+      "taxonomy_status": null,
+      "conservation": null
+    },
+    {
+      "original": "Columbina buckleyi",
+      "match_status": "pending",
+      "accepted": null,
+      "group": null,
+      "gbif_key": null,
+      "taxonomy_status": null,
+      "conservation": null
+    },
+    {
+      "original": "Columbina cruziana",
+      "match_status": "pending",
+      "accepted": null,
+      "group": null,
+      "gbif_key": null,
+      "taxonomy_status": null,
+      "conservation": null
+    },
+    {
+      "original": "Columbina inca",
+      "match_status": "pending",
+      "accepted": null,
+      "group": null,
+      "gbif_key": null,
+      "taxonomy_status": null,
+      "conservation": null
+    },
+    {
+      "original": "Columbina minuta",
+      "match_status": "pending",
+      "accepted": null,
+      "group": null,
+      "gbif_key": null,
+      "taxonomy_status": null,
+      "conservation": null
+    },
+    {
+      "original": "Columbina passerina",
+      "match_status": "pending",
+      "accepted": null,
+      "group": null,
+      "gbif_key": null,
+      "taxonomy_status": null,
+      "conservation": null
+    },
+    {
+      "original": "Columbina squammata",
+      "match_status": "pending",
+      "accepted": null,
+      "group": null,
+      "gbif_key": null,
+      "taxonomy_status": null,
+      "conservation": null
+    },
+    {
+      "original": "Columbina talpacoti",
+      "match_status": "existing_exact_registry_match",
+      "accepted": "Columbina talpacoti",
+      "group": "Aves",
+      "gbif_key": 2495858,
+      "taxonomy_status": "ACCEPTED",
+      "conservation": {
+        "iucn": {
+          "value": "LC",
+          "source": "https://doi.org/10.15468/0qnb58",
+          "version": "GBIF IUCN Red List archive"
+        }
+      }
+    },
+    {
+      "original": "Conothraupis mesoleuca",
+      "match_status": "pending",
+      "accepted": null,
+      "group": null,
+      "gbif_key": null,
+      "taxonomy_status": null,
+      "conservation": null
+    },
+    {
+      "original": "Conothraupis speculigera",
+      "match_status": "pending",
+      "accepted": null,
+      "group": null,
+      "gbif_key": null,
+      "taxonomy_status": null,
+      "conservation": null
+    },
+    {
+      "original": "Coragyps atratus",
+      "match_status": "existing_exact_registry_match",
+      "accepted": "Coragyps atratus",
+      "group": "Aves",
+      "gbif_key": 2481942,
+      "taxonomy_status": "ACCEPTED",
+      "conservation": {
+        "iucn": {
+          "value": "LC",
+          "source": "https://doi.org/10.15468/0qnb58",
+          "version": "GBIF IUCN Red List archive"
+        }
+      }
+    },
+    {
+      "original": "Corallus hortulanus",
+      "match_status": "pending",
+      "accepted": null,
+      "group": null,
+      "gbif_key": null,
+      "taxonomy_status": null,
+      "conservation": null
+    },
+    {
+      "original": "Coryphospingus cucullatus",
+      "match_status": "existing_exact_registry_match",
+      "accepted": "Coryphospingus cucullatus",
+      "group": "Aves",
+      "gbif_key": 2491984,
+      "taxonomy_status": "ACCEPTED",
+      "conservation": {
+        "iucn": {
+          "value": "LC",
+          "source": "https://doi.org/10.15468/0qnb58",
+          "version": "GBIF IUCN Red List archive"
+        }
+      }
+    },
+    {
+      "original": "Coryphospingus pileatus",
+      "match_status": "existing_exact_registry_match",
+      "accepted": "Coryphospingus pileatus",
+      "group": "Aves",
+      "gbif_key": 2491988,
+      "taxonomy_status": "ACCEPTED",
+      "conservation": {
+        "iucn": {
+          "value": "LC",
+          "source": "https://doi.org/10.15468/0qnb58",
+          "version": "GBIF IUCN Red List archive"
+        }
+      }
+    },
+    {
+      "original": "Coturnix coturnix",
+      "match_status": "existing_exact_registry_match",
+      "accepted": "Coturnix coturnix",
+      "group": "Aves",
+      "gbif_key": 2474156,
+      "taxonomy_status": "ACCEPTED",
+      "conservation": {
+        "iucn": {
+          "value": "LC",
+          "source": "https://doi.org/10.15468/0qnb58",
+          "version": "GBIF IUCN Red List archive"
+        }
+      }
+    },
+    {
+      "original": "Crithagra atrogularis",
+      "match_status": "pending",
+      "accepted": null,
+      "group": null,
+      "gbif_key": null,
+      "taxonomy_status": null,
+      "conservation": null
+    },
+    {
+      "original": "Crotalus durissus",
+      "match_status": "existing_exact_registry_match",
+      "accepted": "Crotalus durissus",
+      "group": "Fauna não especificada",
+      "gbif_key": 2444433,
+      "taxonomy_status": "ACCEPTED",
+      "conservation": {
+        "iucn": {
+          "value": "LC",
+          "source": "https://doi.org/10.15468/0qnb58",
+          "version": "GBIF IUCN Red List archive"
+        },
+        "cites": {
+          "values": [
+            "III"
+          ],
+          "source": "https://cites.org/eng/app/appendices.php",
+          "reference": "CITES Appendices(1).pdf, p. 44",
+          "verification": "Confirmed in official appendices supplied for audit"
+        }
+      }
+    },
+    {
+      "original": "Crotophaga ani",
+      "match_status": "pending",
+      "accepted": null,
+      "group": null,
+      "gbif_key": null,
+      "taxonomy_status": null,
+      "conservation": null
+    },
+    {
+      "original": "Crypturellus berlepschi",
+      "match_status": "pending",
+      "accepted": null,
+      "group": null,
+      "gbif_key": null,
+      "taxonomy_status": null,
+      "conservation": null
+    },
+    {
+      "original": "Crypturellus boucardi",
+      "match_status": "pending",
+      "accepted": null,
+      "group": null,
+      "gbif_key": null,
+      "taxonomy_status": null,
+      "conservation": null
+    },
+    {
+      "original": "Crypturellus cinnamomeus",
+      "match_status": "pending",
+      "accepted": null,
+      "group": null,
+      "gbif_key": null,
+      "taxonomy_status": null,
+      "conservation": null
+    },
+    {
+      "original": "Crypturellus kerriae",
+      "match_status": "pending",
+      "accepted": null,
+      "group": null,
+      "gbif_key": null,
+      "taxonomy_status": null,
+      "conservation": null
+    },
+    {
+      "original": "Crypturellus parvirostris",
+      "match_status": "existing_exact_registry_match",
+      "accepted": "Crypturellus parvirostris",
+      "group": "Aves",
+      "gbif_key": 2477558,
+      "taxonomy_status": "ACCEPTED",
+      "conservation": {
+        "iucn": {
+          "value": "LC",
+          "source": "https://doi.org/10.15468/0qnb58",
+          "version": "GBIF IUCN Red List archive"
+        }
+      }
+    },
+    {
+      "original": "Cuniculus paca",
+      "match_status": "existing_exact_registry_match",
+      "accepted": "Cuniculus paca",
+      "group": "Mamíferos",
+      "gbif_key": 4263039,
+      "taxonomy_status": "ACCEPTED",
+      "conservation": {
+        "iucn": {
+          "value": "LC",
+          "source": "https://doi.org/10.15468/0qnb58",
+          "version": "GBIF IUCN Red List archive"
+        },
+        "cites": {
+          "values": [
+            "III"
+          ],
+          "source": "https://cites.org/eng/app/appendices.php",
+          "reference": "CITES Appendices(1).pdf, p. 21",
+          "verification": "Confirmed in official appendices supplied for audit"
+        }
+      }
+    },
+    {
+      "original": "Cyanicterus cyanicterus",
+      "match_status": "existing_exact_registry_match",
+      "accepted": "Cyanicterus cyanicterus",
+      "group": "Aves",
+      "gbif_key": 2488340,
+      "taxonomy_status": "ACCEPTED",
+      "conservation": {
+        "iucn": {
+          "value": "LC",
+          "source": "https://doi.org/10.15468/0qnb58",
+          "version": "GBIF IUCN Red List archive"
+        }
+      }
+    },
+    {
+      "original": "Cyanocompsa brissonii",
+      "match_status": "existing_exact_registry_match",
+      "accepted": "Cyanocompsa brissonii",
+      "group": "Aves",
+      "gbif_key": 2490375,
+      "taxonomy_status": "ACCEPTED",
+      "conservation": {
+        "iucn": {
+          "value": "LC",
+          "source": "https://datazone.birdlife.org/species/factsheet/ultramarine-grosbeak-cyanoloxia-brissonii",
+          "reference": "Sinônimo de Cyanoloxia brissonii; avaliação 2024. https://www.gbif.org/dataset/19491596-35ae-4a91-9a98-85cf505f1bd3/taxon/22723932 Consulta: 2026-11-28.",
+          "verification": "Documentary audit 2026-11-28"
+        }
+      }
+    },
+    {
+      "original": "Cyanocorax caeruleus",
+      "match_status": "pending",
+      "accepted": null,
+      "group": null,
+      "gbif_key": null,
+      "taxonomy_status": null,
+      "conservation": null
+    },
+    {
+      "original": "Cyanocorax chrysops",
+      "match_status": "pending",
+      "accepted": null,
+      "group": null,
+      "gbif_key": null,
+      "taxonomy_status": null,
+      "conservation": null
+    },
+    {
+      "original": "Cyanocorax cristatellus",
+      "match_status": "pending",
+      "accepted": null,
+      "group": null,
+      "gbif_key": null,
+      "taxonomy_status": null,
+      "conservation": null
+    },
+    {
+      "original": "Cyanocorax cyanopogon",
+      "match_status": "existing_exact_registry_match",
+      "accepted": "Cyanocorax cyanopogon",
+      "group": "Aves",
+      "gbif_key": 2482576,
+      "taxonomy_status": "ACCEPTED",
+      "conservation": {
+        "iucn": {
+          "value": "LC",
+          "source": "https://doi.org/10.15468/0qnb58",
+          "version": "GBIF IUCN Red List archive"
+        }
+      }
+    },
+    {
+      "original": "Cyanocorax melanocyaneus",
+      "match_status": "pending",
+      "accepted": null,
+      "group": null,
+      "gbif_key": null,
+      "taxonomy_status": null,
+      "conservation": null
+    },
+    {
+      "original": "Cyanoloxia brissonii",
+      "match_status": "existing_exact_registry_match",
+      "accepted": "Cyanoloxia brissonii",
+      "group": "Aves",
+      "gbif_key": 9555348,
+      "taxonomy_status": "ACCEPTED",
+      "conservation": {
+        "iucn": {
+          "value": "LC",
+          "source": "https://datazone.birdlife.org/species/factsheet/ultramarine-grosbeak-cyanoloxia-brissonii",
+          "reference": "Avaliação global BirdLife 2024; DOI https://doi.org/10.2305/IUCN.UK.2024-2.RLTS.T22723932A263287300.en Consulta: 2026-11-28.",
+          "verification": "Documentary audit 2026-11-28"
+        }
+      }
+    },
+    {
+      "original": "Cyanoloxia chrysops",
+      "match_status": "pending",
+      "accepted": null,
+      "group": null,
+      "gbif_key": null,
+      "taxonomy_status": null,
+      "conservation": null
+    },
+    {
+      "original": "Cyanoloxia glaucocaerulea",
+      "match_status": "pending",
+      "accepted": null,
+      "group": null,
+      "gbif_key": null,
+      "taxonomy_status": null,
+      "conservation": null
+    },
+    {
+      "original": "Cyanoloxia rothschildii",
+      "match_status": "pending",
+      "accepted": null,
+      "group": null,
+      "gbif_key": null,
+      "taxonomy_status": null,
+      "conservation": null
+    },
+    {
+      "original": "Cyclarhis gujanensis",
+      "match_status": "pending",
+      "accepted": null,
+      "group": null,
+      "gbif_key": null,
+      "taxonomy_status": null,
+      "conservation": null
+    },
+    {
+      "original": "Dacnis berlepschi",
+      "match_status": "pending",
+      "accepted": null,
+      "group": null,
+      "gbif_key": null,
+      "taxonomy_status": null,
+      "conservation": null
+    },
+    {
+      "original": "Dacnis cayana",
+      "match_status": "existing_exact_registry_match",
+      "accepted": "Dacnis cayana",
+      "group": "Aves",
+      "gbif_key": 2488352,
+      "taxonomy_status": "ACCEPTED",
+      "conservation": {
+        "iucn": {
+          "value": "LC",
+          "source": "https://doi.org/10.15468/0qnb58",
+          "version": "GBIF IUCN Red List archive"
+        }
+      }
+    },
+    {
+      "original": "Dasyprocta azarae",
+      "match_status": "existing_exact_registry_match",
+      "accepted": "Dasyprocta azarae",
+      "group": "Mamíferos",
+      "gbif_key": 2437582,
+      "taxonomy_status": "ACCEPTED",
+      "conservation": {
+        "iucn": {
+          "value": "DD",
+          "source": "https://doi.org/10.15468/0qnb58",
+          "version": "GBIF IUCN Red List archive"
+        }
+      }
+    },
+    {
+      "original": "Dasyprocta coibae",
+      "match_status": "pending",
+      "accepted": null,
+      "group": null,
+      "gbif_key": null,
+      "taxonomy_status": null,
+      "conservation": null
+    },
+    {
+      "original": "Dasyprocta punctata",
+      "match_status": "existing_exact_registry_match",
+      "accepted": "Dasyprocta punctata",
+      "group": "Mamíferos",
+      "gbif_key": 2437576,
+      "taxonomy_status": "ACCEPTED",
+      "conservation": {
+        "iucn": {
+          "value": "LC",
+          "source": "https://doi.org/10.15468/0qnb58",
+          "version": "GBIF IUCN Red List archive"
+        }
+      }
+    },
+    {
+      "original": "Dasypus novemcinctus",
+      "match_status": "existing_exact_registry_match",
+      "accepted": "Dasypus novemcinctus",
+      "group": "Mamíferos",
+      "gbif_key": 2440779,
+      "taxonomy_status": "ACCEPTED",
+      "conservation": {
+        "iucn": {
+          "value": "LC",
+          "source": "https://doi.org/10.15468/0qnb58",
+          "version": "GBIF IUCN Red List archive"
+        }
+      }
+    },
+    {
+      "original": "Dasypus pilosus",
+      "match_status": "pending",
+      "accepted": null,
+      "group": null,
+      "gbif_key": null,
+      "taxonomy_status": null,
+      "conservation": null
+    },
+    {
+      "original": "Dendrocygna autumnalis",
+      "match_status": "existing_exact_registry_match",
+      "accepted": "Dendrocygna autumnalis",
+      "group": "Aves",
+      "gbif_key": 2498393,
+      "taxonomy_status": "ACCEPTED",
+      "conservation": {
+        "iucn": {
+          "value": "LC",
+          "source": "https://doi.org/10.15468/0qnb58",
+          "version": "GBIF IUCN Red List archive"
+        },
+        "cites": {
+          "values": [
+            "III"
+          ],
+          "source": "https://cites.org/eng/app/appendices.php",
+          "reference": "CITES Appendices(1).pdf, p. 22",
+          "verification": "Confirmed in official appendices supplied for audit"
+        }
+      }
+    },
+    {
+      "original": "Dendrocygna viduata",
+      "match_status": "existing_exact_registry_match",
+      "accepted": "Dendrocygna viduata",
+      "group": "Aves",
+      "gbif_key": 2498396,
+      "taxonomy_status": "ACCEPTED",
+      "conservation": {
+        "iucn": {
+          "value": "LC",
+          "source": "https://doi.org/10.15468/0qnb58",
+          "version": "GBIF IUCN Red List archive"
+        }
+      }
+    },
+    {
+      "original": "Deroptyus accipitrinus",
+      "match_status": "existing_exact_registry_match",
+      "accepted": "Deroptyus accipitrinus",
+      "group": "Aves",
+      "gbif_key": 2479535,
+      "taxonomy_status": "ACCEPTED",
+      "conservation": {
+        "iucn": {
+          "value": "LC",
+          "source": "https://doi.org/10.15468/0qnb58",
+          "version": "GBIF IUCN Red List archive"
+        },
+        "cites": {
+          "values": [
+            "II"
+          ],
+          "source": "https://cites.org/eng/app/appendices.php",
+          "reference": "CITES Appendices(1).pdf, p. 32",
+          "verification": "Confirmed in official appendices supplied for audit"
+        }
+      }
+    },
+    {
+      "original": "Didelphis albiventris",
+      "match_status": "existing_exact_registry_match",
+      "accepted": "Didelphis albiventris",
+      "group": "Mamíferos",
+      "gbif_key": 2439930,
+      "taxonomy_status": "ACCEPTED",
+      "conservation": {
+        "iucn": {
+          "value": "LC",
+          "source": "https://doi.org/10.15468/0qnb58",
+          "version": "GBIF IUCN Red List archive"
+        }
+      }
+    },
+    {
+      "original": "Didelphis aurita",
+      "match_status": "existing_exact_registry_match",
+      "accepted": "Didelphis aurita",
+      "group": "Mamíferos",
+      "gbif_key": 2439928,
+      "taxonomy_status": "ACCEPTED",
+      "conservation": {
+        "iucn": {
+          "value": "LC",
+          "source": "https://doi.org/10.15468/0qnb58",
+          "version": "GBIF IUCN Red List archive"
+        }
+      }
+    },
+    {
+      "original": "Didelphis imperfecta",
+      "match_status": "pending",
+      "accepted": null,
+      "group": null,
+      "gbif_key": null,
+      "taxonomy_status": null,
+      "conservation": null
+    },
+    {
+      "original": "Didelphis marsupialis",
+      "match_status": "pending",
+      "accepted": null,
+      "group": null,
+      "gbif_key": null,
+      "taxonomy_status": null,
+      "conservation": null
+    },
+    {
+      "original": "Didelphis pernigra",
+      "match_status": "pending",
+      "accepted": null,
+      "group": null,
+      "gbif_key": null,
+      "taxonomy_status": null,
+      "conservation": null
+    },
+    {
+      "original": "Didelphis virginiana",
+      "match_status": "pending",
+      "accepted": null,
+      "group": null,
+      "gbif_key": null,
+      "taxonomy_status": null,
+      "conservation": null
+    },
+    {
+      "original": "Diopsittaca nobilis",
+      "match_status": "existing_exact_registry_match",
+      "accepted": "Diopsittaca nobilis",
+      "group": "Aves",
+      "gbif_key": 2479365,
+      "taxonomy_status": "ACCEPTED",
+      "conservation": {
+        "iucn": {
+          "value": "LC",
+          "source": "https://doi.org/10.15468/0qnb58",
+          "version": "GBIF IUCN Red List archive"
+        },
+        "cites": {
+          "values": [
+            "II"
+          ],
+          "source": "https://cites.org/eng/app/appendices.php",
+          "reference": "CITES Appendices(1).pdf, p. 32",
+          "verification": "Confirmed in official appendices supplied for audit"
+        }
+      }
+    },
+    {
+      "original": "Diploglossus fasciatus",
+      "match_status": "pending",
+      "accepted": null,
+      "group": null,
+      "gbif_key": null,
+      "taxonomy_status": null,
+      "conservation": null
+    },
+    {
+      "original": "Dolospingus fringilloides",
+      "match_status": "existing_exact_registry_match",
+      "accepted": "Sporophila fringilloides",
+      "group": "Aves",
+      "gbif_key": 7383562,
+      "taxonomy_status": "SYNONYM",
+      "conservation": {
+        "iucn": {
+          "value": "LC",
+          "source": "https://doi.org/10.15468/0qnb58",
+          "version": "GBIF IUCN Red List archive"
+        }
+      }
+    },
+    {
+      "original": "Donacospiza albifrons",
+      "match_status": "pending",
+      "accepted": null,
+      "group": null,
+      "gbif_key": null,
+      "taxonomy_status": null,
+      "conservation": null
+    },
+    {
+      "original": "Ducula carola",
+      "match_status": "pending",
+      "accepted": null,
+      "group": null,
+      "gbif_key": null,
+      "taxonomy_status": null,
+      "conservation": null
+    },
+    {
+      "original": "Elaenia mesoleuca",
+      "match_status": "pending",
+      "accepted": null,
+      "group": null,
+      "gbif_key": null,
+      "taxonomy_status": null,
+      "conservation": null
+    },
+    {
+      "original": "Elaphodus cephalophus",
+      "match_status": "pending",
+      "accepted": null,
+      "group": null,
+      "gbif_key": null,
+      "taxonomy_status": null,
+      "conservation": null
+    },
+    {
+      "original": "Emberizoides herbicola",
+      "match_status": "existing_exact_registry_match",
+      "accepted": "Emberizoides herbicola",
+      "group": "Aves",
+      "gbif_key": 5231162,
+      "taxonomy_status": "ACCEPTED",
+      "conservation": {
+        "iucn": {
+          "value": "LC",
+          "source": "https://doi.org/10.15468/0qnb58",
+          "version": "GBIF IUCN Red List archive"
+        }
+      }
+    },
+    {
+      "original": "Emberizoides ypiranganus",
+      "match_status": "pending",
+      "accepted": null,
+      "group": null,
+      "gbif_key": null,
+      "taxonomy_status": null,
+      "conservation": null
+    },
+    {
+      "original": "Embernagra platensis",
+      "match_status": "pending",
+      "accepted": null,
+      "group": null,
+      "gbif_key": null,
+      "taxonomy_status": null,
+      "conservation": null
+    },
+    {
+      "original": "Enyalius bibronii",
+      "match_status": "pending",
+      "accepted": null,
+      "group": null,
+      "gbif_key": null,
+      "taxonomy_status": null,
+      "conservation": null
+    },
+    {
+      "original": "Epicrates cenchria",
+      "match_status": "existing_exact_registry_match",
+      "accepted": "Epicrates cenchria",
+      "group": "Fauna não especificada",
+      "gbif_key": 2465228,
+      "taxonomy_status": "ACCEPTED",
+      "conservation": {
+        "iucn": {
+          "value": "LC",
+          "source": "https://doi.org/10.15468/0qnb58",
+          "version": "GBIF IUCN Red List archive"
+        },
+        "cites": {
+          "values": [
+            "II"
+          ],
+          "source": "https://cites.org/eng/app/appendices.php",
+          "reference": "CITES Appendices(1).pdf, p. 43",
+          "verification": "Confirmed in official appendices supplied for audit"
+        }
+      }
+    },
+    {
+      "original": "Epicrates crassus",
+      "match_status": "pending",
+      "accepted": null,
+      "group": null,
+      "gbif_key": null,
+      "taxonomy_status": null,
+      "conservation": null
+    },
+    {
+      "original": "Epicrates maurus",
+      "match_status": "existing_exact_registry_match",
+      "accepted": "Epicrates maurus",
+      "group": "Fauna não especificada",
+      "gbif_key": 2465191,
+      "taxonomy_status": "ACCEPTED",
+      "conservation": {
+        "iucn": {
+          "value": "LC",
+          "source": "https://doi.org/10.15468/0qnb58",
+          "version": "GBIF IUCN Red List archive"
+        },
+        "cites": {
+          "values": [
+            "II"
+          ],
+          "source": "https://cites.org/eng/app/appendices.php",
+          "reference": "CITES Appendices(1).pdf, p. 43",
+          "verification": "Confirmed in official appendices supplied for audit"
+        }
+      }
+    },
+    {
+      "original": "Equus caballus",
+      "match_status": "existing_exact_registry_match",
+      "accepted": "Equus caballus",
+      "group": "Mamíferos",
+      "gbif_key": 2440886,
+      "taxonomy_status": "ACCEPTED",
+      "conservation": {}
+    },
+    {
+      "original": "Erythrolamprus miliaris",
+      "match_status": "pending",
+      "accepted": null,
+      "group": null,
+      "gbif_key": null,
+      "taxonomy_status": null,
+      "conservation": null
+    },
+    {
+      "original": "Erythrura gouldiae",
+      "match_status": "pending",
+      "accepted": null,
+      "group": null,
+      "gbif_key": null,
+      "taxonomy_status": null,
+      "conservation": null
+    },
+    {
+      "original": "Erythrura trichroa",
+      "match_status": "pending",
+      "accepted": null,
+      "group": null,
+      "gbif_key": null,
+      "taxonomy_status": null,
+      "conservation": null
+    },
+    {
+      "original": "Estrilda astrild",
+      "match_status": "existing_exact_registry_match",
+      "accepted": "Estrilda astrild",
+      "group": "Aves",
+      "gbif_key": 2493660,
+      "taxonomy_status": "ACCEPTED",
+      "conservation": {
+        "iucn": {
+          "value": "LC",
+          "source": "https://doi.org/10.15468/0qnb58",
+          "version": "GBIF IUCN Red List archive"
+        }
+      }
+    },
+    {
+      "original": "Eunectes deschauenseei",
+      "match_status": "pending",
+      "accepted": null,
+      "group": null,
+      "gbif_key": null,
+      "taxonomy_status": null,
+      "conservation": null
+    },
+    {
+      "original": "Eunectes murinus",
+      "match_status": "existing_exact_registry_match",
+      "accepted": "Eunectes murinus",
+      "group": "Fauna não especificada",
+      "gbif_key": 5225712,
+      "taxonomy_status": "ACCEPTED",
+      "conservation": {
+        "iucn": {
+          "value": "LC",
+          "source": "https://doi.org/10.15468/0qnb58",
+          "version": "GBIF IUCN Red List archive"
+        },
+        "cites": {
+          "values": [
+            "II"
+          ],
+          "source": "https://cites.org/eng/app/appendices.php",
+          "reference": "CITES Appendices(1).pdf, p. 43",
+          "verification": "Confirmed in official appendices supplied for audit"
+        }
+      }
+    },
+    {
+      "original": "Eunectes notaeus",
+      "match_status": "pending",
+      "accepted": null,
+      "group": null,
+      "gbif_key": null,
+      "taxonomy_status": null,
+      "conservation": null
+    },
+    {
+      "original": "Euphonia cayennensis",
+      "match_status": "pending",
+      "accepted": null,
+      "group": null,
+      "gbif_key": null,
+      "taxonomy_status": null,
+      "conservation": null
+    },
+    {
+      "original": "Euphonia chlorotica",
+      "match_status": "existing_exact_registry_match",
+      "accepted": "Euphonia chlorotica",
+      "group": "Aves",
+      "gbif_key": 2487964,
+      "taxonomy_status": "ACCEPTED",
+      "conservation": {
+        "iucn": {
+          "value": "LC",
+          "source": "https://doi.org/10.15468/0qnb58",
+          "version": "GBIF IUCN Red List archive"
+        }
+      }
+    },
+    {
+      "original": "Euphonia chrysopasta",
+      "match_status": "pending",
+      "accepted": null,
+      "group": null,
+      "gbif_key": null,
+      "taxonomy_status": null,
+      "conservation": null
+    },
+    {
+      "original": "Euphonia cyanocephala",
+      "match_status": "pending",
+      "accepted": null,
+      "group": null,
+      "gbif_key": null,
+      "taxonomy_status": null,
+      "conservation": null
+    },
+    {
+      "original": "Euphonia laniirostris",
+      "match_status": "existing_exact_registry_match",
+      "accepted": "Euphonia laniirostris",
+      "group": "Aves",
+      "gbif_key": 2487998,
+      "taxonomy_status": "ACCEPTED",
+      "conservation": {
+        "iucn": {
+          "value": "LC",
+          "source": "https://doi.org/10.15468/0qnb58",
+          "version": "GBIF IUCN Red List archive"
+        }
+      }
+    },
+    {
+      "original": "Euphonia pectoralis",
+      "match_status": "pending",
+      "accepted": null,
+      "group": null,
+      "gbif_key": null,
+      "taxonomy_status": null,
+      "conservation": null
+    },
+    {
+      "original": "Euphonia violacea",
+      "match_status": "existing_exact_registry_match",
+      "accepted": "Euphonia violacea",
+      "group": "Aves",
+      "gbif_key": 2487970,
+      "taxonomy_status": "ACCEPTED",
+      "conservation": {
+        "iucn": {
+          "value": "LC",
+          "source": "https://doi.org/10.15468/0qnb58",
+          "version": "GBIF IUCN Red List archive"
+        }
+      }
+    },
+    {
+      "original": "Euphractus sexcinctus",
+      "match_status": "existing_exact_registry_match",
+      "accepted": "Euphractus sexcinctus",
+      "group": "Mamíferos",
+      "gbif_key": 2440799,
+      "taxonomy_status": "ACCEPTED",
+      "conservation": {
+        "iucn": {
+          "value": "LC",
+          "source": "https://doi.org/10.15468/0qnb58",
+          "version": "GBIF IUCN Red List archive"
+        }
+      }
+    },
+    {
+      "original": "Eupsittula aurea",
+      "match_status": "existing_exact_registry_match",
+      "accepted": "Aratinga aurea",
+      "group": "Aves",
+      "gbif_key": 2479121,
+      "taxonomy_status": "SYNONYM",
+      "conservation": {
+        "iucn": {
+          "value": "LC",
+          "source": "https://doi.org/10.15468/0qnb58",
+          "version": "GBIF IUCN Red List archive"
+        },
+        "cites": {
+          "values": [
+            "II"
+          ],
+          "source": "https://cites.org/eng/app/appendices.php",
+          "reference": "CITES Appendices(1).pdf, p. 32",
+          "verification": "Confirmed in official appendices supplied for audit"
+        }
+      }
+    },
+    {
+      "original": "Eupsittula cactorum",
+      "match_status": "pending",
+      "accepted": null,
+      "group": null,
+      "gbif_key": null,
+      "taxonomy_status": null,
+      "conservation": null
+    },
+    {
+      "original": "Eurytium limosum",
+      "match_status": "pending",
+      "accepted": null,
+      "group": null,
+      "gbif_key": null,
+      "taxonomy_status": null,
+      "conservation": null
+    },
+    {
+      "original": "Falco sparverius",
+      "match_status": "pending",
+      "accepted": null,
+      "group": null,
+      "gbif_key": null,
+      "taxonomy_status": null,
+      "conservation": null
+    },
+    {
+      "original": "Felis catus",
+      "match_status": "existing_exact_registry_match",
+      "accepted": "Felis catus",
+      "group": "Mamíferos",
+      "gbif_key": 2435035,
+      "taxonomy_status": "ACCEPTED",
+      "conservation": {}
+    },
+    {
+      "original": "Forpus passerinus",
+      "match_status": "pending",
+      "accepted": null,
+      "group": null,
+      "gbif_key": null,
+      "taxonomy_status": null,
+      "conservation": null
+    },
+    {
+      "original": "Forpus xanthopterygius",
+      "match_status": "existing_exact_registry_match",
+      "accepted": "Forpus xanthopterygius",
+      "group": "Aves",
+      "gbif_key": 2479075,
+      "taxonomy_status": "ACCEPTED",
+      "conservation": {
+        "iucn": {
+          "value": "LC",
+          "source": "https://doi.org/10.15468/0qnb58",
+          "version": "GBIF IUCN Red List archive"
+        },
+        "cites": {
+          "values": [
+            "II"
+          ],
+          "source": "https://cites.org/eng/app/appendices.php",
+          "reference": "CITES Appendices(1).pdf, p. 32",
+          "verification": "Confirmed in official appendices supplied for audit"
+        }
+      }
+    },
+    {
+      "original": "Furnarius rufus",
+      "match_status": "pending",
+      "accepted": null,
+      "group": null,
+      "gbif_key": null,
+      "taxonomy_status": null,
+      "conservation": null
+    },
+    {
+      "original": "Gallus gallus",
+      "match_status": "existing_exact_registry_match",
+      "accepted": "Gallus gallus",
+      "group": "Aves",
+      "gbif_key": 9326020,
+      "taxonomy_status": "ACCEPTED",
+      "conservation": {
+        "iucn": {
+          "value": "LC",
+          "source": "https://doi.org/10.15468/0qnb58",
+          "version": "GBIF IUCN Red List archive"
+        }
+      }
+    },
+    {
+      "original": "Gallus sonneratii",
+      "match_status": "existing_exact_registry_match",
+      "accepted": "Gallus sonneratii",
+      "group": "Aves",
+      "gbif_key": 5227765,
+      "taxonomy_status": "ACCEPTED",
+      "conservation": {
+        "iucn": {
+          "value": "LC",
+          "source": "https://doi.org/10.15468/0qnb58",
+          "version": "GBIF IUCN Red List archive"
+        }
+      }
+    },
+    {
+      "original": "Galus domesticus",
+      "match_status": "pending",
+      "accepted": null,
+      "group": null,
+      "gbif_key": null,
+      "taxonomy_status": null,
+      "conservation": null
+    },
+    {
+      "original": "Geochelone platynota",
+      "match_status": "pending",
+      "accepted": null,
+      "group": null,
+      "gbif_key": null,
+      "taxonomy_status": null,
+      "conservation": null
+    },
+    {
+      "original": "Geopelia cuneata",
+      "match_status": "pending",
+      "accepted": null,
+      "group": null,
+      "gbif_key": null,
+      "taxonomy_status": null,
+      "conservation": null
+    },
+    {
+      "original": "Geotrygon montana",
+      "match_status": "pending",
+      "accepted": null,
+      "group": null,
+      "gbif_key": null,
+      "taxonomy_status": null,
+      "conservation": null
+    },
+    {
+      "original": "Geranoaetus albicaudatus",
+      "match_status": "pending",
+      "accepted": null,
+      "group": null,
+      "gbif_key": null,
+      "taxonomy_status": null,
+      "conservation": null
+    },
+    {
+      "original": "Glossoscolex grandis ibirai",
+      "match_status": "pending",
+      "accepted": null,
+      "group": null,
+      "gbif_key": null,
+      "taxonomy_status": null,
+      "conservation": null
+    },
+    {
+      "original": "Gnorimopsar chopi",
+      "match_status": "existing_exact_registry_match",
+      "accepted": "Gnorimopsar chopi",
+      "group": "Aves",
+      "gbif_key": 2484413,
+      "taxonomy_status": "ACCEPTED",
+      "conservation": {
+        "iucn": {
+          "value": "LC",
+          "source": "https://doi.org/10.15468/0qnb58",
+          "version": "GBIF IUCN Red List archive"
+        }
+      }
+    },
+    {
+      "original": "Gomesophis brasiliensis",
+      "match_status": "pending",
+      "accepted": null,
+      "group": null,
+      "gbif_key": null,
+      "taxonomy_status": null,
+      "conservation": null
+    },
+    {
+      "original": "Guaruba guarouba",
+      "match_status": "existing_exact_registry_match",
+      "accepted": "Guaruba guarouba",
+      "group": "Aves",
+      "gbif_key": 2480064,
+      "taxonomy_status": "ACCEPTED",
+      "conservation": {
+        "iucn": {
+          "value": "VU",
+          "source": "https://doi.org/10.15468/0qnb58",
+          "version": "GBIF IUCN Red List archive"
+        },
+        "cites": {
+          "values": [
+            "II"
+          ],
+          "source": "https://cites.org/eng/app/appendices.php",
+          "reference": "CITES Appendices(1).pdf, p. 32",
+          "verification": "Confirmed in official appendices supplied for audit"
+        }
+      }
+    },
+    {
+      "original": "Gubernatrix cristata",
+      "match_status": "existing_exact_registry_match",
+      "accepted": "Gubernatrix cristata",
+      "group": "Aves",
+      "gbif_key": 2491899,
+      "taxonomy_status": "ACCEPTED",
+      "conservation": {
+        "iucn": {
+          "value": "EN",
+          "source": "https://doi.org/10.15468/0qnb58",
+          "version": "GBIF IUCN Red List archive"
+        },
+        "cites": {
+          "values": [
+            "II"
+          ],
+          "source": "https://cites.org/eng/app/appendices.php",
+          "reference": "CITES Appendices(1).pdf, p. 28",
+          "verification": "Confirmed in official appendices supplied for audit"
+        }
+      }
+    },
+    {
+      "original": "Gymnomystax mexicanus",
+      "match_status": "pending",
+      "accepted": null,
+      "group": null,
+      "gbif_key": null,
+      "taxonomy_status": null,
+      "conservation": null
+    },
+    {
+      "original": "Haplospiza unicolor",
+      "match_status": "pending",
+      "accepted": null,
+      "group": null,
+      "gbif_key": null,
+      "taxonomy_status": null,
+      "conservation": null
+    },
+    {
+      "original": "Harpia harpyja",
+      "match_status": "existing_exact_registry_match",
+      "accepted": "Harpia harpyja",
+      "group": "Aves",
+      "gbif_key": 2480516,
+      "taxonomy_status": "ACCEPTED",
+      "conservation": {
+        "iucn": {
+          "value": "VU",
+          "source": "https://doi.org/10.15468/0qnb58",
+          "version": "GBIF IUCN Red List archive"
+        },
+        "cites": {
+          "values": [
+            "I"
+          ],
+          "source": "https://cites.org/eng/app/appendices.php",
+          "reference": "CITES Appendices(1).pdf, p. 24",
+          "verification": "Confirmed in official appendices supplied for audit"
+        }
+      }
+    },
+    {
+      "original": "Hemithraupis flavicollis",
+      "match_status": "pending",
+      "accepted": null,
+      "group": null,
+      "gbif_key": null,
+      "taxonomy_status": null,
+      "conservation": null
+    },
+    {
+      "original": "Hemithraupis guira",
+      "match_status": "pending",
+      "accepted": null,
+      "group": null,
+      "gbif_key": null,
+      "taxonomy_status": null,
+      "conservation": null
+    },
+    {
+      "original": "Hemithraupis ruficapilla",
+      "match_status": "pending",
+      "accepted": null,
+      "group": null,
+      "gbif_key": null,
+      "taxonomy_status": null,
+      "conservation": null
+    },
+    {
+      "original": "Hemitriccus rufigularis",
+      "match_status": "pending",
+      "accepted": null,
+      "group": null,
+      "gbif_key": null,
+      "taxonomy_status": null,
+      "conservation": null
+    },
+    {
+      "original": "Hemitriccus striaticollis",
+      "match_status": "pending",
+      "accepted": null,
+      "group": null,
+      "gbif_key": null,
+      "taxonomy_status": null,
+      "conservation": null
+    },
+    {
+      "original": "Hippocampus reidi",
+      "match_status": "existing_exact_registry_match",
+      "accepted": "Hippocampus reidi",
+      "group": "Fauna não especificada",
+      "gbif_key": 5201123,
+      "taxonomy_status": "ACCEPTED",
+      "conservation": {
+        "iucn": {
+          "value": "NT",
+          "source": "https://doi.org/10.15468/0qnb58",
+          "version": "GBIF IUCN Red List archive"
+        },
+        "cites": {
+          "values": [
+            "II"
+          ],
+          "source": "https://cites.org/eng/app/appendices.php",
+          "reference": "CITES Appendices(1).pdf, p. 55",
+          "verification": "Confirmed in official appendices supplied for audit"
+        }
+      }
+    },
+    {
+      "original": "Hydrochoerus hydrochaeris",
+      "match_status": "existing_exact_registry_match",
+      "accepted": "Hydrochoerus hydrochaeris",
+      "group": "Mamíferos",
+      "gbif_key": 5786666,
+      "taxonomy_status": "ACCEPTED",
+      "conservation": {
+        "iucn": {
+          "value": "LC",
+          "source": "https://doi.org/10.15468/0qnb58",
+          "version": "GBIF IUCN Red List archive"
+        }
+      }
+    },
+    {
+      "original": "Hydromedusa tectifera",
+      "match_status": "pending",
+      "accepted": null,
+      "group": null,
+      "gbif_key": null,
+      "taxonomy_status": null,
+      "conservation": null
+    },
+    {
+      "original": "Ibycter americanus",
+      "match_status": "pending",
+      "accepted": null,
+      "group": null,
+      "gbif_key": null,
+      "taxonomy_status": null,
+      "conservation": null
+    },
+    {
+      "original": "Icterus cayanensis",
+      "match_status": "existing_exact_registry_match",
+      "accepted": "Icterus cayanensis",
+      "group": "Aves",
+      "gbif_key": 5229845,
+      "taxonomy_status": "ACCEPTED",
+      "conservation": {
+        "iucn": {
+          "value": "LC",
+          "source": "https://doi.org/10.15468/0qnb58",
+          "version": "GBIF IUCN Red List archive"
+        }
+      }
+    },
+    {
+      "original": "Icterus croconotus",
+      "match_status": "pending",
+      "accepted": null,
+      "group": null,
+      "gbif_key": null,
+      "taxonomy_status": null,
+      "conservation": null
+    },
+    {
+      "original": "Icterus jamacaii",
+      "match_status": "existing_exact_registry_match",
+      "accepted": "Icterus icterus",
+      "group": "Aves",
+      "gbif_key": 5229921,
+      "taxonomy_status": "SYNONYM",
+      "conservation": {
+        "iucn": {
+          "value": "LC",
+          "source": "https://doi.org/10.15468/0qnb58",
+          "version": "GBIF IUCN Red List archive"
+        }
+      }
+    },
+    {
+      "original": "Icterus prosthemelas",
+      "match_status": "pending",
+      "accepted": null,
+      "group": null,
+      "gbif_key": null,
+      "taxonomy_status": null,
+      "conservation": null
+    },
+    {
+      "original": "Icterus pyrrhopterus",
+      "match_status": "pending",
+      "accepted": null,
+      "group": null,
+      "gbif_key": null,
+      "taxonomy_status": null,
+      "conservation": null
+    },
+    {
+      "original": "Iguana iguana",
+      "match_status": "existing_exact_registry_match",
+      "accepted": "Iguana iguana",
+      "group": "Fauna não especificada",
+      "gbif_key": 2459658,
+      "taxonomy_status": "ACCEPTED",
+      "conservation": {
+        "iucn": {
+          "value": "LC",
+          "source": "https://doi.org/10.15468/0qnb58",
+          "version": "GBIF IUCN Red List archive"
+        },
+        "cites": {
+          "values": [
+            "II"
+          ],
+          "source": "https://cites.org/eng/app/appendices.php",
+          "reference": "CITES Appendices(1).pdf, p. 41",
+          "verification": "Confirmed in official appendices supplied for audit"
+        }
+      }
+    },
+    {
+      "original": "Ilicura militaris",
+      "match_status": "pending",
+      "accepted": null,
+      "group": null,
+      "gbif_key": null,
+      "taxonomy_status": null,
+      "conservation": null
+    },
+    {
+      "original": "Isostichopus badionotus",
+      "match_status": "pending",
+      "accepted": null,
+      "group": null,
+      "gbif_key": null,
+      "taxonomy_status": null,
+      "conservation": null
+    },
+    {
+      "original": "Kentropyx altamazonica",
+      "match_status": "pending",
+      "accepted": null,
+      "group": null,
+      "gbif_key": null,
+      "taxonomy_status": null,
+      "conservation": null
+    },
+    {
+      "original": "Knipolegus cyanirostris",
+      "match_status": "pending",
+      "accepted": null,
+      "group": null,
+      "gbif_key": null,
+      "taxonomy_status": null,
+      "conservation": null
+    },
+    {
+      "original": "Knipolegus franciscanus",
+      "match_status": "pending",
+      "accepted": null,
+      "group": null,
+      "gbif_key": null,
+      "taxonomy_status": null,
+      "conservation": null
+    },
+    {
+      "original": "Lamprotornis purpureus",
+      "match_status": "pending",
+      "accepted": null,
+      "group": null,
+      "gbif_key": null,
+      "taxonomy_status": null,
+      "conservation": null
+    },
+    {
+      "original": "Lanio cristatus",
+      "match_status": "pending",
+      "accepted": null,
+      "group": null,
+      "gbif_key": null,
+      "taxonomy_status": null,
+      "conservation": null
+    },
+    {
+      "original": "Lanio cucullatus",
+      "match_status": "pending",
+      "accepted": null,
+      "group": null,
+      "gbif_key": null,
+      "taxonomy_status": null,
+      "conservation": null
+    },
+    {
+      "original": "Lanio melanops",
+      "match_status": "pending",
+      "accepted": null,
+      "group": null,
+      "gbif_key": null,
+      "taxonomy_status": null,
+      "conservation": null
+    },
+    {
+      "original": "Lanio pileatus",
+      "match_status": "pending",
+      "accepted": null,
+      "group": null,
+      "gbif_key": null,
+      "taxonomy_status": null,
+      "conservation": null
+    },
+    {
+      "original": "Laniocera hypopyrra",
+      "match_status": "pending",
+      "accepted": null,
+      "group": null,
+      "gbif_key": null,
+      "taxonomy_status": null,
+      "conservation": null
+    },
+    {
+      "original": "Lasiodora sp",
+      "match_status": "pending",
+      "accepted": null,
+      "group": null,
+      "gbif_key": null,
+      "taxonomy_status": null,
+      "conservation": null
+    },
+    {
+      "original": "Leontopithecus rosalia",
+      "match_status": "existing_exact_registry_match",
+      "accepted": "Leontopithecus rosalia",
+      "group": "Mamíferos",
+      "gbif_key": 2436482,
+      "taxonomy_status": "ACCEPTED",
+      "conservation": {
+        "iucn": {
+          "value": "EN",
+          "source": "https://doi.org/10.15468/0qnb58",
+          "version": "GBIF IUCN Red List archive"
+        },
+        "cites": {
+          "values": [
+            "I",
+            "II"
+          ],
+          "source": "https://cites.org/eng/app/appendices.php",
+          "reference": "CITES Appendices(1).pdf, p. 18",
+          "verification": "Confirmed in official appendices supplied for audit"
+        }
+      }
+    },
+    {
+      "original": "Leopardus geoffroyi",
+      "match_status": "pending",
+      "accepted": null,
+      "group": null,
+      "gbif_key": null,
+      "taxonomy_status": null,
+      "conservation": null
+    },
+    {
+      "original": "Leopardus pardalis",
+      "match_status": "existing_exact_registry_match",
+      "accepted": "Leopardus pardalis",
+      "group": "Mamíferos",
+      "gbif_key": 2434982,
+      "taxonomy_status": "ACCEPTED",
+      "conservation": {
+        "iucn": {
+          "value": "LC",
+          "source": "https://doi.org/10.15468/0qnb58",
+          "version": "GBIF IUCN Red List archive"
+        },
+        "cites": {
+          "values": [
+            "I"
+          ],
+          "source": "https://cites.org/eng/app/appendices.php",
+          "reference": "CITES Appendices(1).pdf, p. 9",
+          "verification": "Confirmed in official appendices supplied for audit"
+        }
+      }
+    },
+    {
+      "original": "Leopardus tigrinus",
+      "match_status": "pending",
+      "accepted": null,
+      "group": null,
+      "gbif_key": null,
+      "taxonomy_status": null,
+      "conservation": null
+    },
+    {
+      "original": "Leopardus wiedii",
+      "match_status": "existing_exact_registry_match",
+      "accepted": "Leopardus wiedii",
+      "group": "Mamíferos",
+      "gbif_key": 2434950,
+      "taxonomy_status": "ACCEPTED",
+      "conservation": {
+        "iucn": {
+          "value": "NT",
+          "source": "https://doi.org/10.15468/0qnb58",
+          "version": "GBIF IUCN Red List archive"
+        }
+      }
+    },
+    {
+      "original": "Leptodactylus andreae",
+      "match_status": "pending",
+      "accepted": null,
+      "group": null,
+      "gbif_key": null,
+      "taxonomy_status": null,
+      "conservation": null
+    },
+    {
+      "original": "Leptodactylus pentadactylus",
+      "match_status": "pending",
+      "accepted": null,
+      "group": null,
+      "gbif_key": null,
+      "taxonomy_status": null,
+      "conservation": null
+    },
+    {
+      "original": "Leptotila rufaxilla",
+      "match_status": "pending",
+      "accepted": null,
+      "group": null,
+      "gbif_key": null,
+      "taxonomy_status": null,
+      "conservation": null
+    },
+    {
+      "original": "Leptotila verreauxi",
+      "match_status": "existing_exact_registry_match",
+      "accepted": "Leptotila verreauxi",
+      "group": "Aves",
+      "gbif_key": 2496060,
+      "taxonomy_status": "ACCEPTED",
+      "conservation": {
+        "iucn": {
+          "value": "LC",
+          "source": "https://doi.org/10.15468/0qnb58",
+          "version": "GBIF IUCN Red List archive"
+        }
+      }
+    },
+    {
+      "original": "Lithobates catesbeianus",
+      "match_status": "pending",
+      "accepted": null,
+      "group": null,
+      "gbif_key": null,
+      "taxonomy_status": null,
+      "conservation": null
+    },
+    {
+      "original": "Lontra longicaudis",
+      "match_status": "pending",
+      "accepted": null,
+      "group": null,
+      "gbif_key": null,
+      "taxonomy_status": null,
+      "conservation": null
+    },
+    {
+      "original": "Lophotriccus galeatus",
+      "match_status": "pending",
+      "accepted": null,
+      "group": null,
+      "gbif_key": null,
+      "taxonomy_status": null,
+      "conservation": null
+    },
+    {
+      "original": "Lophotriccus vitiosus",
+      "match_status": "pending",
+      "accepted": null,
+      "group": null,
+      "gbif_key": null,
+      "taxonomy_status": null,
+      "conservation": null
+    },
+    {
+      "original": "Mandingoa nitidula",
+      "match_status": "pending",
+      "accepted": null,
+      "group": null,
+      "gbif_key": null,
+      "taxonomy_status": null,
+      "conservation": null
+    },
+    {
+      "original": "Mazama americana",
+      "match_status": "existing_exact_registry_match",
+      "accepted": "Mazama americana",
+      "group": "Mamíferos",
+      "gbif_key": 5220123,
+      "taxonomy_status": "ACCEPTED",
+      "conservation": {
+        "iucn": {
+          "value": "DD",
+          "source": "https://doi.org/10.15468/0qnb58",
+          "version": "GBIF IUCN Red List archive"
+        }
+      }
+    },
+    {
+      "original": "Mazama bricenii",
+      "match_status": "pending",
+      "accepted": null,
+      "group": null,
+      "gbif_key": null,
+      "taxonomy_status": null,
+      "conservation": null
+    },
+    {
+      "original": "Mazama gouazoubira",
+      "match_status": "existing_exact_registry_match",
+      "accepted": "Mazama gouazoubira",
+      "group": "Mamíferos",
+      "gbif_key": 7261375,
+      "taxonomy_status": "ACCEPTED",
+      "conservation": {
+        "iucn": {
+          "value": "LC",
+          "source": "https://doi.org/10.15468/0qnb58",
+          "version": "GBIF IUCN Red List archive"
+        }
+      }
+    },
+    {
+      "original": "Megascops choliba",
+      "match_status": "pending",
+      "accepted": null,
+      "group": null,
+      "gbif_key": null,
+      "taxonomy_status": null,
+      "conservation": null
+    },
+    {
+      "original": "Melanopareia torquata",
+      "match_status": "pending",
+      "accepted": null,
+      "group": null,
+      "gbif_key": null,
+      "taxonomy_status": null,
+      "conservation": null
+    },
+    {
+      "original": "Melanosuchus niger",
+      "match_status": "existing_exact_registry_match",
+      "accepted": "Melanosuchus niger",
+      "group": "Fauna não especificada",
+      "gbif_key": 2441409,
+      "taxonomy_status": "ACCEPTED",
+      "conservation": {
+        "iucn": {
+          "value": "LC",
+          "source": "https://doi.org/10.15468/0qnb58",
+          "version": "GBIF IUCN Red List archive"
+        }
+      }
+    },
+    {
+      "original": "Melopsittacus undulatus",
+      "match_status": "existing_exact_registry_match",
+      "accepted": "Melopsittacus undulatus",
+      "group": "Aves",
+      "gbif_key": 2479798,
+      "taxonomy_status": "ACCEPTED",
+      "conservation": {
+        "iucn": {
+          "value": "LC",
+          "source": "https://doi.org/10.15468/0qnb58",
+          "version": "GBIF IUCN Red List archive"
+        }
+      }
+    },
+    {
+      "original": "Mesoclemmys perplexa",
+      "match_status": "pending",
+      "accepted": null,
+      "group": null,
+      "gbif_key": null,
+      "taxonomy_status": null,
+      "conservation": null
+    },
+    {
+      "original": "Mesoclemmys tuberculata",
+      "match_status": "pending",
+      "accepted": null,
+      "group": null,
+      "gbif_key": null,
+      "taxonomy_status": null,
+      "conservation": null
+    },
+    {
+      "original": "Mico acariensis",
+      "match_status": "pending",
+      "accepted": null,
+      "group": null,
+      "gbif_key": null,
+      "taxonomy_status": null,
+      "conservation": null
+    },
+    {
+      "original": "Mico argentatus",
+      "match_status": "existing_exact_registry_match",
+      "accepted": "Mico argentatus",
+      "group": "Mamíferos",
+      "gbif_key": 5786456,
+      "taxonomy_status": "ACCEPTED",
+      "conservation": {
+        "iucn": {
+          "value": "LC",
+          "source": "https://doi.org/10.15468/0qnb58",
+          "version": "GBIF IUCN Red List archive"
+        }
+      }
+    },
+    {
+      "original": "Mico humilis",
+      "match_status": "pending",
+      "accepted": null,
+      "group": null,
+      "gbif_key": null,
+      "taxonomy_status": null,
+      "conservation": null
+    },
+    {
+      "original": "Microphis caudocarinatus",
+      "match_status": "pending",
+      "accepted": null,
+      "group": null,
+      "gbif_key": null,
+      "taxonomy_status": null,
+      "conservation": null
+    },
+    {
+      "original": "Micrurus collaris",
+      "match_status": "pending",
+      "accepted": null,
+      "group": null,
+      "gbif_key": null,
+      "taxonomy_status": null,
+      "conservation": null
+    },
+    {
+      "original": "Mimus gilvus",
+      "match_status": "existing_exact_registry_match",
+      "accepted": "Mimus gilvus",
+      "group": "Aves",
+      "gbif_key": 5231676,
+      "taxonomy_status": "ACCEPTED",
+      "conservation": {
+        "iucn": {
+          "value": "LC",
+          "source": "https://doi.org/10.15468/0qnb58",
+          "version": "GBIF IUCN Red List archive"
+        }
+      }
+    },
+    {
+      "original": "Mimus saturninus",
+      "match_status": "existing_exact_registry_match",
+      "accepted": "Mimus saturninus",
+      "group": "Aves",
+      "gbif_key": 5231675,
+      "taxonomy_status": "ACCEPTED",
+      "conservation": {
+        "iucn": {
+          "value": "LC",
+          "source": "https://doi.org/10.15468/0qnb58",
+          "version": "GBIF IUCN Red List archive"
+        }
+      }
+    },
+    {
+      "original": "Molgula pyriformis",
+      "match_status": "pending",
+      "accepted": null,
+      "group": null,
+      "gbif_key": null,
+      "taxonomy_status": null,
+      "conservation": null
+    },
+    {
+      "original": "Molothrus bonariensis",
+      "match_status": "existing_exact_registry_match",
+      "accepted": "Molothrus bonariensis",
+      "group": "Aves",
+      "gbif_key": 2484396,
+      "taxonomy_status": "ACCEPTED",
+      "conservation": {
+        "iucn": {
+          "value": "LC",
+          "source": "https://doi.org/10.15468/0qnb58",
+          "version": "GBIF IUCN Red List archive"
+        }
+      }
+    },
+    {
+      "original": "Molothrus oryzivorus",
+      "match_status": "pending",
+      "accepted": null,
+      "group": null,
+      "gbif_key": null,
+      "taxonomy_status": null,
+      "conservation": null
+    },
+    {
+      "original": "Molothrus rufoaxillaris",
+      "match_status": "pending",
+      "accepted": null,
+      "group": null,
+      "gbif_key": null,
+      "taxonomy_status": null,
+      "conservation": null
+    },
+    {
+      "original": "Monasa flavirostris",
+      "match_status": "pending",
+      "accepted": null,
+      "group": null,
+      "gbif_key": null,
+      "taxonomy_status": null,
+      "conservation": null
+    },
+    {
+      "original": "Mus musculus",
+      "match_status": "pending",
+      "accepted": null,
+      "group": null,
+      "gbif_key": null,
+      "taxonomy_status": null,
+      "conservation": null
+    },
+    {
+      "original": "Mustela nigripes",
+      "match_status": "pending",
+      "accepted": null,
+      "group": null,
+      "gbif_key": null,
+      "taxonomy_status": null,
+      "conservation": null
+    },
+    {
+      "original": "Myiopsitta monachus",
+      "match_status": "existing_exact_registry_match",
+      "accepted": "Myiopsitta monachus",
+      "group": "Aves",
+      "gbif_key": 2479407,
+      "taxonomy_status": "ACCEPTED",
+      "conservation": {
+        "iucn": {
+          "value": "LC",
+          "source": "https://doi.org/10.15468/0qnb58",
+          "version": "GBIF IUCN Red List archive"
+        },
+        "cites": {
+          "values": [
+            "II"
+          ],
+          "source": "https://cites.org/eng/app/appendices.php",
+          "reference": "CITES Appendices(1).pdf, p. 32",
+          "verification": "Confirmed in official appendices supplied for audit"
+        }
+      }
+    },
+    {
+      "original": "Myiozetetes cayanensis",
+      "match_status": "existing_exact_registry_match",
+      "accepted": "Myiozetetes cayanensis",
+      "group": "Aves",
+      "gbif_key": 2482921,
+      "taxonomy_status": "ACCEPTED",
+      "conservation": {
+        "iucn": {
+          "value": "LC",
+          "source": "https://doi.org/10.15468/0qnb58",
+          "version": "GBIF IUCN Red List archive"
+        }
+      }
+    },
+    {
+      "original": "Myrmecophaga tridactyla",
+      "match_status": "pending",
+      "accepted": null,
+      "group": null,
+      "gbif_key": null,
+      "taxonomy_status": null,
+      "conservation": null
+    },
+    {
+      "original": "Nasua narica",
+      "match_status": "pending",
+      "accepted": null,
+      "group": null,
+      "gbif_key": null,
+      "taxonomy_status": null,
+      "conservation": null
+    },
+    {
+      "original": "Nasua nasua",
+      "match_status": "existing_exact_registry_match",
+      "accepted": "Nasua nasua",
+      "group": "Mamíferos",
+      "gbif_key": 2433536,
+      "taxonomy_status": "ACCEPTED",
+      "conservation": {
+        "iucn": {
+          "value": "LC",
+          "source": "https://doi.org/10.15468/0qnb58",
+          "version": "GBIF IUCN Red List archive"
+        }
+      }
+    },
+    {
+      "original": "Neochmia modesta",
+      "match_status": "pending",
+      "accepted": null,
+      "group": null,
+      "gbif_key": null,
+      "taxonomy_status": null,
+      "conservation": null
+    },
+    {
+      "original": "Neochmia ruficauda",
+      "match_status": "pending",
+      "accepted": null,
+      "group": null,
+      "gbif_key": null,
+      "taxonomy_status": null,
+      "conservation": null
+    },
+    {
+      "original": "Netta erythrophthalma",
+      "match_status": "pending",
+      "accepted": null,
+      "group": null,
+      "gbif_key": null,
+      "taxonomy_status": null,
+      "conservation": null
+    },
+    {
+      "original": "Nyctibius bracteatus",
+      "match_status": "pending",
+      "accepted": null,
+      "group": null,
+      "gbif_key": null,
+      "taxonomy_status": null,
+      "conservation": null
+    },
+    {
+      "original": "Nymphicus hollandicus",
+      "match_status": "existing_exact_registry_match",
+      "accepted": "Nymphicus hollandicus",
+      "group": "Aves",
+      "gbif_key": 2479977,
+      "taxonomy_status": "ACCEPTED",
+      "conservation": {
+        "iucn": {
+          "value": "LC",
+          "source": "https://doi.org/10.15468/0qnb58",
+          "version": "GBIF IUCN Red List archive"
+        }
+      }
+    },
+    {
+      "original": "Odontophorus capueira",
+      "match_status": "pending",
+      "accepted": null,
+      "group": null,
+      "gbif_key": null,
+      "taxonomy_status": null,
+      "conservation": null
+    },
+    {
+      "original": "Orchesticus abeillei",
+      "match_status": "existing_exact_registry_match",
+      "accepted": "Orchesticus abeillei",
+      "group": "Aves",
+      "gbif_key": 5230602,
+      "taxonomy_status": "ACCEPTED",
+      "conservation": {
+        "iucn": {
+          "value": "NT",
+          "source": "https://doi.org/10.15468/0qnb58",
+          "version": "GBIF IUCN Red List archive"
+        }
+      }
+    },
+    {
+      "original": "Oreothraupis arremonops",
+      "match_status": "pending",
+      "accepted": null,
+      "group": null,
+      "gbif_key": null,
+      "taxonomy_status": null,
+      "conservation": null
+    },
+    {
+      "original": "Orthopsittaca manilata",
+      "match_status": "existing_exact_registry_match",
+      "accepted": "Orthopsittaca manilata",
+      "group": "Aves",
+      "gbif_key": 2479446,
+      "taxonomy_status": "ACCEPTED",
+      "conservation": {
+        "iucn": {
+          "value": "LC",
+          "source": "https://datazone.birdlife.org/country/factsheet/Peru",
+          "reference": "Grafia alternativa Orthopsittaca manilatus; categoria confirmada pela autoridade BirdLife; referência avaliação 2024: https://doi.org/10.2305/IUCN.UK.2024-2.RLTS.T22685585A263693267.en Consulta: 2026-11-28.",
+          "verification": "Documentary audit 2026-11-28"
+        },
+        "cites": {
+          "values": [
+            "II"
+          ],
+          "source": "https://cites.org/eng/app/appendices.php",
+          "reference": "CITES Appendices(1).pdf, p. 32",
+          "verification": "Confirmed in official appendices supplied for audit"
+        }
+      }
+    },
+    {
+      "original": "Oxyrhopus clathratus",
+      "match_status": "pending",
+      "accepted": null,
+      "group": null,
+      "gbif_key": null,
+      "taxonomy_status": null,
+      "conservation": null
+    },
+    {
+      "original": "Ozotoceros bezoarticus",
+      "match_status": "existing_exact_registry_match",
+      "accepted": "Ozotoceros bezoarticus",
+      "group": "Mamíferos",
+      "gbif_key": 2440978,
+      "taxonomy_status": "ACCEPTED",
+      "conservation": {
+        "iucn": {
+          "value": "NT",
+          "source": "https://doi.org/10.15468/0qnb58",
+          "version": "GBIF IUCN Red List archive"
+        },
+        "cites": {
+          "values": [
+            "I"
+          ],
+          "source": "https://cites.org/eng/app/appendices.php",
+          "reference": "CITES Appendices(1).pdf, p. 7",
+          "verification": "Confirmed in official appendices supplied for audit"
+        }
+      }
+    },
+    {
+      "original": "Paleosuchus trigonatus",
+      "match_status": "existing_exact_registry_match",
+      "accepted": "Paleosuchus trigonatus",
+      "group": "Fauna não especificada",
+      "gbif_key": 2441394,
+      "taxonomy_status": "ACCEPTED",
+      "conservation": {
+        "iucn": {
+          "value": "LC",
+          "source": "https://doi.org/10.15468/0qnb58",
+          "version": "GBIF IUCN Red List archive"
+        },
+        "cites": {
+          "values": [
+            "II"
+          ],
+          "source": "https://cites.org/eng/app/appendices.php",
+          "reference": "CITES Appendices(1).pdf, p. 35",
+          "verification": "Confirmed in official appendices supplied for audit"
+        }
+      }
+    },
+    {
+      "original": "Panthera onca",
+      "match_status": "existing_exact_registry_match",
+      "accepted": "Panthera onca",
+      "group": "Mamíferos",
+      "gbif_key": 5219426,
+      "taxonomy_status": "ACCEPTED",
+      "conservation": {
+        "iucn": {
+          "value": "NT",
+          "source": "https://doi.org/10.15468/0qnb58",
+          "version": "GBIF IUCN Red List archive"
+        },
+        "cites": {
+          "values": [
+            "I"
+          ],
+          "source": "https://cites.org/eng/app/appendices.php",
+          "reference": "CITES Appendices(1).pdf, p. 10",
+          "verification": "Confirmed in official appendices supplied for audit"
+        },
+        "cms": {
+          "values": [
+            "I",
+            "II"
+          ],
+          "source": "https://www.cms.int/en/species/appendix-i-ii-cms",
+          "reference": "CMS Appendices(1).pdf, p. 1, 8",
+          "verification": "Confirmed in official appendices supplied for audit"
+        }
+      }
+    },
+    {
+      "original": "Pantherophis guttatus",
+      "match_status": "existing_exact_registry_match",
+      "accepted": "Pantherophis guttatus",
+      "group": "Fauna não especificada",
+      "gbif_key": 2455615,
+      "taxonomy_status": "ACCEPTED",
+      "conservation": {
+        "iucn": {
+          "value": "LC",
+          "source": "https://doi.org/10.15468/0qnb58",
+          "version": "GBIF IUCN Red List archive"
+        }
+      }
+    },
+    {
+      "original": "Parabuteo unicinctus",
+      "match_status": "pending",
+      "accepted": null,
+      "group": null,
+      "gbif_key": null,
+      "taxonomy_status": null,
+      "conservation": null
+    },
+    {
+      "original": "Pardirallus sanguinolentus",
+      "match_status": "pending",
+      "accepted": null,
+      "group": null,
+      "gbif_key": null,
+      "taxonomy_status": null,
+      "conservation": null
+    },
+    {
+      "original": "Paroaria coronata",
+      "match_status": "existing_exact_registry_match",
+      "accepted": "Paroaria coronata",
+      "group": "Aves",
+      "gbif_key": 2492081,
+      "taxonomy_status": "ACCEPTED",
+      "conservation": {
+        "iucn": {
+          "value": "LC",
+          "source": "https://doi.org/10.15468/0qnb58",
+          "version": "GBIF IUCN Red List archive"
+        },
+        "cites": {
+          "values": [
+            "II"
+          ],
+          "source": "https://cites.org/eng/app/appendices.php",
+          "reference": "CITES Appendices(1).pdf, p. 28",
+          "verification": "Confirmed in official appendices supplied for audit"
+        }
+      }
+    },
+    {
+      "original": "Paroaria dominicana",
+      "match_status": "existing_exact_registry_match",
+      "accepted": "Paroaria dominicana",
+      "group": "Aves",
+      "gbif_key": 2492086,
+      "taxonomy_status": "ACCEPTED",
+      "conservation": {
+        "iucn": {
+          "value": "LC",
+          "source": "https://doi.org/10.15468/0qnb58",
+          "version": "GBIF IUCN Red List archive"
+        }
+      }
+    },
+    {
+      "original": "Parula pitiayumi",
+      "match_status": "pending",
+      "accepted": null,
+      "group": null,
+      "gbif_key": null,
+      "taxonomy_status": null,
+      "conservation": null
+    },
+    {
+      "original": "Passer domesticus",
+      "match_status": "pending",
+      "accepted": null,
+      "group": null,
+      "gbif_key": null,
+      "taxonomy_status": null,
+      "conservation": null
+    },
+    {
+      "original": "Passerina cyanea",
+      "match_status": "pending",
+      "accepted": null,
+      "group": null,
+      "gbif_key": null,
+      "taxonomy_status": null,
+      "conservation": null
+    },
+    {
+      "original": "Patagioenas cayennensis",
+      "match_status": "existing_exact_registry_match",
+      "accepted": "Patagioenas cayennensis",
+      "group": "Aves",
+      "gbif_key": 2495295,
+      "taxonomy_status": "ACCEPTED",
+      "conservation": {
+        "iucn": {
+          "value": "LC",
+          "source": "https://doi.org/10.15468/0qnb58",
+          "version": "GBIF IUCN Red List archive"
+        }
+      }
+    },
+    {
+      "original": "Patagioenas fasciata",
+      "match_status": "existing_exact_registry_match",
+      "accepted": "Patagioenas fasciata",
+      "group": "Aves",
+      "gbif_key": 2495266,
+      "taxonomy_status": "ACCEPTED",
+      "conservation": {
+        "iucn": {
+          "value": "LC",
+          "source": "https://doi.org/10.15468/0qnb58",
+          "version": "GBIF IUCN Red List archive"
+        }
+      }
+    },
+    {
+      "original": "Patagioenas picazuro",
+      "match_status": "pending",
+      "accepted": null,
+      "group": null,
+      "gbif_key": null,
+      "taxonomy_status": null,
+      "conservation": null
+    },
+    {
+      "original": "Patagioenas plumbea",
+      "match_status": "pending",
+      "accepted": null,
+      "group": null,
+      "gbif_key": null,
+      "taxonomy_status": null,
+      "conservation": null
+    },
+    {
+      "original": "Pecari tajacu",
+      "match_status": "existing_exact_registry_match",
+      "accepted": "Pecari tajacu",
+      "group": "Mamíferos",
+      "gbif_key": 2440995,
+      "taxonomy_status": "ACCEPTED",
+      "conservation": {
+        "iucn": {
+          "value": "LC",
+          "source": "https://doi.org/10.15468/0qnb58",
+          "version": "GBIF IUCN Red List archive"
+        }
+      }
+    },
+    {
+      "original": "Penelope jacquacu",
+      "match_status": "pending",
+      "accepted": null,
+      "group": null,
+      "gbif_key": null,
+      "taxonomy_status": null,
+      "conservation": null
+    },
+    {
+      "original": "Penelope obscura",
+      "match_status": "pending",
+      "accepted": null,
+      "group": null,
+      "gbif_key": null,
+      "taxonomy_status": null,
+      "conservation": null
+    },
+    {
+      "original": "Penelope ochrogaster",
+      "match_status": "pending",
+      "accepted": null,
+      "group": null,
+      "gbif_key": null,
+      "taxonomy_status": null,
+      "conservation": null
+    },
+    {
+      "original": "Penelope superciliaris",
+      "match_status": "existing_exact_registry_match",
+      "accepted": "Penelope superciliaris",
+      "group": "Aves",
+      "gbif_key": 2482204,
+      "taxonomy_status": "ACCEPTED",
+      "conservation": {
+        "iucn": {
+          "value": "NT",
+          "source": "https://doi.org/10.15468/0qnb58",
+          "version": "GBIF IUCN Red List archive"
+        }
+      }
+    },
+    {
+      "original": "Periporphyrus erythromelas",
+      "match_status": "pending",
+      "accepted": null,
+      "group": null,
+      "gbif_key": null,
+      "taxonomy_status": null,
+      "conservation": null
+    },
+    {
+      "original": "Philodryas aestiva",
+      "match_status": "pending",
+      "accepted": null,
+      "group": null,
+      "gbif_key": null,
+      "taxonomy_status": null,
+      "conservation": null
+    },
+    {
+      "original": "Philohydor lictor",
+      "match_status": "pending",
+      "accepted": null,
+      "group": null,
+      "gbif_key": null,
+      "taxonomy_status": null,
+      "conservation": null
+    },
+    {
+      "original": "Phoneutria nigriventer",
+      "match_status": "pending",
+      "accepted": null,
+      "group": null,
+      "gbif_key": null,
+      "taxonomy_status": null,
+      "conservation": null
+    },
+    {
+      "original": "Phrynops geoffroanus",
+      "match_status": "pending",
+      "accepted": null,
+      "group": null,
+      "gbif_key": null,
+      "taxonomy_status": null,
+      "conservation": null
+    },
+    {
+      "original": "Phrynops hilarii",
+      "match_status": "pending",
+      "accepted": null,
+      "group": null,
+      "gbif_key": null,
+      "taxonomy_status": null,
+      "conservation": null
+    },
+    {
+      "original": "Pica pica",
+      "match_status": "existing_exact_registry_match",
+      "accepted": "Pica pica",
+      "group": "Aves",
+      "gbif_key": 5229490,
+      "taxonomy_status": "ACCEPTED",
+      "conservation": {
+        "iucn": {
+          "value": "LC",
+          "source": "https://doi.org/10.15468/0qnb58",
+          "version": "GBIF IUCN Red List archive"
+        }
+      }
+    },
+    {
+      "original": "Pionopsitta pileata",
+      "match_status": "pending",
+      "accepted": null,
+      "group": null,
+      "gbif_key": null,
+      "taxonomy_status": null,
+      "conservation": null
+    },
+    {
+      "original": "Pionus chalcopterus",
+      "match_status": "pending",
+      "accepted": null,
+      "group": null,
+      "gbif_key": null,
+      "taxonomy_status": null,
+      "conservation": null
+    },
+    {
+      "original": "Pionus fuscus",
+      "match_status": "existing_exact_registry_match",
+      "accepted": "Pionus fuscus",
+      "group": "Aves",
+      "gbif_key": 2479912,
+      "taxonomy_status": "ACCEPTED",
+      "conservation": {
+        "iucn": {
+          "value": "LC",
+          "source": "https://doi.org/10.15468/0qnb58",
+          "version": "GBIF IUCN Red List archive"
+        },
+        "cites": {
+          "values": [
+            "II"
+          ],
+          "source": "https://cites.org/eng/app/appendices.php",
+          "reference": "CITES Appendices(1).pdf, p. 32",
+          "verification": "Confirmed in official appendices supplied for audit"
+        }
+      }
+    },
+    {
+      "original": "Pionus maximiliani",
+      "match_status": "existing_exact_registry_match",
+      "accepted": "Pionus maximiliani",
+      "group": "Aves",
+      "gbif_key": 2479907,
+      "taxonomy_status": "ACCEPTED",
+      "conservation": {
+        "iucn": {
+          "value": "LC",
+          "source": "https://doi.org/10.15468/0qnb58",
+          "version": "GBIF IUCN Red List archive"
+        },
+        "cites": {
+          "values": [
+            "II"
+          ],
+          "source": "https://cites.org/eng/app/appendices.php",
+          "reference": "CITES Appendices(1).pdf, p. 32",
+          "verification": "Confirmed in official appendices supplied for audit"
+        }
+      }
+    },
+    {
+      "original": "Pionus menstruus",
+      "match_status": "existing_exact_registry_match",
+      "accepted": "Pionus menstruus",
+      "group": "Aves",
+      "gbif_key": 2479902,
+      "taxonomy_status": "ACCEPTED",
+      "conservation": {
+        "iucn": {
+          "value": "LC",
+          "source": "https://doi.org/10.15468/0qnb58",
+          "version": "GBIF IUCN Red List archive"
+        },
+        "cites": {
+          "values": [
+            "II"
+          ],
+          "source": "https://cites.org/eng/app/appendices.php",
+          "reference": "CITES Appendices(1).pdf, p. 32",
+          "verification": "Confirmed in official appendices supplied for audit"
+        }
+      }
+    },
+    {
+      "original": "Pionus senilis",
+      "match_status": "pending",
+      "accepted": null,
+      "group": null,
+      "gbif_key": null,
+      "taxonomy_status": null,
+      "conservation": null
+    },
+    {
+      "original": "Pionus sordidus",
+      "match_status": "pending",
+      "accepted": null,
+      "group": null,
+      "gbif_key": null,
+      "taxonomy_status": null,
+      "conservation": null
+    },
+    {
+      "original": "Pionus tumultuosus",
+      "match_status": "pending",
+      "accepted": null,
+      "group": null,
+      "gbif_key": null,
+      "taxonomy_status": null,
+      "conservation": null
+    },
+    {
+      "original": "Pipraeidea bonariensis",
+      "match_status": "pending",
+      "accepted": null,
+      "group": null,
+      "gbif_key": null,
+      "taxonomy_status": null,
+      "conservation": null
+    },
+    {
+      "original": "Pipraeidea melanonota",
+      "match_status": "pending",
+      "accepted": null,
+      "group": null,
+      "gbif_key": null,
+      "taxonomy_status": null,
+      "conservation": null
+    },
+    {
+      "original": "Piranga olivacea",
+      "match_status": "pending",
+      "accepted": null,
+      "group": null,
+      "gbif_key": null,
+      "taxonomy_status": null,
+      "conservation": null
+    },
+    {
+      "original": "Pitangus sulphuratus",
+      "match_status": "existing_exact_registry_match",
+      "accepted": "Pitangus sulphuratus",
+      "group": "Aves",
+      "gbif_key": 2482755,
+      "taxonomy_status": "ACCEPTED",
+      "conservation": {
+        "iucn": {
+          "value": "LC",
+          "source": "https://doi.org/10.15468/0qnb58",
+          "version": "GBIF IUCN Red List archive"
+        }
+      }
+    },
+    {
+      "original": "Platalea ajaja",
+      "match_status": "pending",
+      "accepted": null,
+      "group": null,
+      "gbif_key": null,
+      "taxonomy_status": null,
+      "conservation": null
+    },
+    {
+      "original": "Platycercus adscitus",
+      "match_status": "pending",
+      "accepted": null,
+      "group": null,
+      "gbif_key": null,
+      "taxonomy_status": null,
+      "conservation": null
+    },
+    {
+      "original": "Platycercus eximius",
+      "match_status": "existing_exact_registry_match",
+      "accepted": "Platycercus eximius",
+      "group": "Aves",
+      "gbif_key": 2479329,
+      "taxonomy_status": "ACCEPTED",
+      "conservation": {
+        "iucn": {
+          "value": "LC",
+          "source": "https://doi.org/10.15468/0qnb58",
+          "version": "GBIF IUCN Red List archive"
+        },
+        "cites": {
+          "values": [
+            "II"
+          ],
+          "source": "https://cites.org/eng/app/appendices.php",
+          "reference": "CITES Appendices(1).pdf, p. 32",
+          "verification": "Confirmed in official appendices supplied for audit"
+        }
+      }
+    },
+    {
+      "original": "Platycercus icterotis",
+      "match_status": "pending",
+      "accepted": null,
+      "group": null,
+      "gbif_key": null,
+      "taxonomy_status": null,
+      "conservation": null
+    },
+    {
+      "original": "Podocnemis erythrocephala",
+      "match_status": "existing_exact_registry_match",
+      "accepted": "Podocnemis erythrocephala",
+      "group": "Fauna não especificada",
+      "gbif_key": 2442785,
+      "taxonomy_status": "ACCEPTED",
+      "conservation": {
+        "iucn": {
+          "value": "VU",
+          "source": "https://doi.org/10.15468/0qnb58",
+          "version": "GBIF IUCN Red List archive"
+        },
+        "cites": {
+          "values": [
+            "II"
+          ],
+          "source": "https://cites.org/eng/app/appendices.php",
+          "reference": "CITES Appendices(1).pdf, p. 48",
+          "verification": "Confirmed in official appendices supplied for audit"
+        }
+      }
+    },
+    {
+      "original": "Podocnemis unifilis",
+      "match_status": "existing_exact_registry_match",
+      "accepted": "Podocnemis unifilis",
+      "group": "Fauna não especificada",
+      "gbif_key": 2442782,
+      "taxonomy_status": "ACCEPTED",
+      "conservation": {
+        "iucn": {
+          "value": "VU",
+          "source": "https://doi.org/10.15468/0qnb58",
+          "version": "GBIF IUCN Red List archive"
+        },
+        "cites": {
+          "values": [
+            "II"
+          ],
+          "source": "https://cites.org/eng/app/appendices.php",
+          "reference": "CITES Appendices(1).pdf, p. 48",
+          "verification": "Confirmed in official appendices supplied for audit"
+        }
+      }
+    },
+    {
+      "original": "Pogona barbata",
+      "match_status": "pending",
+      "accepted": null,
+      "group": null,
+      "gbif_key": null,
+      "taxonomy_status": null,
+      "conservation": null
+    },
+    {
+      "original": "Polychrus acutirostris",
+      "match_status": "pending",
+      "accepted": null,
+      "group": null,
+      "gbif_key": null,
+      "taxonomy_status": null,
+      "conservation": null
+    },
+    {
+      "original": "Poospiza cabanisi",
+      "match_status": "pending",
+      "accepted": null,
+      "group": null,
+      "gbif_key": null,
+      "taxonomy_status": null,
+      "conservation": null
+    },
+    {
+      "original": "Porphyrio flavirostris",
+      "match_status": "pending",
+      "accepted": null,
+      "group": null,
+      "gbif_key": null,
+      "taxonomy_status": null,
+      "conservation": null
+    },
+    {
+      "original": "Potamotrygon falkneri",
+      "match_status": "existing_exact_registry_match",
+      "accepted": "Potamotrygon falkneri",
+      "group": "Peixes",
+      "gbif_key": 2419343,
+      "taxonomy_status": "ACCEPTED",
+      "conservation": {
+        "iucn": {
+          "value": "LC",
+          "source": "https://doi.org/10.15468/0qnb58",
+          "version": "GBIF IUCN Red List archive"
+        }
+      }
+    },
+    {
+      "original": "Potamotrygon motoro",
+      "match_status": "pending",
+      "accepted": null,
+      "group": null,
+      "gbif_key": null,
+      "taxonomy_status": null,
+      "conservation": null
+    },
+    {
+      "original": "Primolius couloni",
+      "match_status": "existing_exact_registry_match",
+      "accepted": "Primolius couloni",
+      "group": "Aves",
+      "gbif_key": 2479272,
+      "taxonomy_status": "ACCEPTED",
+      "conservation": {
+        "iucn": {
+          "value": "VU",
+          "source": "https://doi.org/10.15468/0qnb58",
+          "version": "GBIF IUCN Red List archive"
+        },
+        "cites": {
+          "values": [
+            "I"
+          ],
+          "source": "https://cites.org/eng/app/appendices.php",
+          "reference": "CITES Appendices(1).pdf, p. 34",
+          "verification": "Confirmed in official appendices supplied for audit"
+        }
+      }
+    },
+    {
+      "original": "Primolius maracana",
+      "match_status": "existing_exact_registry_match",
+      "accepted": "Primolius maracana",
+      "group": "Aves",
+      "gbif_key": 2479270,
+      "taxonomy_status": "ACCEPTED",
+      "conservation": {
+        "iucn": {
+          "value": "LC",
+          "source": "https://doi.org/10.15468/0qnb58",
+          "version": "GBIF IUCN Red List archive"
+        },
+        "cites": {
+          "values": [
+            "I"
+          ],
+          "source": "https://cites.org/eng/app/appendices.php",
+          "reference": "CITES Appendices(1).pdf, p. 34",
+          "verification": "Confirmed in official appendices supplied for audit"
+        }
+      }
+    },
+    {
+      "original": "Priodontes maximus",
+      "match_status": "pending",
+      "accepted": null,
+      "group": null,
+      "gbif_key": null,
+      "taxonomy_status": null,
+      "conservation": null
+    },
+    {
+      "original": "Procacicus solitarius",
+      "match_status": "pending",
+      "accepted": null,
+      "group": null,
+      "gbif_key": null,
+      "taxonomy_status": null,
+      "conservation": null
+    },
+    {
+      "original": "Procnias nudicollis",
+      "match_status": "existing_exact_registry_match",
+      "accepted": "Procnias nudicollis",
+      "group": "Aves",
+      "gbif_key": 2486405,
+      "taxonomy_status": "ACCEPTED",
+      "conservation": {
+        "iucn": {
+          "value": "NT",
+          "source": "https://doi.org/10.15468/0qnb58",
+          "version": "GBIF IUCN Red List archive"
+        }
+      }
+    },
+    {
+      "original": "Progne chalybea",
+      "match_status": "pending",
+      "accepted": null,
+      "group": null,
+      "gbif_key": null,
+      "taxonomy_status": null,
+      "conservation": null
+    },
+    {
+      "original": "Psarocolius decumanus",
+      "match_status": "existing_exact_registry_match",
+      "accepted": "Psarocolius decumanus",
+      "group": "Aves",
+      "gbif_key": 2484217,
+      "taxonomy_status": "ACCEPTED",
+      "conservation": {
+        "iucn": {
+          "value": "LC",
+          "source": "https://doi.org/10.15468/0qnb58",
+          "version": "GBIF IUCN Red List archive"
+        }
+      }
+    },
+    {
+      "original": "Psephotus haematonotus",
+      "match_status": "existing_exact_registry_match",
+      "accepted": "Psephotus haematonotus",
+      "group": "Aves",
+      "gbif_key": 2480089,
+      "taxonomy_status": "ACCEPTED",
+      "conservation": {
+        "iucn": {
+          "value": "LC",
+          "source": "https://doi.org/10.15468/0qnb58",
+          "version": "GBIF IUCN Red List archive"
+        },
+        "cites": {
+          "values": [
+            "II"
+          ],
+          "source": "https://cites.org/eng/app/appendices.php",
+          "reference": "CITES Appendices(1).pdf, p. 32",
+          "verification": "Confirmed in official appendices supplied for audit"
+        }
+      }
+    },
+    {
+      "original": "Pseudoleistes guirahuro",
+      "match_status": "existing_exact_registry_match",
+      "accepted": "Pseudoleistes guirahuro",
+      "group": "Aves",
+      "gbif_key": 2484214,
+      "taxonomy_status": "ACCEPTED",
+      "conservation": {
+        "iucn": {
+          "value": "LC",
+          "source": "https://doi.org/10.15468/0qnb58",
+          "version": "GBIF IUCN Red List archive"
+        }
+      }
+    },
+    {
+      "original": "Pseudoseisura cristata",
+      "match_status": "pending",
+      "accepted": null,
+      "group": null,
+      "gbif_key": null,
+      "taxonomy_status": null,
+      "conservation": null
+    },
+    {
+      "original": "Psittacara leucophthalmus",
+      "match_status": "existing_exact_registry_match",
+      "accepted": "Aratinga leucophthalma",
+      "group": "Aves",
+      "gbif_key": 2479115,
+      "taxonomy_status": "SYNONYM",
+      "conservation": {
+        "iucn": {
+          "value": "LC",
+          "source": "https://doi.org/10.15468/0qnb58",
+          "version": "GBIF IUCN Red List archive"
+        },
+        "cites": {
+          "values": [
+            "II"
+          ],
+          "source": "https://cites.org/eng/app/appendices.php",
+          "reference": "CITES Appendices(1).pdf, p. 32",
+          "verification": "Confirmed in official appendices supplied for audit"
+        }
+      }
+    },
+    {
+      "original": "Psittacula eques",
+      "match_status": "pending",
+      "accepted": null,
+      "group": null,
+      "gbif_key": null,
+      "taxonomy_status": null,
+      "conservation": null
+    },
+    {
+      "original": "Psittacula krameri",
+      "match_status": "existing_exact_registry_match",
+      "accepted": "Psittacula krameri",
+      "group": "Aves",
+      "gbif_key": 2479226,
+      "taxonomy_status": "ACCEPTED",
+      "conservation": {
+        "iucn": {
+          "value": "LC",
+          "source": "https://www.allaboutbirds.org/guide/Rose-ringed_Parakeet",
+          "reference": "Categoria corroborada por Cornell Lab; referência IUCN de 2018: https://doi.org/10.2305/IUCN.UK.2018-2.RLTS.T22685441A132057695.en ; ano da avaliação atual não confirmado. Consulta: 2026-11-28.",
+          "verification": "Documentary audit 2026-11-28"
+        }
+      }
+    },
+    {
+      "original": "Psittacus erithacus",
+      "match_status": "existing_exact_registry_match",
+      "accepted": "Psittacus erithacus",
+      "group": "Aves",
+      "gbif_key": 2480181,
+      "taxonomy_status": "ACCEPTED",
+      "conservation": {
+        "iucn": {
+          "value": "EN",
+          "source": "https://doi.org/10.15468/0qnb58",
+          "version": "GBIF IUCN Red List archive"
+        },
+        "cites": {
+          "values": [
+            "I"
+          ],
+          "source": "https://cites.org/eng/app/appendices.php",
+          "reference": "CITES Appendices(1).pdf, p. 34",
+          "verification": "Confirmed in official appendices supplied for audit"
+        }
+      }
+    },
+    {
+      "original": "Pteroglossus castanotis",
+      "match_status": "pending",
+      "accepted": null,
+      "group": null,
+      "gbif_key": null,
+      "taxonomy_status": null,
+      "conservation": null
+    },
+    {
+      "original": "Pulsatrix koeniswaldiana",
+      "match_status": "pending",
+      "accepted": null,
+      "group": null,
+      "gbif_key": null,
+      "taxonomy_status": null,
+      "conservation": null
+    },
+    {
+      "original": "Pulsatrix perspicillata",
+      "match_status": "pending",
+      "accepted": null,
+      "group": null,
+      "gbif_key": null,
+      "taxonomy_status": null,
+      "conservation": null
+    },
+    {
+      "original": "Puma concolor",
+      "match_status": "existing_exact_registry_match",
+      "accepted": "Puma concolor",
+      "group": "Mamíferos",
+      "gbif_key": 2435099,
+      "taxonomy_status": "ACCEPTED",
+      "conservation": {
+        "iucn": {
+          "value": "LC",
+          "source": "https://doi.org/10.15468/0qnb58",
+          "version": "GBIF IUCN Red List archive"
+        }
+      }
+    },
+    {
+      "original": "Pygocentrus nattereri",
+      "match_status": "existing_exact_registry_match",
+      "accepted": "Pygocentrus nattereri",
+      "group": "Fauna não especificada",
+      "gbif_key": 2352479,
+      "taxonomy_status": "ACCEPTED",
+      "conservation": {
+        "iucn": {
+          "value": "LC",
+          "source": "https://doi.org/10.15468/0qnb58",
+          "version": "GBIF IUCN Red List archive"
+        }
+      }
+    },
+    {
+      "original": "Pyrilia caica",
+      "match_status": "pending",
+      "accepted": null,
+      "group": null,
+      "gbif_key": null,
+      "taxonomy_status": null,
+      "conservation": null
+    },
+    {
+      "original": "Pyrrhura albipectus",
+      "match_status": "pending",
+      "accepted": null,
+      "group": null,
+      "gbif_key": null,
+      "taxonomy_status": null,
+      "conservation": null
+    },
+    {
+      "original": "Pyrrhura calliptera",
+      "match_status": "pending",
+      "accepted": null,
+      "group": null,
+      "gbif_key": null,
+      "taxonomy_status": null,
+      "conservation": null
+    },
+    {
+      "original": "Pyrrhura frontalis",
+      "match_status": "pending",
+      "accepted": null,
+      "group": null,
+      "gbif_key": null,
+      "taxonomy_status": null,
+      "conservation": null
+    },
+    {
+      "original": "Pyrrhura perlata",
+      "match_status": "pending",
+      "accepted": null,
+      "group": null,
+      "gbif_key": null,
+      "taxonomy_status": null,
+      "conservation": null
+    },
+    {
+      "original": "Pyrrhura roseifrons",
+      "match_status": "pending",
+      "accepted": null,
+      "group": null,
+      "gbif_key": null,
+      "taxonomy_status": null,
+      "conservation": null
+    },
+    {
+      "original": "Quiscalus lugubris",
+      "match_status": "pending",
+      "accepted": null,
+      "group": null,
+      "gbif_key": null,
+      "taxonomy_status": null,
+      "conservation": null
+    },
+    {
+      "original": "Rallus longirostris",
+      "match_status": "pending",
+      "accepted": null,
+      "group": null,
+      "gbif_key": null,
+      "taxonomy_status": null,
+      "conservation": null
+    },
+    {
+      "original": "Ramphastos dicolorus",
+      "match_status": "existing_exact_registry_match",
+      "accepted": "Ramphastos dicolorus",
+      "group": "Aves",
+      "gbif_key": 2478770,
+      "taxonomy_status": "ACCEPTED",
+      "conservation": {
+        "iucn": {
+          "value": "LC",
+          "source": "https://doi.org/10.15468/0qnb58",
+          "version": "GBIF IUCN Red List archive"
+        },
+        "cites": {
+          "values": [
+            "III"
+          ],
+          "source": "https://cites.org/eng/app/appendices.php",
+          "reference": "CITES Appendices(1).pdf, p. 32",
+          "verification": "Confirmed in official appendices supplied for audit"
+        }
+      }
+    },
+    {
+      "original": "Ramphastos toco",
+      "match_status": "existing_exact_registry_match",
+      "accepted": "Ramphastos toco",
+      "group": "Aves",
+      "gbif_key": 2478765,
+      "taxonomy_status": "ACCEPTED",
+      "conservation": {
+        "iucn": {
+          "value": "LC",
+          "source": "https://doi.org/10.15468/0qnb58",
+          "version": "GBIF IUCN Red List archive"
+        },
+        "cites": {
+          "values": [
+            "II"
+          ],
+          "source": "https://cites.org/eng/app/appendices.php",
+          "reference": "CITES Appendices(1).pdf, p. 32",
+          "verification": "Confirmed in official appendices supplied for audit"
+        }
+      }
+    },
+    {
+      "original": "Ramphastos tucanus",
+      "match_status": "existing_exact_registry_match",
+      "accepted": "Ramphastos tucanus",
+      "group": "Aves",
+      "gbif_key": 2478774,
+      "taxonomy_status": "ACCEPTED",
+      "conservation": {
+        "iucn": {
+          "value": "LC",
+          "source": "https://doi.org/10.15468/0qnb58",
+          "version": "GBIF IUCN Red List archive"
+        },
+        "cites": {
+          "values": [
+            "II"
+          ],
+          "source": "https://cites.org/eng/app/appendices.php",
+          "reference": "CITES Appendices(1).pdf, p. 32",
+          "verification": "Confirmed in official appendices supplied for audit"
+        }
+      }
+    },
+    {
+      "original": "Ramphastos vitellinus",
+      "match_status": "existing_exact_registry_match",
+      "accepted": "Ramphastos vitellinus",
+      "group": "Aves",
+      "gbif_key": 2478782,
+      "taxonomy_status": "ACCEPTED",
+      "conservation": {
+        "iucn": {
+          "value": "LC",
+          "source": "https://doi.org/10.15468/0qnb58",
+          "version": "GBIF IUCN Red List archive"
+        },
+        "cites": {
+          "values": [
+            "II"
+          ],
+          "source": "https://cites.org/eng/app/appendices.php",
+          "reference": "CITES Appendices(1).pdf, p. 32",
+          "verification": "Confirmed in official appendices supplied for audit"
+        }
+      }
+    },
+    {
+      "original": "Ramphocelus bresilius",
+      "match_status": "pending",
+      "accepted": null,
+      "group": null,
+      "gbif_key": null,
+      "taxonomy_status": null,
+      "conservation": null
+    },
+    {
+      "original": "Ramphocelus carbo",
+      "match_status": "pending",
+      "accepted": null,
+      "group": null,
+      "gbif_key": null,
+      "taxonomy_status": null,
+      "conservation": null
+    },
+    {
+      "original": "Rhea americana",
+      "match_status": "existing_exact_registry_match",
+      "accepted": "Rhea americana",
+      "group": "Aves",
+      "gbif_key": 2495165,
+      "taxonomy_status": "ACCEPTED",
+      "conservation": {
+        "iucn": {
+          "value": "NT",
+          "source": "https://doi.org/10.15468/0qnb58",
+          "version": "GBIF IUCN Red List archive"
+        },
+        "cites": {
+          "values": [
+            "II"
+          ],
+          "source": "https://cites.org/eng/app/appendices.php",
+          "reference": "CITES Appendices(1).pdf, p. 34",
+          "verification": "Confirmed in official appendices supplied for audit"
+        }
+      }
+    },
+    {
+      "original": "Rhinatrema ron",
+      "match_status": "pending",
+      "accepted": null,
+      "group": null,
+      "gbif_key": null,
+      "taxonomy_status": null,
+      "conservation": null
+    },
+    {
+      "original": "Rhinodrilus alatus",
+      "match_status": "existing_exact_registry_match",
+      "accepted": "Rhinodrilus alatus",
+      "group": "Invertebrados",
+      "gbif_key": 9343576,
+      "taxonomy_status": "ACCEPTED",
+      "conservation": {
+        "iucn": {
+          "value": "LC",
+          "source": "https://doi.org/10.15468/0qnb58",
+          "version": "GBIF IUCN Red List archive"
+        }
+      }
+    },
+    {
+      "original": "Rhopornis ardesiacus",
+      "match_status": "pending",
+      "accepted": null,
+      "group": null,
+      "gbif_key": null,
+      "taxonomy_status": null,
+      "conservation": null
+    },
+    {
+      "original": "Rhynchotus rufescens",
+      "match_status": "existing_exact_registry_match",
+      "accepted": "Rhynchotus rufescens",
+      "group": "Aves",
+      "gbif_key": 2477464,
+      "taxonomy_status": "ACCEPTED",
+      "conservation": {
+        "iucn": {
+          "value": "LC",
+          "source": "https://doi.org/10.15468/0qnb58",
+          "version": "GBIF IUCN Red List archive"
+        }
+      }
+    },
+    {
+      "original": "Rupicola rupicola",
+      "match_status": "existing_exact_registry_match",
+      "accepted": "Rupicola rupicola",
+      "group": "Aves",
+      "gbif_key": 5230373,
+      "taxonomy_status": "ACCEPTED",
+      "conservation": {
+        "iucn": {
+          "value": "LC",
+          "source": "https://doi.org/10.15468/0qnb58",
+          "version": "GBIF IUCN Red List archive"
+        },
+        "cites": {
+          "values": [
+            "II"
+          ],
+          "source": "https://cites.org/eng/app/appendices.php",
+          "reference": "CITES Appendices(1).pdf, p. 28",
+          "verification": "Confirmed in official appendices supplied for audit"
+        }
+      }
+    },
+    {
+      "original": "Rupornis magnirostris",
+      "match_status": "pending",
+      "accepted": null,
+      "group": null,
+      "gbif_key": null,
+      "taxonomy_status": null,
+      "conservation": null
+    },
+    {
+      "original": "Saguinus imperator",
+      "match_status": "pending",
+      "accepted": null,
+      "group": null,
+      "gbif_key": null,
+      "taxonomy_status": null,
+      "conservation": null
+    },
+    {
+      "original": "Saguinus oedipus",
+      "match_status": "existing_exact_registry_match",
+      "accepted": "Saguinus oedipus",
+      "group": "Mamíferos",
+      "gbif_key": 2436469,
+      "taxonomy_status": "ACCEPTED",
+      "conservation": {
+        "cites": {
+          "values": [
+            "I"
+          ],
+          "source": "https://cites.org/eng/app/appendices.php",
+          "reference": "CITES Appendices(1).pdf, p. 18",
+          "verification": "Confirmed in official appendices supplied for audit"
+        }
+      }
+    },
+    {
+      "original": "Salminus hilarii",
+      "match_status": "pending",
+      "accepted": null,
+      "group": null,
+      "gbif_key": null,
+      "taxonomy_status": null,
+      "conservation": null
+    },
+    {
+      "original": "Saltator aurantiirostris",
+      "match_status": "existing_exact_registry_match",
+      "accepted": "Saltator aurantiirostris",
+      "group": "Aves",
+      "gbif_key": 5230903,
+      "taxonomy_status": "ACCEPTED",
+      "conservation": {
+        "iucn": {
+          "value": "LC",
+          "source": "https://doi.org/10.15468/0qnb58",
+          "version": "GBIF IUCN Red List archive"
+        }
+      }
+    },
+    {
+      "original": "Saltator coerulescens",
+      "match_status": "existing_exact_registry_match",
+      "accepted": "Saltator coerulescens",
+      "group": "Aves",
+      "gbif_key": 9819034,
+      "taxonomy_status": "ACCEPTED",
+      "conservation": {
+        "iucn": {
+          "value": "LC",
+          "source": "https://doi.org/10.15468/0qnb58",
+          "version": "GBIF IUCN Red List archive"
+        }
+      }
+    },
+    {
+      "original": "Saltator fuliginosus",
+      "match_status": "pending",
+      "accepted": null,
+      "group": null,
+      "gbif_key": null,
+      "taxonomy_status": null,
+      "conservation": null
+    },
+    {
+      "original": "Saltator maxillosus",
+      "match_status": "pending",
+      "accepted": null,
+      "group": null,
+      "gbif_key": null,
+      "taxonomy_status": null,
+      "conservation": null
+    },
+    {
+      "original": "Saltator maximus",
+      "match_status": "existing_exact_registry_match",
+      "accepted": "Saltator maximus",
+      "group": "Aves",
+      "gbif_key": 5230942,
+      "taxonomy_status": "ACCEPTED",
+      "conservation": {
+        "iucn": {
+          "value": "LC",
+          "source": "https://doi.org/10.15468/0qnb58",
+          "version": "GBIF IUCN Red List archive"
+        }
+      }
+    },
+    {
+      "original": "Saltator similis",
+      "match_status": "existing_exact_registry_match",
+      "accepted": "Saltator similis",
+      "group": "Aves",
+      "gbif_key": 5230959,
+      "taxonomy_status": "ACCEPTED",
+      "conservation": {
+        "iucn": {
+          "value": "LC",
+          "source": "https://doi.org/10.15468/0qnb58",
+          "version": "GBIF IUCN Red List archive"
+        }
+      }
+    },
+    {
+      "original": "Saltatricula atricollis",
+      "match_status": "pending",
+      "accepted": null,
+      "group": null,
+      "gbif_key": null,
+      "taxonomy_status": null,
+      "conservation": null
+    },
+    {
+      "original": "Sapajus apella",
+      "match_status": "pending",
+      "accepted": null,
+      "group": null,
+      "gbif_key": null,
+      "taxonomy_status": null,
+      "conservation": null
+    },
+    {
+      "original": "Sapajus flavius",
+      "match_status": "pending",
+      "accepted": null,
+      "group": null,
+      "gbif_key": null,
+      "taxonomy_status": null,
+      "conservation": null
+    },
+    {
+      "original": "Sapajus libidinosus",
+      "match_status": "pending",
+      "accepted": null,
+      "group": null,
+      "gbif_key": null,
+      "taxonomy_status": null,
+      "conservation": null
+    },
+    {
+      "original": "Sapajus macrocephalus",
+      "match_status": "pending",
+      "accepted": null,
+      "group": null,
+      "gbif_key": null,
+      "taxonomy_status": null,
+      "conservation": null
+    },
+    {
+      "original": "Sapajus nigritus",
+      "match_status": "existing_exact_registry_match",
+      "accepted": "Sapajus nigritus",
+      "group": "Mamíferos",
+      "gbif_key": 7519053,
+      "taxonomy_status": "ACCEPTED",
+      "conservation": {
+        "iucn": {
+          "value": "NT",
+          "source": "https://doi.org/10.15468/0qnb58",
+          "version": "GBIF IUCN Red List archive"
+        },
+        "cites": {
+          "values": [
+            "II"
+          ],
+          "source": "https://cites.org/eng/app/appendices.php",
+          "reference": "CITES Appendices(1).pdf, p. 18",
+          "verification": "Confirmed in official appendices supplied for audit"
+        }
+      }
+    },
+    {
+      "original": "Sapajus robustus",
+      "match_status": "pending",
+      "accepted": null,
+      "group": null,
+      "gbif_key": null,
+      "taxonomy_status": null,
+      "conservation": null
+    },
+    {
+      "original": "Sapajus sp",
+      "match_status": "pending",
+      "accepted": null,
+      "group": null,
+      "gbif_key": null,
+      "taxonomy_status": null,
+      "conservation": null
+    },
+    {
+      "original": "Sapajus xanthosternos",
+      "match_status": "pending",
+      "accepted": null,
+      "group": null,
+      "gbif_key": null,
+      "taxonomy_status": null,
+      "conservation": null
+    },
+    {
+      "original": "Scaphirhynchus albus",
+      "match_status": "pending",
+      "accepted": null,
+      "group": null,
+      "gbif_key": null,
+      "taxonomy_status": null,
+      "conservation": null
+    },
+    {
+      "original": "Schistochlamys melanopis",
+      "match_status": "existing_exact_registry_match",
+      "accepted": "Schistochlamys melanopis",
+      "group": "Aves",
+      "gbif_key": 2488064,
+      "taxonomy_status": "ACCEPTED",
+      "conservation": {
+        "iucn": {
+          "value": "LC",
+          "source": "https://doi.org/10.15468/0qnb58",
+          "version": "GBIF IUCN Red List archive"
+        }
+      }
+    },
+    {
+      "original": "Schistochlamys ruficapillus",
+      "match_status": "existing_exact_registry_match",
+      "accepted": "Schistochlamys ruficapillus",
+      "group": "Aves",
+      "gbif_key": 2488060,
+      "taxonomy_status": "ACCEPTED",
+      "conservation": {
+        "iucn": {
+          "value": "LC",
+          "source": "https://doi.org/10.15468/0qnb58",
+          "version": "GBIF IUCN Red List archive"
+        }
+      }
+    },
+    {
+      "original": "Scleropages formosus",
+      "match_status": "existing_exact_registry_match",
+      "accepted": "Scleropages formosus",
+      "group": "Fauna não especificada",
+      "gbif_key": 2402231,
+      "taxonomy_status": "ACCEPTED",
+      "conservation": {
+        "iucn": {
+          "value": "EN",
+          "source": "https://doi.org/10.15468/0qnb58",
+          "version": "GBIF IUCN Red List archive"
+        }
+      }
+    },
+    {
+      "original": "Scolopendra sp",
+      "match_status": "pending",
+      "accepted": null,
+      "group": null,
+      "gbif_key": null,
+      "taxonomy_status": null,
+      "conservation": null
+    },
+    {
+      "original": "Serinus canaria",
+      "match_status": "pending",
+      "accepted": null,
+      "group": null,
+      "gbif_key": null,
+      "taxonomy_status": null,
+      "conservation": null
+    },
+    {
+      "original": "Serinus canarius",
+      "match_status": "pending",
+      "accepted": null,
+      "group": null,
+      "gbif_key": null,
+      "taxonomy_status": null,
+      "conservation": null
+    },
+    {
+      "original": "Serinus leucopygius",
+      "match_status": "pending",
+      "accepted": null,
+      "group": null,
+      "gbif_key": null,
+      "taxonomy_status": null,
+      "conservation": null
+    },
+    {
+      "original": "Serinus serinus",
+      "match_status": "pending",
+      "accepted": null,
+      "group": null,
+      "gbif_key": null,
+      "taxonomy_status": null,
+      "conservation": null
+    },
+    {
+      "original": "Serinus sulphuratus",
+      "match_status": "pending",
+      "accepted": null,
+      "group": null,
+      "gbif_key": null,
+      "taxonomy_status": null,
+      "conservation": null
+    },
+    {
+      "original": "Serpophaga griseicapilla",
+      "match_status": "pending",
+      "accepted": null,
+      "group": null,
+      "gbif_key": null,
+      "taxonomy_status": null,
+      "conservation": null
+    },
+    {
+      "original": "Sicalis citrina",
+      "match_status": "existing_exact_registry_match",
+      "accepted": "Sicalis citrina",
+      "group": "Aves",
+      "gbif_key": 2491841,
+      "taxonomy_status": "ACCEPTED",
+      "conservation": {
+        "iucn": {
+          "value": "LC",
+          "source": "https://doi.org/10.15468/0qnb58",
+          "version": "GBIF IUCN Red List archive"
+        }
+      }
+    },
+    {
+      "original": "Sicalis flaveola",
+      "match_status": "existing_exact_registry_match",
+      "accepted": "Sicalis flaveola",
+      "group": "Aves",
+      "gbif_key": 2491862,
+      "taxonomy_status": "ACCEPTED",
+      "conservation": {
+        "iucn": {
+          "value": "LC",
+          "source": "https://doi.org/10.15468/0qnb58",
+          "version": "GBIF IUCN Red List archive"
+        }
+      }
+    },
+    {
+      "original": "Sicalis luteola",
+      "match_status": "existing_exact_registry_match",
+      "accepted": "Sicalis luteola",
+      "group": "Aves",
+      "gbif_key": 2491846,
+      "taxonomy_status": "ACCEPTED",
+      "conservation": {
+        "iucn": {
+          "value": "LC",
+          "source": "https://doi.org/10.15468/0qnb58",
+          "version": "GBIF IUCN Red List archive"
+        }
+      }
+    },
+    {
+      "original": "Simophis rhinostoma",
+      "match_status": "pending",
+      "accepted": null,
+      "group": null,
+      "gbif_key": null,
+      "taxonomy_status": null,
+      "conservation": null
+    },
+    {
+      "original": "Sordellina punctata",
+      "match_status": "pending",
+      "accepted": null,
+      "group": null,
+      "gbif_key": null,
+      "taxonomy_status": null,
+      "conservation": null
+    },
+    {
+      "original": "Speothos venaticus",
+      "match_status": "pending",
+      "accepted": null,
+      "group": null,
+      "gbif_key": null,
+      "taxonomy_status": null,
+      "conservation": null
+    },
+    {
+      "original": "Spilotes pullatus",
+      "match_status": "pending",
+      "accepted": null,
+      "group": null,
+      "gbif_key": null,
+      "taxonomy_status": null,
+      "conservation": null
+    },
+    {
+      "original": "Spinus atratus",
+      "match_status": "pending",
+      "accepted": null,
+      "group": null,
+      "gbif_key": null,
+      "taxonomy_status": null,
+      "conservation": null
+    },
+    {
+      "original": "Spinus cucullatus",
+      "match_status": "pending",
+      "accepted": null,
+      "group": null,
+      "gbif_key": null,
+      "taxonomy_status": null,
+      "conservation": null
+    },
+    {
+      "original": "Spinus magellanicus",
+      "match_status": "existing_exact_registry_match",
+      "accepted": "Spinus magellanicus",
+      "group": "Aves",
+      "gbif_key": 7341745,
+      "taxonomy_status": "ACCEPTED",
+      "conservation": {
+        "iucn": {
+          "value": "LC",
+          "source": "https://doi.org/10.15468/0qnb58",
+          "version": "GBIF IUCN Red List archive"
+        }
+      }
+    },
+    {
+      "original": "Spinus xanthogastrus",
+      "match_status": "pending",
+      "accepted": null,
+      "group": null,
+      "gbif_key": null,
+      "taxonomy_status": null,
+      "conservation": null
+    },
+    {
+      "original": "Spinus yarrellii",
+      "match_status": "existing_exact_registry_match",
+      "accepted": "Spinus yarrellii",
+      "group": "Aves",
+      "gbif_key": 6092655,
+      "taxonomy_status": "ACCEPTED",
+      "conservation": {
+        "iucn": {
+          "value": "VU",
+          "source": "https://doi.org/10.15468/0qnb58",
+          "version": "GBIF IUCN Red List archive"
+        },
+        "cites": {
+          "values": [
+            "II"
+          ],
+          "source": "https://cites.org/eng/app/appendices.php",
+          "reference": "CITES Appendices(1).pdf, p. 29",
+          "verification": "Confirmed in official appendices supplied for audit"
+        }
+      }
+    },
+    {
+      "original": "Spiza americana",
+      "match_status": "pending",
+      "accepted": null,
+      "group": null,
+      "gbif_key": null,
+      "taxonomy_status": null,
+      "conservation": null
+    },
+    {
+      "original": "Spizaetus tyrannus",
+      "match_status": "existing_exact_registry_match",
+      "accepted": "Spizaetus tyrannus",
+      "group": "Aves",
+      "gbif_key": 2480672,
+      "taxonomy_status": "ACCEPTED",
+      "conservation": {
+        "iucn": {
+          "value": "LC",
+          "source": "https://doi.org/10.15468/0qnb58",
+          "version": "GBIF IUCN Red List archive"
+        },
+        "cites": {
+          "values": [
+            "II"
+          ],
+          "source": "https://cites.org/eng/app/appendices.php",
+          "reference": "CITES Appendices(1).pdf, p. 24",
+          "verification": "Confirmed in official appendices supplied for audit"
+        }
+      }
+    },
+    {
+      "original": "Sporophila albogularis",
+      "match_status": "existing_exact_registry_match",
+      "accepted": "Sporophila albogularis",
+      "group": "Aves",
+      "gbif_key": 2491366,
+      "taxonomy_status": "ACCEPTED",
+      "conservation": {
+        "iucn": {
+          "value": "LC",
+          "source": "https://doi.org/10.15468/0qnb58",
+          "version": "GBIF IUCN Red List archive"
+        }
+      }
+    },
+    {
+      "original": "Sporophila americana",
+      "match_status": "existing_exact_registry_match",
+      "accepted": "Sporophila americana",
+      "group": "Aves",
+      "gbif_key": 2491332,
+      "taxonomy_status": "ACCEPTED",
+      "conservation": {
+        "iucn": {
+          "value": "LC",
+          "source": "https://doi.org/10.15468/0qnb58",
+          "version": "GBIF IUCN Red List archive"
+        }
+      }
+    },
+    {
+      "original": "Sporophila angolensis",
+      "match_status": "existing_exact_registry_match",
+      "accepted": "Sporophila angolensis",
+      "group": "Aves",
+      "gbif_key": 8239823,
+      "taxonomy_status": "ACCEPTED",
+      "conservation": {
+        "iucn": {
+          "value": "LC",
+          "source": "https://doi.org/10.2305/IUCN.UK.2018-2.RLTS.T22723542A132167022.en",
+          "reference": "Avaliação global de 09/08/2018; versão 2026-1; sinônimo Oryzoborus angolensis confirmado.",
+          "verification": "Documentary audit 2026-11-28"
+        },
+        "cites": {
+          "values": [
+            "II"
+          ],
+          "source": "https://cites.org/eng/app/appendices.php",
+          "reference": "CITES Appendices(1).pdf, p. 28",
+          "verification": "Confirmed in official appendices supplied for audit"
+        }
+      }
+    },
+    {
+      "original": "Sporophila ardesiaca",
+      "match_status": "pending",
+      "accepted": null,
+      "group": null,
+      "gbif_key": null,
+      "taxonomy_status": null,
+      "conservation": null
+    },
+    {
+      "original": "Sporophila bouvreuil",
+      "match_status": "existing_exact_registry_match",
+      "accepted": "Sporophila bouvreuil",
+      "group": "Aves",
+      "gbif_key": 2491371,
+      "taxonomy_status": "ACCEPTED",
+      "conservation": {
+        "iucn": {
+          "value": "LC",
+          "source": "https://doi.org/10.15468/0qnb58",
+          "version": "GBIF IUCN Red List archive"
+        }
+      }
+    },
+    {
+      "original": "Sporophila caerulescens",
+      "match_status": "existing_exact_registry_match",
+      "accepted": "Sporophila caerulescens",
+      "group": "Aves",
+      "gbif_key": 2491376,
+      "taxonomy_status": "ACCEPTED",
+      "conservation": {
+        "iucn": {
+          "value": "LC",
+          "source": "https://doi.org/10.2305/IUCN.UK.2018-2.RLTS.T22723451A132164817.en",
+          "reference": "Avaliação global de 09/08/2018; versão 2026-1.",
+          "verification": "Documentary audit 2026-11-28"
+        }
+      }
+    },
+    {
+      "original": "Sporophila castaneiventris",
+      "match_status": "existing_exact_registry_match",
+      "accepted": "Sporophila castaneiventris",
+      "group": "Aves",
+      "gbif_key": 2491348,
+      "taxonomy_status": "ACCEPTED",
+      "conservation": {
+        "iucn": {
+          "value": "LC",
+          "source": "https://doi.org/10.15468/0qnb58",
+          "version": "GBIF IUCN Red List archive"
+        }
+      }
+    },
+    {
+      "original": "Sporophila cinnamomea",
+      "match_status": "pending",
+      "accepted": null,
+      "group": null,
+      "gbif_key": null,
+      "taxonomy_status": null,
+      "conservation": null
+    },
+    {
+      "original": "Sporophila collaris",
+      "match_status": "existing_exact_registry_match",
+      "accepted": "Sporophila collaris",
+      "group": "Aves",
+      "gbif_key": 2491350,
+      "taxonomy_status": "ACCEPTED",
+      "conservation": {
+        "iucn": {
+          "value": "LC",
+          "source": "https://doi.org/10.15468/0qnb58",
+          "version": "GBIF IUCN Red List archive"
+        }
+      }
+    },
+    {
+      "original": "Sporophila crassirostris",
+      "match_status": "pending",
+      "accepted": null,
+      "group": null,
+      "gbif_key": null,
+      "taxonomy_status": null,
+      "conservation": null
+    },
+    {
+      "original": "Sporophila falcirostris",
+      "match_status": "existing_exact_registry_match",
+      "accepted": "Sporophila falcirostris",
+      "group": "Aves",
+      "gbif_key": 2491326,
+      "taxonomy_status": "ACCEPTED",
+      "conservation": {
+        "iucn": {
+          "value": "VU",
+          "source": "https://doi.org/10.15468/0qnb58",
+          "version": "GBIF IUCN Red List archive"
+        }
+      }
+    },
+    {
+      "original": "Sporophila frontalis",
+      "match_status": "existing_exact_registry_match",
+      "accepted": "Sporophila frontalis",
+      "group": "Aves",
+      "gbif_key": 2491385,
+      "taxonomy_status": "ACCEPTED",
+      "conservation": {
+        "iucn": {
+          "value": "VU",
+          "source": "https://doi.org/10.15468/0qnb58",
+          "version": "GBIF IUCN Red List archive"
+        }
+      }
+    },
+    {
+      "original": "Sporophila hypoxantha",
+      "match_status": "pending",
+      "accepted": null,
+      "group": null,
+      "gbif_key": null,
+      "taxonomy_status": null,
+      "conservation": null
+    },
+    {
+      "original": "Sporophila intermedia",
+      "match_status": "existing_exact_registry_match",
+      "accepted": "Sporophila intermedia",
+      "group": "Aves",
+      "gbif_key": 2491310,
+      "taxonomy_status": "ACCEPTED",
+      "conservation": {
+        "iucn": {
+          "value": "LC",
+          "source": "https://doi.org/10.15468/0qnb58",
+          "version": "GBIF IUCN Red List archive"
+        }
+      }
+    },
+    {
+      "original": "Sporophila leucoptera",
+      "match_status": "existing_exact_registry_match",
+      "accepted": "Sporophila leucoptera",
+      "group": "Aves",
+      "gbif_key": 2491361,
+      "taxonomy_status": "ACCEPTED",
+      "conservation": {
+        "iucn": {
+          "value": "LC",
+          "source": "https://doi.org/10.15468/0qnb58",
+          "version": "GBIF IUCN Red List archive"
+        }
+      }
+    },
+    {
+      "original": "Sporophila lineola",
+      "match_status": "existing_exact_registry_match",
+      "accepted": "Sporophila lineola",
+      "group": "Aves",
+      "gbif_key": 2491330,
+      "taxonomy_status": "ACCEPTED",
+      "conservation": {
+        "iucn": {
+          "value": "LC",
+          "source": "https://doi.org/10.15468/0qnb58",
+          "version": "GBIF IUCN Red List archive"
+        }
+      }
+    },
+    {
+      "original": "Sporophila luctuosa",
+      "match_status": "existing_exact_registry_match",
+      "accepted": "Sporophila luctuosa",
+      "group": "Aves",
+      "gbif_key": 2491313,
+      "taxonomy_status": "ACCEPTED",
+      "conservation": {
+        "iucn": {
+          "value": "LC",
+          "source": "https://doi.org/10.15468/0qnb58",
+          "version": "GBIF IUCN Red List archive"
+        }
+      }
+    },
+    {
+      "original": "Sporophila maximiliani",
+      "match_status": "existing_exact_registry_match",
+      "accepted": "Sporophila maximiliani",
+      "group": "Aves",
+      "gbif_key": 7350166,
+      "taxonomy_status": "ACCEPTED",
+      "conservation": {
+        "iucn": {
+          "value": "EN",
+          "source": "https://doi.org/10.15468/0qnb58",
+          "version": "GBIF IUCN Red List archive"
+        },
+        "cites": {
+          "values": [
+            "I"
+          ],
+          "source": "https://cites.org/eng/app/appendices.php",
+          "reference": "CITES Appendices(1).pdf, p. 28",
+          "verification": "Confirmed in official appendices supplied for audit"
+        }
+      }
+    },
+    {
+      "original": "Sporophila melanogaster",
+      "match_status": "pending",
+      "accepted": null,
+      "group": null,
+      "gbif_key": null,
+      "taxonomy_status": null,
+      "conservation": null
+    },
+    {
+      "original": "Sporophila melanops",
+      "match_status": "pending",
+      "accepted": null,
+      "group": null,
+      "gbif_key": null,
+      "taxonomy_status": null,
+      "conservation": null
+    },
+    {
+      "original": "Sporophila minuta",
+      "match_status": "existing_exact_registry_match",
+      "accepted": "Sporophila minuta",
+      "group": "Aves",
+      "gbif_key": 2491367,
+      "taxonomy_status": "ACCEPTED",
+      "conservation": {
+        "iucn": {
+          "value": "LC",
+          "source": "https://doi.org/10.15468/0qnb58",
+          "version": "GBIF IUCN Red List archive"
+        }
+      }
+    },
+    {
+      "original": "Sporophila murallae",
+      "match_status": "pending",
+      "accepted": null,
+      "group": null,
+      "gbif_key": null,
+      "taxonomy_status": null,
+      "conservation": null
+    },
+    {
+      "original": "Sporophila nigricollis",
+      "match_status": "existing_exact_registry_match",
+      "accepted": "Sporophila nigricollis",
+      "group": "Aves",
+      "gbif_key": 2491335,
+      "taxonomy_status": "ACCEPTED",
+      "conservation": {
+        "iucn": {
+          "value": "LC",
+          "source": "https://doi.org/10.15468/0qnb58",
+          "version": "GBIF IUCN Red List archive"
+        }
+      }
+    },
+    {
+      "original": "Sporophila nigrorufa",
+      "match_status": "existing_exact_registry_match",
+      "accepted": "Sporophila nigrorufa",
+      "group": "Aves",
+      "gbif_key": 2491316,
+      "taxonomy_status": "ACCEPTED",
+      "conservation": {
+        "iucn": {
+          "value": "VU",
+          "source": "https://doi.org/10.15468/0qnb58",
+          "version": "GBIF IUCN Red List archive"
+        }
+      }
+    },
+    {
+      "original": "Sporophila plumbea",
+      "match_status": "existing_exact_registry_match",
+      "accepted": "Sporophila plumbea",
+      "group": "Aves",
+      "gbif_key": 2491380,
+      "taxonomy_status": "ACCEPTED",
+      "conservation": {
+        "iucn": {
+          "value": "LC",
+          "source": "https://doi.org/10.15468/0qnb58",
+          "version": "GBIF IUCN Red List archive"
+        }
+      }
+    },
+    {
+      "original": "Sporophila schistacea",
+      "match_status": "existing_exact_registry_match",
+      "accepted": "Sporophila schistacea",
+      "group": "Aves",
+      "gbif_key": 2491321,
+      "taxonomy_status": "ACCEPTED",
+      "conservation": {
+        "iucn": {
+          "value": "LC",
+          "source": "https://doi.org/10.15468/0qnb58",
+          "version": "GBIF IUCN Red List archive"
+        }
+      }
+    },
+    {
+      "original": "Stephanophorus diadematus",
+      "match_status": "existing_exact_registry_match",
+      "accepted": "Stephanophorus diadematus",
+      "group": "Aves",
+      "gbif_key": 5230725,
+      "taxonomy_status": "ACCEPTED",
+      "conservation": {
+        "iucn": {
+          "value": "LC",
+          "source": "https://doi.org/10.15468/0qnb58",
+          "version": "GBIF IUCN Red List archive"
+        }
+      }
+    },
+    {
+      "original": "Streptopelia decaocto",
+      "match_status": "pending",
+      "accepted": null,
+      "group": null,
+      "gbif_key": null,
+      "taxonomy_status": null,
+      "conservation": null
+    },
+    {
+      "original": "Strix virgata",
+      "match_status": "pending",
+      "accepted": null,
+      "group": null,
+      "gbif_key": null,
+      "taxonomy_status": null,
+      "conservation": null
+    },
+    {
+      "original": "Sturnella militaris",
+      "match_status": "pending",
+      "accepted": null,
+      "group": null,
+      "gbif_key": null,
+      "taxonomy_status": null,
+      "conservation": null
+    },
+    {
+      "original": "Sus scrofa",
+      "match_status": "existing_exact_registry_match",
+      "accepted": "Sus scrofa",
+      "group": "Mamíferos",
+      "gbif_key": 7705930,
+      "taxonomy_status": "ACCEPTED",
+      "conservation": {
+        "iucn": {
+          "value": "LC",
+          "source": "https://doi.org/10.15468/0qnb58",
+          "version": "GBIF IUCN Red List archive"
+        }
+      }
+    },
+    {
+      "original": "Sylvilagus brasiliensis",
+      "match_status": "pending",
+      "accepted": null,
+      "group": null,
+      "gbif_key": null,
+      "taxonomy_status": null,
+      "conservation": null
+    },
+    {
+      "original": "Synallaxis ruficapilla",
+      "match_status": "pending",
+      "accepted": null,
+      "group": null,
+      "gbif_key": null,
+      "taxonomy_status": null,
+      "conservation": null
+    },
+    {
+      "original": "Tachyphonus coronatus",
+      "match_status": "existing_exact_registry_match",
+      "accepted": "Tachyphonus coronatus",
+      "group": "Aves",
+      "gbif_key": 2488590,
+      "taxonomy_status": "ACCEPTED",
+      "conservation": {
+        "iucn": {
+          "value": "LC",
+          "source": "https://doi.org/10.15468/0qnb58",
+          "version": "GBIF IUCN Red List archive"
+        }
+      }
+    },
+    {
+      "original": "Tamandua tetradactyla",
+      "match_status": "existing_exact_registry_match",
+      "accepted": "Tamandua tetradactyla",
+      "group": "Mamíferos",
+      "gbif_key": 2436340,
+      "taxonomy_status": "ACCEPTED",
+      "conservation": {
+        "iucn": {
+          "value": "LC",
+          "source": "https://doi.org/10.15468/0qnb58",
+          "version": "GBIF IUCN Red List archive"
+        }
+      }
+    },
+    {
+      "original": "Tangara argentea",
+      "match_status": "pending",
+      "accepted": null,
+      "group": null,
+      "gbif_key": null,
+      "taxonomy_status": null,
+      "conservation": null
+    },
+    {
+      "original": "Tangara cayana",
+      "match_status": "existing_exact_registry_match",
+      "accepted": "Stilpnia cayana",
+      "group": "Aves",
+      "gbif_key": 10895981,
+      "taxonomy_status": "SYNONYM",
+      "conservation": {
+        "iucn": {
+          "value": "LC",
+          "source": "https://doi.org/10.15468/0qnb58",
+          "version": "GBIF IUCN Red List archive"
+        }
+      }
+    },
+    {
+      "original": "Tangara cyanicollis",
+      "match_status": "pending",
+      "accepted": null,
+      "group": null,
+      "gbif_key": null,
+      "taxonomy_status": null,
+      "conservation": null
+    },
+    {
+      "original": "Tangara cyanocephala",
+      "match_status": "existing_exact_registry_match",
+      "accepted": "Tangara cyanocephala",
+      "group": "Aves",
+      "gbif_key": 2488097,
+      "taxonomy_status": "ACCEPTED",
+      "conservation": {
+        "iucn": {
+          "value": "LC",
+          "source": "https://doi.org/10.15468/0qnb58",
+          "version": "GBIF IUCN Red List archive"
+        }
+      }
+    },
+    {
+      "original": "Tangara cyanoptera",
+      "match_status": "pending",
+      "accepted": null,
+      "group": null,
+      "gbif_key": null,
+      "taxonomy_status": null,
+      "conservation": null
+    },
+    {
+      "original": "Tangara cyanoventris",
+      "match_status": "pending",
+      "accepted": null,
+      "group": null,
+      "gbif_key": null,
+      "taxonomy_status": null,
+      "conservation": null
+    },
+    {
+      "original": "Tangara desmaresti",
+      "match_status": "existing_exact_registry_match",
+      "accepted": "Tangara desmaresti",
+      "group": "Aves",
+      "gbif_key": 2488136,
+      "taxonomy_status": "ACCEPTED",
+      "conservation": {
+        "iucn": {
+          "value": "LC",
+          "source": "https://doi.org/10.15468/0qnb58",
+          "version": "GBIF IUCN Red List archive"
+        }
+      }
+    },
+    {
+      "original": "Tangara episcopus",
+      "match_status": "pending",
+      "accepted": null,
+      "group": null,
+      "gbif_key": null,
+      "taxonomy_status": null,
+      "conservation": null
+    },
+    {
+      "original": "Tangara guttata",
+      "match_status": "pending",
+      "accepted": null,
+      "group": null,
+      "gbif_key": null,
+      "taxonomy_status": null,
+      "conservation": null
+    },
+    {
+      "original": "Tangara ornata",
+      "match_status": "pending",
+      "accepted": null,
+      "group": null,
+      "gbif_key": null,
+      "taxonomy_status": null,
+      "conservation": null
+    },
+    {
+      "original": "Tangara palmarum",
+      "match_status": "pending",
+      "accepted": null,
+      "group": null,
+      "gbif_key": null,
+      "taxonomy_status": null,
+      "conservation": null
+    },
+    {
+      "original": "Tangara sayaca",
+      "match_status": "existing_exact_registry_match",
+      "accepted": "Thraupis sayaca",
+      "group": "Aves",
+      "gbif_key": 2488622,
+      "taxonomy_status": "SYNONYM",
+      "conservation": {
+        "iucn": {
+          "value": "LC",
+          "source": "https://doi.org/10.15468/0qnb58",
+          "version": "GBIF IUCN Red List archive"
+        }
+      }
+    },
+    {
+      "original": "Tangara seledon",
+      "match_status": "existing_exact_registry_match",
+      "accepted": "Tangara seledon",
+      "group": "Aves",
+      "gbif_key": 2488104,
+      "taxonomy_status": "ACCEPTED",
+      "conservation": {
+        "iucn": {
+          "value": "LC",
+          "source": "https://doi.org/10.15468/0qnb58",
+          "version": "GBIF IUCN Red List archive"
+        }
+      }
+    },
+    {
+      "original": "Tangara varia",
+      "match_status": "pending",
+      "accepted": null,
+      "group": null,
+      "gbif_key": null,
+      "taxonomy_status": null,
+      "conservation": null
+    },
+    {
+      "original": "Tangara xanthogastra",
+      "match_status": "pending",
+      "accepted": null,
+      "group": null,
+      "gbif_key": null,
+      "taxonomy_status": null,
+      "conservation": null
+    },
+    {
+      "original": "Tapirus terrestris",
+      "match_status": "existing_exact_registry_match",
+      "accepted": "Tapirus terrestris",
+      "group": "Mamíferos",
+      "gbif_key": 2440898,
+      "taxonomy_status": "ACCEPTED",
+      "conservation": {
+        "iucn": {
+          "value": "VU",
+          "source": "https://doi.org/10.15468/0qnb58",
+          "version": "GBIF IUCN Red List archive"
+        },
+        "cites": {
+          "values": [
+            "II"
+          ],
+          "source": "https://cites.org/eng/app/appendices.php",
+          "reference": "CITES Appendices(1).pdf, p. 17",
+          "verification": "Confirmed in official appendices supplied for audit"
+        }
+      }
+    },
+    {
+      "original": "Tayassu pecari",
+      "match_status": "existing_exact_registry_match",
+      "accepted": "Tayassu pecari",
+      "group": "Mamíferos",
+      "gbif_key": 2440993,
+      "taxonomy_status": "ACCEPTED",
+      "conservation": {
+        "iucn": {
+          "value": "VU",
+          "source": "https://doi.org/10.15468/0qnb58",
+          "version": "GBIF IUCN Red List archive"
+        },
+        "cites": {
+          "values": [
+            "II"
+          ],
+          "source": "https://cites.org/eng/app/appendices.php",
+          "reference": "CITES Appendices(1).pdf, p. 8",
+          "verification": "Confirmed in official appendices supplied for audit"
+        }
+      }
+    },
+    {
+      "original": "Teius teyou",
+      "match_status": "pending",
+      "accepted": null,
+      "group": null,
+      "gbif_key": null,
+      "taxonomy_status": null,
+      "conservation": null
+    },
+    {
+      "original": "Tersina viridis",
+      "match_status": "pending",
+      "accepted": null,
+      "group": null,
+      "gbif_key": null,
+      "taxonomy_status": null,
+      "conservation": null
+    },
+    {
+      "original": "Thamnophilus doliatus",
+      "match_status": "pending",
+      "accepted": null,
+      "group": null,
+      "gbif_key": null,
+      "taxonomy_status": null,
+      "conservation": null
+    },
+    {
+      "original": "Thamnophilus palliatus",
+      "match_status": "pending",
+      "accepted": null,
+      "group": null,
+      "gbif_key": null,
+      "taxonomy_status": null,
+      "conservation": null
+    },
+    {
+      "original": "Thectocercus acuticaudatus",
+      "match_status": "pending",
+      "accepted": null,
+      "group": null,
+      "gbif_key": null,
+      "taxonomy_status": null,
+      "conservation": null
+    },
+    {
+      "original": "Thlypopsis sordida",
+      "match_status": "existing_exact_registry_match",
+      "accepted": "Thlypopsis sordida",
+      "group": "Aves",
+      "gbif_key": 2488692,
+      "taxonomy_status": "ACCEPTED",
+      "conservation": {
+        "iucn": {
+          "value": "LC",
+          "source": "https://doi.org/10.15468/0qnb58",
+          "version": "GBIF IUCN Red List archive"
+        }
+      }
+    },
+    {
+      "original": "Thrattidion noctivagus",
+      "match_status": "pending",
+      "accepted": null,
+      "group": null,
+      "gbif_key": null,
+      "taxonomy_status": null,
+      "conservation": null
+    },
+    {
+      "original": "Tiaris fuliginosus",
+      "match_status": "pending",
+      "accepted": null,
+      "group": null,
+      "gbif_key": null,
+      "taxonomy_status": null,
+      "conservation": null
+    },
+    {
+      "original": "Tiaris obscurus",
+      "match_status": "pending",
+      "accepted": null,
+      "group": null,
+      "gbif_key": null,
+      "taxonomy_status": null,
+      "conservation": null
+    },
+    {
+      "original": "Tinamus solitarius",
+      "match_status": "pending",
+      "accepted": null,
+      "group": null,
+      "gbif_key": null,
+      "taxonomy_status": null,
+      "conservation": null
+    },
+    {
+      "original": "Tolypeutes matacus",
+      "match_status": "pending",
+      "accepted": null,
+      "group": null,
+      "gbif_key": null,
+      "taxonomy_status": null,
+      "conservation": null
+    },
+    {
+      "original": "Trachemys dorbigni",
+      "match_status": "existing_exact_registry_match",
+      "accepted": "Trachemys dorbigni",
+      "group": "Fauna não especificada",
+      "gbif_key": 2442977,
+      "taxonomy_status": "ACCEPTED",
+      "conservation": {}
+    },
+    {
+      "original": "Trachemys scripta",
+      "match_status": "existing_exact_registry_match",
+      "accepted": "Trachemys scripta",
+      "group": "Fauna não especificada",
+      "gbif_key": 2443002,
+      "taxonomy_status": "ACCEPTED",
+      "conservation": {
+        "iucn": {
+          "value": "LC",
+          "source": "https://doi.org/10.15468/0qnb58",
+          "version": "GBIF IUCN Red List archive"
+        }
+      }
+    },
+    {
+      "original": "Tramitichromis intermedius",
+      "match_status": "pending",
+      "accepted": null,
+      "group": null,
+      "gbif_key": null,
+      "taxonomy_status": null,
+      "conservation": null
+    },
+    {
+      "original": "Troglodytes aedon",
+      "match_status": "pending",
+      "accepted": null,
+      "group": null,
+      "gbif_key": null,
+      "taxonomy_status": null,
+      "conservation": null
+    },
+    {
+      "original": "Tubastraea coccinea",
+      "match_status": "pending",
+      "accepted": null,
+      "group": null,
+      "gbif_key": null,
+      "taxonomy_status": null,
+      "conservation": null
+    },
+    {
+      "original": "Tupinambis duseni",
+      "match_status": "pending",
+      "accepted": null,
+      "group": null,
+      "gbif_key": null,
+      "taxonomy_status": null,
+      "conservation": null
+    },
+    {
+      "original": "Tupinambis longilineus",
+      "match_status": "pending",
+      "accepted": null,
+      "group": null,
+      "gbif_key": null,
+      "taxonomy_status": null,
+      "conservation": null
+    },
+    {
+      "original": "Tupinambis merianae",
+      "match_status": "existing_exact_registry_match",
+      "accepted": "Salvator merianae",
+      "group": "Fauna não especificada",
+      "gbif_key": 5227370,
+      "taxonomy_status": "SYNONYM",
+      "conservation": {
+        "iucn": {
+          "value": "LC",
+          "source": "https://doi.org/10.15468/0qnb58",
+          "version": "GBIF IUCN Red List archive"
+        },
+        "cites": {
+          "values": [
+            "II"
+          ],
+          "source": "https://cites.org/eng/app/appendices.php",
+          "reference": "CITES Appendices(1).pdf, p. 42",
+          "verification": "Confirmed in official appendices supplied for audit"
+        }
+      }
+    },
+    {
+      "original": "Tupinambis teguixin",
+      "match_status": "existing_exact_registry_match",
+      "accepted": "Tupinambis teguixin",
+      "group": "Fauna não especificada",
+      "gbif_key": 2471948,
+      "taxonomy_status": "ACCEPTED",
+      "conservation": {
+        "iucn": {
+          "value": "LC",
+          "source": "https://doi.org/10.15468/0qnb58",
+          "version": "GBIF IUCN Red List archive"
+        },
+        "cites": {
+          "values": [
+            "II"
+          ],
+          "source": "https://cites.org/eng/app/appendices.php",
+          "reference": "CITES Appendices(1).pdf, p. 42",
+          "verification": "Confirmed in official appendices supplied for audit"
+        }
+      }
+    },
+    {
+      "original": "Turdus albicollis",
+      "match_status": "existing_exact_registry_match",
+      "accepted": "Turdus albicollis",
+      "group": "Aves",
+      "gbif_key": 2490782,
+      "taxonomy_status": "ACCEPTED",
+      "conservation": {
+        "iucn": {
+          "value": "LC",
+          "source": "https://doi.org/10.15468/0qnb58",
+          "version": "GBIF IUCN Red List archive"
+        }
+      }
+    },
+    {
+      "original": "Turdus amaurochalinus",
+      "match_status": "existing_exact_registry_match",
+      "accepted": "Turdus amaurochalinus",
+      "group": "Aves",
+      "gbif_key": 2490752,
+      "taxonomy_status": "ACCEPTED",
+      "conservation": {
+        "iucn": {
+          "value": "LC",
+          "source": "https://doi.org/10.15468/0qnb58",
+          "version": "GBIF IUCN Red List archive"
+        }
+      }
+    },
+    {
+      "original": "Turdus flavipes",
+      "match_status": "pending",
+      "accepted": null,
+      "group": null,
+      "gbif_key": null,
+      "taxonomy_status": null,
+      "conservation": null
+    },
+    {
+      "original": "Turdus fumigatus",
+      "match_status": "existing_exact_registry_match",
+      "accepted": "Turdus fumigatus",
+      "group": "Aves",
+      "gbif_key": 9354950,
+      "taxonomy_status": "ACCEPTED",
+      "conservation": {
+        "iucn": {
+          "value": "LC",
+          "source": "https://doi.org/10.15468/0qnb58",
+          "version": "GBIF IUCN Red List archive"
+        }
+      }
+    },
+    {
+      "original": "Turdus hauxwelli",
+      "match_status": "pending",
+      "accepted": null,
+      "group": null,
+      "gbif_key": null,
+      "taxonomy_status": null,
+      "conservation": null
+    },
+    {
+      "original": "Turdus lawrencii",
+      "match_status": "pending",
+      "accepted": null,
+      "group": null,
+      "gbif_key": null,
+      "taxonomy_status": null,
+      "conservation": null
+    },
+    {
+      "original": "Turdus leucomelas",
+      "match_status": "existing_exact_registry_match",
+      "accepted": "Turdus leucomelas",
+      "group": "Aves",
+      "gbif_key": 2490726,
+      "taxonomy_status": "ACCEPTED",
+      "conservation": {
+        "iucn": {
+          "value": "LC",
+          "source": "https://doi.org/10.15468/0qnb58",
+          "version": "GBIF IUCN Red List archive"
+        }
+      }
+    },
+    {
+      "original": "Turdus leucops",
+      "match_status": "pending",
+      "accepted": null,
+      "group": null,
+      "gbif_key": null,
+      "taxonomy_status": null,
+      "conservation": null
+    },
+    {
+      "original": "Turdus merula",
+      "match_status": "existing_exact_registry_match",
+      "accepted": "Turdus merula",
+      "group": "Aves",
+      "gbif_key": 2490719,
+      "taxonomy_status": "ACCEPTED",
+      "conservation": {
+        "iucn": {
+          "value": "LC",
+          "source": "https://doi.org/10.15468/0qnb58",
+          "version": "GBIF IUCN Red List archive"
+        }
+      }
+    },
+    {
+      "original": "Turdus nudigenis",
+      "match_status": "pending",
+      "accepted": null,
+      "group": null,
+      "gbif_key": null,
+      "taxonomy_status": null,
+      "conservation": null
+    },
+    {
+      "original": "Turdus olivater",
+      "match_status": "pending",
+      "accepted": null,
+      "group": null,
+      "gbif_key": null,
+      "taxonomy_status": null,
+      "conservation": null
+    },
+    {
+      "original": "Turdus rufiventris",
+      "match_status": "existing_exact_registry_match",
+      "accepted": "Turdus rufiventris",
+      "group": "Aves",
+      "gbif_key": 2490718,
+      "taxonomy_status": "ACCEPTED",
+      "conservation": {
+        "iucn": {
+          "value": "LC",
+          "source": "https://doi.org/10.15468/0qnb58",
+          "version": "GBIF IUCN Red List archive"
+        }
+      }
+    },
+    {
+      "original": "Turdus subalaris",
+      "match_status": "existing_exact_registry_match",
+      "accepted": "Turdus subalaris",
+      "group": "Aves",
+      "gbif_key": 2490764,
+      "taxonomy_status": "ACCEPTED",
+      "conservation": {
+        "iucn": {
+          "value": "LC",
+          "source": "https://doi.org/10.15468/0qnb58",
+          "version": "GBIF IUCN Red List archive"
+        }
+      }
+    },
+    {
+      "original": "Tyrannus melancholicus",
+      "match_status": "existing_exact_registry_match",
+      "accepted": "Tyrannus melancholicus",
+      "group": "Aves",
+      "gbif_key": 5229662,
+      "taxonomy_status": "ACCEPTED",
+      "conservation": {
+        "iucn": {
+          "value": "LC",
+          "source": "https://doi.org/10.15468/0qnb58",
+          "version": "GBIF IUCN Red List archive"
+        }
+      }
+    },
+    {
+      "original": "Tyto aurantia",
+      "match_status": "pending",
+      "accepted": null,
+      "group": null,
+      "gbif_key": null,
+      "taxonomy_status": null,
+      "conservation": null
+    },
+    {
+      "original": "Tyto capensis",
+      "match_status": "pending",
+      "accepted": null,
+      "group": null,
+      "gbif_key": null,
+      "taxonomy_status": null,
+      "conservation": null
+    },
+    {
+      "original": "Tyto furcata",
+      "match_status": "pending",
+      "accepted": null,
+      "group": null,
+      "gbif_key": null,
+      "taxonomy_status": null,
+      "conservation": null
+    },
+    {
+      "original": "Vitalius sorocabae",
+      "match_status": "pending",
+      "accepted": null,
+      "group": null,
+      "gbif_key": null,
+      "taxonomy_status": null,
+      "conservation": null
+    },
+    {
+      "original": "Volatinia jacarina",
+      "match_status": "existing_exact_registry_match",
+      "accepted": "Volatinia jacarina",
+      "group": "Aves",
+      "gbif_key": 2491741,
+      "taxonomy_status": "ACCEPTED",
+      "conservation": {
+        "iucn": {
+          "value": "LC",
+          "source": "https://doi.org/10.15468/0qnb58",
+          "version": "GBIF IUCN Red List archive"
+        }
+      }
+    },
+    {
+      "original": "Xenodon merremii",
+      "match_status": "pending",
+      "accepted": null,
+      "group": null,
+      "gbif_key": null,
+      "taxonomy_status": null,
+      "conservation": null
+    },
+    {
+      "original": "Zabius fuscus",
+      "match_status": "pending",
+      "accepted": null,
+      "group": null,
+      "gbif_key": null,
+      "taxonomy_status": null,
+      "conservation": null
+    },
+    {
+      "original": "Zenaida auriculata",
+      "match_status": "existing_exact_registry_match",
+      "accepted": "Zenaida auriculata",
+      "group": "Aves",
+      "gbif_key": 2495358,
+      "taxonomy_status": "ACCEPTED",
+      "conservation": {
+        "iucn": {
+          "value": "LC",
+          "source": "https://doi.org/10.15468/0qnb58",
+          "version": "GBIF IUCN Red List archive"
+        }
+      }
+    },
+    {
+      "original": "Zonotrichia capensis",
+      "match_status": "existing_exact_registry_match",
+      "accepted": "Zonotrichia capensis",
+      "group": "Aves",
+      "gbif_key": 5231103,
+      "taxonomy_status": "ACCEPTED",
+      "conservation": {
+        "iucn": {
+          "value": "LC",
+          "source": "https://doi.org/10.15468/0qnb58",
+          "version": "GBIF IUCN Red List archive"
+        }
+      }
+    }
+  ]
+}
