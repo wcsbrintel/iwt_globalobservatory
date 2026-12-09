@@ -92,3 +92,14 @@ test('combined occurrence totals retain separate documents for source selection 
     ['osint-row','ibama-b']);
   assert.equal(view.uniqueEvents(official.slice(0, 1))[0].id, 'semil-a');
 });
+
+test('verifies and reads gzip annual files alongside plain JSON files', async () => {
+  const {gzipSync} = require('node:zlib');
+  const f = fixture({2025:[notice('plain',2025)],2026:[notice('compressed',2026)]});
+  const file = 'semil-2026.json';
+  f.batches[file] = JSON.stringify({gzip:gzipSync(f.batches[file]).toString('base64')});
+  Object.assign(f.manifest.years[1], {encoding:'gzip-base64', sha256:createHash('sha256').update(f.batches[file]).digest('hex')});
+  assert.deepEqual((await f.loader.loadSource(url)).records.map(r => r.id), ['plain','compressed']);
+  f.batches[file] += ' ';
+  await assert.rejects(official.sourceLoader(f.fetcher).loadSource(url), /checksum mismatch/i);
+});

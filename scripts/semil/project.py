@@ -1,5 +1,7 @@
 """Generate a public-use SEMIL projection from explicitly approved audit rows."""
 import argparse
+import base64
+import gzip
 import csv
 import hashlib
 import json
@@ -65,6 +67,7 @@ def main():
     parser = argparse.ArgumentParser(description=__doc__)
     for name in ('audit', 'approvals', 'output'):
         parser.add_argument(name, type=Path)
+    parser.add_argument('--compress', action='store_true', help='Store annual JSON in a gzip/base64 envelope')
     args = parser.parse_args()
     approval = approved_notices(args.approvals)
     if args.output.exists() and any(args.output.iterdir()):
@@ -86,9 +89,15 @@ def main():
     entries = []
     for year, approved in sorted(per_year.items()):
         path = args.output / f'semil-{year}.json'
-        write_json(path, {'schema_version':1, 'institution':'SEMIL-SP', 'year':year, 'records':approved})
-        entries.append({'year':year, 'file':path.name, 'records':len(approved),
-                        'sha256':hashlib.sha256(path.read_bytes()).hexdigest()})
+        batch = {'schema_version':1, 'institution':'SEMIL-SP', 'year':year, 'records':approved}
+        entry = {'year':year, 'file':path.name, 'records':len(approved)}
+        if args.compress:
+            contents = json.dumps(batch, ensure_ascii=False, separators=(',', ':')).encode()
+            batch = {'gzip': base64.b64encode(gzip.compress(contents, mtime=0)).decode('ascii')}
+            entry['encoding'] = 'gzip-base64'
+        write_json(path, batch)
+        entry['sha256'] = hashlib.sha256(path.read_bytes()).hexdigest()
+        entries.append(entry)
     write_json(args.output/'manifest.json', {'schema_version':1, 'institution':'SEMIL-SP',
         'unit':'administrative_infraction_notice', 'status':'published', 'records':len(rows),
         'years':entries, 'sources':[AUTO, ITEM]})
