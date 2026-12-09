@@ -12,7 +12,7 @@
     "changed": 10,
     "conservation": {
       "iucn": 226,
-      "cites": 81,
+      "cites": 119,
       "cms": 4
     },
     "all3": 1,
@@ -20,7 +20,9 @@
     "group_review": 23,
     "genus_only": 3,
     "domestic_review": 7,
-    "direct_cms_2026": 4
+    "direct_cms_2026": 4,
+    "direct_cites_2026": 73,
+    "cites_confirmed_exclusions": 4
   },
   "records": [
     {
@@ -39,7 +41,19 @@
       "group": null,
       "gbif_key": null,
       "taxonomy_status": null,
-      "conservation": null
+      "conservation": {
+        "cites": {
+          "values": [
+            "II"
+          ],
+          "source": "https://cites.org/eng/app/appendices.php?gtranslate=ru",
+          "reference": "Order-level Psittaciformes spp. Appendix II, excluding Appendix I taxa and four named exclusions",
+          "effective_from": "2026-03-05",
+          "checked_on": "2026-12-08",
+          "verification": "official_appendices_order_rule",
+          "scope_note": "Applies to source taxon name; independent accepted-name review remains necessary where pending."
+        }
+      }
     },
     {
       "original": "Agapornis fischeri",
@@ -53,6 +67,17 @@
           "value": "NT",
           "source": "https://doi.org/10.15468/0qnb58",
           "version": "GBIF IUCN Red List archive"
+        },
+        "cites": {
+          "values": [
+            "II"
+          ],
+          "source": "https://cites.org/eng/app/appendices.php?gtranslate=ru",
+          "reference": "Order-level Psittaciformes spp. Appendix II, excluding Appendix I taxa and four named exclusions",
+          "effective_from": "2026-03-05",
+          "checked_on": "2026-12-08",
+          "verification": "official_appendices_order_rule",
+          "scope_note": "Applies to source taxon name; independent accepted-name review remains necessary where pending."
         }
       }
     },
@@ -63,7 +88,19 @@
       "group": null,
       "gbif_key": null,
       "taxonomy_status": null,
-      "conservation": null
+      "conservation": {
+        "cites": {
+          "values": [
+            "II"
+          ],
+          "source": "https://cites.org/eng/app/appendices.php?gtranslate=ru",
+          "reference": "Order-level Psittaciformes spp. Appendix II, excluding Appendix I taxa and four named exclusions",
+          "effective_from": "2026-03-05",
+          "checked_on": "2026-12-08",
+          "verification": "official_appendices_order_rule",
+          "scope_note": "Applies to source taxon name; independent accepted-name review remains necessary where pending."
+        }
+      }
     },
     {
       "original": "Agapornis personatus",
@@ -82,9 +119,12 @@
           "values": [
             "II"
           ],
-          "source": "https://cites.org/eng/app/appendices.php",
-          "reference": "CITES Appendices(1).pdf, p. 32",
-          "verification": "Confirmed in official appendices supplied for audit"
+          "source": "https://cites.org/eng/app/appendices.php?gtranslate=ru",
+          "reference": "Order-level Psittaciformes spp. Appendix II, excluding Appendix I taxa and four named exclusions",
+          "effective_from": "2026-03-05",
+          "checked_on": "2026-12-08",
+          "verification": "official_appendices_order_rule",
+          "scope_note": "Applies to source taxon name; independent accepted-name review remains necessary where pending."
         }
       }
     },
@@ -100,6 +140,17 @@
           "value": "LC",
           "source": "https://doi.org/10.15468/0qnb58",
           "version": "GBIF IUCN Red List archive"
+        },
+        "cites": {
+          "values": [
+            "NC"
+          ],
+          "source": "https://cites.org/eng/app/appendices.php?gtranslate=ru",
+          "reference": "Psittaciformes spp. explicit exception",
+          "effective_from": "2026-03-05",
+          "checked_on": "2026-12-08",
+          "verification": "official_appendices_order_rule",
+          "scope_note": "Applies to source taxon name; independent accepted-name review remains necessary where pending."
         }
       }
     },
@@ -110,7 +161,19 @@
       "group": null,
       "gbif_key": null,
       "taxonomy_status": null,
-      "conservation": null
+      "conservation": {
+        "cites": {
+          "values": [
+            "II"
+          ],
+          "source": "https://cites.org/eng/app/appendices.php?gtranslate=ru",
+          "reference": "Order-level Psittaciformes spp. Appendix II, excluding Appendix I taxa and four named exclusions",
+          "effective_from": "2026-03-05",
+          "checked_on": "2026-12-08",
+          "verification": "official_appendices_order_rule",
+          "scope_note": "Applies to source taxon name; independent accepted-name review remains necessary where pending."
+        }
+      }
     },
     {
       "original": "Agelasticus thilius",
@@ -128,7 +191,19 @@
       "group": null,
       "gbif_key": null,
       "taxonomy_status": null,
-      "conservation": null
+      "conservation": {
+        "cites": {
+          "values": [
+            "II"
+          ],
+          "source": "https://cites.org/eng/app/appendices.php?gtranslate=ru",
+          "reference": "Order-level Psittaciformes spp. Appendix II, excluding Appendix I taxa and four named exclusions",
+          "effective_from": "2026-03-05",
+          "checked_on": "2026-12-08",
+          "verification": "official_appendices_order_rule",
+          "scope_note": "Applies to source taxon name; independent accepted-name review remains necessary where pending."
+        }
+      }
     },
     {
       "original": "Alouatta caraya",
@@ -188,9 +263,12 @@
           "values": [
             "II"
           ],
-          "source": "https://cites.org/eng/app/appendices.php",
-          "reference": "CITES Appendices(1).pdf, p. 32",
-          "verification": "Confirmed in official appendices supplied for audit"
+          "source": "https://cites.org/eng/app/appendices.php?gtranslate=ru",
+          "reference": "Order-level Psittaciformes spp. Appendix II, excluding Appendix I taxa and four named exclusions",
+          "effective_from": "2026-03-05",
+          "checked_on": "2026-12-08",
+          "verification": "official_appendices_order_rule",
+          "scope_note": "Applies to source taxon name; independent accepted-name review remains necessary where pending."
         }
       }
     },
@@ -211,9 +289,12 @@
           "values": [
             "II"
           ],
-          "source": "https://cites.org/eng/app/appendices.php",
-          "reference": "CITES Appendices(1).pdf, p. 32",
-          "verification": "Confirmed in official appendices supplied for audit"
+          "source": "https://cites.org/eng/app/appendices.php?gtranslate=ru",
+          "reference": "Order-level Psittaciformes spp. Appendix II, excluding Appendix I taxa and four named exclusions",
+          "effective_from": "2026-03-05",
+          "checked_on": "2026-12-08",
+          "verification": "official_appendices_order_rule",
+          "scope_note": "Applies to source taxon name; independent accepted-name review remains necessary where pending."
         }
       }
     },
@@ -229,6 +310,17 @@
           "value": "LC",
           "source": "https://doi.org/10.15468/0qnb58",
           "version": "GBIF IUCN Red List archive"
+        },
+        "cites": {
+          "values": [
+            "II"
+          ],
+          "source": "https://cites.org/eng/app/appendices.php?gtranslate=ru",
+          "reference": "Order-level Psittaciformes spp. Appendix II, excluding Appendix I taxa and four named exclusions",
+          "effective_from": "2026-03-05",
+          "checked_on": "2026-12-08",
+          "verification": "official_appendices_order_rule",
+          "scope_note": "Applies to source taxon name; independent accepted-name review remains necessary where pending."
         }
       }
     },
@@ -249,9 +341,12 @@
           "values": [
             "II"
           ],
-          "source": "https://cites.org/eng/app/appendices.php",
-          "reference": "CITES Appendices(1).pdf, p. 32",
-          "verification": "Confirmed in official appendices supplied for audit"
+          "source": "https://cites.org/eng/app/appendices.php?gtranslate=ru",
+          "reference": "Order-level Psittaciformes spp. Appendix II, excluding Appendix I taxa and four named exclusions",
+          "effective_from": "2026-03-05",
+          "checked_on": "2026-12-08",
+          "verification": "official_appendices_order_rule",
+          "scope_note": "Applies to source taxon name; independent accepted-name review remains necessary where pending."
         }
       }
     },
@@ -272,9 +367,12 @@
           "values": [
             "II"
           ],
-          "source": "https://cites.org/eng/app/appendices.php",
-          "reference": "CITES Appendices(1).pdf, p. 32",
-          "verification": "Confirmed in official appendices supplied for audit"
+          "source": "https://cites.org/eng/app/appendices.php?gtranslate=ru",
+          "reference": "Order-level Psittaciformes spp. Appendix II, excluding Appendix I taxa and four named exclusions",
+          "effective_from": "2026-03-05",
+          "checked_on": "2026-12-08",
+          "verification": "official_appendices_order_rule",
+          "scope_note": "Applies to source taxon name; independent accepted-name review remains necessary where pending."
         }
       }
     },
@@ -285,7 +383,19 @@
       "group": null,
       "gbif_key": null,
       "taxonomy_status": null,
-      "conservation": null
+      "conservation": {
+        "cites": {
+          "values": [
+            "I"
+          ],
+          "source": "https://cites.org/eng/app/appendices.php?gtranslate=ru",
+          "reference": "Explicit Appendix I taxon listing",
+          "effective_from": "2026-03-05",
+          "checked_on": "2026-12-08",
+          "verification": "official_appendices_order_rule",
+          "scope_note": "Applies to source taxon name; independent accepted-name review remains necessary where pending."
+        }
+      }
     },
     {
       "original": "Amazona brasiliensis",
@@ -299,6 +409,17 @@
           "value": "NT",
           "source": "https://doi.org/10.15468/0qnb58",
           "version": "GBIF IUCN Red List archive"
+        },
+        "cites": {
+          "values": [
+            "I"
+          ],
+          "source": "https://cites.org/eng/app/appendices.php?gtranslate=ru",
+          "reference": "Explicit Appendix I taxon listing",
+          "effective_from": "2026-03-05",
+          "checked_on": "2026-12-08",
+          "verification": "official_appendices_order_rule",
+          "scope_note": "Applies to source taxon name; independent accepted-name review remains necessary where pending."
         }
       }
     },
@@ -309,7 +430,19 @@
       "group": null,
       "gbif_key": null,
       "taxonomy_status": null,
-      "conservation": null
+      "conservation": {
+        "cites": {
+          "values": [
+            "II"
+          ],
+          "source": "https://cites.org/eng/app/appendices.php?gtranslate=ru",
+          "reference": "Order-level Psittaciformes spp. Appendix II, excluding Appendix I taxa and four named exclusions",
+          "effective_from": "2026-03-05",
+          "checked_on": "2026-12-08",
+          "verification": "official_appendices_order_rule",
+          "scope_note": "Applies to source taxon name; independent accepted-name review remains necessary where pending."
+        }
+      }
     },
     {
       "original": "Amazona farinosa",
@@ -328,9 +461,12 @@
           "values": [
             "II"
           ],
-          "source": "https://cites.org/eng/app/appendices.php",
-          "reference": "CITES Appendices(1).pdf, p. 32",
-          "verification": "Confirmed in official appendices supplied for audit"
+          "source": "https://cites.org/eng/app/appendices.php?gtranslate=ru",
+          "reference": "Order-level Psittaciformes spp. Appendix II, excluding Appendix I taxa and four named exclusions",
+          "effective_from": "2026-03-05",
+          "checked_on": "2026-12-08",
+          "verification": "official_appendices_order_rule",
+          "scope_note": "Applies to source taxon name; independent accepted-name review remains necessary where pending."
         }
       }
     },
@@ -351,9 +487,12 @@
           "values": [
             "II"
           ],
-          "source": "https://cites.org/eng/app/appendices.php",
-          "reference": "CITES Appendices(1).pdf, p. 32",
-          "verification": "Confirmed in official appendices supplied for audit"
+          "source": "https://cites.org/eng/app/appendices.php?gtranslate=ru",
+          "reference": "Order-level Psittaciformes spp. Appendix II, excluding Appendix I taxa and four named exclusions",
+          "effective_from": "2026-03-05",
+          "checked_on": "2026-12-08",
+          "verification": "official_appendices_order_rule",
+          "scope_note": "Applies to source taxon name; independent accepted-name review remains necessary where pending."
         }
       }
     },
@@ -374,9 +513,12 @@
           "values": [
             "II"
           ],
-          "source": "https://cites.org/eng/app/appendices.php",
-          "reference": "CITES Appendices(1).pdf, p. 32",
-          "verification": "Confirmed in official appendices supplied for audit"
+          "source": "https://cites.org/eng/app/appendices.php?gtranslate=ru",
+          "reference": "Order-level Psittaciformes spp. Appendix II, excluding Appendix I taxa and four named exclusions",
+          "effective_from": "2026-03-05",
+          "checked_on": "2026-12-08",
+          "verification": "official_appendices_order_rule",
+          "scope_note": "Applies to source taxon name; independent accepted-name review remains necessary where pending."
         }
       }
     },
@@ -392,6 +534,17 @@
           "value": "VU",
           "source": "https://doi.org/10.15468/0qnb58",
           "version": "GBIF IUCN Red List archive"
+        },
+        "cites": {
+          "values": [
+            "I"
+          ],
+          "source": "https://cites.org/eng/app/appendices.php?gtranslate=ru",
+          "reference": "Explicit Appendix I taxon listing",
+          "effective_from": "2026-03-05",
+          "checked_on": "2026-12-08",
+          "verification": "official_appendices_order_rule",
+          "scope_note": "Applies to source taxon name; independent accepted-name review remains necessary where pending."
         }
       }
     },
@@ -412,9 +565,12 @@
           "values": [
             "I"
           ],
-          "source": "https://cites.org/eng/app/appendices.php",
-          "reference": "CITES Appendices(1).pdf, p. 33",
-          "verification": "Confirmed in official appendices supplied for audit"
+          "source": "https://cites.org/eng/app/appendices.php?gtranslate=ru",
+          "reference": "Explicit Appendix I taxon listing",
+          "effective_from": "2026-03-05",
+          "checked_on": "2026-12-08",
+          "verification": "official_appendices_order_rule",
+          "scope_note": "Applies to source taxon name; independent accepted-name review remains necessary where pending."
         }
       }
     },
@@ -435,6 +591,17 @@
           "effective_from": "2026-06-27",
           "checked_on": "2026-12-08",
           "verification": "explicit_species_listing"
+        },
+        "cites": {
+          "values": [
+            "I"
+          ],
+          "source": "https://cites.org/eng/app/appendices.php?gtranslate=ru",
+          "reference": "Explicit Appendix I taxon listing",
+          "effective_from": "2026-03-05",
+          "checked_on": "2026-12-08",
+          "verification": "official_appendices_order_rule",
+          "scope_note": "Applies to source taxon name; independent accepted-name review remains necessary where pending."
         }
       },
       "cms_name_verification": "explicit_species_name_in_official_appendices"
@@ -456,9 +623,12 @@
           "values": [
             "I"
           ],
-          "source": "https://cites.org/eng/app/appendices.php",
-          "reference": "CITES Appendices(1).pdf, p. 33",
-          "verification": "Confirmed in official appendices supplied for audit"
+          "source": "https://cites.org/eng/app/appendices.php?gtranslate=ru",
+          "reference": "Explicit Appendix I taxon listing",
+          "effective_from": "2026-03-05",
+          "checked_on": "2026-12-08",
+          "verification": "official_appendices_order_rule",
+          "scope_note": "Applies to source taxon name; independent accepted-name review remains necessary where pending."
         }
       }
     },
@@ -547,12 +717,14 @@
         },
         "cites": {
           "values": [
-            "I",
-            "II"
+            "I"
           ],
-          "source": "https://cites.org/eng/app/appendices.php",
-          "reference": "CITES Appendices(1).pdf, p. 32, 33",
-          "verification": "Confirmed in official appendices supplied for audit"
+          "source": "https://cites.org/eng/app/appendices.php?gtranslate=ru",
+          "reference": "Explicit Appendix I taxon listing",
+          "effective_from": "2026-03-05",
+          "checked_on": "2026-12-08",
+          "verification": "official_appendices_order_rule",
+          "scope_note": "Applies to source taxon name; independent accepted-name review remains necessary where pending."
         }
       }
     },
@@ -614,7 +786,19 @@
       "group": null,
       "gbif_key": null,
       "taxonomy_status": null,
-      "conservation": null
+      "conservation": {
+        "cites": {
+          "values": [
+            "I"
+          ],
+          "source": "https://cites.org/eng/app/appendices.php?gtranslate=ru",
+          "reference": "Explicit Appendix I taxon listing",
+          "effective_from": "2026-03-05",
+          "checked_on": "2026-12-08",
+          "verification": "official_appendices_order_rule",
+          "scope_note": "Applies to source taxon name; independent accepted-name review remains necessary where pending."
+        }
+      }
     },
     {
       "original": "Ara ararauna",
@@ -633,9 +817,12 @@
           "values": [
             "II"
           ],
-          "source": "https://cites.org/eng/app/appendices.php",
-          "reference": "CITES Appendices(1).pdf, p. 32",
-          "verification": "Confirmed in official appendices supplied for audit"
+          "source": "https://cites.org/eng/app/appendices.php?gtranslate=ru",
+          "reference": "Order-level Psittaciformes spp. Appendix II, excluding Appendix I taxa and four named exclusions",
+          "effective_from": "2026-03-05",
+          "checked_on": "2026-12-08",
+          "verification": "official_appendices_order_rule",
+          "scope_note": "Applies to source taxon name; independent accepted-name review remains necessary where pending."
         }
       }
     },
@@ -666,9 +853,12 @@
           "values": [
             "II"
           ],
-          "source": "https://cites.org/eng/app/appendices.php",
-          "reference": "CITES Appendices(1).pdf, p. 32",
-          "verification": "Confirmed in official appendices supplied for audit"
+          "source": "https://cites.org/eng/app/appendices.php?gtranslate=ru",
+          "reference": "Order-level Psittaciformes spp. Appendix II, excluding Appendix I taxa and four named exclusions",
+          "effective_from": "2026-03-05",
+          "checked_on": "2026-12-08",
+          "verification": "official_appendices_order_rule",
+          "scope_note": "Applies to source taxon name; independent accepted-name review remains necessary where pending."
         }
       }
     },
@@ -689,9 +879,12 @@
           "values": [
             "I"
           ],
-          "source": "https://cites.org/eng/app/appendices.php",
-          "reference": "CITES Appendices(1).pdf, p. 33",
-          "verification": "Confirmed in official appendices supplied for audit"
+          "source": "https://cites.org/eng/app/appendices.php?gtranslate=ru",
+          "reference": "Explicit Appendix I taxon listing",
+          "effective_from": "2026-03-05",
+          "checked_on": "2026-12-08",
+          "verification": "official_appendices_order_rule",
+          "scope_note": "Applies to source taxon name; independent accepted-name review remains necessary where pending."
         }
       }
     },
@@ -717,7 +910,19 @@
       "group": null,
       "gbif_key": null,
       "taxonomy_status": null,
-      "conservation": null
+      "conservation": {
+        "cites": {
+          "values": [
+            "II"
+          ],
+          "source": "https://cites.org/eng/app/appendices.php?gtranslate=ru",
+          "reference": "Order-level Psittaciformes spp. Appendix II, excluding Appendix I taxa and four named exclusions",
+          "effective_from": "2026-03-05",
+          "checked_on": "2026-12-08",
+          "verification": "official_appendices_order_rule",
+          "scope_note": "Applies to source taxon name; independent accepted-name review remains necessary where pending."
+        }
+      }
     },
     {
       "original": "Aratinga canicularis",
@@ -731,6 +936,17 @@
           "value": "VU",
           "source": "https://doi.org/10.15468/0qnb58",
           "version": "GBIF IUCN Red List archive"
+        },
+        "cites": {
+          "values": [
+            "II"
+          ],
+          "source": "https://cites.org/eng/app/appendices.php?gtranslate=ru",
+          "reference": "Order-level Psittaciformes spp. Appendix II, excluding Appendix I taxa and four named exclusions",
+          "effective_from": "2026-03-05",
+          "checked_on": "2026-12-08",
+          "verification": "official_appendices_order_rule",
+          "scope_note": "Applies to source taxon name; independent accepted-name review remains necessary where pending."
         }
       },
       "taxonomy_source": "https://github.com/wcsbrintel/iwt_globalobservatory/blob/ibama-data/ibama-fauna/species-registry.json"
@@ -747,9 +963,12 @@
           "values": [
             "II"
           ],
-          "source": "https://cites.org/eng/app/appendices.php",
-          "reference": "CITES Appendices(1).pdf, p. 32",
-          "verification": "Confirmed in official appendices supplied for audit"
+          "source": "https://cites.org/eng/app/appendices.php?gtranslate=ru",
+          "reference": "Order-level Psittaciformes spp. Appendix II, excluding Appendix I taxa and four named exclusions",
+          "effective_from": "2026-03-05",
+          "checked_on": "2026-12-08",
+          "verification": "official_appendices_order_rule",
+          "scope_note": "Applies to source taxon name; independent accepted-name review remains necessary where pending."
         }
       }
     },
@@ -765,6 +984,17 @@
           "value": "NT",
           "source": "https://doi.org/10.15468/0qnb58",
           "version": "GBIF IUCN Red List archive"
+        },
+        "cites": {
+          "values": [
+            "II"
+          ],
+          "source": "https://cites.org/eng/app/appendices.php?gtranslate=ru",
+          "reference": "Order-level Psittaciformes spp. Appendix II, excluding Appendix I taxa and four named exclusions",
+          "effective_from": "2026-03-05",
+          "checked_on": "2026-12-08",
+          "verification": "official_appendices_order_rule",
+          "scope_note": "Applies to source taxon name; independent accepted-name review remains necessary where pending."
         }
       },
       "taxonomy_source": "https://github.com/wcsbrintel/iwt_globalobservatory/blob/ibama-data/ibama-fauna/species-registry.json"
@@ -786,9 +1016,12 @@
           "values": [
             "II"
           ],
-          "source": "https://cites.org/eng/app/appendices.php",
-          "reference": "CITES Appendices(1).pdf, p. 32",
-          "verification": "Confirmed in official appendices supplied for audit"
+          "source": "https://cites.org/eng/app/appendices.php?gtranslate=ru",
+          "reference": "Order-level Psittaciformes spp. Appendix II, excluding Appendix I taxa and four named exclusions",
+          "effective_from": "2026-03-05",
+          "checked_on": "2026-12-08",
+          "verification": "official_appendices_order_rule",
+          "scope_note": "Applies to source taxon name; independent accepted-name review remains necessary where pending."
         }
       }
     },
@@ -799,7 +1032,19 @@
       "group": null,
       "gbif_key": null,
       "taxonomy_status": null,
-      "conservation": null
+      "conservation": {
+        "cites": {
+          "values": [
+            "II"
+          ],
+          "source": "https://cites.org/eng/app/appendices.php?gtranslate=ru",
+          "reference": "Order-level Psittaciformes spp. Appendix II, excluding Appendix I taxa and four named exclusions",
+          "effective_from": "2026-03-05",
+          "checked_on": "2026-12-08",
+          "verification": "official_appendices_order_rule",
+          "scope_note": "Applies to source taxon name; independent accepted-name review remains necessary where pending."
+        }
+      }
     },
     {
       "original": "Aratinga solstitialis",
@@ -818,9 +1063,12 @@
           "values": [
             "II"
           ],
-          "source": "https://cites.org/eng/app/appendices.php",
-          "reference": "CITES Appendices(1).pdf, p. 32",
-          "verification": "Confirmed in official appendices supplied for audit"
+          "source": "https://cites.org/eng/app/appendices.php?gtranslate=ru",
+          "reference": "Order-level Psittaciformes spp. Appendix II, excluding Appendix I taxa and four named exclusions",
+          "effective_from": "2026-03-05",
+          "checked_on": "2026-12-08",
+          "verification": "official_appendices_order_rule",
+          "scope_note": "Applies to source taxon name; independent accepted-name review remains necessary where pending."
         }
       }
     },
@@ -1121,9 +1369,12 @@
           "values": [
             "II"
           ],
-          "source": "https://cites.org/eng/app/appendices.php",
-          "reference": "CITES Appendices(1).pdf, p. 32",
-          "verification": "Confirmed in official appendices supplied for audit"
+          "source": "https://cites.org/eng/app/appendices.php?gtranslate=ru",
+          "reference": "Order-level Psittaciformes spp. Appendix II, excluding Appendix I taxa and four named exclusions",
+          "effective_from": "2026-03-05",
+          "checked_on": "2026-12-08",
+          "verification": "official_appendices_order_rule",
+          "scope_note": "Applies to source taxon name; independent accepted-name review remains necessary where pending."
         }
       }
     },
@@ -1134,7 +1385,19 @@
       "group": null,
       "gbif_key": null,
       "taxonomy_status": null,
-      "conservation": null
+      "conservation": {
+        "cites": {
+          "values": [
+            "II"
+          ],
+          "source": "https://cites.org/eng/app/appendices.php?gtranslate=ru",
+          "reference": "Order-level Psittaciformes spp. Appendix II, excluding Appendix I taxa and four named exclusions",
+          "effective_from": "2026-03-05",
+          "checked_on": "2026-12-08",
+          "verification": "official_appendices_order_rule",
+          "scope_note": "Applies to source taxon name; independent accepted-name review remains necessary where pending."
+        }
+      }
     },
     {
       "original": "Brotogeris pyrrhoptera",
@@ -1153,6 +1416,17 @@
           "effective_from": "2026-06-27",
           "checked_on": "2026-12-08",
           "verification": "explicit_species_listing"
+        },
+        "cites": {
+          "values": [
+            "II"
+          ],
+          "source": "https://cites.org/eng/app/appendices.php?gtranslate=ru",
+          "reference": "Order-level Psittaciformes spp. Appendix II, excluding Appendix I taxa and four named exclusions",
+          "effective_from": "2026-03-05",
+          "checked_on": "2026-12-08",
+          "verification": "official_appendices_order_rule",
+          "scope_note": "Applies to source taxon name; independent accepted-name review remains necessary where pending."
         }
       },
       "cms_name_verification": "explicit_species_name_in_official_appendices"
@@ -1174,9 +1448,12 @@
           "values": [
             "II"
           ],
-          "source": "https://cites.org/eng/app/appendices.php",
-          "reference": "CITES Appendices(1).pdf, p. 32",
-          "verification": "Confirmed in official appendices supplied for audit"
+          "source": "https://cites.org/eng/app/appendices.php?gtranslate=ru",
+          "reference": "Order-level Psittaciformes spp. Appendix II, excluding Appendix I taxa and four named exclusions",
+          "effective_from": "2026-03-05",
+          "checked_on": "2026-12-08",
+          "verification": "official_appendices_order_rule",
+          "scope_note": "Applies to source taxon name; independent accepted-name review remains necessary where pending."
         }
       }
     },
@@ -2457,9 +2734,12 @@
           "values": [
             "II"
           ],
-          "source": "https://cites.org/eng/app/appendices.php",
-          "reference": "CITES Appendices(1).pdf, p. 32",
-          "verification": "Confirmed in official appendices supplied for audit"
+          "source": "https://cites.org/eng/app/appendices.php?gtranslate=ru",
+          "reference": "Order-level Psittaciformes spp. Appendix II, excluding Appendix I taxa and four named exclusions",
+          "effective_from": "2026-03-05",
+          "checked_on": "2026-12-08",
+          "verification": "official_appendices_order_rule",
+          "scope_note": "Applies to source taxon name; independent accepted-name review remains necessary where pending."
         }
       }
     },
@@ -2546,9 +2826,12 @@
           "values": [
             "II"
           ],
-          "source": "https://cites.org/eng/app/appendices.php",
-          "reference": "CITES Appendices(1).pdf, p. 32",
-          "verification": "Confirmed in official appendices supplied for audit"
+          "source": "https://cites.org/eng/app/appendices.php?gtranslate=ru",
+          "reference": "Order-level Psittaciformes spp. Appendix II, excluding Appendix I taxa and four named exclusions",
+          "effective_from": "2026-03-05",
+          "checked_on": "2026-12-08",
+          "verification": "official_appendices_order_rule",
+          "scope_note": "Applies to source taxon name; independent accepted-name review remains necessary where pending."
         }
       }
     },
@@ -2918,9 +3201,12 @@
           "values": [
             "II"
           ],
-          "source": "https://cites.org/eng/app/appendices.php",
-          "reference": "CITES Appendices(1).pdf, p. 32",
-          "verification": "Confirmed in official appendices supplied for audit"
+          "source": "https://cites.org/eng/app/appendices.php?gtranslate=ru",
+          "reference": "Order-level Psittaciformes spp. Appendix II, excluding Appendix I taxa and four named exclusions",
+          "effective_from": "2026-03-05",
+          "checked_on": "2026-12-08",
+          "verification": "official_appendices_order_rule",
+          "scope_note": "Applies to source taxon name; independent accepted-name review remains necessary where pending."
         }
       }
     },
@@ -2931,7 +3217,19 @@
       "group": null,
       "gbif_key": null,
       "taxonomy_status": null,
-      "conservation": null
+      "conservation": {
+        "cites": {
+          "values": [
+            "II"
+          ],
+          "source": "https://cites.org/eng/app/appendices.php?gtranslate=ru",
+          "reference": "Order-level Psittaciformes spp. Appendix II, excluding Appendix I taxa and four named exclusions",
+          "effective_from": "2026-03-05",
+          "checked_on": "2026-12-08",
+          "verification": "official_appendices_order_rule",
+          "scope_note": "Applies to source taxon name; independent accepted-name review remains necessary where pending."
+        }
+      }
     },
     {
       "original": "Eurytium limosum",
@@ -2968,7 +3266,19 @@
       "group": null,
       "gbif_key": null,
       "taxonomy_status": null,
-      "conservation": null
+      "conservation": {
+        "cites": {
+          "values": [
+            "II"
+          ],
+          "source": "https://cites.org/eng/app/appendices.php?gtranslate=ru",
+          "reference": "Order-level Psittaciformes spp. Appendix II, excluding Appendix I taxa and four named exclusions",
+          "effective_from": "2026-03-05",
+          "checked_on": "2026-12-08",
+          "verification": "official_appendices_order_rule",
+          "scope_note": "Applies to source taxon name; independent accepted-name review remains necessary where pending."
+        }
+      }
     },
     {
       "original": "Forpus xanthopterygius",
@@ -2987,9 +3297,12 @@
           "values": [
             "II"
           ],
-          "source": "https://cites.org/eng/app/appendices.php",
-          "reference": "CITES Appendices(1).pdf, p. 32",
-          "verification": "Confirmed in official appendices supplied for audit"
+          "source": "https://cites.org/eng/app/appendices.php?gtranslate=ru",
+          "reference": "Order-level Psittaciformes spp. Appendix II, excluding Appendix I taxa and four named exclusions",
+          "effective_from": "2026-03-05",
+          "checked_on": "2026-12-08",
+          "verification": "official_appendices_order_rule",
+          "scope_note": "Applies to source taxon name; independent accepted-name review remains necessary where pending."
         }
       }
     },
@@ -3123,9 +3436,12 @@
           "values": [
             "II"
           ],
-          "source": "https://cites.org/eng/app/appendices.php",
-          "reference": "CITES Appendices(1).pdf, p. 32",
-          "verification": "Confirmed in official appendices supplied for audit"
+          "source": "https://cites.org/eng/app/appendices.php?gtranslate=ru",
+          "reference": "Order-level Psittaciformes spp. Appendix II, excluding Appendix I taxa and four named exclusions",
+          "effective_from": "2026-03-05",
+          "checked_on": "2026-12-08",
+          "verification": "official_appendices_order_rule",
+          "scope_note": "Applies to source taxon name; independent accepted-name review remains necessary where pending."
         }
       }
     },
@@ -3752,6 +4068,17 @@
           "value": "LC",
           "source": "https://doi.org/10.15468/0qnb58",
           "version": "GBIF IUCN Red List archive"
+        },
+        "cites": {
+          "values": [
+            "NC"
+          ],
+          "source": "https://cites.org/eng/app/appendices.php?gtranslate=ru",
+          "reference": "Psittaciformes spp. explicit exception",
+          "effective_from": "2026-03-05",
+          "checked_on": "2026-12-08",
+          "verification": "official_appendices_order_rule",
+          "scope_note": "Applies to source taxon name; independent accepted-name review remains necessary where pending."
         }
       }
     },
@@ -3947,9 +4274,12 @@
           "values": [
             "II"
           ],
-          "source": "https://cites.org/eng/app/appendices.php",
-          "reference": "CITES Appendices(1).pdf, p. 32",
-          "verification": "Confirmed in official appendices supplied for audit"
+          "source": "https://cites.org/eng/app/appendices.php?gtranslate=ru",
+          "reference": "Order-level Psittaciformes spp. Appendix II, excluding Appendix I taxa and four named exclusions",
+          "effective_from": "2026-03-05",
+          "checked_on": "2026-12-08",
+          "verification": "official_appendices_order_rule",
+          "scope_note": "Applies to source taxon name; independent accepted-name review remains necessary where pending."
         }
       }
     },
@@ -4049,6 +4379,17 @@
           "value": "LC",
           "source": "https://doi.org/10.15468/0qnb58",
           "version": "GBIF IUCN Red List archive"
+        },
+        "cites": {
+          "values": [
+            "NC"
+          ],
+          "source": "https://cites.org/eng/app/appendices.php?gtranslate=ru",
+          "reference": "Psittaciformes spp. explicit exception",
+          "effective_from": "2026-03-05",
+          "checked_on": "2026-12-08",
+          "verification": "official_appendices_order_rule",
+          "scope_note": "Applies to source taxon name; independent accepted-name review remains necessary where pending."
         }
       }
     },
@@ -4103,9 +4444,12 @@
           "values": [
             "II"
           ],
-          "source": "https://cites.org/eng/app/appendices.php",
-          "reference": "CITES Appendices(1).pdf, p. 32",
-          "verification": "Confirmed in official appendices supplied for audit"
+          "source": "https://cites.org/eng/app/appendices.php?gtranslate=ru",
+          "reference": "Order-level Psittaciformes spp. Appendix II, excluding Appendix I taxa and four named exclusions",
+          "effective_from": "2026-03-05",
+          "checked_on": "2026-12-08",
+          "verification": "official_appendices_order_rule",
+          "scope_note": "Applies to source taxon name; independent accepted-name review remains necessary where pending."
         }
       }
     },
@@ -4488,7 +4832,19 @@
       "group": null,
       "gbif_key": null,
       "taxonomy_status": null,
-      "conservation": null
+      "conservation": {
+        "cites": {
+          "values": [
+            "I"
+          ],
+          "source": "https://cites.org/eng/app/appendices.php?gtranslate=ru",
+          "reference": "Explicit Appendix I taxon listing",
+          "effective_from": "2026-03-05",
+          "checked_on": "2026-12-08",
+          "verification": "official_appendices_order_rule",
+          "scope_note": "Applies to source taxon name; independent accepted-name review remains necessary where pending."
+        }
+      }
     },
     {
       "original": "Pionus chalcopterus",
@@ -4497,7 +4853,19 @@
       "group": null,
       "gbif_key": null,
       "taxonomy_status": null,
-      "conservation": null
+      "conservation": {
+        "cites": {
+          "values": [
+            "II"
+          ],
+          "source": "https://cites.org/eng/app/appendices.php?gtranslate=ru",
+          "reference": "Order-level Psittaciformes spp. Appendix II, excluding Appendix I taxa and four named exclusions",
+          "effective_from": "2026-03-05",
+          "checked_on": "2026-12-08",
+          "verification": "official_appendices_order_rule",
+          "scope_note": "Applies to source taxon name; independent accepted-name review remains necessary where pending."
+        }
+      }
     },
     {
       "original": "Pionus fuscus",
@@ -4516,9 +4884,12 @@
           "values": [
             "II"
           ],
-          "source": "https://cites.org/eng/app/appendices.php",
-          "reference": "CITES Appendices(1).pdf, p. 32",
-          "verification": "Confirmed in official appendices supplied for audit"
+          "source": "https://cites.org/eng/app/appendices.php?gtranslate=ru",
+          "reference": "Order-level Psittaciformes spp. Appendix II, excluding Appendix I taxa and four named exclusions",
+          "effective_from": "2026-03-05",
+          "checked_on": "2026-12-08",
+          "verification": "official_appendices_order_rule",
+          "scope_note": "Applies to source taxon name; independent accepted-name review remains necessary where pending."
         }
       }
     },
@@ -4539,9 +4910,12 @@
           "values": [
             "II"
           ],
-          "source": "https://cites.org/eng/app/appendices.php",
-          "reference": "CITES Appendices(1).pdf, p. 32",
-          "verification": "Confirmed in official appendices supplied for audit"
+          "source": "https://cites.org/eng/app/appendices.php?gtranslate=ru",
+          "reference": "Order-level Psittaciformes spp. Appendix II, excluding Appendix I taxa and four named exclusions",
+          "effective_from": "2026-03-05",
+          "checked_on": "2026-12-08",
+          "verification": "official_appendices_order_rule",
+          "scope_note": "Applies to source taxon name; independent accepted-name review remains necessary where pending."
         }
       }
     },
@@ -4562,9 +4936,12 @@
           "values": [
             "II"
           ],
-          "source": "https://cites.org/eng/app/appendices.php",
-          "reference": "CITES Appendices(1).pdf, p. 32",
-          "verification": "Confirmed in official appendices supplied for audit"
+          "source": "https://cites.org/eng/app/appendices.php?gtranslate=ru",
+          "reference": "Order-level Psittaciformes spp. Appendix II, excluding Appendix I taxa and four named exclusions",
+          "effective_from": "2026-03-05",
+          "checked_on": "2026-12-08",
+          "verification": "official_appendices_order_rule",
+          "scope_note": "Applies to source taxon name; independent accepted-name review remains necessary where pending."
         }
       }
     },
@@ -4575,7 +4952,19 @@
       "group": null,
       "gbif_key": null,
       "taxonomy_status": null,
-      "conservation": null
+      "conservation": {
+        "cites": {
+          "values": [
+            "II"
+          ],
+          "source": "https://cites.org/eng/app/appendices.php?gtranslate=ru",
+          "reference": "Order-level Psittaciformes spp. Appendix II, excluding Appendix I taxa and four named exclusions",
+          "effective_from": "2026-03-05",
+          "checked_on": "2026-12-08",
+          "verification": "official_appendices_order_rule",
+          "scope_note": "Applies to source taxon name; independent accepted-name review remains necessary where pending."
+        }
+      }
     },
     {
       "original": "Pionus sordidus",
@@ -4584,7 +4973,19 @@
       "group": null,
       "gbif_key": null,
       "taxonomy_status": null,
-      "conservation": null
+      "conservation": {
+        "cites": {
+          "values": [
+            "II"
+          ],
+          "source": "https://cites.org/eng/app/appendices.php?gtranslate=ru",
+          "reference": "Order-level Psittaciformes spp. Appendix II, excluding Appendix I taxa and four named exclusions",
+          "effective_from": "2026-03-05",
+          "checked_on": "2026-12-08",
+          "verification": "official_appendices_order_rule",
+          "scope_note": "Applies to source taxon name; independent accepted-name review remains necessary where pending."
+        }
+      }
     },
     {
       "original": "Pionus tumultuosus",
@@ -4593,7 +4994,19 @@
       "group": null,
       "gbif_key": null,
       "taxonomy_status": null,
-      "conservation": null
+      "conservation": {
+        "cites": {
+          "values": [
+            "II"
+          ],
+          "source": "https://cites.org/eng/app/appendices.php?gtranslate=ru",
+          "reference": "Order-level Psittaciformes spp. Appendix II, excluding Appendix I taxa and four named exclusions",
+          "effective_from": "2026-03-05",
+          "checked_on": "2026-12-08",
+          "verification": "official_appendices_order_rule",
+          "scope_note": "Applies to source taxon name; independent accepted-name review remains necessary where pending."
+        }
+      }
     },
     {
       "original": "Pipraeidea bonariensis",
@@ -4653,7 +5066,19 @@
       "group": null,
       "gbif_key": null,
       "taxonomy_status": null,
-      "conservation": null
+      "conservation": {
+        "cites": {
+          "values": [
+            "II"
+          ],
+          "source": "https://cites.org/eng/app/appendices.php?gtranslate=ru",
+          "reference": "Order-level Psittaciformes spp. Appendix II, excluding Appendix I taxa and four named exclusions",
+          "effective_from": "2026-03-05",
+          "checked_on": "2026-12-08",
+          "verification": "official_appendices_order_rule",
+          "scope_note": "Applies to source taxon name; independent accepted-name review remains necessary where pending."
+        }
+      }
     },
     {
       "original": "Platycercus eximius",
@@ -4672,9 +5097,12 @@
           "values": [
             "II"
           ],
-          "source": "https://cites.org/eng/app/appendices.php",
-          "reference": "CITES Appendices(1).pdf, p. 32",
-          "verification": "Confirmed in official appendices supplied for audit"
+          "source": "https://cites.org/eng/app/appendices.php?gtranslate=ru",
+          "reference": "Order-level Psittaciformes spp. Appendix II, excluding Appendix I taxa and four named exclusions",
+          "effective_from": "2026-03-05",
+          "checked_on": "2026-12-08",
+          "verification": "official_appendices_order_rule",
+          "scope_note": "Applies to source taxon name; independent accepted-name review remains necessary where pending."
         }
       }
     },
@@ -4685,7 +5113,19 @@
       "group": null,
       "gbif_key": null,
       "taxonomy_status": null,
-      "conservation": null
+      "conservation": {
+        "cites": {
+          "values": [
+            "II"
+          ],
+          "source": "https://cites.org/eng/app/appendices.php?gtranslate=ru",
+          "reference": "Order-level Psittaciformes spp. Appendix II, excluding Appendix I taxa and four named exclusions",
+          "effective_from": "2026-03-05",
+          "checked_on": "2026-12-08",
+          "verification": "official_appendices_order_rule",
+          "scope_note": "Applies to source taxon name; independent accepted-name review remains necessary where pending."
+        }
+      }
     },
     {
       "original": "Podocnemis erythrocephala",
@@ -4812,9 +5252,12 @@
           "values": [
             "I"
           ],
-          "source": "https://cites.org/eng/app/appendices.php",
-          "reference": "CITES Appendices(1).pdf, p. 34",
-          "verification": "Confirmed in official appendices supplied for audit"
+          "source": "https://cites.org/eng/app/appendices.php?gtranslate=ru",
+          "reference": "Explicit Appendix I taxon listing",
+          "effective_from": "2026-03-05",
+          "checked_on": "2026-12-08",
+          "verification": "official_appendices_order_rule",
+          "scope_note": "Applies to source taxon name; independent accepted-name review remains necessary where pending."
         }
       }
     },
@@ -4835,9 +5278,12 @@
           "values": [
             "I"
           ],
-          "source": "https://cites.org/eng/app/appendices.php",
-          "reference": "CITES Appendices(1).pdf, p. 34",
-          "verification": "Confirmed in official appendices supplied for audit"
+          "source": "https://cites.org/eng/app/appendices.php?gtranslate=ru",
+          "reference": "Explicit Appendix I taxon listing",
+          "effective_from": "2026-03-05",
+          "checked_on": "2026-12-08",
+          "verification": "official_appendices_order_rule",
+          "scope_note": "Applies to source taxon name; independent accepted-name review remains necessary where pending."
         }
       }
     },
@@ -4915,9 +5361,12 @@
           "values": [
             "II"
           ],
-          "source": "https://cites.org/eng/app/appendices.php",
-          "reference": "CITES Appendices(1).pdf, p. 32",
-          "verification": "Confirmed in official appendices supplied for audit"
+          "source": "https://cites.org/eng/app/appendices.php?gtranslate=ru",
+          "reference": "Order-level Psittaciformes spp. Appendix II, excluding Appendix I taxa and four named exclusions",
+          "effective_from": "2026-03-05",
+          "checked_on": "2026-12-08",
+          "verification": "official_appendices_order_rule",
+          "scope_note": "Applies to source taxon name; independent accepted-name review remains necessary where pending."
         }
       }
     },
@@ -4962,9 +5411,12 @@
           "values": [
             "II"
           ],
-          "source": "https://cites.org/eng/app/appendices.php",
-          "reference": "CITES Appendices(1).pdf, p. 32",
-          "verification": "Confirmed in official appendices supplied for audit"
+          "source": "https://cites.org/eng/app/appendices.php?gtranslate=ru",
+          "reference": "Order-level Psittaciformes spp. Appendix II, excluding Appendix I taxa and four named exclusions",
+          "effective_from": "2026-03-05",
+          "checked_on": "2026-12-08",
+          "verification": "official_appendices_order_rule",
+          "scope_note": "Applies to source taxon name; independent accepted-name review remains necessary where pending."
         }
       }
     },
@@ -4990,6 +5442,17 @@
           "source": "https://www.allaboutbirds.org/guide/Rose-ringed_Parakeet",
           "reference": "Categoria corroborada por Cornell Lab; referência IUCN de 2018: https://doi.org/10.2305/IUCN.UK.2018-2.RLTS.T22685441A132057695.en ; ano da avaliação atual não confirmado. Consulta: 2026-11-28.",
           "verification": "Documentary audit 2026-11-28"
+        },
+        "cites": {
+          "values": [
+            "NC"
+          ],
+          "source": "https://cites.org/eng/app/appendices.php?gtranslate=ru",
+          "reference": "Psittaciformes spp. explicit exception",
+          "effective_from": "2026-03-05",
+          "checked_on": "2026-12-08",
+          "verification": "official_appendices_order_rule",
+          "scope_note": "Applies to source taxon name; independent accepted-name review remains necessary where pending."
         }
       }
     },
@@ -5010,9 +5473,12 @@
           "values": [
             "I"
           ],
-          "source": "https://cites.org/eng/app/appendices.php",
-          "reference": "CITES Appendices(1).pdf, p. 34",
-          "verification": "Confirmed in official appendices supplied for audit"
+          "source": "https://cites.org/eng/app/appendices.php?gtranslate=ru",
+          "reference": "Explicit Appendix I taxon listing",
+          "effective_from": "2026-03-05",
+          "checked_on": "2026-12-08",
+          "verification": "official_appendices_order_rule",
+          "scope_note": "Applies to source taxon name; independent accepted-name review remains necessary where pending."
         }
       }
     },
@@ -5081,7 +5547,19 @@
       "group": null,
       "gbif_key": null,
       "taxonomy_status": null,
-      "conservation": null
+      "conservation": {
+        "cites": {
+          "values": [
+            "II"
+          ],
+          "source": "https://cites.org/eng/app/appendices.php?gtranslate=ru",
+          "reference": "Order-level Psittaciformes spp. Appendix II, excluding Appendix I taxa and four named exclusions",
+          "effective_from": "2026-03-05",
+          "checked_on": "2026-12-08",
+          "verification": "official_appendices_order_rule",
+          "scope_note": "Applies to source taxon name; independent accepted-name review remains necessary where pending."
+        }
+      }
     },
     {
       "original": "Pyrrhura albipectus",
@@ -5090,7 +5568,19 @@
       "group": null,
       "gbif_key": null,
       "taxonomy_status": null,
-      "conservation": null
+      "conservation": {
+        "cites": {
+          "values": [
+            "II"
+          ],
+          "source": "https://cites.org/eng/app/appendices.php?gtranslate=ru",
+          "reference": "Order-level Psittaciformes spp. Appendix II, excluding Appendix I taxa and four named exclusions",
+          "effective_from": "2026-03-05",
+          "checked_on": "2026-12-08",
+          "verification": "official_appendices_order_rule",
+          "scope_note": "Applies to source taxon name; independent accepted-name review remains necessary where pending."
+        }
+      }
     },
     {
       "original": "Pyrrhura calliptera",
@@ -5099,7 +5589,19 @@
       "group": null,
       "gbif_key": null,
       "taxonomy_status": null,
-      "conservation": null
+      "conservation": {
+        "cites": {
+          "values": [
+            "II"
+          ],
+          "source": "https://cites.org/eng/app/appendices.php?gtranslate=ru",
+          "reference": "Order-level Psittaciformes spp. Appendix II, excluding Appendix I taxa and four named exclusions",
+          "effective_from": "2026-03-05",
+          "checked_on": "2026-12-08",
+          "verification": "official_appendices_order_rule",
+          "scope_note": "Applies to source taxon name; independent accepted-name review remains necessary where pending."
+        }
+      }
     },
     {
       "original": "Pyrrhura frontalis",
@@ -5108,7 +5610,19 @@
       "group": null,
       "gbif_key": null,
       "taxonomy_status": null,
-      "conservation": null
+      "conservation": {
+        "cites": {
+          "values": [
+            "II"
+          ],
+          "source": "https://cites.org/eng/app/appendices.php?gtranslate=ru",
+          "reference": "Order-level Psittaciformes spp. Appendix II, excluding Appendix I taxa and four named exclusions",
+          "effective_from": "2026-03-05",
+          "checked_on": "2026-12-08",
+          "verification": "official_appendices_order_rule",
+          "scope_note": "Applies to source taxon name; independent accepted-name review remains necessary where pending."
+        }
+      }
     },
     {
       "original": "Pyrrhura perlata",
@@ -5117,7 +5631,19 @@
       "group": null,
       "gbif_key": null,
       "taxonomy_status": null,
-      "conservation": null
+      "conservation": {
+        "cites": {
+          "values": [
+            "II"
+          ],
+          "source": "https://cites.org/eng/app/appendices.php?gtranslate=ru",
+          "reference": "Order-level Psittaciformes spp. Appendix II, excluding Appendix I taxa and four named exclusions",
+          "effective_from": "2026-03-05",
+          "checked_on": "2026-12-08",
+          "verification": "official_appendices_order_rule",
+          "scope_note": "Applies to source taxon name; independent accepted-name review remains necessary where pending."
+        }
+      }
     },
     {
       "original": "Pyrrhura roseifrons",
@@ -5126,7 +5652,19 @@
       "group": null,
       "gbif_key": null,
       "taxonomy_status": null,
-      "conservation": null
+      "conservation": {
+        "cites": {
+          "values": [
+            "II"
+          ],
+          "source": "https://cites.org/eng/app/appendices.php?gtranslate=ru",
+          "reference": "Order-level Psittaciformes spp. Appendix II, excluding Appendix I taxa and four named exclusions",
+          "effective_from": "2026-03-05",
+          "checked_on": "2026-12-08",
+          "verification": "official_appendices_order_rule",
+          "scope_note": "Applies to source taxon name; independent accepted-name review remains necessary where pending."
+        }
+      }
     },
     {
       "original": "Quiscalus lugubris",
@@ -6699,7 +7237,19 @@
       "group": null,
       "gbif_key": null,
       "taxonomy_status": null,
-      "conservation": null
+      "conservation": {
+        "cites": {
+          "values": [
+            "II"
+          ],
+          "source": "https://cites.org/eng/app/appendices.php?gtranslate=ru",
+          "reference": "Order-level Psittaciformes spp. Appendix II, excluding Appendix I taxa and four named exclusions",
+          "effective_from": "2026-03-05",
+          "checked_on": "2026-12-08",
+          "verification": "official_appendices_order_rule",
+          "scope_note": "Applies to source taxon name; independent accepted-name review remains necessary where pending."
+        }
+      }
     },
     {
       "original": "Thlypopsis sordida",
@@ -7176,7 +7726,12 @@
       "priority": "https://www.speciesplus.net/species",
       "official": "https://cites.org/eng/app/appendices.php",
       "version_effective_from": "2026-03-05",
-      "status": "individual_reverification_pending"
+      "status": "partial_direct_verification_psittaciformes",
+      "source": "https://cites.org/eng/app/appendices.php?gtranslate=ru",
+      "unresolved_names": [
+        "Ara atwoodi",
+        "Psittacula eques"
+      ]
     },
     "cms": {
       "priority": "https://www.speciesplus.net/species",
