@@ -11,6 +11,7 @@ function validateManifest(manifest) {
   for (const entry of manifest.years) {
     if (!Number.isInteger(entry.year) || years.has(entry.year) ||
         !Number.isSafeInteger(entry.records) || entry.records < 0 ||
+        (entry.encoding !== undefined && entry.encoding !== 'gzip-base64') ||
         !/^[\w-]+\.json$/.test(entry.file) || files.has(entry.file) || !/^[a-f0-9]{64}$/.test(entry.sha256)) {
       throw Error('Invalid annual entry');
     }
@@ -102,7 +103,15 @@ function sourceLoader(fetcher = globalThis.fetch, limit = 16) {
       const actual = Array.from(new Uint8Array(await globalThis.crypto.subtle.digest('SHA-256', bytes)),
         value => value.toString(16).padStart(2, '0')).join('');
       if (actual !== entry.sha256) throw Error('Checksum mismatch ' + entry.year);
-      return validateBatch(JSON.parse(new TextDecoder().decode(bytes)), manifest, entry);
+      const payload = JSON.parse(new TextDecoder().decode(bytes));
+      if (entry.encoding === 'gzip-base64') {
+        if (typeof payload.gzip !== 'string') throw Error('Invalid compressed annual dataset');
+        if (typeof DecompressionStream !== 'function') throw Error('Gzip decompression unavailable');
+        const gzip = Uint8Array.from(atob(payload.gzip), byte => byte.charCodeAt(0));
+        const stream = new Blob([gzip]).stream().pipeThrough(new DecompressionStream('gzip'));
+        return validateBatch(await new Response(stream).json(), manifest, entry);
+      }
+      return validateBatch(payload, manifest, entry);
     });
   }
   async function loadSource(manifestUrl, {years = null, allowStaging = false} = {}) {
