@@ -41,9 +41,11 @@ function adapt(document, entry) {
     official: {reference: source},
     descriptions: {pt: document.legal_description_pt, en: document.description_en, es: document.description_es}
   };
-  const id = document.canonical_event_id;
+  const id = document.id;
   return {
-    id, case_id: id, institution: document.institution, sourceLabel: entry.labels, sourceType: 'ibama',
+    id, case_id: id, canonicalEventId: document.canonical_event_id,
+    documents: [{institution: document.institution, id, notice: p.notice, url: source}],
+    institution: document.institution, sourceLabel: entry.labels, sourceType: 'ibama',
     eligibilityStatus: document.eligibility_status, dateBasis: document.date_basis || 'notice',
     country: document.country || 'Brasil', uf: document.uf || '', year: date.slice(0, 4), day: date, date,
     groups: group, modeGroup: '', lat: document.latitude, lng: document.longitude, p,
@@ -76,23 +78,7 @@ function queue(force = false) {
     return records.map(row => ({row, entry}));
   })).then(sets => {
     if (token !== generation) return;
-    const records = new Map();
-    for (const {row, entry} of sets.flat()) {
-      const r = adapt(row, entry), prior = records.get(r.id);
-      if (!prior) {
-        r.documents = [{institution: r.institution, id: row.id, notice: r.p.notice, url: r.p.official.reference}];
-        records.set(r.id, r);
-        continue;
-      }
-      prior.documents.push({institution: r.institution, id: row.id, notice: r.p.notice, url: r.p.official.reference});
-      prior.groups = [...new Set(prior.groups.concat(r.groups))];
-      const taxa = new Map(prior.taxonEntries.map(e => [e.key, e]));
-      for (const taxon of r.taxonEntries) if (!taxa.has(taxon.key)) taxa.set(taxon.key, taxon);
-      prior.taxonEntries = [...taxa.values()];
-      prior.taxa = [...taxa.keys()];
-      prior.search += ' ' + r.search;
-    }
-    selectedRows = [...records.values()];
+    selectedRows = sets.flat().map(({row, entry}) => adapt(row, entry));
     window.IbamaFauna?.addOfficialOptions();
     if (sources.length) refresh();
   }).catch(error => {

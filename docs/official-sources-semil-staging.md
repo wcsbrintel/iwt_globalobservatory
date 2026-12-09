@@ -4,7 +4,7 @@ O seletor de instituições é compartilhado pelos modos mapa, globo e tela chei
 
 O carregador consulta o manifesto de uma instituição selecionada, solicita apenas os anos que intersectam o recorte e confere SHA-256, identificação da instituição, data, contagens e unicidade. Com o filtro “Todo o período”, consulta os anos do manifesto. Os arquivos anuais já verificados são reaproveitados dentro da sessão. O adaptador IBAMA mantém a leitura de seus arquivos legados, com os anos do manifesto nacional.
 
-O seletor encaminha os eventos das novas instituições para os componentes de pontos oficiais, cards, minicards, busca, filtros, KDE, gráficos, inteligência prospectiva e exportação. Documentos aprovados das novas instituições com o mesmo identificador canônico são exibidos em um único registro. O XLSX inclui registros filtrados sem coordenadas. A classificação oficial aparece como enquadramento legal. Datas, modais e rotas seguem os dados disponíveis na fonte.
+O seletor encaminha os eventos das novas instituições para os componentes de pontos oficiais, cards, minicards, busca, filtros, KDE, gráficos, inteligência prospectiva e exportação. Cada documento aprovado mantém o identificador e a consulta pela fonte. Documentos sobre a mesma ocorrência compartilham o identificador canônico usado nos totais consolidados. O XLSX inclui cada documento filtrado, o identificador canônico e os registros sem coordenadas. A classificação oficial aparece como enquadramento legal. Datas, modais e rotas seguem os dados disponíveis na fonte.
 
 ## Auditoria reproduzível
 

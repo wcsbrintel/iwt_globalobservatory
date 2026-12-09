@@ -76,3 +76,19 @@ test('registry requires localized labels and an identified manifest for publishe
   assert.deepEqual(official.validateRegistry({schema_version: 1, institutions}), institutions);
   assert.throws(() => official.validateRegistry({schema_version: 1, institutions:[{...institutions[0], status:'published'}]}));
 });
+
+test('combined occurrence totals retain separate documents for source selection and export', () => {
+  const vm = require('node:vm');
+  const fs = require('node:fs');
+  const window = {};
+  vm.runInNewContext(fs.readFileSync(require.resolve('../globe-data.js'), 'utf8'), {window});
+  const osint = [{id:'osint-row', case_id:'canonical', lat:1, lng:2}];
+  const official = [{id:'semil-a', canonicalEventId:'canonical', lat:1, lng:2},
+    {id:'ibama-b', lat:1, lng:2}, {id:'semil-b', canonicalEventId:'ibama-b', lat:1, lng:2}];
+  const view = window.GlobeData;
+  assert.deepEqual(Array.from(view.mappedRecords(osint, official), row => row.id),
+    ['osint-row','semil-a','ibama-b','semil-b']);
+  assert.deepEqual(Array.from(view.uniqueEvents(view.mappedRecords(osint, official)), row => row.id),
+    ['osint-row','ibama-b']);
+  assert.equal(view.uniqueEvents(official.slice(0, 1))[0].id, 'semil-a');
+});

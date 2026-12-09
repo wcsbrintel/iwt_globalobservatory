@@ -13,14 +13,14 @@ window.SeizureHotspots=(()=>{
  const get=id=>document.getElementById(id);
  const strings=()=>words[language()]||words.en;
 
- // Identical coordinates retain the full weight of distinct displayed records.
+ // Each distinct occurrence contributes once on its source layer.
  // Statistical eligibility is separate from spatial record density.
  function build(records){
   const coordinateCounts=new Map();
   let n=0,unmapped=0,duplicates=0;const ids=new Set();
   for(const e of records||[]){
    if(!window.GlobeData.valid(e)){unmapped++;continue;}
-   const id=e.id;if(id!=null){if(ids.has(id)){duplicates++;continue;}ids.add(id);}
+   const id=e.id!=null?(window.GlobeData.canonicalId?.(e)??e.id):null;if(id!=null){if(ids.has(id)){duplicates++;continue;}ids.add(id);}
    const key=e.lng+','+e.lat;
    const site=coordinateCounts.get(key);
    if(site)site.events+=1;

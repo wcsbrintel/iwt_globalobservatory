@@ -464,7 +464,7 @@ def main():
             if candidates:
                 summary['dedup']['cross_records'] += 1
                 for candidate in candidates:
-                    cross_file.write(json.dumps({'id': uid, **candidate}, ensure_ascii=False) + '\n')
+                    cross_file.write(json.dumps({'semil_id': uid, **candidate}, ensure_ascii=False) + '\n')
                     summary['dedup'][candidate['source'] + '_pairs'] += 1
             for field in ('NumeroAuto', 'idProcDet', 'NumeroBoletim'):
                 value = raw[field]
