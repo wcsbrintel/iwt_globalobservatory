@@ -7,12 +7,12 @@
   "conservation_sha": "8af04ad80859c8dd6a8d54a63ae66cbc55d832e0",
   "summary": {
     "names": 555,
-    "exact": 234,
-    "pending": 321,
-    "changed": 10,
+    "exact": 245,
+    "pending": 310,
+    "changed": 11,
     "conservation": {
-      "iucn": 226,
-      "cites": 170,
+      "iucn": 237,
+      "cites": 183,
       "cms": 4
     },
     "all3": 1,
@@ -22,17 +22,29 @@
     "domestic_review": 7,
     "direct_cms_2026": 4,
     "direct_cites_2026": 149,
-    "cites_confirmed_exclusions": 5
+    "cites_confirmed_exclusions": 5,
+    "public_col_page_matches": 11
   },
   "records": [
     {
       "original": "Aburria jacutinga",
-      "match_status": "pending",
-      "accepted": null,
-      "group": null,
+      "match_status": "catalogue_of_life_via_gbif_public_page",
+      "accepted": "Pipile jacutinga",
+      "group": "Aves",
       "gbif_key": null,
-      "taxonomy_status": null,
-      "conservation": null
+      "taxonomy_status": "SYNONYM",
+      "conservation": {
+        "iucn": {
+          "value": "EN",
+          "source": "https://www.gbif.org/taxon/6VKNP",
+          "verification": "IUCN category displayed by GBIF / Catalogue of Life; direct Red List assessment verification pending",
+          "checked_on": "2026-12-08",
+          "assessment": "https://doi.org/10.2305/IUCN.UK.2018-2.RLTS.T22678429A132049346.en"
+        }
+      },
+      "taxonomy_source": "https://www.gbif.org/pt/taxon/64B9D",
+      "taxonomy_col_key": "6VKNP",
+      "taxonomy_checked_on": "2026-12-08"
     },
     {
       "original": "Agapornis canus",
@@ -186,11 +198,11 @@
     },
     {
       "original": "Alipiopsitta xanthops",
-      "match_status": "pending",
-      "accepted": null,
-      "group": null,
+      "match_status": "catalogue_of_life_via_gbif_public_page",
+      "accepted": "Alipiopsitta xanthops",
+      "group": "Aves",
       "gbif_key": null,
-      "taxonomy_status": null,
+      "taxonomy_status": "ACCEPTED",
       "conservation": {
         "cites": {
           "values": [
@@ -202,8 +214,17 @@
           "checked_on": "2026-12-08",
           "verification": "official_appendices_order_rule",
           "scope_note": "Applies to source taxon name; independent accepted-name review remains necessary where pending."
+        },
+        "iucn": {
+          "value": "NT",
+          "source": "https://www.gbif.org/taxon/C3MD7",
+          "verification": "IUCN category displayed by GBIF / Catalogue of Life; direct Red List assessment verification pending",
+          "checked_on": "2026-12-08"
         }
-      }
+      },
+      "taxonomy_source": "https://www.gbif.org/taxon/C3MD7",
+      "taxonomy_col_key": "C3MD7",
+      "taxonomy_checked_on": "2026-12-08"
     },
     {
       "original": "Alouatta caraya",
@@ -1320,11 +1341,11 @@
     },
     {
       "original": "Athene cunicularia",
-      "match_status": "pending",
-      "accepted": null,
-      "group": null,
+      "match_status": "catalogue_of_life_via_gbif_public_page",
+      "accepted": "Athene cunicularia",
+      "group": "Aves",
       "gbif_key": null,
-      "taxonomy_status": null,
+      "taxonomy_status": "ACCEPTED",
       "conservation": {
         "cites": {
           "values": [
@@ -1336,8 +1357,17 @@
           "checked_on": "2026-12-08",
           "verification": "official_appendices_rule",
           "scope_note": "Independent taxonomic verification remains necessary where pending."
+        },
+        "iucn": {
+          "value": "LC",
+          "source": "https://www.gbif.org/taxon/5W7C4",
+          "verification": "IUCN category displayed by GBIF / Catalogue of Life; direct Red List assessment verification pending",
+          "checked_on": "2026-12-08"
         }
-      }
+      },
+      "taxonomy_source": "https://www.gbif.org/taxon/5W7C4",
+      "taxonomy_col_key": "5W7C4",
+      "taxonomy_checked_on": "2026-12-08"
     },
     {
       "original": "Atractus albuquerquei",
@@ -1383,9 +1413,10 @@
           "values": [
             "I"
           ],
-          "source": "https://cites.org/eng/app/appendices.php",
-          "reference": "CITES Appendices(1).pdf, p. 7",
-          "verification": "Confirmed in official appendices supplied for audit"
+          "source": "https://cites.org/eng/app/appendices.php?gtranslate=ru",
+          "reference": "Official 2026 appendices, Cervidae or Osteoglossiformes",
+          "checked_on": "2026-12-08",
+          "verification": "official_appendices_search_extract"
         }
       }
     },
@@ -1761,11 +1792,11 @@
     },
     {
       "original": "Callithrix aurita",
-      "match_status": "pending",
-      "accepted": null,
-      "group": null,
+      "match_status": "catalogue_of_life_via_gbif_public_page",
+      "accepted": "Callithrix aurita",
+      "group": "Mamíferos",
       "gbif_key": null,
-      "taxonomy_status": null,
+      "taxonomy_status": "ACCEPTED",
       "conservation": {
         "cites": {
           "values": [
@@ -1777,8 +1808,17 @@
           "checked_on": "2026-12-08",
           "verification": "official_appendices_rule",
           "scope_note": "Independent taxonomic verification remains necessary where pending."
+        },
+        "iucn": {
+          "value": "EN",
+          "source": "https://www.gbif.org/taxon/68VNQ",
+          "verification": "IUCN category displayed by GBIF / Catalogue of Life; direct Red List assessment verification pending",
+          "checked_on": "2026-12-08"
         }
-      }
+      },
+      "taxonomy_source": "https://www.gbif.org/taxon/68VNQ",
+      "taxonomy_col_key": "68VNQ",
+      "taxonomy_checked_on": "2026-12-08"
     },
     {
       "original": "Callithrix flaviceps",
@@ -1978,6 +2018,17 @@
           "value": "LC",
           "source": "https://doi.org/10.15468/0qnb58",
           "version": "GBIF IUCN Red List archive"
+        },
+        "cites": {
+          "values": [
+            "III"
+          ],
+          "source": "https://cites.org/eng/app/appendices.php?gtranslate=ru",
+          "reference": "CITES listing restricted to Ukrainian population",
+          "checked_on": "2026-12-08",
+          "verification": "official_appendices_search_extract",
+          "scope_note": "Population of Ukraine only; origin unknown.",
+          "conditional": true
         }
       }
     },
@@ -1998,9 +2049,10 @@
           "values": [
             "I"
           ],
-          "source": "https://cites.org/eng/app/appendices.php",
-          "reference": "CITES Appendices(1).pdf, p. 29",
-          "verification": "Confirmed in official appendices supplied for audit"
+          "source": "https://cites.org/eng/app/appendices.php?gtranslate=ru",
+          "reference": "CITES Carduelis cucullata; synonym Spinus cucullatus documented in earlier registry",
+          "checked_on": "2026-12-08",
+          "verification": "official_appendices_search_extract"
         }
       }
     },
@@ -2020,7 +2072,17 @@
       "group": null,
       "gbif_key": null,
       "taxonomy_status": null,
-      "conservation": null
+      "conservation": {
+        "cites": {
+          "values": [
+            "II"
+          ],
+          "source": "https://cites.org/eng/app/appendices.php?gtranslate=ru",
+          "reference": "CITES Carduelis yarrellii; synonym Spinus yarrellii documented in nomenclature material",
+          "checked_on": "2026-12-08",
+          "verification": "official_appendices_search_extract"
+        }
+      }
     },
     {
       "original": "Cariama cristata",
@@ -2076,12 +2138,31 @@
     },
     {
       "original": "Cerdocyon thous",
-      "match_status": "pending",
-      "accepted": null,
-      "group": null,
+      "match_status": "catalogue_of_life_via_gbif_public_page",
+      "accepted": "Cerdocyon thous",
+      "group": "Mamíferos",
       "gbif_key": null,
-      "taxonomy_status": null,
-      "conservation": null
+      "taxonomy_status": "ACCEPTED",
+      "conservation": {
+        "iucn": {
+          "value": "LC",
+          "source": "https://www.gbif.org/taxon/SWGW",
+          "verification": "IUCN category displayed by GBIF / Catalogue of Life; direct Red List assessment verification pending",
+          "checked_on": "2026-12-08"
+        },
+        "cites": {
+          "values": [
+            "II"
+          ],
+          "source": "https://cites.org/eng/app/appendices.php?gtranslate=ru",
+          "reference": "Official 2026 appendices, Carnivora or Cingulata",
+          "checked_on": "2026-12-08",
+          "verification": "official_appendices_search_extract"
+        }
+      },
+      "taxonomy_source": "https://www.gbif.org/taxon/SWGW",
+      "taxonomy_col_key": "SWGW",
+      "taxonomy_checked_on": "2026-12-08"
     },
     {
       "original": "Cervus elaphus",
@@ -2105,7 +2186,17 @@
       "group": null,
       "gbif_key": null,
       "taxonomy_status": null,
-      "conservation": null
+      "conservation": {
+        "cites": {
+          "values": [
+            "II"
+          ],
+          "source": "https://cites.org/eng/app/appendices.php?gtranslate=ru",
+          "reference": "Official 2026 appendices, Carnivora or Cingulata",
+          "checked_on": "2026-12-08",
+          "verification": "official_appendices_search_extract"
+        }
+      }
     },
     {
       "original": "Chaetophractus vellerosus",
@@ -2318,12 +2409,31 @@
     },
     {
       "original": "Chrysocyon brachyurus",
-      "match_status": "pending",
-      "accepted": null,
-      "group": null,
+      "match_status": "catalogue_of_life_via_gbif_public_page",
+      "accepted": "Chrysocyon brachyurus",
+      "group": "Mamíferos",
       "gbif_key": null,
-      "taxonomy_status": null,
-      "conservation": null
+      "taxonomy_status": "ACCEPTED",
+      "conservation": {
+        "iucn": {
+          "value": "NT",
+          "source": "https://www.gbif.org/taxon/5YNGG",
+          "verification": "IUCN category displayed by GBIF / Catalogue of Life; direct Red List assessment verification pending",
+          "checked_on": "2026-12-08"
+        },
+        "cites": {
+          "values": [
+            "II"
+          ],
+          "source": "https://cites.org/eng/app/appendices.php?gtranslate=ru",
+          "reference": "Official 2026 appendices, Carnivora or Cingulata",
+          "checked_on": "2026-12-08",
+          "verification": "official_appendices_search_extract"
+        }
+      },
+      "taxonomy_source": "https://www.gbif.org/taxon/5YNGG",
+      "taxonomy_col_key": "5YNGG",
+      "taxonomy_checked_on": "2026-12-08"
     },
     {
       "original": "Chrysomus ruficapillus",
@@ -2430,12 +2540,22 @@
     },
     {
       "original": "Columba livia",
-      "match_status": "pending",
-      "accepted": null,
-      "group": null,
+      "match_status": "catalogue_of_life_via_gbif_public_page",
+      "accepted": "Columba livia",
+      "group": "Aves",
       "gbif_key": null,
-      "taxonomy_status": null,
-      "conservation": null
+      "taxonomy_status": "ACCEPTED",
+      "conservation": {
+        "iucn": {
+          "value": "LC",
+          "source": "https://www.gbif.org/taxon/XBFW",
+          "verification": "IUCN category displayed by GBIF / Catalogue of Life; direct Red List assessment verification pending",
+          "checked_on": "2026-12-08"
+        }
+      },
+      "taxonomy_source": "https://www.gbif.org/taxon/XBFW",
+      "taxonomy_col_key": "XBFW",
+      "taxonomy_checked_on": "2026-12-08"
     },
     {
       "original": "Columbina buckleyi",
@@ -3831,9 +3951,10 @@
           "values": [
             "II"
           ],
-          "source": "https://cites.org/eng/app/appendices.php",
-          "reference": "CITES Appendices(1).pdf, p. 28",
-          "verification": "Confirmed in official appendices supplied for audit"
+          "source": "https://cites.org/eng/app/appendices.php?gtranslate=ru",
+          "reference": "Official 2026 appendices, Passeriformes",
+          "checked_on": "2026-12-08",
+          "verification": "official_appendices_search_extract"
         }
       }
     },
@@ -3943,9 +4064,10 @@
           "values": [
             "II"
           ],
-          "source": "https://cites.org/eng/app/appendices.php",
-          "reference": "CITES Appendices(1).pdf, p. 55",
-          "verification": "Confirmed in official appendices supplied for audit"
+          "source": "https://cites.org/eng/app/appendices.php?gtranslate=ru",
+          "reference": "Official 2026 appendices: Hippocampus spp.",
+          "checked_on": "2026-12-08",
+          "verification": "official_appendices_search_extract"
         }
       },
       "group_review": true
@@ -4349,12 +4471,32 @@
     },
     {
       "original": "Lontra longicaudis",
-      "match_status": "pending",
-      "accepted": null,
-      "group": null,
+      "match_status": "catalogue_of_life_via_gbif_public_page",
+      "accepted": "Lontra longicaudis",
+      "group": "Mamíferos",
       "gbif_key": null,
-      "taxonomy_status": null,
-      "conservation": null
+      "taxonomy_status": "ACCEPTED",
+      "conservation": {
+        "iucn": {
+          "value": "NT",
+          "source": "https://www.gbif.org/taxon/3VZKS",
+          "verification": "IUCN category displayed by GBIF / Catalogue of Life; direct Red List assessment verification pending",
+          "checked_on": "2026-12-08",
+          "assessment": "https://doi.org/10.2305/IUCN.UK.2022-2.RLTS.T12304A219373698.en"
+        },
+        "cites": {
+          "values": [
+            "I"
+          ],
+          "source": "https://cites.org/eng/app/appendices.php?gtranslate=ru",
+          "reference": "Official 2026 appendices, Carnivora or Cingulata",
+          "checked_on": "2026-12-08",
+          "verification": "official_appendices_search_extract"
+        }
+      },
+      "taxonomy_source": "https://www.gbif.org/taxon/3VZKS",
+      "taxonomy_col_key": "3VZKS",
+      "taxonomy_checked_on": "2026-12-08"
     },
     {
       "original": "Lophotriccus galeatus",
@@ -4944,9 +5086,10 @@
           "values": [
             "I"
           ],
-          "source": "https://cites.org/eng/app/appendices.php",
-          "reference": "CITES Appendices(1).pdf, p. 7",
-          "verification": "Confirmed in official appendices supplied for audit"
+          "source": "https://cites.org/eng/app/appendices.php?gtranslate=ru",
+          "reference": "Official 2026 appendices, Cervidae or Osteoglossiformes",
+          "checked_on": "2026-12-08",
+          "verification": "official_appendices_search_extract"
         }
       }
     },
@@ -5079,9 +5222,10 @@
           "values": [
             "II"
           ],
-          "source": "https://cites.org/eng/app/appendices.php",
-          "reference": "CITES Appendices(1).pdf, p. 28",
-          "verification": "Confirmed in official appendices supplied for audit"
+          "source": "https://cites.org/eng/app/appendices.php?gtranslate=ru",
+          "reference": "Official 2026 appendices, Passeriformes",
+          "checked_on": "2026-12-08",
+          "verification": "official_appendices_search_extract"
         }
       }
     },
@@ -5175,12 +5319,22 @@
     },
     {
       "original": "Patagioenas plumbea",
-      "match_status": "pending",
-      "accepted": null,
-      "group": null,
+      "match_status": "catalogue_of_life_via_gbif_public_page",
+      "accepted": "Patagioenas plumbea",
+      "group": "Aves",
       "gbif_key": null,
-      "taxonomy_status": null,
-      "conservation": null
+      "taxonomy_status": "ACCEPTED",
+      "conservation": {
+        "iucn": {
+          "value": "LC",
+          "source": "https://www.gbif.org/taxon/6TSH8",
+          "verification": "IUCN category displayed by GBIF / Catalogue of Life; direct Red List assessment verification pending",
+          "checked_on": "2026-12-08"
+        }
+      },
+      "taxonomy_source": "https://www.gbif.org/taxon/6TSH8",
+      "taxonomy_col_key": "6TSH8",
+      "taxonomy_checked_on": "2026-12-08"
     },
     {
       "original": "Pecari tajacu",
@@ -5712,6 +5866,17 @@
           "value": "LC",
           "source": "https://doi.org/10.15468/0qnb58",
           "version": "GBIF IUCN Red List archive"
+        },
+        "cites": {
+          "values": [
+            "III"
+          ],
+          "source": "https://cites.org/eng/app/appendices.php?gtranslate=ru",
+          "reference": "Official 2026 appendices: Potamotrygon spp. populations of Brazil not in II; P. motoro also Colombia",
+          "checked_on": "2026-12-08",
+          "verification": "official_appendices_search_extract",
+          "scope_note": "Only Brazilian populations covered by genus-wide listing; P. motoro additionally Colombia. Origin cannot be inferred from seizure location.",
+          "conditional": true
         }
       }
     },
@@ -5722,7 +5887,19 @@
       "group": null,
       "gbif_key": null,
       "taxonomy_status": null,
-      "conservation": null
+      "conservation": {
+        "cites": {
+          "values": [
+            "III"
+          ],
+          "source": "https://cites.org/eng/app/appendices.php?gtranslate=ru",
+          "reference": "Official 2026 appendices: Potamotrygon spp. populations of Brazil not in II; P. motoro also Colombia",
+          "checked_on": "2026-12-08",
+          "verification": "official_appendices_search_extract",
+          "scope_note": "Only Brazilian populations covered by genus-wide listing; P. motoro additionally Colombia. Origin cannot be inferred from seizure location.",
+          "conditional": true
+        }
+      }
     },
     {
       "original": "Primolius couloni",
@@ -5783,7 +5960,17 @@
       "group": null,
       "gbif_key": null,
       "taxonomy_status": null,
-      "conservation": null
+      "conservation": {
+        "cites": {
+          "values": [
+            "I"
+          ],
+          "source": "https://cites.org/eng/app/appendices.php?gtranslate=ru",
+          "reference": "Official 2026 appendices, Carnivora or Cingulata",
+          "checked_on": "2026-12-08",
+          "verification": "official_appendices_search_extract"
+        }
+      }
     },
     {
       "original": "Procacicus solitarius",
@@ -6130,11 +6317,11 @@
     },
     {
       "original": "Pyrrhura frontalis",
-      "match_status": "pending",
-      "accepted": null,
-      "group": null,
+      "match_status": "catalogue_of_life_via_gbif_public_page",
+      "accepted": "Pyrrhura frontalis",
+      "group": "Aves",
       "gbif_key": null,
-      "taxonomy_status": null,
+      "taxonomy_status": "ACCEPTED",
       "conservation": {
         "cites": {
           "values": [
@@ -6146,8 +6333,17 @@
           "checked_on": "2026-12-08",
           "verification": "official_appendices_order_rule",
           "scope_note": "Applies to source taxon name; independent accepted-name review remains necessary where pending."
+        },
+        "iucn": {
+          "value": "LC",
+          "source": "https://www.gbif.org/taxon/4QW3R",
+          "verification": "IUCN category displayed by GBIF / Catalogue of Life; direct Red List assessment verification pending",
+          "checked_on": "2026-12-08"
         }
-      }
+      },
+      "taxonomy_source": "https://www.gbif.org/taxon/4QW3R",
+      "taxonomy_col_key": "4QW3R",
+      "taxonomy_checked_on": "2026-12-08"
     },
     {
       "original": "Pyrrhura perlata",
@@ -6414,9 +6610,10 @@
           "values": [
             "II"
           ],
-          "source": "https://cites.org/eng/app/appendices.php",
-          "reference": "CITES Appendices(1).pdf, p. 28",
-          "verification": "Confirmed in official appendices supplied for audit"
+          "source": "https://cites.org/eng/app/appendices.php?gtranslate=ru",
+          "reference": "Official 2026 appendices, Passeriformes",
+          "checked_on": "2026-12-08",
+          "verification": "official_appendices_search_extract"
         }
       }
     },
@@ -6603,8 +6800,9 @@
       "conservation": {
         "iucn": {
           "value": "LC",
-          "source": "https://doi.org/10.15468/0qnb58",
-          "version": "GBIF IUCN Red List archive"
+          "source": "https://www.gbif.org/taxon/6XJVY",
+          "verification": "IUCN category displayed by GBIF / Catalogue of Life; direct Red List assessment verification pending",
+          "checked_on": "2026-12-08"
         },
         "cites": {
           "values": [
@@ -6699,8 +6897,9 @@
       "conservation": {
         "iucn": {
           "value": "NT",
-          "source": "https://doi.org/10.15468/0qnb58",
-          "version": "GBIF IUCN Red List archive"
+          "source": "https://www.gbif.org/taxon/6XJW7",
+          "verification": "IUCN category displayed by GBIF / Catalogue of Life; direct Red List assessment verification pending",
+          "checked_on": "2026-12-08"
         },
         "cites": {
           "values": [
@@ -6824,6 +7023,15 @@
           "value": "EN",
           "source": "https://doi.org/10.15468/0qnb58",
           "version": "GBIF IUCN Red List archive"
+        },
+        "cites": {
+          "values": [
+            "I"
+          ],
+          "source": "https://cites.org/eng/app/appendices.php?gtranslate=ru",
+          "reference": "Official 2026 appendices, Cervidae or Osteoglossiformes",
+          "checked_on": "2026-12-08",
+          "verification": "official_appendices_search_extract"
         }
       },
       "group_review": true
@@ -6872,7 +7080,19 @@
       "group": null,
       "gbif_key": null,
       "taxonomy_status": null,
-      "conservation": null
+      "conservation": {
+        "cites": {
+          "values": [
+            "III"
+          ],
+          "source": "https://cites.org/eng/app/appendices.php?gtranslate=ru",
+          "reference": "CITES listing restricted to Ukrainian population",
+          "checked_on": "2026-12-08",
+          "verification": "official_appendices_search_extract",
+          "scope_note": "Population of Ukraine only; origin unknown.",
+          "conditional": true
+        }
+      }
     },
     {
       "original": "Serinus sulphuratus",
@@ -6962,7 +7182,17 @@
       "group": null,
       "gbif_key": null,
       "taxonomy_status": null,
-      "conservation": null
+      "conservation": {
+        "cites": {
+          "values": [
+            "I"
+          ],
+          "source": "https://cites.org/eng/app/appendices.php?gtranslate=ru",
+          "reference": "Official 2026 appendices, Carnivora or Cingulata",
+          "checked_on": "2026-12-08",
+          "verification": "official_appendices_search_extract"
+        }
+      }
     },
     {
       "original": "Spilotes pullatus",
@@ -6999,9 +7229,10 @@
           "values": [
             "I"
           ],
-          "source": "https://cites.org/eng/app/appendices.php",
-          "reference": "CITES Appendices(1).pdf, p. 29",
-          "verification": "Confirmed in official appendices supplied for audit"
+          "source": "https://cites.org/eng/app/appendices.php?gtranslate=ru",
+          "reference": "CITES Carduelis cucullata; synonym Spinus cucullatus documented in earlier registry",
+          "checked_on": "2026-12-08",
+          "verification": "official_appendices_search_extract"
         }
       },
       "taxonomy_source": "https://github.com/wcsbrintel/iwt_globalobservatory/blob/ibama-data/ibama-fauna/species-registry.json"
@@ -7047,9 +7278,10 @@
           "values": [
             "II"
           ],
-          "source": "https://cites.org/eng/app/appendices.php",
-          "reference": "CITES Appendices(1).pdf, p. 29",
-          "verification": "Confirmed in official appendices supplied for audit"
+          "source": "https://cites.org/eng/app/appendices.php?gtranslate=ru",
+          "reference": "CITES Carduelis yarrellii; synonym Spinus yarrellii documented in nomenclature material",
+          "checked_on": "2026-12-08",
+          "verification": "official_appendices_search_extract"
         }
       }
     },
@@ -7136,9 +7368,10 @@
           "values": [
             "II"
           ],
-          "source": "https://cites.org/eng/app/appendices.php",
-          "reference": "CITES Appendices(1).pdf, p. 28",
-          "verification": "Confirmed in official appendices supplied for audit"
+          "source": "https://cites.org/eng/app/appendices.php?gtranslate=ru",
+          "reference": "Official 2026 appendices, Passeriformes",
+          "checked_on": "2026-12-08",
+          "verification": "official_appendices_search_extract"
         }
       }
     },
@@ -7199,11 +7432,11 @@
     },
     {
       "original": "Sporophila cinnamomea",
-      "match_status": "pending",
-      "accepted": null,
-      "group": null,
+      "match_status": "catalogue_of_life_via_gbif_public_page",
+      "accepted": "Sporophila cinnamomea",
+      "group": "Aves",
       "gbif_key": null,
-      "taxonomy_status": null,
+      "taxonomy_status": "ACCEPTED",
       "conservation": {
         "cms": {
           "values": [
@@ -7215,9 +7448,18 @@
           "effective_from": "2026-06-27",
           "checked_on": "2026-12-08",
           "verification": "explicit_species_listing"
+        },
+        "iucn": {
+          "value": "VU",
+          "source": "https://www.gbif.org/taxon/4ZD3J",
+          "verification": "IUCN category displayed by GBIF / Catalogue of Life; direct Red List assessment verification pending",
+          "checked_on": "2026-12-08"
         }
       },
-      "cms_name_verification": "explicit_species_name_in_official_appendices"
+      "cms_name_verification": "explicit_species_name_in_official_appendices",
+      "taxonomy_source": "https://www.gbif.org/taxon/4ZD3J",
+      "taxonomy_col_key": "4ZD3J",
+      "taxonomy_checked_on": "2026-12-08"
     },
     {
       "original": "Sporophila collaris",
@@ -7246,6 +7488,15 @@
           "value": "LC",
           "source": "https://doi.org/10.15468/0qnb58",
           "version": "GBIF IUCN Red List archive"
+        },
+        "cites": {
+          "values": [
+            "II"
+          ],
+          "source": "https://cites.org/eng/app/appendices.php?gtranslate=ru",
+          "reference": "Official 2026 appendices, Passeriformes",
+          "checked_on": "2026-12-08",
+          "verification": "official_appendices_search_extract"
         }
       },
       "taxonomy_source": "https://github.com/wcsbrintel/iwt_globalobservatory/blob/ibama-data/ibama-fauna/species-registry.json"
@@ -7366,9 +7617,12 @@
           "values": [
             "I"
           ],
-          "source": "https://cites.org/eng/app/appendices.php",
-          "reference": "CITES Appendices(1).pdf, p. 28",
-          "verification": "Confirmed in official appendices supplied for audit"
+          "source": "https://cites.org/eng/app/appendices.php?gtranslate=ru",
+          "reference": "CoP20 amendments effective 2026-03-05; EU 2026/1383 recital 3 explicitly confirms CITES Appendix I",
+          "checked_on": "2026-12-08",
+          "verification": "official_appendices_search_extract",
+          "supplementary_source": "https://eur-lex.europa.eu/legal-content/EN/TXT/HTML/?uri=OJ%3AL_202601383",
+          "effective_from": "2026-03-05"
         }
       }
     },
@@ -8112,8 +8366,9 @@
       "conservation": {
         "iucn": {
           "value": "LC",
-          "source": "https://doi.org/10.15468/0qnb58",
-          "version": "GBIF IUCN Red List archive"
+          "source": "https://www.gbif.org/taxon/59PKY",
+          "verification": "IUCN category displayed by GBIF / Catalogue of Life; direct Red List assessment verification pending",
+          "checked_on": "2026-12-08"
         }
       }
     },
@@ -8414,25 +8669,13 @@
         "Psittacula eques"
       ],
       "last_batch": {
-        "reviewed": 76,
-        "groups": [
-          "Primates",
-          "Strigiformes",
-          "Boidae",
-          "Crocodylia",
-          "Falconiformes",
-          "Testudines",
-          "Sauria",
-          "Felidae",
-          "Tinamiformes"
-        ],
+        "reviewed": 24,
+        "changes": [],
         "conditional": [
-          "Ateles geoffroyi",
-          "Boa constrictor",
-          "Caiman crocodilus",
-          "Caiman latirostris",
-          "Melanosuchus niger",
-          "Puma concolor"
+          "Carduelis carduelis",
+          "Potamotrygon falkneri",
+          "Potamotrygon motoro",
+          "Serinus serinus"
         ]
       }
     },
@@ -8444,9 +8687,10 @@
     },
     "iucn": {
       "priority": "https://www.iucnredlist.org",
-      "version": "2026-1",
-      "release_date": "2026-07-09",
-      "status": "individual_reverification_pending"
+      "version": "2026-2",
+      "release_date": "2026-12-03",
+      "status": "partial_intermediary_verification; latest direct assessment checks pending",
+      "release_source": "https://iucn.org/press-release/202612/sei-whale-and-arabian-oryx-recoveries-highlight-conservation-wins-iucn-red?language=en"
     },
     "notes": [
       "No absence inferred from failed search or missing catalog field.",
