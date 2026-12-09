@@ -12,7 +12,7 @@
     "changed": 10,
     "conservation": {
       "iucn": 226,
-      "cites": 119,
+      "cites": 170,
       "cms": 4
     },
     "all3": 1,
@@ -21,8 +21,8 @@
     "genus_only": 3,
     "domestic_review": 7,
     "direct_cms_2026": 4,
-    "direct_cites_2026": 73,
-    "cites_confirmed_exclusions": 4
+    "direct_cites_2026": 149,
+    "cites_confirmed_exclusions": 5
   },
   "records": [
     {
@@ -222,9 +222,12 @@
           "values": [
             "II"
           ],
-          "source": "https://cites.org/eng/app/appendices.php",
-          "reference": "CITES Appendices(1).pdf, p. 18",
-          "verification": "Confirmed in official appendices supplied for audit"
+          "source": "https://cites.org/eng/app/appendices.php?gtranslate=ru",
+          "reference": "Primates spp., except Appendix I taxa.",
+          "effective_from": "2026-03-05",
+          "checked_on": "2026-12-08",
+          "verification": "official_appendices_rule",
+          "scope_note": "Independent taxonomic verification remains necessary where pending."
         }
       }
     },
@@ -235,7 +238,19 @@
       "group": null,
       "gbif_key": null,
       "taxonomy_status": null,
-      "conservation": null
+      "conservation": {
+        "cites": {
+          "values": [
+            "II"
+          ],
+          "source": "https://cites.org/eng/app/appendices.php?gtranslate=ru",
+          "reference": "Primates spp., except Appendix I taxa.",
+          "effective_from": "2026-03-05",
+          "checked_on": "2026-12-08",
+          "verification": "official_appendices_rule",
+          "scope_note": "Independent taxonomic verification remains necessary where pending."
+        }
+      }
     },
     {
       "original": "Alouatta palliata",
@@ -244,7 +259,19 @@
       "group": null,
       "gbif_key": null,
       "taxonomy_status": null,
-      "conservation": null
+      "conservation": {
+        "cites": {
+          "values": [
+            "I"
+          ],
+          "source": "https://cites.org/eng/app/appendices.php?gtranslate=ru",
+          "reference": "Explicit Appendix I listing or genus-wide Appendix I.",
+          "effective_from": "2026-03-05",
+          "checked_on": "2026-12-08",
+          "verification": "official_appendices_rule",
+          "scope_note": "Independent taxonomic verification remains necessary where pending."
+        }
+      }
     },
     {
       "original": "Amazona aestiva",
@@ -768,7 +795,19 @@
       "group": null,
       "gbif_key": null,
       "taxonomy_status": null,
-      "conservation": null
+      "conservation": {
+        "cites": {
+          "values": [
+            "II"
+          ],
+          "source": "https://cites.org/eng/app/appendices.php?gtranslate=ru",
+          "reference": "Primates spp., except Appendix I taxa.",
+          "effective_from": "2026-03-05",
+          "checked_on": "2026-12-08",
+          "verification": "official_appendices_rule",
+          "scope_note": "Independent taxonomic verification remains necessary where pending."
+        }
+      }
     },
     {
       "original": "Apostolepis assimilis",
@@ -1196,7 +1235,19 @@
       "group": null,
       "gbif_key": null,
       "taxonomy_status": null,
-      "conservation": null
+      "conservation": {
+        "cites": {
+          "values": [
+            "II"
+          ],
+          "source": "https://cites.org/eng/app/appendices.php?gtranslate=ru",
+          "reference": "Order-wide II except I taxa and Sceloglaux albifacies.",
+          "effective_from": "2026-03-05",
+          "checked_on": "2026-12-08",
+          "verification": "official_appendices_rule",
+          "scope_note": "Independent taxonomic verification remains necessary where pending."
+        }
+      }
     },
     {
       "original": "Ateles chamek",
@@ -1205,7 +1256,19 @@
       "group": null,
       "gbif_key": null,
       "taxonomy_status": null,
-      "conservation": null
+      "conservation": {
+        "cites": {
+          "values": [
+            "II"
+          ],
+          "source": "https://cites.org/eng/app/appendices.php?gtranslate=ru",
+          "reference": "Primates spp., except Appendix I taxa.",
+          "effective_from": "2026-03-05",
+          "checked_on": "2026-12-08",
+          "verification": "official_appendices_rule",
+          "scope_note": "Independent taxonomic verification remains necessary where pending."
+        }
+      }
     },
     {
       "original": "Ateles geoffroyi",
@@ -1219,6 +1282,18 @@
           "value": "EN",
           "source": "https://doi.org/10.15468/0qnb58",
           "version": "GBIF IUCN Red List archive"
+        },
+        "cites": {
+          "values": [
+            "I",
+            "II"
+          ],
+          "source": "https://cites.org/eng/app/appendices.php?gtranslate=ru",
+          "reference": "Appendix I applies to frontatus and ornatus subspecies; remaining taxa Appendix II. Subspecies not specified.",
+          "effective_from": "2026-03-05",
+          "checked_on": "2026-12-08",
+          "verification": "official_appendices_rule",
+          "scope_note": "Conditional population or subspecies scope, not simultaneous blanket listing."
         }
       }
     },
@@ -1229,7 +1304,19 @@
       "group": null,
       "gbif_key": null,
       "taxonomy_status": null,
-      "conservation": null
+      "conservation": {
+        "cites": {
+          "values": [
+            "II"
+          ],
+          "source": "https://cites.org/eng/app/appendices.php?gtranslate=ru",
+          "reference": "Primates spp., except Appendix I taxa.",
+          "effective_from": "2026-03-05",
+          "checked_on": "2026-12-08",
+          "verification": "official_appendices_rule",
+          "scope_note": "Independent taxonomic verification remains necessary where pending."
+        }
+      }
     },
     {
       "original": "Athene cunicularia",
@@ -1238,7 +1325,19 @@
       "group": null,
       "gbif_key": null,
       "taxonomy_status": null,
-      "conservation": null
+      "conservation": {
+        "cites": {
+          "values": [
+            "II"
+          ],
+          "source": "https://cites.org/eng/app/appendices.php?gtranslate=ru",
+          "reference": "Order-wide II except I taxa and Sceloglaux albifacies.",
+          "effective_from": "2026-03-05",
+          "checked_on": "2026-12-08",
+          "verification": "official_appendices_rule",
+          "scope_note": "Independent taxonomic verification remains necessary where pending."
+        }
+      }
     },
     {
       "original": "Atractus albuquerquei",
@@ -1302,6 +1401,18 @@
           "value": "LC",
           "source": "https://doi.org/10.15468/0qnb58",
           "version": "GBIF IUCN Red List archive"
+        },
+        "cites": {
+          "values": [
+            "I",
+            "II"
+          ],
+          "source": "https://cites.org/eng/app/appendices.php?gtranslate=ru",
+          "reference": "B. constrictor occidentalis I; other subspecies II. Subspecies not established.",
+          "effective_from": "2026-03-05",
+          "checked_on": "2026-12-08",
+          "verification": "official_appendices_rule",
+          "scope_note": "Conditional population or subspecies scope, not simultaneous blanket listing."
         }
       },
       "group_review": true
@@ -1464,7 +1575,19 @@
       "group": null,
       "gbif_key": null,
       "taxonomy_status": null,
-      "conservation": null
+      "conservation": {
+        "cites": {
+          "values": [
+            "II"
+          ],
+          "source": "https://cites.org/eng/app/appendices.php?gtranslate=ru",
+          "reference": "Order-wide II except I taxa and Sceloglaux albifacies.",
+          "effective_from": "2026-03-05",
+          "checked_on": "2026-12-08",
+          "verification": "official_appendices_rule",
+          "scope_note": "Independent taxonomic verification remains necessary where pending."
+        }
+      }
     },
     {
       "original": "Bubo capensis",
@@ -1473,7 +1596,19 @@
       "group": null,
       "gbif_key": null,
       "taxonomy_status": null,
-      "conservation": null
+      "conservation": {
+        "cites": {
+          "values": [
+            "II"
+          ],
+          "source": "https://cites.org/eng/app/appendices.php?gtranslate=ru",
+          "reference": "Order-wide II except I taxa and Sceloglaux albifacies.",
+          "effective_from": "2026-03-05",
+          "checked_on": "2026-12-08",
+          "verification": "official_appendices_rule",
+          "scope_note": "Independent taxonomic verification remains necessary where pending."
+        }
+      }
     },
     {
       "original": "Buthraupis montana",
@@ -1544,6 +1679,18 @@
           "value": "LC",
           "source": "https://doi.org/10.15468/0qnb58",
           "version": "GBIF IUCN Red List archive"
+        },
+        "cites": {
+          "values": [
+            "I",
+            "II"
+          ],
+          "source": "https://cites.org/eng/app/appendices.php?gtranslate=ru",
+          "reference": "Caiman crocodilus: apaporiensis I, others II; C. latirostris: Argentina and Brazil II, others I; M. niger: Brazil and Ecuador II, others I. Origin/subspecies not established.",
+          "effective_from": "2026-03-05",
+          "checked_on": "2026-12-08",
+          "verification": "official_appendices_rule",
+          "scope_note": "Conditional population or subspecies scope, not simultaneous blanket listing."
         }
       },
       "group_review": true
@@ -1560,6 +1707,18 @@
           "value": "LC",
           "source": "https://doi.org/10.15468/0qnb58",
           "version": "GBIF IUCN Red List archive"
+        },
+        "cites": {
+          "values": [
+            "I",
+            "II"
+          ],
+          "source": "https://cites.org/eng/app/appendices.php?gtranslate=ru",
+          "reference": "Caiman crocodilus: apaporiensis I, others II; C. latirostris: Argentina and Brazil II, others I; M. niger: Brazil and Ecuador II, others I. Origin/subspecies not established.",
+          "effective_from": "2026-03-05",
+          "checked_on": "2026-12-08",
+          "verification": "official_appendices_rule",
+          "scope_note": "Conditional population or subspecies scope, not simultaneous blanket listing."
         }
       },
       "group_review": true
@@ -1581,9 +1740,12 @@
           "values": [
             "II"
           ],
-          "source": "https://cites.org/eng/app/appendices.php",
-          "reference": "CITES Appendices(1).pdf, p. 35",
-          "verification": "Confirmed in official appendices supplied for audit"
+          "source": "https://cites.org/eng/app/appendices.php?gtranslate=ru",
+          "reference": "Order-wide Appendix II, except Appendix I taxa.",
+          "effective_from": "2026-03-05",
+          "checked_on": "2026-12-08",
+          "verification": "official_appendices_rule",
+          "scope_note": "Independent taxonomic verification remains necessary where pending."
         }
       },
       "group_review": true
@@ -1604,7 +1766,19 @@
       "group": null,
       "gbif_key": null,
       "taxonomy_status": null,
-      "conservation": null
+      "conservation": {
+        "cites": {
+          "values": [
+            "I"
+          ],
+          "source": "https://cites.org/eng/app/appendices.php?gtranslate=ru",
+          "reference": "Explicit Appendix I listing or genus-wide Appendix I.",
+          "effective_from": "2026-03-05",
+          "checked_on": "2026-12-08",
+          "verification": "official_appendices_rule",
+          "scope_note": "Independent taxonomic verification remains necessary where pending."
+        }
+      }
     },
     {
       "original": "Callithrix flaviceps",
@@ -1613,7 +1787,19 @@
       "group": null,
       "gbif_key": null,
       "taxonomy_status": null,
-      "conservation": null
+      "conservation": {
+        "cites": {
+          "values": [
+            "I"
+          ],
+          "source": "https://cites.org/eng/app/appendices.php?gtranslate=ru",
+          "reference": "Explicit Appendix I listing or genus-wide Appendix I.",
+          "effective_from": "2026-03-05",
+          "checked_on": "2026-12-08",
+          "verification": "official_appendices_rule",
+          "scope_note": "Independent taxonomic verification remains necessary where pending."
+        }
+      }
     },
     {
       "original": "Callithrix geoffroyi",
@@ -1627,6 +1813,17 @@
           "value": "LC",
           "source": "https://doi.org/10.15468/0qnb58",
           "version": "GBIF IUCN Red List archive"
+        },
+        "cites": {
+          "values": [
+            "II"
+          ],
+          "source": "https://cites.org/eng/app/appendices.php?gtranslate=ru",
+          "reference": "Primates spp., except Appendix I taxa.",
+          "effective_from": "2026-03-05",
+          "checked_on": "2026-12-08",
+          "verification": "official_appendices_rule",
+          "scope_note": "Independent taxonomic verification remains necessary where pending."
         }
       }
     },
@@ -1647,9 +1844,12 @@
           "values": [
             "II"
           ],
-          "source": "https://cites.org/eng/app/appendices.php",
-          "reference": "CITES Appendices(1).pdf, p. 18",
-          "verification": "Confirmed in official appendices supplied for audit"
+          "source": "https://cites.org/eng/app/appendices.php?gtranslate=ru",
+          "reference": "Primates spp., except Appendix I taxa.",
+          "effective_from": "2026-03-05",
+          "checked_on": "2026-12-08",
+          "verification": "official_appendices_rule",
+          "scope_note": "Independent taxonomic verification remains necessary where pending."
         }
       }
     },
@@ -1670,9 +1870,12 @@
           "values": [
             "II"
           ],
-          "source": "https://cites.org/eng/app/appendices.php",
-          "reference": "CITES Appendices(1).pdf, p. 18",
-          "verification": "Confirmed in official appendices supplied for audit"
+          "source": "https://cites.org/eng/app/appendices.php?gtranslate=ru",
+          "reference": "Primates spp., except Appendix I taxa.",
+          "effective_from": "2026-03-05",
+          "checked_on": "2026-12-08",
+          "verification": "official_appendices_rule",
+          "scope_note": "Independent taxonomic verification remains necessary where pending."
         }
       }
     },
@@ -1739,9 +1942,12 @@
           "values": [
             "II"
           ],
-          "source": "https://cites.org/eng/app/appendices.php",
-          "reference": "CITES Appendices(1).pdf, p. 24",
-          "verification": "Confirmed in official appendices supplied for audit"
+          "source": "https://cites.org/eng/app/appendices.php?gtranslate=ru",
+          "reference": "CITES order-wide II except named exclusions and I/III.",
+          "effective_from": "2026-03-05",
+          "checked_on": "2026-12-08",
+          "verification": "official_appendices_rule",
+          "scope_note": "Independent taxonomic verification remains necessary where pending."
         }
       }
     },
@@ -1926,7 +2132,19 @@
       "group": null,
       "gbif_key": null,
       "taxonomy_status": null,
-      "conservation": null,
+      "conservation": {
+        "cites": {
+          "values": [
+            "II"
+          ],
+          "source": "https://cites.org/eng/app/appendices.php?gtranslate=ru",
+          "reference": "Testudinidae spp. except I, or Podocnemis spp. II.",
+          "effective_from": "2026-03-05",
+          "checked_on": "2026-12-08",
+          "verification": "official_appendices_rule",
+          "scope_note": "Independent taxonomic verification remains necessary where pending."
+        }
+      },
       "conservation_candidate_by_original_name": {
         "cites": {
           "values": [
@@ -1945,7 +2163,19 @@
       "group": null,
       "gbif_key": null,
       "taxonomy_status": null,
-      "conservation": null
+      "conservation": {
+        "cites": {
+          "values": [
+            "II"
+          ],
+          "source": "https://cites.org/eng/app/appendices.php?gtranslate=ru",
+          "reference": "Testudinidae spp. except I, or Podocnemis spp. II.",
+          "effective_from": "2026-03-05",
+          "checked_on": "2026-12-08",
+          "verification": "official_appendices_rule",
+          "scope_note": "Independent taxonomic verification remains necessary where pending."
+        }
+      }
     },
     {
       "original": "Chelonoidis denticulata",
@@ -1954,7 +2184,19 @@
       "group": null,
       "gbif_key": null,
       "taxonomy_status": null,
-      "conservation": null,
+      "conservation": {
+        "cites": {
+          "values": [
+            "II"
+          ],
+          "source": "https://cites.org/eng/app/appendices.php?gtranslate=ru",
+          "reference": "Testudinidae spp. except I, or Podocnemis spp. II.",
+          "effective_from": "2026-03-05",
+          "checked_on": "2026-12-08",
+          "verification": "official_appendices_rule",
+          "scope_note": "Independent taxonomic verification remains necessary where pending."
+        }
+      },
       "conservation_candidate_by_original_name": {
         "iucn": {
           "value": "VU",
@@ -1984,6 +2226,17 @@
           "value": "EX",
           "source": "https://doi.org/10.15468/0qnb58",
           "version": "GBIF IUCN Red List archive"
+        },
+        "cites": {
+          "values": [
+            "I"
+          ],
+          "source": "https://cites.org/eng/app/appendices.php?gtranslate=ru",
+          "reference": "Explicit I; Chelonoidis nigra corresponds to C. niger in prior registry.",
+          "effective_from": "2026-03-05",
+          "checked_on": "2026-12-08",
+          "verification": "official_appendices_rule",
+          "scope_note": "Independent taxonomic verification remains necessary where pending."
         }
       },
       "group_review": true
@@ -2049,7 +2302,19 @@
       "group": null,
       "gbif_key": null,
       "taxonomy_status": null,
-      "conservation": null
+      "conservation": {
+        "cites": {
+          "values": [
+            "II"
+          ],
+          "source": "https://cites.org/eng/app/appendices.php?gtranslate=ru",
+          "reference": "CITES order-wide II except named exclusions and I/III.",
+          "effective_from": "2026-03-05",
+          "checked_on": "2026-12-08",
+          "verification": "official_appendices_rule",
+          "scope_note": "Independent taxonomic verification remains necessary where pending."
+        }
+      }
     },
     {
       "original": "Chrysocyon brachyurus",
@@ -2278,6 +2543,17 @@
           "value": "LC",
           "source": "https://doi.org/10.15468/0qnb58",
           "version": "GBIF IUCN Red List archive"
+        },
+        "cites": {
+          "values": [
+            "NC"
+          ],
+          "source": "https://cites.org/eng/app/appendices.php?gtranslate=ru",
+          "reference": "Explicit named exclusion from CITES appendices.",
+          "effective_from": "2026-03-05",
+          "checked_on": "2026-12-08",
+          "verification": "official_appendices_rule",
+          "scope_note": "Independent taxonomic verification remains necessary where pending."
         }
       }
     },
@@ -2288,7 +2564,19 @@
       "group": null,
       "gbif_key": null,
       "taxonomy_status": null,
-      "conservation": null
+      "conservation": {
+        "cites": {
+          "values": [
+            "II"
+          ],
+          "source": "https://cites.org/eng/app/appendices.php?gtranslate=ru",
+          "reference": "Boidae spp. except Appendix I taxa.",
+          "effective_from": "2026-03-05",
+          "checked_on": "2026-12-08",
+          "verification": "official_appendices_rule",
+          "scope_note": "Independent taxonomic verification remains necessary where pending."
+        }
+      }
     },
     {
       "original": "Coryphospingus cucullatus",
@@ -2954,9 +3242,12 @@
           "values": [
             "II"
           ],
-          "source": "https://cites.org/eng/app/appendices.php",
-          "reference": "CITES Appendices(1).pdf, p. 43",
-          "verification": "Confirmed in official appendices supplied for audit"
+          "source": "https://cites.org/eng/app/appendices.php?gtranslate=ru",
+          "reference": "Boidae spp. except Appendix I taxa.",
+          "effective_from": "2026-03-05",
+          "checked_on": "2026-12-08",
+          "verification": "official_appendices_rule",
+          "scope_note": "Independent taxonomic verification remains necessary where pending."
         }
       },
       "group_review": true
@@ -2968,7 +3259,19 @@
       "group": null,
       "gbif_key": null,
       "taxonomy_status": null,
-      "conservation": null
+      "conservation": {
+        "cites": {
+          "values": [
+            "II"
+          ],
+          "source": "https://cites.org/eng/app/appendices.php?gtranslate=ru",
+          "reference": "Boidae spp. except Appendix I taxa.",
+          "effective_from": "2026-03-05",
+          "checked_on": "2026-12-08",
+          "verification": "official_appendices_rule",
+          "scope_note": "Independent taxonomic verification remains necessary where pending."
+        }
+      }
     },
     {
       "original": "Epicrates maurus",
@@ -2987,9 +3290,12 @@
           "values": [
             "II"
           ],
-          "source": "https://cites.org/eng/app/appendices.php",
-          "reference": "CITES Appendices(1).pdf, p. 43",
-          "verification": "Confirmed in official appendices supplied for audit"
+          "source": "https://cites.org/eng/app/appendices.php?gtranslate=ru",
+          "reference": "Boidae spp. except Appendix I taxa.",
+          "effective_from": "2026-03-05",
+          "checked_on": "2026-12-08",
+          "verification": "official_appendices_rule",
+          "scope_note": "Independent taxonomic verification remains necessary where pending."
         }
       },
       "group_review": true
@@ -3053,7 +3359,19 @@
       "group": null,
       "gbif_key": null,
       "taxonomy_status": null,
-      "conservation": null
+      "conservation": {
+        "cites": {
+          "values": [
+            "II"
+          ],
+          "source": "https://cites.org/eng/app/appendices.php?gtranslate=ru",
+          "reference": "Boidae spp. except Appendix I taxa.",
+          "effective_from": "2026-03-05",
+          "checked_on": "2026-12-08",
+          "verification": "official_appendices_rule",
+          "scope_note": "Independent taxonomic verification remains necessary where pending."
+        }
+      }
     },
     {
       "original": "Eunectes murinus",
@@ -3072,9 +3390,12 @@
           "values": [
             "II"
           ],
-          "source": "https://cites.org/eng/app/appendices.php",
-          "reference": "CITES Appendices(1).pdf, p. 43",
-          "verification": "Confirmed in official appendices supplied for audit"
+          "source": "https://cites.org/eng/app/appendices.php?gtranslate=ru",
+          "reference": "Boidae spp. except Appendix I taxa.",
+          "effective_from": "2026-03-05",
+          "checked_on": "2026-12-08",
+          "verification": "official_appendices_rule",
+          "scope_note": "Independent taxonomic verification remains necessary where pending."
         }
       },
       "group_review": true
@@ -3086,7 +3407,19 @@
       "group": null,
       "gbif_key": null,
       "taxonomy_status": null,
-      "conservation": null
+      "conservation": {
+        "cites": {
+          "values": [
+            "II"
+          ],
+          "source": "https://cites.org/eng/app/appendices.php?gtranslate=ru",
+          "reference": "Boidae spp. except Appendix I taxa.",
+          "effective_from": "2026-03-05",
+          "checked_on": "2026-12-08",
+          "verification": "official_appendices_rule",
+          "scope_note": "Independent taxonomic verification remains necessary where pending."
+        }
+      }
     },
     {
       "original": "Euphonia cayennensis",
@@ -3247,7 +3580,19 @@
       "group": null,
       "gbif_key": null,
       "taxonomy_status": null,
-      "conservation": null
+      "conservation": {
+        "cites": {
+          "values": [
+            "II"
+          ],
+          "source": "https://cites.org/eng/app/appendices.php?gtranslate=ru",
+          "reference": "CITES order-wide II except named exclusions and I/III.",
+          "effective_from": "2026-03-05",
+          "checked_on": "2026-12-08",
+          "verification": "official_appendices_rule",
+          "scope_note": "Independent taxonomic verification remains necessary where pending."
+        }
+      }
     },
     {
       "original": "Felis catus",
@@ -3357,7 +3702,19 @@
       "group": null,
       "gbif_key": null,
       "taxonomy_status": null,
-      "conservation": null
+      "conservation": {
+        "cites": {
+          "values": [
+            "I"
+          ],
+          "source": "https://cites.org/eng/app/appendices.php?gtranslate=ru",
+          "reference": "Explicit I; Chelonoidis nigra corresponds to C. niger in prior registry.",
+          "effective_from": "2026-03-05",
+          "checked_on": "2026-12-08",
+          "verification": "official_appendices_rule",
+          "scope_note": "Independent taxonomic verification remains necessary where pending."
+        }
+      }
     },
     {
       "original": "Geopelia cuneata",
@@ -3384,7 +3741,19 @@
       "group": null,
       "gbif_key": null,
       "taxonomy_status": null,
-      "conservation": null
+      "conservation": {
+        "cites": {
+          "values": [
+            "II"
+          ],
+          "source": "https://cites.org/eng/app/appendices.php?gtranslate=ru",
+          "reference": "CITES order-wide II except named exclusions and I/III.",
+          "effective_from": "2026-03-05",
+          "checked_on": "2026-12-08",
+          "verification": "official_appendices_rule",
+          "scope_note": "Independent taxonomic verification remains necessary where pending."
+        }
+      }
     },
     {
       "original": "Glossoscolex grandis ibirai",
@@ -3503,9 +3872,12 @@
           "values": [
             "I"
           ],
-          "source": "https://cites.org/eng/app/appendices.php",
-          "reference": "CITES Appendices(1).pdf, p. 24",
-          "verification": "Confirmed in official appendices supplied for audit"
+          "source": "https://cites.org/eng/app/appendices.php?gtranslate=ru",
+          "reference": "Explicit Appendix I listing.",
+          "effective_from": "2026-03-05",
+          "checked_on": "2026-12-08",
+          "verification": "official_appendices_rule",
+          "scope_note": "Independent taxonomic verification remains necessary where pending."
         }
       }
     },
@@ -3685,9 +4057,12 @@
           "values": [
             "II"
           ],
-          "source": "https://cites.org/eng/app/appendices.php",
-          "reference": "CITES Appendices(1).pdf, p. 41",
-          "verification": "Confirmed in official appendices supplied for audit"
+          "source": "https://cites.org/eng/app/appendices.php?gtranslate=ru",
+          "reference": "Iguana, Salvator and Tupinambis spp. II.",
+          "effective_from": "2026-03-05",
+          "checked_on": "2026-12-08",
+          "verification": "official_appendices_rule",
+          "scope_note": "Independent taxonomic verification remains necessary where pending."
         }
       },
       "group_review": true
@@ -3816,12 +4191,14 @@
         },
         "cites": {
           "values": [
-            "I",
-            "II"
+            "I"
           ],
-          "source": "https://cites.org/eng/app/appendices.php",
-          "reference": "CITES Appendices(1).pdf, p. 18",
-          "verification": "Confirmed in official appendices supplied for audit"
+          "source": "https://cites.org/eng/app/appendices.php?gtranslate=ru",
+          "reference": "Explicit Appendix I listing or genus-wide Appendix I.",
+          "effective_from": "2026-03-05",
+          "checked_on": "2026-12-08",
+          "verification": "official_appendices_rule",
+          "scope_note": "Independent taxonomic verification remains necessary where pending."
         }
       }
     },
@@ -3832,7 +4209,19 @@
       "group": null,
       "gbif_key": null,
       "taxonomy_status": null,
-      "conservation": null
+      "conservation": {
+        "cites": {
+          "values": [
+            "I"
+          ],
+          "source": "https://cites.org/eng/app/appendices.php?gtranslate=ru",
+          "reference": "Explicit Appendix I species listing.",
+          "effective_from": "2026-03-05",
+          "checked_on": "2026-12-08",
+          "verification": "official_appendices_rule",
+          "scope_note": "Independent taxonomic verification remains necessary where pending."
+        }
+      }
     },
     {
       "original": "Leopardus pardalis",
@@ -3851,9 +4240,12 @@
           "values": [
             "I"
           ],
-          "source": "https://cites.org/eng/app/appendices.php",
-          "reference": "CITES Appendices(1).pdf, p. 9",
-          "verification": "Confirmed in official appendices supplied for audit"
+          "source": "https://cites.org/eng/app/appendices.php?gtranslate=ru",
+          "reference": "Explicit Appendix I species listing.",
+          "effective_from": "2026-03-05",
+          "checked_on": "2026-12-08",
+          "verification": "official_appendices_rule",
+          "scope_note": "Independent taxonomic verification remains necessary where pending."
         }
       }
     },
@@ -3864,7 +4256,19 @@
       "group": null,
       "gbif_key": null,
       "taxonomy_status": null,
-      "conservation": null
+      "conservation": {
+        "cites": {
+          "values": [
+            "I"
+          ],
+          "source": "https://cites.org/eng/app/appendices.php?gtranslate=ru",
+          "reference": "Explicit Appendix I species listing.",
+          "effective_from": "2026-03-05",
+          "checked_on": "2026-12-08",
+          "verification": "official_appendices_rule",
+          "scope_note": "Independent taxonomic verification remains necessary where pending."
+        }
+      }
     },
     {
       "original": "Leopardus wiedii",
@@ -3878,6 +4282,17 @@
           "value": "NT",
           "source": "https://doi.org/10.15468/0qnb58",
           "version": "GBIF IUCN Red List archive"
+        },
+        "cites": {
+          "values": [
+            "I"
+          ],
+          "source": "https://cites.org/eng/app/appendices.php?gtranslate=ru",
+          "reference": "Explicit Appendix I species listing.",
+          "effective_from": "2026-03-05",
+          "checked_on": "2026-12-08",
+          "verification": "official_appendices_rule",
+          "scope_note": "Independent taxonomic verification remains necessary where pending."
         }
       }
     },
@@ -4024,9 +4439,12 @@
           "values": [
             "II"
           ],
-          "source": "https://cites.org/eng/app/appendices.php",
-          "reference": "CITES Appendices(1).pdf, p. 34",
-          "verification": "Confirmed in official appendices supplied for audit"
+          "source": "https://cites.org/eng/app/appendices.php?gtranslate=ru",
+          "reference": "Order-wide II except I taxa and Sceloglaux albifacies.",
+          "effective_from": "2026-03-05",
+          "checked_on": "2026-12-08",
+          "verification": "official_appendices_rule",
+          "scope_note": "Independent taxonomic verification remains necessary where pending."
         }
       },
       "taxonomy_source": "https://github.com/wcsbrintel/iwt_globalobservatory/blob/ibama-data/ibama-fauna/species-registry.json"
@@ -4052,6 +4470,18 @@
           "value": "LC",
           "source": "https://doi.org/10.15468/0qnb58",
           "version": "GBIF IUCN Red List archive"
+        },
+        "cites": {
+          "values": [
+            "I",
+            "II"
+          ],
+          "source": "https://cites.org/eng/app/appendices.php?gtranslate=ru",
+          "reference": "Caiman crocodilus: apaporiensis I, others II; C. latirostris: Argentina and Brazil II, others I; M. niger: Brazil and Ecuador II, others I. Origin/subspecies not established.",
+          "effective_from": "2026-03-05",
+          "checked_on": "2026-12-08",
+          "verification": "official_appendices_rule",
+          "scope_note": "Conditional population or subspecies scope, not simultaneous blanket listing."
         }
       },
       "group_review": true
@@ -4107,7 +4537,19 @@
       "group": null,
       "gbif_key": null,
       "taxonomy_status": null,
-      "conservation": null
+      "conservation": {
+        "cites": {
+          "values": [
+            "II"
+          ],
+          "source": "https://cites.org/eng/app/appendices.php?gtranslate=ru",
+          "reference": "Primates spp., except Appendix I taxa.",
+          "effective_from": "2026-03-05",
+          "checked_on": "2026-12-08",
+          "verification": "official_appendices_rule",
+          "scope_note": "Independent taxonomic verification remains necessary where pending."
+        }
+      }
     },
     {
       "original": "Mico argentatus",
@@ -4121,6 +4563,17 @@
           "value": "LC",
           "source": "https://doi.org/10.15468/0qnb58",
           "version": "GBIF IUCN Red List archive"
+        },
+        "cites": {
+          "values": [
+            "II"
+          ],
+          "source": "https://cites.org/eng/app/appendices.php?gtranslate=ru",
+          "reference": "Primates spp., except Appendix I taxa.",
+          "effective_from": "2026-03-05",
+          "checked_on": "2026-12-08",
+          "verification": "official_appendices_rule",
+          "scope_note": "Independent taxonomic verification remains necessary where pending."
         }
       }
     },
@@ -4131,7 +4584,19 @@
       "group": null,
       "gbif_key": null,
       "taxonomy_status": null,
-      "conservation": null
+      "conservation": {
+        "cites": {
+          "values": [
+            "II"
+          ],
+          "source": "https://cites.org/eng/app/appendices.php?gtranslate=ru",
+          "reference": "Primates spp., except Appendix I taxa.",
+          "effective_from": "2026-03-05",
+          "checked_on": "2026-12-08",
+          "verification": "official_appendices_rule",
+          "scope_note": "Independent taxonomic verification remains necessary where pending."
+        }
+      }
     },
     {
       "original": "Microphis caudocarinatus",
@@ -4502,9 +4967,12 @@
           "values": [
             "II"
           ],
-          "source": "https://cites.org/eng/app/appendices.php",
-          "reference": "CITES Appendices(1).pdf, p. 35",
-          "verification": "Confirmed in official appendices supplied for audit"
+          "source": "https://cites.org/eng/app/appendices.php?gtranslate=ru",
+          "reference": "Order-wide Appendix II, except Appendix I taxa.",
+          "effective_from": "2026-03-05",
+          "checked_on": "2026-12-08",
+          "verification": "official_appendices_rule",
+          "scope_note": "Independent taxonomic verification remains necessary where pending."
         }
       },
       "group_review": true
@@ -4526,9 +4994,12 @@
           "values": [
             "I"
           ],
-          "source": "https://cites.org/eng/app/appendices.php",
-          "reference": "CITES Appendices(1).pdf, p. 10",
-          "verification": "Confirmed in official appendices supplied for audit"
+          "source": "https://cites.org/eng/app/appendices.php?gtranslate=ru",
+          "reference": "Explicit Appendix I species listing.",
+          "effective_from": "2026-03-05",
+          "checked_on": "2026-12-08",
+          "verification": "official_appendices_rule",
+          "scope_note": "Independent taxonomic verification remains necessary where pending."
         },
         "cms": {
           "values": [
@@ -4568,7 +5039,19 @@
       "group": null,
       "gbif_key": null,
       "taxonomy_status": null,
-      "conservation": null
+      "conservation": {
+        "cites": {
+          "values": [
+            "II"
+          ],
+          "source": "https://cites.org/eng/app/appendices.php?gtranslate=ru",
+          "reference": "CITES order-wide II except named exclusions and I/III.",
+          "effective_from": "2026-03-05",
+          "checked_on": "2026-12-08",
+          "verification": "official_appendices_rule",
+          "scope_note": "Independent taxonomic verification remains necessary where pending."
+        }
+      }
     },
     {
       "original": "Pardirallus sanguinolentus",
@@ -5144,9 +5627,12 @@
           "values": [
             "II"
           ],
-          "source": "https://cites.org/eng/app/appendices.php",
-          "reference": "CITES Appendices(1).pdf, p. 48",
-          "verification": "Confirmed in official appendices supplied for audit"
+          "source": "https://cites.org/eng/app/appendices.php?gtranslate=ru",
+          "reference": "Testudinidae spp. except I, or Podocnemis spp. II.",
+          "effective_from": "2026-03-05",
+          "checked_on": "2026-12-08",
+          "verification": "official_appendices_rule",
+          "scope_note": "Independent taxonomic verification remains necessary where pending."
         }
       },
       "group_review": true
@@ -5168,9 +5654,12 @@
           "values": [
             "II"
           ],
-          "source": "https://cites.org/eng/app/appendices.php",
-          "reference": "CITES Appendices(1).pdf, p. 48",
-          "verification": "Confirmed in official appendices supplied for audit"
+          "source": "https://cites.org/eng/app/appendices.php?gtranslate=ru",
+          "reference": "Testudinidae spp. except I, or Podocnemis spp. II.",
+          "effective_from": "2026-03-05",
+          "checked_on": "2026-12-08",
+          "verification": "official_appendices_rule",
+          "scope_note": "Independent taxonomic verification remains necessary where pending."
         }
       },
       "group_review": true
@@ -5498,7 +5987,19 @@
       "group": null,
       "gbif_key": null,
       "taxonomy_status": null,
-      "conservation": null
+      "conservation": {
+        "cites": {
+          "values": [
+            "II"
+          ],
+          "source": "https://cites.org/eng/app/appendices.php?gtranslate=ru",
+          "reference": "Order-wide II except I taxa and Sceloglaux albifacies.",
+          "effective_from": "2026-03-05",
+          "checked_on": "2026-12-08",
+          "verification": "official_appendices_rule",
+          "scope_note": "Independent taxonomic verification remains necessary where pending."
+        }
+      }
     },
     {
       "original": "Pulsatrix perspicillata",
@@ -5507,7 +6008,19 @@
       "group": null,
       "gbif_key": null,
       "taxonomy_status": null,
-      "conservation": null
+      "conservation": {
+        "cites": {
+          "values": [
+            "II"
+          ],
+          "source": "https://cites.org/eng/app/appendices.php?gtranslate=ru",
+          "reference": "Order-wide II except I taxa and Sceloglaux albifacies.",
+          "effective_from": "2026-03-05",
+          "checked_on": "2026-12-08",
+          "verification": "official_appendices_rule",
+          "scope_note": "Independent taxonomic verification remains necessary where pending."
+        }
+      }
     },
     {
       "original": "Puma concolor",
@@ -5521,6 +6034,18 @@
           "value": "LC",
           "source": "https://doi.org/10.15468/0qnb58",
           "version": "GBIF IUCN Red List archive"
+        },
+        "cites": {
+          "values": [
+            "I",
+            "II"
+          ],
+          "source": "https://cites.org/eng/app/appendices.php?gtranslate=ru",
+          "reference": "Costa Rica and Panama populations in Appendix I; others II. Population origin not established by seizure location.",
+          "effective_from": "2026-03-05",
+          "checked_on": "2026-12-08",
+          "verification": "official_appendices_rule",
+          "scope_note": "Conditional population or subspecies scope, not simultaneous blanket listing."
         }
       }
     },
@@ -5902,7 +6427,19 @@
       "group": null,
       "gbif_key": null,
       "taxonomy_status": null,
-      "conservation": null
+      "conservation": {
+        "cites": {
+          "values": [
+            "II"
+          ],
+          "source": "https://cites.org/eng/app/appendices.php?gtranslate=ru",
+          "reference": "CITES order-wide II except named exclusions and I/III.",
+          "effective_from": "2026-03-05",
+          "checked_on": "2026-12-08",
+          "verification": "official_appendices_rule",
+          "scope_note": "Independent taxonomic verification remains necessary where pending."
+        }
+      }
     },
     {
       "original": "Saguinus imperator",
@@ -5911,7 +6448,19 @@
       "group": null,
       "gbif_key": null,
       "taxonomy_status": null,
-      "conservation": null
+      "conservation": {
+        "cites": {
+          "values": [
+            "II"
+          ],
+          "source": "https://cites.org/eng/app/appendices.php?gtranslate=ru",
+          "reference": "Primates spp., except Appendix I taxa.",
+          "effective_from": "2026-03-05",
+          "checked_on": "2026-12-08",
+          "verification": "official_appendices_rule",
+          "scope_note": "Independent taxonomic verification remains necessary where pending."
+        }
+      }
     },
     {
       "original": "Saguinus oedipus",
@@ -5925,9 +6474,12 @@
           "values": [
             "I"
           ],
-          "source": "https://cites.org/eng/app/appendices.php",
-          "reference": "CITES Appendices(1).pdf, p. 18",
-          "verification": "Confirmed in official appendices supplied for audit"
+          "source": "https://cites.org/eng/app/appendices.php?gtranslate=ru",
+          "reference": "Explicit Appendix I listing or genus-wide Appendix I.",
+          "effective_from": "2026-03-05",
+          "checked_on": "2026-12-08",
+          "verification": "official_appendices_rule",
+          "scope_note": "Independent taxonomic verification remains necessary where pending."
         }
       }
     },
@@ -6058,9 +6610,12 @@
           "values": [
             "II"
           ],
-          "source": "https://cites.org/eng/app/appendices.php",
-          "reference": "CITES Appendices(1).pdf, p. 18",
-          "verification": "Confirmed in official appendices supplied for audit"
+          "source": "https://cites.org/eng/app/appendices.php?gtranslate=ru",
+          "reference": "Primates spp., except Appendix I taxa.",
+          "effective_from": "2026-03-05",
+          "checked_on": "2026-12-08",
+          "verification": "official_appendices_rule",
+          "scope_note": "Independent taxonomic verification remains necessary where pending."
         }
       },
       "taxonomy_source": "https://github.com/wcsbrintel/iwt_globalobservatory/blob/ibama-data/ibama-fauna/species-registry.json"
@@ -6072,7 +6627,19 @@
       "group": null,
       "gbif_key": null,
       "taxonomy_status": null,
-      "conservation": null
+      "conservation": {
+        "cites": {
+          "values": [
+            "II"
+          ],
+          "source": "https://cites.org/eng/app/appendices.php?gtranslate=ru",
+          "reference": "Primates spp., except Appendix I taxa.",
+          "effective_from": "2026-03-05",
+          "checked_on": "2026-12-08",
+          "verification": "official_appendices_rule",
+          "scope_note": "Independent taxonomic verification remains necessary where pending."
+        }
+      }
     },
     {
       "original": "Sapajus libidinosus",
@@ -6091,9 +6658,12 @@
           "values": [
             "II"
           ],
-          "source": "https://cites.org/eng/app/appendices.php",
-          "reference": "CITES Appendices(1).pdf, p. 18",
-          "verification": "Confirmed in official appendices supplied for audit"
+          "source": "https://cites.org/eng/app/appendices.php?gtranslate=ru",
+          "reference": "Primates spp., except Appendix I taxa.",
+          "effective_from": "2026-03-05",
+          "checked_on": "2026-12-08",
+          "verification": "official_appendices_rule",
+          "scope_note": "Independent taxonomic verification remains necessary where pending."
         }
       },
       "taxonomy_source": "https://github.com/wcsbrintel/iwt_globalobservatory/blob/ibama-data/ibama-fauna/species-registry.json"
@@ -6105,7 +6675,19 @@
       "group": null,
       "gbif_key": null,
       "taxonomy_status": null,
-      "conservation": null
+      "conservation": {
+        "cites": {
+          "values": [
+            "II"
+          ],
+          "source": "https://cites.org/eng/app/appendices.php?gtranslate=ru",
+          "reference": "Primates spp., except Appendix I taxa.",
+          "effective_from": "2026-03-05",
+          "checked_on": "2026-12-08",
+          "verification": "official_appendices_rule",
+          "scope_note": "Independent taxonomic verification remains necessary where pending."
+        }
+      }
     },
     {
       "original": "Sapajus nigritus",
@@ -6124,9 +6706,12 @@
           "values": [
             "II"
           ],
-          "source": "https://cites.org/eng/app/appendices.php",
-          "reference": "CITES Appendices(1).pdf, p. 18",
-          "verification": "Confirmed in official appendices supplied for audit"
+          "source": "https://cites.org/eng/app/appendices.php?gtranslate=ru",
+          "reference": "Primates spp., except Appendix I taxa.",
+          "effective_from": "2026-03-05",
+          "checked_on": "2026-12-08",
+          "verification": "official_appendices_rule",
+          "scope_note": "Independent taxonomic verification remains necessary where pending."
         }
       }
     },
@@ -6137,7 +6722,19 @@
       "group": null,
       "gbif_key": null,
       "taxonomy_status": null,
-      "conservation": null
+      "conservation": {
+        "cites": {
+          "values": [
+            "II"
+          ],
+          "source": "https://cites.org/eng/app/appendices.php?gtranslate=ru",
+          "reference": "Primates spp., except Appendix I taxa.",
+          "effective_from": "2026-03-05",
+          "checked_on": "2026-12-08",
+          "verification": "official_appendices_rule",
+          "scope_note": "Independent taxonomic verification remains necessary where pending."
+        }
+      }
     },
     {
       "original": "Sapajus sp",
@@ -6166,9 +6763,12 @@
           "values": [
             "II"
           ],
-          "source": "https://cites.org/eng/app/appendices.php",
-          "reference": "CITES Appendices(1).pdf, p. 18",
-          "verification": "Confirmed in official appendices supplied for audit"
+          "source": "https://cites.org/eng/app/appendices.php?gtranslate=ru",
+          "reference": "Primates spp., except Appendix I taxa.",
+          "effective_from": "2026-03-05",
+          "checked_on": "2026-12-08",
+          "verification": "official_appendices_rule",
+          "scope_note": "Independent taxonomic verification remains necessary where pending."
         }
       },
       "taxonomy_source": "https://github.com/wcsbrintel/iwt_globalobservatory/blob/ibama-data/ibama-fauna/species-registry.json"
@@ -6479,9 +7079,12 @@
           "values": [
             "II"
           ],
-          "source": "https://cites.org/eng/app/appendices.php",
-          "reference": "CITES Appendices(1).pdf, p. 24",
-          "verification": "Confirmed in official appendices supplied for audit"
+          "source": "https://cites.org/eng/app/appendices.php?gtranslate=ru",
+          "reference": "CITES order-wide II except named exclusions and I/III.",
+          "effective_from": "2026-03-05",
+          "checked_on": "2026-12-08",
+          "verification": "official_appendices_rule",
+          "scope_note": "Independent taxonomic verification remains necessary where pending."
         }
       }
     },
@@ -6902,7 +7505,19 @@
       "group": null,
       "gbif_key": null,
       "taxonomy_status": null,
-      "conservation": null
+      "conservation": {
+        "cites": {
+          "values": [
+            "II"
+          ],
+          "source": "https://cites.org/eng/app/appendices.php?gtranslate=ru",
+          "reference": "Order-wide II except I taxa and Sceloglaux albifacies.",
+          "effective_from": "2026-03-05",
+          "checked_on": "2026-12-08",
+          "verification": "official_appendices_rule",
+          "scope_note": "Independent taxonomic verification remains necessary where pending."
+        }
+      }
     },
     {
       "original": "Sturnella militaris",
@@ -7300,7 +7915,19 @@
       "group": null,
       "gbif_key": null,
       "taxonomy_status": null,
-      "conservation": null
+      "conservation": {
+        "cites": {
+          "values": [
+            "I"
+          ],
+          "source": "https://cites.org/eng/app/appendices.php?gtranslate=ru",
+          "reference": "Explicit Appendix I listing.",
+          "effective_from": "2026-03-05",
+          "checked_on": "2026-12-08",
+          "verification": "official_appendices_rule",
+          "scope_note": "Independent taxonomic verification remains necessary where pending."
+        }
+      }
     },
     {
       "original": "Tolypeutes matacus",
@@ -7371,7 +7998,19 @@
       "group": null,
       "gbif_key": null,
       "taxonomy_status": null,
-      "conservation": null
+      "conservation": {
+        "cites": {
+          "values": [
+            "II"
+          ],
+          "source": "https://cites.org/eng/app/appendices.php?gtranslate=ru",
+          "reference": "Iguana, Salvator and Tupinambis spp. II.",
+          "effective_from": "2026-03-05",
+          "checked_on": "2026-12-08",
+          "verification": "official_appendices_rule",
+          "scope_note": "Independent taxonomic verification remains necessary where pending."
+        }
+      }
     },
     {
       "original": "Tupinambis longilineus",
@@ -7380,7 +8019,19 @@
       "group": null,
       "gbif_key": null,
       "taxonomy_status": null,
-      "conservation": null
+      "conservation": {
+        "cites": {
+          "values": [
+            "II"
+          ],
+          "source": "https://cites.org/eng/app/appendices.php?gtranslate=ru",
+          "reference": "Iguana, Salvator and Tupinambis spp. II.",
+          "effective_from": "2026-03-05",
+          "checked_on": "2026-12-08",
+          "verification": "official_appendices_rule",
+          "scope_note": "Independent taxonomic verification remains necessary where pending."
+        }
+      }
     },
     {
       "original": "Tupinambis merianae",
@@ -7399,9 +8050,12 @@
           "values": [
             "II"
           ],
-          "source": "https://cites.org/eng/app/appendices.php",
-          "reference": "CITES Appendices(1).pdf, p. 42",
-          "verification": "Confirmed in official appendices supplied for audit"
+          "source": "https://cites.org/eng/app/appendices.php?gtranslate=ru",
+          "reference": "Iguana, Salvator and Tupinambis spp. II.",
+          "effective_from": "2026-03-05",
+          "checked_on": "2026-12-08",
+          "verification": "official_appendices_rule",
+          "scope_note": "Independent taxonomic verification remains necessary where pending."
         }
       },
       "group_review": true
@@ -7423,9 +8077,12 @@
           "values": [
             "II"
           ],
-          "source": "https://cites.org/eng/app/appendices.php",
-          "reference": "CITES Appendices(1).pdf, p. 42",
-          "verification": "Confirmed in official appendices supplied for audit"
+          "source": "https://cites.org/eng/app/appendices.php?gtranslate=ru",
+          "reference": "Iguana, Salvator and Tupinambis spp. II.",
+          "effective_from": "2026-03-05",
+          "checked_on": "2026-12-08",
+          "verification": "official_appendices_rule",
+          "scope_note": "Independent taxonomic verification remains necessary where pending."
         }
       },
       "group_review": true
@@ -7634,7 +8291,19 @@
       "group": null,
       "gbif_key": null,
       "taxonomy_status": null,
-      "conservation": null
+      "conservation": {
+        "cites": {
+          "values": [
+            "II"
+          ],
+          "source": "https://cites.org/eng/app/appendices.php?gtranslate=ru",
+          "reference": "Order-wide II except I taxa and Sceloglaux albifacies.",
+          "effective_from": "2026-03-05",
+          "checked_on": "2026-12-08",
+          "verification": "official_appendices_rule",
+          "scope_note": "Independent taxonomic verification remains necessary where pending."
+        }
+      }
     },
     {
       "original": "Tyto furcata",
@@ -7643,7 +8312,19 @@
       "group": null,
       "gbif_key": null,
       "taxonomy_status": null,
-      "conservation": null
+      "conservation": {
+        "cites": {
+          "values": [
+            "II"
+          ],
+          "source": "https://cites.org/eng/app/appendices.php?gtranslate=ru",
+          "reference": "Order-wide II except I taxa and Sceloglaux albifacies.",
+          "effective_from": "2026-03-05",
+          "checked_on": "2026-12-08",
+          "verification": "official_appendices_rule",
+          "scope_note": "Independent taxonomic verification remains necessary where pending."
+        }
+      }
     },
     {
       "original": "Vitalius sorocabae",
@@ -7726,12 +8407,34 @@
       "priority": "https://www.speciesplus.net/species",
       "official": "https://cites.org/eng/app/appendices.php",
       "version_effective_from": "2026-03-05",
-      "status": "partial_direct_verification_psittaciformes",
+      "status": "partial_direct_verification_multiple_orders",
       "source": "https://cites.org/eng/app/appendices.php?gtranslate=ru",
       "unresolved_names": [
         "Ara atwoodi",
         "Psittacula eques"
-      ]
+      ],
+      "last_batch": {
+        "reviewed": 76,
+        "groups": [
+          "Primates",
+          "Strigiformes",
+          "Boidae",
+          "Crocodylia",
+          "Falconiformes",
+          "Testudines",
+          "Sauria",
+          "Felidae",
+          "Tinamiformes"
+        ],
+        "conditional": [
+          "Ateles geoffroyi",
+          "Boa constrictor",
+          "Caiman crocodilus",
+          "Caiman latirostris",
+          "Melanosuchus niger",
+          "Puma concolor"
+        ]
+      }
     },
     "cms": {
       "priority": "https://www.speciesplus.net/species",
