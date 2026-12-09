@@ -1,6 +1,6 @@
 # Integração SEMIL-SP
 
-O seletor de instituições é compartilhado pelos modos mapa, globo e tela cheia. O arquivo official-sources-registry.json informa o nome em três idiomas e identifica fontes publicadas, em auditoria e adaptadores legados. A SEMIL-SP está em auditoria. O site continua usando a base revisada do IBAMA e as ocorrências OSINT.
+O seletor de instituições é compartilhado pelos modos mapa, globo e tela cheia. O arquivo official-sources-registry.json informa o nome em três idiomas e identifica fontes publicadas, em auditoria e adaptadores legados. O primeiro lote da SEMIL-SP contém cinco autos aprovados, distribuídos em quatro arquivos anuais. O manifesto público está em official-data/semil-sp/manifest.json. O site também inclui a base revisada do IBAMA e as ocorrências OSINT.
 
 O carregador consulta o manifesto de uma instituição selecionada, solicita apenas os anos que intersectam o recorte e confere SHA-256, identificação da instituição, data, contagens e unicidade. Com o filtro “Todo o período”, consulta os anos do manifesto. Os arquivos anuais já verificados são reaproveitados dentro da sessão. O adaptador IBAMA mantém a leitura de seus arquivos legados, com os anos do manifesto nacional.
 
