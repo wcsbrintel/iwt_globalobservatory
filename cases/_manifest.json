@@ -2,7 +2,7 @@
   "store_schema": 1,
   "source_file": "cases.json",
   "source_sha256": "a55bb9b4069ee6071a859cc47f4ee410a4c8325eac53ba5937b24af433f1d349",
-  "record_count": 1804,
+  "record_count": 1812,
   "top_level": "object",
   "records_key": "cases",
   "passthrough": {
@@ -2344,7 +2344,15 @@
     "2026/12/tgh-20261208-bataan-nine-cockatiels.json",
     "2026/12/tgh-20261208-boa-vista-122-birds.json",
     "2026/12/tgh-20261208-cosmo-city-ivory-arrest.json",
-    "2026/12/tgh-20261208-surabaya-75-birds.json"
+    "2026/12/tgh-20261208-surabaya-75-birds.json",
+    "2026/04/tgh-202604-sc-xanxere-capuchins.json",
+    "2026/04/tgh-20260401-br-sp-rancho-fundo.json",
+    "2026/04/tgh-20260408-br-mg-38-birds.json",
+    "2026/04/tgh-20260412-br-pe-recife-156-birds.json",
+    "2026/04/tgh-20260414-br-ba-pocoes-hedgehogs.json",
+    "2026/04/tgh-20260415-br-es-ajuruete-ii.json",
+    "2026/04/tgh-20260419-br-ba-valenca-crabs.json",
+    "2026/04/tgh-20260429-br-pa-santarem-purchase.json"
   ],
-  "compiled_sha256": "1e7eee1d088cbdc4c050d938aff806bf85962b053c7adaab3fafa38678123c90"
+  "compiled_sha256": "a49655c30e921db1bf3fcbd6e4b89d6c05461e02b8ced23e54c5de5b61219242"
 }
