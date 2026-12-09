@@ -1,14 +1,136 @@
 'use strict';
-// Official data loader, staging only until UI adapter and integration tests are complete.
-function validateManifest(m){if(!m||m.schema_version!==1||typeof m.institution!=="string"||m.unit!=="administrative_infraction_notice"||!Array.isArray(m.years)||!Number.isSafeInteger(m.records)||m.records<0)throw Error("Invalid official source manifest");const seen=new Set();let total=0;for(const y of m.years){if(!Number.isInteger(y.year)||y.year<1900||y.year>9999||seen.has(y.year)||!Number.isSafeInteger(y.records)||y.records<0||!/^[a-zA-Z0-9_-]+\.json$/.test(y.file)||!/^[a-f0-9]{64}$/.test(y.sha256))throw Error("Invalid annual entry");seen.add(y.year);total+=y.records;}if(total!==m.records)throw Error("Manifest count mismatch");return m;}
 
-function validateBatch(data,m,entry){if(data.schema_version!==1||data.institution!==m.institution||data.year!==entry.year||!Array.isArray(data.records)||data.records.length!==entry.records)throw Error("Invalid annual dataset");const ids=new Set();for(const r of data.records){if(!r.id||ids.has(r.id)||r.institution!==m.institution||!Array.isArray(r.seizure_items)||!Array.isArray(r.audit_flags)||typeof r.date_source_utc!=="string"||r.date_source_utc.slice(0,4)!==String(entry.year))throw Error("Invalid or duplicate official record");ids.add(r.id);}return data.records;}
+function validateManifest(manifest) {
+  if (manifest?.schema_version !== 1 || !manifest.institution ||
+      manifest.unit !== 'administrative_infraction_notice' ||
+      !Array.isArray(manifest.years) || !Number.isSafeInteger(manifest.records) || manifest.records < 0) {
+    throw Error('Invalid official source manifest');
+  }
+  const years = new Set(), files = new Set();
+  let count = 0;
+  for (const entry of manifest.years) {
+    if (!Number.isInteger(entry.year) || years.has(entry.year) ||
+        !Number.isSafeInteger(entry.records) || entry.records < 0 ||
+        !/^[\w-]+\.json$/.test(entry.file) || files.has(entry.file) || !/^[a-f0-9]{64}$/.test(entry.sha256)) {
+      throw Error('Invalid annual entry');
+    }
+    years.add(entry.year);
+    files.add(entry.file);
+    count += entry.records;
+  }
+  if (count !== manifest.records) throw Error('Manifest count mismatch');
+  return manifest;
+}
 
-function publicRecords(records){return records.filter(r=>r.publication_status==="approved"&&r.eligibility_status==="eligible"&&r.cross_source_dedup_status==="verified"&&typeof r.canonical_event_id==="string"&&r.canonical_event_id.length>0);}
+function validateRegistry(data) {
+  if (data?.schema_version !== 1 || !Array.isArray(data.institutions)) throw Error('Invalid official registry');
+  const seen = new Set();
+  for (const entry of data.institutions) {
+    if (!/^[\w-]+$/.test(entry.id) || seen.has(entry.id) ||
+        !['legacy', 'published', 'staging_only'].includes(entry.status) ||
+        !['pt', 'en', 'es'].every(k => typeof entry.labels?.[k] === 'string' && entry.labels[k]) ||
+        (entry.status === 'published' && (!entry.institution || !entry.manifest))) {
+      throw Error('Invalid institution entry');
+    }
+    seen.add(entry.id);
+  }
+  return data.institutions;
+}
 
-function uniqueEvents(records){const map=new Map();for(const r of publicRecords(records)){const key=r.canonical_event_id;if(!map.has(key))map.set(key,{canonical_event_id:key,documents:[]});map.get(key).documents.push(r);}return [...map.values()];}
+function validateBatch(data, manifest, entry) {
+  if (data?.schema_version !== 1 || data.institution !== manifest.institution ||
+      data.year !== entry.year || !Array.isArray(data.records) || data.records.length !== entry.records) {
+    throw Error('Invalid annual dataset');
+  }
+  const ids = new Set();
+  for (const row of data.records) {
+    const date = row.record_date || row.date_source_utc;
+    if (typeof row.id !== 'string' || !row.id || ids.has(row.id) || row.institution !== manifest.institution ||
+        !Array.isArray(row.seizure_items) || !Array.isArray(row.audit_flags) ||
+        !/^\d{4}-\d{2}-\d{2}$/.test(date) || Number(date.slice(0, 4)) !== entry.year ||
+        Number.isNaN(Date.parse(date)) || new Date(date).toISOString().slice(0, 10) !== date) {
+      throw Error('Invalid or duplicate official record');
+    }
+    ids.add(row.id);
+  }
+  return data.records;
+}
 
-async function loadSource(manifestUrl,{years=null,allowStaging=false,fetcher=globalThis.fetch}={}){const response=await fetcher(manifestUrl,{credentials:"omit",cache:"no-store"});if(!response.ok)throw Error("Manifest HTTP "+response.status);const m=validateManifest(await response.json());if(m.status!=="published"&&!allowStaging)throw Error("Source is not published");const base=new URL(manifestUrl,globalThis.location?.href);const entries=m.years.filter(y=>!years||years.includes(y.year)).sort((a,b)=>a.year-b.year);const ids=new Set(),records=[];for(const e of entries){const url=new URL(e.file,base);const response=await fetcher(url.href,{credentials:"omit"});if(!response.ok)throw Error("Data HTTP "+response.status);const bytes=await response.arrayBuffer();if(!globalThis.crypto?.subtle)throw Error("SHA-256 verification unavailable");const hash=Array.from(new Uint8Array(await crypto.subtle.digest("SHA-256",bytes)),x=>x.toString(16).padStart(2,"0")).join("");if(hash!==e.sha256)throw Error("Checksum mismatch "+e.year);const batch=validateBatch(JSON.parse(new TextDecoder().decode(bytes)),m,e);for(const row of batch){if(ids.has(row.id))throw Error("Duplicate official ID across years");ids.add(row.id);records.push(row);}}return {manifest:m,records:allowStaging?records:publicRecords(records)};}
-const officialSources=Object.freeze({validateManifest,validateBatch,publicRecords,uniqueEvents,loadSource});
-if(typeof window!=='undefined')window.OfficialSources=officialSources;
-if(typeof module!=='undefined')module.exports=officialSources;
+function publicRecords(records) {
+  return records.filter(row => row.publication_status === 'approved' && row.eligibility_status === 'eligible' &&
+    row.cross_source_dedup_status === 'verified' && typeof row.canonical_event_id === 'string' && row.canonical_event_id.trim());
+}
+
+function uniqueEvents(records) {
+  const map = new Map();
+  for (const row of publicRecords(records)) {
+    const key = row.canonical_event_id;
+    if (!map.has(key)) map.set(key, {canonical_event_id: key, documents: []});
+    map.get(key).documents.push(row);
+  }
+  return [...map.values()];
+}
+
+function selectYears(manifest, {year, range} = {}) {
+  const start = range?.start ? Number(range.start.slice(0, 4)) : -Infinity;
+  const end = range?.end ? Number(range.end.slice(0, 4)) : Infinity;
+  return manifest.years.map(e => e.year).filter(y => (!year || y === Number(year)) && y >= start && y <= end);
+}
+
+function sourceLoader(fetcher = globalThis.fetch, limit = 16) {
+  const batches = new Map(), manifests = new Map();
+  async function checkedFetch(url, cache) {
+    const response = await fetcher(url, {credentials: 'omit', cache, signal: AbortSignal.timeout(30000)});
+    if (!response.ok) throw Error('Official data HTTP ' + response.status);
+    return response;
+  }
+  function memo(map, key, callback) {
+    const promise = map.get(key) || callback().catch(error => {map.delete(key); throw error;});
+    map.delete(key);
+    map.set(key, promise);
+    return promise;
+  }
+  function getManifest(url) {
+    return memo(manifests, url, async () => validateManifest(await (await checkedFetch(url, 'no-cache')).json()));
+  }
+  function getBatch(base, manifest, entry) {
+    const url = new URL(entry.file, base);
+    url.searchParams.set('sha', entry.sha256);
+    return memo(batches, url.href, async () => {
+      const bytes = await (await checkedFetch(url.href, 'default')).arrayBuffer();
+      if (!globalThis.crypto?.subtle) throw Error('SHA-256 verification unavailable');
+      const actual = Array.from(new Uint8Array(await globalThis.crypto.subtle.digest('SHA-256', bytes)),
+        value => value.toString(16).padStart(2, '0')).join('');
+      if (actual !== entry.sha256) throw Error('Checksum mismatch ' + entry.year);
+      return validateBatch(JSON.parse(new TextDecoder().decode(bytes)), manifest, entry);
+    });
+  }
+  async function loadSource(manifestUrl, {years = null, allowStaging = false} = {}) {
+    const base = new URL(manifestUrl, globalThis.location?.href).href;
+    const manifest = await getManifest(base);
+    if (manifest.status !== 'published' && !allowStaging) throw Error('Source is not published');
+    const selection = years && new Set(years);
+    const entries = manifest.years.filter(e => !selection || selection.has(e.year)).sort((a,b) => a.year - b.year);
+    const ids = new Set(), records = [];
+    for (let offset = 0; offset < entries.length; offset += 3) {
+      const group = await Promise.all(entries.slice(offset, offset + 3).map(e => getBatch(base, manifest, e)));
+      for (const batch of group) for (const record of batch) {
+        if (ids.has(record.id)) throw Error('Duplicate official ID across years');
+        ids.add(record.id);
+        records.push(record);
+      }
+    }
+    while (batches.size > limit) batches.delete(batches.keys().next().value);
+    return {manifest, records: allowStaging ? records : publicRecords(records)};
+  }
+  return {getManifest, loadSource};
+}
+
+const loader = sourceLoader();
+const officialSources = Object.freeze({
+  validateManifest, validateRegistry, validateBatch, publicRecords, uniqueEvents, selectYears, sourceLoader,
+  getManifest: loader.getManifest,
+  loadSource: (url, options = {}) => options.fetcher ? sourceLoader(options.fetcher).loadSource(url, options) : loader.loadSource(url, options)
+});
+if (typeof window !== 'undefined') window.OfficialSources = officialSources;
+if (typeof module !== 'undefined') module.exports = officialSources;

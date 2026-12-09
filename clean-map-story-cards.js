@@ -64,9 +64,10 @@ window.CleanMapStoryCards=(()=>{
   const items=(p.seized_specimens||[]).filter(x=>x.scientific_name||x.common_name||Number.isFinite(x.quantity));
   const names=[...new Set((p.species_referenced||[]).concat(items).map(x=>x.scientific_name||x.common_name).filter(Boolean))];
   const quantities=items.filter(x=>Number.isFinite(x.quantity)&&x.quantity>0&&x.unit).slice(0,3).map(x=>[x.common_name||x.scientific_name,new Intl.NumberFormat(locales[lang]||locales.en).format(x.quantity),x.unit].filter(Boolean).join(' '));
-  const title=String(o.infraction_description||p.description||t.title),body=String(o.narrative_detail||p.description||'').replace(/\s+/g,' ').trim();
+  const translated=p.descriptions?.[lang],title=String(translated||o.infraction_description||p.description||t.title),body=String(translated||o.narrative_detail||p.description||'').replace(/\s+/g,' ').trim();
   const description=body.length>240?body.slice(0,240).replace(/\s+\S*$/,'')+'…':body;
-  return {kicker:t.k,title,place:[p.municipality,p.uf,({pt:'Brasil',en:'Brazil',es:'Brasil'})[lang]].filter(Boolean).join(' · '),eventDate:t.notice+': '+dateValue(e.day||p.date,lang),publicationDate:reported==='—'?'':t.fact+': '+reported,description:description+(description&&lang!=='pt'?' · '+t.original:''),fauna:names.slice(0,3).join(' · '),quantity:quantities.length?t.seized+': '+quantities.join(' · '):'',aria:t.open};
+  const dateLabel=e.dateBasis==='official_infraction_date'?({pt:'Infração informada',en:'Reported infraction',es:'Infracción informada'})[lang]||t.notice:t.notice;
+  return {kicker:e.sourceLabel?.[lang]||t.k,title,place:[p.municipality,p.uf,({pt:'Brasil',en:'Brazil',es:'Brasil'})[lang]].filter(Boolean).join(' · '),eventDate:dateLabel+': '+dateValue(e.day||p.date,lang),publicationDate:reported==='—'?'':t.fact+': '+reported,description:description+(description&&!translated&&lang!=='pt'?' · '+t.original:''),fauna:names.slice(0,3).join(' · '),quantity:quantities.length?t.seized+': '+quantities.join(' · '):'',aria:t.open};
  }
  function point(e,map,isVisible){
   if(!isGeo(e)||!map||typeof map.project!=='function')return null;

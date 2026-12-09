@@ -232,7 +232,7 @@ window.ObservatoryGlobe=(()=>{
   const displayed=window.GlobeData.mappedRecords(api.filtered(),ib?.filtered()||[]);
   window.CleanMapCountryChart?.render({
    root:get('cleanCountryChart'),records:officialOnly?displayed.map(e=>({...e,country:e.uf})):displayed,lang:api.lang(),officialOnly,
-   countryLabel:e=>officialOnly?e.country:e.sourceType==='ibama'?(window.CountryNames?.label('Brasil',api.lang())||'Brasil'):api.record(e).country,
+   countryLabel:e=>officialOnly?e.country:e.sourceType==='ibama'?(window.CountryNames?.label(e.country,api.lang())||e.country):api.record(e).country,
    limit:!expanded?4:window.matchMedia('(max-width:650px)').matches?5:8
   });
  }

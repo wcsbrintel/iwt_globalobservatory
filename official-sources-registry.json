@@ -1,0 +1,11 @@
+{
+  "schema_version": 1,
+  "institutions": [
+    {"id": "ibama", "status": "legacy", "labels": {"pt": "IBAMA", "en": "IBAMA", "es": "IBAMA"}},
+    {"id": "semil-sp", "status": "staging_only", "labels": {
+      "pt": "SEMIL-SP / Polícia Militar Ambiental",
+      "en": "SEMIL-SP / Environmental Military Police",
+      "es": "SEMIL-SP / Policía Militar Ambiental"
+    }}
+  ]
+}
