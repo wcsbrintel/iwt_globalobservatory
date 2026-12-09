@@ -1,0 +1,131 @@
+{
+  "id": "tgh-20260419-br-ba-valenca-crabs",
+  "tgh_record_id": "TG-H-20260419-BR-BA-VALENCA1555-001",
+  "status": "VALIDATED",
+  "country": "Brasil",
+  "country_code": "BR",
+  "region": "Américas",
+  "event_date": null,
+  "event_end_date": null,
+  "event_date_precision": "unknown",
+  "publication_date": "2026-04-19",
+  "publication_date_precision": "day",
+  "date_role": "publication_only_event_day_unconfirmed",
+  "coordinates": {
+    "lat": -13.369,
+    "lon": -39.073
+  },
+  "coordinate_precision": "municipality_generalized",
+  "georeference_method": "approximate_administrative_reference",
+  "is_exact_seizure_position": false,
+  "fauna_groups_aggregated": [
+    "Crustáceos"
+  ],
+  "modal_primary": "Fiscalização no defeso",
+  "quantity_count": 1555,
+  "quantity_kind": "animals",
+  "quantity_qualifier": "exact",
+  "quantity_by_group": {
+    "Crustáceos": 1555
+  },
+  "quantity_unassigned": 0,
+  "aggregate_operation": true,
+  "exclude_from_totals": true,
+  "trafficking_evidence_level": "FISHERIES_TRADE_SCOPE_CONDITIONAL",
+  "route_audit_status": "NO_CARTOGRAPHED_ROUTE",
+  "source_label": "www.ba.gov.br",
+  "source_url": "https://www.ba.gov.br/ssp/noticias/2026-04/88269/pm-realiza-apreensao-de-animais-silvestres-durante-operacao-de-defeso-em",
+  "taxon_text": "Caranguejo-uçá Ucides cordatus e guaiamum Cardisoma guanhumi",
+  "localization_schema_version": 1,
+  "case_context_status": "PT_EN_ES_OSINT_REVIEWED",
+  "source_reconciliation_status": "APRIL_2026_TG_H_REVIEW_2026_12_09",
+  "ingestion_batch": "TG-H-2026-12-09-PUBLICATION_AUTHORIZED",
+  "image_url": null,
+  "image_source_url": null,
+  "image_status": "NOT_VALIDATED",
+  "species_conservation_review": {
+    "review_date": "2026-12-09",
+    "records": [
+      {
+        "taxon": "Guaiamum Cardisoma guanhumi",
+        "quantity": "1035",
+        "identification": "Identificação pelo nome comum da fonte",
+        "iucn": "Global IUCN não verificada; Brasil SALVE: VU (nacional), categoria distinta",
+        "iucn_source": "https://salve.icmbio.gov.br/salve/api/pdf/doi/382b574f73347872452b77383535307574712f6f314c53642f66446e6a557a5a544e6e4d68484148742b553d",
+        "cites": "Não verificado nos apêndices para a espécie",
+        "cites_source": "https://cites.org/eng/app/appendices.php",
+        "cms": "Não verificado",
+        "cms_source": "https://www.cms.int/",
+        "caveats": "VU refere-se à avaliação brasileira, NÃO usar como IUCN mundial. Infrações pesqueiras requerem verificação de escopo."
+      },
+      {
+        "taxon": "Caranguejo-uçá Ucides cordatus",
+        "quantity": "520",
+        "identification": "Identificação pelo nome comum da fonte",
+        "iucn": "IUCN global não verificada; não extrapolar avaliação regional",
+        "iucn_source": "https://www.iucnredlist.org/",
+        "cites": "Não verificado",
+        "cites_source": "https://cites.org/eng/app/appendices.php",
+        "cms": "Não verificado",
+        "cms_source": "https://www.cms.int/",
+        "caveats": "Não confundir avaliação regional Rio Doce com global. Quantidade separada dos 1035 guaiamuns."
+      }
+    ]
+  },
+  "context_references": [
+    {
+      "id": "O",
+      "type": "case_source",
+      "label": "[O]",
+      "url": "https://www.ba.gov.br/ssp/noticias/2026-04/88269/pm-realiza-apreensao-de-animais-silvestres-durante-operacao-de-defeso-em"
+    },
+    {
+      "id": "O",
+      "type": "case_source",
+      "label": "[O]",
+      "url": "https://www.correio24horas.com.br/minha-bahia/mais-de-15-mil-animais-silvestres-sao-apreendidos-durante-operacao-na-bahia-0426"
+    }
+  ],
+  "context_evidence_audit": {
+    "review_date": "2026-12-09",
+    "no_route_inference": true,
+    "trade_not_proven": true,
+    "source_case_notes": "Published with qualifiers and exclusion from totals for conditional non-commercial cases."
+  },
+  "title_pt": "Fiscalização apreende 1.555 crustáceos comercializados irregularmente",
+  "location_label_pt": "Valença e Ituberá (BA), ponto de Valença",
+  "fauna_label_pt": "Crustáceos",
+  "taxon_text_pt": "Caranguejo-uçá Ucides cordatus e guaiamum Cardisoma guanhumi",
+  "modal_label_pt": "Fiscalização no defeso",
+  "quantity_label_pt": "1.555 crustáceos",
+  "quantity_note_pt": "1.555 crustáceos",
+  "geographic_note_pt": "Localização geral; não representa posição exata nem rota documentada.",
+  "card_text_pt": "Fiscalização apreende 1.555 crustáceos comercializados irregularmente. 1.555 crustáceos.",
+  "context_pt": "[O] Em operação de abril de 2026 anunciada em 19/04, a Cippa Porto Seguro e o Inema apreenderam 520 caranguejos-uçá e 1.035 guaiamuns vinculados a comércio ilegal em Valença e Ituberá, no Baixo Sul da Bahia, durante fiscalização de defeso. [T] A proteção do período reprodutivo e o controle de estoques integram o contexto regulatório; esta ocorrência requer revisão quanto ao enquadramento do comércio pesqueiro na política TG-H, sem somar indivíduos como casos independentes. [T] O guaiamum Cardisoma guanhumi tem avaliação nacional brasileira VU, distinta da avaliação global IUCN.\n\n[T | CONSERVAÇÃO] Guaiamum: VU em SALVE Brasil, não IUCN global. CITES/CMS não verificados; infração pesqueira em revisão de escopo.",
+  "route_audit_note_pt": "Localização geral; não representa posição exata nem rota documentada.",
+  "references_text_pt": "[O] https://www.ba.gov.br/ssp/noticias/2026-04/88269/pm-realiza-apreensao-de-animais-silvestres-durante-operacao-de-defeso-em ; [O] https://www.correio24horas.com.br/minha-bahia/mais-de-15-mil-animais-silvestres-sao-apreendidos-durante-operacao-na-bahia-0426",
+  "title_en": "Enforcement seizes 1,555 crabs linked to illegal trade",
+  "location_label_en": "Valença and Ituberá, Valença map reference",
+  "fauna_label_en": "Crustaceans",
+  "taxon_text_en": "Mangrove crab Ucides cordatus and blue land crab Cardisoma guanhumi",
+  "modal_label_en": "Closed-season enforcement",
+  "quantity_label_en": "1,555 crustaceans",
+  "quantity_note_en": "1,555 crustaceans",
+  "geographic_note_en": "Generalized location, not an exact seizure position or documented route.",
+  "card_text_en": "Enforcement seizes 1,555 crabs linked to illegal trade. 1,555 crustaceans.",
+  "context_en": "[O] During an April 2026 closed-season operation announced on 19 April, Bahia environmental police and Inema seized 520 mangrove crabs (Ucides cordatus) and 1,035 blue land crabs (Cardisoma guanhumi) linked to illegal trade around Valença and Ituberá. [T] Seasonal fishery restrictions protect reproduction and require stock controls. This case needs policy review before treating a fisheries violation as wildlife trafficking; 1,555 specimens are not 1,555 separate incidents. [T] Cardisoma guanhumi has a Brazilian national VU assessment, distinct from its global IUCN status.\n\n[T | CONSERVATION] Blue land crab: Brazilian SALVE VU, not global IUCN VU. CITES/CMS unverified; fisheries classification under review.",
+  "route_audit_note_en": "Generalized location, not an exact seizure position or documented route.",
+  "references_text_en": "[O] https://www.ba.gov.br/ssp/noticias/2026-04/88269/pm-realiza-apreensao-de-animais-silvestres-durante-operacao-de-defeso-em ; [O] https://www.correio24horas.com.br/minha-bahia/mais-de-15-mil-animais-silvestres-sao-apreendidos-durante-operacao-na-bahia-0426",
+  "title_es": "Fiscalización incauta 1.555 crustáceos del comercio irregular",
+  "location_label_es": "Valença e Ituberá, referencia de Valença",
+  "fauna_label_es": "Crustáceos",
+  "taxon_text_es": "Cangrejo uçá Ucides cordatus y guaiamum Cardisoma guanhumi",
+  "modal_label_es": "Fiscalización de veda",
+  "quantity_label_es": "1.555 crustáceos",
+  "quantity_note_es": "1.555 crustáceos",
+  "geographic_note_es": "Ubicación general, no es posición exacta ni ruta documentada.",
+  "card_text_es": "Fiscalización incauta 1.555 crustáceos del comercio irregular. 1.555 crustáceos.",
+  "context_es": "[O] En una operación de veda realizada en abril y anunciada el 19 de abril de 2026, la policía ambiental e Inema incautaron 520 cangrejos de manglar (Ucides cordatus) y 1.035 guaiamunes (Cardisoma guanhumi) vinculados a comercio ilegal en Valença e Ituberá, Bahía. [T] La veda protege la reproducción y requiere control de existencias. Debe revisarse la inclusión de infracciones pesqueras en TG-H; 1.555 ejemplares no equivalen a 1.555 casos. [T] Cardisoma guanhumi presenta clasificación brasileña nacional VU, diferente de una evaluación global de la UICN.\n\n[T | CONSERVACIÓN] Guaiamum: VU nacional SALVE, no UICN global. CITES/CMS no verificados; caso pesquero bajo revisión.",
+  "route_audit_note_es": "Ubicación general, no es posición exacta ni ruta documentada.",
+  "references_text_es": "[O] https://www.ba.gov.br/ssp/noticias/2026-04/88269/pm-realiza-apreensao-de-animais-silvestres-durante-operacao-de-defeso-em ; [O] https://www.correio24horas.com.br/minha-bahia/mais-de-15-mil-animais-silvestres-sao-apreendidos-durante-operacao-na-bahia-0426"
+}

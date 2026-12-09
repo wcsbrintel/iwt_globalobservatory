@@ -1,0 +1,119 @@
+{
+  "id": "tgh-20260414-br-ba-pocoes-hedgehogs",
+  "tgh_record_id": "TG-H-20260414-BR-BA-POCOES4-001",
+  "status": "VALIDATED",
+  "country": "Brasil",
+  "country_code": "BR",
+  "region": "Américas",
+  "event_date": "2026-04-14",
+  "event_end_date": null,
+  "event_date_precision": "day",
+  "publication_date": "2026-04-15",
+  "publication_date_precision": "day",
+  "date_role": "event_and_publication",
+  "coordinates": {
+    "lat": -14.525,
+    "lon": -40.366
+  },
+  "coordinate_precision": "municipality_generalized",
+  "georeference_method": "approximate_administrative_reference",
+  "is_exact_seizure_position": false,
+  "fauna_groups_aggregated": [
+    "Mamíferos"
+  ],
+  "modal_primary": "Ônibus interestadual",
+  "quantity_count": 4,
+  "quantity_kind": "animals",
+  "quantity_qualifier": "exact",
+  "quantity_by_group": {
+    "Mamíferos": 4
+  },
+  "quantity_unassigned": 0,
+  "aggregate_operation": false,
+  "exclude_from_totals": false,
+  "trafficking_evidence_level": "DECLARED_INTENT_TO_SELL",
+  "route_audit_status": "NO_CARTOGRAPHED_ROUTE",
+  "source_label": "www.gov.br",
+  "source_url": "https://www.gov.br/prf/pt-br/noticias/estaduais/bahia/2026/abril/ouricos-exoticos-sao-apreendidos-pela-prf-em-pocoes-ba-durante-fiscalizacao-na-br-116/",
+  "taxon_text": "Ouriços pigmeus africanos, Atelerix albiventris provável",
+  "localization_schema_version": 1,
+  "case_context_status": "PT_EN_ES_OSINT_REVIEWED",
+  "source_reconciliation_status": "APRIL_2026_TG_H_REVIEW_2026_12_09",
+  "ingestion_batch": "TG-H-2026-12-09-PUBLICATION_AUTHORIZED",
+  "image_url": null,
+  "image_source_url": null,
+  "image_status": "NOT_VALIDATED",
+  "species_conservation_review": {
+    "review_date": "2026-12-09",
+    "records": [
+      {
+        "taxon": "Ouriço pigmeu africano (Atelerix albiventris provável)",
+        "quantity": "4",
+        "identification": "Identificação provável por nome popular, não perícia",
+        "iucn": "LC somente se A. albiventris confirmado; fonte secundária",
+        "iucn_source": "https://www.pierrewildlife.com/searchspecies/mammals/othermam/otherms/atelerixalbiventris/",
+        "cites": "Não listado se A. albiventris confirmado (verificação secundária)",
+        "cites_source": "https://cites.org/eng/app/appendices.php",
+        "cms": "Não confirmado; consultar anexos CMS",
+        "cms_source": "https://www.cms.int/",
+        "caveats": "Não confundir ausência de listagem CITES com transporte legal; taxon permanece sujeito à confirmação"
+      }
+    ]
+  },
+  "context_references": [
+    {
+      "id": "O",
+      "type": "case_source",
+      "label": "[O]",
+      "url": "https://www.gov.br/prf/pt-br/noticias/estaduais/bahia/2026/abril/ouricos-exoticos-sao-apreendidos-pela-prf-em-pocoes-ba-durante-fiscalizacao-na-br-116/"
+    },
+    {
+      "id": "O",
+      "type": "case_source",
+      "label": "[O]",
+      "url": "https://www.ba.gov.br/inema/noticias/2026-04/93274/inema-reforca-combate-ao-transporte-ilegal-de-animais-apos-apreensao-de"
+    }
+  ],
+  "context_evidence_audit": {
+    "review_date": "2026-12-09",
+    "no_route_inference": true,
+    "trade_not_proven": false,
+    "source_case_notes": "Published with qualifiers and exclusion from totals for conditional non-commercial cases."
+  },
+  "title_pt": "PRF apreende quatro ouriços destinados à venda em Poções",
+  "location_label_pt": "BR-116, Poções (BA)",
+  "fauna_label_pt": "Mamíferos",
+  "taxon_text_pt": "Ouriços pigmeus africanos, Atelerix albiventris provável",
+  "modal_label_pt": "Ônibus interestadual",
+  "quantity_label_pt": "4 ouriços pigmeus africanos",
+  "quantity_note_pt": "4 ouriços pigmeus africanos",
+  "geographic_note_pt": "Localização geral; não representa posição exata nem rota documentada.",
+  "card_text_pt": "PRF apreende quatro ouriços destinados à venda em Poções. 4 ouriços pigmeus africanos.",
+  "context_pt": "[O] Em 14/04/2026, a PRF interceptou quatro ouriços pigmeus africanos sem documentação em ônibus na BR-116, Poções (BA), durante a Operação Conatus. O passageiro informou embarque em Guarapuava (PR), destino Sobral (CE) e intenção de venda a R$ 1.800 por animal. [T] A falta de documentação e finalidade comercial sustentam triagem por transporte para comércio irregular; a declaração do passageiro não demonstra a origem biológica ou rede de fornecimento. [T] Identificação Atelerix albiventris é hipótese com base no nome comum e deve ser confirmada.\n\n[T | CONSERVAÇÃO] IUCN LC apenas se Atelerix albiventris confirmado; CITES/CMS não verificados. Guarapuava–Sobral é itinerário declarado.",
+  "route_audit_note_pt": "Localização geral; não representa posição exata nem rota documentada.",
+  "references_text_pt": "[O] https://www.gov.br/prf/pt-br/noticias/estaduais/bahia/2026/abril/ouricos-exoticos-sao-apreendidos-pela-prf-em-pocoes-ba-durante-fiscalizacao-na-br-116/ ; [O] https://www.ba.gov.br/inema/noticias/2026-04/93274/inema-reforca-combate-ao-transporte-ilegal-de-animais-apos-apreensao-de",
+  "title_en": "Police seize four hedgehogs destined for sale in Poções",
+  "location_label_en": "BR-116, Poções, Bahia",
+  "fauna_label_en": "Mammals",
+  "taxon_text_en": "African pygmy hedgehogs, possibly Atelerix albiventris",
+  "modal_label_en": "Interstate bus",
+  "quantity_label_en": "4 African pygmy hedgehogs",
+  "quantity_note_en": "4 African pygmy hedgehogs",
+  "geographic_note_en": "Generalized location, not an exact seizure position or documented route.",
+  "card_text_en": "Police seize four hedgehogs destined for sale in Poções. 4 African pygmy hedgehogs.",
+  "context_en": "[O] On 14 April 2026, Brazilian highway police seized four undocumented African pygmy hedgehogs on an intercity bus on BR-116 in Poções, Bahia, during Operation Conatus. The passenger stated he boarded in Guarapuava, Paraná, was travelling to Sobral, Ceará, and intended to sell each animal for BRL 1,800. [T] Undocumented transport plus the declared sales purpose supports illegal-commerce screening; the statement does not establish breeding origin or a wider network. [T] Atelerix albiventris is a tentative name-based identification pending verification.\n\n[T | CONSERVATION] IUCN LC only if Atelerix albiventris confirmed; CITES/CMS unverified. Guarapuava–Sobral is a declared journey.",
+  "route_audit_note_en": "Generalized location, not an exact seizure position or documented route.",
+  "references_text_en": "[O] https://www.gov.br/prf/pt-br/noticias/estaduais/bahia/2026/abril/ouricos-exoticos-sao-apreendidos-pela-prf-em-pocoes-ba-durante-fiscalizacao-na-br-116/ ; [O] https://www.ba.gov.br/inema/noticias/2026-04/93274/inema-reforca-combate-ao-transporte-ilegal-de-animais-apos-apreensao-de",
+  "title_es": "Policía incauta cuatro erizos destinados a venta en Poções",
+  "location_label_es": "BR-116, Poções, Bahía",
+  "fauna_label_es": "Mamíferos",
+  "taxon_text_es": "Erizos pigmeos africanos, posiblemente Atelerix albiventris",
+  "modal_label_es": "Autobús interestatal",
+  "quantity_label_es": "4 erizos pigmeos africanos",
+  "quantity_note_es": "4 erizos pigmeos africanos",
+  "geographic_note_es": "Ubicación general, no es posición exacta ni ruta documentada.",
+  "card_text_es": "Policía incauta cuatro erizos destinados a venta en Poções. 4 erizos pigmeos africanos.",
+  "context_es": "[O] El 14 de abril de 2026, la PRF incautó cuatro erizos pigmeos africanos sin documentación en un autobús en la BR-116, Poções, Bahía, durante la operación Conatus. El pasajero declaró haber embarcado en Guarapuava (Paraná), tener como destino Sobral (Ceará) y pretender vender cada animal por 1.800 reales. [T] El transporte sin documentos y la finalidad comercial declarada justifican la clasificación preliminar; no prueban el origen biológico ni una red. [T] Atelerix albiventris es identificación provisional por nombre común.\n\n[T | CONSERVACIÓN] UICN LC solo si se confirma Atelerix albiventris; CITES/CMS no verificados. Guarapuava–Sobral es trayecto declarado.",
+  "route_audit_note_es": "Ubicación general, no es posición exacta ni ruta documentada.",
+  "references_text_es": "[O] https://www.gov.br/prf/pt-br/noticias/estaduais/bahia/2026/abril/ouricos-exoticos-sao-apreendidos-pela-prf-em-pocoes-ba-durante-fiscalizacao-na-br-116/ ; [O] https://www.ba.gov.br/inema/noticias/2026-04/93274/inema-reforca-combate-ao-transporte-ilegal-de-animais-apos-apreensao-de"
+}

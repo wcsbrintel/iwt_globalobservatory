@@ -1,0 +1,119 @@
+{
+  "id": "tgh-20260408-br-mg-38-birds",
+  "tgh_record_id": "TG-H-20260408-BR-MG-CONCEICAO38-001",
+  "status": "VALIDATED",
+  "country": "Brasil",
+  "country_code": "BR",
+  "region": "Américas",
+  "event_date": "2026-04-08",
+  "event_end_date": null,
+  "event_date_precision": "day",
+  "publication_date": "2026-04-09",
+  "publication_date_precision": "day",
+  "date_role": "event_and_publication",
+  "coordinates": {
+    "lat": -21.131,
+    "lon": -44.475
+  },
+  "coordinate_precision": "municipality_generalized",
+  "georeference_method": "approximate_administrative_reference",
+  "is_exact_seizure_position": false,
+  "fauna_groups_aggregated": [
+    "Aves"
+  ],
+  "modal_primary": "Cativeiro e remessas investigadas",
+  "quantity_count": 38,
+  "quantity_kind": "animals",
+  "quantity_qualifier": "exact",
+  "quantity_by_group": {
+    "Aves": 38
+  },
+  "quantity_unassigned": 0,
+  "aggregate_operation": false,
+  "exclude_from_totals": false,
+  "trafficking_evidence_level": "POLICE_REPORTED_INTERSTATE_TRADE",
+  "route_audit_status": "NO_CARTOGRAPHED_ROUTE",
+  "source_label": "www.jornalcorreiodacidade.com.br",
+  "source_url": "https://www.jornalcorreiodacidade.com.br/noticias/47674-operacao-desmantela-esquema-de-trafico-de-animais-silvestres",
+  "taxon_text": "21 aves nativas e 17 exóticas, sem táxons identificados",
+  "localization_schema_version": 1,
+  "case_context_status": "PT_EN_ES_OSINT_REVIEWED",
+  "source_reconciliation_status": "APRIL_2026_TG_H_REVIEW_2026_12_09",
+  "ingestion_batch": "TG-H-2026-12-09-PUBLICATION_AUTHORIZED",
+  "image_url": null,
+  "image_source_url": null,
+  "image_status": "NOT_VALIDATED",
+  "species_conservation_review": {
+    "review_date": "2026-12-09",
+    "records": [
+      {
+        "taxon": "21 aves nativas + 17 exóticas; táxons desconhecidos",
+        "quantity": "38 aves (total; 21 + 17)",
+        "identification": "Nenhuma espécie divulgada",
+        "iucn": "Indeterminado por falta de identificação de espécie",
+        "iucn_source": "https://www.iucnredlist.org/",
+        "cites": "Indeterminado; não generalizar CITES a todas as aves",
+        "cites_source": "https://cites.org/eng/app/appendices.php",
+        "cms": "Não verificado nominalmente; não atribuir apêndice CMS sem comprovação",
+        "cms_source": "https://www.cms.int/en/species",
+        "caveats": "Fluxo MG→SP/RJ atribuído pela polícia. Os 38 não correspondem a 38 vendas comprovadas; não gerar fatos em estados destinatários."
+      }
+    ]
+  },
+  "context_references": [
+    {
+      "id": "O",
+      "type": "case_source",
+      "label": "[O]",
+      "url": "https://www.jornalcorreiodacidade.com.br/noticias/47674-operacao-desmantela-esquema-de-trafico-de-animais-silvestres"
+    },
+    {
+      "id": "O",
+      "type": "case_source",
+      "label": "[O]",
+      "url": "https://www.em.com.br/gerais/2026/04/7394511-operacao-desarticula-esquema-de-trafico-de-animais-silvestres-em-minas.html"
+    }
+  ],
+  "context_evidence_audit": {
+    "review_date": "2026-12-09",
+    "no_route_inference": true,
+    "trade_not_proven": false,
+    "source_case_notes": "Published with qualifiers and exclusion from totals for conditional non-commercial cases."
+  },
+  "title_pt": "Polícia apreende 38 aves em investigação de tráfico em Minas Gerais",
+  "location_label_pt": "Conceição da Barra de Minas (MG), Brasil",
+  "fauna_label_pt": "Aves",
+  "taxon_text_pt": "21 aves nativas e 17 exóticas, sem táxons identificados",
+  "modal_label_pt": "Cativeiro e remessas investigadas",
+  "quantity_label_pt": "38 aves: 21 nativas, 17 exóticas",
+  "quantity_note_pt": "38 aves: 21 nativas, 17 exóticas",
+  "geographic_note_pt": "Localização geral; não representa posição exata nem rota documentada.",
+  "card_text_pt": "Polícia apreende 38 aves em investigação de tráfico em Minas Gerais. 38 aves: 21 nativas, 17 exóticas.",
+  "context_pt": "[O] Em 08/04/2026, o Grupo Especializado em Patrulhamento em Área de Mananciais fiscalizou suspeitos em Conceição da Barra de Minas (MG) em apuração de captura e envio ilegal de aves para São Paulo e Rio de Janeiro. Foram recuperadas 38 aves, das quais 21 descritas como nativas e 17 exóticas. A imprensa local relata três suspeitos e possível circuito interestadual, mas não individualiza compradores, datas de remessas ou venda de cada ave. [S] Literatura sobre comércio de aves fornece contexto ao risco de retirada e distribuição, sem demonstrar vínculo entre indivíduos e outras operações. [T] A aplicação de IUCN, CITES e CMS em nível de espécie é indeterminada porque a fonte não fornece nomes científicos. SP e RJ são destinos atribuídos pela investigação, sem novo registro de apreensão nesses estados.\n\n[T | CONSERVAÇÃO] IUCN/CITES/CMS indeterminados sem espécies; destinos SP/RJ são alegações policiais, não remessas observadas.",
+  "route_audit_note_pt": "Localização geral; não representa posição exata nem rota documentada.",
+  "references_text_pt": "[O] https://www.jornalcorreiodacidade.com.br/noticias/47674-operacao-desmantela-esquema-de-trafico-de-animais-silvestres ; [O] https://www.em.com.br/gerais/2026/04/7394511-operacao-desarticula-esquema-de-trafico-de-animais-silvestres-em-minas.html",
+  "title_en": "Police seize 38 birds in wildlife-trafficking investigation in Minas Gerais",
+  "location_label_en": "Conceição da Barra de Minas, Brazil",
+  "fauna_label_en": "Birds",
+  "taxon_text_en": "21 native and 17 exotic birds, no scientific identifications",
+  "modal_label_en": "Holding and alleged shipments",
+  "quantity_label_en": "38 birds: 21 native, 17 exotic",
+  "quantity_note_en": "38 birds: 21 native, 17 exotic",
+  "geographic_note_en": "Generalized location, not an exact seizure position or documented route.",
+  "card_text_en": "Police seize 38 birds in wildlife-trafficking investigation in Minas Gerais. 38 birds: 21 native, 17 exotic.",
+  "context_en": "[O] On 8 April 2026, environmental police investigated suspected bird capture and illegal dispatch from Conceição da Barra de Minas, Minas Gerais, towards São Paulo and Rio de Janeiro states. Officers recovered 38 birds, reported as 21 native and 17 exotic. Local reporting described three suspects and an alleged interstate supply channel, but did not identify buyers, shipment dates or a sale involving every seized bird. [S] Bird-trade literature supplies general risk context, not evidence connecting this operation to other cases. [T] Species-specific IUCN, CITES and CMS assessments cannot be assigned without scientific identification. São Paulo and Rio de Janeiro are attributed destination states, not additional seizure events.\n\n[T | CONSERVATION] IUCN/CITES/CMS indeterminate without species; SP/RJ are alleged destinations, not observed shipments.",
+  "route_audit_note_en": "Generalized location, not an exact seizure position or documented route.",
+  "references_text_en": "[O] https://www.jornalcorreiodacidade.com.br/noticias/47674-operacao-desmantela-esquema-de-trafico-de-animais-silvestres ; [O] https://www.em.com.br/gerais/2026/04/7394511-operacao-desarticula-esquema-de-trafico-de-animais-silvestres-em-minas.html",
+  "title_es": "Policía incauta 38 aves en investigación de tráfico en Minas Gerais",
+  "location_label_es": "Conceição da Barra de Minas, Brasil",
+  "fauna_label_es": "Aves",
+  "taxon_text_es": "21 aves nativas y 17 exóticas, sin especies identificadas",
+  "modal_label_es": "Cautiverio y envíos investigados",
+  "quantity_label_es": "38 aves: 21 nativas, 17 exóticas",
+  "quantity_note_es": "38 aves: 21 nativas, 17 exóticas",
+  "geographic_note_es": "Ubicación general, no es posición exacta ni ruta documentada.",
+  "card_text_es": "Policía incauta 38 aves en investigación de tráfico en Minas Gerais. 38 aves: 21 nativas, 17 exóticas.",
+  "context_es": "[O] El 8 de abril de 2026, la policía ambiental investigó la captura y el presunto envío irregular de aves desde Conceição da Barra de Minas, Minas Gerais, hacia los estados de São Paulo y Río de Janeiro. Se recuperaron 38 aves: 21 nativas y 17 exóticas. La prensa local informó de tres sospechosos y de un presunto canal interestatal, sin identificar compradores, fechas de envíos ni ventas de cada ejemplar. [S] Los estudios sobre el comercio de aves aportan contexto, no prueban vínculos con otras operaciones. [T] Sin identificación científica no corresponde asignar categorías IUCN ni apéndices CITES/CMS por especie. SP y RJ son destinos atribuidos por la investigación, no decomisos adicionales.\n\n[T | CONSERVACIÓN] UICN/CITES/CMS indeterminados sin especies; SP/RJ son destinos atribuidos, no envíos observados.",
+  "route_audit_note_es": "Ubicación general, no es posición exacta ni ruta documentada.",
+  "references_text_es": "[O] https://www.jornalcorreiodacidade.com.br/noticias/47674-operacao-desmantela-esquema-de-trafico-de-animais-silvestres ; [O] https://www.em.com.br/gerais/2026/04/7394511-operacao-desarticula-esquema-de-trafico-de-animais-silvestres-em-minas.html"
+}

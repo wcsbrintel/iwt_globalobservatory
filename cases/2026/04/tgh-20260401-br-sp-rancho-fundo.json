@@ -1,0 +1,133 @@
+{
+  "id": "tgh-20260401-br-sp-rancho-fundo",
+  "tgh_record_id": "TG-H-20260401-BR-SP-RANCHO-001",
+  "status": "VALIDATED",
+  "country": "Brasil",
+  "country_code": "BR",
+  "region": "Américas",
+  "event_date": "2026-04-01",
+  "event_end_date": null,
+  "event_date_precision": "day",
+  "publication_date": "2026-04-01",
+  "publication_date_precision": "day",
+  "date_role": "event_and_publication",
+  "coordinates": {
+    "lat": -23.5505,
+    "lon": -46.6333
+  },
+  "coordinate_precision": "municipality_generalized",
+  "georeference_method": "approximate_administrative_reference",
+  "is_exact_seizure_position": false,
+  "fauna_groups_aggregated": [
+    "Répteis",
+    "Aves"
+  ],
+  "modal_primary": "Busca em comércio",
+  "quantity_count": 3,
+  "quantity_kind": "animals",
+  "quantity_qualifier": "exact",
+  "quantity_by_group": {
+    "Répteis": 2,
+    "Aves": 1
+  },
+  "quantity_unassigned": 0,
+  "aggregate_operation": false,
+  "exclude_from_totals": true,
+  "trafficking_evidence_level": "INVESTIGATIVE_COMMERCIAL_INDICIA",
+  "route_audit_status": "NO_CARTOGRAPHED_ROUTE",
+  "source_label": "sbtnews.sbt.com.br",
+  "source_url": "https://sbtnews.sbt.com.br/noticia/policia/policia-federal-faz-operacao-contra-comercio-ilegal-de-animais-em-sao-paulo",
+  "taxon_text": "Corn snakes, Pantherophis guttatus provável; galo-de-campina, Paroaria dominicana provável",
+  "localization_schema_version": 1,
+  "case_context_status": "PT_EN_ES_OSINT_REVIEWED",
+  "source_reconciliation_status": "APRIL_2026_TG_H_REVIEW_2026_12_09",
+  "ingestion_batch": "TG-H-2026-12-09-PUBLICATION_AUTHORIZED",
+  "image_url": null,
+  "image_source_url": null,
+  "image_status": "NOT_VALIDATED",
+  "species_conservation_review": {
+    "review_date": "2026-12-09",
+    "records": [
+      {
+        "taxon": "Corn snake — Pantherophis guttatus (hipótese por nome comercial)",
+        "quantity": "2 serpentes",
+        "identification": "Nome comum publicado, sem laudo individual",
+        "iucn": "LC (IUCN 2016, avaliação 2015); condicional à identidade",
+        "iucn_source": "https://doi.org/10.2305/IUCN.UK.2016-3.RLTS.T63863A71740603.en",
+        "cites": "Sem inclusão CITES conhecida para o táxon provável",
+        "cites_source": "https://www.animaldiversity.org/accounts/Pantherophis_guttatus/",
+        "cms": "Não verificado nominalmente; não atribuir apêndice CMS sem comprovação",
+        "cms_source": "https://www.cms.int/en/species",
+        "caveats": "Os animais foram encontrados durante investigação de comércio de partes; não há prova de venda das duas serpentes. Condicionar status à identificação."
+      },
+      {
+        "taxon": "Galo-de-campina — Paroaria dominicana (identificação provável)",
+        "quantity": "1 ave",
+        "identification": "Nome vernacular da reportagem; falta taxonomia pericial",
+        "iucn": "LC — referência indicativa se Paroaria dominicana; não homologada por laudo",
+        "iucn_source": "https://www.iucnredlist.org/",
+        "cites": "Indeterminado/sem listagem nominal confirmada; requer conferência por espécie",
+        "cites_source": "https://cites.org/eng/app/appendices.php",
+        "cms": "Não verificado nominalmente; não atribuir apêndice CMS sem comprovação",
+        "cms_source": "https://www.cms.int/en/species",
+        "caveats": "Não concluir status ou comércio individual comprovado apenas a partir de nome popular."
+      }
+    ]
+  },
+  "context_references": [
+    {
+      "id": "O",
+      "type": "case_source",
+      "label": "[O]",
+      "url": "https://sbtnews.sbt.com.br/noticia/policia/policia-federal-faz-operacao-contra-comercio-ilegal-de-animais-em-sao-paulo"
+    },
+    {
+      "id": "O",
+      "type": "case_source",
+      "label": "[O]",
+      "url": "https://www.metropoles.com/sao-paulo/operacao-pf-comercio-animais-sp"
+    }
+  ],
+  "context_evidence_audit": {
+    "review_date": "2026-12-09",
+    "no_route_inference": true,
+    "trade_not_proven": true,
+    "source_case_notes": "Published with qualifiers and exclusion from totals for conditional non-commercial cases."
+  },
+  "title_pt": "Operação Rancho Fundo investiga comércio de fauna em São Paulo",
+  "location_label_pt": "São Paulo (SP), Brasil",
+  "fauna_label_pt": "Répteis e aves",
+  "taxon_text_pt": "Corn snakes, Pantherophis guttatus provável; galo-de-campina, Paroaria dominicana provável",
+  "modal_label_pt": "Busca em comércio",
+  "quantity_label_pt": "2 serpentes e 1 ave",
+  "quantity_note_pt": "2 serpentes e 1 ave",
+  "geographic_note_pt": "Localização geral; não representa posição exata nem rota documentada.",
+  "card_text_pt": "Operação Rancho Fundo investiga comércio de fauna em São Paulo. 2 serpentes e 1 ave.",
+  "context_pt": "[O] Em 1º/04/2026, a PF e o GEPAAR realizaram a Operação Rancho Fundo em estabelecimento comercial na cidade de São Paulo, investigando indícios de comércio ilegal de partes de animais anunciadas em rede social utilizada desde 2024. Foram recolhidas duas serpentes chamadas corn snakes e uma ave chamada galo-de-campina, além de celulares para perícia. Não há prova divulgada de que esses três exemplares tenham sido vendidos ou ofertados. [S] Estudos sobre comércio de aves e mercados de animais contextualizam riscos de origem e rastreabilidade, sem estabelecer vínculo com a operação. [T] A legislação brasileira de fauna e os controles CITES são instrumentos distintos; a identificação de espécies por nome popular não permite concluir automaticamente o enquadramento internacional. Não foram identificados origem de captura, destinatários ou rota.\n\n[T | CONSERVAÇÃO] IUCN LC se táxons prováveis confirmados; CITES/CMS não individualizados.",
+  "route_audit_note_pt": "Localização geral; não representa posição exata nem rota documentada.",
+  "references_text_pt": "[O] https://sbtnews.sbt.com.br/noticia/policia/policia-federal-faz-operacao-contra-comercio-ilegal-de-animais-em-sao-paulo ; [O] https://www.metropoles.com/sao-paulo/operacao-pf-comercio-animais-sp",
+  "title_en": "Rancho Fundo operation investigates wildlife trade in São Paulo",
+  "location_label_en": "São Paulo, Brazil",
+  "fauna_label_en": "Reptiles and birds",
+  "taxon_text_en": "Corn snakes, possibly Pantherophis guttatus; bird possibly Paroaria dominicana",
+  "modal_label_en": "Business search",
+  "quantity_label_en": "2 snakes and 1 bird",
+  "quantity_note_en": "2 snakes and 1 bird",
+  "geographic_note_en": "Generalized location, not an exact seizure position or documented route.",
+  "card_text_en": "Rancho Fundo operation investigates wildlife trade in São Paulo. 2 snakes and 1 bird.",
+  "context_en": "[O] On 1 April 2026, Brazil's Federal Police and environmental officers carried out Operation Rancho Fundo at a business in São Paulo, examining suspected illegal trade in animal parts advertised through a social-media account reportedly active since 2024. Two corn snakes and one bird described as a 'galo-de-campina' were recovered, along with phones for forensic review. No evidence was published that these three specimens had themselves been sold or offered for sale. [S] Research on wildlife and bird markets provides general context, not a documented connection to this case. [T] Brazilian wildlife rules and CITES controls differ; vernacular names alone do not establish species-level listings. Source, buyers and movement route were not identified.\n\n[T | CONSERVATION] IUCN LC only if tentative taxa are confirmed; CITES/CMS not individually verified.",
+  "route_audit_note_en": "Generalized location, not an exact seizure position or documented route.",
+  "references_text_en": "[O] https://sbtnews.sbt.com.br/noticia/policia/policia-federal-faz-operacao-contra-comercio-ilegal-de-animais-em-sao-paulo ; [O] https://www.metropoles.com/sao-paulo/operacao-pf-comercio-animais-sp",
+  "title_es": "Operación Rancho Fundo investiga comercio de fauna en São Paulo",
+  "location_label_es": "São Paulo, Brasil",
+  "fauna_label_es": "Reptiles y aves",
+  "taxon_text_es": "Serpientes posiblemente Pantherophis guttatus; ave posiblemente Paroaria dominicana",
+  "modal_label_es": "Allanamiento comercial",
+  "quantity_label_es": "2 serpientes y 1 ave",
+  "quantity_note_es": "2 serpientes y 1 ave",
+  "geographic_note_es": "Ubicación general, no es posición exacta ni ruta documentada.",
+  "card_text_es": "Operación Rancho Fundo investiga comercio de fauna en São Paulo. 2 serpientes y 1 ave.",
+  "context_es": "[O] El 1 de abril de 2026, la Policía Federal brasileña y agentes ambientales ejecutaron la operación Rancho Fundo en un establecimiento de São Paulo por indicios de comercio ilegal de partes de animales anunciado en una red social activa desde 2024. Se recuperaron dos serpientes conocidas como corn snakes y un ave denominada 'galo-de-campina', además de teléfonos para peritaje. No se publicó prueba de venta u oferta de estos tres ejemplares. [S] Estudios sobre mercados de aves y fauna ofrecen contexto general, sin demostrar vínculo con este caso. [T] La normativa brasileña de fauna y la CITES son mecanismos diferentes; el nombre común no confirma el taxón ni sus apéndices. Se desconocen origen, compradores y ruta.\n\n[T | CONSERVACIÓN] UICN LC solo con taxones confirmados; CITES/CMS no verificados.",
+  "route_audit_note_es": "Ubicación general, no es posición exacta ni ruta documentada.",
+  "references_text_es": "[O] https://sbtnews.sbt.com.br/noticia/policia/policia-federal-faz-operacao-contra-comercio-ilegal-de-animais-em-sao-paulo ; [O] https://www.metropoles.com/sao-paulo/operacao-pf-comercio-animais-sp"
+}

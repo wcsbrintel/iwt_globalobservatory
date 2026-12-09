@@ -1,0 +1,119 @@
+{
+  "id": "tgh-20260412-br-pe-recife-156-birds",
+  "tgh_record_id": "TG-H-20260413-BR-PE-RECIFE156-001",
+  "status": "VALIDATED",
+  "country": "Brasil",
+  "country_code": "BR",
+  "region": "Américas",
+  "event_date": "2026-04-12",
+  "event_end_date": null,
+  "event_date_precision": "day",
+  "publication_date": "2026-04-13",
+  "publication_date_precision": "day",
+  "date_role": "event_and_publication",
+  "coordinates": {
+    "lat": -8.054,
+    "lon": -34.924
+  },
+  "coordinate_precision": "municipality_generalized",
+  "georeference_method": "approximate_administrative_reference",
+  "is_exact_seizure_position": false,
+  "fauna_groups_aggregated": [
+    "Aves"
+  ],
+  "modal_primary": "Comércio em feira",
+  "quantity_count": 156,
+  "quantity_kind": "animals",
+  "quantity_qualifier": "exact",
+  "quantity_by_group": {
+    "Aves": 156
+  },
+  "quantity_unassigned": 0,
+  "aggregate_operation": false,
+  "exclude_from_totals": false,
+  "trafficking_evidence_level": "DIRECT_MARKET_SALES",
+  "route_audit_status": "NO_CARTOGRAPHED_ROUTE",
+  "source_label": "www.diariodepernambuco.com.br",
+  "source_url": "https://www.diariodepernambuco.com.br/vida-urbana/2026/04/11712085-aves-silvestres-sao-resgatadas-em-feira-no-recife.html",
+  "taxon_text": "156 aves, taxonomia individual não estabelecida",
+  "localization_schema_version": 1,
+  "case_context_status": "PT_EN_ES_OSINT_REVIEWED",
+  "source_reconciliation_status": "APRIL_2026_TG_H_REVIEW_2026_12_09",
+  "ingestion_batch": "TG-H-2026-12-09-PUBLICATION_AUTHORIZED",
+  "image_url": null,
+  "image_source_url": null,
+  "image_status": "NOT_VALIDATED",
+  "species_conservation_review": {
+    "review_date": "2026-12-09",
+    "records": [
+      {
+        "taxon": "Aves nativas e exóticas não individualizadas",
+        "quantity": "156 (122 nativas; 34 exóticas)",
+        "identification": "Espécies não informadas",
+        "iucn": "Indeterminável por espécie",
+        "iucn_source": "https://www.iucnredlist.org/",
+        "cites": "Indeterminável; depende da espécie",
+        "cites_source": "https://cites.org/eng/app/appendices.php",
+        "cms": "Indeterminável; depende da espécie",
+        "cms_source": "https://www.cms.int/",
+        "caveats": "Sem identificação taxonômica não atribuir listas por grupo; 156 é total misto, não 156 ameaçadas"
+      }
+    ]
+  },
+  "context_references": [
+    {
+      "id": "O",
+      "type": "case_source",
+      "label": "[O]",
+      "url": "https://www.diariodepernambuco.com.br/vida-urbana/2026/04/11712085-aves-silvestres-sao-resgatadas-em-feira-no-recife.html"
+    },
+    {
+      "id": "O",
+      "type": "case_source",
+      "label": "[O]",
+      "url": "https://portal.mppe.mp.br/w/mppe-busca-identificar-respons%C3%A1veis-pela-comercializa%C3%A7%C3%A3o-de-aves-silvestres-no-bairro-do-cordeiro"
+    }
+  ],
+  "context_evidence_audit": {
+    "review_date": "2026-12-09",
+    "no_route_inference": true,
+    "trade_not_proven": false,
+    "source_case_notes": "Published with qualifiers and exclusion from totals for conditional non-commercial cases."
+  },
+  "title_pt": "Operação apreende 156 aves para venda na feira do Cordeiro",
+  "location_label_pt": "Feira do Cordeiro, Recife (PE)",
+  "fauna_label_pt": "Aves",
+  "taxon_text_pt": "156 aves, taxonomia individual não estabelecida",
+  "modal_label_pt": "Comércio em feira",
+  "quantity_label_pt": "156 aves: 122 nativas, 34 exóticas",
+  "quantity_note_pt": "156 aves: 122 nativas, 34 exóticas",
+  "geographic_note_pt": "Localização geral; não representa posição exata nem rota documentada.",
+  "card_text_pt": "Operação apreende 156 aves para venda na feira do Cordeiro. 156 aves: 122 nativas, 34 exóticas.",
+  "context_pt": "[O] No fim de semana anterior a 13/04/2026, a CPRH apreendeu 156 aves oferecidas irregularmente na feira do Cordeiro, Recife (PE); 122 eram nativas e 34 exóticas. A agência informou multas de R$ 80,2 mil e encaminhamento ao Cetras Tangará. A negociação presencial caracteriza indício direto de comércio ilegal. [T] A fiscalização em mercados de aves exige distinguir espécies nativas e exóticas e verificar a origem de cada exemplar; o total não comprova rede, fornecedores nem rotas interestaduais. [O] A cobertura local documenta o evento, sem desagregar espécies.\n\n[T | CONSERVAÇÃO] MPPE confirmou a operação em 12/04; 156 é a contagem atualizada, não somar com 151 preliminar. IUCN/CITES/CMS exigem espécies.",
+  "route_audit_note_pt": "Localização geral; não representa posição exata nem rota documentada.",
+  "references_text_pt": "[O] https://www.diariodepernambuco.com.br/vida-urbana/2026/04/11712085-aves-silvestres-sao-resgatadas-em-feira-no-recife.html ; [O] https://portal.mppe.mp.br/w/mppe-busca-identificar-respons%C3%A1veis-pela-comercializa%C3%A7%C3%A3o-de-aves-silvestres-no-bairro-do-cordeiro",
+  "title_en": "Operation seizes 156 birds offered for sale at Cordeiro market",
+  "location_label_en": "Cordeiro market, Recife",
+  "fauna_label_en": "Birds",
+  "taxon_text_en": "156 birds, individual species not established",
+  "modal_label_en": "Market sales",
+  "quantity_label_en": "156 birds: 122 native, 34 exotic",
+  "quantity_note_en": "156 birds: 122 native, 34 exotic",
+  "geographic_note_en": "Generalized location, not an exact seizure position or documented route.",
+  "card_text_en": "Operation seizes 156 birds offered for sale at Cordeiro market. 156 birds: 122 native, 34 exotic.",
+  "context_en": "[O] During the weekend preceding 13 April 2026, Pernambuco's environmental agency CPRH seized 156 birds offered for sale illegally at Recife's Cordeiro market: 122 native and 34 exotic birds. Authorities reported BRL 80,200 in fines and transferred the birds to the Tangará wildlife triage centre. Direct sales at the market support an illegal-trade classification. [T] Species and provenance must be assessed individually; the count alone does not establish suppliers or interstate routes. [O] Local coverage documents the operation but does not provide a species-by-species breakdown.\n\n[T | CONSERVATION] MPPE confirmed 12 April; 156 supersedes early 151. IUCN/CITES/CMS require species identification.",
+  "route_audit_note_en": "Generalized location, not an exact seizure position or documented route.",
+  "references_text_en": "[O] https://www.diariodepernambuco.com.br/vida-urbana/2026/04/11712085-aves-silvestres-sao-resgatadas-em-feira-no-recife.html ; [O] https://portal.mppe.mp.br/w/mppe-busca-identificar-respons%C3%A1veis-pela-comercializa%C3%A7%C3%A3o-de-aves-silvestres-no-bairro-do-cordeiro",
+  "title_es": "Operativo incauta 156 aves destinadas a venta en la feria del Cordeiro",
+  "location_label_es": "Feria del Cordeiro, Recife",
+  "fauna_label_es": "Aves",
+  "taxon_text_es": "156 aves, especies individuales no establecidas",
+  "modal_label_es": "Venta en feria",
+  "quantity_label_es": "156 aves: 122 nativas, 34 exóticas",
+  "quantity_note_es": "156 aves: 122 nativas, 34 exóticas",
+  "geographic_note_es": "Ubicación general, no es posición exacta ni ruta documentada.",
+  "card_text_es": "Operativo incauta 156 aves destinadas a venta en la feria del Cordeiro. 156 aves: 122 nativas, 34 exóticas.",
+  "context_es": "[O] Durante el fin de semana anterior al 13 de abril de 2026, la agencia ambiental CPRH incautó 156 aves ofrecidas ilegalmente en la feria del Cordeiro, Recife: 122 nativas y 34 exóticas. Se notificaron multas por 80.200 reales y el traslado al centro Tangará. La oferta de venta constituye evidencia directa de comercio ilegal. [T] Deben verificarse las especies y procedencias individualmente; el total no demuestra proveedores ni rutas interestatales. [O] La prensa local documenta la acción, sin desglose por especie.\n\n[T | CONSERVACIÓN] MPPE confirmó el 12 de abril; 156 sustituye a 151 preliminar. UICN/CITES/CMS requieren identificar especies.",
+  "route_audit_note_es": "Ubicación general, no es posición exacta ni ruta documentada.",
+  "references_text_es": "[O] https://www.diariodepernambuco.com.br/vida-urbana/2026/04/11712085-aves-silvestres-sao-resgatadas-em-feira-no-recife.html ; [O] https://portal.mppe.mp.br/w/mppe-busca-identificar-respons%C3%A1veis-pela-comercializa%C3%A7%C3%A3o-de-aves-silvestres-no-bairro-do-cordeiro"
+}

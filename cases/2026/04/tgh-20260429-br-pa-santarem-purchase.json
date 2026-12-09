@@ -1,0 +1,133 @@
+{
+  "id": "tgh-20260429-br-pa-santarem-purchase",
+  "tgh_record_id": "TG-H-20260429-BR-PA-SANTAREM3-001",
+  "status": "VALIDATED",
+  "country": "Brasil",
+  "country_code": "BR",
+  "region": "Américas",
+  "event_date": "2026-04-29",
+  "event_end_date": null,
+  "event_date_precision": "day",
+  "publication_date": "2026-04-30",
+  "publication_date_precision": "day",
+  "date_role": "event_and_publication",
+  "coordinates": {
+    "lat": -2.439,
+    "lon": -54.699
+  },
+  "coordinate_precision": "municipality_generalized",
+  "georeference_method": "approximate_administrative_reference",
+  "is_exact_seizure_position": false,
+  "fauna_groups_aggregated": [
+    "Aves",
+    "Mamíferos"
+  ],
+  "modal_primary": "Compra declarada",
+  "quantity_count": 3,
+  "quantity_kind": "animals",
+  "quantity_qualifier": "exact",
+  "quantity_by_group": {
+    "Aves": 2,
+    "Mamíferos": 1
+  },
+  "quantity_unassigned": 0,
+  "aggregate_operation": false,
+  "exclude_from_totals": true,
+  "trafficking_evidence_level": "REPORTED_PURCHASE_WITHOUT_RESALE",
+  "route_audit_status": "NO_CARTOGRAPHED_ROUTE",
+  "source_label": "plantao24horasnews.com.br",
+  "source_url": "https://plantao24horasnews.com.br/jovem-e-preso-com-drogas-arma-municoes-e-animais-silvestres-em-santarem/",
+  "taxon_text": "Curiós, Sporophila angolensis provável, e esquilo não identificado",
+  "localization_schema_version": 1,
+  "case_context_status": "PT_EN_ES_OSINT_REVIEWED",
+  "source_reconciliation_status": "APRIL_2026_TG_H_REVIEW_2026_12_09",
+  "ingestion_batch": "TG-H-2026-12-09-PUBLICATION_AUTHORIZED",
+  "image_url": null,
+  "image_source_url": null,
+  "image_status": "NOT_VALIDATED",
+  "species_conservation_review": {
+    "review_date": "2026-12-09",
+    "records": [
+      {
+        "taxon": "Curió — Sporophila angolensis, inferido do nome popular",
+        "quantity": "2 aves",
+        "identification": "Identificação por nome popular, sem laudo taxonômico",
+        "iucn": "LC se Sporophila angolensis confirmado; requer conferência de versão da IUCN",
+        "iucn_source": "https://www.iucnredlist.org/",
+        "cites": "Não verificado para espécime; consulta por espécie necessária",
+        "cites_source": "https://cites.org/eng/app/appendices.php",
+        "cms": "Não verificado; ausência de citação não prova não inclusão",
+        "cms_source": "https://www.cms.int/",
+        "caveats": "Curió não deve ser confundido com espécies semelhantes. Status condicional até validação taxonômica e versões."
+      },
+      {
+        "taxon": "Esquilo — Sciuridae indeterminado",
+        "quantity": "1 mamífero",
+        "identification": "Identificação apenas popular 'esquilo', sem gênero/espécie",
+        "iucn": "Indeterminável",
+        "iucn_source": "https://www.iucnredlist.org/",
+        "cites": "Indeterminável por espécie",
+        "cites_source": "https://cites.org/eng/app/appendices.php",
+        "cms": "Indeterminável por espécie",
+        "cms_source": "https://www.cms.int/",
+        "caveats": "Não atribuir IUCN/CITES/CMS a táxon que a notícia não identifica."
+      }
+    ]
+  },
+  "context_references": [
+    {
+      "id": "O",
+      "type": "case_source",
+      "label": "[O]",
+      "url": "https://plantao24horasnews.com.br/jovem-e-preso-com-drogas-arma-municoes-e-animais-silvestres-em-santarem/"
+    },
+    {
+      "id": "O",
+      "type": "case_source",
+      "label": "[O]",
+      "url": "https://oimpacto.com.br/2026/04/acao-da-pm-e-semma-resulta-em-apreensao-de-drogas-arma-e-animais-suspeito-e-preso-em-santarem/"
+    }
+  ],
+  "context_evidence_audit": {
+    "review_date": "2026-12-09",
+    "no_route_inference": true,
+    "trade_not_proven": true,
+    "source_case_notes": "Published with qualifiers and exclusion from totals for conditional non-commercial cases."
+  },
+  "title_pt": "Polícia apreende dois curiós e um esquilo em Santarém",
+  "location_label_pt": "Comunidade Jacamim, Santarém (PA)",
+  "fauna_label_pt": "Aves e mamíferos",
+  "taxon_text_pt": "Curiós, Sporophila angolensis provável, e esquilo não identificado",
+  "modal_label_pt": "Compra declarada",
+  "quantity_label_pt": "2 curiós e 1 esquilo",
+  "quantity_note_pt": "2 curiós e 1 esquilo",
+  "geographic_note_pt": "Localização geral; não representa posição exata nem rota documentada.",
+  "card_text_pt": "Polícia apreende dois curiós e um esquilo em Santarém. 2 curiós e 1 esquilo.",
+  "context_pt": "[O] Em 29/04/2026, policiais militares e a Semma de Santarém apreenderam dois curiós e um esquilo em residência na comunidade Jacamim, planalto de Santarém (PA). Reportagem local informa que o responsável disse ter comprado os curiós por R$ 150 e o esquilo por R$ 300, mas não identifica vendedor, local de captura ou objetivo de revenda. A fiscalização ocorreu em investigação principal sobre drogas e arma; tal circunstância não demonstra uma rede de tráfico de fauna. [T] O manejo de aves passeriformes requer controle da origem e de registros legais; a situação dos espécimes depende da documentação que não foi apresentada nas notícias. [T] O nome popular curió é associado a Sporophila angolensis; 'esquilo' não permite atribuição taxonômica a espécie. [O] As duas reportagens descrevem o mesmo fato, não dois casos.\n\n[T | CONSERVAÇÃO] IUCN LC somente se Sporophila angolensis confirmado; esquilo sem espécie. CITES/CMS não verificados; compra não implica revenda.",
+  "route_audit_note_pt": "Localização geral; não representa posição exata nem rota documentada.",
+  "references_text_pt": "[O] https://plantao24horasnews.com.br/jovem-e-preso-com-drogas-arma-municoes-e-animais-silvestres-em-santarem/ ; [O] https://oimpacto.com.br/2026/04/acao-da-pm-e-semma-resulta-em-apreensao-de-drogas-arma-e-animais-suspeito-e-preso-em-santarem/",
+  "title_en": "Police seize two curió birds and squirrel in Santarém",
+  "location_label_en": "Jacamim community, Santarém",
+  "fauna_label_en": "Birds and mammals",
+  "taxon_text_en": "Curió birds, possibly Sporophila angolensis, and unidentified squirrel",
+  "modal_label_en": "Reported purchase",
+  "quantity_label_en": "2 curió birds and 1 squirrel",
+  "quantity_note_en": "2 curió birds and 1 squirrel",
+  "geographic_note_en": "Generalized location, not an exact seizure position or documented route.",
+  "card_text_en": "Police seize two curió birds and squirrel in Santarém. 2 curió birds and 1 squirrel.",
+  "context_en": "[O] On 29 April 2026, military police and Santarém municipal environmental officers seized two seedeaters described as curiós and one squirrel at a house in Jacamim, Santarém, Pará. Local reporting states that the person said he had bought the birds for BRL 150 and the squirrel for BRL 300; neither supplier, capture origin nor resale intent was identified. The principal police investigation involved drugs and a firearm and does not itself establish a wildlife-trafficking network. [T] The legality of bird ownership requires provenance and permits, which the articles do not document. [T] Curió usually corresponds to Sporophila angolensis; the squirrel remains unidentified at species level. [O] Two reports refer to a single incident.\n\n[T | CONSERVATION] IUCN LC only if Sporophila angolensis confirmed; squirrel unidentified. CITES/CMS unverified; purchase is not resale.",
+  "route_audit_note_en": "Generalized location, not an exact seizure position or documented route.",
+  "references_text_en": "[O] https://plantao24horasnews.com.br/jovem-e-preso-com-drogas-arma-municoes-e-animais-silvestres-em-santarem/ ; [O] https://oimpacto.com.br/2026/04/acao-da-pm-e-semma-resulta-em-apreensao-de-drogas-arma-e-animais-suspeito-e-preso-em-santarem/",
+  "title_es": "Policía incauta dos curiós y una ardilla en Santarém",
+  "location_label_es": "Comunidad Jacamim, Santarém",
+  "fauna_label_es": "Aves y mamíferos",
+  "taxon_text_es": "Curiós, posiblemente Sporophila angolensis, y ardilla no identificada",
+  "modal_label_es": "Compra declarada",
+  "quantity_label_es": "2 curiós y 1 ardilla",
+  "quantity_note_es": "2 curiós y 1 ardilla",
+  "geographic_note_es": "Ubicación general, no es posición exacta ni ruta documentada.",
+  "card_text_es": "Policía incauta dos curiós y una ardilla en Santarém. 2 curiós y 1 ardilla.",
+  "context_es": "[O] El 29 de abril de 2026, policías militares y agentes municipales ambientales de Santarém decomisaron dos aves llamadas curiós y una ardilla en una vivienda de Jacamim, Santarém, Pará. La prensa local informa que el responsable afirmó haber comprado las aves por 150 reales y la ardilla por 300 reales, sin identificar proveedor, origen de captura ni finalidad de reventa. La investigación principal trataba de drogas y un arma; ello no demuestra una red de tráfico de fauna. [T] La legalidad de la posesión requiere verificar la documentación de origen. [T] Curió suele corresponder a Sporophila angolensis; la ardilla no fue identificada a especie. [O] Dos noticias se refieren al mismo hecho.\n\n[T | CONSERVACIÓN] UICN LC solo si se confirma Sporophila angolensis; ardilla sin especie. CITES/CMS no verificados; compra no es reventa.",
+  "route_audit_note_es": "Ubicación general, no es posición exacta ni ruta documentada.",
+  "references_text_es": "[O] https://plantao24horasnews.com.br/jovem-e-preso-com-drogas-arma-municoes-e-animais-silvestres-em-santarem/ ; [O] https://oimpacto.com.br/2026/04/acao-da-pm-e-semma-resulta-em-apreensao-de-drogas-arma-e-animais-suspeito-e-preso-em-santarem/"
+}
