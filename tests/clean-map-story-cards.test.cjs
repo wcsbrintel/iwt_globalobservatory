@@ -32,11 +32,15 @@ test('title and full short description are retained without truncation',()=>{
  const b=format({card_text_pt:'Descrição em português.'},{},'pt');
  assert.equal(b.description,'Descrição em português.');
 });
-test('event fields always use textContent rather than untrusted HTML',()=>{
+test('event fields allow generated italics and escape source HTML',()=>{
  const a=format({},{title:'<script>alert(1)</script>',summary:'<img src=x onerror=alert(1)>'},'en');
  assert.equal(a.title,'<script>alert(1)</script>');
  assert.equal(a.description,'<img src=x onerror=alert(1)>');
  const source=fs.readFileSync(path.join(__dirname,'..','clean-map-story-cards.js'),'utf8');
- assert.ok(source.includes('nodes.description.textContent=d.description'));
- assert.ok(!source.includes('.innerHTML'));
+ const context={window:{}};
+ vm.runInNewContext(fs.readFileSync(path.join(__dirname,'..','scientific-text.js'),'utf8'),context);
+ assert.equal(context.window.ScientificText.html(a.description),'&lt;img src=x onerror=alert(1)&gt;');
+ assert.equal(context.window.ScientificText.html(a.title),'&lt;script&gt;alert(1)&lt;/script&gt;');
+ assert.equal(context.window.ScientificText.html('Plebeia sp.',['Plebeia sp.']),'<em>Plebeia </em>sp.');
+ assert.ok(source.includes('nodes.description.innerHTML=sci(d.description)'));
 });

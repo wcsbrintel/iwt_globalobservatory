@@ -35,6 +35,15 @@ window.GlobeData=(()=>{
  }
  // Display counts use the same valid-coordinate records as the map, independent of statistical eligibility.
  function mappedRecords(osint=[],official=[]){return [...osint,...official].filter(valid);}
+ const canonicalId = record => String(record.canonicalEventId || record.case_id || record.id);
+ function uniqueEvents(records){
+  const events = new Map();
+  for(const record of records){
+   const id = canonicalId(record);
+   if(!events.has(id)) events.set(id,record);
+  }
+  return [...events.values()];
+ }
  function routes(records){return window.DocumentedRoutes?.segments(records)||[];}
- return {valid,visible,cluster,exactGroups,mappedRecords,routes};
+ return {valid,visible,cluster,exactGroups,mappedRecords,canonicalId,uniqueEvents,routes};
 })();

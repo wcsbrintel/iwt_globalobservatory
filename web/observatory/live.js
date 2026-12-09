@@ -48,23 +48,24 @@ function conservationExport(entries){return (entries||[]).map(x=>{const v=window
 const jsonExport=x=>JSON.stringify(x??[]);
 function exportRows(){
  const osint=filtered().map(raw=>{const e=record(raw);return {
- data_source:'OSINT',case_id:e.case_id||e.id,date:e.eventDate||e.event_date||e.event_month||'',date_basis:'occurrence',publication_date:e.publication_date||'',event_date_precision:e.event_date_precision||(e.eventDate?'day':'unknown'),
+ data_source:'OSINT',case_id:e.case_id||e.id,canonical_event_id:window.GlobeData.canonicalId(e),date:e.eventDate||e.event_date||e.event_month||'',date_basis:'occurrence',publication_date:e.publication_date||'',event_date_precision:e.event_date_precision||(e.eventDate?'day':'unknown'),
  country:e.country,location:e.city,latitude:e.lat,longitude:e.lng,geographic_note:e.geoNote||'',species:e.taxon||e.species,taxonomic_group:e.groups.map(term).join(' | '),quantity:quantity(e),
  transport_mode:e.mode,case_description:e.summary,case_context:e['context_'+lang]||'',source:e.source,source_url:e.url,status:e.status||e.context_status||'',added_at:e.added_at||'',context_updated_at:e.context_updated_at||'',
  record_type:e.record_type||'',aggregate_operation:e.aggregate_operation===true,exclude_from_totals:e.exclude_from_totals===true,context_references:e['references_text_'+lang]||e.references_text_pt||'',conservation_by_species:jsonExport(conservationExport(e.conservationEntries))
  };});
  const official=(window.IbamaFauna?.filtered()||[]).map(r=>{const p=r.p,o=p.official||{},entries=r.taxonEntries||[];return {
- data_source:'IBAMA',case_id:r.id,date:p.date,date_basis:'notice',country:term('Brasil'),state:p.uf||'',location:p.municipality||'',latitude:r.lat,longitude:r.lng,species:entries.map(x=>x.name+(x.common?' ('+x.common+')':'')).join(' | '),taxonomic_group:r.groups.map(term).join(' | '),case_description:o.infraction_description||p.description||'',source:'IBAMA',source_url:o.reference||'https://dadosabertos.ibama.gov.br/dataset/fiscalizacao-auto-de-infracao',status:o.administrative_status||'',eligibility_status:r.eligibilityStatus||'review',record_type:'administrative_infraction_notice',notice_number:p.notice||'',reported_fact_date:o.fact_date||'',infraction_type:p.type||'',infraction_code:o.infraction_code||'',fine_brl:o.fine_brl??'',operation:o.operation||'',process:o.process||'',official_detail:o.narrative_detail||'',administrative_legal_basis:o.administrative_legal_basis||'',additional_legal_basis:[o.non_administrative_legal_basis,o.additional_legal_basis].filter(Boolean).join(' | '),species_referenced:jsonExport(p.species_referenced),narrative_species:jsonExport(p.narrative_species),seized_specimens:jsonExport(p.seized_specimens),seized_goods:jsonExport(p.seized_goods),seizure_terms:jsonExport(p.seizure_terms),conservation_by_species:jsonExport(conservationExport(entries))
+ data_source:r.institution||'IBAMA',case_id:r.id,canonical_event_id:window.GlobeData.canonicalId(r),date:p.date,date_basis:r.dateBasis||'notice',country:term(r.country||'Brasil'),state:p.uf||'',location:p.municipality||'',latitude:r.lat,longitude:r.lng,geographic_note:r.institution?(p.geographic_precision||''):(p.geographic_note||''),species:entries.map(x=>x.name+(x.common?' ('+x.common+')':'')).join(' | '),taxonomic_group:r.groups.map(term).join(' | '),case_description:p.descriptions?.[lang]||o.infraction_description||p.description||'',source:r.institution||'IBAMA',source_url:o.reference||'https://dadosabertos.ibama.gov.br/dataset/fiscalizacao-auto-de-infracao',status:o.administrative_status||'',eligibility_status:r.eligibilityStatus||'review',record_type:'administrative_infraction_notice',notice_number:p.notice||'',reported_fact_date:o.fact_date||'',infraction_type:p.type||'',infraction_code:o.infraction_code||'',fine_brl:o.fine_brl??'',operation:o.operation||'',process:o.process||'',official_detail:o.narrative_detail||'',administrative_legal_basis:o.administrative_legal_basis||'',additional_legal_basis:[o.non_administrative_legal_basis,o.additional_legal_basis].filter(Boolean).join(' | '),species_referenced:jsonExport(p.species_referenced),narrative_species:jsonExport(p.narrative_species),seized_specimens:jsonExport(p.seized_specimens),seized_goods:jsonExport(p.seized_goods),seizure_terms:jsonExport(p.seizure_terms),conservation_by_species:jsonExport(conservationExport(entries))
  };});
  return [...osint,...official];
 }
-const exportColumns=['data_source','case_id','date','date_basis','publication_date','event_date_precision','country','state','location','latitude','longitude','geographic_note','species','taxonomic_group','quantity','transport_mode','case_description','case_context','source','source_url','status','eligibility_status','added_at','context_updated_at','record_type','aggregate_operation','exclude_from_totals','context_references','notice_number','reported_fact_date','infraction_type','infraction_code','fine_brl','operation','process','official_detail','administrative_legal_basis','additional_legal_basis','species_referenced','narrative_species','seized_specimens','seized_goods','seizure_terms','conservation_by_species'];
+const exportColumns=['data_source','case_id','canonical_event_id','date','date_basis','publication_date','event_date_precision','country','state','location','latitude','longitude','geographic_note','species','taxonomic_group','quantity','transport_mode','case_description','case_context','source','source_url','status','eligibility_status','added_at','context_updated_at','record_type','aggregate_operation','exclude_from_totals','context_references','notice_number','reported_fact_date','infraction_type','infraction_code','fine_brl','operation','process','official_detail','administrative_legal_basis','additional_legal_basis','species_referenced','narrative_species','seized_specimens','seized_goods','seizure_terms','conservation_by_species'];
 async function exportXlsx(){
  const button=$('exportCsv'),ib=window.IbamaFauna;
- const msg=({pt:['Carregando dados…','Não foi possível carregar a base IBAMA. A exportação foi interrompida para evitar um arquivo incompleto.','Não foi possível exportar os registros.'],en:['Loading data…','IBAMA data could not be loaded. Export stopped to avoid an incomplete file.','Unable to export records.'],es:['Cargando datos…','No se pudo cargar IBAMA. Se interrumpió la exportación para evitar un archivo incompleto.','No se pudieron exportar los registros.']})[lang];
+ const msg=({pt:['Carregando dados…','Não foi possível carregar uma fonte oficial. A exportação foi interrompida para evitar um arquivo incompleto.','Não foi possível exportar os registros.'],en:['Loading data…','An official source could not be loaded. Export stopped to avoid an incomplete file.','Unable to export records.'],es:['Cargando datos…','No se pudo cargar una fuente oficial. Se interrumpió la exportación para evitar un archivo incompleto.','No se pudieron exportar los registros.']})[lang];
  if(button.disabled)return;const label=button.textContent;button.disabled=true;button.textContent=msg[0];
  try{
   if(ib?.enabled()&&!ib.ready()){await ib.load();if(ib.enabled()&&!ib.ready()){alert(msg[1]);return;}}
+  if(ib?.enabled()&&await window.OfficialSourcesUI?.whenReady()===false){alert(msg[1]);return;}
   const headers=exportColumns,rows=exportRows().map(r=>headers.map(k=>r[k]));
   window.ObservatoryXlsx.downloadWorkbook(headers,rows,'wildlife-trafficking-observatory_'+new Date().toISOString().slice(0,10)+'.xlsx','Eventos');
  }catch(error){console.error('Export failed',error);alert(msg[2]);}finally{button.disabled=false;button.textContent=label;}
@@ -188,7 +189,7 @@ function render(){
   }
  }
  window.RecentPulse.sync(map,data,markers);
- $('nEvents').textContent=number(displayed.length);$('nCountries').textContent=number(new Set(displayed.map(e=>e.country).filter(Boolean)).size);$('nThreat').textContent=number(new Set(displayed.map(e=>e.sourceType==='ibama'?'IBAMA':e.source||e.source_url).filter(Boolean)).size);
+ $('nEvents').textContent=number(window.GlobeData.uniqueEvents(displayed).length);$('nCountries').textContent=number(new Set(displayed.map(e=>e.country).filter(Boolean)).size);$('nThreat').textContent=number(new Set(displayed.map(e=>e.sourceType==='ibama'?(e.institution||'IBAMA'):e.source||e.source_url).filter(Boolean)).size);
  $('mapCount').textContent=window.IbamaFauna?.enabled()&&sourceTotals?window.IbamaFauna.countLabel(sourceTotals,true):number(displayed.length)+' '+t.results;
  $('list').innerHTML=data.length?[...data].sort((a,b)=>b.date.localeCompare(a.date)).map(e=>card(record(e))).join(''):'<div class="empty">'+esc(t.empty)+'</div>';
  renderVisual(data);
@@ -208,11 +209,12 @@ function setup(){
  document.querySelectorAll('[data-t]').forEach(el=>{if(t[el.dataset.t])el.textContent=t[el.dataset.t];});
  for(const key of ['country','species','year','mode']){
   const s=$(key),value=s.value;
-  const values=key==='species'?[...events.flatMap(e=>e.groups),'Aves','Mamíferos','Répteis','Anfíbios','Peixes','Invertebrados','Insetos','Aracnídeos','Fauna não especificada']:key==='year'?[...events.map(e=>String(filterValue(e,key)??'')),'2020','2021','2022','2023','2024','2025']:key==='country'?[...events.map(e=>e.country),'Brasil']:events.map(e=>String(filterValue(e,key)??''));
+  const values=key==='species'?[...events.flatMap(e=>e.groups),'Aves','Mamíferos','Répteis','Anfíbios','Peixes','Invertebrados','Insetos','Aracnídeos','Fauna não especificada']:key==='year'?[...events.map(e=>String(filterValue(e,key)??'')),...(window.IbamaFauna?.coverageYears()||[]).map(String)]:key==='country'?[...events.map(e=>e.country),'Brasil']:events.map(e=>String(filterValue(e,key)??''));
   s.innerHTML='<option value="">'+esc(t.all)+'</option>'+[...new Set(values.filter(Boolean))].sort((a,b)=>term(a).localeCompare(term(b),locale())).map(v=>'<option value="'+esc(v)+'">'+esc(term(v))+'</option>').join('');
   s.value=value;s.setAttribute('aria-label',t[{country:'country',species:'group',year:'year',mode:'route'}[key]]);
  }
  window.IbamaFauna?.setOsintRows(events);
+ updateOfficialOptions();
  $('language').setAttribute('aria-label',t.language);
  document.querySelector('.nav').setAttribute('aria-label',t.navLabel);$('mobileNav').setAttribute('aria-label',t.navLabel);
  $('contactEmail').href='mailto:inteligencia@wcs.org?subject='+encodeURIComponent(t.contactSubject);
@@ -269,6 +271,14 @@ window.CaseSource.subscribe(state=>{
  if(state.cases.length&&events!==state.cases){events=state.cases;window.RecordSearch.setCases(events);setup();refreshCaseClock();}
  else renderDataStatus();
 });
-window.IbamaFauna?.init({map,refresh:render});window.IbamaFauna?.setOsintRows(events);window.ObservatoryConservation?.init(()=>lang,render);
+function updateOfficialOptions(){
+ const additions=window.OfficialSourcesUI?.rows()||[];
+ for(const [id,values] of [['year',window.IbamaFauna?.coverageYears()?.map(String)||[]],['country',additions.map(x=>x.country)],['species',additions.flatMap(x=>x.groups)]]){
+  const select=$(id),existing=new Set([...select.options].map(o=>o.value));
+  for(const value of new Set(values))if(value&&!existing.has(value))select.add(new Option(term(value),value));
+ }
+}
+window.IbamaFauna?.init({map,refresh:render,updateOfficialOptions});
+window.OfficialSourcesUI?.init(render);window.IbamaFauna?.setOsintRows(events);window.ObservatoryConservation?.init(()=>lang,render);
 window.CaseSource.start();
 try{window.ObservatoryGlobe?.init({map,filtered,record,popup,escape:esc,visible:()=>currentView==='dashboard',lang:()=>lang,select:id=>{activeId=id;}});}catch(error){console.error('Globe initialization failed; case feed remains available.',error);}

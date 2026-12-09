@@ -6,9 +6,9 @@
   "web/observatory/assets/js/interface-theme.js": "80bfb73798c8963825e00a1f21664ce6878b7aaaccd4b8abc94e236a816a5b8a",
   "web/observatory/assets/js/publications-data.js": "f28a75b757823302131b44c53df93b95212f66fd5f9a337fab7fbd348d716087",
   "web/observatory/documented-routes.js": "abb95db92cdf621424d4b2de14d3ec209876ad768ced0c0ed04a3aed51723996",
-  "web/observatory/globe-data.js": "63603c0588c4d2094d2bb9d2de6815e6fdfd8b2ae5ed7ae7f983e0c653d2bd9a",
+  "web/observatory/globe-data.js": "284d8f25c492d04b0f1e965862e5d652c7a72414a6ad936a3a303b1264e58c16",
   "web/observatory/globe-view.css": "f1eee0fd59b190bca1737bcc592a66ec065bf0b2ea28bc9aae11273723d8ea9c",
-  "web/observatory/globe-view.js": "dcaa0051be9ecfc539e149c6d5fe86a76d3b806fc2561d4f6b8e09378c0215b7",
+  "web/observatory/globe-view.js": "3f6b2b7cbe7513b7f6e03287536fd130d22f5a2eb1d0371b1acc577b95e4ebd1",
   "web/observatory/institutional-reports.js": "92076e1dc9b8c9912d56b4d8b9e7ee0760f214f2d91faab1f76f2779124b0b26",
   "web/observatory/maplibre-surface.js": "dba7d22ffcb8fd7e1c839fef516c645c2372d9560bd0aee24de92db15956b1ac",
   "web/observatory/observatory-logo.png": "9fd8de0666b41c6c7a36fe37fe8335f470556ed76a9a4747bd1d307fe5b999b1",
@@ -26,7 +26,7 @@
   "web/restricted/index.html": "342662971e71bf51ab780dd7fa07ad575743b34ae6952375033788e361a25e79",
   "web/restricted/secure.js": "2f3329b55e722099929975f32a31f88dd495e845f9758cb3bac398ed81d84948",
   "web/observatory/scientific-text.js": "26c68b8658aee4d5a4e9b59a82ee5fa8aa1c6ff0d849851faa3d3a6cecc2da86",
-  "web/observatory/live.js": "723809ce49d96826e02d543d4b6bc3daab56904819e033bf81a778f5474b7acc",
-  "web/observatory/index.html": "ea3c34106d9d2ea4193aa4e8969db68caefafe93d104850806f4a20129d6092b",
+  "web/observatory/live.js": "7a9f39be017bfd0c32dd50f9270765bd0f11a4474acd1013a9f845cfd89346f2",
+  "web/observatory/index.html": "82be75288ff0066297fb57ac4410c27666d52a3dde403bee6a6576adc0257942",
   "web/observatory/live-search.js": "aa17d5fd446512cd939d79759ba92b6dcf8013f527c93bb4e322c82eea0ad7b7"
 }

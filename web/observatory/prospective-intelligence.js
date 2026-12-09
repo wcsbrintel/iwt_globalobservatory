@@ -19,10 +19,11 @@ const svg=(tag,attrs)=>{const e=document.createElementNS('http://www.w3.org/2000
 const add=(s,tag,attrs,txt)=>{const e=svg(tag,attrs);if(txt!==undefined)e.textContent=txt;s.append(e);return e;};
 function registerSource(id,adapter){if(typeof adapter?.snapshot!=='function')throw Error('Explicit snapshot adapter required');sources.set(id,adapter);invalidate();return()=>{sources.delete(id);invalidate();};}
 function invalidate(){dirty=true;if(last?.active&&enabled)render();}
-function selectedRange(year,now,official=false){
+function selectedRange(year,now,coverage=[]){
  const state=window.ObservatoryTime?.state(),active=state?.visible==='b'?state.comparison:state?.range;
- const begins=[active?.start,year?String(year)+'-01-01':null,official?'2020-01-01':null].filter(Boolean);
- const ends=[active?.end,year?String(year)+'-12-31':null,official?'2025-12-31':null,now].filter(Boolean);
+ const years=[...coverage].sort((a,b)=>a-b);
+ const begins=[active?.start,year?String(year)+'-01-01':null,years.length?String(years[0]).padStart(4,'0')+'-01-01':null].filter(Boolean);
+ const ends=[active?.end,year?String(year)+'-12-31':null,years.length?String(years.at(-1)).padStart(4,'0')+'-12-31':null,now].filter(Boolean);
  return {start:begins.sort().at(-1)||null,end:ends.sort()[0]||now};
 }
 const normalize=(e,range,basis)=>{const core=window.ObservatoryTimeCore;
@@ -44,17 +45,18 @@ function calculate(){
   osintData={rows,visible:rows,edges};
   results.osint=C.analyzeSelection({rows,edges,range,now,horizon,basis});
  }
- if(active.includes('ibama')&&ib.ready()){
-  const range=selectedRange(year,now,true),rows=ib.filtered().filter(window.GlobeData.valid).map(r=>({id:String(r.id),canonicalId:String(r.id),country:r.uf||ib.words().unknown,groups:r.groups,mode:null,day:r.day,indicatorMonth:r.day?.slice(0,7),indicatorDay:r.day,countable:true}));
+ if(active.includes('ibama')&&(ib.ready()||window.OfficialSourcesUI?.rows().length)){
+  const range=selectedRange(year,now,ib.coverageYears()),rows=ib.filtered().filter(window.GlobeData.valid).map(r=>({id:String(r.id),canonicalId:window.GlobeData.canonicalId(r),country:r.uf||r.country||ib.words().unknown,groups:r.groups,mode:null,day:r.day,indicatorMonth:r.day?.slice(0,7),indicatorDay:r.day,countable:true}));
   officialData={rows,visible:rows,edges:[]};
   results.ibama=C.analyzeSelection({rows,edges:[],range,now,horizon,basis:'notice',disableForecast:true});
  }
  // Compare only Brazil, on shared complete calendar years. Separate denominators.
  let comparison=null;
- if(osintData&&officialData&&!year){
+ if(osintData&&officialData&&!year&&!window.OfficialSourcesUI?.hasAdditional()){
   const brazil=osintData.rows.filter(r=>r.countable&&window.CountryNames?.canonical(r.country)==='Brasil'&&/^\d{4}-\d{2}-\d{2}$/.test(r.day||'')&&r.day<now);
   const dates=brazil.map(r=>r.day).sort(),first=dates[0],lastDay=dates.at(-1);
-  if(first&&lastDay){let from=Math.max(2020,Number(first.slice(0,4))+1),to=Math.min(2025,Number(lastDay.slice(0,4))-1);
+  const coverage=ib.coverageYears();
+  if(first&&lastDay&&coverage.length){let from=Math.max(...[Math.min(...coverage),Number(first.slice(0,4))+1]),to=Math.min(Math.max(...coverage),Number(lastDay.slice(0,4))-1);
    if(to-from+1>=2){
     const restrict=rows=>rows.filter(r=>r.countable&&r.day>=from+'-01-01'&&r.day<=(to+'-12-31'));
     const a=restrict(brazil),b=restrict(officialData.rows);
@@ -138,7 +140,8 @@ function line(s,values,opts={}){
 function pairLabel(d){return country(d.a)+(d.directed?' → ':d.key.includes('↔')?' ↔ ':' — ')+country(d.b);}
 function render(){try{renderCharts();}catch(error){console.error('Prospective chart rendering failed',error);if(statusNode)statusNode.textContent=extra().error;}}
 const compareWords=()=>({pt:{sources:'Fontes ativas',none:'Nenhuma fonte selecionada.',common:'Sazonalidade relativa · Brasil',share:'Percentual dos registros de cada fonte; não mede incidência.',insufficient:'Sem dois anos completos comuns e amostra suficiente para comparação normalizada.',loading:'IBAMA: dados ainda não carregados.',separate:'Séries independentes; os totais não são somados.',notApplicable:'Não documentado nesta fonte.',end:'Histórico até',units:'autos'},en:{sources:'Active sources',none:'No source selected.',common:'Relative seasonality · Brazil',share:'Share of each source’s records; not incidence.',insufficient:'Two shared complete years and adequate samples are not available for normalized comparison.',loading:'IBAMA: data not loaded yet.',separate:'Independent series; totals are not combined.',notApplicable:'Not documented by this source.',end:'History through',units:'notices'},es:{sources:'Fuentes activas',none:'Ninguna fuente seleccionada.',common:'Estacionalidad relativa · Brasil',share:'Porcentaje de registros de cada fuente; no mide incidencia.',insufficient:'No hay dos años completos comunes y muestras suficientes para comparar.',loading:'IBAMA: datos aún no cargados.',separate:'Series independientes; no se suman los totales.',notApplicable:'No documentado por esta fuente.',end:'Historial hasta',units:'actas'}}[lang()]);
-function sourceSummary(){const n=panel?.querySelector('#prospectiveSources');if(n)n.textContent=compareWords().sources+': '+(activeSources().map(s=>s.toUpperCase()).join(' + ')||compareWords().none);}
+function sourceName(id){return id==='ibama'&&window.OfficialSourcesUI?.hasAdditional()?window.IbamaFauna.words().ibama:id.toUpperCase();}
+function sourceSummary(){const n=panel?.querySelector('#prospectiveSources');if(n)n.textContent=compareWords().sources+': '+(activeSources().map(sourceName).join(' + ')||compareWords().none);}
 function normalizedSeason(s,d){const w=compareWords();const section=el('section','prospective-comparison');section.append(el('h3','',w.common));s.append(section);if(!d){note(section,w.insufficient);return;}
  const z=svg('svg',{viewBox:'0 0 286 112',role:'img','aria-label':w.common}),max=Math.max(10,...d.osint,...d.ibama)*1.12,x=i=>24+i*254/11,y=v=>89-v*75/max;
  for(const v of [0,max/2,max]){add(z,'line',{x1:24,x2:278,y1:y(v),y2:y(v),class:'pi-grid'});add(z,'text',{x:20,y:y(v)+3,'text-anchor':'end'},fmt(v)+'%');}
@@ -151,12 +154,12 @@ function renderCharts(){
  if(!last?.active||!enabled)return;if(dragging){rerender=true;return;}
  try{if(dirty||!cache){cache=calculate();dirty=false;}}catch(error){console.error('Prospective analysis calculation failed',error);charts.replaceChildren();statusNode.textContent=extra().error;const err=card(t(0),'error');note(err,extra().error);place(err,0);return;}
  const {active,results,comparison}=cache;charts.replaceChildren();sourceSummary();const iw=window.IbamaFauna?.words(),cw=compareWords();
- statusNode.textContent=active.length?active.map(k=>results[k]?k.toUpperCase()+' · '+fmt(results[k].visible)+' '+t(22)+' · '+results[k].months.length+' '+extra().months:k.toUpperCase()+' · '+t(17)).join(' | '):cw.none;
+ statusNode.textContent=active.length?active.map(k=>results[k]?sourceName(k)+' · '+fmt(results[k].visible)+' '+t(22)+' · '+results[k].months.length+' '+extra().months:sourceName(k)+' · '+t(17)).join(' | '):cw.none;
  if(!active.length)return;
  for(const id of ids){if(!chosen.has(id))continue;const i=ids.indexOf(id),onlyIb=active.length===1&&active[0]==='ibama',cardNode=card(onlyIb&&id==='areas'?iw.byState:onlyIb&&id==='index'?iw.priority:t(6+i),id);
  for(const key of active){
  const ib=key==='ibama',a=results[key],s=el('section','prospective-source-section '+(ib?'pi-source-ibama':'pi-source-osint'));cardNode.append(s);
- const title=(ib&&id==='areas'?iw.byState:ib&&id==='index'?iw.priority:key.toUpperCase());s.append(el('h3','prospective-source-heading',title+(ib&&['areas','index'].includes(id)?' · IBAMA':'')));
+ const title=(ib&&id==='areas'?iw.byState:ib&&id==='index'?iw.priority:sourceName(key));s.append(el('h3','prospective-source-heading',title+(ib&&['areas','index'].includes(id)?(' · '+sourceName(key)) :'')));
  if(!a){note(s,ib?cw.loading:t(17));continue;}
  if(!a.visible){note(s,({pt:'Nenhum evento no recorte selecionado.',en:'No events in the current selection.',es:'Ningún evento en la selección actual.'})[lang()]);continue;}
  if(ib&&id==='forecast'){note(s,iw.noProjection);continue;}

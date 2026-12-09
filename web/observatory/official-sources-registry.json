@@ -1,0 +1,11 @@
+{
+  "schema_version": 1,
+  "institutions": [
+    {"id": "ibama", "status": "legacy", "labels": {"pt": "IBAMA", "en": "IBAMA", "es": "IBAMA"}},
+    {"id": "semil-sp", "status": "published", "institution": "SEMIL-SP", "manifest": "official-data/semil-sp/manifest.json", "labels": {
+      "pt": "SEMIL-SP / Polícia Militar Ambiental",
+      "en": "SEMIL-SP / Environmental Military Police",
+      "es": "SEMIL-SP / Policía Militar Ambiental"
+    }}
+  ]
+}

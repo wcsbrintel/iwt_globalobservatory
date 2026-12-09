@@ -1,0 +1,104 @@
+{
+  "Agapornis personata": {
+    "accepted": "Agapornis personatus",
+    "rank": "SPECIES",
+    "source": "https://www.gbif.org/species/2479553",
+    "rationale": "Gender agreement in accepted binomial; exact accepted name also occurs in the source."
+  },
+  "Agapornis pularia": {
+    "accepted": "Agapornis pullarius",
+    "rank": "SPECIES",
+    "source": "https://www.gbif.org/species/2479546",
+    "rationale": "Manually reviewed spelling and the scientific label's congeneric identity."
+  },
+  "Alipiopsitta xanthops": {
+    "accepted": "Alipiopsitta xanthops",
+    "rank": "SPECIES",
+    "source": "https://doi.org/10.2305/IUCN.UK.2022-1.RLTS.T22686311A209517362.en",
+    "rationale": "Follow the source assessment's genus for this parrot and retain the GBIF alternative Amazona xanthops."
+  },
+  "Bufo sp.": {
+    "accepted": "Bufo",
+    "rank": "GENUS",
+    "source": "https://www.gbif.org/taxon/62GTW",
+    "rationale": "The genus is valid. Preserve sp. and review contradictory vernaculars at the item level."
+  },
+  "Chelonoidis carbonaria": {
+    "accepted": "Chelonoidis carbonarius",
+    "rank": "SPECIES",
+    "source": "https://chelonian.org/wp-content/uploads/crm.10.checklist.atlas_.v10.2025.pdf#page=329",
+    "rationale": "Both combinations are documented in the Turtle Taxonomy Working Group checklist."
+  },
+  "Columba livea": {
+    "accepted": "Columba livia",
+    "rank": "SPECIES",
+    "source": "https://www.gbif.org/species/2495414",
+    "rationale": "Common name pombo domestico supports the spelling correction; domestic status still belongs to the item."
+  },
+  "Frtiziana goeldii": {
+    "accepted": "Fritziana goeldii",
+    "rank": "SPECIES",
+    "source": "https://www.itis.gov/servlet/SingleRpt/SingleRpt?search_topic=TSN&search_value=1095233",
+    "rationale": "Letter transposition in the documented genus. ITIS follows Amphibian Species of the World."
+  },
+  "Galus domesticus": {
+    "accepted": "Gallus gallus",
+    "rank": "SPECIES",
+    "source": "https://www.ncbi.nlm.nih.gov/mesh/D002645",
+    "rationale": "Lexical normalization of the label for domestic fowl; the associated canary vernacular conflicts and blocks item-level confirmation."
+  },
+  "Lanio cristatus": {
+    "accepted": "Lanio cristatus",
+    "rank": "SPECIES",
+    "source": "https://e-space.mmu.ac.uk/628163/8/Piacentini2015_Article_AnnotatedChecklistOfTheBirdsOf.pdf#page=162",
+    "rationale": "Exact binomial and concordant Portuguese name tiê-galo in the Brazilian checklist."
+  },
+  "Lanio melanops": {
+    "accepted": "Trichothraupis melanops",
+    "rank": "SPECIES",
+    "source": "https://www.ncbi.nlm.nih.gov/Taxonomy/Browser/wwwtax.cgi?id=555363",
+    "rationale": "Brazilian checklist confirms the accepted name for the reported tiê-de-topete."
+  },
+  "Neochmia ruficauda (Bathilda ruficauda)": {
+    "accepted": "Neochmia ruficauda",
+    "rank": "SPECIES",
+    "source": "https://www.gbif.org/species/2493739",
+    "rationale": "The original records two names for the same species. The parenthetical name is retained as an alternative nomenclatural concept."
+  },
+  "Paroaria cervicalis": {
+    "accepted": "Paroaria cervicalis",
+    "rank": "SPECIES",
+    "source": "https://www.cbro.org.br/wp-content/uploads/2020/06/Piacentini-et-al-2015-RBO.pdf#page=157",
+    "rationale": "Exact spelling and vernacular corroborated; follows the CBRO reference. Other taxonomic treatments may differ."
+  },
+  "Pauxi tuberosa": {
+    "accepted": "Mitu tuberosum",
+    "rank": "SPECIES",
+    "source": "https://www.ncbi.nlm.nih.gov/Taxonomy/Browser/wwwtax.cgi?id=125063",
+    "rationale": "NCBI records Pauxi tuberosa as a homotypic synonym."
+  },
+  "Psittacus erithacus (não tem Eclectus antes)": {
+    "accepted": "Psittacus erithacus",
+    "rank": "SPECIES",
+    "source": "https://www.gbif.org/species/2480181",
+    "rationale": "The scientific name preceding the Portuguese operator note is exact and concordant with papagaio do congo."
+  },
+  "Scolopendra sp": {
+    "accepted": "Scolopendra",
+    "rank": "GENUS",
+    "source": "https://www.gbif.org/taxon/63T5G",
+    "rationale": "Accepted genus only; the source does not identify a species."
+  },
+  "Serinus canarius": {
+    "accepted": "Serinus canaria",
+    "rank": "SPECIES",
+    "source": "https://www.gbif.org/species/2494303",
+    "rationale": "Manually reviewed gender agreement. Inconsistent associated vernaculars need item-level review."
+  },
+  "Xenophus-laevi": {
+    "accepted": "Xenopus laevis",
+    "rank": "SPECIES",
+    "source": "https://www.itis.gov/servlet/SingleRpt/SingleRpt?search_topic=TSN&search_value=1097335",
+    "rationale": "The Portuguese vernacular rã-de-garra-africana corroborates the orthographic correction."
+  }
+}
