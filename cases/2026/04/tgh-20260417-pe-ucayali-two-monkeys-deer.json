@@ -1,0 +1,153 @@
+{
+  "id": "tgh-20260417-pe-ucayali-two-monkeys-deer",
+  "tgh_record_id": "TG-H-20260417-PE-UCAYALI-3-ANIMALS-001",
+  "status": "VALIDATED",
+  "country": "Peru",
+  "country_code": "PE",
+  "region": "Américas",
+  "event_date": null,
+  "event_end_date": null,
+  "event_date_precision": "unknown",
+  "publication_date": "2026-04-17",
+  "publication_date_precision": "day",
+  "date_role": "publication_only_event_day_unconfirmed",
+  "coordinates": {
+    "lat": -8.38,
+    "lon": -74.55
+  },
+  "coordinate_precision": "municipality_generalized",
+  "georeference_method": "documented_locality_reference",
+  "is_exact_seizure_position": false,
+  "fauna_groups_aggregated": [
+    "Primatas",
+    "Cervídeos"
+  ],
+  "modal_primary": "Transporte terrestre para venda ilícita",
+  "quantity_count": 3,
+  "quantity_kind": "animals",
+  "quantity_qualifier": "exact",
+  "quantity_by_group": {
+    "Primatas": 2,
+    "Cervídeos": 1
+  },
+  "quantity_unassigned": 0,
+  "aggregate_operation": false,
+  "exclude_from_totals": false,
+  "trafficking_evidence_level": "PROSECUTOR_CONFIRMED_INTENDED_ILLICIT_WILDLIFE_SALE",
+  "route_audit_status": "NO_UNVERIFIED_ROUTE",
+  "source_label": "www.gob.pe",
+  "source_url": "https://www.gob.pe/institucion/mpfn/noticias/1381891-fema-de-ucayali-rescata-a-cria-de-venado-y-dos-monos-choros-del-trafico-ilegal",
+  "taxon_text": "2 Lagothrix spp. e 1 cervídeo não identificado",
+  "localization_schema_version": 1,
+  "case_context_status": "PT_EN_ES_OSINT_REVIEWED",
+  "source_reconciliation_status": "TG_H_FINAL_ELIGIBLE_AUDIT_2026_12_10",
+  "ingestion_batch": "TG-H-2026-12-10-PUBLICATION_AUTHORIZED",
+  "image_url": null,
+  "image_source_url": null,
+  "image_status": "NOT_VALIDATED",
+  "species_conservation_review": {
+    "review_date": "2026-12-10",
+    "records": [
+      {
+        "id": "TG-H-20260417-PE-UCAYALI-3-ANIMALS-001",
+        "taxon": "Macaco-choro — *Lagothrix* spp.",
+        "quantity": "2 filhotes",
+        "identification": "Gênero por nome vernacular; espécie não informada",
+        "iucn": "Indeterminado em nível de gênero; *L. lagothricha* VU se confirmado",
+        "iucn_source": "https://doi.org/10.2305/IUCN.UK.2021-1.RLTS.T160881218A254036136.en",
+        "cites": "Primates spp. em regra II; exceções I, conferir espécie",
+        "cites_source": "https://cites.org/eng/app/appendices.php",
+        "cms": "Não determinado sem espécie",
+        "cms_source": "https://www.cms.int/en/species",
+        "caveats": "Não atribuir diretamente VU a *Lagothrix* spp. não identificados."
+      },
+      {
+        "id": "TG-H-20260417-PE-UCAYALI-3-ANIMALS-001",
+        "taxon": "Veado colorado — Cervidae indeterminado",
+        "quantity": "1 filhote",
+        "identification": "Nome vernacular 'venado colorado' insuficiente para *Mazama* sp.",
+        "iucn": "Indeterminado",
+        "iucn_source": "https://www.iucnredlist.org/",
+        "cites": "Indeterminado",
+        "cites_source": "https://cites.org/eng/app/appendices.php",
+        "cms": "Indeterminado",
+        "cms_source": "https://www.cms.int/en/species",
+        "caveats": "Sem laudo não utilizar categoria de *Mazama americana*."
+      }
+    ],
+    "policy": "IUCN, CITES and CMS only per verified taxon; do not equate shell/product units or meat mass with live specimens."
+  },
+  "context_references": [
+    {
+      "id": "O",
+      "type": "case_source",
+      "label": "[O]",
+      "url": "https://www.gob.pe/institucion/mpfn/noticias/1381891-fema-de-ucayali-rescata-a-cria-de-venado-y-dos-monos-choros-del-trafico-ilegal"
+    },
+    {
+      "id": "O",
+      "type": "case_source",
+      "label": "[O]",
+      "url": "https://www.gob.pe/institucion/mininter/noticias/1380530-ucayali-pnp-desarticula-banda-criminal-los-fantasmas-del-oriente-y-rescata-animales-silvestres"
+    },
+    {
+      "id": "T",
+      "type": "technical_source",
+      "label": "[T]",
+      "url": "https://doi.org/10.2305/IUCN.UK.2021-1.RLTS.T160881218A254036136.en"
+    },
+    {
+      "id": "T",
+      "type": "technical_source",
+      "label": "[T]",
+      "url": "https://cites.org/eng/app/appendices.php"
+    }
+  ],
+  "context_evidence_audit": {
+    "review_date": "2026-12-10",
+    "categories_present": [
+      "O",
+      "T"
+    ],
+    "no_forced_references": true,
+    "no_route_inference": true,
+    "trade_not_proven": false,
+    "source_case_notes": "Seven unique eligible TG-H cases verified against the canonical manifest of 1812. Dates of events, publications and inferred dates distinguished; no unsupported cartographic routes."
+  },
+  "title_pt": "FEMA resgata dois macacos-choros e um veado destinados à venda ilegal em Ucayali",
+  "location_label_pt": "Callería, Ucayali, Peru",
+  "fauna_label_pt": "Primatas e cervídeo",
+  "taxon_text_pt": "2 Lagothrix spp. e 1 cervídeo não identificado",
+  "modal_label_pt": "Transporte terrestre para venda ilícita",
+  "quantity_label_pt": "3 filhotes vivos (2 primatas e 1 cervídeo)",
+  "quantity_note_pt": "3 filhotes vivos (2 primatas e 1 cervídeo)",
+  "geographic_note_pt": "Localização aproximada, não posição exata nem rota demonstrada.",
+  "card_text_pt": "Três filhotes transportados em caixas de madeira para comercialização ilícita, conforme Ministério Público.",
+  "context_pt": "[O] No distrito de Callería, Ucayali, a Polícia Ambiental reteve três pessoas e recolheu dois macacos-choros jovens e um filhote de veado colorado. A FEMA informou que eram transportados em caixas de madeira para venda ilícita. Os comunicados do Interior (17/04) e do Ministério Público (21/04) tratam de um único fato, não duas apreensões. [T] *Lagothrix* não foi identificada à espécie; atribuir VU de *L. lagothricha* aos dois indivíduos seria especulativo. Primatas estão em regra no Apêndice II da CITES, com exceções por espécie; CMS e o cervídeo não têm enquadramento nominal confirmado.\n\n[O | DATA] Comunicado Mininter 17/04 e FEMA 21/04 relatam o MESMO fato. A data exata da abordagem não foi publicada; 17/04 é apenas a primeira publicação identificada.",
+  "route_audit_note_pt": "Localização aproximada, não posição exata nem rota demonstrada.",
+  "references_text_pt": "[O] https://www.gob.pe/institucion/mpfn/noticias/1381891-fema-de-ucayali-rescata-a-cria-de-venado-y-dos-monos-choros-del-trafico-ilegal ; [O] https://www.gob.pe/institucion/mininter/noticias/1380530-ucayali-pnp-desarticula-banda-criminal-los-fantasmas-del-oriente-y-rescata-animales-silvestres ; [T] https://doi.org/10.2305/IUCN.UK.2021-1.RLTS.T160881218A254036136.en ; [T] https://cites.org/eng/app/appendices.php",
+  "title_en": "Prosecutors recover two woolly monkeys and deer transported for sale in Ucayali",
+  "location_label_en": "Callería, Ucayali, Peru",
+  "fauna_label_en": "Primates and a deer",
+  "taxon_text_en": "2 Lagothrix spp. and 1 unidentified deer",
+  "modal_label_en": "Land transport for illicit sale",
+  "quantity_label_en": "3 live juveniles (2 primates, 1 deer)",
+  "quantity_note_en": "3 live juveniles (2 primates, 1 deer)",
+  "geographic_note_en": "Generalized locality, not exact position or a demonstrated route.",
+  "card_text_en": "Three juveniles carried in wooden crates for illicit sale, according to prosecutors.",
+  "context_en": "[O] In Callería district, Ucayali, environmental police stopped three persons and recovered two young woolly monkeys and a red brocket-type deer fawn. Prosecutors stated the animals were confined in wooden crates for illegal sale. Interior Ministry (17 April) and prosecution (21 April) notices refer to the same operation. [T] The monkeys were identified only as *Lagothrix* spp.; the VU status of *L. lagothricha* cannot be transferred without species confirmation. Primates are generally CITES Appendix II, with exceptions, while CMS and the deer's listing remain unverified.\n\n[O | DATE] The 17 April Interior and 21 April prosecution releases cover ONE event. Exact interception day was not published; 17 April is the earliest identified report.",
+  "route_audit_note_en": "Generalized locality, not exact position or a demonstrated route.",
+  "references_text_en": "[O] https://www.gob.pe/institucion/mpfn/noticias/1381891-fema-de-ucayali-rescata-a-cria-de-venado-y-dos-monos-choros-del-trafico-ilegal ; [O] https://www.gob.pe/institucion/mininter/noticias/1380530-ucayali-pnp-desarticula-banda-criminal-los-fantasmas-del-oriente-y-rescata-animales-silvestres ; [T] https://doi.org/10.2305/IUCN.UK.2021-1.RLTS.T160881218A254036136.en ; [T] https://cites.org/eng/app/appendices.php",
+  "title_es": "Fiscalía rescata dos monos choros y un venado destinados a venta ilegal en Ucayali",
+  "location_label_es": "Callería, Ucayali, Perú",
+  "fauna_label_es": "Primates y un cérvido",
+  "taxon_text_es": "2 Lagothrix spp. y 1 cérvido no identificado",
+  "modal_label_es": "Transporte terrestre para venta ilícita",
+  "quantity_label_es": "3 crías vivas (2 primates y 1 cérvido)",
+  "quantity_note_es": "3 crías vivas (2 primates y 1 cérvido)",
+  "geographic_note_es": "Ubicación general, no posición exacta ni ruta demostrada.",
+  "card_text_es": "Tres crías transportadas en cajas de madera para venta ilegal, según la Fiscalía.",
+  "context_es": "[O] En Callería, Ucayali, la policía intervino a tres personas y recuperó dos crías de mono choro y un venado colorado que, según la FEMA, eran trasladados en cajas de madera para su comercialización ilícita. Las notas del Mininter (17/04) y la Fiscalía (21/04) describen el mismo operativo. [T] Los monos solo fueron identificados como *Lagothrix* spp.; no cabe atribuirles VU de *L. lagothricha* sin peritaje. Los primates generalmente figuran en CITES II con excepciones; la CMS y el cérvido requieren identificación.\n\n[O | FECHA] Los comunicados Mininter 17/04 y Fiscalía 21/04 describen UN hecho. No se publicó día exacto; 17/04 es la primera noticia identificada.",
+  "route_audit_note_es": "Ubicación general, no posición exacta ni ruta demostrada.",
+  "references_text_es": "[O] https://www.gob.pe/institucion/mpfn/noticias/1381891-fema-de-ucayali-rescata-a-cria-de-venado-y-dos-monos-choros-del-trafico-ilegal ; [O] https://www.gob.pe/institucion/mininter/noticias/1380530-ucayali-pnp-desarticula-banda-criminal-los-fantasmas-del-oriente-y-rescata-animales-silvestres ; [T] https://doi.org/10.2305/IUCN.UK.2021-1.RLTS.T160881218A254036136.en ; [T] https://cites.org/eng/app/appendices.php"
+}

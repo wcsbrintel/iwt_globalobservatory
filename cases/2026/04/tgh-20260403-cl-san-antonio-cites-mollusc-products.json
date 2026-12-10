@@ -1,0 +1,179 @@
+{
+  "id": "tgh-20260403-cl-san-antonio-cites-mollusc-products",
+  "tgh_record_id": "TG-H-20260403-CL-SANANTONIO-GIANTCLAMS-001",
+  "status": "VALIDATED",
+  "country": "Chile",
+  "country_code": "CL",
+  "region": "Américas",
+  "event_date": null,
+  "event_end_date": null,
+  "event_date_precision": "unknown",
+  "publication_date": "2026-04-03",
+  "publication_date_precision": "day",
+  "date_role": "publication_only_event_day_unconfirmed",
+  "coordinates": {
+    "lat": -33.59,
+    "lon": -71.61
+  },
+  "coordinate_precision": "municipality_generalized",
+  "georeference_method": "documented_locality_reference",
+  "is_exact_seizure_position": false,
+  "fauna_groups_aggregated": [],
+  "modal_primary": "Contrabando em contêiner marítimo",
+  "quantity_count": null,
+  "quantity_kind": "wildlife_product_pieces",
+  "quantity_qualifier": "not_counted_or_unknown",
+  "quantity_by_group": {},
+  "quantity_unassigned": 0,
+  "aggregate_operation": false,
+  "exclude_from_totals": false,
+  "trafficking_evidence_level": "CONFIRMED_UNDECLARED_CITES_WILDLIFE_PRODUCTS",
+  "route_audit_status": "NO_UNVERIFIED_ROUTE",
+  "source_label": "g5noticias.cl",
+  "source_url": "https://g5noticias.cl/2026/04/03/abrigo-de-piel-de-zorro-y-caracolas-revelan-contrabando-de-fauna-protegida-en-san-antonio/",
+  "taxon_text": "5 Tridacna gigas e 13 Hippopus hippopus, identificação preliminar; demais itens não identificados",
+  "localization_schema_version": 1,
+  "case_context_status": "PT_EN_ES_OSINT_REVIEWED",
+  "source_reconciliation_status": "TG_H_FINAL_ELIGIBLE_AUDIT_2026_12_10",
+  "ingestion_batch": "TG-H-2026-12-10-PUBLICATION_AUTHORIZED",
+  "image_url": null,
+  "image_source_url": null,
+  "image_status": "NOT_VALIDATED",
+  "species_conservation_review": {
+    "review_date": "2026-12-10",
+    "records": [
+      {
+        "id": "TG-H-20260403-CL-SANANTONIO-GIANTCLAMS-001",
+        "taxon": "Amêijoa-gigante — *Tridacna gigas*",
+        "quantity": "5 exemplares",
+        "identification": "Identificação em comunicado aduaneiro, perícia solicitada",
+        "iucn": "CR — IUCN global 2024 (A2acd)",
+        "iucn_source": "https://doi.org/10.2305/IUCN.UK.2024-2.RLTS.T22137A119167161.en",
+        "cites": "Apêndice II",
+        "cites_source": "https://www.fisheries.noaa.gov/species/true-giant-clam/conservation-management",
+        "cms": "Não localizado nominalmente",
+        "cms_source": "https://www.cms.int/en/species",
+        "caveats": "CR atualizado em 2024; NÃO utilizar VU da avaliação antiga. Identidade final depende de parecer técnico aduaneiro."
+      },
+      {
+        "id": "TG-H-20260403-CL-SANANTONIO-GIANTCLAMS-001",
+        "taxon": "Amêijoa-garra-de-urso — *Hippopus hippopus*",
+        "quantity": "13 exemplares",
+        "identification": "Nome científico citado; laudo solicitado",
+        "iucn": "VU — IUCN global 2024 segundo SeaLifeBase (há fonte secundária conflitante)",
+        "iucn_source": "https://www.sealifebase.ca/country/CountrySpeciesSummary.php?c_code=583&genusname=Hippopus&speciesname=hippopus",
+        "cites": "Apêndice II",
+        "cites_source": "https://www.fisheries.noaa.gov/species/horses-hoof-clam/conservation-management",
+        "cms": "Não localizado nominalmente",
+        "cms_source": "https://www.cms.int/en/species",
+        "caveats": "Avaliação global 2024 e IUCN versão: revisão direta recomendada devido divergência de artigo secundário; não afirmar categoria LC sem reconciliação."
+      },
+      {
+        "id": "TG-H-20260403-CL-SANANTONIO-GIANTCLAMS-001",
+        "taxon": "Outros caracóis, ostreídeos, casaco de pele de raposa",
+        "quantity": "Quantidade desconhecida (mais de 20 itens no agregado)",
+        "identification": "Vários produtos, espécies não divulgadas",
+        "iucn": "Indeterminado",
+        "iucn_source": "https://www.iucnredlist.org/",
+        "cites": "Não atribuível ao conjunto",
+        "cites_source": "https://cites.org/eng/app/appendices.php",
+        "cms": "Não atribuível ao conjunto",
+        "cms_source": "https://www.cms.int/en/species",
+        "caveats": "Não identificar raposa por espécie nem supor CITES para todas as peças do contêiner."
+      }
+    ],
+    "policy": "IUCN, CITES and CMS only per verified taxon; do not equate shell/product units or meat mass with live specimens."
+  },
+  "context_references": [
+    {
+      "id": "O",
+      "type": "case_source",
+      "label": "[O]",
+      "url": "https://g5noticias.cl/2026/04/03/abrigo-de-piel-de-zorro-y-caracolas-revelan-contrabando-de-fauna-protegida-en-san-antonio/"
+    },
+    {
+      "id": "T",
+      "type": "technical_source",
+      "label": "[T]",
+      "url": "https://doi.org/10.2305/IUCN.UK.2024-2.RLTS.T22137A119167161.en"
+    },
+    {
+      "id": "T",
+      "type": "technical_source",
+      "label": "[T]",
+      "url": "https://www.sealifebase.ca/country/CountrySpeciesSummary.php?c_code=583&genusname=Hippopus&speciesname=hippopus"
+    },
+    {
+      "id": "T",
+      "type": "technical_source",
+      "label": "[T]",
+      "url": "https://www.fisheries.noaa.gov/species/horses-hoof-clam/conservation-management"
+    },
+    {
+      "id": "T",
+      "type": "technical_source",
+      "label": "[T]",
+      "url": "https://www.fisheries.noaa.gov/species/true-giant-clam/conservation-management"
+    },
+    {
+      "id": "T",
+      "type": "technical_source",
+      "label": "[T]",
+      "url": "https://www.sealifebase.org/summary/Hippopus-hippopus.html"
+    },
+    {
+      "id": "T",
+      "type": "technical_source",
+      "label": "[T]",
+      "url": "https://www.sealifebase.se/country/CountrySpeciesSummary.php?c_code=104&genusname=Tridacna&lang=English&speciesname=gigas"
+    }
+  ],
+  "context_evidence_audit": {
+    "review_date": "2026-12-10",
+    "categories_present": [
+      "O",
+      "T"
+    ],
+    "no_forced_references": true,
+    "no_route_inference": true,
+    "trade_not_proven": false,
+    "source_case_notes": "Seven unique eligible TG-H cases verified against the canonical manifest of 1812. Dates of events, publications and inferred dates distinguished; no unsupported cartographic routes."
+  },
+  "quantity_products_identified": 18,
+  "title_pt": "Aduana intercepta moluscos CITES e derivados não declarados em San Antonio",
+  "location_label_pt": "Porto de San Antonio, Chile",
+  "fauna_label_pt": "Moluscos e produtos de fauna",
+  "taxon_text_pt": "5 Tridacna gigas e 13 Hippopus hippopus, identificação preliminar; demais itens não identificados",
+  "modal_label_pt": "Contrabando em contêiner marítimo",
+  "quantity_label_pt": "18 unidades de moluscos mais outros derivados; animais vivos não confirmados",
+  "quantity_note_pt": "18 unidades de moluscos mais outros derivados; animais vivos não confirmados",
+  "geographic_note_pt": "Localização aproximada, não posição exata nem rota demonstrada.",
+  "card_text_pt": "Contêiner de mudança continha 18 moluscos/produtos identificados e outros derivados sem autorização CITES.",
+  "context_pt": "[O] Aduaneiros de San Antonio encontraram, em contêiner apresentado como pertences domésticos, cinco moluscos divulgados como *Tridacna gigas*, treze como *Hippopus hippopus* e produtos adicionais de moluscos e pele não declarados. O órgão encaminhou denúncia ao Ministério Público e solicitou laudo taxonômico; a origem e a rota do contêiner não foram informadas. [T] A avaliação global IUCN de 2024 classifica *T. gigas* como CR e *H. hippopus* como VU; ambos são CITES II. Esses status são condicionados à confirmação do lote e não identificam a espécie do casaco.\n\n[T | STATUS 2024] *Tridacna gigas* CR global e *Hippopus hippopus* VU global, ambas CITES II; identidade ainda sujeita a laudo. Dezoito são itens/produtos, não 18 animais vivos confirmados. Data da inspeção desconhecida.",
+  "route_audit_note_pt": "Localização aproximada, não posição exata nem rota demonstrada.",
+  "references_text_pt": "[O] https://g5noticias.cl/2026/04/03/abrigo-de-piel-de-zorro-y-caracolas-revelan-contrabando-de-fauna-protegida-en-san-antonio/ ; [T] https://doi.org/10.2305/IUCN.UK.2024-2.RLTS.T22137A119167161.en ; [T] https://www.sealifebase.ca/country/CountrySpeciesSummary.php?c_code=583&genusname=Hippopus&speciesname=hippopus ; [T] https://www.fisheries.noaa.gov/species/horses-hoof-clam/conservation-management ; [T] https://www.fisheries.noaa.gov/species/true-giant-clam/conservation-management ; [T] https://www.sealifebase.org/summary/Hippopus-hippopus.html ; [T] https://www.sealifebase.se/country/CountrySpeciesSummary.php?c_code=104&genusname=Tridacna&lang=English&speciesname=gigas",
+  "title_en": "Customs intercept undeclared CITES clams and wildlife goods in San Antonio",
+  "location_label_en": "Port of San Antonio, Chile",
+  "fauna_label_en": "Molluscs and wildlife products",
+  "taxon_text_en": "5 Tridacna gigas and 13 Hippopus hippopus, provisional IDs; remaining products unidentified",
+  "modal_label_en": "Maritime-container smuggling",
+  "quantity_label_en": "18 mollusc items plus further products; no confirmed live animals",
+  "quantity_note_en": "18 mollusc items plus further products; no confirmed live animals",
+  "geographic_note_en": "Generalized locality, not exact position or a demonstrated route.",
+  "card_text_en": "Household-effects container held 18 identified clam items and further wildlife goods without CITES permits.",
+  "context_en": "[O] San Antonio Customs found five reported *Tridacna gigas*, thirteen *Hippopus hippopus*, and additional unreported mollusc and fur products in a container declared as household effects. Customs referred the matter to prosecutors and requested a taxonomic assessment; no shipping origin or itinerary was given. [T] The 2024 global IUCN assessment lists *T. gigas* as CR and *H. hippopus* as VU; both are CITES Appendix II, subject to identification confirmation. The fur coat's species remains unknown.\n\n[T | 2024 STATUS] *Tridacna gigas* globally CR and *Hippopus hippopus* globally VU; both CITES II, identities pending examination. Eighteen refers to items/products, not confirmed live animals. Inspection day unknown.",
+  "route_audit_note_en": "Generalized locality, not exact position or a demonstrated route.",
+  "references_text_en": "[O] https://g5noticias.cl/2026/04/03/abrigo-de-piel-de-zorro-y-caracolas-revelan-contrabando-de-fauna-protegida-en-san-antonio/ ; [T] https://doi.org/10.2305/IUCN.UK.2024-2.RLTS.T22137A119167161.en ; [T] https://www.sealifebase.ca/country/CountrySpeciesSummary.php?c_code=583&genusname=Hippopus&speciesname=hippopus ; [T] https://www.fisheries.noaa.gov/species/horses-hoof-clam/conservation-management ; [T] https://www.fisheries.noaa.gov/species/true-giant-clam/conservation-management ; [T] https://www.sealifebase.org/summary/Hippopus-hippopus.html ; [T] https://www.sealifebase.se/country/CountrySpeciesSummary.php?c_code=104&genusname=Tridacna&lang=English&speciesname=gigas",
+  "title_es": "Aduanas detecta almejas CITES y derivados no declarados en San Antonio",
+  "location_label_es": "Puerto de San Antonio, Chile",
+  "fauna_label_es": "Moluscos y productos de fauna",
+  "taxon_text_es": "5 Tridacna gigas y 13 Hippopus hippopus, identificaciones preliminares; otros productos sin identificar",
+  "modal_label_es": "Contrabando en contenedor marítimo",
+  "quantity_label_es": "18 piezas de moluscos y otros productos; sin animales vivos confirmados",
+  "quantity_note_es": "18 piezas de moluscos y otros productos; sin animales vivos confirmados",
+  "geographic_note_es": "Ubicación general, no posición exacta ni ruta demostrada.",
+  "card_text_es": "Contenedor de mudanza contenía 18 productos de moluscos y otros derivados sin permisos CITES.",
+  "context_es": "[O] Aduanas de San Antonio detectó cinco ejemplares identificados preliminarmente como *Tridacna gigas*, trece como *Hippopus hippopus* y otros productos de moluscos y pieles sin declarar en un contenedor de menaje doméstico. Se denunció el hecho y se solicitó peritaje; no se informó el origen ni itinerario marítimo. [T] La UICN mundial (evaluación de 2024) clasifica *T. gigas* CR y *H. hippopus* VU; ambos pertenecen al Apéndice II de CITES. No se identificó el taxón del abrigo de piel.\n\n[T | ESTADO 2024] *Tridacna gigas* CR global y *Hippopus hippopus* VU global, ambas CITES II; identificación sujeta a peritaje. Los 18 son piezas/productos, no 18 animales vivos confirmados. Día de inspección desconocido.",
+  "route_audit_note_es": "Ubicación general, no posición exacta ni ruta demostrada.",
+  "references_text_es": "[O] https://g5noticias.cl/2026/04/03/abrigo-de-piel-de-zorro-y-caracolas-revelan-contrabando-de-fauna-protegida-en-san-antonio/ ; [T] https://doi.org/10.2305/IUCN.UK.2024-2.RLTS.T22137A119167161.en ; [T] https://www.sealifebase.ca/country/CountrySpeciesSummary.php?c_code=583&genusname=Hippopus&speciesname=hippopus ; [T] https://www.fisheries.noaa.gov/species/horses-hoof-clam/conservation-management ; [T] https://www.fisheries.noaa.gov/species/true-giant-clam/conservation-management ; [T] https://www.sealifebase.org/summary/Hippopus-hippopus.html ; [T] https://www.sealifebase.se/country/CountrySpeciesSummary.php?c_code=104&genusname=Tridacna&lang=English&speciesname=gigas"
+}

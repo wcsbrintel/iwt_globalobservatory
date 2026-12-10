@@ -1,0 +1,132 @@
+{
+  "id": "tgh-20261204-br-mg-juiz-de-fora-10-trinca-ferros",
+  "tgh_record_id": "TG-H-20261204-BR-MG-JUIZFORA-10TRINCA-001",
+  "status": "VALIDATED",
+  "country": "Brasil",
+  "country_code": "BR",
+  "region": "Américas",
+  "event_date": "2026-12-04",
+  "event_end_date": null,
+  "event_date_precision": "day",
+  "publication_date": "2026-12-05",
+  "publication_date_precision": "day",
+  "date_role": "event_and_publication",
+  "coordinates": {
+    "lat": -21.76,
+    "lon": -43.35
+  },
+  "coordinate_precision": "municipality_generalized",
+  "georeference_method": "documented_locality_reference",
+  "is_exact_seizure_position": false,
+  "fauna_groups_aggregated": [
+    "Aves"
+  ],
+  "modal_primary": "Transporte rodoviário para venda",
+  "quantity_count": 10,
+  "quantity_kind": "animals",
+  "quantity_qualifier": "exact",
+  "quantity_by_group": {
+    "Aves": 10
+  },
+  "quantity_unassigned": 0,
+  "aggregate_operation": false,
+  "exclude_from_totals": false,
+  "trafficking_evidence_level": "DECLARED_INTENDED_BIRD_SALES",
+  "route_audit_status": "NO_UNVERIFIED_ROUTE",
+  "source_label": "www.acessa.com",
+  "source_url": "https://www.acessa.com/cidade/2026/12/345578-pm-prende-homem-com-10-aves-silvestres-que-seriam-comercializadas-em-juiz-de-fora.html",
+  "taxon_text": "10 trinca-ferros, possivelmente Saltator similis",
+  "localization_schema_version": 1,
+  "case_context_status": "PT_EN_ES_OSINT_REVIEWED",
+  "source_reconciliation_status": "TG_H_FINAL_ELIGIBLE_AUDIT_2026_12_10",
+  "ingestion_batch": "TG-H-2026-12-10-PUBLICATION_AUTHORIZED",
+  "image_url": null,
+  "image_source_url": null,
+  "image_status": "NOT_VALIDATED",
+  "species_conservation_review": {
+    "review_date": "2026-12-10",
+    "records": [
+      {
+        "id": "TG-H-20261204-BR-MG-JUIZFORA-10TRINCA-001",
+        "taxon": "Trinca-ferro, *Saltator similis* provável",
+        "quantity": "10 aves",
+        "identification": "Fonte usa nome popular; sem laudo publicado",
+        "iucn": "LC global se *Saltator similis*, confirmar avaliação",
+        "iucn_source": "https://www.iucnredlist.org/",
+        "cites": "Não comprovado nominalmente",
+        "cites_source": "https://cites.org/eng/app/appendices.php",
+        "cms": "Não comprovado nominalmente",
+        "cms_source": "https://www.cms.int/en/species",
+        "caveats": "Destino comercial declarado, espécie provável; código LC não prova legalidade de captura."
+      }
+    ],
+    "policy": "IUCN, CITES and CMS only per verified taxon; do not equate shell/product units or meat mass with live specimens."
+  },
+  "context_references": [
+    {
+      "id": "O",
+      "type": "case_source",
+      "label": "[O]",
+      "url": "https://www.acessa.com/cidade/2026/12/345578-pm-prende-homem-com-10-aves-silvestres-que-seriam-comercializadas-em-juiz-de-fora.html"
+    },
+    {
+      "id": "T",
+      "type": "technical_source",
+      "label": "[T]",
+      "url": "https://www.iucnredlist.org/"
+    },
+    {
+      "id": "T",
+      "type": "technical_source",
+      "label": "[T]",
+      "url": "https://cites.org/eng/app/appendices.php"
+    }
+  ],
+  "context_evidence_audit": {
+    "review_date": "2026-12-10",
+    "categories_present": [
+      "O",
+      "T"
+    ],
+    "no_forced_references": true,
+    "no_route_inference": true,
+    "trade_not_proven": false,
+    "source_case_notes": "Seven unique eligible TG-H cases verified against the canonical manifest of 1812. Dates of events, publications and inferred dates distinguished; no unsupported cartographic routes."
+  },
+  "title_pt": "Dez trinca-ferros apreendidos durante transporte para venda em Juiz de Fora",
+  "location_label_pt": "MG-353, Juiz de Fora, Minas Gerais, Brasil",
+  "fauna_label_pt": "Aves silvestres",
+  "taxon_text_pt": "10 trinca-ferros, possivelmente Saltator similis",
+  "modal_label_pt": "Transporte rodoviário para venda",
+  "quantity_label_pt": "10 aves vivas",
+  "quantity_note_pt": "10 aves vivas",
+  "geographic_note_pt": "Localização aproximada, não posição exata nem rota demonstrada.",
+  "card_text_pt": "Condutor transportava dez aves e declarou intenção de vendê-las por R$ 60 cada; venda não consumada.",
+  "context_pt": "[O] Em 04/12, a PMMG interceptou um carro na MG-353, km 120, em Juiz de Fora, com dez trinca-ferros em caixas. O condutor relatou captura naquela data na região denominada Monte Verde e intenção de vender cada ave por R$ 60. Uma pessoa foi conduzida sob suspeita de crimes de fauna e maus-tratos. O trajeto pretendido é declaração não verificada, sem localização segura da captura. [T] O nome trinca-ferro usualmente corresponde a *Saltator similis*, com IUCN global LC se a identificação for confirmada; CITES/CMS exigem verificação taxonômica. Trata-se de fato independente do balanço da Libertas de 03/12.\n\n[O | ROTA] 'Monte Verde' é região de captura declarada pelo condutor, sem localização municipal confirmada. Nenhuma rota adicional é inferida.",
+  "route_audit_note_pt": "Localização aproximada, não posição exata nem rota demonstrada.",
+  "references_text_pt": "[O] https://www.acessa.com/cidade/2026/12/345578-pm-prende-homem-com-10-aves-silvestres-que-seriam-comercializadas-em-juiz-de-fora.html ; [T] https://www.iucnredlist.org/ ; [T] https://cites.org/eng/app/appendices.php",
+  "title_en": "Ten trinca-ferro songbirds seized during intended sales transport in Juiz de Fora",
+  "location_label_en": "MG-353 highway, Juiz de Fora, Minas Gerais, Brazil",
+  "fauna_label_en": "Wild birds",
+  "taxon_text_en": "10 trinca-ferro birds, possibly Saltator similis",
+  "modal_label_en": "Road transport for intended sale",
+  "quantity_label_en": "10 live birds",
+  "quantity_note_en": "10 live birds",
+  "geographic_note_en": "Generalized locality, not exact position or a demonstrated route.",
+  "card_text_en": "Driver carried ten birds and said he intended to sell them for BRL 60 each; sales not completed.",
+  "context_en": "[O] On 4 December, Minas Gerais police intercepted a car on the MG-353 near Juiz de Fora carrying ten wild songbirds called trinca-ferros in boxes. The driver reportedly stated he had captured them earlier that day in an area called Monte Verde and planned to sell them for BRL 60 each. The capture locality is not independently georeferenced and the sales had not taken place. [T] The common name most often refers to *Saltator similis* (IUCN global LC if confirmed); CITES/CMS listing remains to be verified. This event is separate from the 3 December national Libertas tally.\n\n[O | ROUTE] 'Monte Verde' is the driver's claimed capture area with no confirmed municipality. No further transport route is inferred.",
+  "route_audit_note_en": "Generalized locality, not exact position or a demonstrated route.",
+  "references_text_en": "[O] https://www.acessa.com/cidade/2026/12/345578-pm-prende-homem-com-10-aves-silvestres-que-seriam-comercializadas-em-juiz-de-fora.html ; [T] https://www.iucnredlist.org/ ; [T] https://cites.org/eng/app/appendices.php",
+  "title_es": "Diez aves trinca-ferro incautadas durante transporte para venta en Juiz de Fora",
+  "location_label_es": "Carretera MG-353, Juiz de Fora, Minas Gerais, Brasil",
+  "fauna_label_es": "Aves silvestres",
+  "taxon_text_es": "10 trinca-ferros, posiblemente Saltator similis",
+  "modal_label_es": "Transporte por carretera para venta",
+  "quantity_label_es": "10 aves vivas",
+  "quantity_note_es": "10 aves vivas",
+  "geographic_note_es": "Ubicación general, no posición exacta ni ruta demostrada.",
+  "card_text_es": "Conductor llevaba diez aves y afirmó que las vendería a 60 reales cada una; ventas no consumadas.",
+  "context_es": "[O] El 4 de diciembre, la policía interceptó un automóvil en la MG-353 en Juiz de Fora con diez aves llamadas trinca-ferros en cajas. El conductor declaró haberlas capturado ese día cerca de una zona llamada Monte Verde y querer venderlas a 60 reales cada una. No se ha verificado la ubicación de captura ni se produjo una venta observada. [T] El nombre popular sugiere *Saltator similis* (UICN global LC si se confirma); CITES/CMS requieren verificación. Hecho separado de Libertas.\n\n[O | RUTA] 'Monte Verde' es zona de captura declarada, sin municipio corroborado. No se infiere ruta adicional.",
+  "route_audit_note_es": "Ubicación general, no posición exacta ni ruta demostrada.",
+  "references_text_es": "[O] https://www.acessa.com/cidade/2026/12/345578-pm-prende-homem-com-10-aves-silvestres-que-seriam-comercializadas-em-juiz-de-fora.html ; [T] https://www.iucnredlist.org/ ; [T] https://cites.org/eng/app/appendices.php"
+}

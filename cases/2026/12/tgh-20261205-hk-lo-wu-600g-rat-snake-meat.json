@@ -1,0 +1,141 @@
+{
+  "id": "tgh-20261205-hk-lo-wu-600g-rat-snake-meat",
+  "tgh_record_id": "TG-H-20261205-AS-HK-LOWU-SNAKEMEAT600G-001",
+  "status": "VALIDATED",
+  "country": "China (Hong Kong, RAE)",
+  "country_code": "HK",
+  "region": "Ásia",
+  "event_date": "2026-12-05",
+  "event_end_date": null,
+  "event_date_precision": "day",
+  "publication_date": "2026-12-08",
+  "publication_date_precision": "day",
+  "date_role": "event_and_publication",
+  "coordinates": {
+    "lat": 22.527,
+    "lon": 114.112
+  },
+  "coordinate_precision": "municipality_generalized",
+  "georeference_method": "documented_locality_reference",
+  "is_exact_seizure_position": false,
+  "fauna_groups_aggregated": [],
+  "modal_primary": "Importação transfronteiriça de produto CITES",
+  "quantity_count": null,
+  "quantity_kind": "wildlife_meat_grams",
+  "quantity_qualifier": "not_counted_or_unknown",
+  "quantity_by_group": {},
+  "quantity_unassigned": 0,
+  "aggregate_operation": false,
+  "exclude_from_totals": false,
+  "trafficking_evidence_level": "CONVICTED_UNLAWFUL_CITES_WILDLIFE_PRODUCT_IMPORT",
+  "route_audit_status": "NO_UNVERIFIED_ROUTE",
+  "source_label": "www.info.gov.hk",
+  "source_url": "https://www.info.gov.hk/gia/general/202612/08/P2026120800558.htm",
+  "taxon_text": "Cobra-rateira-oriental, Ptyas mucosa (nome CITES Ptyas mucosus) provável",
+  "localization_schema_version": 1,
+  "case_context_status": "PT_EN_ES_OSINT_REVIEWED",
+  "source_reconciliation_status": "TG_H_FINAL_ELIGIBLE_AUDIT_2026_12_10",
+  "ingestion_batch": "TG-H-2026-12-10-PUBLICATION_AUTHORIZED",
+  "image_url": null,
+  "image_source_url": null,
+  "image_status": "NOT_VALIDATED",
+  "species_conservation_review": {
+    "review_date": "2026-12-10",
+    "records": [
+      {
+        "id": "TG-H-20261205-AS-HK-LOWU-SNAKEMEAT600G-001",
+        "taxon": "Cobra-rateira-oriental, *Ptyas mucosa* (sin. CITES *P. mucosus*) provável",
+        "quantity": "600 gramas de carne",
+        "identification": "Nome comum da Aduana + ficha AFCD; sem laudo taxonômico nominal publicado",
+        "iucn": "LC — IUCN global, condicional ao táxon",
+        "iucn_source": "https://www.gbif.org/taxon/4Q9PH",
+        "cites": "Apêndice II como *Ptyas mucosus*",
+        "cites_source": "https://www.afcd.gov.hk/english/conservation/con_end/con_end_pubmat/con_end_pubmat_pam/files/Pamphlet_Food_2021.pdf",
+        "cms": "Não identificado nominalmente na lista CMS consultada",
+        "cms_source": "https://www.cms.int/species/appendix-i-ii-cms",
+        "caveats": "Gramas de produto não equivalem a número de serpentes. Fonte oficial confirma sujeito à CITES, mas não faz nome científico no release."
+      }
+    ],
+    "policy": "IUCN, CITES and CMS only per verified taxon; do not equate shell/product units or meat mass with live specimens."
+  },
+  "context_references": [
+    {
+      "id": "O",
+      "type": "case_source",
+      "label": "[O]",
+      "url": "https://www.info.gov.hk/gia/general/202612/08/P2026120800558.htm"
+    },
+    {
+      "id": "O",
+      "type": "case_source",
+      "label": "[O]",
+      "url": "https://www.dimsumdaily.hk/54-year-old-mainland-man-jailed-for-20-days-after-smuggling-endangered-oriental-rat-snake-meat-fresh-chicken-and-illicit-cigarettes-into-hk/"
+    },
+    {
+      "id": "T",
+      "type": "technical_source",
+      "label": "[T]",
+      "url": "https://www.afcd.gov.hk/english/conservation/con_end/con_end_pubmat/con_end_pubmat_pam/files/Pamphlet_Food_2021.pdf"
+    },
+    {
+      "id": "T",
+      "type": "technical_source",
+      "label": "[T]",
+      "url": "https://www.iucnredlist.org/"
+    },
+    {
+      "id": "T",
+      "type": "technical_source",
+      "label": "[T]",
+      "url": "https://cites.org/eng/app/appendices.php"
+    }
+  ],
+  "context_evidence_audit": {
+    "review_date": "2026-12-10",
+    "categories_present": [
+      "O",
+      "T"
+    ],
+    "no_forced_references": true,
+    "no_route_inference": true,
+    "trade_not_proven": false,
+    "source_case_notes": "Seven unique eligible TG-H cases verified against the canonical manifest of 1812. Dates of events, publications and inferred dates distinguished; no unsupported cartographic routes."
+  },
+  "quantity_mass_grams": 600,
+  "title_pt": "Aduana apreende 600 g de carne de cobra protegida por CITES em Hong Kong",
+  "location_label_pt": "Lo Wu, Hong Kong, China",
+  "fauna_label_pt": "Carne de cobra protegida",
+  "taxon_text_pt": "Cobra-rateira-oriental, Ptyas mucosa (nome CITES Ptyas mucosus) provável",
+  "modal_label_pt": "Importação transfronteiriça de produto CITES",
+  "quantity_label_pt": "600 gramas de carne, não 600 indivíduos",
+  "quantity_note_pt": "600 gramas de carne, não 600 indivíduos",
+  "geographic_note_pt": "Localização aproximada, não posição exata nem rota demonstrada.",
+  "card_text_pt": "Em Lo Wu, passageiro transportava 600 g de carne de cobra CITES sem autorização; condenado em 7/12.",
+  "context_pt": "[O] A Aduana de Hong Kong informou em 08/12 que um passageiro vindo da China continental foi parado em Lo Wu em 05/12 com 600 g de carne de cobra protegida, cerca de 20 kg de frango e 28 cigarros sem tributação. O Departamento de Agricultura, Pesca e Conservação confirmou o controle CITES do produto de serpente. Em 07/12, tribunal de Fanling impôs 20 dias de prisão pelas infrações. O episódio não envolve 600 serpentes, nem prova venda ou compradores. [T] A identificação popular 'common rat snake' é compatível com *Ptyas mucosa* (nome CITES *P. mucosus*): IUCN global LC, CITES II; CMS não verificado nominalmente. A espécie permanece provável sem laudo taxonômico público. Apenas o trecho China continental → Lo Wu é demonstrado.\n\n[O | QUANTIDADE] A carga tinha também 20 kg de frango doméstico e 28 cigarros; apenas os 600 g de carne de cobra pertencem à fauna CITES. O valor HK$2 mil refere-se ao conjunto; a sentença de 07/12 decorre desta mesma apreensão de 05/12.",
+  "route_audit_note_pt": "Localização aproximada, não posição exata nem rota demonstrada.",
+  "references_text_pt": "[O] https://www.info.gov.hk/gia/general/202612/08/P2026120800558.htm ; [O] https://www.dimsumdaily.hk/54-year-old-mainland-man-jailed-for-20-days-after-smuggling-endangered-oriental-rat-snake-meat-fresh-chicken-and-illicit-cigarettes-into-hk/ ; [T] https://www.afcd.gov.hk/english/conservation/con_end/con_end_pubmat/con_end_pubmat_pam/files/Pamphlet_Food_2021.pdf ; [T] https://www.iucnredlist.org/ ; [T] https://cites.org/eng/app/appendices.php",
+  "title_en": "Hong Kong Customs seize 600 g of CITES-listed snake meat",
+  "location_label_en": "Lo Wu, Hong Kong, China",
+  "fauna_label_en": "CITES-regulated snake meat",
+  "taxon_text_en": "Oriental rat snake, likely Ptyas mucosa (CITES name Ptyas mucosus)",
+  "modal_label_en": "Cross-border import of CITES wildlife product",
+  "quantity_label_en": "600 grams of meat, not 600 animals",
+  "quantity_note_en": "600 grams of meat, not 600 animals",
+  "geographic_note_en": "Generalized locality, not exact position or a demonstrated route.",
+  "card_text_en": "At Lo Wu a passenger unlawfully imported 600 g of protected snake meat and was sentenced on 7 December.",
+  "context_en": "[O] Hong Kong Customs reported on 8 December that a mainland traveller had been stopped at Lo Wu on 5 December with 600 g of controlled rat snake meat, about 20 kg of domestic chicken and 28 untaxed cigarettes. AFCD staff confirmed the snake product was regulated under CITES, and a Fanling court imposed a 20-day sentence on 7 December. The single seizure is not 600 snakes, and no seller, buyer or completed retail trade was reported. [T] The vernacular 'common rat snake' is consistent with *Ptyas mucosa*, also listed as *P. mucosus*: globally IUCN LC and CITES Appendix II; CMS status remains individually unverified. The species-level identification is provisional, and only the mainland China → Lo Wu leg is documented.\n\n[O | QUANTITY] The baggage also had 20 kg of chicken and 28 cigarettes; only the 600 g of snake meat are the CITES wildlife product. HK$2,000 values the mixed goods; the 7 December ruling follows this same 5 December seizure.",
+  "route_audit_note_en": "Generalized locality, not exact position or a demonstrated route.",
+  "references_text_en": "[O] https://www.info.gov.hk/gia/general/202612/08/P2026120800558.htm ; [O] https://www.dimsumdaily.hk/54-year-old-mainland-man-jailed-for-20-days-after-smuggling-endangered-oriental-rat-snake-meat-fresh-chicken-and-illicit-cigarettes-into-hk/ ; [T] https://www.afcd.gov.hk/english/conservation/con_end/con_end_pubmat/con_end_pubmat_pam/files/Pamphlet_Food_2021.pdf ; [T] https://www.iucnredlist.org/ ; [T] https://cites.org/eng/app/appendices.php",
+  "title_es": "Aduana de Hong Kong incauta 600 g de carne de serpiente CITES",
+  "location_label_es": "Lo Wu, Hong Kong, China",
+  "fauna_label_es": "Carne de serpiente protegida",
+  "taxon_text_es": "Culebra rata oriental, probable Ptyas mucosa (nombre CITES Ptyas mucosus)",
+  "modal_label_es": "Importación transfronteriza de producto CITES",
+  "quantity_label_es": "600 gramos de carne, no 600 animales",
+  "quantity_note_es": "600 gramos de carne, no 600 animales",
+  "geographic_note_es": "Ubicación general, no posición exacta ni ruta demostrada.",
+  "card_text_es": "En Lo Wu un pasajero ingresó sin autorización 600 g de carne de serpiente protegida y fue condenado el 7/12.",
+  "context_es": "[O] La Aduana de Hong Kong informó el 8 de diciembre que el 5/12 había interceptado en Lo Wu a un pasajero de China continental con 600 g de carne de serpiente regulada por CITES, unos 20 kg de pollo doméstico y 28 cigarrillos sin impuestos. El AFCD confirmó el control internacional del producto, y un tribunal impuso 20 días de prisión el 7/12. Se trata de UNA incautación; 600 gramos no equivalen a 600 serpientes. No se probó una venta minorista. [T] El nombre 'common rat snake' sugiere *Ptyas mucosa* (sinónimo CITES *P. mucosus*), UICN global LC y CITES II, condicionado a identificación; CMS no verificado. Solo se demostró el tramo China continental → Lo Wu.\n\n[O | CANTIDAD] El equipaje incluía 20 kg de pollo y 28 cigarrillos; solo 600 g de carne de serpiente son fauna CITES. Los 2.000 HKD corresponden al conjunto; la sentencia 7/12 se refiere al mismo decomiso 5/12.",
+  "route_audit_note_es": "Ubicación general, no posición exacta ni ruta demostrada.",
+  "references_text_es": "[O] https://www.info.gov.hk/gia/general/202612/08/P2026120800558.htm ; [O] https://www.dimsumdaily.hk/54-year-old-mainland-man-jailed-for-20-days-after-smuggling-endangered-oriental-rat-snake-meat-fresh-chicken-and-illicit-cigarettes-into-hk/ ; [T] https://www.afcd.gov.hk/english/conservation/con_end/con_end_pubmat/con_end_pubmat_pam/files/Pamphlet_Food_2021.pdf ; [T] https://www.iucnredlist.org/ ; [T] https://cites.org/eng/app/appendices.php"
+}

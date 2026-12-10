@@ -1,0 +1,157 @@
+{
+  "id": "tgh-20261206-br-pe-recife-carpina-470-birds",
+  "tgh_record_id": "TG-H-20261206-BR-PE-RECIFE-CARPINA470-001",
+  "status": "VALIDATED",
+  "country": "Brasil",
+  "country_code": "BR",
+  "region": "Américas",
+  "event_date": "2026-12-06",
+  "event_end_date": null,
+  "event_date_precision": "day",
+  "publication_date": "2026-12-06",
+  "publication_date_precision": "day",
+  "date_role": "event_and_publication",
+  "coordinates": {
+    "lat": -8.054,
+    "lon": -34.924
+  },
+  "coordinate_precision": "municipality_generalized",
+  "georeference_method": "documented_locality_reference",
+  "is_exact_seizure_position": false,
+  "fauna_groups_aggregated": [
+    "Aves"
+  ],
+  "modal_primary": "Venda ilegal em feiras",
+  "quantity_count": 470,
+  "quantity_kind": "animals",
+  "quantity_qualifier": "exact",
+  "quantity_by_group": {
+    "Aves": 470
+  },
+  "quantity_unassigned": 0,
+  "aggregate_operation": true,
+  "exclude_from_totals": false,
+  "trafficking_evidence_level": "DIRECT_ILLEGAL_MARKET_BIRD_SALES",
+  "route_audit_status": "NO_UNVERIFIED_ROUTE",
+  "source_label": "www.diariodepernambuco.com.br",
+  "source_url": "https://www.diariodepernambuco.com.br/pernambuco/2026/12/11730849-operacao-da-pm-apreende-470-aves-silvestres-em-tres-cidades-de-pernambuco.html",
+  "taxon_text": "470 aves, incluindo Spinus yarrellii sem quantidade por espécie",
+  "localization_schema_version": 1,
+  "case_context_status": "PT_EN_ES_OSINT_REVIEWED",
+  "source_reconciliation_status": "TG_H_FINAL_ELIGIBLE_AUDIT_2026_12_10",
+  "ingestion_batch": "TG-H-2026-12-10-PUBLICATION_AUTHORIZED",
+  "image_url": null,
+  "image_source_url": null,
+  "image_status": "NOT_VALIDATED",
+  "species_conservation_review": {
+    "review_date": "2026-12-10",
+    "records": [
+      {
+        "id": "TG-H-20261206-BR-PE-RECIFE-CARPINA470-001",
+        "taxon": "Pintassilgo-do-nordeste *Spinus yarrellii*",
+        "quantity": "não divulgado dentro das 470 aves",
+        "identification": "Táxon explicitado pela Polícia Militar de Pernambuco",
+        "iucn": "VU — IUCN global 2016",
+        "iucn_source": "https://doi.org/10.2305/IUCN.UK.2016-3.RLTS.T22720368A94666662.en",
+        "cites": "Não confirmado nominalmente na consulta",
+        "cites_source": "https://cites.org/eng/app/appendices.php",
+        "cms": "Não confirmado nominalmente",
+        "cms_source": "https://www.cms.int/en/species",
+        "caveats": "O total de 470 NÃO é de *Spinus yarrellii*; grupo inclui outras espécies não listadas."
+      },
+      {
+        "id": "TG-H-20261206-BR-PE-RECIFE-CARPINA470-001",
+        "taxon": "Demais passeriformes de feira",
+        "quantity": "470 aves totais, sem composição individual",
+        "identification": "Espécies adicionais não discriminadas",
+        "iucn": "Indeterminável por lote",
+        "iucn_source": "https://www.iucnredlist.org/",
+        "cites": "Indeterminável sem lista taxonômica",
+        "cites_source": "https://cites.org/eng/app/appendices.php",
+        "cms": "Indeterminável sem lista taxonômica",
+        "cms_source": "https://www.cms.int/en/species",
+        "caveats": "Evitar IUCN VU para todas as 470."
+      }
+    ],
+    "policy": "IUCN, CITES and CMS only per verified taxon; do not equate shell/product units or meat mass with live specimens."
+  },
+  "context_references": [
+    {
+      "id": "O",
+      "type": "case_source",
+      "label": "[O]",
+      "url": "https://www.diariodepernambuco.com.br/pernambuco/2026/12/11730849-operacao-da-pm-apreende-470-aves-silvestres-em-tres-cidades-de-pernambuco.html"
+    },
+    {
+      "id": "T",
+      "type": "technical_source",
+      "label": "[T]",
+      "url": "https://doi.org/10.2305/IUCN.UK.2016-3.RLTS.T22720368A94666662.en"
+    },
+    {
+      "id": "T",
+      "type": "technical_source",
+      "label": "[T]",
+      "url": "https://cites.org/eng/app/appendices.php"
+    },
+    {
+      "id": "T",
+      "type": "technical_source",
+      "label": "[T]",
+      "url": "https://www.cms.int/en/species"
+    },
+    {
+      "id": "O",
+      "type": "case_source",
+      "label": "[O]",
+      "url": "https://www.pe360.com.br/noticia/6537/ribeirao/pe-agora/policia-resgata-470-aves-vendidas-ilegalmente-em-feiras-de-pernambuco.html"
+    }
+  ],
+  "context_evidence_audit": {
+    "review_date": "2026-12-10",
+    "categories_present": [
+      "O",
+      "T"
+    ],
+    "no_forced_references": true,
+    "no_route_inference": true,
+    "trade_not_proven": false,
+    "source_case_notes": "Seven unique eligible TG-H cases verified against the canonical manifest of 1812. Dates of events, publications and inferred dates distinguished; no unsupported cartographic routes."
+  },
+  "title_pt": "Polícia apreende 470 aves oferecidas em feiras de Pernambuco",
+  "location_label_pt": "Recife, São Lourenço da Mata e Carpina, Pernambuco, Brasil",
+  "fauna_label_pt": "Aves silvestres",
+  "taxon_text_pt": "470 aves, incluindo Spinus yarrellii sem quantidade por espécie",
+  "modal_label_pt": "Venda ilegal em feiras",
+  "quantity_label_pt": "470 aves em uma operação coordenada",
+  "quantity_note_pt": "470 aves em uma operação coordenada",
+  "geographic_note_pt": "Localização aproximada, não posição exata nem rota demonstrada.",
+  "card_text_pt": "Operação em quatro pontos de três cidades recupera 470 aves comercializadas em feiras; um único balanço.",
+  "context_pt": "[O] Em 06/12/2026, o Batalhão de Polícia Ambiental de Pernambuco fiscalizou feiras e pontos de venda no bairro do Cordeiro e no Coque (Recife), Tiúma (São Lourenço da Mata) e Carpina, apreendendo 470 aves e conduzindo quatro pessoas. O material foi encaminhado à CPRH/Cetras. [T] O pintassilgo-do-nordeste *Spinus yarrellii* consta entre os táxons e é VU na avaliação global IUCN de 2016, mas a fonte não informa quantos dos 470 pertencem à espécie. Não há rotas ou compradores individualizados. O lote não é parte demonstrada da Operação Libertas, realizada em 03/12.\n\n[O | AUDITORIA] O PE Agora relata quatro vendedores flagrados e lavratura de TCO. Os 470 pertencem ao conjunto de quatro pontos, não a quatro lotes independentes. É diferente da apreensão de 156 aves em Recife em 12/04.",
+  "route_audit_note_pt": "Localização aproximada, não posição exata nem rota demonstrada.",
+  "references_text_pt": "[O] https://www.diariodepernambuco.com.br/pernambuco/2026/12/11730849-operacao-da-pm-apreende-470-aves-silvestres-em-tres-cidades-de-pernambuco.html ; [T] https://doi.org/10.2305/IUCN.UK.2016-3.RLTS.T22720368A94666662.en ; [T] https://cites.org/eng/app/appendices.php ; [T] https://www.cms.int/en/species ; [O] https://www.pe360.com.br/noticia/6537/ribeirao/pe-agora/policia-resgata-470-aves-vendidas-ilegalmente-em-feiras-de-pernambuco.html",
+  "title_en": "Police seize 470 birds at illegal markets in Pernambuco",
+  "location_label_en": "Recife, São Lourenço da Mata and Carpina, Pernambuco, Brazil",
+  "fauna_label_en": "Wild birds",
+  "taxon_text_en": "470 birds including Spinus yarrellii with no per-species breakdown",
+  "modal_label_en": "Illegal market sales",
+  "quantity_label_en": "470 birds in one coordinated operation",
+  "quantity_note_en": "470 birds in one coordinated operation",
+  "geographic_note_en": "Generalized locality, not exact position or a demonstrated route.",
+  "card_text_en": "Four sites in three cities yield 470 birds offered at illegal markets, reported as one total.",
+  "context_en": "[O] On 6 December, Pernambuco environmental police raided wildlife sales sites in the Cordeiro and Coque districts of Recife, Tiúma in São Lourenço da Mata, and Carpina, recovering 470 birds in a single coordinated operation. Four people were taken for questioning and birds transferred to wildlife care agencies. [T] The yellow-faced siskin, *Spinus yarrellii*, was among the named species and is globally IUCN VU (2016), but its individual count was not disclosed. No supplier or route was established; the total covers all inspected sites once.\n\n[O | AUDIT] PE Agora reports four people caught selling birds and police notices. The 470 comprise all four sites as ONE operation, not four independent lots. Separate from the 156-bird seizure in Recife on 12 April.",
+  "route_audit_note_en": "Generalized locality, not exact position or a demonstrated route.",
+  "references_text_en": "[O] https://www.diariodepernambuco.com.br/pernambuco/2026/12/11730849-operacao-da-pm-apreende-470-aves-silvestres-em-tres-cidades-de-pernambuco.html ; [T] https://doi.org/10.2305/IUCN.UK.2016-3.RLTS.T22720368A94666662.en ; [T] https://cites.org/eng/app/appendices.php ; [T] https://www.cms.int/en/species ; [O] https://www.pe360.com.br/noticia/6537/ribeirao/pe-agora/policia-resgata-470-aves-vendidas-ilegalmente-em-feiras-de-pernambuco.html",
+  "title_es": "Policía incauta 470 aves en mercados ilegales de Pernambuco",
+  "location_label_es": "Recife, São Lourenço da Mata y Carpina, Pernambuco, Brasil",
+  "fauna_label_es": "Aves silvestres",
+  "taxon_text_es": "470 aves, incluidas Spinus yarrellii sin desglose por especie",
+  "modal_label_es": "Ventas ilegales en ferias",
+  "quantity_label_es": "470 aves en un operativo coordinado",
+  "quantity_note_es": "470 aves en un operativo coordinado",
+  "geographic_note_es": "Ubicación general, no posición exacta ni ruta demostrada.",
+  "card_text_es": "En cuatro puntos de tres ciudades se incautan 470 aves de ferias ilegales, en un único balance.",
+  "context_es": "[O] El 6 de diciembre, la Policía Ambiental de Pernambuco fiscalizó la venta de aves en Cordeiro y Coque (Recife), Tiúma (São Lourenço da Mata) y Carpina, y rescató 470 aves en una sola operación coordinada. Cuatro personas fueron llevadas para aclaraciones; los animales pasaron a centros oficiales. [T] Entre las especies se citó *Spinus yarrellii*, clasificada VU por la UICN global (2016), pero sin desglose por especie. No se probaron rutas ni proveedores; no duplicar cifras por municipio.\n\n[O | AUDITORÍA] PE Agora informa de cuatro vendedores detectados y actas policiales. Las 470 corresponden a TODOS los puntos en una sola operación. Diferente del decomiso de 156 aves en Recife el 12/04.",
+  "route_audit_note_es": "Ubicación general, no posición exacta ni ruta demostrada.",
+  "references_text_es": "[O] https://www.diariodepernambuco.com.br/pernambuco/2026/12/11730849-operacao-da-pm-apreende-470-aves-silvestres-em-tres-cidades-de-pernambuco.html ; [T] https://doi.org/10.2305/IUCN.UK.2016-3.RLTS.T22720368A94666662.en ; [T] https://cites.org/eng/app/appendices.php ; [T] https://www.cms.int/en/species ; [O] https://www.pe360.com.br/noticia/6537/ribeirao/pe-agora/policia-resgata-470-aves-vendidas-ilegalmente-em-feiras-de-pernambuco.html"
+}

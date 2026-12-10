@@ -1,0 +1,157 @@
+{
+  "id": "tgh-20260423-ar-caucete-17-birds",
+  "tgh_record_id": "TG-H-20260423-AR-SANJUAN-CAUCETE17-001",
+  "status": "VALIDATED",
+  "country": "Argentina",
+  "country_code": "AR",
+  "region": "Américas",
+  "event_date": null,
+  "event_end_date": null,
+  "event_date_precision": "unknown",
+  "publication_date": "2026-04-23",
+  "publication_date_precision": "day",
+  "date_role": "publication_only_event_day_unconfirmed",
+  "coordinates": {
+    "lat": -31.65,
+    "lon": -68.28
+  },
+  "coordinate_precision": "municipality_generalized",
+  "georeference_method": "documented_locality_reference",
+  "is_exact_seizure_position": false,
+  "fauna_groups_aggregated": [
+    "Aves"
+  ],
+  "modal_primary": "Comércio local investigado",
+  "quantity_count": 17,
+  "quantity_kind": "animals",
+  "quantity_qualifier": "exact",
+  "quantity_by_group": {
+    "Aves": 17
+  },
+  "quantity_unassigned": 0,
+  "aggregate_operation": true,
+  "exclude_from_totals": false,
+  "trafficking_evidence_level": "INVESTIGATED_LOCAL_BIRD_SALES",
+  "route_audit_status": "NO_UNVERIFIED_ROUTE",
+  "source_label": "www.diariohuarpe.com",
+  "source_url": "https://www.diariohuarpe.com/nota/la-policia-rural-desarticulo-una-red-de-caza-y-venta-de-aves-autoctonas-en-caucete-202642317570",
+  "taxon_text": "17 aves nativas, incluindo cardeais-amarelos (Gubernatrix cristata, por nome comum)",
+  "localization_schema_version": 1,
+  "case_context_status": "PT_EN_ES_OSINT_REVIEWED",
+  "source_reconciliation_status": "TG_H_FINAL_ELIGIBLE_AUDIT_2026_12_10",
+  "ingestion_batch": "TG-H-2026-12-10-PUBLICATION_AUTHORIZED",
+  "image_url": null,
+  "image_source_url": null,
+  "image_status": "NOT_VALIDATED",
+  "species_conservation_review": {
+    "review_date": "2026-12-10",
+    "records": [
+      {
+        "id": "TG-H-20260423-AR-SANJUAN-CAUCETE17-001",
+        "taxon": "Cardeal-amarelo — *Gubernatrix cristata*",
+        "quantity": "6 (5 Ruta 20, 1 Villa Dolores), de 17 aves; fonte San Juan 8, nome vernacular sem perícia",
+        "identification": "Táxon interpretado de 'cardenales amarillos'; não houve laudo publicado",
+        "iucn": "EN — IUCN global 2018",
+        "iucn_source": "https://doi.org/10.2305/IUCN.UK.2018-2.RLTS.T22721578A131888081.en",
+        "cites": "Apêndice II",
+        "cites_source": "https://cites.org/eng/app/appendices.php",
+        "cms": "Não verificado nominalmente",
+        "cms_source": "https://www.cms.int/en/species",
+        "caveats": "EN/CITES II condicionados à identificação como *G. cristata*; jamais 17 cardeais-amarelos."
+      },
+      {
+        "id": "TG-H-20260423-AR-SANJUAN-CAUCETE17-001",
+        "taxon": "Outras aves nativas em 17 (siete colores, calandrias, diucas, etc.)",
+        "quantity": "Quantidade por espécie não informada",
+        "identification": "Nomes locais não identificam necessariamente a espécie",
+        "iucn": "Indeterminado para os espécimes",
+        "iucn_source": "https://www.iucnredlist.org/",
+        "cites": "Indeterminado",
+        "cites_source": "https://cites.org/eng/app/appendices.php",
+        "cms": "Indeterminado",
+        "cms_source": "https://www.cms.int/en/species",
+        "caveats": "Não atribuir LC genérico à totalidade das aves."
+      }
+    ],
+    "policy": "IUCN, CITES and CMS only per verified taxon; do not equate shell/product units or meat mass with live specimens."
+  },
+  "context_references": [
+    {
+      "id": "O",
+      "type": "case_source",
+      "label": "[O]",
+      "url": "https://www.diariohuarpe.com/nota/la-policia-rural-desarticulo-una-red-de-caza-y-venta-de-aves-autoctonas-en-caucete-202642317570"
+    },
+    {
+      "id": "T",
+      "type": "technical_source",
+      "label": "[T]",
+      "url": "https://doi.org/10.2305/IUCN.UK.2018-2.RLTS.T22721578A131888081.en"
+    },
+    {
+      "id": "T",
+      "type": "technical_source",
+      "label": "[T]",
+      "url": "https://cites.org/eng/app/appendices.php"
+    },
+    {
+      "id": "O",
+      "type": "case_source",
+      "label": "[O]",
+      "url": "https://www.sanjuan8.com/policiales/golpe-al-trafico-fauna-caucete-rescataron-17-aves-autoctonas-n1549364"
+    },
+    {
+      "id": "O",
+      "type": "case_source",
+      "label": "[O]",
+      "url": "https://www.tiempodesanjuan.com/policiales/allanamientos-caucete-frenan-la-captura-ilegal-aves-y-secuestran-decenas-jaulas-n428606"
+    }
+  ],
+  "context_evidence_audit": {
+    "review_date": "2026-12-10",
+    "categories_present": [
+      "O",
+      "T"
+    ],
+    "no_forced_references": true,
+    "no_route_inference": true,
+    "trade_not_proven": false,
+    "source_case_notes": "Seven unique eligible TG-H cases verified against the canonical manifest of 1812. Dates of events, publications and inferred dates distinguished; no unsupported cartographic routes."
+  },
+  "title_pt": "17 aves recuperadas em dois pontos de comércio investigados em Caucete",
+  "location_label_pt": "Caucete, San Juan, Argentina",
+  "fauna_label_pt": "Aves silvestres",
+  "taxon_text_pt": "17 aves nativas, incluindo cardeais-amarelos (Gubernatrix cristata, por nome comum)",
+  "modal_label_pt": "Comércio local investigado",
+  "quantity_label_pt": "17 aves vivas em duas diligências coordenadas",
+  "quantity_note_pt": "17 aves vivas em duas diligências coordenadas",
+  "geographic_note_pt": "Localização aproximada, não posição exata nem rota demonstrada.",
+  "card_text_pt": "Polícia recupera 17 aves em dois locais investigados por caça e venda ilegal; transações não individualizadas.",
+  "context_pt": "[O] Em Caucete, na província argentina de San Juan, a Polícia Rural cumpriu dois mandados em endereços investigados por captura e venda de aves nativas, retirando 17 indivíduos e mais de 30 gaiolas/apetrechos no conjunto. Não há comprador, preço ou remessa externa divulgados. [T] A imprensa provincial documenta um problema recorrente de captura de passeriformes; o balanço agregado divulgado em 17/04 não constitui ocorrência adicional. O cardeal-amarelo (*Gubernatrix cristata*), citado entre as aves, é EN na IUCN global e integra o Apêndice II da CITES; nenhuma distribuição por espécie foi divulgada.\n\n[O | CRUZAMENTO] San Juan 8 registra cinco cardeais-amarelos em Ruta 20 e um em Villa Dolores (seis por nome popular, sem laudo), incluídos nas 17 aves. Trata-se de outro fato em relação à apreensão de 17 aves em Caucete em março.",
+  "route_audit_note_pt": "Localização aproximada, não posição exata nem rota demonstrada.",
+  "references_text_pt": "[O] https://www.diariohuarpe.com/nota/la-policia-rural-desarticulo-una-red-de-caza-y-venta-de-aves-autoctonas-en-caucete-202642317570 ; [T] https://doi.org/10.2305/IUCN.UK.2018-2.RLTS.T22721578A131888081.en ; [T] https://cites.org/eng/app/appendices.php ; [O] https://www.sanjuan8.com/policiales/golpe-al-trafico-fauna-caucete-rescataron-17-aves-autoctonas-n1549364 ; [O] https://www.tiempodesanjuan.com/policiales/allanamientos-caucete-frenan-la-captura-ilegal-aves-y-secuestran-decenas-jaulas-n428606",
+  "title_en": "17 birds recovered from two investigated sales sites in Caucete",
+  "location_label_en": "Caucete, San Juan, Argentina",
+  "fauna_label_en": "Wild birds",
+  "taxon_text_en": "17 native birds including yellow cardinals (Gubernatrix cristata, name-based)",
+  "modal_label_en": "Investigated local bird sales",
+  "quantity_label_en": "17 live birds in two coordinated searches",
+  "quantity_note_en": "17 live birds in two coordinated searches",
+  "geographic_note_en": "Generalized locality, not exact position or a demonstrated route.",
+  "card_text_en": "Police recover 17 birds at two sites investigated for illegal capture and sales; transactions not individualized.",
+  "context_en": "[O] Rural police searched two sites in Caucete, San Juan province, under investigation for capture and sale of native birds, recovering a total of 17 birds and over 30 cages/traps. No buyer, price or external shipment was reported. [T] The provincial press has documented a broader pattern of wild songbird capture; a 17 April multi-month tally is not another seizure. The yellow cardinal (*Gubernatrix cristata*), among the named birds, is globally IUCN EN and CITES Appendix II; its individual count was not given.\n\n[O | CROSS-CHECK] San Juan 8 lists five yellow cardinals at Ruta 20 and one in Villa Dolores (six by common name, without forensic identification), within the 17. This is distinct from a March incident involving 17 other birds in Caucete.",
+  "route_audit_note_en": "Generalized locality, not exact position or a demonstrated route.",
+  "references_text_en": "[O] https://www.diariohuarpe.com/nota/la-policia-rural-desarticulo-una-red-de-caza-y-venta-de-aves-autoctonas-en-caucete-202642317570 ; [T] https://doi.org/10.2305/IUCN.UK.2018-2.RLTS.T22721578A131888081.en ; [T] https://cites.org/eng/app/appendices.php ; [O] https://www.sanjuan8.com/policiales/golpe-al-trafico-fauna-caucete-rescataron-17-aves-autoctonas-n1549364 ; [O] https://www.tiempodesanjuan.com/policiales/allanamientos-caucete-frenan-la-captura-ilegal-aves-y-secuestran-decenas-jaulas-n428606",
+  "title_es": "Rescatan 17 aves en dos puntos de venta investigados en Caucete",
+  "location_label_es": "Caucete, San Juan, Argentina",
+  "fauna_label_es": "Aves silvestres",
+  "taxon_text_es": "17 aves autóctonas, incluidos cardenales amarillos (Gubernatrix cristata, por nombre común)",
+  "modal_label_es": "Comercio local investigado",
+  "quantity_label_es": "17 aves vivas en dos allanamientos coordinados",
+  "quantity_note_es": "17 aves vivas en dos allanamientos coordinados",
+  "geographic_note_es": "Ubicación general, no posición exacta ni ruta demostrada.",
+  "card_text_es": "Policía recupera 17 aves en dos sitios investigados por captura y venta ilegal; transacciones no individualizadas.",
+  "context_es": "[O] La Policía Rural allanó dos domicilios de Caucete, San Juan, investigados por captura y comercialización de aves autóctonas, y secuestró 17 aves en total y más de 30 jaulas y trampas. No se comunicaron compradores, precios ni envíos. [T] La prensa provincial documenta un patrón de tramperismo; el balance acumulado del 17/04 no es otro decomiso. El cardenal amarillo (*Gubernatrix cristata*), mencionado entre las aves, figura EN global UICN y Apéndice II CITES; se desconoce su cantidad.\n\n[O | CRUCE] San Juan 8 registra cinco cardenales amarillos en Ruta 20 y uno en Villa Dolores (seis por nombre común, sin peritaje), dentro de las 17 aves. Es un hecho diferente del decomiso de otras 17 aves en marzo en Caucete.",
+  "route_audit_note_es": "Ubicación general, no posición exacta ni ruta demostrada.",
+  "references_text_es": "[O] https://www.diariohuarpe.com/nota/la-policia-rural-desarticulo-una-red-de-caza-y-venta-de-aves-autoctonas-en-caucete-202642317570 ; [T] https://doi.org/10.2305/IUCN.UK.2018-2.RLTS.T22721578A131888081.en ; [T] https://cites.org/eng/app/appendices.php ; [O] https://www.sanjuan8.com/policiales/golpe-al-trafico-fauna-caucete-rescataron-17-aves-autoctonas-n1549364 ; [O] https://www.tiempodesanjuan.com/policiales/allanamientos-caucete-frenan-la-captura-ilegal-aves-y-secuestran-decenas-jaulas-n428606"
+}
