@@ -24,6 +24,8 @@ for name in feeds:
 media = ROOT / 'media'
 if media.is_dir():
     shutil.copytree(media, OUT/'media')
+from apply_observatory_auth_gate import apply_gate
+apply_gate(OUT)
 (OUT / '.nojekyll').touch()
 files = [f.relative_to(OUT).as_posix() for f in OUT.rglob('*') if f.is_file()]
 for name in files:
