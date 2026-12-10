@@ -1,0 +1,28 @@
+<!doctype html>
+<html lang="pt-BR" data-theme="light">
+<head>
+<!-- Google tag (gtag.js): one instance per document; no advertising signals. -->
+<script async src="https://www.googletagmanager.com/gtag/js?id=G-TB6FW0EZES"></script>
+<script>
+window.dataLayer = window.dataLayer || [];
+function gtag(){dataLayer.push(arguments);}
+gtag('consent', 'default', {ad_storage:'denied',ad_user_data:'denied',ad_personalization:'denied',analytics_storage:'granted'});
+gtag('js', new Date());
+</script>
+<script src="assets/js/observatory-analytics.js"></script>
+<script defer src="assets/js/observatory-analytics-events.js"></script>
+
+<meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Publicações | Observatório Global de Tráfico de Animais</title>
+<meta name="description" content="Artigos, análises, notas técnicas e estudos de caso do Observatório Global de Tráfico de Animais.">
+<link rel="stylesheet" href="assets/css/publications-page.css">
+<script defer src="assets/js/publications-data.js"></script>
+<script defer src="assets/js/publications-page.js"></script>
+
+<link rel="apple-touch-icon" sizes="180x180" href="observatory-apple-20261018b.png">
+<link rel="shortcut icon" type="image/x-icon" href="observatory-favicon-dc1841e7.ico">
+<link rel="icon" type="image/png" sizes="32x32" href="observatory-favicon-77855e31.png">
+<link rel="mask-icon" href="observatory-safari-20261018.svg" color="#0078bc">
+<script src="assets/js/observatory-language.js?v=20261114-unified"></script></head>
+<body><div id="publicationsRoot"><main class="publication-main"><h1>Publicações · Publications · Publicaciones</h1><p role="status">Carregando… / Loading… / Cargando…</p><a href="./">Observatório / Observatory / Observatorio</a></main></div></body>
+</html>
