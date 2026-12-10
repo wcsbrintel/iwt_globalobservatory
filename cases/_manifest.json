@@ -2,7 +2,7 @@
   "store_schema": 1,
   "source_file": "cases.json",
   "source_sha256": "a55bb9b4069ee6071a859cc47f4ee410a4c8325eac53ba5937b24af433f1d349",
-  "record_count": 1812,
+  "record_count": 1819,
   "top_level": "object",
   "records_key": "cases",
   "passthrough": {
@@ -2352,7 +2352,14 @@
     "2026/04/tgh-20260414-br-ba-pocoes-hedgehogs.json",
     "2026/04/tgh-20260415-br-es-ajuruete-ii.json",
     "2026/04/tgh-20260419-br-ba-valenca-crabs.json",
-    "2026/04/tgh-20260429-br-pa-santarem-purchase.json"
+    "2026/04/tgh-20260429-br-pa-santarem-purchase.json",
+    "2026/04/tgh-20260403-cl-san-antonio-cites-mollusc-products.json",
+    "2026/04/tgh-20260404-ar-santa-cruz-guanaco-meat.json",
+    "2026/04/tgh-20260417-pe-ucayali-two-monkeys-deer.json",
+    "2026/04/tgh-20260423-ar-caucete-17-birds.json",
+    "2026/12/tgh-20261204-br-mg-juiz-de-fora-10-trinca-ferros.json",
+    "2026/12/tgh-20261205-hk-lo-wu-600g-rat-snake-meat.json",
+    "2026/12/tgh-20261206-br-pe-recife-carpina-470-birds.json"
   ],
-  "compiled_sha256": "a49655c30e921db1bf3fcbd6e4b89d6c05461e02b8ced23e54c5de5b61219242"
+  "compiled_sha256": "105e664943a49c0e2f5192381f9f29ba50bda37b348480c19a4a036979818ea7"
 }
