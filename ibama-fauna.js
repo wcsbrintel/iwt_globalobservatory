@@ -100,7 +100,7 @@ function filtered(period='visible',force=false){if(!enabled()&&!force)return [];
  const additions=window.OfficialSourcesUI?.rows()||[];
  const legacy=legacySelected()?rows:[];
  const official=[...legacy,...additions];return official.filter(r=>eligibleStatuses.has(eligibilityStatus(r))&&(!country||window.CountryNames?.canonical(country)===window.CountryNames?.canonical(r.country))&&(!group||r.groups.includes(group))&&(!year||r.year===year)&&!mode&&matchesUF(r,uf)&&selectedTaxon(r,taxon)&&(!window.RecordSearch||window.RecordSearch.matchesText(r.search+' '+(r.institution?'': 'brasil brazil ibama')))&&(!range||r.day>=range.start&&r.day<=range.end));}
-function snapshots(){return {rows:filtered('base',true).map(r=>({id:r.id,canonicalId:window.GlobeData.canonicalId(r),eligibility_status:eligibilityStatus(r),country:r.uf||t().unknown,groups:r.groups,mode:null,day:r.day,countable:true})),visible:filtered('visible',true).map(r=>({id:r.id,canonicalId:window.GlobeData.canonicalId(r),eligibility_status:eligibilityStatus(r),country:r.uf||t().unknown,groups:r.groups,mode:null,day:r.day,countable:true})),edges:[]};}
+function snapshots(){return {rows:filtered('base',true).filter(r=>!r.officialReview).map(r=>({id:r.id,canonicalId:window.GlobeData.canonicalId(r),eligibility_status:eligibilityStatus(r),country:r.uf||t().unknown,groups:r.groups,mode:null,day:r.day,countable:true})),visible:filtered('visible',true).filter(r=>!r.officialReview).map(r=>({id:r.id,canonicalId:window.GlobeData.canonicalId(r),eligibility_status:eligibilityStatus(r),country:r.uf||t().unknown,groups:r.groups,mode:null,day:r.day,countable:true})),edges:[]};}
 function groupsAt(records){const m=new Map();for(const r of records){if(!window.GlobeData.valid(r))continue;const k=r.lat+','+r.lng;let a=m.get(k);if(!a){a={lat:r.lat,lng:r.lng,members:[]};m.set(k,a);}a.members.push(r);}return [...m.values()];}
 function featureCollection(a){return {type:'FeatureCollection',features:a.map((g,i)=>({type:'Feature',geometry:{type:'Point',coordinates:[g.lng,g.lat]},properties:{key:i,n:g.members.length}}))};}
 let sites=[],geo=featureCollection([]),pointsHidden=false,pointPaintPending=true,pointSent=null;
@@ -136,6 +136,9 @@ function detail(r){
     p.geographic_precision==='inside_exactness_unverified'?({pt:'Coordenada da fonte dentro do município. Precisão do ponto a confirmar.',en:'Source coordinate within the municipality. Point accuracy remains unverified.',es:'Coordenada de la fuente dentro del municipio. Precisión del punto por confirmar.'})[lang()]:'';
 
   const linkedItems=p.seized_specimens||[];
+  const reviewNote=({pt:'Auto em revisão. A elegibilidade e o vínculo com outras ocorrências ainda precisam ser confirmados. Fora dos totais de ocorrências.',
+    en:'Notice under review. Eligibility and links to other incidents still need confirmation. Excluded from incident totals.',
+    es:'Acta en revisión. Queda por confirmar la elegibilidad y el vínculo con otros incidentes. Excluida de los totales de incidentes.'})[lang()];
   const reportedUnits=linkedItems.filter(item=>item.quantity_basis==='reported_units_form_unconfirmed');
   const missingSeizure=p.seizure_details_pending
     ? ({pt:'Ficha de apreensão vinculada. Identificação dos itens em validação.',en:'Linked seizure record. Item identification is under review.',es:'Ficha de incautación vinculada. Identificación de los artículos en revisión.'})[lang()]
@@ -144,9 +147,10 @@ function detail(r){
   return '<div class="ibama-record"><small class="ibama-kicker">'+esc(sourceLabel(r))+'</small><h3>'+sci(text)+'</h3><p>'+esc([p.municipality,p.uf,p.country].filter(Boolean).join(' · '))+'</p>'+row(legal,text)+
    (text!==p.description?row(w.original,p.description):'')+row(dateName,p.date)+
    (precision?'<p class="ibama-disclaimer">'+esc(precision)+'</p>':'')+
+   (r.officialReview?row(E.labels(lang()).heading,E.labels(lang()).review)+'<p class="ibama-disclaimer">'+esc(reviewNote)+'</p>':'')+
    reviewedTaxonomy(r)+list(({pt:'Itens vinculados',en:'Linked items',es:'Ítems vinculados'})[lang()],linkedItems.filter(item=>item.quantity_basis!=='reported_units_form_unconfirmed'))+
    list(({pt:'Unidades registradas com tipo não confirmado',en:'Reported units with unconfirmed item type',es:'Unidades registradas con tipo de artículo sin confirmar'})[lang()],reportedUnits.map(item=>({...item,quantity:item.reported_quantity})))+
-   (r.institution==='SEMIL-SP'&&!linkedItems.length?'<p class="ibama-disclaimer">'+esc(missingSeizure)+'</p>':'')+
+   (r.institution==='SEMIL-SP'&&!r.officialReview&&!linkedItems.length?'<p class="ibama-disclaimer">'+esc(missingSeizure)+'</p>':'')+
    (documents?'<ul>'+documents+'</ul>':'')+'<p class="ibama-disclaimer">'+esc(w.disclaimer)+'</p></div>';
  }
  const p=r.p,o=p.official||{},w=t(),names=S.italicNames(r.taxonEntries||[]),sci=x=>window.ScientificText.html(x,names);return '<div class="ibama-record"><small class="ibama-kicker">'+esc(w.source)+'</small><h3>'+sci(o.infraction_description||p.description||w.notice)+'</h3><p>'+esc([p.municipality,p.uf,'Brasil'].filter(Boolean).join(' · '))+'</p>'+ (p.geographic_precision==='municipal_approximate'?'<p class="ibama-disclaimer">'+esc(geoLabel())+' <a href="'+esc(p.geographic_source||official)+'" target="_blank" rel="noopener noreferrer">'+esc(w.sourceLink)+'</a></p>':'')+row(w.notice,p.notice||p.id)+row(E.labels(lang()).heading,E.labels(lang())[eligibilityStatus(r)])+row(w.date,p.date)+row(w.fact,o.fact_date)+row(w.kind,p.type)+row(w.fine,o.fine_brl==null?'':new Intl.NumberFormat(lang(),{style:'currency',currency:'BRL'}).format(o.fine_brl))+row(w.operation,o.operation)+row(w.process,o.process)+

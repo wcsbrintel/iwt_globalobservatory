@@ -47,15 +47,16 @@ function adapt(document, entry) {
     descriptions: {pt: document.legal_description_pt, en: document.description_en, es: document.description_es}
   };
   const id = document.id;
+  const officialReview = document.publication_status === 'published_review';
   return {
-    id, case_id: id, canonicalEventId: document.canonical_event_id,
+    id, case_id: id, officialReview, canonicalEventId: document.canonical_event_id,
     documents: [{institution: document.institution, id, notice: p.notice, url: source}],
     institution: document.institution, sourceLabel: entry.labels, sourceType: 'ibama',
     eligibilityStatus: document.eligibility_status, dateBasis: document.date_basis || 'notice',
     country: document.country || 'Brasil', uf: document.uf || '', year: date.slice(0, 4), day: date, date,
     groups: group, modeGroup: '', lat: document.latitude, lng: document.longitude, p,
     taxa: [...taxonEntries.keys()], taxonEntries: [...taxonEntries.values()],
-    search: normalize(JSON.stringify(p) + ' ' + items.map(i=>i.scientific_name).join(' ') + ' ' + Object.values(entry.labels).join(' '))
+    search: normalize(id + ' ' + JSON.stringify(p) + ' ' + items.map(i=>i.scientific_name).join(' ') + ' ' + Object.values(entry.labels).join(' '))
   };
 }
 function visibleRange() {
@@ -66,7 +67,9 @@ function queue(force = false) {
   const sources = active() ? selected().filter(e => e.status === 'published') : [];
   const year = document.getElementById('year')?.value;
   const range = visibleRange();
-  const next = JSON.stringify([sources.map(e => e.id), year, range]);
+  const showReview = document.getElementById('ibamaEligibility-review')?.checked === true;
+  const showEligible = document.getElementById('ibamaEligibility-eligible')?.checked !== false;
+  const next = JSON.stringify([sources.map(e => e.id), year, range, showReview, showEligible]);
   if (!force && next === key) return pending;
   key = next;
   const token = ++generation;
@@ -75,12 +78,23 @@ function queue(force = false) {
   const retry = document.getElementById('officialSourceRetry');
   if (retry) retry.hidden = true;
   pending = Promise.all(sources.map(async entry => {
-    const url = new URL(entry.manifest, registryURL).href;
-    const manifest = await loader.getManifest(url);
-    if (manifest.institution !== entry.institution) throw Error('Official institution mismatch');
-    knownManifests.set(entry.id, manifest);
-    const {records} = await loader.loadSource(url, {years: loader.selectYears(manifest, {year, range})});
-    return records.map(row => ({row, entry}));
+    const manifests = [{path: entry.manifest, reviewOnly: false, load: showEligible}];
+    if (showReview && entry.review_manifest) manifests.push({path: entry.review_manifest, reviewOnly: true, load: true});
+    const sets = await Promise.all(manifests.map(async ({path, reviewOnly, load}) => {
+      const url = new URL(path, registryURL).href;
+      const manifest = await loader.getManifest(url);
+      if (manifest.institution !== entry.institution) throw Error('Official institution mismatch');
+      const {records} = load
+        ? await loader.loadSource(url, {years: loader.selectYears(manifest, {year, range}), reviewOnly})
+        : {records: []};
+      return {manifest, records};
+    }));
+    if (token === generation) knownManifests.set(entry.id, sets.flatMap(({manifest}) => manifest.years.map(a => a.year)));
+    const rows = new Map();
+    for (const {records} of sets) for (const row of records) {
+      if (!rows.has(row.id)) rows.set(row.id, {row, entry});
+    }
+    return [...rows.values()];
   })).then(sets => {
     if (token !== generation) return;
     selectedRows = sets.flat().map(({row, entry}) => adapt(row, entry));
@@ -147,7 +161,7 @@ function init(onChange) {
 window.OfficialSourcesUI = Object.freeze({
   init, queue, legacySelected, rows: () => selectedRows, failed: () => loadFailed,
   hasAdditional: () => active() && selected().some(e => e.status === 'published'),
-  years: () => selected().flatMap(e => knownManifests.get(e.id)?.years.map(a => a.year) || []),
+  years: () => selected().flatMap(e => knownManifests.get(e.id) || []),
   whenReady: async () => {
     await initializing;
     let request;
