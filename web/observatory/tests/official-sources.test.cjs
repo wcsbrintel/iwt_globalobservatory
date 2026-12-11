@@ -65,6 +65,22 @@ test('rejects traversal, conflicting manifest totals, corrupt files and cross-ye
   assert.equal((await g.loader.loadSource(url)).records.length, 1);
 });
 
+test('loads explicitly published SEMIL review notices only through the review view', async () => {
+  const row = notice('review-a', 2026, {publication_status: 'published_review',
+    eligibility_status: 'review', cross_source_dedup_status: 'pending', canonical_event_id: null});
+  const f = fixture({2026: [row]});
+  f.manifest.view = 'review';
+  await assert.rejects(f.loader.loadSource(url), /publication view/);
+  assert.deepEqual((await f.loader.loadSource(url, {reviewOnly: true})).records, [row]);
+  assert.deepEqual(official.uniqueEvents([row]), []);
+  const staging = fixture({2026: [row]}, 'staging_only');
+  staging.manifest.view = 'review';
+  await assert.rejects(staging.loader.loadSource(url, {reviewOnly: true, allowStaging: true}), /publication view/);
+  const bad = fixture({2026: [{...row, canonical_event_id: 'confirmed'}]});
+  bad.manifest.view = 'review';
+  await assert.rejects(bad.loader.loadSource(url, {reviewOnly: true}), /review record/);
+});
+
 test('combines approved documents with the same canonical event ID', () => {
   const documents = ['semil-a', 'ibama-b'].map(id => notice(id, 2026, {canonical_event_id: 'shared'}));
   assert.equal(official.uniqueEvents(documents).length, 1);
@@ -84,10 +100,11 @@ test('combined occurrence totals retain separate documents for source selection 
   vm.runInNewContext(fs.readFileSync(require.resolve('../globe-data.js'), 'utf8'), {window});
   const osint = [{id:'osint-row', case_id:'canonical', lat:1, lng:2}];
   const official = [{id:'semil-a', canonicalEventId:'canonical', lat:1, lng:2},
-    {id:'ibama-b', lat:1, lng:2}, {id:'semil-b', canonicalEventId:'ibama-b', lat:1, lng:2}];
+    {id:'ibama-b', lat:1, lng:2}, {id:'semil-b', canonicalEventId:'ibama-b', lat:1, lng:2},
+    {id:'semil-review', officialReview:true, lat:1, lng:2}];
   const view = window.GlobeData;
   assert.deepEqual(Array.from(view.mappedRecords(osint, official), row => row.id),
-    ['osint-row','semil-a','ibama-b','semil-b']);
+    ['osint-row','semil-a','ibama-b','semil-b','semil-review']);
   assert.deepEqual(Array.from(view.uniqueEvents(view.mappedRecords(osint, official)), row => row.id),
     ['osint-row','ibama-b']);
   assert.equal(view.uniqueEvents(official.slice(0, 1))[0].id, 'semil-a');

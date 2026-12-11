@@ -1,0 +1,83 @@
+{
+  "schema_version": 1,
+  "institution": "SEMIL-SP",
+  "unit": "administrative_infraction_notice",
+  "status": "published",
+  "view": "review",
+  "records": 5958,
+  "years": [
+    {
+      "year": 2017,
+      "file": "review-2017.json",
+      "records": 957,
+      "encoding": "gzip-base64",
+      "sha256": "ae704be97257c7456fceea9e94bfe3cfe66efd6c65b04b9a8f3fe51c6e0873ab"
+    },
+    {
+      "year": 2018,
+      "file": "review-2018.json",
+      "records": 901,
+      "encoding": "gzip-base64",
+      "sha256": "a181ef8b49460d3b48f13e33c1332d6e5fa6acce5beb360fc7093a4971256d92"
+    },
+    {
+      "year": 2019,
+      "file": "review-2019.json",
+      "records": 535,
+      "encoding": "gzip-base64",
+      "sha256": "62f927d4356107f4f9535c3d93ffc108f38be58108bd40a780da098b81bfc889"
+    },
+    {
+      "year": 2020,
+      "file": "review-2020.json",
+      "records": 457,
+      "encoding": "gzip-base64",
+      "sha256": "723c1f04363cdf9d4338f5cfaab51905ce0ab1bfa68604b9d17e19e9e1c6f3d7"
+    },
+    {
+      "year": 2021,
+      "file": "review-2021.json",
+      "records": 446,
+      "encoding": "gzip-base64",
+      "sha256": "1f03eca6cf7c1fe6eb7e287f9208fc5643663956bebc893c94461a2e4536b43b"
+    },
+    {
+      "year": 2022,
+      "file": "review-2022.json",
+      "records": 370,
+      "encoding": "gzip-base64",
+      "sha256": "ddd244e7fe2e56b3229095444ca4ba3a2c2fdd0686085d27108455463cbae5de"
+    },
+    {
+      "year": 2023,
+      "file": "review-2023.json",
+      "records": 402,
+      "encoding": "gzip-base64",
+      "sha256": "f7c6b95b26d9f886684f53f7e8430865a34a397771ca6075c961feedec9c0137"
+    },
+    {
+      "year": 2024,
+      "file": "review-2024.json",
+      "records": 425,
+      "encoding": "gzip-base64",
+      "sha256": "b345cb8cca944280faccd47d9cdcf67ad74fe4c5069dde8cb79452ad0bab82cc"
+    },
+    {
+      "year": 2025,
+      "file": "review-2025.json",
+      "records": 987,
+      "encoding": "gzip-base64",
+      "sha256": "6fdc2f550d127756897f76278c50316748e2e5cc0c8f5fa2fded78b91f3404d2"
+    },
+    {
+      "year": 2026,
+      "file": "review-2026.json",
+      "records": 478,
+      "encoding": "gzip-base64",
+      "sha256": "d49ca0856b8f87e6213ee08b87a3bf605cea91c9997e2c8098709075fa8914cf"
+    }
+  ],
+  "sources": [
+    "https://mapas.semil.sp.gov.br/server/rest/services/SIPAI/SIPAI_AIA_LocalOcorrencia_PUBLICO/MapServer/0"
+  ]
+}

@@ -30,7 +30,9 @@ function validateRegistry(data) {
     if (!/^[\w-]+$/.test(entry.id) || seen.has(entry.id) ||
         !['legacy', 'published', 'staging_only'].includes(entry.status) ||
         !['pt', 'en', 'es'].every(k => typeof entry.labels?.[k] === 'string' && entry.labels[k]) ||
-        (entry.status === 'published' && (!entry.institution || !entry.manifest))) {
+        (entry.status === 'published' && (!entry.institution || !entry.manifest)) ||
+        (entry.review_manifest !== undefined && (entry.id !== 'semil-sp' || entry.status !== 'published' ||
+          entry.review_manifest !== 'official-data/semil-sp/review-manifest.json'))) {
       throw Error('Invalid institution entry');
     }
     seen.add(entry.id);
@@ -60,6 +62,11 @@ function validateBatch(data, manifest, entry) {
 function publicRecords(records) {
   return records.filter(row => row.publication_status === 'approved' && row.eligibility_status === 'eligible' &&
     row.cross_source_dedup_status === 'verified' && typeof row.canonical_event_id === 'string' && row.canonical_event_id.trim());
+}
+
+function reviewRecords(records) {
+  return records.filter(row => row.publication_status === 'published_review' && row.eligibility_status === 'review' &&
+    row.cross_source_dedup_status === 'pending' && row.canonical_event_id === null && row.seizure_items.length === 0);
 }
 
 function uniqueEvents(records) {
@@ -114,10 +121,14 @@ function sourceLoader(fetcher = globalThis.fetch, limit = 16) {
       return validateBatch(payload, manifest, entry);
     });
   }
-  async function loadSource(manifestUrl, {years = null, allowStaging = false} = {}) {
+  async function loadSource(manifestUrl, {years = null, allowStaging = false, reviewOnly = false} = {}) {
     const base = new URL(manifestUrl, globalThis.location?.href).href;
     const manifest = await getManifest(base);
     if (manifest.status !== 'published' && !allowStaging) throw Error('Source is not published');
+    if (reviewOnly !== (manifest.view === 'review') ||
+        (reviewOnly && (manifest.institution !== 'SEMIL-SP' || manifest.status !== 'published'))) {
+      throw Error('Invalid official publication view');
+    }
     const selection = years && new Set(years);
     const entries = manifest.years.filter(e => !selection || selection.has(e.year)).sort((a,b) => a.year - b.year);
     const ids = new Set(), records = [];
@@ -130,6 +141,11 @@ function sourceLoader(fetcher = globalThis.fetch, limit = 16) {
       }
     }
     while (batches.size > limit) batches.delete(batches.keys().next().value);
+    if (reviewOnly) {
+      const published = reviewRecords(records);
+      if (published.length !== records.length) throw Error('Invalid official review record');
+      return {manifest, records: published};
+    }
     return {manifest, records: allowStaging ? records : publicRecords(records)};
   }
   return {getManifest, loadSource};

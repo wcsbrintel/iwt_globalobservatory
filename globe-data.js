@@ -39,6 +39,7 @@ window.GlobeData=(()=>{
  function uniqueEvents(records){
   const events = new Map();
   for(const record of records){
+   if(record.officialReview) continue;
    const id = canonicalId(record);
    if(!events.has(id)) events.set(id,record);
   }

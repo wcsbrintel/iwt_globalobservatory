@@ -46,7 +46,7 @@ function calculate(){
   results.osint=C.analyzeSelection({rows,edges,range,now,horizon,basis});
  }
  if(active.includes('ibama')&&(ib.ready()||window.OfficialSourcesUI?.rows().length)){
-  const range=selectedRange(year,now,ib.coverageYears()),rows=ib.filtered().filter(window.GlobeData.valid).map(r=>({id:String(r.id),canonicalId:window.GlobeData.canonicalId(r),country:r.uf||r.country||ib.words().unknown,groups:r.groups,mode:null,day:r.day,indicatorMonth:r.day?.slice(0,7),indicatorDay:r.day,countable:true}));
+  const range=selectedRange(year,now,ib.coverageYears()),rows=ib.filtered().filter(r=>!r.officialReview&&window.GlobeData.valid(r)).map(r=>({id:String(r.id),canonicalId:window.GlobeData.canonicalId(r),country:r.uf||r.country||ib.words().unknown,groups:r.groups,mode:null,day:r.day,indicatorMonth:r.day?.slice(0,7),indicatorDay:r.day,countable:true}));
   officialData={rows,visible:rows,edges:[]};
   results.ibama=C.analyzeSelection({rows,edges:[],range,now,horizon,basis:'notice',disableForecast:true});
  }
