@@ -26,7 +26,7 @@
   "web/restricted/index.html": "342662971e71bf51ab780dd7fa07ad575743b34ae6952375033788e361a25e79",
   "web/restricted/secure.js": "2f3329b55e722099929975f32a31f88dd495e845f9758cb3bac398ed81d84948",
   "web/observatory/scientific-text.js": "26c68b8658aee4d5a4e9b59a82ee5fa8aa1c6ff0d849851faa3d3a6cecc2da86",
-  "web/observatory/live.js": "7a9f39be017bfd0c32dd50f9270765bd0f11a4474acd1013a9f845cfd89346f2",
+  "web/observatory/live.js": "bedb867663659b5311552f054a2789168d157c3b1c1596c9953bbb2acc8d4bb8",
   "web/observatory/index.html": "82be75288ff0066297fb57ac4410c27666d52a3dde403bee6a6576adc0257942",
   "web/observatory/live-search.js": "aa17d5fd446512cd939d79759ba92b6dcf8013f527c93bb4e322c82eea0ad7b7"
 }

@@ -135,12 +135,18 @@ function detail(r){
   const precision=p.geographic_precision?.includes('approximate')?geoLabel():
     p.geographic_precision==='inside_exactness_unverified'?({pt:'Coordenada da fonte dentro do município. Precisão do ponto a confirmar.',en:'Source coordinate within the municipality. Point accuracy remains unverified.',es:'Coordenada de la fuente dentro del municipio. Precisión del punto por confirmar.'})[lang()]:'';
 
+  const linkedItems=p.seized_specimens||[];
+  const reportedUnits=linkedItems.filter(item=>item.quantity_basis==='reported_units_form_unconfirmed');
+  const missingSeizure=p.seizure_details_pending
+    ? ({pt:'Ficha de apreensão vinculada. Identificação dos itens em validação.',en:'Linked seizure record. Item identification is under review.',es:'Ficha de incautación vinculada. Identificación de los artículos en revisión.'})[lang()]
+    : ({pt:'Sem ficha de apreensão vinculada na base pública.',en:'No linked seizure record in the public dataset.',es:'Sin ficha de incautación vinculada en la base pública.'})[lang()];
   const documents=(r.documents||[]).map(d=>'<li>'+esc(d.institution+' · '+(d.notice||d.id))+(d.url?' <a href="'+esc(d.url)+'" target="_blank" rel="noopener noreferrer">'+esc(w.sourceLink)+'</a>':'')+'</li>').join('');
   return '<div class="ibama-record"><small class="ibama-kicker">'+esc(sourceLabel(r))+'</small><h3>'+sci(text)+'</h3><p>'+esc([p.municipality,p.uf,p.country].filter(Boolean).join(' · '))+'</p>'+row(legal,text)+
    (text!==p.description?row(w.original,p.description):'')+row(dateName,p.date)+
    (precision?'<p class="ibama-disclaimer">'+esc(precision)+'</p>':'')+
-   reviewedTaxonomy(r)+list(({pt:'Itens vinculados',en:'Linked items',es:'Ítems vinculados'})[lang()],p.seized_specimens)+
-   (r.institution==='SEMIL-SP'&&!p.seized_specimens?.length?'<p class="ibama-disclaimer">'+esc(({pt:'Sem ficha de apreensão vinculada na base pública.',en:'No linked seizure record in the public dataset.',es:'Sin ficha de incautación vinculada en la base pública.'})[lang()])+'</p>':'')+
+   reviewedTaxonomy(r)+list(({pt:'Itens vinculados',en:'Linked items',es:'Ítems vinculados'})[lang()],linkedItems.filter(item=>item.quantity_basis!=='reported_units_form_unconfirmed'))+
+   list(({pt:'Unidades registradas com tipo não confirmado',en:'Reported units with unconfirmed item type',es:'Unidades registradas con tipo de artículo sin confirmar'})[lang()],reportedUnits.map(item=>({...item,quantity:item.reported_quantity})))+
+   (r.institution==='SEMIL-SP'&&!linkedItems.length?'<p class="ibama-disclaimer">'+esc(missingSeizure)+'</p>':'')+
    (documents?'<ul>'+documents+'</ul>':'')+'<p class="ibama-disclaimer">'+esc(w.disclaimer)+'</p></div>';
  }
  const p=r.p,o=p.official||{},w=t(),names=S.italicNames(r.taxonEntries||[]),sci=x=>window.ScientificText.html(x,names);return '<div class="ibama-record"><small class="ibama-kicker">'+esc(w.source)+'</small><h3>'+sci(o.infraction_description||p.description||w.notice)+'</h3><p>'+esc([p.municipality,p.uf,'Brasil'].filter(Boolean).join(' · '))+'</p>'+ (p.geographic_precision==='municipal_approximate'?'<p class="ibama-disclaimer">'+esc(geoLabel())+' <a href="'+esc(p.geographic_source||official)+'" target="_blank" rel="noopener noreferrer">'+esc(w.sourceLink)+'</a></p>':'')+row(w.notice,p.notice||p.id)+row(E.labels(lang()).heading,E.labels(lang())[eligibilityStatus(r)])+row(w.date,p.date)+row(w.fact,o.fact_date)+row(w.kind,p.type)+row(w.fine,o.fine_brl==null?'':new Intl.NumberFormat(lang(),{style:'currency',currency:'BRL'}).format(o.fine_brl))+row(w.operation,o.operation)+row(w.process,o.process)+
