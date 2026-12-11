@@ -36,8 +36,13 @@ function adapt(document, entry) {
     notice: document.notice, type: document.legal_category_pt,
     seized_specimens: items.map(i => ({
       scientific_name: i.accepted_name || i.scientific_name,
-      common_name: i.common_name_pt, quantity: i.quantity, unit: i.unit_source
+      common_name: i.common_name_pt,
+      ...(i.quantity_basis === 'reported_units_form_unconfirmed'
+        ? {reported_quantity: i.reported_quantity, quantity_basis: i.quantity_basis}
+        : {quantity: i.quantity}),
+      unit: i.unit_source
     })),
+    seizure_details_pending: document.seizure_details_pending === true,
     official: {reference: source},
     descriptions: {pt: document.legal_description_pt, en: document.description_en, es: document.description_es}
   };
