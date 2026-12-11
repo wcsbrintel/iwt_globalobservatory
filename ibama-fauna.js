@@ -143,7 +143,12 @@ function detail(r){
   const missingSeizure=p.seizure_details_pending
     ? ({pt:'Ficha de apreensão vinculada. Identificação dos itens em validação.',en:'Linked seizure record. Item identification is under review.',es:'Ficha de incautación vinculada. Identificación de los artículos en revisión.'})[lang()]
     : ({pt:'Sem ficha de apreensão vinculada na base pública.',en:'No linked seizure record in the public dataset.',es:'Sin ficha de incautación vinculada en la base pública.'})[lang()];
-  const documents=(r.documents||[]).map(d=>'<li>'+esc(d.institution+' · '+(d.notice||d.id))+(d.url?' <a href="'+esc(d.url)+'" target="_blank" rel="noopener noreferrer">'+esc(w.sourceLink)+'</a>':'')+'</li>').join('');
+  const documentSource = {
+    pt: institution => 'Fonte oficial da ' + institution,
+    en: institution => 'Official ' + institution + ' source',
+    es: institution => 'Fuente oficial de ' + institution
+  }[lang()];
+  const documents=(r.documents||[]).map(d=>'<li>'+esc(d.institution+' · '+(d.notice||d.id))+(d.url?' <a href="'+esc(d.url)+'" target="_blank" rel="noopener noreferrer">'+esc(documentSource(d.institution))+'</a>':'')+'</li>').join('');
   return '<div class="ibama-record"><small class="ibama-kicker">'+esc(sourceLabel(r))+'</small><h3>'+sci(text)+'</h3><p>'+esc([p.municipality,p.uf,p.country].filter(Boolean).join(' · '))+'</p>'+row(legal,text)+
    (text!==p.description?row(w.original,p.description):'')+row(dateName,p.date)+
    (precision?'<p class="ibama-disclaimer">'+esc(precision)+'</p>':'')+
