@@ -1,6 +1,6 @@
 {
   "schema_version": "1.2",
-  "migration_status": "LIVE_GITHUB_DATA_1819_CASES",
+  "migration_status": "LIVE_GITHUB_DATA_1820_CASES",
   "source_site": {
     "name": "Observatório Global de Tráfico de Animais",
     "live_url": "https://wildlife-trafficking-dashboard.wcs-associa-6434.chatgpt.site",
@@ -10,7 +10,7 @@
   },
   "extracted_from_site_projection_at": "2026-09-22T00:00:00Z",
   "warning": "All 376 records use validated/source-reconciled case structures. PT/EN/ES fields, geodata, structured quantities and route safeguards are maintained. The 2026 sparse-country North Africa/Horn/Levant batch was ingested after full-base deduplication; source quantity discrepancies are preserved explicitly and routes are only rendered where documentary evidence supports them.",
-  "count": 1819,
+  "count": 1820,
   "reconstructed_at": "2026-09-22T08:12:00Z",
   "reconstruction_batches": [
     {
@@ -368,7 +368,7 @@
     "aggregate_flags_reviewed": true,
     "structured_quantities": true,
     "image_source_linkage_new_batch": true,
-    "updated_at": "2026-12-10T17:49:55Z",
+    "updated_at": "2026-12-14T13:04:59Z",
     "latest_ingestion_audit": "audits/2026-10-10-resume-59fd17b.json",
     "note": "Historical audit coverage remains 383 records; the linked latest ingestion audit covers the 28 additions, duplicate merge, date correction and whole-feed structural/UI validation.",
     "last_full_audit_at": "2026-10-10T11:32:58Z"
@@ -532,8 +532,8 @@
       "added_at": "2026-10-10T11:32:58Z"
     }
   ],
-  "updated_at": "2026-12-10T17:49:55Z",
-  "feed_updated_at": "2026-12-10T17:49:55Z",
+  "updated_at": "2026-12-14T13:04:59Z",
+  "feed_updated_at": "2026-12-14T13:04:59Z",
   "cases": [
     {
       "id": "2026-09-13__malkangiri-odisha",
@@ -153095,6 +153095,159 @@
       "route_audit_note_es": "Ubicación general, no posición exacta ni ruta demostrada.",
       "references_text_es": "[O] https://www.diariodepernambuco.com.br/pernambuco/2026/12/11730849-operacao-da-pm-apreende-470-aves-silvestres-em-tres-cidades-de-pernambuco.html ; [T] https://doi.org/10.2305/IUCN.UK.2016-3.RLTS.T22720368A94666662.en ; [T] https://cites.org/eng/app/appendices.php ; [T] https://www.cms.int/en/species ; [O] https://www.pe360.com.br/noticia/6537/ribeirao/pe-agora/policia-resgata-470-aves-vendidas-ilegalmente-em-feiras-de-pernambuco.html",
       "occurred_at": "2026-12-06T00:00:00Z",
+      "occurred_at_precision": "day"
+    },
+    {
+      "id": "tgh-20260419-br-sp-guarulhos-1250kg-shrimp",
+      "tgh_record_id": "TG-H-20260419-BR-SP-GRU-CAMARAO1250-001",
+      "status": "VALIDATED",
+      "country": "Brasil",
+      "country_code": "BR",
+      "region": "Américas",
+      "event_date": "2026-04-19",
+      "event_end_date": null,
+      "event_date_precision": "day",
+      "publication_date": "2026-04-24",
+      "publication_date_precision": "day",
+      "date_role": "event_and_publication",
+      "coordinates": {
+        "lat": -23.4356,
+        "lon": -46.4731
+      },
+      "coordinate_precision": "airport_reference_generalized",
+      "georeference_method": "named_airport_coordinate_approximation",
+      "is_exact_seizure_position": false,
+      "fauna_groups_aggregated": [
+        "Crustáceos"
+      ],
+      "modal_primary": "Transporte comercial de pescado com origem não comprovada",
+      "quantity_count": null,
+      "quantity_kind": "product_mass_kg",
+      "quantity_mass_kg": 1250,
+      "quantity_qualifier": "approximate",
+      "quantity_by_group": {},
+      "quantity_unassigned": 0,
+      "aggregate_operation": false,
+      "exclude_from_totals": false,
+      "trafficking_evidence_level": "OFFICIAL_CONFIRMED_UNLAWFUL_COMMERCIAL_WILDLIFE_PRODUCT_SHIPMENT",
+      "route_audit_status": "DISPATCH_AND_INTENDED_DESTINATION_DOCUMENTED_NO_BIOLOGICAL_ORIGIN_INFERRED",
+      "source_label": "Ibama",
+      "source_url": "https://www.gov.br/ibama/pt-br/assuntos/noticias/2026/ibama-apreende-1-2-tonelada-de-camarao-irregular-no-aeroporto-internacional-de-guarulhos",
+      "taxon_text": "Camarões congelados chamados 'camarão colinha eviscerado', sem identificação científica no documento; espécies nativas de pesca proibida presentes, mas não quantificadas",
+      "localization_schema_version": 1,
+      "case_context_status": "PT_EN_ES_OSINT_REVIEWED",
+      "source_reconciliation_status": "TG_H_PUBLICATION_AUDIT_2026_12_14",
+      "ingestion_batch": "TG-H-2026-12-14-USER_PUBLICATION_APPROVED",
+      "image_url": null,
+      "image_source_url": null,
+      "image_status": "NOT_VALIDATED",
+      "species_conservation_review": {
+        "review_date": "2026-12-14",
+        "records": [
+          {
+            "id": "TG-H-20260419-BR-SP-GRU-CAMARAO1250-001",
+            "taxon": "Camarões congelados — espécies não individualizadas",
+            "quantity": "1.250 kg, 50 caixas contendo pacotes de 5 kg (não espécimes)",
+            "identification": "Nome comercial 'camarão colinha eviscerado', sem identificação científica pelo Ibama; parte da carga sujeita a pesca proibida",
+            "iucn": "Indeterminável em nível de espécie; nenhuma categoria global atribuída",
+            "iucn_source": "https://www.iucnredlist.org/",
+            "cites": "Indeterminável sem táxon; proibição de pesca não é listagem CITES",
+            "cites_source": "https://cites.org/eng/app/appendices.php",
+            "cms": "Indeterminável sem táxon",
+            "cms_source": "https://www.cms.int/en/species",
+            "caveats": "A massa total de 1.250 kg é pescado comercial irregular. Parte é de espécies nativas cuja pesca é proibida, sem fração atribuída; não converter massa em indivíduos, nem definir origem biológica a partir de SC."
+          }
+        ],
+        "policy": "No taxonomic assignment is supported by the Ibama release. Do not interpret fishery bans as global IUCN threat or CITES/CMS listing, or mass as animal count."
+      },
+      "context_references": [
+        {
+          "id": "O",
+          "type": "case_source",
+          "label": "[O]",
+          "url": "https://www.gov.br/ibama/pt-br/assuntos/noticias/2026/ibama-apreende-1-2-tonelada-de-camarao-irregular-no-aeroporto-internacional-de-guarulhos"
+        },
+        {
+          "id": "O",
+          "type": "case_source",
+          "label": "[O]",
+          "url": "https://www.canalrural.com.br/seguranca/mais-de-1-tonelada-de-camarao-e-apreendida-no-aeroporto-internacional-de-sao-paulo/"
+        },
+        {
+          "id": "O",
+          "type": "case_source",
+          "label": "[O]",
+          "url": "https://aeroin.net/carga-de-12-tonelada-de-camarao-sem-comprovacao-de-origem-legal-e-apreendida-no-aeroporto-de-guarulhos/"
+        },
+        {
+          "id": "T",
+          "type": "technical_source",
+          "label": "[T]",
+          "url": "https://www.iucnredlist.org/"
+        },
+        {
+          "id": "T",
+          "type": "technical_source",
+          "label": "[T]",
+          "url": "https://cites.org/eng/app/appendices.php"
+        },
+        {
+          "id": "T",
+          "type": "technical_source",
+          "label": "[T]",
+          "url": "https://www.cms.int/en/species"
+        }
+      ],
+      "context_evidence_audit": {
+        "review_date": "2026-12-14",
+        "categories_present": [
+          "O",
+          "T"
+        ],
+        "no_forced_references": true,
+        "no_route_inference": true,
+        "trade_not_proven": false,
+        "commercial_product_transport_reported_by_ibama": true,
+        "nonwildlife_products_excluded": true,
+        "source_case_notes": "Official Ibama report 24 April and independent reports confirm seizure 19 April, 1,250 kg shrimp, dispatched from SC, Manaus intended. Other coastal Decapoda fishing seizures excluded. Species unverified. Canonical manifest had 1,819 cases before insertion."
+      },
+      "title_pt": "Ibama apreende 1.250 kg de camarão em transporte comercial irregular no aeroporto de Guarulhos",
+      "location_label_pt": "Terminal de Cargas do Aeroporto de Guarulhos, São Paulo, Brasil",
+      "fauna_label_pt": "Camarões congelados; produtos de crustáceos",
+      "taxon_text_pt": "Camarões de espécies não identificadas cientificamente; parte sujeita a proibição de pesca",
+      "modal_label_pt": "Transporte e comercialização irregular de produto da fauna",
+      "quantity_label_pt": "Aproximadamente 1.250 kg de camarão congelado; número de indivíduos desconhecido",
+      "quantity_note_pt": "Peso de produto, não número de animais; fração por espécie não informada.",
+      "geographic_note_pt": "Ponto aproximado do aeroporto; a carga saiu de Santa Catarina, foi interceptada em Guarulhos e tinha Manaus como destino pretendido, não alcançado. O local de captura não foi comprovado.",
+      "card_text_pt": "Ibama apreende cerca de 1.250 kg de camarão congelado sem comprovação de origem legal; carga seguiria de Santa Catarina para Manaus.",
+      "context_pt": "[O] No domingo, 19/04/2026, a Unidade Técnica do Ibama em Guarulhos apreendeu aproximadamente 1.250 kg de camarão congelado no terminal de cargas do aeroporto. O lote, despachado de Santa Catarina com destino comercial a Manaus (AM), estava sem documentação de origem legal consistente; faltavam nomes científicos e havia divergência entre papéis e conteúdo. O Ibama informou que PARTE dos camarões pertencia a espécies nativas cuja pesca é proibida, sem informar qual fração. Foram aplicados dois autos somando R$ 61.600; o valor aproximado do lote era R$ 60 mil. [I] O controle documental de pescado e as regras de defeso são instrumentos de rastreabilidade; a origem do embarque não comprova o local de captura nem comprador final. [T] O nome 'camarão colinha' descreve mercadoria, não permite fixar espécie. IUCN global, CITES e CMS ficam INDETERMINADOS sem perícia taxonômica. [N] Esta é uma apreensão de 1.250 kg comercializados/transportados ilegalmente, não 1.250 animais vivos, e é distinta da apreensão marítima de 1,5 tonelada no litoral paulista noticiada em 02/04.\n\nPonto aproximado do aeroporto; a carga saiu de Santa Catarina, foi interceptada em Guarulhos e tinha Manaus como destino pretendido, não alcançado. O local de captura não foi comprovado.",
+      "route_audit_note_pt": "Ponto aproximado do aeroporto; a carga saiu de Santa Catarina, foi interceptada em Guarulhos e tinha Manaus como destino pretendido, não alcançado. O local de captura não foi comprovado.",
+      "references_text_pt": "[O] https://www.gov.br/ibama/pt-br/assuntos/noticias/2026/ibama-apreende-1-2-tonelada-de-camarao-irregular-no-aeroporto-internacional-de-guarulhos ; [O] https://www.canalrural.com.br/seguranca/mais-de-1-tonelada-de-camarao-e-apreendida-no-aeroporto-internacional-de-sao-paulo/ ; [O] https://aeroin.net/carga-de-12-tonelada-de-camarao-sem-comprovacao-de-origem-legal-e-apreendida-no-aeroporto-de-guarulhos/ ; [T] https://www.iucnredlist.org/ ; [T] https://cites.org/eng/app/appendices.php ; [T] https://www.cms.int/en/species",
+      "title_en": "Ibama seizes 1,250 kg of illegally traded shrimp cargo at Guarulhos Airport",
+      "location_label_en": "São Paulo–Guarulhos Airport cargo terminal, Brazil",
+      "fauna_label_en": "Frozen shrimp; crustacean products",
+      "taxon_text_en": "Shrimp species not identified scientifically; some from prohibited fisheries",
+      "modal_label_en": "Unlawful commercial transport of wildlife-derived fishery products",
+      "quantity_label_en": "Approximately 1,250 kg of frozen shrimp; individual count unknown",
+      "quantity_note_en": "Mass of products, not number of animals; species breakdown unreported.",
+      "geographic_note_en": "Approximate airport locator; the consignment was dispatched from Santa Catarina, seized in Guarulhos and intended for Manaus, which was not reached. Wild harvesting origin unverified.",
+      "card_text_en": "Ibama seizes some 1,250 kg of frozen shrimp lacking legal-origin records, dispatched from Santa Catarina for intended delivery to Manaus.",
+      "context_en": "[O] On Sunday 19 April 2026, Ibama officers seized approximately 1,250 kg of frozen shrimp at the cargo terminal of São Paulo–Guarulhos Airport. The consignment had been dispatched from Santa Catarina and was intended for commercial delivery to Manaus, Amazonas. Papers did not prove lawful provenance, omitted scientific names and did not match the physical cargo. Ibama said SOME shrimp came from native species under a fishing ban but did not quantify that portion. Officers issued two fines totalling BRL 61,600; cargo value was estimated at BRL 60,000. [I] Dispatching from Santa Catarina does not establish where the shrimp were harvested, and Manaus was an intended destination, not a completed journey. [T] 'Camarão colinha' is a commercial vernacular label, not a proven scientific species. Species-level global IUCN, CITES and CMS status therefore remains unresolved. [N] Count 1,250 kilograms as mass of products, not individual live animals; do not combine with a separate 1.5-tonne coastal vessel seizure reported 2 April.\n\nApproximate airport locator; the consignment was dispatched from Santa Catarina, seized in Guarulhos and intended for Manaus, which was not reached. Wild harvesting origin unverified.",
+      "route_audit_note_en": "Approximate airport locator; the consignment was dispatched from Santa Catarina, seized in Guarulhos and intended for Manaus, which was not reached. Wild harvesting origin unverified.",
+      "references_text_en": "[O] https://www.gov.br/ibama/pt-br/assuntos/noticias/2026/ibama-apreende-1-2-tonelada-de-camarao-irregular-no-aeroporto-internacional-de-guarulhos ; [O] https://www.canalrural.com.br/seguranca/mais-de-1-tonelada-de-camarao-e-apreendida-no-aeroporto-internacional-de-sao-paulo/ ; [O] https://aeroin.net/carga-de-12-tonelada-de-camarao-sem-comprovacao-de-origem-legal-e-apreendida-no-aeroporto-de-guarulhos/ ; [T] https://www.iucnredlist.org/ ; [T] https://cites.org/eng/app/appendices.php ; [T] https://www.cms.int/en/species",
+      "title_es": "Ibama incauta 1.250 kg de camarón en transporte comercial irregular en el aeropuerto de Guarulhos",
+      "location_label_es": "Terminal de cargas del aeropuerto de Guarulhos, São Paulo, Brasil",
+      "fauna_label_es": "Camarones congelados; productos de crustáceos",
+      "taxon_text_es": "Camarones de especies no identificadas científicamente; parte de pesca prohibida",
+      "modal_label_es": "Transporte y comercialización irregular de productos de la fauna",
+      "quantity_label_es": "Aproximadamente 1.250 kg de camarón congelado; número de individuos desconocido",
+      "quantity_note_es": "Masa de productos, no número de animales; sin desglose por especie.",
+      "geographic_note_es": "Referencia aproximada del aeropuerto; la carga se despachó desde Santa Catarina, se incautó en Guarulhos y tenía como destino previsto Manaos, no alcanzado. Origen de captura sin confirmar.",
+      "card_text_es": "Ibama incauta unos 1.250 kg de camarón congelado sin prueba de origen legal, despachado de Santa Catarina hacia Manaos.",
+      "context_es": "[O] El domingo 19 de abril de 2026 el Ibama incautó aproximadamente 1.250 kg de camarón congelado en la terminal de cargas del aeropuerto de Guarulhos. La mercancía había sido despachada desde Santa Catarina para entrega comercial prevista en Manaos (Amazonas), sin documentos que probaran su origen legal: faltaban nombres científicos y los papeles no coincidían con la carga. Según Ibama, UNA PARTE procedía de especies nativas cuya pesca está prohibida, sin cuantificarla. Se impusieron multas por R$ 61.600; la mercancía se valoró en unos R$ 60.000. [I] El estado de despacho no prueba lugar de captura ni cliente final y Manaos era destino previsto, no recorrido completado. [T] 'Camarão colinha' es denominación comercial, no identificación científica; UICN global, CITES y CMS quedan pendientes de taxonomía. [N] Los 1.250 son kilos, NO animales vivos ni el mismo lote que las 1,5 toneladas detectadas en una embarcación costera a comienzos de abril.\n\nReferencia aproximada del aeropuerto; la carga se despachó desde Santa Catarina, se incautó en Guarulhos y tenía como destino previsto Manaos, no alcanzado. Origen de captura sin confirmar.",
+      "route_audit_note_es": "Referencia aproximada del aeropuerto; la carga se despachó desde Santa Catarina, se incautó en Guarulhos y tenía como destino previsto Manaos, no alcanzado. Origen de captura sin confirmar.",
+      "references_text_es": "[O] https://www.gov.br/ibama/pt-br/assuntos/noticias/2026/ibama-apreende-1-2-tonelada-de-camarao-irregular-no-aeroporto-internacional-de-guarulhos ; [O] https://www.canalrural.com.br/seguranca/mais-de-1-tonelada-de-camarao-e-apreendida-no-aeroporto-internacional-de-sao-paulo/ ; [O] https://aeroin.net/carga-de-12-tonelada-de-camarao-sem-comprovacao-de-origem-legal-e-apreendida-no-aeroporto-de-guarulhos/ ; [T] https://www.iucnredlist.org/ ; [T] https://cites.org/eng/app/appendices.php ; [T] https://www.cms.int/en/species",
+      "occurred_at": "2026-04-19T00:00:00Z",
       "occurred_at_precision": "day"
     }
   ]

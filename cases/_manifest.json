@@ -2,7 +2,7 @@
   "store_schema": 1,
   "source_file": "cases.json",
   "source_sha256": "a55bb9b4069ee6071a859cc47f4ee410a4c8325eac53ba5937b24af433f1d349",
-  "record_count": 1819,
+  "record_count": 1820,
   "top_level": "object",
   "records_key": "cases",
   "passthrough": {
@@ -2359,7 +2359,8 @@
     "2026/04/tgh-20260423-ar-caucete-17-birds.json",
     "2026/12/tgh-20261204-br-mg-juiz-de-fora-10-trinca-ferros.json",
     "2026/12/tgh-20261205-hk-lo-wu-600g-rat-snake-meat.json",
-    "2026/12/tgh-20261206-br-pe-recife-carpina-470-birds.json"
+    "2026/12/tgh-20261206-br-pe-recife-carpina-470-birds.json",
+    "2026/04/tgh-20260419-br-sp-guarulhos-1250kg-shrimp.json"
   ],
-  "compiled_sha256": "105e664943a49c0e2f5192381f9f29ba50bda37b348480c19a4a036979818ea7"
+  "compiled_sha256": "42a0f8b7e5cdcc576f4de5dd12a1c560159985f575bf5da8ac7c4148b5066db9"
 }
