@@ -1,0 +1,256 @@
+{
+  "id": "tgh-20261203-id-bakauheni-357-birds",
+  "tgh_record_id": "TG-H-20261203-AS-ID-LAMPUNG357BIRDS-001",
+  "status": "VALIDATED",
+  "country": "Indonésia",
+  "country_code": "ID",
+  "region": "Ásia",
+  "event_date": "2026-12-03",
+  "event_end_date": null,
+  "event_date_precision": "day",
+  "publication_date": "2026-12-03",
+  "publication_date_precision": "day",
+  "date_role": "event_and_publication",
+  "coordinates": {
+    "lat": -5.87014,
+    "lon": 105.75455
+  },
+  "coordinate_precision": "port_reference_generalized",
+  "georeference_method": "documented_generalized_reference",
+  "is_exact_seizure_position": false,
+  "fauna_groups_aggregated": [
+    "Aves"
+  ],
+  "modal_primary": "Transporte irregular de fauna",
+  "quantity_count": 357,
+  "quantity_kind": "animals",
+  "quantity_qualifier": "exact",
+  "quantity_by_group": {
+    "Aves": 357
+  },
+  "quantity_unassigned": 0,
+  "aggregate_operation": false,
+  "exclude_from_totals": true,
+  "trafficking_evidence_level": "UNDOCUMENTED_WILDLIFE_TRANSPORT_CONFIRMED_TRADE_NOT_PROVEN",
+  "route_audit_status": "DOCUMENTED_PLANNED_MOVEMENT",
+  "source_label": "Karantina Indonesia",
+  "source_url": "https://karantinaindonesia.go.id/berita/warga-melapor-karantina-lampung-bertindak-357-burung-berhasil-diselamatkan",
+  "taxon_text": "357 aves; oito grupos vernaculares, espécies não confirmadas",
+  "localization_schema_version": 1,
+  "case_context_status": "PT_EN_ES_OSINT_REVIEWED",
+  "source_reconciliation_status": "TG_H_PUBLICATION_AUDIT_2026_12_16",
+  "ingestion_batch": "TG-H-2026-12-16-REMAINING-USER_APPROVED",
+  "image_url": null,
+  "image_source_url": null,
+  "image_status": "NOT_VALIDATED",
+  "species_conservation_review": {
+    "review_date": "2026-12-16",
+    "records": [
+      {
+        "id": "TG-H-20261203-AS-ID-LAMPUNG357BIRDS-001",
+        "taxon": "trocokan (nome vernacular, sem espécie homologada)",
+        "quantity": "120 aves; parte das 357 totais",
+        "identification": "Nome comum oficial; sem identificação científica individual",
+        "iucn": "Indeterminável sem identificação",
+        "iucn_source": "https://www.iucnredlist.org/",
+        "cites": "Indeterminável sem identificação",
+        "cites_source": "https://cites.org/eng/app/appendices.php",
+        "cms": "Indeterminável sem identificação",
+        "cms_source": "https://www.cms.int/sites/default/files/basic_page_documents/revised-appendices_cop15_e.pdf",
+        "caveats": "Subgrupo das 357 aves; não atribuir categoria por hipótese."
+      },
+      {
+        "id": "TG-H-20261203-AS-ID-LAMPUNG357BIRDS-001",
+        "taxon": "ciblek (nome vernacular, sem espécie homologada)",
+        "quantity": "60 aves; parte das 357 totais",
+        "identification": "Nome comum oficial; sem identificação científica individual",
+        "iucn": "Indeterminável sem identificação",
+        "iucn_source": "https://www.iucnredlist.org/",
+        "cites": "Indeterminável sem identificação",
+        "cites_source": "https://cites.org/eng/app/appendices.php",
+        "cms": "Indeterminável sem identificação",
+        "cms_source": "https://www.cms.int/sites/default/files/basic_page_documents/revised-appendices_cop15_e.pdf",
+        "caveats": "Subgrupo das 357 aves; não atribuir categoria por hipótese."
+      },
+      {
+        "id": "TG-H-20261203-AS-ID-LAMPUNG357BIRDS-001",
+        "taxon": "kutilang Sumatera (nome vernacular, sem espécie homologada)",
+        "quantity": "30 aves; parte das 357 totais",
+        "identification": "Nome comum oficial; sem identificação científica individual",
+        "iucn": "Indeterminável sem identificação",
+        "iucn_source": "https://www.iucnredlist.org/",
+        "cites": "Indeterminável sem identificação",
+        "cites_source": "https://cites.org/eng/app/appendices.php",
+        "cms": "Indeterminável sem identificação",
+        "cms_source": "https://www.cms.int/sites/default/files/basic_page_documents/revised-appendices_cop15_e.pdf",
+        "caveats": "Subgrupo das 357 aves; não atribuir categoria por hipótese."
+      },
+      {
+        "id": "TG-H-20261203-AS-ID-LAMPUNG357BIRDS-001",
+        "taxon": "prenjak (nome vernacular, sem espécie homologada)",
+        "quantity": "118 aves; parte das 357 totais",
+        "identification": "Nome comum oficial; sem identificação científica individual",
+        "iucn": "Indeterminável sem identificação",
+        "iucn_source": "https://www.iucnredlist.org/",
+        "cites": "Indeterminável sem identificação",
+        "cites_source": "https://cites.org/eng/app/appendices.php",
+        "cms": "Indeterminável sem identificação",
+        "cms_source": "https://www.cms.int/sites/default/files/basic_page_documents/revised-appendices_cop15_e.pdf",
+        "caveats": "Subgrupo das 357 aves; não atribuir categoria por hipótese."
+      },
+      {
+        "id": "TG-H-20261203-AS-ID-LAMPUNG357BIRDS-001",
+        "taxon": "kerak basi (nome vernacular, sem espécie homologada)",
+        "quantity": "5 aves; parte das 357 totais",
+        "identification": "Nome comum oficial; sem identificação científica individual",
+        "iucn": "Indeterminável sem identificação",
+        "iucn_source": "https://www.iucnredlist.org/",
+        "cites": "Indeterminável sem identificação",
+        "cites_source": "https://cites.org/eng/app/appendices.php",
+        "cms": "Indeterminável sem identificação",
+        "cms_source": "https://www.cms.int/sites/default/files/basic_page_documents/revised-appendices_cop15_e.pdf",
+        "caveats": "Subgrupo das 357 aves; não atribuir categoria por hipótese."
+      },
+      {
+        "id": "TG-H-20261203-AS-ID-LAMPUNG357BIRDS-001",
+        "taxon": "perkutut (nome vernacular, sem espécie homologada)",
+        "quantity": "10 aves; parte das 357 totais",
+        "identification": "Nome comum oficial; sem identificação científica individual",
+        "iucn": "Indeterminável sem identificação",
+        "iucn_source": "https://www.iucnredlist.org/",
+        "cites": "Indeterminável sem identificação",
+        "cites_source": "https://cites.org/eng/app/appendices.php",
+        "cms": "Indeterminável sem identificação",
+        "cms_source": "https://www.cms.int/sites/default/files/basic_page_documents/revised-appendices_cop15_e.pdf",
+        "caveats": "Subgrupo das 357 aves; não atribuir categoria por hipótese."
+      },
+      {
+        "id": "TG-H-20261203-AS-ID-LAMPUNG357BIRDS-001",
+        "taxon": "jalak kebo (nome vernacular, sem espécie homologada)",
+        "quantity": "4 aves; parte das 357 totais",
+        "identification": "Nome comum oficial; sem identificação científica individual",
+        "iucn": "Indeterminável sem identificação",
+        "iucn_source": "https://www.iucnredlist.org/",
+        "cites": "Indeterminável sem identificação",
+        "cites_source": "https://cites.org/eng/app/appendices.php",
+        "cms": "Indeterminável sem identificação",
+        "cms_source": "https://www.cms.int/sites/default/files/basic_page_documents/revised-appendices_cop15_e.pdf",
+        "caveats": "Subgrupo das 357 aves; não atribuir categoria por hipótese."
+      },
+      {
+        "id": "TG-H-20261203-AS-ID-LAMPUNG357BIRDS-001",
+        "taxon": "gelatik (nome vernacular, sem espécie homologada)",
+        "quantity": "10 aves; parte das 357 totais",
+        "identification": "Nome comum oficial; sem identificação científica individual",
+        "iucn": "Indeterminável sem identificação",
+        "iucn_source": "https://www.iucnredlist.org/",
+        "cites": "Indeterminável sem identificação",
+        "cites_source": "https://cites.org/eng/app/appendices.php",
+        "cms": "Indeterminável sem identificação",
+        "cms_source": "https://www.cms.int/sites/default/files/basic_page_documents/revised-appendices_cop15_e.pdf",
+        "caveats": "Subgrupo das 357 aves; não atribuir categoria por hipótese."
+      }
+    ],
+    "policy": "Only substantiated identification; no inference of origin or status."
+  },
+  "context_references": [
+    {
+      "id": "O",
+      "type": "case_source",
+      "label": "[O]",
+      "url": "https://karantinaindonesia.go.id/berita/warga-melapor-karantina-lampung-bertindak-357-burung-berhasil-diselamatkan"
+    },
+    {
+      "id": "O",
+      "type": "case_source",
+      "label": "[O]",
+      "url": "https://rri.co.id/waykanan/regional/2953292/ratusan-ekor-burung-tanpa-dokumen-diamankan-di-bakauheni"
+    },
+    {
+      "id": "S",
+      "type": "scientific_source",
+      "label": "[S]",
+      "url": "https://doi.org/10.1016/j.gecco.2026.e04193"
+    },
+    {
+      "id": "T",
+      "type": "technical_source",
+      "label": "[T]",
+      "url": "https://monitoringkapal.com/pelabuhan/bakauheni/"
+    },
+    {
+      "id": "T",
+      "type": "technical_source",
+      "label": "[T]",
+      "url": "https://mapcarta.com/27678214"
+    },
+    {
+      "id": "T",
+      "type": "technical_source",
+      "label": "[T]",
+      "url": "https://www.geonames.org/1625084/tangerang.html"
+    },
+    {
+      "id": "T",
+      "type": "technical_source",
+      "label": "[T]",
+      "url": "https://www.cms.int/sites/default/files/basic_page_documents/revised-appendices_cop15_e.pdf"
+    },
+    {
+      "id": "T",
+      "type": "technical_source",
+      "label": "[T]",
+      "url": "https://cites.org/eng/app/appendices.php"
+    }
+  ],
+  "context_evidence_audit": {
+    "review_date": "2026-12-16",
+    "categories_present": [
+      "O",
+      "S",
+      "T"
+    ],
+    "no_forced_references": true,
+    "no_route_inference": true,
+    "source_case_notes": "Manifesto com 1.825 caminhos e 273 arquivos pertinentes examinados (abril, dezembro, maio/2026, 2022–2023, fevereiro/2024 e termos correlatos). Nenhuma correspondência identificada; datas e quantidades com ressalvas.",
+    "canonical_manifest_count_before_publication": 1825,
+    "individual_records_reviewed": 273,
+    "trade_not_proven": true
+  },
+  "title_pt": "Quarentena retém 357 aves sem documentos em Bakauheni",
+  "location_label_pt": "Bakauheni, Lampung, Indonésia",
+  "fauna_label_pt": "Aves",
+  "taxon_text_pt": "357 aves; oito grupos vernaculares, espécies não confirmadas",
+  "modal_label_pt": "Transporte irregular de fauna",
+  "quantity_label_pt": "357 aves vivas retidas",
+  "quantity_note_pt": "357, sem contagem adicional por espécie; nomes comuns não comprovam táxons.",
+  "geographic_note_pt": "Referência portuária, não ponto exato da diligência.",
+  "card_text_pt": "Quarentena retém 357 aves sem documentos em Bakauheni. 357 aves vivas retidas.",
+  "context_pt": "[O] Em 03/12/2026 a quarentena de Lampung, polícia portuária e organização de proteção de aves retiveram 357 aves vivas sem documentos em minivan no porto de Bakauheni. A fonte discrimina 120 trocokan, 60 ciblek, 30 kutilang Sumatera, 118 prenjak, 5 kerak basi, 10 perkutut, 4 jalak kebo e 10 gelatik. O motorista declarou expedição de Tanjung Bintang e entrega pretendida em Tangerang, sem comprovação de captura silvestre ou venda. [S] Miller et al. (2026) estudaram fiscalização e mercados de aves em Kalimantan: contexto regional, não prova de vínculo neste lote. [T] Identificação vernacular insuficiente para atribuir IUCN, CITES ou CMS ao lote; nenhuma chegada à Java comprovada. Tanjung Bintang (expedição declarada) → Bakauheni (interceptação); Tangerang (destino pretendido, não alcançado).",
+  "route_audit_note_pt": "Tanjung Bintang (expedição declarada) → Bakauheni (interceptação); Tangerang (destino pretendido, não alcançado).",
+  "references_text_pt": "[O] https://karantinaindonesia.go.id/berita/warga-melapor-karantina-lampung-bertindak-357-burung-berhasil-diselamatkan ; [O] https://rri.co.id/waykanan/regional/2953292/ratusan-ekor-burung-tanpa-dokumen-diamankan-di-bakauheni ; [S] https://doi.org/10.1016/j.gecco.2026.e04193 ; [T] https://monitoringkapal.com/pelabuhan/bakauheni/ ; [T] https://mapcarta.com/27678214 ; [T] https://www.geonames.org/1625084/tangerang.html ; [T] https://www.cms.int/sites/default/files/basic_page_documents/revised-appendices_cop15_e.pdf ; [T] https://cites.org/eng/app/appendices.php",
+  "title_en": "Quarantine officers detain 357 undocumented birds at Bakauheni",
+  "location_label_en": "Bakauheni, Lampung, Indonesia",
+  "fauna_label_en": "Birds",
+  "taxon_text_en": "357 birds; eight vernacular groups, species unconfirmed",
+  "modal_label_en": "Undocumented wildlife transport",
+  "quantity_label_en": "357 live birds detained",
+  "quantity_note_en": "357, with no additional species counts; vernacular names do not establish taxa.",
+  "geographic_note_en": "General port reference, not the exact interception point.",
+  "card_text_en": "Quarantine officers detain 357 undocumented birds at Bakauheni. 357 live birds detained.",
+  "context_en": "[O] On 3 December 2026 Lampung quarantine, port police and a bird protection group detained 357 live undocumented birds in a minivan at Bakauheni port. The official breakdown is 120 trocokan, 60 ciblek, 30 kutilang Sumatera, 118 prenjak, 5 kerak basi, 10 perkutut, 4 jalak kebo and 10 gelatik. The driver reported dispatch from Tanjung Bintang and intended delivery in Tangerang; neither wild capture nor sale was established. [S] Miller et al. (2026) studied enforcement and bird markets in Kalimantan, providing regional context rather than proof of linkage. [T] Vernacular identification cannot establish IUCN, CITES or CMS status for the lot; arrival in Java was not established. Tanjung Bintang (declared dispatch) → Bakauheni (interception); Tangerang (intended destination, not reached).",
+  "route_audit_note_en": "Tanjung Bintang (declared dispatch) → Bakauheni (interception); Tangerang (intended destination, not reached).",
+  "references_text_en": "[O] https://karantinaindonesia.go.id/berita/warga-melapor-karantina-lampung-bertindak-357-burung-berhasil-diselamatkan ; [O] https://rri.co.id/waykanan/regional/2953292/ratusan-ekor-burung-tanpa-dokumen-diamankan-di-bakauheni ; [S] https://doi.org/10.1016/j.gecco.2026.e04193 ; [T] https://monitoringkapal.com/pelabuhan/bakauheni/ ; [T] https://mapcarta.com/27678214 ; [T] https://www.geonames.org/1625084/tangerang.html ; [T] https://www.cms.int/sites/default/files/basic_page_documents/revised-appendices_cop15_e.pdf ; [T] https://cites.org/eng/app/appendices.php",
+  "title_es": "Cuarentena retiene 357 aves sin documentos en Bakauheni",
+  "location_label_es": "Bakauheni, Lampung, Indonesia",
+  "fauna_label_es": "Aves",
+  "taxon_text_es": "357 aves; ocho grupos vernáculos, especies no confirmadas",
+  "modal_label_es": "Transporte irregular de fauna",
+  "quantity_label_es": "357 aves vivas retenidas",
+  "quantity_note_es": "357, sin recuentos adicionales por especie; los nombres comunes no acreditan taxones.",
+  "geographic_note_es": "Referencia portuaria general, no punto exacto de intervención.",
+  "card_text_es": "Cuarentena retiene 357 aves sin documentos en Bakauheni. 357 aves vivas retenidas.",
+  "context_es": "[O] El 03/12/2026 cuarentena de Lampung, policía portuaria y una organización de protección de aves retuvieron 357 aves vivas sin documentos en una miniván en Bakauheni. El desglose oficial es 120 trocokan, 60 ciblek, 30 kutilang Sumatera, 118 prenjak, 5 kerak basi, 10 perkutut, 4 jalak kebo y 10 gelatik. El conductor declaró expedición desde Tanjung Bintang y entrega prevista en Tangerang; no se acreditó captura silvestre ni venta. [S] Miller et al. (2026) estudiaron fiscalización y mercados de aves en Kalimantan, contexto regional y no prueba de vínculo. [T] Los nombres vernáculos no permiten asignar UICN, CITES ni CMS al lote; no se confirmó llegada a Java. Tanjung Bintang (expedición declarada) → Bakauheni (interceptación); Tangerang (destino previsto, no alcanzado).",
+  "route_audit_note_es": "Tanjung Bintang (expedición declarada) → Bakauheni (interceptación); Tangerang (destino previsto, no alcanzado).",
+  "references_text_es": "[O] https://karantinaindonesia.go.id/berita/warga-melapor-karantina-lampung-bertindak-357-burung-berhasil-diselamatkan ; [O] https://rri.co.id/waykanan/regional/2953292/ratusan-ekor-burung-tanpa-dokumen-diamankan-di-bakauheni ; [S] https://doi.org/10.1016/j.gecco.2026.e04193 ; [T] https://monitoringkapal.com/pelabuhan/bakauheni/ ; [T] https://mapcarta.com/27678214 ; [T] https://www.geonames.org/1625084/tangerang.html ; [T] https://www.cms.int/sites/default/files/basic_page_documents/revised-appendices_cop15_e.pdf ; [T] https://cites.org/eng/app/appendices.php"
+}
