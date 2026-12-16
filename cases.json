@@ -1,6 +1,6 @@
 {
   "schema_version": "1.2",
-  "migration_status": "LIVE_GITHUB_DATA_1820_CASES",
+  "migration_status": "LIVE_GITHUB_DATA_1825_CASES",
   "source_site": {
     "name": "Observatório Global de Tráfico de Animais",
     "live_url": "https://wildlife-trafficking-dashboard.wcs-associa-6434.chatgpt.site",
@@ -10,7 +10,7 @@
   },
   "extracted_from_site_projection_at": "2026-09-22T00:00:00Z",
   "warning": "All 376 records use validated/source-reconciled case structures. PT/EN/ES fields, geodata, structured quantities and route safeguards are maintained. The 2026 sparse-country North Africa/Horn/Levant batch was ingested after full-base deduplication; source quantity discrepancies are preserved explicitly and routes are only rendered where documentary evidence supports them.",
-  "count": 1820,
+  "count": 1825,
   "reconstructed_at": "2026-09-22T08:12:00Z",
   "reconstruction_batches": [
     {
@@ -368,7 +368,7 @@
     "aggregate_flags_reviewed": true,
     "structured_quantities": true,
     "image_source_linkage_new_batch": true,
-    "updated_at": "2026-12-14T13:04:59Z",
+    "updated_at": "2026-12-16T06:56:38Z",
     "latest_ingestion_audit": "audits/2026-10-10-resume-59fd17b.json",
     "note": "Historical audit coverage remains 383 records; the linked latest ingestion audit covers the 28 additions, duplicate merge, date correction and whole-feed structural/UI validation.",
     "last_full_audit_at": "2026-10-10T11:32:58Z"
@@ -532,8 +532,8 @@
       "added_at": "2026-10-10T11:32:58Z"
     }
   ],
-  "updated_at": "2026-12-14T13:04:59Z",
-  "feed_updated_at": "2026-12-14T13:04:59Z",
+  "updated_at": "2026-12-16T06:56:38Z",
+  "feed_updated_at": "2026-12-16T06:56:38Z",
   "cases": [
     {
       "id": "2026-09-13__malkangiri-odisha",
@@ -153249,6 +153249,861 @@
       "references_text_es": "[O] https://www.gov.br/ibama/pt-br/assuntos/noticias/2026/ibama-apreende-1-2-tonelada-de-camarao-irregular-no-aeroporto-internacional-de-guarulhos ; [O] https://www.canalrural.com.br/seguranca/mais-de-1-tonelada-de-camarao-e-apreendida-no-aeroporto-internacional-de-sao-paulo/ ; [O] https://aeroin.net/carga-de-12-tonelada-de-camarao-sem-comprovacao-de-origem-legal-e-apreendida-no-aeroporto-de-guarulhos/ ; [T] https://www.iucnredlist.org/ ; [T] https://cites.org/eng/app/appendices.php ; [T] https://www.cms.int/en/species",
       "occurred_at": "2026-04-19T00:00:00Z",
       "occurred_at_precision": "day"
+    },
+    {
+      "id": "tgh-202604-au-wa-baldivis-two-emerald-tree-monitors",
+      "tgh_record_id": "TG-H-20261204-OC-AU-WA-BALDIVIS-2-VARANUS-001",
+      "status": "VALIDATED",
+      "country": "Austrália",
+      "country_code": "AU",
+      "region": "Oceania",
+      "event_date": null,
+      "event_end_date": null,
+      "event_date_precision": "month",
+      "publication_date": "2026-12-04",
+      "publication_date_precision": "day",
+      "date_role": "publication_only",
+      "coordinates": {
+        "lat": -32.33,
+        "lon": 115.83
+      },
+      "coordinate_precision": "locality_generalized",
+      "georeference_method": "documented_suburb_reference",
+      "is_exact_seizure_position": false,
+      "fauna_groups_aggregated": [
+        "Répteis"
+      ],
+      "modal_primary": "Suspeita de importação ilegal e posse de fauna",
+      "quantity_count": 2,
+      "quantity_kind": "animals",
+      "quantity_qualifier": "exact",
+      "quantity_by_group": {
+        "Répteis": 2
+      },
+      "quantity_unassigned": 0,
+      "aggregate_operation": false,
+      "exclude_from_totals": true,
+      "trafficking_evidence_level": "OFFICIAL_SEIZURE_SUSPECTED_ILLEGAL_IMPORT_HISTORICAL",
+      "route_audit_status": "NO_UNVERIFIED_ROUTE",
+      "source_label": "Australian DCCEEW / National EPA",
+      "source_url": "https://minister.dcceew.gov.au/watt/media-releases/joint-media-release-illegal-possession-conservation-emerald-tree-monitors-find-new-home-perth-zoo",
+      "taxon_text": "2 Varanus prasinus",
+      "localization_schema_version": 1,
+      "case_context_status": "PT_EN_ES_OSINT_REVIEWED",
+      "source_reconciliation_status": "TG_H_PUBLICATION_AUDIT_2026_12_16",
+      "ingestion_batch": "TG-H-2026-12-16-USER_PUBLICATION_APPROVED",
+      "image_url": null,
+      "image_source_url": null,
+      "image_status": "NOT_VALIDATED",
+      "species_conservation_review": {
+        "review_date": "2026-12-16",
+        "records": [
+          {
+            "id": "TG-H-20261204-OC-AU-WA-BALDIVIS-2-VARANUS-001",
+            "taxon": "Varano-verde — *Varanus prasinus*",
+            "quantity": "2 indivíduos",
+            "identification": "Identificação oficial",
+            "iucn": "LC global (2017)",
+            "iucn_source": "https://iucn-mlsg.org/species/southeast-asian-species-2/varanus-prasinus/",
+            "cites": "Apêndice II",
+            "cites_source": "https://minister.dcceew.gov.au/watt/media-releases/joint-media-release-illegal-possession-conservation-emerald-tree-monitors-find-new-home-perth-zoo",
+            "cms": "Não listado (CMS COP15; análise DCCEEW)",
+            "cms_source": "https://www.cms.int/sites/default/files/basic_page_documents/revised-appendices_cop15_e.pdf",
+            "caveats": "Retirada em abril; apreensão formal posterior sem dia divulgado; suspeita de importação, acusação por posse e transferência oficial, não novo fato de dezembro."
+          }
+        ],
+        "policy": "Apply only substantiated taxonomic status; no inference of specimen origin, individual count, or trade from conservation listings."
+      },
+      "context_references": [
+        {
+          "id": "O",
+          "type": "case_source",
+          "label": "[O]",
+          "url": "https://minister.dcceew.gov.au/watt/media-releases/joint-media-release-illegal-possession-conservation-emerald-tree-monitors-find-new-home-perth-zoo"
+        },
+        {
+          "id": "I",
+          "type": "institutional_source",
+          "label": "[I]",
+          "url": "https://www.dcceew.gov.au/sites/default/files/documents/varanus-prasinus-risk-analysis.pdf"
+        },
+        {
+          "id": "S",
+          "type": "scientific_source",
+          "label": "[S]",
+          "url": "https://doi.org/10.17161/randa.v32i1.22850"
+        },
+        {
+          "id": "T",
+          "type": "technical_source",
+          "label": "[T]",
+          "url": "https://iucn-mlsg.org/species/southeast-asian-species-2/varanus-prasinus/"
+        },
+        {
+          "id": "T",
+          "type": "technical_source",
+          "label": "[T]",
+          "url": "https://www.cms.int/sites/default/files/basic_page_documents/revised-appendices_cop15_e.pdf"
+        },
+        {
+          "id": "T",
+          "type": "technical_source",
+          "label": "[T]",
+          "url": "https://www.geodatos.net/en/coordinates/australia/baldivis"
+        }
+      ],
+      "context_evidence_audit": {
+        "review_date": "2026-12-16",
+        "categories_present": [
+          "O",
+          "I",
+          "S",
+          "T"
+        ],
+        "no_forced_references": true,
+        "no_route_inference": true,
+        "source_case_notes": "Arquivos abril/dezembro e referências Baldivis/Perth/varanos: nenhuma ficha do mesmo par. Balanço nacional de 12 investigações explicitamente não é evento adicional.",
+        "canonical_manifest_count_before_publication": 1820,
+        "individual_records_reviewed": 87,
+        "trade_not_proven": true
+      },
+      "event_month": "2026-04",
+      "historical_event": true,
+      "title_pt": "Dois varanos-verdes apreendidos após retirada de residência em Baldivis",
+      "location_label_pt": "Baldivis, Austrália Ocidental, Austrália",
+      "fauna_label_pt": "Répteis",
+      "taxon_text_pt": "2 *Varanus prasinus*",
+      "modal_label_pt": "Suspeita de importação ilegal e posse",
+      "quantity_label_pt": "2 indivíduos históricos; nenhum novo em dezembro",
+      "quantity_note_pt": "Dois indivíduos retirados em abril; data da apreensão formal não individualizada; excluídos dos totais contemporâneos.",
+      "geographic_note_pt": "Ponto aproximado da localidade de Baldivis, não Perth Zoo nem residência. Sem rota de importação.",
+      "card_text_pt": "Dois varanos-verdes retirados em abril e apreendidos por suspeita de importação ilegal tiveram acolhimento anunciado em dezembro.",
+      "context_pt": "[O] Em 04/12/2026, comunicado conjunto de autoridades federais e estaduais australianas informou que dois varanos-verdes (*Varanus prasinus*) retirados em abril de uma residência em Baldivis estavam sob cuidados do Perth Zoo. A National EPA apreendeu-os posteriormente sob suspeita de importação ilegal; uma pessoa foi acusada de posse de espécimes ilegalmente importados e a investigação segue em curso. O dia da retirada e da apreensão formal não foi divulgado. Não há nova apreensão em dezembro. O balanço nacional de 246 espécimes e mais de 100 mil baratas, referente a 12 investigações, é independente deste par. [I] Avaliação técnica australiana documenta controles reforçados de importação de varanos; o acolhimento no zoológico é medida oficial e não rota ilícita. [S] Shepherd et al. (2025) discutem comércio internacional de varanos e lacunas de rastreabilidade, contexto que não estabelece origem, vendedor ou importador deste par. [T] *V. prasinus* é LC global (2017) e CITES II; a distribuição natural na Nova Guiné e ilhas próximas não comprova procedência do lote. Nenhum país de origem ou trajeto foi confirmado.",
+      "route_audit_note_pt": "Ponto aproximado da localidade de Baldivis, não Perth Zoo nem residência. Sem rota de importação.",
+      "references_text_pt": "[O] https://minister.dcceew.gov.au/watt/media-releases/joint-media-release-illegal-possession-conservation-emerald-tree-monitors-find-new-home-perth-zoo ; [I] https://www.dcceew.gov.au/sites/default/files/documents/varanus-prasinus-risk-analysis.pdf ; [S] https://doi.org/10.17161/randa.v32i1.22850 ; [T] https://iucn-mlsg.org/species/southeast-asian-species-2/varanus-prasinus/ ; [T] https://www.cms.int/sites/default/files/basic_page_documents/revised-appendices_cop15_e.pdf ; [T] https://www.geodatos.net/en/coordinates/australia/baldivis",
+      "title_en": "Two emerald tree monitors seized following removal from a Baldivis residence",
+      "location_label_en": "Baldivis, Western Australia, Australia",
+      "fauna_label_en": "Reptiles",
+      "taxon_text_en": "2 *Varanus prasinus*",
+      "modal_label_en": "Suspected illegal import and possession",
+      "quantity_label_en": "2 historical specimens; none newly seized in December",
+      "quantity_note_en": "Two removed in April; formal seizure day unreported; excluded from current-period totals.",
+      "geographic_note_en": "Generalized Baldivis locality, not the residence or Perth Zoo. No import route.",
+      "card_text_en": "Two monitors removed in April and seized on suspicion of illegal import were announced as relocated to Perth Zoo in December.",
+      "context_en": "[O] On 4 December 2026 a joint Australian federal and state release reported that two emerald tree monitors (*Varanus prasinus*) removed from a Baldivis residence in April were being cared for at Perth Zoo. National EPA subsequently seized them on suspicion of illegal import; a person was charged over possession of illegally imported specimens and the investigation remains ongoing. Neither removal nor formal seizure day was disclosed. No new December seizure was reported. The nationwide 246 specimens and more than 100,000 cockroaches concern 12 investigations, not this pair. [I] Australia's technical import assessment documents additional import controls for the species; zoo relocation is an official placement, not an illicit route. [S] Shepherd et al. (2025) discuss international monitor-lizard trade and traceability gaps; their research does not identify this pair's provenance, importer or seller. [T] *V. prasinus* is globally LC (2017) and CITES Appendix II; natural range in New Guinea and adjacent islands is not evidence of provenance. No source country or transport itinerary was established.",
+      "route_audit_note_en": "Generalized Baldivis locality, not the residence or Perth Zoo. No import route.",
+      "references_text_en": "[O] https://minister.dcceew.gov.au/watt/media-releases/joint-media-release-illegal-possession-conservation-emerald-tree-monitors-find-new-home-perth-zoo ; [I] https://www.dcceew.gov.au/sites/default/files/documents/varanus-prasinus-risk-analysis.pdf ; [S] https://doi.org/10.17161/randa.v32i1.22850 ; [T] https://iucn-mlsg.org/species/southeast-asian-species-2/varanus-prasinus/ ; [T] https://www.cms.int/sites/default/files/basic_page_documents/revised-appendices_cop15_e.pdf ; [T] https://www.geodatos.net/en/coordinates/australia/baldivis",
+      "title_es": "Dos varanos esmeralda incautados tras su retiro de una residencia en Baldivis",
+      "location_label_es": "Baldivis, Australia Occidental, Australia",
+      "fauna_label_es": "Reptiles",
+      "taxon_text_es": "2 *Varanus prasinus*",
+      "modal_label_es": "Sospecha de importación ilegal y posesión",
+      "quantity_label_es": "2 ejemplares históricos; ninguno nuevo en diciembre",
+      "quantity_note_es": "Dos retirados en abril; día de incautación formal no divulgado; excluidos de los totales contemporáneos.",
+      "geographic_note_es": "Referencia aproximada de Baldivis, no domicilio ni zoológico. Sin ruta de importación.",
+      "card_text_es": "Dos varanos retirados en abril e incautados por sospecha de importación ilegal fueron acogidos por el zoológico de Perth, según informe de diciembre.",
+      "context_es": "[O] Un comunicado conjunto federal y estatal australiano del 04/12/2026 informó que dos varanos esmeralda (*Varanus prasinus*) retirados de una residencia de Baldivis en abril estaban bajo cuidado del zoológico de Perth. La National EPA los incautó posteriormente por sospecha de importación ilegal; una persona fue acusada de posesión de especímenes importados ilegalmente y la investigación continúa. No se detalló el día del retiro ni de la incautación formal. No se comunicó una nueva incautación en diciembre. Los 246 ejemplares y más de 100 mil cucarachas del balance nacional pertenecen a 12 investigaciones, no a este par. [I] La evaluación técnica australiana describe controles adicionales de importación para la especie; el traslado al zoológico es oficial y no una ruta ilícita. [S] Shepherd et al. (2025) analizan el comercio internacional de varanos y vacíos de trazabilidad, sin identificar procedencia, vendedor o importador de estos dos animales. [T] *V. prasinus* es LC global (2017) y CITES II; su distribución natural en Nueva Guinea e islas próximas no demuestra procedencia. No se confirmó país de origen ni itinerario.",
+      "route_audit_note_es": "Referencia aproximada de Baldivis, no domicilio ni zoológico. Sin ruta de importación.",
+      "references_text_es": "[O] https://minister.dcceew.gov.au/watt/media-releases/joint-media-release-illegal-possession-conservation-emerald-tree-monitors-find-new-home-perth-zoo ; [I] https://www.dcceew.gov.au/sites/default/files/documents/varanus-prasinus-risk-analysis.pdf ; [S] https://doi.org/10.17161/randa.v32i1.22850 ; [T] https://iucn-mlsg.org/species/southeast-asian-species-2/varanus-prasinus/ ; [T] https://www.cms.int/sites/default/files/basic_page_documents/revised-appendices_cop15_e.pdf ; [T] https://www.geodatos.net/en/coordinates/australia/baldivis",
+      "occurred_at": null,
+      "occurred_at_precision": "month"
+    },
+    {
+      "id": "tgh-20260402-br-sp-litoral-norte-decapoda-1500kg",
+      "tgh_record_id": "TG-H-20260402-BR-SP-LITORAL1500-001",
+      "status": "VALIDATED",
+      "country": "Brasil",
+      "country_code": "BR",
+      "region": "Américas",
+      "event_date": null,
+      "event_end_date": null,
+      "event_date_precision": "unknown",
+      "publication_date": "2026-04-02",
+      "publication_date_precision": "day",
+      "date_role": "publication_only_event_day_unconfirmed",
+      "coordinates": {
+        "lat": -23.56,
+        "lon": -45.28
+      },
+      "coordinate_precision": "coastal_region_generalized",
+      "georeference_method": "regional_midpoint_approximation_documented_litoral_norte_bounds",
+      "is_exact_seizure_position": false,
+      "fauna_groups_aggregated": [
+        "Peixes"
+      ],
+      "modal_primary": "Pesca comercial irregular; arrasto com captura de espécies ameaçadas",
+      "quantity_count": null,
+      "quantity_kind": "product_mass_kg",
+      "quantity_qualifier": "approximate",
+      "quantity_by_group": {},
+      "quantity_unassigned": 0,
+      "aggregate_operation": false,
+      "exclude_from_totals": false,
+      "trafficking_evidence_level": "OFFICIAL_CONFIRMED_COMMERCIAL_FISHING_IRREGULAR_CAPTURE_PROTECTED_SPECIMENS",
+      "route_audit_status": "NO_UNVERIFIED_ROUTE",
+      "source_label": "Ibama",
+      "source_url": "https://www.gov.br/ibama/pt-br/assuntos/noticias/2026/ibama-apreende-1-5-tonelada-de-pescado-irregular-no-litoral-norte-de-sp",
+      "taxon_text": "Pescado misto; 13 exemplares de espécies ameaçadas (peixes-emplastro-pintados, tubarões-anjo e raias-viola); identificação científica não divulgada",
+      "localization_schema_version": 1,
+      "case_context_status": "PT_EN_ES_OSINT_REVIEWED",
+      "source_reconciliation_status": "TG_H_PUBLICATION_AUDIT_2026_12_16",
+      "ingestion_batch": "TG-H-2026-12-16-USER_PUBLICATION_APPROVED",
+      "image_url": null,
+      "image_source_url": null,
+      "image_status": "NOT_VALIDATED",
+      "species_conservation_review": {
+        "review_date": "2026-12-16",
+        "records": [
+          {
+            "id": "TG-H-20260402-BR-SP-LITORAL1500-001",
+            "taxon": "Pescado misto; peixes-emplastro-pintados, tubarões-anjo e raias-viola",
+            "quantity": "1.500 kg; 13 indivíduos de espécies ameaçadas contidos no lote",
+            "identification": "Ibama apresenta nomes vernaculares, sem individualizar táxons ou abundância",
+            "iucn": "Indeterminado em nível de espécie; ameaça nacional não equivale a IUCN global",
+            "iucn_source": "https://www.iucnredlist.org/",
+            "cites": "Indeterminado por espécie; não atribuir apêndice aos 13 em bloco",
+            "cites_source": "https://cites.org/eng/app/appendices.php?gtranslate=ru",
+            "cms": "Indeterminado por espécie; não aplicar listagem de um táxon a todo o lote",
+            "cms_source": "https://www.cms.int/sites/default/files/basic_page_documents/revised-appendices_cop15_e.pdf",
+            "caveats": "13 indivíduos incluídos no total pesado, não somar ao valor em kg. Captura de ameaçados é infração independente do defeso; não prova venda."
+          }
+        ],
+        "policy": "Apply only substantiated taxonomic status; no inference of specimen origin, individual count, or trade from conservation listings."
+      },
+      "context_references": [
+        {
+          "id": "O",
+          "type": "case_source",
+          "label": "[O]",
+          "url": "https://www.gov.br/ibama/pt-br/assuntos/noticias/2026/ibama-apreende-1-5-tonelada-de-pescado-irregular-no-litoral-norte-de-sp"
+        },
+        {
+          "id": "O",
+          "type": "case_source",
+          "label": "[O]",
+          "url": "https://www.canalrural.com.br/seguranca/fiscais-apreendem-15-toneladas-de-pescado-em-operacao/"
+        },
+        {
+          "id": "S",
+          "type": "scientific_source",
+          "label": "[S]",
+          "url": "https://www.sciencedirect.com/science/article/abs/pii/S0165783618301541"
+        },
+        {
+          "id": "S",
+          "type": "scientific_source",
+          "label": "[S]",
+          "url": "https://repositorio.furg.br/bitstreams/34ee29bd-06cf-4dd7-9df2-08753ab25fc8/download"
+        },
+        {
+          "id": "T",
+          "type": "technical_source",
+          "label": "[T]",
+          "url": "https://teses.usp.br/teses/disponiveis/21/21134/tde-16052022-152728/publico/Dissertacao_Ottoni_Iara_Corrigida.pdf"
+        },
+        {
+          "id": "T",
+          "type": "technical_source",
+          "label": "[T]",
+          "url": "https://cites.org/eng/app/appendices.php?gtranslate=ru"
+        },
+        {
+          "id": "T",
+          "type": "technical_source",
+          "label": "[T]",
+          "url": "https://www.cms.int/sites/default/files/basic_page_documents/revised-appendices_cop15_e.pdf"
+        },
+        {
+          "id": "T",
+          "type": "technical_source",
+          "label": "[T]",
+          "url": "https://www.iucnredlist.org/"
+        },
+        {
+          "id": "O",
+          "type": "case_source",
+          "label": "[O]",
+          "url": "https://agroemcampo.ig.com.br/2026/noticias/ibama-apreende-15-tonelada-de-pescado-irregular/"
+        }
+      ],
+      "context_evidence_audit": {
+        "review_date": "2026-12-16",
+        "categories_present": [
+          "O",
+          "S",
+          "T"
+        ],
+        "no_forced_references": true,
+        "no_route_inference": true,
+        "source_case_notes": "Fase III, Litoral Norte SP, um barco e 1.500 kg: independente da fase II RS 32.242 kg e do transporte aeroportuário de Guarulhos 1.250 kg 19/04. Nenhuma ficha equivalente nos 87 arquivos revisados.",
+        "canonical_manifest_count_before_publication": 1820,
+        "individual_records_reviewed": 87,
+        "trade_not_proven": true
+      },
+      "quantity_mass_kg": 1500,
+      "protected_specimens_count": 13,
+      "quantity_component_note": "13 protected specimens within the 1,500 kg lot; do not add to kilogram value or infer species distribution.",
+      "title_pt": "Ibama apreende 1,5 tonelada de pescado irregular de embarcação comercial no Litoral Norte paulista",
+      "location_label_pt": "Litoral Norte de São Paulo, Brasil (região de fiscalização)",
+      "fauna_label_pt": "Pescado misto e elasmobrânquios",
+      "taxon_text_pt": "13 exemplares de espécies ameaçadas; nomes comuns divulgados, espécies não homologadas",
+      "modal_label_pt": "Pesca comercial irregular e captura de espécies ameaçadas",
+      "quantity_label_pt": "Aproximadamente 1.500 kg de pescado; 13 exemplares protegidos incluídos",
+      "quantity_note_pt": "Massa total do lote, não número de animais. Os 13 indivíduos estão incluídos no pescado; não somar unidades distintas.",
+      "geographic_note_pt": "Referência regional aproximada calculada entre extremos da costa norte; não identifica município, porto, embarcação ou local exato. Sem rota.",
+      "card_text_pt": "Embarcação comercial de arrasto foi autuada por captura de 13 exemplares ameaçados e pesca em defeso; cerca de 1.500 kg apreendidos.",
+      "context_pt": "[O] Em 02/04/2026 o Ibama comunicou a apreensão de aproximadamente 1,5 tonelada de pescado durante a terceira fase da Operação Decapoda no Litoral Norte de São Paulo. Uma embarcação de arrasto licenciada para camarão-rosa foi autuada por captura de 13 exemplares de espécies ameaçadas (peixes-emplastro-pintados, tubarões-anjo e raias-viola) e, separadamente, pela pesca durante o defeso do camarão. Multas de R$ 65.000 e R$ 30.700; produto destinado ao Sesc Mesa Brasil. Trata-se de uma fiscalização individualizada de embarcação comercial com captura de fauna ameaçada, não mero enunciado genérico de pesca em defeso. Dia operacional, município, local de captura e composição integral do lote não divulgados; 02/04 é data da publicação. Não foi demonstrada venda do pescado. [S] Pesquisa de identificação genética de tubarões-anjo em desembarques e mercados paulistas mostra riscos de identificação imprecisa e comércio ilegal; trabalho sobre captura acompanhante na pesca de camarão-rosa no Litoral Norte também evidencia diversidade de espécies capturadas. Nenhum deles analisa esta apreensão ou autoriza inferir táxons. [T] Os nomes comuns não permitem estabelecer classificação IUCN, CITES ou CMS específica; ameaça na lista brasileira não equivale a categoria global. Os 13 indivíduos fazem parte dos 1.500 kg; não converter massa em indivíduos nem somar os dois. É distinto do balanço da etapa II no RS e da carga aérea de camarão de Guarulhos de 19/04.",
+      "route_audit_note_pt": "Referência regional aproximada calculada entre extremos da costa norte; não identifica município, porto, embarcação ou local exato. Sem rota.",
+      "references_text_pt": "[O] https://www.gov.br/ibama/pt-br/assuntos/noticias/2026/ibama-apreende-1-5-tonelada-de-pescado-irregular-no-litoral-norte-de-sp ; [O] https://www.canalrural.com.br/seguranca/fiscais-apreendem-15-toneladas-de-pescado-em-operacao/ ; [S] https://www.sciencedirect.com/science/article/abs/pii/S0165783618301541 ; [S] https://repositorio.furg.br/bitstreams/34ee29bd-06cf-4dd7-9df2-08753ab25fc8/download ; [T] https://teses.usp.br/teses/disponiveis/21/21134/tde-16052022-152728/publico/Dissertacao_Ottoni_Iara_Corrigida.pdf ; [T] https://cites.org/eng/app/appendices.php?gtranslate=ru ; [T] https://www.cms.int/sites/default/files/basic_page_documents/revised-appendices_cop15_e.pdf ; [T] https://www.iucnredlist.org/ ; [O] https://agroemcampo.ig.com.br/2026/noticias/ibama-apreende-15-tonelada-de-pescado-irregular/",
+      "title_en": "Ibama seizes 1.5 tonnes of unlawfully caught seafood from commercial vessel off northern São Paulo",
+      "location_label_en": "Northern São Paulo coast, Brazil (enforcement region)",
+      "fauna_label_en": "Mixed seafood and elasmobranchs",
+      "taxon_text_en": "13 specimens of nationally threatened species; vernacular names only",
+      "modal_label_en": "Unlawful commercial trawling and capture of threatened species",
+      "quantity_label_en": "Approximately 1,500 kg of catch; 13 protected specimens included",
+      "quantity_note_en": "Total product mass, not individual count; the 13 specimens are within the lot, not added to kilograms.",
+      "geographic_note_en": "Generalized coastal region midpoint, not a municipality, port, vessel, capture or seizure site. No route.",
+      "card_text_en": "Commercial trawler cited for capturing 13 threatened specimens and fishing during shrimp closure; about 1,500 kg seized.",
+      "context_en": "[O] On 2 April 2026 Ibama announced the seizure of approximately 1.5 tonnes of seafood during phase three of Operation Decapoda off the northern São Paulo coast. A commercial trawler licensed to harvest pink shrimp was cited for capturing 13 specimens of nationally threatened species (vernacular skate, angelshark and guitarfish groups) and separately for fishing during the shrimp closed season. Fines were BRL 65,000 and 30,700; the seafood went to Sesc Mesa Brasil. The enforcement concerned one commercial vessel and a discrete threatened-wildlife capture violation, not merely a generic closed-season record. Exact operational day, municipality, capture location and full species composition were not disclosed; 2 April is the report date. No actual sale was demonstrated. [S] DNA-barcode research on angelsharks from São Paulo landings and markets documents identification and illicit-trade challenges, while a northern São Paulo pink-shrimp bycatch study documents diversity of incidental catch. Neither analyzes this seizure or substantiates species assignments here. [T] Vernacular names do not establish species-level IUCN, CITES or CMS status; national legal threat status does not equal a global category. Thirteen individuals are within the 1,500 kg, which must not be converted to a specimen count. This is distinct from Decapoda phase two in Rio Grande do Sul and the 19 April Guarulhos airport shrimp shipment.",
+      "route_audit_note_en": "Generalized coastal region midpoint, not a municipality, port, vessel, capture or seizure site. No route.",
+      "references_text_en": "[O] https://www.gov.br/ibama/pt-br/assuntos/noticias/2026/ibama-apreende-1-5-tonelada-de-pescado-irregular-no-litoral-norte-de-sp ; [O] https://www.canalrural.com.br/seguranca/fiscais-apreendem-15-toneladas-de-pescado-em-operacao/ ; [S] https://www.sciencedirect.com/science/article/abs/pii/S0165783618301541 ; [S] https://repositorio.furg.br/bitstreams/34ee29bd-06cf-4dd7-9df2-08753ab25fc8/download ; [T] https://teses.usp.br/teses/disponiveis/21/21134/tde-16052022-152728/publico/Dissertacao_Ottoni_Iara_Corrigida.pdf ; [T] https://cites.org/eng/app/appendices.php?gtranslate=ru ; [T] https://www.cms.int/sites/default/files/basic_page_documents/revised-appendices_cop15_e.pdf ; [T] https://www.iucnredlist.org/ ; [O] https://agroemcampo.ig.com.br/2026/noticias/ibama-apreende-15-tonelada-de-pescado-irregular/",
+      "title_es": "Ibama incauta 1,5 toneladas de pescado irregular de una embarcación comercial en el litoral norte paulista",
+      "location_label_es": "Litoral norte de São Paulo, Brasil (región de fiscalización)",
+      "fauna_label_es": "Pescado mixto y elasmobranquios",
+      "taxon_text_es": "13 ejemplares de especies amenazadas; nombres comunes sin identificación científica",
+      "modal_label_es": "Pesca comercial irregular y captura de especies amenazadas",
+      "quantity_label_es": "Aproximadamente 1.500 kg de pescado; 13 ejemplares protegidos incluidos",
+      "quantity_note_es": "Masa total, no número de animales; los 13 ejemplares forman parte del lote y no se suman a los kilogramos.",
+      "geographic_note_es": "Referencia regional aproximada de la costa; no identifica municipio, puerto, barco ni punto exacto. Sin ruta.",
+      "card_text_es": "Arrastrero comercial sancionado por captura de 13 ejemplares amenazados y pesca en veda; unos 1.500 kg incautados.",
+      "context_es": "[O] El 02/04/2026 Ibama comunicó la incautación de aproximadamente 1,5 toneladas de pescado durante la tercera fase de la Operación Decapoda en el litoral norte paulista. Un arrastrero comercial autorizado para camarón rosado fue sancionado por capturar 13 ejemplares de especies amenazadas (grupos vernaculares de rayas, tiburones ángel y peces guitarra) y, por separado, por pesca en veda del camarón. Multas de R$65.000 y R$30.700; pescado destinado a Sesc Mesa Brasil. Es una fiscalización individualizada de embarcación comercial con infracción específica de captura de fauna amenazada, no solo un registro genérico de veda. No se divulgaron día operativo, municipio, punto de captura ni composición completa; 02/04 es fecha de publicación. No se demostró venta. [S] Un estudio de identificación genética de tiburones ángel de desembarques y mercados paulistas documenta problemas de identificación y comercio ilícito; otro estudio de captura incidental de camarón rosado en el litoral norte describe diversidad de especies. Ninguno estudia esta incautación ni permite inferir los taxones. [T] Los nombres comunes no permiten atribuir UICN, CITES o CMS por especie; la amenaza nacional no equivale a categoría global. Los 13 individuos están dentro de los 1.500 kg: no convertir masa en individuos ni sumar unidades. Es un hecho distinto de la fase II en Rio Grande do Sul y del envío de Guarulhos del 19/04.",
+      "route_audit_note_es": "Referencia regional aproximada de la costa; no identifica municipio, puerto, barco ni punto exacto. Sin ruta.",
+      "references_text_es": "[O] https://www.gov.br/ibama/pt-br/assuntos/noticias/2026/ibama-apreende-1-5-tonelada-de-pescado-irregular-no-litoral-norte-de-sp ; [O] https://www.canalrural.com.br/seguranca/fiscais-apreendem-15-toneladas-de-pescado-em-operacao/ ; [S] https://www.sciencedirect.com/science/article/abs/pii/S0165783618301541 ; [S] https://repositorio.furg.br/bitstreams/34ee29bd-06cf-4dd7-9df2-08753ab25fc8/download ; [T] https://teses.usp.br/teses/disponiveis/21/21134/tde-16052022-152728/publico/Dissertacao_Ottoni_Iara_Corrigida.pdf ; [T] https://cites.org/eng/app/appendices.php?gtranslate=ru ; [T] https://www.cms.int/sites/default/files/basic_page_documents/revised-appendices_cop15_e.pdf ; [T] https://www.iucnredlist.org/ ; [O] https://agroemcampo.ig.com.br/2026/noticias/ibama-apreende-15-tonelada-de-pescado-irregular/",
+      "occurred_at": null,
+      "occurred_at_precision": "unknown"
+    },
+    {
+      "id": "tgh-20261201-mx-chiapas-tapachula-unlicensed-pet-shop",
+      "tgh_record_id": "TG-H-20261201-MX-CHIS-TAPACHULA-15EXOTIC-001",
+      "status": "VALIDATED",
+      "country": "México",
+      "country_code": "MX",
+      "region": "Américas",
+      "event_date": null,
+      "event_end_date": null,
+      "event_date_precision": "unknown",
+      "publication_date": "2026-12-01",
+      "publication_date_precision": "day",
+      "date_role": "publication_only_event_day_unconfirmed",
+      "coordinates": {
+        "lat": 14.9111,
+        "lon": -92.2644
+      },
+      "coordinate_precision": "municipality_generalized",
+      "georeference_method": "INEGI_cabecera_municipal",
+      "is_exact_seizure_position": false,
+      "fauna_groups_aggregated": [
+        "Répteis",
+        "Aves"
+      ],
+      "modal_primary": "Exibição comercial de fauna sem registro obrigatório",
+      "quantity_count": null,
+      "quantity_kind": "enforcement_no_fauna_seized",
+      "quantity_qualifier": "unknown",
+      "quantity_by_group": {},
+      "quantity_unassigned": 0,
+      "aggregate_operation": false,
+      "exclude_from_totals": true,
+      "trafficking_evidence_level": "OFFICIAL_CONFIRMED_UNLICENSED_COMMERCIAL_DISPLAY_LEGAL_PROVENANCE",
+      "route_audit_status": "NO_UNVERIFIED_ROUTE",
+      "source_label": "PROFEPA",
+      "source_url": "https://www.gob.mx/profepa/prensa/clausura-profepa-establecimiento-ilegal-que-resguarda-ejemplares-de-vida-silvestre-en-chiapas?state=published",
+      "taxon_text": "1 Chamaeleo calyptratus; 14 Melopsittacus undulatus observados; nenhum apreendido",
+      "localization_schema_version": 1,
+      "case_context_status": "PT_EN_ES_OSINT_REVIEWED",
+      "source_reconciliation_status": "TG_H_PUBLICATION_AUDIT_2026_12_16",
+      "ingestion_batch": "TG-H-2026-12-16-USER_PUBLICATION_APPROVED",
+      "image_url": null,
+      "image_source_url": null,
+      "image_status": "NOT_VALIDATED",
+      "species_conservation_review": {
+        "review_date": "2026-12-16",
+        "records": [
+          {
+            "id": "TG-H-20261201-MX-CHIS-TAPACHULA-15EXOTIC-001",
+            "taxon": "Camaleão-de-véu — *Chamaeleo calyptratus*",
+            "quantity": "1 observado",
+            "identification": "Confirmado por PROFEPA",
+            "iucn": "LC — avaliação global 2012",
+            "iucn_source": "https://doi.org/10.2305/IUCN.UK.2012.RLTS.T176306A1437838.en",
+            "cites": "Apêndice II",
+            "cites_source": "https://cites.org/eng/app/appendices.php?gtranslate=ru",
+            "cms": "Não listado na versão CMS vigente de 27/06/2026",
+            "cms_source": "https://www.cms.int/sites/default/files/basic_page_documents/revised-appendices_cop15_e.pdf",
+            "caveats": "Procedência legal comprovada; falta de registro para exibição comercial; zero apreendido."
+          },
+          {
+            "id": "TG-H-20261201-MX-CHIS-TAPACHULA-15EXOTIC-001",
+            "taxon": "Periquito-australiano — *Melopsittacus undulatus*",
+            "quantity": "14 observados",
+            "identification": "Confirmado por PROFEPA",
+            "iucn": "LC global — BirdLife Australia",
+            "iucn_source": "https://birdlife.org.au/bird-profiles/budgerigar/",
+            "cites": "Não listado; exceção expressa de Psittaciformes",
+            "cites_source": "https://cites.org/eng/app/appendices.php?gtranslate=ru",
+            "cms": "Não listado na versão CMS vigente de 27/06/2026",
+            "cms_source": "https://www.cms.int/sites/default/files/basic_page_documents/revised-appendices_cop15_e.pdf",
+            "caveats": "Procedência legal documentada; não atribuir CITES II ao periquito."
+          }
+        ],
+        "policy": "Apply only substantiated taxonomic status; no inference of specimen origin, individual count, or trade from conservation listings."
+      },
+      "context_references": [
+        {
+          "id": "O",
+          "type": "case_source",
+          "label": "[O]",
+          "url": "https://www.gob.mx/profepa/prensa/clausura-profepa-establecimiento-ilegal-que-resguarda-ejemplares-de-vida-silvestre-en-chiapas?state=published"
+        },
+        {
+          "id": "O",
+          "type": "case_source",
+          "label": "[O]",
+          "url": "https://diariodechiapas.com/ultima-hora/profepa-clausura-temporalmente-parte-de-un-establecimiento-comercial-en-tapachula/"
+        },
+        {
+          "id": "I",
+          "type": "institutional_source",
+          "label": "[I]",
+          "url": "https://www.gob.mx/profepa/prensa/exhorta-profepa-a-actuar-con-responsabilidad-y-apego-a-la-legalidad-antes-de-adquirir-fauna-silvestre"
+        },
+        {
+          "id": "T",
+          "type": "technical_source",
+          "label": "[T]",
+          "url": "https://cites.org/eng/app/appendices.php?gtranslate=ru"
+        },
+        {
+          "id": "T",
+          "type": "technical_source",
+          "label": "[T]",
+          "url": "https://doi.org/10.2305/IUCN.UK.2012.RLTS.T176306A1437838.en"
+        },
+        {
+          "id": "T",
+          "type": "technical_source",
+          "label": "[T]",
+          "url": "https://birdlife.org.au/bird-profiles/budgerigar/"
+        },
+        {
+          "id": "T",
+          "type": "technical_source",
+          "label": "[T]",
+          "url": "https://www.cms.int/sites/default/files/basic_page_documents/revised-appendices_cop15_e.pdf"
+        },
+        {
+          "id": "T",
+          "type": "technical_source",
+          "label": "[T]",
+          "url": "https://www.inegi.org.mx/contenidos/productos/prod_serv/contenidos/espanol/bvinegi/productos/nueva_estruc/889463915768.pdf"
+        },
+        {
+          "id": "T",
+          "type": "technical_source",
+          "label": "[T]",
+          "url": "https://www.nationalgeographic.com/animals/reptiles/facts/veiled-chameleon?sf241809520=1"
+        }
+      ],
+      "context_evidence_audit": {
+        "review_date": "2026-12-16",
+        "categories_present": [
+          "O",
+          "I",
+          "T"
+        ],
+        "no_forced_references": true,
+        "no_route_inference": true,
+        "source_case_notes": "Único procedimento de dezembro; comunicado de setembro (3 répteis sem procedência comprovada) é distinto. Nenhuma correspondência nos 87 arquivos revisados.",
+        "canonical_manifest_count_before_publication": 1820,
+        "individual_records_reviewed": 87,
+        "trade_not_proven": true
+      },
+      "observed_count": 15,
+      "observed_quantity_by_group": {
+        "Répteis": 1,
+        "Aves": 14
+      },
+      "title_pt": "Profepa interdita parcialmente loja por exibição comercial de fauna sem registro em Tapachula",
+      "location_label_pt": "Tapachula, Chiapas, México",
+      "fauna_label_pt": "Répteis e aves exóticos",
+      "taxon_text_pt": "1 *Chamaeleo calyptratus* e 14 *Melopsittacus undulatus*",
+      "modal_label_pt": "Exibição comercial sem registro UMA/PIMVS",
+      "quantity_label_pt": "15 animais observados; nenhum apreendido",
+      "quantity_note_pt": "1 réptil e 14 aves observados; zero apreendido. Excluído dos totais de tráfico confirmado.",
+      "geographic_note_pt": "Referência da sede municipal (INEGI). Sem endereço público nem rota documentada.",
+      "card_text_pt": "Profepa constatou 15 animais de procedência legal em loja sem autorização para exposição comercial e determinou interdição parcial.",
+      "context_pt": "[O] Em comunicado de 01/12/2026 (nº 737/2026), a Profepa informou que fiscalizou um comércio de Tapachula e constatou um camaleão-de-véu (*Chamaeleo calyptratus*) e 14 periquitos-australianos (*Melopsittacus undulatus*) exibidos para comercialização. Os animais estavam em condições adequadas e a procedência legal foi comprovada. O estabelecimento não apresentou autorização/registro UMA ou PIMVS da Semarnat, necessário à atividade, sendo determinada interdição temporária parcial e procedimento administrativo. O dia da inspeção não foi publicado; 01/12 é data do comunicado. [I] Orientação pública da Profepa de maio de 2026 distingue comprovação de procedência e requisitos de manejo autorizado; a falta de autorização comercial não implica que os exemplares tenham origem ilegal. [T] O camaleão consta no Apêndice II da CITES e tem categoria IUCN LC (2012); o periquito também é LC e está expressamente excluído dos Apêndices da CITES. Nenhuma apreensão, venda efetivada, contrabando internacional, comprador ou rota foi informada. Registro consultável de irregularidade administrativa, sem atribuir 15 animais às apreensões.",
+      "route_audit_note_pt": "Referência da sede municipal (INEGI). Sem endereço público nem rota documentada.",
+      "references_text_pt": "[O] https://www.gob.mx/profepa/prensa/clausura-profepa-establecimiento-ilegal-que-resguarda-ejemplares-de-vida-silvestre-en-chiapas?state=published ; [O] https://diariodechiapas.com/ultima-hora/profepa-clausura-temporalmente-parte-de-un-establecimiento-comercial-en-tapachula/ ; [I] https://www.gob.mx/profepa/prensa/exhorta-profepa-a-actuar-con-responsabilidad-y-apego-a-la-legalidad-antes-de-adquirir-fauna-silvestre ; [T] https://cites.org/eng/app/appendices.php?gtranslate=ru ; [T] https://doi.org/10.2305/IUCN.UK.2012.RLTS.T176306A1437838.en ; [T] https://birdlife.org.au/bird-profiles/budgerigar/ ; [T] https://www.cms.int/sites/default/files/basic_page_documents/revised-appendices_cop15_e.pdf ; [T] https://www.inegi.org.mx/contenidos/productos/prod_serv/contenidos/espanol/bvinegi/productos/nueva_estruc/889463915768.pdf ; [T] https://www.nationalgeographic.com/animals/reptiles/facts/veiled-chameleon?sf241809520=1",
+      "title_en": "Profepa partially closes Tapachula shop for unauthorized commercial wildlife display",
+      "location_label_en": "Tapachula, Chiapas, Mexico",
+      "fauna_label_en": "Exotic reptiles and birds",
+      "taxon_text_en": "1 *Chamaeleo calyptratus* and 14 *Melopsittacus undulatus*",
+      "modal_label_en": "Unlicensed commercial display (UMA/PIMVS)",
+      "quantity_label_en": "15 animals observed; none seized",
+      "quantity_note_en": "1 reptile and 14 birds observed; zero seized. Excluded from confirmed trafficking totals.",
+      "geographic_note_en": "Municipal reference (INEGI); no public street address or documented route.",
+      "card_text_en": "Profepa found 15 legally sourced animals in a shop lacking authorization for commercial display and ordered partial closure.",
+      "context_en": "[O] In a 1 December 2026 release (No. 737/2026), Profepa reported inspecting a Tapachula shop exhibiting one veiled chameleon (*Chamaeleo calyptratus*) and 14 budgerigars (*Melopsittacus undulatus*) for sale. Animals were reported in appropriate conditions and legal provenance was documented. The establishment did not demonstrate the required Semarnat UMA/PIMVS registration or authorization, resulting in temporary partial closure and administrative proceedings. Exact inspection day was not disclosed; 1 December is the release date. [I] Profepa's May 2026 public guidance distinguishes lawful provenance and authorization requirements; lack of a commercial registration does not demonstrate illegal sourcing. [T] The chameleon is globally LC (2012) and CITES Appendix II; the budgerigar is LC and expressly excluded from the CITES Appendices. No seizure, completed sale, international smuggling, buyer or route was reported. This is a documented administrative commercial irregularity, not a seizure of 15 animals.",
+      "route_audit_note_en": "Municipal reference (INEGI); no public street address or documented route.",
+      "references_text_en": "[O] https://www.gob.mx/profepa/prensa/clausura-profepa-establecimiento-ilegal-que-resguarda-ejemplares-de-vida-silvestre-en-chiapas?state=published ; [O] https://diariodechiapas.com/ultima-hora/profepa-clausura-temporalmente-parte-de-un-establecimiento-comercial-en-tapachula/ ; [I] https://www.gob.mx/profepa/prensa/exhorta-profepa-a-actuar-con-responsabilidad-y-apego-a-la-legalidad-antes-de-adquirir-fauna-silvestre ; [T] https://cites.org/eng/app/appendices.php?gtranslate=ru ; [T] https://doi.org/10.2305/IUCN.UK.2012.RLTS.T176306A1437838.en ; [T] https://birdlife.org.au/bird-profiles/budgerigar/ ; [T] https://www.cms.int/sites/default/files/basic_page_documents/revised-appendices_cop15_e.pdf ; [T] https://www.inegi.org.mx/contenidos/productos/prod_serv/contenidos/espanol/bvinegi/productos/nueva_estruc/889463915768.pdf ; [T] https://www.nationalgeographic.com/animals/reptiles/facts/veiled-chameleon?sf241809520=1",
+      "title_es": "Profepa clausura parcialmente comercio de Tapachula por exhibición comercial de fauna sin registro",
+      "location_label_es": "Tapachula, Chiapas, México",
+      "fauna_label_es": "Reptiles y aves exóticos",
+      "taxon_text_es": "1 *Chamaeleo calyptratus* y 14 *Melopsittacus undulatus*",
+      "modal_label_es": "Exhibición comercial sin registro UMA/PIMVS",
+      "quantity_label_es": "15 animales observados; ninguno asegurado",
+      "quantity_note_es": "1 reptil y 14 aves observados; cero asegurados. Excluido de los totales de tráfico confirmado.",
+      "geographic_note_es": "Referencia de cabecera municipal INEGI; sin dirección pública ni ruta documentada.",
+      "card_text_es": "Profepa encontró 15 animales de procedencia legal en un comercio sin registro de exhibición comercial e impuso clausura parcial.",
+      "context_es": "[O] En comunicado del 01/12/2026 (n.º 737/2026), Profepa informó de una inspección a un comercio de Tapachula con un camaleón de velo (*Chamaeleo calyptratus*) y 14 pericos australianos (*Melopsittacus undulatus*) exhibidos con fines de comercialización. Los animales estaban en condiciones adecuadas y se acreditó su procedencia legal. El comercio no presentó la autorización o registro UMA/PIMVS exigido por Semarnat, por lo que se impuso clausura temporal parcial y se inició un procedimiento administrativo. No se precisó la fecha de inspección; el 01/12 es la fecha del comunicado. [I] La guía pública de Profepa de mayo de 2026 distingue la acreditación de procedencia de la autorización de manejo; la falta de registro comercial no prueba origen ilícito. [T] El camaleón figura en el Apéndice II CITES y tiene condición UICN LC (2012); el perico es LC y está expresamente excluido de los apéndices CITES. No se informó aseguramiento, venta consumada, contrabando internacional, comprador ni ruta. Registro de irregularidad administrativa, sin contar 15 incautaciones.",
+      "route_audit_note_es": "Referencia de cabecera municipal INEGI; sin dirección pública ni ruta documentada.",
+      "references_text_es": "[O] https://www.gob.mx/profepa/prensa/clausura-profepa-establecimiento-ilegal-que-resguarda-ejemplares-de-vida-silvestre-en-chiapas?state=published ; [O] https://diariodechiapas.com/ultima-hora/profepa-clausura-temporalmente-parte-de-un-establecimiento-comercial-en-tapachula/ ; [I] https://www.gob.mx/profepa/prensa/exhorta-profepa-a-actuar-con-responsabilidad-y-apego-a-la-legalidad-antes-de-adquirir-fauna-silvestre ; [T] https://cites.org/eng/app/appendices.php?gtranslate=ru ; [T] https://doi.org/10.2305/IUCN.UK.2012.RLTS.T176306A1437838.en ; [T] https://birdlife.org.au/bird-profiles/budgerigar/ ; [T] https://www.cms.int/sites/default/files/basic_page_documents/revised-appendices_cop15_e.pdf ; [T] https://www.inegi.org.mx/contenidos/productos/prod_serv/contenidos/espanol/bvinegi/productos/nueva_estruc/889463915768.pdf ; [T] https://www.nationalgeographic.com/animals/reptiles/facts/veiled-chameleon?sf241809520=1",
+      "occurred_at": null,
+      "occurred_at_precision": "unknown"
+    },
+    {
+      "id": "tgh-20261203-br-rj-marica-marmosets-whatsapp",
+      "tgh_record_id": "TG-H-20261203-BR-RJ-MARICA-MICOS-WHATSAPP-001",
+      "status": "VALIDATED",
+      "country": "Brasil",
+      "country_code": "BR",
+      "region": "Américas",
+      "event_date": "2026-12-03",
+      "event_end_date": null,
+      "event_date_precision": "day",
+      "publication_date": "2026-12-03",
+      "publication_date_precision": "day",
+      "date_role": "event_and_publication",
+      "coordinates": {
+        "lat": -22.919,
+        "lon": -42.819
+      },
+      "coordinate_precision": "municipality_generalized",
+      "georeference_method": "UNGEGN_IBGE_municipal_reference",
+      "is_exact_seizure_position": false,
+      "fauna_groups_aggregated": [
+        "Primatas"
+      ],
+      "modal_primary": "Oferta digital para venda ilegal de fauna",
+      "quantity_count": null,
+      "quantity_kind": "unknown",
+      "quantity_qualifier": "unknown",
+      "quantity_by_group": {},
+      "quantity_unassigned": 0,
+      "aggregate_operation": false,
+      "exclude_from_totals": false,
+      "trafficking_evidence_level": "POLICE_REPORTED_ONLINE_OFFER_AND_WILDLIFE_RECOVERY",
+      "route_audit_status": "NO_UNVERIFIED_ROUTE",
+      "source_label": "Notícia 1 / Polícia Civil RJ",
+      "source_url": "https://noticia1.com.br/res-pessoas-sao-levadas-a-delegacia-apos-denuncia-de-venda-de-micos-em-marica/",
+      "taxon_text": "Micos/saguis (primatas não identificados cientificamente; Callithrix spp. não confirmado)",
+      "localization_schema_version": 1,
+      "case_context_status": "PT_EN_ES_OSINT_REVIEWED",
+      "source_reconciliation_status": "TG_H_PUBLICATION_AUDIT_2026_12_16",
+      "ingestion_batch": "TG-H-2026-12-16-USER_PUBLICATION_APPROVED",
+      "image_url": null,
+      "image_source_url": null,
+      "image_status": "NOT_VALIDATED",
+      "species_conservation_review": {
+        "review_date": "2026-12-16",
+        "records": [
+          {
+            "id": "TG-H-20261203-BR-RJ-MARICA-MICOS-WHATSAPP-001",
+            "taxon": "Micos/saguis — primatas não identificados",
+            "quantity": "Número não divulgado",
+            "identification": "Vernacular; gênero/espécie não confirmados",
+            "iucn": "Indeterminável sem táxon",
+            "iucn_source": "https://www.iucnredlist.org/",
+            "cites": "Primates spp. em geral Apêndice II, com exceções I; enquadramento individual indeterminado",
+            "cites_source": "https://cites.org/eng/app/appendices.php?gtranslate=ru",
+            "cms": "Indeterminável sem táxon",
+            "cms_source": "https://www.cms.int/sites/default/files/basic_page_documents/revised-appendices_cop15_e.pdf",
+            "caveats": "Não atribuir gênero, espécie, categoria ou quantitativo à ocorrência."
+          }
+        ],
+        "policy": "Apply only substantiated taxonomic status; no inference of specimen origin, individual count, or trade from conservation listings."
+      },
+      "context_references": [
+        {
+          "id": "O",
+          "type": "case_source",
+          "label": "[O]",
+          "url": "https://noticia1.com.br/res-pessoas-sao-levadas-a-delegacia-apos-denuncia-de-venda-de-micos-em-marica/"
+        },
+        {
+          "id": "O",
+          "type": "case_source",
+          "label": "[O]",
+          "url": "https://maricainfo.com/meio-ambiente/policia-civil-resgata-animais-silvestres-mantidos-em-cativeiro-irregular-em-marica/"
+        },
+        {
+          "id": "S",
+          "type": "scientific_source",
+          "label": "[S]",
+          "url": "https://doi.org/10.1016/j.gecco.2026.e04427"
+        },
+        {
+          "id": "T",
+          "type": "technical_source",
+          "label": "[T]",
+          "url": "https://ungegn.un.org/dashboard/cities/details?id=3099"
+        },
+        {
+          "id": "T",
+          "type": "technical_source",
+          "label": "[T]",
+          "url": "https://cites.org/eng/app/appendices.php?gtranslate=ru"
+        }
+      ],
+      "context_evidence_audit": {
+        "review_date": "2026-12-16",
+        "categories_present": [
+          "O",
+          "S",
+          "T"
+        ],
+        "no_forced_references": true,
+        "no_route_inference": true,
+        "source_case_notes": "83 arquivos de abril/dezembro + 4 relacionados; nenhum registro de Maricá 03/12 nem correspondência semântica. Os relatos convergem em uma só investigação; três encaminhamentos à delegacia não são três casos.",
+        "canonical_manifest_count_before_publication": 1820,
+        "individual_records_reviewed": 87,
+        "trade_not_proven": false
+      },
+      "title_pt": "Polícia investiga oferta ilegal de micos pelo WhatsApp em Maricá",
+      "location_label_pt": "Maricá, Rio de Janeiro, Brasil",
+      "fauna_label_pt": "Primatas silvestres",
+      "taxon_text_pt": "Micos/saguis; espécie não divulgada",
+      "modal_label_pt": "Oferta digital para comercialização ilegal",
+      "quantity_label_pt": "Quantidade não divulgada",
+      "quantity_note_pt": "Número de animais desconhecido; não contar pessoas nem gaiolas.",
+      "geographic_note_pt": "Referência municipal IBGE/UNGEGN; dois bairros citados, sem localização exata nem rota comprovada.",
+      "card_text_pt": "Denúncia de oferta por WhatsApp levou policiais a micos mantidos em gaiola; quantidade não informada.",
+      "context_pt": "[O] Em 03/12/2026, a Polícia Civil (82ª DP) apurou denúncia de oferta de micos no status do WhatsApp em Maricá. Uma mulher, segundo relatos policiais reproduzidos pela imprensa, informou que divulgara anúncio a pedido de outra pessoa. Agentes encontraram primatas em cativeiro em São José do Imbassaí, sem alimentação/água adequadas segundo o relato; três pessoas foram encaminhadas à delegacia. A oferta investigada é indício concreto de comércio ilegal; não há confirmação de transação concluída, preço, compradores, fornecedor, espécie ou total de animais. As notícias referem-se à mesma diligência. [S] Morcatty et al. (2026) analisaram mercados legais e informais de primatas no Brasil e identificaram a prevalência da oferta ilegal em canais digitais no período estudado, oferecendo contexto para o monitoramento. A pesquisa não demonstra vínculo dos envolvidos com redes, nem permite extrapolar quantidades para este caso. [T] O nome popular mico/sagui não permite homologar *Callithrix* spp. nem categoria IUCN ou apêndice individual. CITES controla primatas em geral, com exceções no Apêndice I. Não há rota documentada.",
+      "route_audit_note_pt": "Referência municipal IBGE/UNGEGN; dois bairros citados, sem localização exata nem rota comprovada.",
+      "references_text_pt": "[O] https://noticia1.com.br/res-pessoas-sao-levadas-a-delegacia-apos-denuncia-de-venda-de-micos-em-marica/ ; [O] https://maricainfo.com/meio-ambiente/policia-civil-resgata-animais-silvestres-mantidos-em-cativeiro-irregular-em-marica/ ; [S] https://doi.org/10.1016/j.gecco.2026.e04427 ; [T] https://ungegn.un.org/dashboard/cities/details?id=3099 ; [T] https://cites.org/eng/app/appendices.php?gtranslate=ru",
+      "title_en": "Police investigate suspected illegal online marmoset offer in Maricá",
+      "location_label_en": "Maricá, Rio de Janeiro, Brazil",
+      "fauna_label_en": "Wild primates",
+      "taxon_text_en": "Marmosets/small monkeys; scientific species unreported",
+      "modal_label_en": "Suspected illegal online offer for sale",
+      "quantity_label_en": "Number not reported",
+      "quantity_note_en": "Animal count unknown; do not count persons or cages as specimens.",
+      "geographic_note_en": "General municipal IBGE/UNGEGN locator; reported neighborhoods do not establish a route.",
+      "card_text_en": "A WhatsApp sale report led police to caged small monkeys; number unreported.",
+      "context_en": "[O] On 3 December 2026 Civil Police (82nd precinct) investigated a tip about small monkeys being offered for sale through WhatsApp status messages in Maricá. According to police accounts reported locally, a woman said she had posted an offer on another person's behalf. Officers found captive primates in São José do Imbassaí in reported inadequate feeding and watering conditions; three people were taken to the police station. The alleged advertisement constitutes a concrete illegal-trade indicator; no completed transaction, price, buyers, supplier, species or total animal count was confirmed. The coverage describes one investigation. [S] Morcatty et al. (2026) compared legal and informal primate markets in Brazil, documenting the prominence of illegal digital offers during the study period. This contextualizes monitoring, not a connection to the persons involved or an estimate for this incident. [T] The vernacular marmoset/small monkey does not establish *Callithrix* spp. or species-level IUCN or CITES status; primates are generally CITES-listed, with Appendix I exceptions. No trafficking route was established.",
+      "route_audit_note_en": "General municipal IBGE/UNGEGN locator; reported neighborhoods do not establish a route.",
+      "references_text_en": "[O] https://noticia1.com.br/res-pessoas-sao-levadas-a-delegacia-apos-denuncia-de-venda-de-micos-em-marica/ ; [O] https://maricainfo.com/meio-ambiente/policia-civil-resgata-animais-silvestres-mantidos-em-cativeiro-irregular-em-marica/ ; [S] https://doi.org/10.1016/j.gecco.2026.e04427 ; [T] https://ungegn.un.org/dashboard/cities/details?id=3099 ; [T] https://cites.org/eng/app/appendices.php?gtranslate=ru",
+      "title_es": "Policía investiga presunta oferta ilegal de titíes por WhatsApp en Maricá",
+      "location_label_es": "Maricá, Río de Janeiro, Brasil",
+      "fauna_label_es": "Primates silvestres",
+      "taxon_text_es": "Titíes/saguis; especie científica no divulgada",
+      "modal_label_es": "Oferta digital presuntamente ilegal",
+      "quantity_label_es": "Cantidad no divulgada",
+      "quantity_note_es": "Cantidad de animales desconocida; no contar personas ni jaulas como especímenes.",
+      "geographic_note_es": "Referencia municipal IBGE/UNGEGN; los barrios no establecen un itinerario.",
+      "card_text_es": "Denuncia de oferta por WhatsApp llevó a la policía a primates enjaulados; cantidad no informada.",
+      "context_es": "[O] El 03/12/2026 la Policía Civil (82.ª comisaría) investigó una denuncia de oferta de pequeños primates mediante estados de WhatsApp en Maricá. Según los relatos policiales difundidos por medios locales, una mujer declaró haber publicado el anuncio por encargo de otra persona. En São José do Imbassaí se encontraron primates cautivos en condiciones inadecuadas de alimentación y agua según la información difundida; tres personas fueron llevadas a la comisaría. La oferta investigada constituye un indicio concreto de comercio ilegal; no se confirmaron transacción, precio, compradores, proveedores, especie ni número total. Las noticias describen una sola diligencia. [S] Morcatty et al. (2026) compararon los mercados legal e informal de primates en Brasil y documentaron el predominio de ofertas ilegales en canales digitales durante el estudio. Es contexto para el monitoreo, no prueba de vínculos ni estimación del caso. [T] El nombre común tití/sagui no permite confirmar *Callithrix* spp., ni una categoría UICN o apéndice por especie. Los primates están incluidos generalmente en CITES, con excepciones del Apéndice I. No hay ruta comprobada.",
+      "route_audit_note_es": "Referencia municipal IBGE/UNGEGN; los barrios no establecen un itinerario.",
+      "references_text_es": "[O] https://noticia1.com.br/res-pessoas-sao-levadas-a-delegacia-apos-denuncia-de-venda-de-micos-em-marica/ ; [O] https://maricainfo.com/meio-ambiente/policia-civil-resgata-animais-silvestres-mantidos-em-cativeiro-irregular-em-marica/ ; [S] https://doi.org/10.1016/j.gecco.2026.e04427 ; [T] https://ungegn.un.org/dashboard/cities/details?id=3099 ; [T] https://cites.org/eng/app/appendices.php?gtranslate=ru",
+      "occurred_at": "2026-12-03T00:00:00Z",
+      "occurred_at_precision": "day"
+    },
+    {
+      "id": "tgh-20261203-it-sardinia-villasimius-27-tortoises",
+      "tgh_record_id": "TG-H-20261203-EU-IT-SAR-VILLASIMIUS27TORTOISES-001",
+      "status": "VALIDATED",
+      "country": "Itália",
+      "country_code": "IT",
+      "region": "Europa",
+      "event_date": null,
+      "event_end_date": null,
+      "event_date_precision": "unknown",
+      "publication_date": "2026-12-03",
+      "publication_date_precision": "day",
+      "date_role": "publication_only_event_day_unconfirmed",
+      "coordinates": {
+        "lat": 39.1431,
+        "lon": 9.5186
+      },
+      "coordinate_precision": "municipality_generalized",
+      "georeference_method": "Getty_TGN_locality_reference",
+      "is_exact_seizure_position": false,
+      "fauna_groups_aggregated": [
+        "Répteis"
+      ],
+      "modal_primary": "Exploração econômica irregular de fauna em hotel",
+      "quantity_count": 27,
+      "quantity_kind": "animals",
+      "quantity_qualifier": "exact",
+      "quantity_by_group": {
+        "Répteis": 27
+      },
+      "quantity_unassigned": 0,
+      "aggregate_operation": false,
+      "exclude_from_totals": true,
+      "trafficking_evidence_level": "REPORTED_SEIZURE_CONFIRMED_UNREGISTERED_COMMERCIAL_EXHIBITION_NO_SALE",
+      "route_audit_status": "NO_UNVERIFIED_ROUTE",
+      "source_label": "ANSA / RAI / Carabinieri Forestali",
+      "source_url": "https://www.ansa.it/canale_lifestyle/notizie/pets/2026/12/03/testuggini-in-un-hotel-senza-autorizzazione-multa-da-10mila-euro_912121d8-a177-4fd1-ad0e-4490f468bd51.html",
+      "taxon_text": "27 Testudo hermanni e Testudo marginata, sem repartição por espécie",
+      "localization_schema_version": 1,
+      "case_context_status": "PT_EN_ES_OSINT_REVIEWED",
+      "source_reconciliation_status": "TG_H_PUBLICATION_AUDIT_2026_12_16",
+      "ingestion_batch": "TG-H-2026-12-16-USER_PUBLICATION_APPROVED",
+      "image_url": null,
+      "image_source_url": null,
+      "image_status": "NOT_VALIDATED",
+      "species_conservation_review": {
+        "review_date": "2026-12-16",
+        "records": [
+          {
+            "id": "TG-H-20261203-EU-IT-SAR-VILLASIMIUS27TORTOISES-001",
+            "taxon": "Tartaruga-de-Hermann — *Testudo hermanni*",
+            "quantity": "Parte de 27; fração desconhecida",
+            "identification": "Identificada por Carabinieri; fonte jornalística",
+            "iucn": "VU — IUCN global 2024 (Luiselli; substitui NT)",
+            "iucn_source": "https://iucn-tftsg.org/wp-content/uploads/file/ChelonianConservationNews/Chelonian_Conservation_News.3.Dec2025.pdf",
+            "cites": "Apêndice II; UE Anexo A",
+            "cites_source": "https://iucn-tftsg.org/wp-content/uploads/crm.10.checklist.atlas_.v10.2025.pdf",
+            "cms": "Não listado na versão CMS vigente 27/06/2026",
+            "cms_source": "https://www.cms.int/sites/default/files/basic_page_documents/revised-appendices_cop15_e.pdf",
+            "caveats": "Total combinado; fontes ANSA e RAI confirmam apreensão e destinação a Forestas; ausência de registro de exploração econômica não prova venda dos animais."
+          },
+          {
+            "id": "TG-H-20261203-EU-IT-SAR-VILLASIMIUS27TORTOISES-001",
+            "taxon": "Tartaruga-marginada — *Testudo marginata*",
+            "quantity": "Parte de 27; fração desconhecida",
+            "identification": "Identificada por Carabinieri; fonte jornalística",
+            "iucn": "LC — IUCN global 2024 (Luiselli)",
+            "iucn_source": "https://iucn-tftsg.org/wp-content/uploads/file/ChelonianConservationNews/Chelonian_Conservation_News.3.Dec2025.pdf",
+            "cites": "Apêndice II; UE Anexo A",
+            "cites_source": "https://iucn-tftsg.org/cbftt/species-accounts/testudo-marginata-122/",
+            "cms": "Não listado na versão CMS vigente 27/06/2026",
+            "cms_source": "https://www.cms.int/sites/default/files/basic_page_documents/revised-appendices_cop15_e.pdf",
+            "caveats": "Não computar 27 duas vezes; sem data operacional exata nem venda."
+          }
+        ],
+        "policy": "Apply only substantiated taxonomic status; no inference of specimen origin, individual count, or trade from conservation listings."
+      },
+      "context_references": [
+        {
+          "id": "O",
+          "type": "case_source",
+          "label": "[O]",
+          "url": "https://www.ansa.it/canale_lifestyle/notizie/pets/2026/12/03/testuggini-in-un-hotel-senza-autorizzazione-multa-da-10mila-euro_912121d8-a177-4fd1-ad0e-4490f468bd51.html"
+        },
+        {
+          "id": "O",
+          "type": "case_source",
+          "label": "[O]",
+          "url": "https://www.rainews.it/tgr/sardegna/articoli/2026/12/molta-da-10mila-euro-per-le-tartarughe-in-albergo-19044869-7cdf-4a1f-81b6-68760ffbc876.html"
+        },
+        {
+          "id": "O",
+          "type": "case_source",
+          "label": "[O]",
+          "url": "https://www.unionesarda.it/news-sardegna/provincia-cagliari/tartarughe-detenute-in-hotel-a-villasimius-stangata-da-10mila-euro-ta6yfwgh?amp=1"
+        },
+        {
+          "id": "I",
+          "type": "institutional_source",
+          "label": "[I]",
+          "url": "https://vkm.no/english/riskassessments/allpublications/internationaltradeintortoisesandtortoiseproductsimpactonwildpopulations.4.7b2efac418bcc35c66a19c8f.html"
+        },
+        {
+          "id": "T",
+          "type": "technical_source",
+          "label": "[T]",
+          "url": "https://iucn-tftsg.org/wp-content/uploads/file/ChelonianConservationNews/Chelonian_Conservation_News.3.Dec2025.pdf"
+        },
+        {
+          "id": "T",
+          "type": "technical_source",
+          "label": "[T]",
+          "url": "https://iucn-tftsg.org/wp-content/uploads/crm.10.checklist.atlas_.v10.2025.pdf"
+        },
+        {
+          "id": "T",
+          "type": "technical_source",
+          "label": "[T]",
+          "url": "https://iucn-tftsg.org/cbftt/species-accounts/testudo-marginata-122/"
+        },
+        {
+          "id": "T",
+          "type": "technical_source",
+          "label": "[T]",
+          "url": "https://www.cms.int/sites/default/files/basic_page_documents/revised-appendices_cop15_e.pdf"
+        },
+        {
+          "id": "T",
+          "type": "technical_source",
+          "label": "[T]",
+          "url": "https://www.getty.edu/vow/TGNFullDisplay?english=Y&find=&nation=&place=&subjectid=1047468"
+        }
+      ],
+      "context_evidence_audit": {
+        "review_date": "2026-12-16",
+        "categories_present": [
+          "O",
+          "I",
+          "T"
+        ],
+        "no_forced_references": true,
+        "no_route_inference": true,
+        "source_case_notes": "ANSA, RAI e Unione Sarda narram uma fiscalização e uma apreensão de 27 animais. Nenhum registro equivalente entre 87 arquivos examinados.",
+        "canonical_manifest_count_before_publication": 1820,
+        "individual_records_reviewed": 87,
+        "trade_not_proven": true
+      },
+      "title_pt": "Carabinieri apreendem 27 tartarugas em hotel por exploração econômica sem registro em Villasimius",
+      "location_label_pt": "Villasimius, Sardenha, Itália",
+      "fauna_label_pt": "Répteis — quelônios terrestres",
+      "taxon_text_pt": "*Testudo hermanni* e *Testudo marginata*",
+      "modal_label_pt": "Exposição econômica sem registro obrigatório",
+      "quantity_label_pt": "27 tartarugas apreendidas",
+      "quantity_note_pt": "27 total combinado, sem divisão por espécie; uso comercial irregular, sem venda de espécimes documentada.",
+      "geographic_note_pt": "Ponto aproximado da sede municipal; hotel não individualizado; nenhuma rota comprovada.",
+      "card_text_pt": "Fiscalização constatou 27 tartarugas protegidas expostas aos hóspedes sem registro exigido; animais sequestrados e destinados a Forestas.",
+      "context_pt": "[O] Em 03/12/2026, veículos italianos noticiaram fiscalização dos Carabinieri Forestali/Núcleo CITES em hotel de Villasimius. Foram encontradas 27 tartarugas de *Testudo hermanni* e *Testudo marginata* em recinto visível a hóspedes e em área de circulação. A autoridade qualificou a exposição como exploração econômica e sancionou o estabelecimento (EUR 10.000) pela ausência do registro obrigatório. ANSA e RAI informam expressamente que os animais foram apreendidos e destinados ao centro de recuperação de Forestas. As matérias referem-se ao mesmo episódio; a data exata da inspeção nos dias precedentes não foi informada. Não há prova de venda, aquisição ilegal, compradores ou rota. [I] A avaliação do comitê científico norueguês (VKM, 2024) sobre comércio de Testudinidae exemplifica a necessidade de distinguir risco populacional, origem e autorização, sem provar a proveniência dos exemplares. [T] *T. hermanni* é VU na avaliação global IUCN de 2024, que substitui NT, e *T. marginata* é LC (2024); ambas CITES II (não confundir com Anexo A da UE). O total de 27 não pode ser fracionado por espécie. Registro de uso econômico irregular, sem atribuí-lo a venda de animais ou ao núcleo de tráfico comercial confirmado.",
+      "route_audit_note_pt": "Ponto aproximado da sede municipal; hotel não individualizado; nenhuma rota comprovada.",
+      "references_text_pt": "[O] https://www.ansa.it/canale_lifestyle/notizie/pets/2026/12/03/testuggini-in-un-hotel-senza-autorizzazione-multa-da-10mila-euro_912121d8-a177-4fd1-ad0e-4490f468bd51.html ; [O] https://www.rainews.it/tgr/sardegna/articoli/2026/12/molta-da-10mila-euro-per-le-tartarughe-in-albergo-19044869-7cdf-4a1f-81b6-68760ffbc876.html ; [O] https://www.unionesarda.it/news-sardegna/provincia-cagliari/tartarughe-detenute-in-hotel-a-villasimius-stangata-da-10mila-euro-ta6yfwgh?amp=1 ; [I] https://vkm.no/english/riskassessments/allpublications/internationaltradeintortoisesandtortoiseproductsimpactonwildpopulations.4.7b2efac418bcc35c66a19c8f.html ; [T] https://iucn-tftsg.org/wp-content/uploads/file/ChelonianConservationNews/Chelonian_Conservation_News.3.Dec2025.pdf ; [T] https://iucn-tftsg.org/wp-content/uploads/crm.10.checklist.atlas_.v10.2025.pdf ; [T] https://iucn-tftsg.org/cbftt/species-accounts/testudo-marginata-122/ ; [T] https://www.cms.int/sites/default/files/basic_page_documents/revised-appendices_cop15_e.pdf ; [T] https://www.getty.edu/vow/TGNFullDisplay?english=Y&find=&nation=&place=&subjectid=1047468",
+      "title_en": "Carabinieri seize 27 tortoises from a Villasimius hotel over unregistered economic use",
+      "location_label_en": "Villasimius, Sardinia, Italy",
+      "fauna_label_en": "Reptiles — terrestrial tortoises",
+      "taxon_text_en": "*Testudo hermanni* and *Testudo marginata*",
+      "modal_label_en": "Unregistered commercial exhibition",
+      "quantity_label_en": "27 tortoises seized",
+      "quantity_note_en": "27 combined, no species breakdown; unauthorized commercial use, no documented animal sale.",
+      "geographic_note_en": "Approximate municipal reference, unnamed hotel; no proven route.",
+      "card_text_en": "Officers found 27 protected tortoises displayed to guests without required registration; animals seized and transferred to Forestas.",
+      "context_en": "[O] On 3 December 2026 Italian media reported a Forest Carabinieri/CITES inspection at a Villasimius hotel. Officers found 27 tortoises belonging to *Testudo hermanni* and *Testudo marginata* in an enclosure visible along guest circulation areas. Authorities characterized the display as economic exploitation and imposed a EUR 10,000 penalty because the required register was missing. ANSA and RAI explicitly reported the animals were seized and entrusted to Forestas's wildlife recovery center. The reports concern the same inspection; the precise day in the preceding days was not published. No specimen sale, unlawful acquisition, buyer or route was documented. [I] VKM's 2024 scientific risk assessment of trade in Testudinidae illustrates the distinction between population risk, provenance and permits but does not identify the origin of these animals. [T] *T. hermanni* is globally VU in the 2024 IUCN assessment, superseding NT, and *T. marginata* is LC (2024). Both are CITES Appendix II, not to be confused with EU Annex A. The combined 27 cannot be split by species. Record unauthorized economic use, not a proven wildlife-sale event.",
+      "route_audit_note_en": "Approximate municipal reference, unnamed hotel; no proven route.",
+      "references_text_en": "[O] https://www.ansa.it/canale_lifestyle/notizie/pets/2026/12/03/testuggini-in-un-hotel-senza-autorizzazione-multa-da-10mila-euro_912121d8-a177-4fd1-ad0e-4490f468bd51.html ; [O] https://www.rainews.it/tgr/sardegna/articoli/2026/12/molta-da-10mila-euro-per-le-tartarughe-in-albergo-19044869-7cdf-4a1f-81b6-68760ffbc876.html ; [O] https://www.unionesarda.it/news-sardegna/provincia-cagliari/tartarughe-detenute-in-hotel-a-villasimius-stangata-da-10mila-euro-ta6yfwgh?amp=1 ; [I] https://vkm.no/english/riskassessments/allpublications/internationaltradeintortoisesandtortoiseproductsimpactonwildpopulations.4.7b2efac418bcc35c66a19c8f.html ; [T] https://iucn-tftsg.org/wp-content/uploads/file/ChelonianConservationNews/Chelonian_Conservation_News.3.Dec2025.pdf ; [T] https://iucn-tftsg.org/wp-content/uploads/crm.10.checklist.atlas_.v10.2025.pdf ; [T] https://iucn-tftsg.org/cbftt/species-accounts/testudo-marginata-122/ ; [T] https://www.cms.int/sites/default/files/basic_page_documents/revised-appendices_cop15_e.pdf ; [T] https://www.getty.edu/vow/TGNFullDisplay?english=Y&find=&nation=&place=&subjectid=1047468",
+      "title_es": "Carabineros incautan 27 tortugas en hotel por aprovechamiento económico sin registro en Villasimius",
+      "location_label_es": "Villasimius, Cerdeña, Italia",
+      "fauna_label_es": "Reptiles — tortugas terrestres",
+      "taxon_text_es": "*Testudo hermanni* y *Testudo marginata*",
+      "modal_label_es": "Exhibición comercial sin registro obligatorio",
+      "quantity_label_es": "27 tortugas incautadas",
+      "quantity_note_es": "27 total combinado, sin desglose por especie; explotación comercial irregular, sin venta documentada.",
+      "geographic_note_es": "Referencia aproximada municipal; hotel no individualizado, sin ruta comprobada.",
+      "card_text_es": "Fiscalización encontró 27 tortugas expuestas a huéspedes sin registro exigido; animales incautados y trasladados a Forestas.",
+      "context_es": "[O] El 03/12/2026 medios italianos informaron de una inspección de los Carabinieri Forestales/Núcleo CITES en hotel de Villasimius. Encontraron 27 tortugas de *Testudo hermanni* y *Testudo marginata* en un recinto visible al paso de huéspedes. La autoridad calificó la exposición como aprovechamiento económico e impuso una multa de EUR 10.000 por falta del registro obligatorio. ANSA y RAI informan expresamente que los animales fueron incautados y entregados al centro de recuperación de Forestas. Las publicaciones describen una única inspección de días previos cuya fecha exacta no se divulgó. No se documentó venta, adquisición ilegal, comprador ni ruta. [I] La evaluación de VKM de 2024 sobre comercio de Testudinidae ilustra la diferencia entre riesgo poblacional, procedencia y autorización, sin establecer el origen de los animales. [T] *T. hermanni* es VU en la evaluación UICN global de 2024 (sustituye NT) y *T. marginata* es LC (2024). Ambas figuran en CITES II, distinto del Anexo A de la UE. Los 27 no se pueden desglosar por especie. Registro de explotación económica irregular, no de venta de animales confirmada.",
+      "route_audit_note_es": "Referencia aproximada municipal; hotel no individualizado, sin ruta comprobada.",
+      "references_text_es": "[O] https://www.ansa.it/canale_lifestyle/notizie/pets/2026/12/03/testuggini-in-un-hotel-senza-autorizzazione-multa-da-10mila-euro_912121d8-a177-4fd1-ad0e-4490f468bd51.html ; [O] https://www.rainews.it/tgr/sardegna/articoli/2026/12/molta-da-10mila-euro-per-le-tartarughe-in-albergo-19044869-7cdf-4a1f-81b6-68760ffbc876.html ; [O] https://www.unionesarda.it/news-sardegna/provincia-cagliari/tartarughe-detenute-in-hotel-a-villasimius-stangata-da-10mila-euro-ta6yfwgh?amp=1 ; [I] https://vkm.no/english/riskassessments/allpublications/internationaltradeintortoisesandtortoiseproductsimpactonwildpopulations.4.7b2efac418bcc35c66a19c8f.html ; [T] https://iucn-tftsg.org/wp-content/uploads/file/ChelonianConservationNews/Chelonian_Conservation_News.3.Dec2025.pdf ; [T] https://iucn-tftsg.org/wp-content/uploads/crm.10.checklist.atlas_.v10.2025.pdf ; [T] https://iucn-tftsg.org/cbftt/species-accounts/testudo-marginata-122/ ; [T] https://www.cms.int/sites/default/files/basic_page_documents/revised-appendices_cop15_e.pdf ; [T] https://www.getty.edu/vow/TGNFullDisplay?english=Y&find=&nation=&place=&subjectid=1047468",
+      "occurred_at": null,
+      "occurred_at_precision": "unknown"
     }
   ]
 }
