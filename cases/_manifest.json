@@ -2,7 +2,7 @@
   "store_schema": 1,
   "source_file": "cases.json",
   "source_sha256": "a55bb9b4069ee6071a859cc47f4ee410a4c8325eac53ba5937b24af433f1d349",
-  "record_count": 1820,
+  "record_count": 1825,
   "top_level": "object",
   "records_key": "cases",
   "passthrough": {
@@ -2360,7 +2360,12 @@
     "2026/12/tgh-20261204-br-mg-juiz-de-fora-10-trinca-ferros.json",
     "2026/12/tgh-20261205-hk-lo-wu-600g-rat-snake-meat.json",
     "2026/12/tgh-20261206-br-pe-recife-carpina-470-birds.json",
-    "2026/04/tgh-20260419-br-sp-guarulhos-1250kg-shrimp.json"
+    "2026/04/tgh-20260419-br-sp-guarulhos-1250kg-shrimp.json",
+    "2026/04/tgh-202604-au-wa-baldivis-two-emerald-tree-monitors.json",
+    "2026/04/tgh-20260402-br-sp-litoral-norte-decapoda-1500kg.json",
+    "2026/12/tgh-20261201-mx-chiapas-tapachula-unlicensed-pet-shop.json",
+    "2026/12/tgh-20261203-br-rj-marica-marmosets-whatsapp.json",
+    "2026/12/tgh-20261203-it-sardinia-villasimius-27-tortoises.json"
   ],
-  "compiled_sha256": "42a0f8b7e5cdcc576f4de5dd12a1c560159985f575bf5da8ac7c4148b5066db9"
+  "compiled_sha256": "b78e67bc96bde88489a4aed545b7f82687d5a8cff59b3a054daeb8f724e1c03a"
 }
