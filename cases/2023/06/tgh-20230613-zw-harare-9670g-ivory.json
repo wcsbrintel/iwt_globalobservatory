@@ -1,0 +1,147 @@
+{
+  "id": "tgh-20230613-zw-harare-9670g-ivory",
+  "tgh_record_id": "TG-H-20261201-ZW-SUPREME-IVORY9670G-APPEAL-001",
+  "status": "VALIDATED",
+  "country": "Zimbábue",
+  "country_code": "ZW",
+  "region": "África",
+  "event_date": "2023-06-13",
+  "event_end_date": null,
+  "event_date_precision": "day",
+  "publication_date": "2026-12-01",
+  "publication_date_precision": "day",
+  "date_role": "event_and_later_publication",
+  "coordinates": {
+    "lat": -17.803225,
+    "lon": 31.027052
+  },
+  "coordinate_precision": "city_generalized",
+  "georeference_method": "documented_generalized_reference",
+  "is_exact_seizure_position": false,
+  "fauna_groups_aggregated": [
+    "Mamíferos"
+  ],
+  "modal_primary": "Posse ilícita de marfim; busca de compradores alegada",
+  "quantity_count": null,
+  "quantity_kind": "product_mass_kg",
+  "quantity_qualifier": "exact",
+  "quantity_by_group": {},
+  "quantity_unassigned": 0,
+  "aggregate_operation": false,
+  "exclude_from_totals": true,
+  "trafficking_evidence_level": "ILLEGAL_IVORY_POSSESSION_CONVICTED_ALLEGED_SEARCH_FOR_BUYERS",
+  "route_audit_status": "NO_UNVERIFIED_ROUTE",
+  "source_label": "NewZimbabwe (decisão judicial)",
+  "source_url": "https://www.newzimbabwe.com/supreme-court-upholds-convicts-nine-year-jail-term-over-9-67kg-ivory-possession/",
+  "taxon_text": "Marfim de elefante, espécie e população não confirmadas",
+  "localization_schema_version": 1,
+  "case_context_status": "PT_EN_ES_OSINT_REVIEWED",
+  "source_reconciliation_status": "TG_H_PUBLICATION_AUDIT_2026_12_16",
+  "ingestion_batch": "TG-H-2026-12-16-REMAINING-USER_APPROVED",
+  "image_url": null,
+  "image_source_url": null,
+  "image_status": "NOT_VALIDATED",
+  "species_conservation_review": {
+    "review_date": "2026-12-16",
+    "records": [
+      {
+        "id": "TG-H-20261201-ZW-SUPREME-IVORY9670G-APPEAL-001",
+        "taxon": "Marfim de elefante — espécie e população não confirmadas",
+        "quantity": "62 peças, 9,67 kg em 13/06/2023",
+        "identification": "Não informado táxon ou origem do lote",
+        "iucn": "Indeterminável por espécie; nenhuma atribuição de categoria ao material",
+        "iucn_source": "https://iucn.org/news/species/202103/african-elephant-species-now-endangered-and-critically-endangered-iucn-red-list?language=en",
+        "cites": "Indeterminável por população (CITES I/II com anotações conforme táxon e população)",
+        "cites_source": "https://cites.org/eng/prog/terrestrial_fauna/elephants",
+        "cms": "Indeterminável para o material",
+        "cms_source": "https://www.cms.int/sites/default/files/basic_page_documents/revised-appendices_cop15_e.pdf",
+        "caveats": "62 peças compõem o peso; nenhuma apreensão nova em 2026. Local de apreensão não prova origem biológica."
+      }
+    ],
+    "policy": "Only substantiated identification; no inference of origin or status."
+  },
+  "context_references": [
+    {
+      "id": "O",
+      "type": "case_source",
+      "label": "[O]",
+      "url": "https://www.newzimbabwe.com/supreme-court-upholds-convicts-nine-year-jail-term-over-9-67kg-ivory-possession/"
+    },
+    {
+      "id": "T",
+      "type": "technical_source",
+      "label": "[T]",
+      "url": "https://ungegn.un.org/dashboard/cities/details?id=34"
+    },
+    {
+      "id": "T",
+      "type": "technical_source",
+      "label": "[T]",
+      "url": "https://cites.org/eng/prog/terrestrial_fauna/elephants"
+    },
+    {
+      "id": "T",
+      "type": "technical_source",
+      "label": "[T]",
+      "url": "https://www.cms.int/sites/default/files/basic_page_documents/revised-appendices_cop15_e.pdf"
+    },
+    {
+      "id": "T",
+      "type": "technical_source",
+      "label": "[T]",
+      "url": "https://cites.org/eng/app/appendices.php"
+    }
+  ],
+  "context_evidence_audit": {
+    "review_date": "2026-12-16",
+    "categories_present": [
+      "O",
+      "T"
+    ],
+    "no_forced_references": true,
+    "no_route_inference": true,
+    "source_case_notes": "Manifesto com 1.825 caminhos e 273 arquivos pertinentes examinados (abril, dezembro, maio/2026, 2022–2023, fevereiro/2024 e termos correlatos). Nenhuma correspondência identificada; datas e quantidades com ressalvas.",
+    "canonical_manifest_count_before_publication": 1825,
+    "individual_records_reviewed": 273,
+    "trade_not_proven": true
+  },
+  "historical_event": true,
+  "quantity_mass_kg": 9.67,
+  "quantity_parts_count": 62,
+  "title_pt": "Apreensão histórica de 62 peças de marfim em Harare e apelação rejeitada",
+  "location_label_pt": "Harare, Zimbábue",
+  "fauna_label_pt": "Mamíferos",
+  "taxon_text_pt": "Marfim de elefante, espécie e população não confirmadas",
+  "modal_label_pt": "Posse ilícita de marfim; busca de compradores alegada",
+  "quantity_label_pt": "9,67 kg de marfim (62 peças) em 2023",
+  "quantity_note_pt": "62 peças compõem o peso; nenhuma apreensão nova em 2026.",
+  "geographic_note_pt": "Referência urbana UNGEGN; não ponto exato da abordagem.",
+  "card_text_pt": "Apreensão histórica de 62 peças de marfim em Harare e apelação rejeitada. 9,67 kg de marfim (62 peças) em 2023.",
+  "context_pt": "[O] Segundo reportagem de 01/12/2026 sobre decisão da Suprema Corte, a polícia apreendeu 62 peças de marfim somando 9,67 kg em veículo em Harare, em 13/06/2023, após informação de que dois homens procuravam compradores. A condenação por posse ilícita foi mantida; não houve nova apreensão em 2026 nem venda comprovada. [T] A espécie e população de origem não foram identificadas; não atribuir apêndice individual ou número de elefantes. A data é a do flagrante histórico, distinta da notícia da apelação. ",
+  "route_audit_note_pt": "Nenhuma rota documentada.",
+  "references_text_pt": "[O] https://www.newzimbabwe.com/supreme-court-upholds-convicts-nine-year-jail-term-over-9-67kg-ivory-possession/ ; [T] https://ungegn.un.org/dashboard/cities/details?id=34 ; [T] https://cites.org/eng/prog/terrestrial_fauna/elephants ; [T] https://www.cms.int/sites/default/files/basic_page_documents/revised-appendices_cop15_e.pdf ; [T] https://cites.org/eng/app/appendices.php",
+  "title_en": "Historical seizure of 62 ivory pieces in Harare and dismissed appeal",
+  "location_label_en": "Harare, Zimbabwe",
+  "fauna_label_en": "Mammals",
+  "taxon_text_en": "Elephant ivory, species and population unconfirmed",
+  "modal_label_en": "Illegal ivory possession; alleged search for buyers",
+  "quantity_label_en": "9.67 kg of ivory (62 pieces) in 2023",
+  "quantity_note_en": "62 pieces comprise this weight; no new seizure in 2026.",
+  "geographic_note_en": "UNGEGN city reference, not the exact interception point.",
+  "card_text_en": "Historical seizure of 62 ivory pieces in Harare and dismissed appeal. 9.67 kg of ivory (62 pieces) in 2023.",
+  "context_en": "[O] A 1 December 2026 report on the Supreme Court ruling states that police recovered 62 ivory pieces weighing 9.67 kg from a vehicle in Harare on 13 June 2023, after information that two men were seeking buyers. The unlawful-possession conviction was upheld; no new seizure in 2026 or completed sale was established. [T] Species and origin population are unknown; do not assign an individual Appendix or number of elephants. The date is the historical seizure, not the appeal report. ",
+  "route_audit_note_en": "No documented route.",
+  "references_text_en": "[O] https://www.newzimbabwe.com/supreme-court-upholds-convicts-nine-year-jail-term-over-9-67kg-ivory-possession/ ; [T] https://ungegn.un.org/dashboard/cities/details?id=34 ; [T] https://cites.org/eng/prog/terrestrial_fauna/elephants ; [T] https://www.cms.int/sites/default/files/basic_page_documents/revised-appendices_cop15_e.pdf ; [T] https://cites.org/eng/app/appendices.php",
+  "title_es": "Incautación histórica de 62 piezas de marfil en Harare y apelación rechazada",
+  "location_label_es": "Harare, Zimbabue",
+  "fauna_label_es": "Mamíferos",
+  "taxon_text_es": "Marfil de elefante, especie y población no confirmadas",
+  "modal_label_es": "Posesión ilícita de marfil; presunta búsqueda de compradores",
+  "quantity_label_es": "9,67 kg de marfil (62 piezas) en 2023",
+  "quantity_note_es": "62 piezas componen el peso; sin nueva incautación en 2026.",
+  "geographic_note_es": "Referencia urbana UNGEGN, no punto exacto de intervención.",
+  "card_text_es": "Incautación histórica de 62 piezas de marfil en Harare y apelación rechazada. 9,67 kg de marfil (62 piezas) en 2023.",
+  "context_es": "[O] Según noticia del 01/12/2026 sobre fallo de la Corte Suprema, la policía recuperó 62 piezas de marfil de 9,67 kg en un vehículo en Harare el 13/06/2023, tras información de que dos hombres buscaban compradores. Se mantuvo la condena por posesión ilícita; sin nueva incautación en 2026 ni venta acreditada. [T] No se identificaron especie ni población de origen; no asignar apéndice individual ni número de elefantes. Fecha del hecho histórico, no de la noticia de apelación. ",
+  "route_audit_note_es": "Sin ruta documentada.",
+  "references_text_es": "[O] https://www.newzimbabwe.com/supreme-court-upholds-convicts-nine-year-jail-term-over-9-67kg-ivory-possession/ ; [T] https://ungegn.un.org/dashboard/cities/details?id=34 ; [T] https://cites.org/eng/prog/terrestrial_fauna/elephants ; [T] https://www.cms.int/sites/default/files/basic_page_documents/revised-appendices_cop15_e.pdf ; [T] https://cites.org/eng/app/appendices.php"
+}
