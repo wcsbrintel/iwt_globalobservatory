@@ -1,0 +1,145 @@
+{
+  "id": "tgh-20261203-br-rj-marica-marmosets-whatsapp",
+  "tgh_record_id": "TG-H-20261203-BR-RJ-MARICA-MICOS-WHATSAPP-001",
+  "status": "VALIDATED",
+  "country": "Brasil",
+  "country_code": "BR",
+  "region": "Américas",
+  "event_date": "2026-12-03",
+  "event_end_date": null,
+  "event_date_precision": "day",
+  "publication_date": "2026-12-03",
+  "publication_date_precision": "day",
+  "date_role": "event_and_publication",
+  "coordinates": {
+    "lat": -22.919,
+    "lon": -42.819
+  },
+  "coordinate_precision": "municipality_generalized",
+  "georeference_method": "UNGEGN_IBGE_municipal_reference",
+  "is_exact_seizure_position": false,
+  "fauna_groups_aggregated": [
+    "Primatas"
+  ],
+  "modal_primary": "Oferta digital para venda ilegal de fauna",
+  "quantity_count": null,
+  "quantity_kind": "unknown",
+  "quantity_qualifier": "unknown",
+  "quantity_by_group": {},
+  "quantity_unassigned": 0,
+  "aggregate_operation": false,
+  "exclude_from_totals": false,
+  "trafficking_evidence_level": "POLICE_REPORTED_ONLINE_OFFER_AND_WILDLIFE_RECOVERY",
+  "route_audit_status": "NO_UNVERIFIED_ROUTE",
+  "source_label": "Notícia 1 / Polícia Civil RJ",
+  "source_url": "https://noticia1.com.br/res-pessoas-sao-levadas-a-delegacia-apos-denuncia-de-venda-de-micos-em-marica/",
+  "taxon_text": "Micos/saguis (primatas não identificados cientificamente; Callithrix spp. não confirmado)",
+  "localization_schema_version": 1,
+  "case_context_status": "PT_EN_ES_OSINT_REVIEWED",
+  "source_reconciliation_status": "TG_H_PUBLICATION_AUDIT_2026_12_16",
+  "ingestion_batch": "TG-H-2026-12-16-USER_PUBLICATION_APPROVED",
+  "image_url": null,
+  "image_source_url": null,
+  "image_status": "NOT_VALIDATED",
+  "species_conservation_review": {
+    "review_date": "2026-12-16",
+    "records": [
+      {
+        "id": "TG-H-20261203-BR-RJ-MARICA-MICOS-WHATSAPP-001",
+        "taxon": "Micos/saguis — primatas não identificados",
+        "quantity": "Número não divulgado",
+        "identification": "Vernacular; gênero/espécie não confirmados",
+        "iucn": "Indeterminável sem táxon",
+        "iucn_source": "https://www.iucnredlist.org/",
+        "cites": "Primates spp. em geral Apêndice II, com exceções I; enquadramento individual indeterminado",
+        "cites_source": "https://cites.org/eng/app/appendices.php?gtranslate=ru",
+        "cms": "Indeterminável sem táxon",
+        "cms_source": "https://www.cms.int/sites/default/files/basic_page_documents/revised-appendices_cop15_e.pdf",
+        "caveats": "Não atribuir gênero, espécie, categoria ou quantitativo à ocorrência."
+      }
+    ],
+    "policy": "Apply only substantiated taxonomic status; no inference of specimen origin, individual count, or trade from conservation listings."
+  },
+  "context_references": [
+    {
+      "id": "O",
+      "type": "case_source",
+      "label": "[O]",
+      "url": "https://noticia1.com.br/res-pessoas-sao-levadas-a-delegacia-apos-denuncia-de-venda-de-micos-em-marica/"
+    },
+    {
+      "id": "O",
+      "type": "case_source",
+      "label": "[O]",
+      "url": "https://maricainfo.com/meio-ambiente/policia-civil-resgata-animais-silvestres-mantidos-em-cativeiro-irregular-em-marica/"
+    },
+    {
+      "id": "S",
+      "type": "scientific_source",
+      "label": "[S]",
+      "url": "https://doi.org/10.1016/j.gecco.2026.e04427"
+    },
+    {
+      "id": "T",
+      "type": "technical_source",
+      "label": "[T]",
+      "url": "https://ungegn.un.org/dashboard/cities/details?id=3099"
+    },
+    {
+      "id": "T",
+      "type": "technical_source",
+      "label": "[T]",
+      "url": "https://cites.org/eng/app/appendices.php?gtranslate=ru"
+    }
+  ],
+  "context_evidence_audit": {
+    "review_date": "2026-12-16",
+    "categories_present": [
+      "O",
+      "S",
+      "T"
+    ],
+    "no_forced_references": true,
+    "no_route_inference": true,
+    "source_case_notes": "83 arquivos de abril/dezembro + 4 relacionados; nenhum registro de Maricá 03/12 nem correspondência semântica. Os relatos convergem em uma só investigação; três encaminhamentos à delegacia não são três casos.",
+    "canonical_manifest_count_before_publication": 1820,
+    "individual_records_reviewed": 87,
+    "trade_not_proven": false
+  },
+  "title_pt": "Polícia investiga oferta ilegal de micos pelo WhatsApp em Maricá",
+  "location_label_pt": "Maricá, Rio de Janeiro, Brasil",
+  "fauna_label_pt": "Primatas silvestres",
+  "taxon_text_pt": "Micos/saguis; espécie não divulgada",
+  "modal_label_pt": "Oferta digital para comercialização ilegal",
+  "quantity_label_pt": "Quantidade não divulgada",
+  "quantity_note_pt": "Número de animais desconhecido; não contar pessoas nem gaiolas.",
+  "geographic_note_pt": "Referência municipal IBGE/UNGEGN; dois bairros citados, sem localização exata nem rota comprovada.",
+  "card_text_pt": "Denúncia de oferta por WhatsApp levou policiais a micos mantidos em gaiola; quantidade não informada.",
+  "context_pt": "[O] Em 03/12/2026, a Polícia Civil (82ª DP) apurou denúncia de oferta de micos no status do WhatsApp em Maricá. Uma mulher, segundo relatos policiais reproduzidos pela imprensa, informou que divulgara anúncio a pedido de outra pessoa. Agentes encontraram primatas em cativeiro em São José do Imbassaí, sem alimentação/água adequadas segundo o relato; três pessoas foram encaminhadas à delegacia. A oferta investigada é indício concreto de comércio ilegal; não há confirmação de transação concluída, preço, compradores, fornecedor, espécie ou total de animais. As notícias referem-se à mesma diligência. [S] Morcatty et al. (2026) analisaram mercados legais e informais de primatas no Brasil e identificaram a prevalência da oferta ilegal em canais digitais no período estudado, oferecendo contexto para o monitoramento. A pesquisa não demonstra vínculo dos envolvidos com redes, nem permite extrapolar quantidades para este caso. [T] O nome popular mico/sagui não permite homologar *Callithrix* spp. nem categoria IUCN ou apêndice individual. CITES controla primatas em geral, com exceções no Apêndice I. Não há rota documentada.",
+  "route_audit_note_pt": "Referência municipal IBGE/UNGEGN; dois bairros citados, sem localização exata nem rota comprovada.",
+  "references_text_pt": "[O] https://noticia1.com.br/res-pessoas-sao-levadas-a-delegacia-apos-denuncia-de-venda-de-micos-em-marica/ ; [O] https://maricainfo.com/meio-ambiente/policia-civil-resgata-animais-silvestres-mantidos-em-cativeiro-irregular-em-marica/ ; [S] https://doi.org/10.1016/j.gecco.2026.e04427 ; [T] https://ungegn.un.org/dashboard/cities/details?id=3099 ; [T] https://cites.org/eng/app/appendices.php?gtranslate=ru",
+  "title_en": "Police investigate suspected illegal online marmoset offer in Maricá",
+  "location_label_en": "Maricá, Rio de Janeiro, Brazil",
+  "fauna_label_en": "Wild primates",
+  "taxon_text_en": "Marmosets/small monkeys; scientific species unreported",
+  "modal_label_en": "Suspected illegal online offer for sale",
+  "quantity_label_en": "Number not reported",
+  "quantity_note_en": "Animal count unknown; do not count persons or cages as specimens.",
+  "geographic_note_en": "General municipal IBGE/UNGEGN locator; reported neighborhoods do not establish a route.",
+  "card_text_en": "A WhatsApp sale report led police to caged small monkeys; number unreported.",
+  "context_en": "[O] On 3 December 2026 Civil Police (82nd precinct) investigated a tip about small monkeys being offered for sale through WhatsApp status messages in Maricá. According to police accounts reported locally, a woman said she had posted an offer on another person's behalf. Officers found captive primates in São José do Imbassaí in reported inadequate feeding and watering conditions; three people were taken to the police station. The alleged advertisement constitutes a concrete illegal-trade indicator; no completed transaction, price, buyers, supplier, species or total animal count was confirmed. The coverage describes one investigation. [S] Morcatty et al. (2026) compared legal and informal primate markets in Brazil, documenting the prominence of illegal digital offers during the study period. This contextualizes monitoring, not a connection to the persons involved or an estimate for this incident. [T] The vernacular marmoset/small monkey does not establish *Callithrix* spp. or species-level IUCN or CITES status; primates are generally CITES-listed, with Appendix I exceptions. No trafficking route was established.",
+  "route_audit_note_en": "General municipal IBGE/UNGEGN locator; reported neighborhoods do not establish a route.",
+  "references_text_en": "[O] https://noticia1.com.br/res-pessoas-sao-levadas-a-delegacia-apos-denuncia-de-venda-de-micos-em-marica/ ; [O] https://maricainfo.com/meio-ambiente/policia-civil-resgata-animais-silvestres-mantidos-em-cativeiro-irregular-em-marica/ ; [S] https://doi.org/10.1016/j.gecco.2026.e04427 ; [T] https://ungegn.un.org/dashboard/cities/details?id=3099 ; [T] https://cites.org/eng/app/appendices.php?gtranslate=ru",
+  "title_es": "Policía investiga presunta oferta ilegal de titíes por WhatsApp en Maricá",
+  "location_label_es": "Maricá, Río de Janeiro, Brasil",
+  "fauna_label_es": "Primates silvestres",
+  "taxon_text_es": "Titíes/saguis; especie científica no divulgada",
+  "modal_label_es": "Oferta digital presuntamente ilegal",
+  "quantity_label_es": "Cantidad no divulgada",
+  "quantity_note_es": "Cantidad de animales desconocida; no contar personas ni jaulas como especímenes.",
+  "geographic_note_es": "Referencia municipal IBGE/UNGEGN; los barrios no establecen un itinerario.",
+  "card_text_es": "Denuncia de oferta por WhatsApp llevó a la policía a primates enjaulados; cantidad no informada.",
+  "context_es": "[O] El 03/12/2026 la Policía Civil (82.ª comisaría) investigó una denuncia de oferta de pequeños primates mediante estados de WhatsApp en Maricá. Según los relatos policiales difundidos por medios locales, una mujer declaró haber publicado el anuncio por encargo de otra persona. En São José do Imbassaí se encontraron primates cautivos en condiciones inadecuadas de alimentación y agua según la información difundida; tres personas fueron llevadas a la comisaría. La oferta investigada constituye un indicio concreto de comercio ilegal; no se confirmaron transacción, precio, compradores, proveedores, especie ni número total. Las noticias describen una sola diligencia. [S] Morcatty et al. (2026) compararon los mercados legal e informal de primates en Brasil y documentaron el predominio de ofertas ilegales en canales digitales durante el estudio. Es contexto para el monitoreo, no prueba de vínculos ni estimación del caso. [T] El nombre común tití/sagui no permite confirmar *Callithrix* spp., ni una categoría UICN o apéndice por especie. Los primates están incluidos generalmente en CITES, con excepciones del Apéndice I. No hay ruta comprobada.",
+  "route_audit_note_es": "Referencia municipal IBGE/UNGEGN; los barrios no establecen un itinerario.",
+  "references_text_es": "[O] https://noticia1.com.br/res-pessoas-sao-levadas-a-delegacia-apos-denuncia-de-venda-de-micos-em-marica/ ; [O] https://maricainfo.com/meio-ambiente/policia-civil-resgata-animais-silvestres-mantidos-em-cativeiro-irregular-em-marica/ ; [S] https://doi.org/10.1016/j.gecco.2026.e04427 ; [T] https://ungegn.un.org/dashboard/cities/details?id=3099 ; [T] https://cites.org/eng/app/appendices.php?gtranslate=ru"
+}
