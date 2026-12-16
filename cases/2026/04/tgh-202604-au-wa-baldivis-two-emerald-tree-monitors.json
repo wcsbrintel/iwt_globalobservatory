@@ -1,0 +1,156 @@
+{
+  "id": "tgh-202604-au-wa-baldivis-two-emerald-tree-monitors",
+  "tgh_record_id": "TG-H-20261204-OC-AU-WA-BALDIVIS-2-VARANUS-001",
+  "status": "VALIDATED",
+  "country": "Austrália",
+  "country_code": "AU",
+  "region": "Oceania",
+  "event_date": null,
+  "event_end_date": null,
+  "event_date_precision": "month",
+  "publication_date": "2026-12-04",
+  "publication_date_precision": "day",
+  "date_role": "publication_only",
+  "coordinates": {
+    "lat": -32.33,
+    "lon": 115.83
+  },
+  "coordinate_precision": "locality_generalized",
+  "georeference_method": "documented_suburb_reference",
+  "is_exact_seizure_position": false,
+  "fauna_groups_aggregated": [
+    "Répteis"
+  ],
+  "modal_primary": "Suspeita de importação ilegal e posse de fauna",
+  "quantity_count": 2,
+  "quantity_kind": "animals",
+  "quantity_qualifier": "exact",
+  "quantity_by_group": {
+    "Répteis": 2
+  },
+  "quantity_unassigned": 0,
+  "aggregate_operation": false,
+  "exclude_from_totals": true,
+  "trafficking_evidence_level": "OFFICIAL_SEIZURE_SUSPECTED_ILLEGAL_IMPORT_HISTORICAL",
+  "route_audit_status": "NO_UNVERIFIED_ROUTE",
+  "source_label": "Australian DCCEEW / National EPA",
+  "source_url": "https://minister.dcceew.gov.au/watt/media-releases/joint-media-release-illegal-possession-conservation-emerald-tree-monitors-find-new-home-perth-zoo",
+  "taxon_text": "2 Varanus prasinus",
+  "localization_schema_version": 1,
+  "case_context_status": "PT_EN_ES_OSINT_REVIEWED",
+  "source_reconciliation_status": "TG_H_PUBLICATION_AUDIT_2026_12_16",
+  "ingestion_batch": "TG-H-2026-12-16-USER_PUBLICATION_APPROVED",
+  "image_url": null,
+  "image_source_url": null,
+  "image_status": "NOT_VALIDATED",
+  "species_conservation_review": {
+    "review_date": "2026-12-16",
+    "records": [
+      {
+        "id": "TG-H-20261204-OC-AU-WA-BALDIVIS-2-VARANUS-001",
+        "taxon": "Varano-verde — *Varanus prasinus*",
+        "quantity": "2 indivíduos",
+        "identification": "Identificação oficial",
+        "iucn": "LC global (2017)",
+        "iucn_source": "https://iucn-mlsg.org/species/southeast-asian-species-2/varanus-prasinus/",
+        "cites": "Apêndice II",
+        "cites_source": "https://minister.dcceew.gov.au/watt/media-releases/joint-media-release-illegal-possession-conservation-emerald-tree-monitors-find-new-home-perth-zoo",
+        "cms": "Não listado (CMS COP15; análise DCCEEW)",
+        "cms_source": "https://www.cms.int/sites/default/files/basic_page_documents/revised-appendices_cop15_e.pdf",
+        "caveats": "Retirada em abril; apreensão formal posterior sem dia divulgado; suspeita de importação, acusação por posse e transferência oficial, não novo fato de dezembro."
+      }
+    ],
+    "policy": "Apply only substantiated taxonomic status; no inference of specimen origin, individual count, or trade from conservation listings."
+  },
+  "context_references": [
+    {
+      "id": "O",
+      "type": "case_source",
+      "label": "[O]",
+      "url": "https://minister.dcceew.gov.au/watt/media-releases/joint-media-release-illegal-possession-conservation-emerald-tree-monitors-find-new-home-perth-zoo"
+    },
+    {
+      "id": "I",
+      "type": "institutional_source",
+      "label": "[I]",
+      "url": "https://www.dcceew.gov.au/sites/default/files/documents/varanus-prasinus-risk-analysis.pdf"
+    },
+    {
+      "id": "S",
+      "type": "scientific_source",
+      "label": "[S]",
+      "url": "https://doi.org/10.17161/randa.v32i1.22850"
+    },
+    {
+      "id": "T",
+      "type": "technical_source",
+      "label": "[T]",
+      "url": "https://iucn-mlsg.org/species/southeast-asian-species-2/varanus-prasinus/"
+    },
+    {
+      "id": "T",
+      "type": "technical_source",
+      "label": "[T]",
+      "url": "https://www.cms.int/sites/default/files/basic_page_documents/revised-appendices_cop15_e.pdf"
+    },
+    {
+      "id": "T",
+      "type": "technical_source",
+      "label": "[T]",
+      "url": "https://www.geodatos.net/en/coordinates/australia/baldivis"
+    }
+  ],
+  "context_evidence_audit": {
+    "review_date": "2026-12-16",
+    "categories_present": [
+      "O",
+      "I",
+      "S",
+      "T"
+    ],
+    "no_forced_references": true,
+    "no_route_inference": true,
+    "source_case_notes": "Arquivos abril/dezembro e referências Baldivis/Perth/varanos: nenhuma ficha do mesmo par. Balanço nacional de 12 investigações explicitamente não é evento adicional.",
+    "canonical_manifest_count_before_publication": 1820,
+    "individual_records_reviewed": 87,
+    "trade_not_proven": true
+  },
+  "event_month": "2026-04",
+  "historical_event": true,
+  "title_pt": "Dois varanos-verdes apreendidos após retirada de residência em Baldivis",
+  "location_label_pt": "Baldivis, Austrália Ocidental, Austrália",
+  "fauna_label_pt": "Répteis",
+  "taxon_text_pt": "2 *Varanus prasinus*",
+  "modal_label_pt": "Suspeita de importação ilegal e posse",
+  "quantity_label_pt": "2 indivíduos históricos; nenhum novo em dezembro",
+  "quantity_note_pt": "Dois indivíduos retirados em abril; data da apreensão formal não individualizada; excluídos dos totais contemporâneos.",
+  "geographic_note_pt": "Ponto aproximado da localidade de Baldivis, não Perth Zoo nem residência. Sem rota de importação.",
+  "card_text_pt": "Dois varanos-verdes retirados em abril e apreendidos por suspeita de importação ilegal tiveram acolhimento anunciado em dezembro.",
+  "context_pt": "[O] Em 04/12/2026, comunicado conjunto de autoridades federais e estaduais australianas informou que dois varanos-verdes (*Varanus prasinus*) retirados em abril de uma residência em Baldivis estavam sob cuidados do Perth Zoo. A National EPA apreendeu-os posteriormente sob suspeita de importação ilegal; uma pessoa foi acusada de posse de espécimes ilegalmente importados e a investigação segue em curso. O dia da retirada e da apreensão formal não foi divulgado. Não há nova apreensão em dezembro. O balanço nacional de 246 espécimes e mais de 100 mil baratas, referente a 12 investigações, é independente deste par. [I] Avaliação técnica australiana documenta controles reforçados de importação de varanos; o acolhimento no zoológico é medida oficial e não rota ilícita. [S] Shepherd et al. (2025) discutem comércio internacional de varanos e lacunas de rastreabilidade, contexto que não estabelece origem, vendedor ou importador deste par. [T] *V. prasinus* é LC global (2017) e CITES II; a distribuição natural na Nova Guiné e ilhas próximas não comprova procedência do lote. Nenhum país de origem ou trajeto foi confirmado.",
+  "route_audit_note_pt": "Ponto aproximado da localidade de Baldivis, não Perth Zoo nem residência. Sem rota de importação.",
+  "references_text_pt": "[O] https://minister.dcceew.gov.au/watt/media-releases/joint-media-release-illegal-possession-conservation-emerald-tree-monitors-find-new-home-perth-zoo ; [I] https://www.dcceew.gov.au/sites/default/files/documents/varanus-prasinus-risk-analysis.pdf ; [S] https://doi.org/10.17161/randa.v32i1.22850 ; [T] https://iucn-mlsg.org/species/southeast-asian-species-2/varanus-prasinus/ ; [T] https://www.cms.int/sites/default/files/basic_page_documents/revised-appendices_cop15_e.pdf ; [T] https://www.geodatos.net/en/coordinates/australia/baldivis",
+  "title_en": "Two emerald tree monitors seized following removal from a Baldivis residence",
+  "location_label_en": "Baldivis, Western Australia, Australia",
+  "fauna_label_en": "Reptiles",
+  "taxon_text_en": "2 *Varanus prasinus*",
+  "modal_label_en": "Suspected illegal import and possession",
+  "quantity_label_en": "2 historical specimens; none newly seized in December",
+  "quantity_note_en": "Two removed in April; formal seizure day unreported; excluded from current-period totals.",
+  "geographic_note_en": "Generalized Baldivis locality, not the residence or Perth Zoo. No import route.",
+  "card_text_en": "Two monitors removed in April and seized on suspicion of illegal import were announced as relocated to Perth Zoo in December.",
+  "context_en": "[O] On 4 December 2026 a joint Australian federal and state release reported that two emerald tree monitors (*Varanus prasinus*) removed from a Baldivis residence in April were being cared for at Perth Zoo. National EPA subsequently seized them on suspicion of illegal import; a person was charged over possession of illegally imported specimens and the investigation remains ongoing. Neither removal nor formal seizure day was disclosed. No new December seizure was reported. The nationwide 246 specimens and more than 100,000 cockroaches concern 12 investigations, not this pair. [I] Australia's technical import assessment documents additional import controls for the species; zoo relocation is an official placement, not an illicit route. [S] Shepherd et al. (2025) discuss international monitor-lizard trade and traceability gaps; their research does not identify this pair's provenance, importer or seller. [T] *V. prasinus* is globally LC (2017) and CITES Appendix II; natural range in New Guinea and adjacent islands is not evidence of provenance. No source country or transport itinerary was established.",
+  "route_audit_note_en": "Generalized Baldivis locality, not the residence or Perth Zoo. No import route.",
+  "references_text_en": "[O] https://minister.dcceew.gov.au/watt/media-releases/joint-media-release-illegal-possession-conservation-emerald-tree-monitors-find-new-home-perth-zoo ; [I] https://www.dcceew.gov.au/sites/default/files/documents/varanus-prasinus-risk-analysis.pdf ; [S] https://doi.org/10.17161/randa.v32i1.22850 ; [T] https://iucn-mlsg.org/species/southeast-asian-species-2/varanus-prasinus/ ; [T] https://www.cms.int/sites/default/files/basic_page_documents/revised-appendices_cop15_e.pdf ; [T] https://www.geodatos.net/en/coordinates/australia/baldivis",
+  "title_es": "Dos varanos esmeralda incautados tras su retiro de una residencia en Baldivis",
+  "location_label_es": "Baldivis, Australia Occidental, Australia",
+  "fauna_label_es": "Reptiles",
+  "taxon_text_es": "2 *Varanus prasinus*",
+  "modal_label_es": "Sospecha de importación ilegal y posesión",
+  "quantity_label_es": "2 ejemplares históricos; ninguno nuevo en diciembre",
+  "quantity_note_es": "Dos retirados en abril; día de incautación formal no divulgado; excluidos de los totales contemporáneos.",
+  "geographic_note_es": "Referencia aproximada de Baldivis, no domicilio ni zoológico. Sin ruta de importación.",
+  "card_text_es": "Dos varanos retirados en abril e incautados por sospecha de importación ilegal fueron acogidos por el zoológico de Perth, según informe de diciembre.",
+  "context_es": "[O] Un comunicado conjunto federal y estatal australiano del 04/12/2026 informó que dos varanos esmeralda (*Varanus prasinus*) retirados de una residencia de Baldivis en abril estaban bajo cuidado del zoológico de Perth. La National EPA los incautó posteriormente por sospecha de importación ilegal; una persona fue acusada de posesión de especímenes importados ilegalmente y la investigación continúa. No se detalló el día del retiro ni de la incautación formal. No se comunicó una nueva incautación en diciembre. Los 246 ejemplares y más de 100 mil cucarachas del balance nacional pertenecen a 12 investigaciones, no a este par. [I] La evaluación técnica australiana describe controles adicionales de importación para la especie; el traslado al zoológico es oficial y no una ruta ilícita. [S] Shepherd et al. (2025) analizan el comercio internacional de varanos y vacíos de trazabilidad, sin identificar procedencia, vendedor o importador de estos dos animales. [T] *V. prasinus* es LC global (2017) y CITES II; su distribución natural en Nueva Guinea e islas próximas no demuestra procedencia. No se confirmó país de origen ni itinerario.",
+  "route_audit_note_es": "Referencia aproximada de Baldivis, no domicilio ni zoológico. Sin ruta de importación.",
+  "references_text_es": "[O] https://minister.dcceew.gov.au/watt/media-releases/joint-media-release-illegal-possession-conservation-emerald-tree-monitors-find-new-home-perth-zoo ; [I] https://www.dcceew.gov.au/sites/default/files/documents/varanus-prasinus-risk-analysis.pdf ; [S] https://doi.org/10.17161/randa.v32i1.22850 ; [T] https://iucn-mlsg.org/species/southeast-asian-species-2/varanus-prasinus/ ; [T] https://www.cms.int/sites/default/files/basic_page_documents/revised-appendices_cop15_e.pdf ; [T] https://www.geodatos.net/en/coordinates/australia/baldivis"
+}
