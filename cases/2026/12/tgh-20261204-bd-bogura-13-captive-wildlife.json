@@ -41,10 +41,10 @@
   "taxon_text": "5 macacos, 1 felídeo, 1 civeta e 6 aves; espécies não confirmadas",
   "localization_schema_version": 1,
   "case_context_status": "PT_EN_ES_OSINT_REVIEWED",
-  "source_reconciliation_status": "TG_H_FINAL_ELIGIBLE_AUDIT_2026_12_16",
+  "source_reconciliation_status": "TG_H_POST_PUBLICATION_REVIEW_2026_12_16",
   "ingestion_batch": "TG-H-2026-12-16-PUBLICATION-AUTHORIZED",
   "added_at": "2026-12-16T13:02:32Z",
-  "context_updated_at": "2026-12-16T13:02:32Z",
+  "context_updated_at": "2026-12-16T13:11:08Z",
   "image_url": null,
   "image_source_url": null,
   "image_status": "NOT_VALIDATED",
@@ -73,6 +73,12 @@
       "type": "case_source",
       "label": "[O]",
       "url": "https://www.dhakapost.com/country/503024"
+    },
+    {
+      "id": "O",
+      "type": "case_source",
+      "label": "[O]",
+      "url": "https://www.tbsnews.net/bangladesh/13-wild-animals-rescued-tmss-zoo-bogura-1623286"
     }
   ],
   "context_evidence_audit": {
@@ -83,7 +89,7 @@
     "no_forced_references": true,
     "no_route_inference": true,
     "trade_not_proven": true,
-    "source_case_notes": "TG-H sheet factual audit, source links and full canonical ID + source + date/locality/lot comparison. Inconclusive species/quantity and date caveats retained."
+    "source_case_notes": "TG-H sheet factual audit, source links and full canonical ID + source + date/locality/lot comparison. Inconclusive species/quantity and date caveats retained. Re-review 16/12: Additional press corroboration; paid display alleged, no proof of commercial transaction; exclusion maintained."
   },
   "title_pt": "Fiscalização retira 13 animais de cativeiro irregular em Bogura",
   "location_label_pt": "Bogura, Rajshahi",
@@ -94,9 +100,9 @@
   "quantity_note_pt": "13 animais (7 mamíferos e 6 aves)",
   "geographic_note_pt": "Ponto de referência generalizado da localidade indicada; não é posição exata da apreensão.",
   "card_text_pt": "Fiscalização retira 13 animais de cativeiro irregular em Bogura",
-  "context_pt": "[O] Em 04/12/2026, a Unidade de Crimes contra a Fauna do Departamento Florestal e a BAWA retiraram 13 animais mantidos no complexo de lazer TMSS de Bogura: cinco macacos, uma pomba/rolinha, um felídeo silvestre, duas águias, dois milhafres, um periquito e uma civeta. O inspetor informou que manter fauna sem licença é infração; o responsável alegou acolhimento para reabilitação e admitiu que a autorização ainda não havia sido concedida. Houve alegação de exibição paga, contestada pelo responsável. Não foi demonstrada venda, procedência de captura ou itinerário de tráfico. Dois animais foram soltos.",
+  "context_pt": "[O] Em 04/12/2026, a Unidade de Crimes contra a Fauna do Departamento Florestal e a BAWA retiraram 13 animais mantidos no complexo de lazer TMSS de Bogura: cinco macacos, uma pomba/rolinha, um felídeo silvestre, duas águias, dois milhafres, um periquito e uma civeta. O inspetor informou que manter fauna sem licença é infração; o responsável alegou acolhimento para reabilitação e admitiu que a autorização ainda não havia sido concedida. Houve alegação de exibição paga, contestada pelo responsável. Não foi demonstrada venda, procedência de captura ou itinerário de tráfico. Dois animais foram soltos.\n\n[O] A reportagem de The Business Standard de 04/12 também lista cinco macacos, uma pomba, um gato-do-mato, duas águias-serpentárias, dois milhafres-pretos, um periquito-de-cabeça-rosada e uma civeta (nomes comuns atribuídos à imprensa; identificação científica não confirmada). A alegação de exposição mediante bilhete permanece contestada; não comprova venda dos animais.",
   "route_audit_note_pt": "Nenhuma rota de tráfico confirmada; deslocamento de custódia ou soltura não constitui rota ilícita.",
-  "references_text_pt": "[O] https://www.dhakapost.com/country/503024",
+  "references_text_pt": "[O] https://www.dhakapost.com/country/503024 ; [O] https://www.tbsnews.net/bangladesh/13-wild-animals-rescued-tmss-zoo-bogura-1623286",
   "title_en": "Authorities remove 13 unlawfully held animals in Bogura",
   "location_label_en": "Bogura, Rajshahi",
   "fauna_label_en": "Birds and mammals",
@@ -106,9 +112,9 @@
   "quantity_note_en": "13 animals (7 mammals and 6 birds)",
   "geographic_note_en": "Generalized reference point for the reported locality; not the exact seizure location.",
   "card_text_en": "Authorities remove 13 unlawfully held animals in Bogura",
-  "context_en": "[O] On 4 December 2026, the Forest Department Wildlife Crime Control Unit and BAWA removed 13 animals held at the TMSS leisure complex in Bogura: five monkeys, a dove, a wild felid, two eagles, two kites, a parakeet and a civet. An inspector stated that keeping wildlife without permission is an offense. The manager claimed rehabilitation custody and acknowledged authorization had not been granted. Alleged paid display was disputed; sale, capture locations and trafficking route were not demonstrated. Two animals were released.",
+  "context_en": "[O] On 4 December 2026, the Forest Department Wildlife Crime Control Unit and BAWA removed 13 animals held at the TMSS leisure complex in Bogura: five monkeys, a dove, a wild felid, two eagles, two kites, a parakeet and a civet. An inspector stated that keeping wildlife without permission is an offense. The manager claimed rehabilitation custody and acknowledged authorization had not been granted. Alleged paid display was disputed; sale, capture locations and trafficking route were not demonstrated. Two animals were released.\n\n[O] The Business Standard report of 4 December also lists five monkeys, a dove, a jungle cat, two crested serpent eagles, two black kites, a blossom-headed parakeet and a civet (reported common names; scientific identification unconfirmed). The allegation of paid display remains disputed; no sale of the animals was demonstrated.",
   "route_audit_note_en": "No trafficking route confirmed; custody or release movements are not trafficking routes.",
-  "references_text_en": "[O] https://www.dhakapost.com/country/503024",
+  "references_text_en": "[O] https://www.dhakapost.com/country/503024 ; [O] https://www.tbsnews.net/bangladesh/13-wild-animals-rescued-tmss-zoo-bogura-1623286",
   "title_es": "Autoridades recuperan 13 animales en cautiverio irregular en Bogura",
   "location_label_es": "Bogura, Rajshahi",
   "fauna_label_es": "Aves y mamíferos",
@@ -118,7 +124,7 @@
   "quantity_note_es": "13 animales (7 mamíferos y 6 aves)",
   "geographic_note_es": "Punto de referencia generalizado de la localidad indicada; no es la posición exacta del decomiso.",
   "card_text_es": "Autoridades recuperan 13 animales en cautiverio irregular en Bogura",
-  "context_es": "[O] El 04/12/2026, la unidad de delitos contra fauna del Departamento Forestal y BAWA retiraron 13 animales del complejo recreativo TMSS de Bogura: cinco monos, una paloma, un félido silvestre, dos águilas, dos milanos, un periquito y una civeta. Un inspector confirmó que mantener fauna sin licencia constituye infracción. El responsable alegó rehabilitación y reconoció que no había recibido autorización. La exhibición de pago fue alegada y negada; no se demostró venta, procedencia ni ruta. Dos animales fueron liberados.",
+  "context_es": "[O] El 04/12/2026, la unidad de delitos contra fauna del Departamento Forestal y BAWA retiraron 13 animales del complejo recreativo TMSS de Bogura: cinco monos, una paloma, un félido silvestre, dos águilas, dos milanos, un periquito y una civeta. Un inspector confirmó que mantener fauna sin licencia constituye infracción. El responsable alegó rehabilitación y reconoció que no había recibido autorización. La exhibición de pago fue alegada y negada; no se demostró venta, procedencia ni ruta. Dos animales fueron liberados.\n\n[O] The Business Standard del 04/12 también enumera cinco monos, una paloma, un gato de la jungla, dos águilas culebreras, dos milanos negros, un periquito de cabeza rosada y una civeta (nombres comunes atribuidos a la prensa; identificación científica no confirmada). La alegación de exhibición con entrada pagada sigue controvertida; no se demostró venta de animales.",
   "route_audit_note_es": "Ninguna ruta de tráfico confirmada; traslado de custodia o liberación no constituye ruta ilícita.",
-  "references_text_es": "[O] https://www.dhakapost.com/country/503024"
+  "references_text_es": "[O] https://www.dhakapost.com/country/503024 ; [O] https://www.tbsnews.net/bangladesh/13-wild-animals-rescued-tmss-zoo-bogura-1623286"
 }

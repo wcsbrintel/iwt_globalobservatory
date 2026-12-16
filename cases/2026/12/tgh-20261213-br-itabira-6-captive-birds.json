@@ -39,10 +39,10 @@
   "taxon_text": "2 sofrês, 1 trinca-ferro e 3 papa-capins (nomes populares)",
   "localization_schema_version": 1,
   "case_context_status": "PT_EN_ES_OSINT_REVIEWED",
-  "source_reconciliation_status": "TG_H_FINAL_ELIGIBLE_AUDIT_2026_12_16",
+  "source_reconciliation_status": "TG_H_POST_PUBLICATION_REVIEW_2026_12_16",
   "ingestion_batch": "TG-H-2026-12-16-PUBLICATION-AUTHORIZED",
   "added_at": "2026-12-16T13:02:32Z",
-  "context_updated_at": "2026-12-16T13:02:32Z",
+  "context_updated_at": "2026-12-16T13:11:08Z",
   "image_url": null,
   "image_source_url": null,
   "image_status": "NOT_VALIDATED",
@@ -103,6 +103,12 @@
       "type": "scientific_study",
       "label": "[S]",
       "url": "https://doi.org/10.1017/S095927091200010X"
+    },
+    {
+      "id": "O",
+      "type": "case_source",
+      "label": "[O]",
+      "url": "https://itabiraonline.com.br/2026/12/14/policia-militar-prende-homem-por-trafico-de-drogas-e-posse-ilegal-de-arma-de-fogo-em-itabira/"
     }
   ],
   "context_evidence_audit": {
@@ -114,7 +120,7 @@
     "no_forced_references": true,
     "no_route_inference": true,
     "trade_not_proven": true,
-    "source_case_notes": "TG-H sheet factual audit, source links and full canonical ID + source + date/locality/lot comparison. Inconclusive species/quantity and date caveats retained."
+    "source_case_notes": "TG-H sheet factual audit, source links and full canonical ID + source + date/locality/lot comparison. Inconclusive species/quantity and date caveats retained. Re-review 16/12: Additional local press confirms tip-off alleging sale; actual trade not corroborated; exclusion maintained."
   },
   "title_pt": "PM resgata seis aves em cativeiro irregular em Itabira",
   "location_label_pt": "Itabira, Minas Gerais",
@@ -125,9 +131,9 @@
   "quantity_note_pt": "6 aves",
   "geographic_note_pt": "Ponto de referência generalizado da localidade indicada; não é posição exata da apreensão.",
   "card_text_pt": "PM resgata seis aves em cativeiro irregular em Itabira",
-  "context_pt": "[O] Em 13/12 a Polícia Militar localizou seis aves silvestres em cativeiro irregular no bairro Eldorado, Itabira: dois sofrês, um trinca-ferro e três papa-capins. Denúncia mencionava possível venda; esta não foi comprovada pela notícia. As aves foram entregues à Polícia Militar de Meio Ambiente; origem, destino comercial e rota não confirmados. [S] Alves et al. (2013) caracterizam o comércio de aves vivas no Brasil e suas implicações para a conservação; o estudo contextualiza a demanda nacional, mas não demonstra venda neste episódio.",
+  "context_pt": "[O] Em 13/12 a Polícia Militar localizou seis aves silvestres em cativeiro irregular no bairro Eldorado, Itabira: dois sofrês, um trinca-ferro e três papa-capins. Denúncia mencionava possível venda; esta não foi comprovada pela notícia. As aves foram entregues à Polícia Militar de Meio Ambiente; origem, destino comercial e rota não confirmados. [S] Alves et al. (2013) caracterizam o comércio de aves vivas no Brasil e suas implicações para a conservação; o estudo contextualiza a demanda nacional, mas não demonstra venda neste episódio.\n\n[O] Itabira Online reproduz a informação policial sobre a denúncia de destinação à comercialização e confirma os seis animais; a notícia não demonstra oferta, comprador ou negociação.",
   "route_audit_note_pt": "Nenhuma rota de tráfico confirmada; deslocamento de custódia ou soltura não constitui rota ilícita.",
-  "references_text_pt": "[O] https://defatoonline.com.br/homem-e-preso-por-trafico-de-drogas-e-seis-aves-silvestres-sao-resgatadas-em-itabira/ ; [S] https://doi.org/10.1017/S095927091200010X",
+  "references_text_pt": "[O] https://defatoonline.com.br/homem-e-preso-por-trafico-de-drogas-e-seis-aves-silvestres-sao-resgatadas-em-itabira/ ; [S] https://doi.org/10.1017/S095927091200010X ; [O] https://itabiraonline.com.br/2026/12/14/policia-militar-prende-homem-por-trafico-de-drogas-e-posse-ilegal-de-arma-de-fogo-em-itabira/",
   "title_en": "Police rescue six unlawfully held birds in Itabira",
   "location_label_en": "Itabira, Minas Gerais",
   "fauna_label_en": "Birds",
@@ -137,9 +143,9 @@
   "quantity_note_en": "6 birds",
   "geographic_note_en": "Generalized reference point for the reported locality; not the exact seizure location.",
   "card_text_en": "Police rescue six unlawfully held birds in Itabira",
-  "context_en": "[O] On 13 December police found six wild birds illegally kept in Eldorado district, Itabira: two birds called sofrê, one trinca-ferro and three papa-capins. A tip alleged possible sale, not confirmed by the report. Birds were handed to environmental military police; capture origin, commercial destination and route unconfirmed. [S] Alves et al. (2013) describe Brazil's live wild bird trade and conservation implications, providing national context rather than proof of sale in this case.",
+  "context_en": "[O] On 13 December police found six wild birds illegally kept in Eldorado district, Itabira: two birds called sofrê, one trinca-ferro and three papa-capins. A tip alleged possible sale, not confirmed by the report. Birds were handed to environmental military police; capture origin, commercial destination and route unconfirmed. [S] Alves et al. (2013) describe Brazil's live wild bird trade and conservation implications, providing national context rather than proof of sale in this case.\n\n[O] Itabira Online reproduces police information about the allegation of intended sale and confirms the six animals; the report does not establish an offer, buyer or transaction.",
   "route_audit_note_en": "No trafficking route confirmed; custody or release movements are not trafficking routes.",
-  "references_text_en": "[O] https://defatoonline.com.br/homem-e-preso-por-trafico-de-drogas-e-seis-aves-silvestres-sao-resgatadas-em-itabira/ ; [S] https://doi.org/10.1017/S095927091200010X",
+  "references_text_en": "[O] https://defatoonline.com.br/homem-e-preso-por-trafico-de-drogas-e-seis-aves-silvestres-sao-resgatadas-em-itabira/ ; [S] https://doi.org/10.1017/S095927091200010X ; [O] https://itabiraonline.com.br/2026/12/14/policia-militar-prende-homem-por-trafico-de-drogas-e-posse-ilegal-de-arma-de-fogo-em-itabira/",
   "title_es": "Policía rescata seis aves en cautiverio irregular en Itabira",
   "location_label_es": "Itabira, Minas Gerais",
   "fauna_label_es": "Aves",
@@ -149,7 +155,7 @@
   "quantity_note_es": "6 aves",
   "geographic_note_es": "Punto de referencia generalizado de la localidad indicada; no es la posición exacta del decomiso.",
   "card_text_es": "Policía rescata seis aves en cautiverio irregular en Itabira",
-  "context_es": "[O] El 13/12 la Policía Militar halló seis aves silvestres en cautiverio irregular en Eldorado, Itabira: dos sofrês, un trinca-ferro y tres papa-capins. Una denuncia mencionó posible venta, no corroborada por la noticia. Las aves fueron entregadas a la policía ambiental; origen, destino comercial y ruta no confirmados. [S] Alves et al. (2013) caracterizan el comercio brasileño de aves vivas y sus efectos de conservación; contextualiza la demanda nacional, sin demostrar venta en este caso.",
+  "context_es": "[O] El 13/12 la Policía Militar halló seis aves silvestres en cautiverio irregular en Eldorado, Itabira: dos sofrês, un trinca-ferro y tres papa-capins. Una denuncia mencionó posible venta, no corroborada por la noticia. Las aves fueron entregadas a la policía ambiental; origen, destino comercial y ruta no confirmados. [S] Alves et al. (2013) caracterizan el comercio brasileño de aves vivas y sus efectos de conservación; contextualiza la demanda nacional, sin demostrar venta en este caso.\n\n[O] Itabira Online reproduce la información policial sobre la denuncia de destino comercial y confirma las seis aves; la noticia no acredita oferta, comprador ni transacción.",
   "route_audit_note_es": "Ninguna ruta de tráfico confirmada; traslado de custodia o liberación no constituye ruta ilícita.",
-  "references_text_es": "[O] https://defatoonline.com.br/homem-e-preso-por-trafico-de-drogas-e-seis-aves-silvestres-sao-resgatadas-em-itabira/ ; [S] https://doi.org/10.1017/S095927091200010X"
+  "references_text_es": "[O] https://defatoonline.com.br/homem-e-preso-por-trafico-de-drogas-e-seis-aves-silvestres-sao-resgatadas-em-itabira/ ; [S] https://doi.org/10.1017/S095927091200010X ; [O] https://itabiraonline.com.br/2026/12/14/policia-militar-prende-homem-por-trafico-de-drogas-e-posse-ilegal-de-arma-de-fogo-em-itabira/"
 }
