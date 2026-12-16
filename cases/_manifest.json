@@ -2,7 +2,7 @@
   "store_schema": 1,
   "source_file": "cases.json",
   "source_sha256": "a55bb9b4069ee6071a859cc47f4ee410a4c8325eac53ba5937b24af433f1d349",
-  "record_count": 1833,
+  "record_count": 1853,
   "top_level": "object",
   "records_key": "cases",
   "passthrough": {
@@ -2373,7 +2373,27 @@
     "2026/05/tgh-20260511-zw-hwange-32kg-ivory.json",
     "2026/12/tgh-20261201-in-bagalkot-tiger-trafficking-arrest.json",
     "2026/12/tgh-20261203-id-bakauheni-357-birds.json",
-    "2026/12/tgh-20261203-it-poggiomarino-goldfinch-trafficking-judgment.json"
+    "2026/12/tgh-20261203-it-poggiomarino-goldfinch-trafficking-judgment.json",
+    "2026/12/tgh-20261201-vn-bac-lung-7-birds.json",
+    "2026/12/tgh-20261202-vn-lang-giang-182-birds.json",
+    "2026/12/tgh-20261204-bd-bogura-13-captive-wildlife.json",
+    "2026/12/tgh-20261204-bd-rupsa-162-turtles.json",
+    "2026/12/tgh-20261204-be-brussels-115-reptiles.json",
+    "2026/12/tgh-20261206-br-juazeiro-do-norte-10-captive-birds.json",
+    "2026/12/tgh-20261208-bd-lakhai-2-market-birds.json",
+    "2026/12/tgh-20261208-br-alvorada-148-birds.json",
+    "2026/12/tgh-20261208-ec-milagro-10-crocodiles.json",
+    "2026/12/tgh-20261209-br-jardim-27-captive-birds.json",
+    "2026/12/tgh-20261209-hk-hkia-20-live-turtles-us-parcel.json",
+    "2026/12/tgh-20261209-hk-lo-wu-2-sugar-gliders.json",
+    "2026/12/tgh-20261210-bo-el-alto-62-63-wildlife.json",
+    "2026/12/tgh-20261211-in-muzaffarpur-3-5kg-pangolin-scales.json",
+    "2026/12/tgh-20261212-id-surabaya-611-wildlife.json",
+    "2026/12/tgh-20261213-br-itabira-6-captive-birds.json",
+    "2026/12/tgh-20261213-br-uniao-dos-palmares-61-market-birds.json",
+    "2026/12/tgh-20261213-hk-hkia-13-live-turtles-us-parcel.json",
+    "2026/12/tgh-20261214-br-guarulhos-949-ant-nests.json",
+    "2026/12/tgh-20261214-np-dolakha-10-47kg-pangolin-scales.json"
   ],
-  "compiled_sha256": "52ba36d80b533d8cfcafae918110d84a5013e263b2ce6d800b5d3ac53cf20e7f"
+  "compiled_sha256": "5f54c237fa26889f6879a47c9984431ae9ad871a32205661abd0507c8e5ef480"
 }
