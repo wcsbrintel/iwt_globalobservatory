@@ -1,0 +1,122 @@
+{
+  "id": "tgh-20261208-pk-lahore-10-scorpions",
+  "tgh_record_id": "TG-H-20261208-AS-PK-LAHORE-10SCORPIONS-001",
+  "status": "VALIDATED",
+  "country": "Paquistão",
+  "country_code": "PK",
+  "region": "Ásia",
+  "event_date": null,
+  "event_end_date": null,
+  "event_date_precision": "unknown",
+  "publication_date": "2026-12-08",
+  "publication_date_precision": "day",
+  "date_role": "publication_only_event_day_unconfirmed",
+  "coordinates": {
+    "lat": 31.37338,
+    "lon": 74.17548
+  },
+  "coordinate_precision": "locality_generalized",
+  "georeference_method": "documented_locality_reference",
+  "georeference_source": "https://mapcarta.com/35365490",
+  "is_exact_seizure_position": false,
+  "fauna_groups_aggregated": [
+    "Aracnídeos"
+  ],
+  "modal_primary": "Comércio ilícito de fauna",
+  "quantity_count": 10,
+  "quantity_kind": "animals",
+  "quantity_qualifier": "exact",
+  "quantity_by_group": {
+    "Aracnídeos": 10
+  },
+  "quantity_unassigned": 0,
+  "aggregate_operation": false,
+  "exclude_from_totals": true,
+  "trafficking_evidence_level": "DIRECT_TRADE_OR_DOCUMENTED_IRREGULAR_TRANSPORT",
+  "route_audit_status": "NO_UNVERIFIED_ROUTE",
+  "source_label": "www.urdupoint.com",
+  "source_url": "https://www.urdupoint.com/daily/livenews/2026-12-08/news-5037467.html",
+  "taxon_text": "Scorpiones (espécie não informada)",
+  "localization_schema_version": 1,
+  "case_context_status": "PT_EN_ES_OSINT_REVIEWED",
+  "source_reconciliation_status": "TG_H_FINAL_ELIGIBLE_AUDIT_2026_12_16",
+  "ingestion_batch": "TG-H-2026-12-16-PUBLICATION-AUTHORIZED-SECOND-LOT",
+  "added_at": "2026-12-16T13:42:31Z",
+  "context_updated_at": "2026-12-16T13:42:31Z",
+  "image_url": null,
+  "image_source_url": null,
+  "image_status": "NOT_VALIDATED",
+  "species_conservation_review": {
+    "review_date": "2026-12-16",
+    "records": [
+      {
+        "id": "TG-H-20261208-AS-PK-LAHORE-10SCORPIONS-001",
+        "taxon": "Scorpiones indeterminados",
+        "quantity": 10,
+        "identification": "Espécie não identificada",
+        "iucn": "Indeterminável",
+        "iucn_source": "https://www.iucnredlist.org/",
+        "cites": "Indeterminável",
+        "cites_source": "https://checklist.cites.org/",
+        "cms": "Indeterminável",
+        "cms_source": "https://www.cms.int/species/appendix-i-ii-cms",
+        "caveats": "Dia operacional pendente; não presumir espécies incluídas ou ausentes de apêndices."
+      }
+    ],
+    "policy": "IUCN, CITES and CMS only for confirmed taxon; preserve provisional classifications and caveats. No conversion of product mass to individuals."
+  },
+  "context_references": [
+    {
+      "id": "O",
+      "type": "case_source",
+      "label": "[O]",
+      "url": "https://www.urdupoint.com/daily/livenews/2026-12-08/news-5037467.html"
+    }
+  ],
+  "context_evidence_audit": {
+    "review_date": "2026-12-16",
+    "categories_present": [
+      "O"
+    ],
+    "no_forced_references": true,
+    "no_route_inference": true,
+    "trade_not_proven": false,
+    "source_case_notes": "TG-H sheet factual audit; canonical ID, URLs, location, date and lot compared. Informational entries excluded from totals. Same Pakistan bulletin describes two distinct enforcement facts."
+  },
+  "title_pt": "Fiscalização apreende dez escorpiões em Lahore",
+  "location_label_pt": "Bahria Town, Lahore",
+  "fauna_label_pt": "Escorpiões",
+  "taxon_text_pt": "Scorpiones (espécie não informada)",
+  "modal_label_pt": "Comércio ilícito de fauna",
+  "quantity_label_pt": "10 escorpiões",
+  "quantity_note_pt": "10 escorpiões",
+  "geographic_note_pt": "Ponto de referência da localidade indicada; não é posição exata da apreensão.",
+  "card_text_pt": "Fiscalização apreende dez escorpiões em Lahore",
+  "context_pt": "[O] Em comunicado reproduzido pela agência APP em 08/12/2026, o Departamento de Fauna de Punjab informou uma operação em Bahria Town, Lahore, contra quatro suspeitos de comercialização ilegal de escorpiões silvestres. Dez escorpiões e dois veículos foram retidos; procedimentos policiais foram instaurados. Não foram divulgados dia operacional exato, espécie, captura, comprador ou rota.\n\nData operacional não confirmada; a data de divulgação não equivale ao dia do fato. Registro informativo, excluído dos totais.",
+  "route_audit_note_pt": "Nenhuma rota de tráfico confirmada.",
+  "references_text_pt": "[O] https://www.urdupoint.com/daily/livenews/2026-12-08/news-5037467.html",
+  "title_en": "Authorities seize ten scorpions in Lahore",
+  "location_label_en": "Bahria Town, Lahore",
+  "fauna_label_en": "Scorpions",
+  "taxon_text_en": "Scorpiones (species not disclosed)",
+  "modal_label_en": "Illegal wildlife trade",
+  "quantity_label_en": "10 scorpions",
+  "quantity_note_en": "10 scorpions",
+  "geographic_note_en": "Reference point for the reported locality; not the exact seizure location.",
+  "card_text_en": "Authorities seize ten scorpions in Lahore",
+  "context_en": "[O] In an APP report dated 8 December 2026, Punjab Wildlife Department described a raid in Bahria Town, Lahore, targeting four suspected illegal traders of wild scorpions. Ten scorpions and two vehicles were seized, and police cases were registered. Exact operational date, species, capture origin, buyers and route were not disclosed.\n\nOperational date unconfirmed; publication date is not the incident date. Informational record, excluded from totals.",
+  "route_audit_note_en": "No trafficking route confirmed.",
+  "references_text_en": "[O] https://www.urdupoint.com/daily/livenews/2026-12-08/news-5037467.html",
+  "title_es": "Autoridades incautan diez escorpiones en Lahore",
+  "location_label_es": "Bahria Town, Lahore",
+  "fauna_label_es": "Escorpiones",
+  "taxon_text_es": "Scorpiones (especie no informada)",
+  "modal_label_es": "Comercio ilegal de fauna",
+  "quantity_label_es": "10 escorpiones",
+  "quantity_note_es": "10 escorpiones",
+  "geographic_note_es": "Punto de referencia de la localidad indicada; no es la posición exacta del decomiso.",
+  "card_text_es": "Autoridades incautan diez escorpiones en Lahore",
+  "context_es": "[O] En una nota APP del 08/12/2026, el Departamento de Fauna de Punjab comunicó una intervención en Bahria Town, Lahore, contra cuatro sospechosos de comercio ilegal de escorpiones silvestres. Se incautaron diez escorpiones y dos vehículos y se abrieron procedimientos policiales. No se informó fecha operativa exacta, especie, origen, compradores ni ruta.\n\nFecha operativa sin confirmar; la fecha de publicación no equivale al día del hecho. Registro informativo, excluido de los totales.",
+  "route_audit_note_es": "Ninguna ruta de tráfico confirmada.",
+  "references_text_es": "[O] https://www.urdupoint.com/daily/livenews/2026-12-08/news-5037467.html"
+}

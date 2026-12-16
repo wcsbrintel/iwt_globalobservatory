@@ -1,0 +1,183 @@
+{
+  "id": "tgh-20261215-in-delhi-78-live-turtles-cbi",
+  "tgh_record_id": "TG-H-20261215-AS-IN-DELHI-CBI78TURTLES-001",
+  "status": "VALIDATED",
+  "country": "Índia",
+  "country_code": "IN",
+  "region": "Ásia",
+  "event_date": null,
+  "event_end_date": null,
+  "event_date_precision": "unknown",
+  "publication_date": "2026-12-15",
+  "publication_date_precision": "day",
+  "date_role": "publication_only_event_day_unconfirmed",
+  "coordinates": {
+    "lat": 28.53493,
+    "lon": 77.30052
+  },
+  "coordinate_precision": "locality_generalized",
+  "georeference_method": "documented_locality_reference",
+  "georeference_source": "https://mapcarta.com/32876044",
+  "is_exact_seizure_position": false,
+  "fauna_groups_aggregated": [
+    "Répteis"
+  ],
+  "modal_primary": "Posse e investigação de comércio ilegal",
+  "quantity_count": 81,
+  "quantity_kind": "animals",
+  "quantity_qualifier": "exact",
+  "quantity_by_group": {
+    "Répteis": 81
+  },
+  "quantity_unassigned": 0,
+  "aggregate_operation": false,
+  "exclude_from_totals": true,
+  "trafficking_evidence_level": "DIRECT_TRADE_OR_DOCUMENTED_IRREGULAR_TRANSPORT",
+  "route_audit_status": "NO_UNVERIFIED_ROUTE",
+  "source_label": "theprint.in",
+  "source_url": "https://theprint.in/india/delhi-78-endangered-turtles-rescued-12-5-kg-meat-eight-shells-recovered-in-cbi-raid/3127219/",
+  "taxon_text": "72 Indian flapshell turtle e 6 Indian softshell turtle (nomes comuns); 3 mortos e produtos sem identificação nominal",
+  "localization_schema_version": 1,
+  "case_context_status": "PT_EN_ES_OSINT_REVIEWED",
+  "source_reconciliation_status": "TG_H_FINAL_ELIGIBLE_AUDIT_2026_12_16",
+  "ingestion_batch": "TG-H-2026-12-16-PUBLICATION-AUTHORIZED-SECOND-LOT",
+  "added_at": "2026-12-16T13:42:31Z",
+  "context_updated_at": "2026-12-16T13:42:31Z",
+  "image_url": null,
+  "image_source_url": null,
+  "image_status": "NOT_VALIDATED",
+  "species_conservation_review": {
+    "review_date": "2026-12-16",
+    "records": [
+      {
+        "id": "TG-H-20261215-AS-IN-DELHI-CBI78TURTLES-001",
+        "taxon": "*Lissemys punctata* (associação vernacular)",
+        "quantity": 72,
+        "identification": "Indian flapshell turtle; espécie provável, sem laudo nominal direto",
+        "iucn": "VU",
+        "iucn_source": "https://nc.iucnredlist.org/redlist/content/attachment_files/2021-1_RL_Stats_Table7.pdf",
+        "cites": "II",
+        "cites_source": "https://vnforest.gov.vn/wp-content/uploads/2026/04/E-Appendices-2026-03-05.pdf",
+        "cms": "Sem listagem identificada",
+        "cms_source": "https://www.cms.int/species/appendix-i-ii-cms",
+        "caveats": "Conferir identificação nominal; guia WTI https://www.wti.org.in/wp-content/uploads/2026/03/SPECIES-ID-POST-IDENTIFICATION-GUIDE.pdf. Schedule I nacional não equivale à CITES I."
+      },
+      {
+        "id": "TG-H-20261215-AS-IN-DELHI-CBI78TURTLES-001",
+        "taxon": "*Nilssonia gangetica* (associação vernacular)",
+        "quantity": 6,
+        "identification": "Indian softshell turtle; espécie provável, sem laudo nominal direto",
+        "iucn": "EN",
+        "iucn_source": "https://v1.wii.gov.in/node/2952",
+        "cites": "I",
+        "cites_source": "https://vnforest.gov.vn/wp-content/uploads/2026/04/E-Appendices-2026-03-05.pdf",
+        "cms": "Sem listagem identificada",
+        "cms_source": "https://www.cms.int/species/appendix-i-ii-cms",
+        "caveats": "WII confirma nome e categoria; verificar identificação nominal. Não atribuir esse táxon aos mortos ou partes."
+      },
+      {
+        "id": "TG-H-20261215-AS-IN-DELHI-CBI78TURTLES-001",
+        "taxon": "Testudines indeterminados (mortos e partes)",
+        "quantity": "3 mortos; 8 carapaças; 12,5 kg de carne",
+        "identification": "Produtos sem origem taxonômica individualizada",
+        "iucn": "Indeterminável",
+        "iucn_source": "https://www.iucnredlist.org/",
+        "cites": "Indeterminável",
+        "cites_source": "https://checklist.cites.org/",
+        "cms": "Indeterminável",
+        "cms_source": "https://www.cms.int/species/appendix-i-ii-cms",
+        "caveats": "Quantidades distintas. Não adicionar carapaças ou massa aos 78 vivos/3 mortos, nem presumir origem taxonômica."
+      }
+    ],
+    "policy": "IUCN, CITES and CMS only for confirmed taxon; preserve provisional classifications and caveats. No conversion of product mass to individuals."
+  },
+  "context_references": [
+    {
+      "id": "O",
+      "type": "case_source",
+      "label": "[O]",
+      "url": "https://theprint.in/india/delhi-78-endangered-turtles-rescued-12-5-kg-meat-eight-shells-recovered-in-cbi-raid/3127219/"
+    },
+    {
+      "id": "O",
+      "type": "case_source",
+      "label": "[O]",
+      "url": "https://www.freepressjournal.in/india/cbi-rescues-78-turtles-seizes-125-kg-turtle-meat-during-searches-in-madanpur-khadar-one-arrested"
+    },
+    {
+      "id": "I",
+      "type": "institutional_document",
+      "label": "[I]",
+      "url": "https://www.traffic.org/site/assets/files/12464/traffic-factsheet-tortoises-freshwater-turtles-india-2019.pdf"
+    }
+  ],
+  "context_evidence_audit": {
+    "review_date": "2026-12-16",
+    "categories_present": [
+      "O",
+      "I"
+    ],
+    "no_forced_references": true,
+    "no_route_inference": true,
+    "trade_not_proven": false,
+    "source_case_notes": "TG-H sheet factual audit; canonical ID, URLs, location, date and lot compared. Informational entries excluded from totals. Same Pakistan bulletin describes two distinct enforcement facts."
+  },
+  "quantity_alive": 78,
+  "quantity_dead": 3,
+  "quantity_shells": 8,
+  "quantity_mass_kg": 12.5,
+  "quantity_components": [
+    {
+      "unit": "animals_alive",
+      "count": 78
+    },
+    {
+      "unit": "animals_dead",
+      "count": 3
+    },
+    {
+      "unit": "shells",
+      "count": 8
+    },
+    {
+      "unit": "meat_kg",
+      "count": 12.5
+    }
+  ],
+  "title_pt": "CBI recupera 78 quelônios vivos e produtos em Delhi",
+  "location_label_pt": "Madanpur Khadar, Delhi",
+  "fauna_label_pt": "Répteis",
+  "taxon_text_pt": "72 Indian flapshell turtle e 6 Indian softshell turtle (nomes comuns); 3 mortos e produtos sem identificação nominal",
+  "modal_label_pt": "Posse e investigação de comércio ilegal",
+  "quantity_label_pt": "78 vivos, 3 mortos; 8 carapaças e 12,5 kg de carne separados",
+  "quantity_note_pt": "78 vivos, 3 mortos; 8 carapaças e 12,5 kg de carne separados",
+  "geographic_note_pt": "Ponto de referência da localidade indicada; não é posição exata da apreensão.",
+  "card_text_pt": "CBI recupera 78 quelônios vivos e produtos em Delhi",
+  "context_pt": "[O] Em 15/12/2026, a imprensa reproduziu comunicado da CBI sobre buscas em Madanpur Khadar, sudeste de Delhi. Foram recuperados 72 quelônios chamados Indian flapshell turtle e seis Indian softshell turtle vivos, três quelônios mortos, oito carapaças e 12,5 kg de carne; uma pessoa foi detida e os animais/produtos entregues ao departamento florestal. A investigação procura outros envolvidos. Especialistas confirmaram proteção nacional Schedule I, mas nenhuma rota ou venda efetiva foi divulgada.\n\n[I] O levantamento técnico da TRAFFIC de 2009–2019 registra as tartarugas Indian softshell e Indian flapshell entre os quelônios mais apreendidos quando houve identificação na Índia. O histórico confirma a importância desses grupos na fiscalização nacional, sem atribuir uma origem ao lote de Delhi.\n\nData operacional não confirmada; a data de divulgação não equivale ao dia do fato. Registro informativo, excluído dos totais.",
+  "route_audit_note_pt": "Nenhuma rota de tráfico confirmada.",
+  "references_text_pt": "[O] https://theprint.in/india/delhi-78-endangered-turtles-rescued-12-5-kg-meat-eight-shells-recovered-in-cbi-raid/3127219/ ; [O] https://www.freepressjournal.in/india/cbi-rescues-78-turtles-seizes-125-kg-turtle-meat-during-searches-in-madanpur-khadar-one-arrested ; [I] https://www.traffic.org/site/assets/files/12464/traffic-factsheet-tortoises-freshwater-turtles-india-2019.pdf",
+  "title_en": "CBI recovers 78 live turtles and wildlife products in Delhi",
+  "location_label_en": "Madanpur Khadar, Delhi",
+  "fauna_label_en": "Reptiles",
+  "taxon_text_en": "72 Indian flapshell turtles and 6 Indian softshell turtles (common names); 3 dead turtles and products without species identification",
+  "modal_label_en": "Possession and illegal trade investigation",
+  "quantity_label_en": "78 live, 3 dead; 8 shells and 12.5 kg meat separately",
+  "quantity_note_en": "78 live, 3 dead; 8 shells and 12.5 kg meat separately",
+  "geographic_note_en": "Reference point for the reported locality; not the exact seizure location.",
+  "card_text_en": "CBI recovers 78 live turtles and wildlife products in Delhi",
+  "context_en": "[O] On 15 December 2026, media reproduced a CBI statement on searches in Madanpur Khadar, southeastern Delhi. Officers recovered 72 Indian flapshell turtles and six Indian softshell turtles alive, three dead turtles, eight shells and 12.5 kg of turtle meat. One person was arrested and the animals/products transferred to the forest department. Investigation continues. Experts confirmed national Schedule I protection; no trafficking route or completed sale was disclosed.\n\n[I] TRAFFIC’s 2009–2019 technical assessment records Indian softshell and Indian flapshell turtles among the most frequently seized turtles where identification was available in India. This establishes their relevance to national enforcement without establishing the Delhi consignment’s provenance.\n\nOperational date unconfirmed; publication date is not the incident date. Informational record, excluded from totals.",
+  "route_audit_note_en": "No trafficking route confirmed.",
+  "references_text_en": "[O] https://theprint.in/india/delhi-78-endangered-turtles-rescued-12-5-kg-meat-eight-shells-recovered-in-cbi-raid/3127219/ ; [O] https://www.freepressjournal.in/india/cbi-rescues-78-turtles-seizes-125-kg-turtle-meat-during-searches-in-madanpur-khadar-one-arrested ; [I] https://www.traffic.org/site/assets/files/12464/traffic-factsheet-tortoises-freshwater-turtles-india-2019.pdf",
+  "title_es": "CBI recupera 78 quelonios vivos y productos en Delhi",
+  "location_label_es": "Madanpur Khadar, Delhi",
+  "fauna_label_es": "Reptiles",
+  "taxon_text_es": "72 Indian flapshell turtle y 6 Indian softshell turtle (nombres comunes); 3 muertos y productos sin identificación nominal",
+  "modal_label_es": "Tenencia e investigación de comercio ilegal",
+  "quantity_label_es": "78 vivos, 3 muertos; 8 caparazones y 12,5 kg de carne por separado",
+  "quantity_note_es": "78 vivos, 3 muertos; 8 caparazones y 12,5 kg de carne por separado",
+  "geographic_note_es": "Punto de referencia de la localidad indicada; no es la posición exacta del decomiso.",
+  "card_text_es": "CBI recupera 78 quelonios vivos y productos en Delhi",
+  "context_es": "[O] El 15/12/2026, la prensa reprodujo un comunicado de la CBI sobre registros en Madanpur Khadar, sudeste de Delhi. Recuperaron 72 tortugas Indian flapshell y seis Indian softshell vivas, tres tortugas muertas, ocho caparazones y 12,5 kg de carne. Una persona fue detenida y el material entregado al departamento forestal. Los expertos confirmaron protección nacional Schedule I, sin ruta ni venta documentadas.\n\n[I] El informe técnico de TRAFFIC de 2009–2019 incluye a las tortugas Indian softshell e Indian flapshell entre los quelonios más incautados cuando se documentó la identificación en India. Este historial contextualiza la fiscalización nacional sin establecer la procedencia del lote de Delhi.\n\nFecha operativa sin confirmar; la fecha de publicación no equivale al día del hecho. Registro informativo, excluido de los totales.",
+  "route_audit_note_es": "Ninguna ruta de tráfico confirmada.",
+  "references_text_es": "[O] https://theprint.in/india/delhi-78-endangered-turtles-rescued-12-5-kg-meat-eight-shells-recovered-in-cbi-raid/3127219/ ; [O] https://www.freepressjournal.in/india/cbi-rescues-78-turtles-seizes-125-kg-turtle-meat-during-searches-in-madanpur-khadar-one-arrested ; [I] https://www.traffic.org/site/assets/files/12464/traffic-factsheet-tortoises-freshwater-turtles-india-2019.pdf"
+}

@@ -1,0 +1,162 @@
+{
+  "id": "tgh-20261212-mx-cdmx-82-parcel-turtles",
+  "tgh_record_id": "TG-H-20261212-AM-MX-CDMX-VC82TURTLES-001",
+  "status": "VALIDATED",
+  "country": "México",
+  "country_code": "MX",
+  "region": "Américas",
+  "event_date": "2026-12-12",
+  "event_end_date": null,
+  "event_date_precision": "day",
+  "publication_date": "2026-12-12",
+  "publication_date_precision": "day",
+  "date_role": "event_and_publication",
+  "coordinates": {
+    "lat": 19.42063,
+    "lon": -99.08888
+  },
+  "coordinate_precision": "locality_generalized",
+  "georeference_method": "documented_locality_reference",
+  "georeference_source": "https://mapcarta.com/es/N9041879234",
+  "is_exact_seizure_position": false,
+  "fauna_groups_aggregated": [
+    "Répteis"
+  ],
+  "modal_primary": "Transporte irregular por encomenda",
+  "quantity_count": 82,
+  "quantity_kind": "animals",
+  "quantity_qualifier": "exact",
+  "quantity_by_group": {
+    "Répteis": 82
+  },
+  "quantity_unassigned": 0,
+  "aggregate_operation": false,
+  "exclude_from_totals": false,
+  "trafficking_evidence_level": "DIRECT_TRADE_OR_DOCUMENTED_IRREGULAR_TRANSPORT",
+  "route_audit_status": "NO_UNVERIFIED_ROUTE",
+  "source_label": "oem.com.mx",
+  "source_url": "https://oem.com.mx/la-prensa/policiaca/encuentran-82-tortugas-dentro-de-paquetes-en-empresa-de-paqueteria-de-venustiano-carranza-33566766",
+  "taxon_text": "Testudines; espécies não informadas",
+  "localization_schema_version": 1,
+  "case_context_status": "PT_EN_ES_OSINT_REVIEWED",
+  "source_reconciliation_status": "TG_H_FINAL_ELIGIBLE_AUDIT_2026_12_16",
+  "ingestion_batch": "TG-H-2026-12-16-PUBLICATION-AUTHORIZED-SECOND-LOT",
+  "added_at": "2026-12-16T13:42:31Z",
+  "context_updated_at": "2026-12-16T13:42:31Z",
+  "image_url": null,
+  "image_source_url": null,
+  "image_status": "NOT_VALIDATED",
+  "species_conservation_review": {
+    "review_date": "2026-12-16",
+    "records": [
+      {
+        "id": "TG-H-20261212-AM-MX-CDMX-VC82TURTLES-001",
+        "taxon": "Testudines, identificação indeterminada",
+        "quantity": 82,
+        "identification": "Grupo/vernacular sem confirmação nominal",
+        "iucn": "Indeterminável",
+        "iucn_source": "https://www.iucnredlist.org/",
+        "cites": "Indeterminável",
+        "cites_source": "https://checklist.cites.org/",
+        "cms": "Indeterminável",
+        "cms_source": "https://www.cms.int/sites/default/files/basic_page_documents/revised-appendices_cop15_e.pdf",
+        "caveats": "Sem espécies/país de origem. CITES e CMS não atribuíveis ao conjunto de Testudines."
+      }
+    ],
+    "policy": "IUCN, CITES and CMS only for confirmed taxon; preserve provisional classifications and caveats. No conversion of product mass to individuals."
+  },
+  "context_references": [
+    {
+      "id": "O",
+      "type": "case_source",
+      "label": "[O]",
+      "url": "https://oem.com.mx/la-prensa/policiaca/encuentran-82-tortugas-dentro-de-paquetes-en-empresa-de-paqueteria-de-venustiano-carranza-33566766"
+    },
+    {
+      "id": "O",
+      "type": "case_source",
+      "label": "[O]",
+      "url": "https://www.meganoticias.mx/cdmx/noticia/rescatan-a-82-tortugas-traficadas-por-paqueter%C3%ADa-en-cdmx/797751"
+    },
+    {
+      "id": "O",
+      "type": "case_source",
+      "label": "[O]",
+      "url": "https://www.unotv.com/estados/ciudad-de-mexico/rescatan-a-82-tortugas-traficadas-por-paqueteria-en-la-venustiano-carranza/"
+    },
+    {
+      "id": "O",
+      "type": "case_source",
+      "label": "[O]",
+      "url": "https://www.tvazteca.com/aztecanoticias/que-llevaban-esas-tres-cajas-rayos-x-delatan-82-tortugas-en-paqueteria-de-cdmx/"
+    },
+    {
+      "id": "S",
+      "type": "scientific_study",
+      "label": "[S]",
+      "url": "https://doi.org/10.1002/jwmg.70141"
+    }
+  ],
+  "context_evidence_audit": {
+    "review_date": "2026-12-16",
+    "categories_present": [
+      "O",
+      "S"
+    ],
+    "no_forced_references": true,
+    "no_route_inference": true,
+    "trade_not_proven": false,
+    "source_case_notes": "TG-H sheet factual audit; canonical ID, URLs, location, date and lot compared. Informational entries excluded from totals. Same Pakistan bulletin describes two distinct enforcement facts."
+  },
+  "quantity_alive": 82,
+  "quantity_components": [
+    {
+      "unit": "animals",
+      "count": 10
+    },
+    {
+      "unit": "animals",
+      "count": 31
+    },
+    {
+      "unit": "animals",
+      "count": 41
+    }
+  ],
+  "title_pt": "SSC recupera 82 tartarugas em encomendas na Cidade do México",
+  "location_label_pt": "Colonia Federal, Venustiano Carranza, Cidade do México",
+  "fauna_label_pt": "Répteis",
+  "taxon_text_pt": "Testudines; espécies não informadas",
+  "modal_label_pt": "Transporte irregular por encomenda",
+  "quantity_label_pt": "82 tartarugas vivas",
+  "quantity_note_pt": "82 tartarugas vivas",
+  "geographic_note_pt": "Ponto de referência da localidade indicada; não é posição exata da apreensão.",
+  "card_text_pt": "SSC recupera 82 tartarugas em encomendas na Cidade do México",
+  "context_pt": "[O] Em 12/12/2026, a SSC recuperou 82 tartarugas em três caixas (10, 31 e 41) na área de exportação de empresa de remessas na Colonia Federal, Venustiano Carranza, Cidade do México. A TV Azteca especifica o dia operacional; as notícias relatam animais debilitados. Não foram informados espécie, origem ou país de destino; área de exportação não confirma itinerário.\n\n[S] Chatfield et al. (2026) testaram marcadores químicos em 449 quelônios de três espécies do leste dos EUA para diferenciar origem cativa e silvestre, com 99,55% de acurácia na amostra de desenvolvimento. É uma abordagem forense promissora, não identificação nem validação de procedência deste lote mexicano.",
+  "route_audit_note_pt": "Nenhuma rota de tráfico confirmada.",
+  "references_text_pt": "[O] https://oem.com.mx/la-prensa/policiaca/encuentran-82-tortugas-dentro-de-paquetes-en-empresa-de-paqueteria-de-venustiano-carranza-33566766 ; [O] https://www.meganoticias.mx/cdmx/noticia/rescatan-a-82-tortugas-traficadas-por-paqueter%C3%ADa-en-cdmx/797751 ; [O] https://www.unotv.com/estados/ciudad-de-mexico/rescatan-a-82-tortugas-traficadas-por-paqueteria-en-la-venustiano-carranza/ ; [O] https://www.tvazteca.com/aztecanoticias/que-llevaban-esas-tres-cajas-rayos-x-delatan-82-tortugas-en-paqueteria-de-cdmx/ ; [S] https://doi.org/10.1002/jwmg.70141",
+  "title_en": "SSC recovers 82 turtles in parcels in Mexico City",
+  "location_label_en": "Colonia Federal, Venustiano Carranza, Mexico City",
+  "fauna_label_en": "Reptiles",
+  "taxon_text_en": "Testudines; species not disclosed",
+  "modal_label_en": "Unlawful parcel shipment",
+  "quantity_label_en": "82 live turtles",
+  "quantity_note_en": "82 live turtles",
+  "geographic_note_en": "Reference point for the reported locality; not the exact seizure location.",
+  "card_text_en": "SSC recovers 82 turtles in parcels in Mexico City",
+  "context_en": "[O] On 12 December 2026, SSC recovered 82 turtles in three boxes (10, 31 and 41) in the export area of a parcel company in Colonia Federal, Venustiano Carranza, Mexico City. TV Azteca specifies the operation date; reports describe some animals in poor condition. Species, origin and destination country were not disclosed; the export area does not establish a route.\n\n[S] Chatfield et al. (2026) tested chemical markers on 449 turtles from three eastern US species to distinguish captive from wild origin, achieving 99.55% accuracy in the development sample. This is a promising forensic approach, not identification or provenance validation for this Mexican lot.",
+  "route_audit_note_en": "No trafficking route confirmed.",
+  "references_text_en": "[O] https://oem.com.mx/la-prensa/policiaca/encuentran-82-tortugas-dentro-de-paquetes-en-empresa-de-paqueteria-de-venustiano-carranza-33566766 ; [O] https://www.meganoticias.mx/cdmx/noticia/rescatan-a-82-tortugas-traficadas-por-paqueter%C3%ADa-en-cdmx/797751 ; [O] https://www.unotv.com/estados/ciudad-de-mexico/rescatan-a-82-tortugas-traficadas-por-paqueteria-en-la-venustiano-carranza/ ; [O] https://www.tvazteca.com/aztecanoticias/que-llevaban-esas-tres-cajas-rayos-x-delatan-82-tortugas-en-paqueteria-de-cdmx/ ; [S] https://doi.org/10.1002/jwmg.70141",
+  "title_es": "SSC recupera 82 tortugas en paquetes en Ciudad de México",
+  "location_label_es": "Colonia Federal, Venustiano Carranza, Ciudad de México",
+  "fauna_label_es": "Reptiles",
+  "taxon_text_es": "Testudines; especies no informadas",
+  "modal_label_es": "Transporte irregular por paquetería",
+  "quantity_label_es": "82 tortugas vivas",
+  "quantity_note_es": "82 tortugas vivas",
+  "geographic_note_es": "Punto de referencia de la localidad indicada; no es la posición exacta del decomiso.",
+  "card_text_es": "SSC recupera 82 tortugas en paquetes en Ciudad de México",
+  "context_es": "[O] El 12/12/2026 la SSC recuperó 82 tortugas en tres cajas (10, 31 y 41) en el área de exportación de una empresa de paquetería en la colonia Federal, Venustiano Carranza, Ciudad de México. TV Azteca precisa la fecha operativa; se informó de animales debilitados. No se comunicaron especie, origen ni país de destino; el área de exportación no prueba una ruta.\n\n[S] Chatfield et al. (2026) probaron marcadores químicos en 449 tortugas de tres especies del este de EE. UU. para distinguir origen cautivo y silvestre, con exactitud de 99,55% en la muestra de desarrollo. Es un recurso forense prometedor, no identificación ni validación de procedencia del lote mexicano.",
+  "route_audit_note_es": "Ninguna ruta de tráfico confirmada.",
+  "references_text_es": "[O] https://oem.com.mx/la-prensa/policiaca/encuentran-82-tortugas-dentro-de-paquetes-en-empresa-de-paqueteria-de-venustiano-carranza-33566766 ; [O] https://www.meganoticias.mx/cdmx/noticia/rescatan-a-82-tortugas-traficadas-por-paqueter%C3%ADa-en-cdmx/797751 ; [O] https://www.unotv.com/estados/ciudad-de-mexico/rescatan-a-82-tortugas-traficadas-por-paqueteria-en-la-venustiano-carranza/ ; [O] https://www.tvazteca.com/aztecanoticias/que-llevaban-esas-tres-cajas-rayos-x-delatan-82-tortugas-en-paqueteria-de-cdmx/ ; [S] https://doi.org/10.1002/jwmg.70141"
+}

@@ -1,0 +1,148 @@
+{
+  "id": "tgh-20261209-ar-pichanal-9-market-birds",
+  "tgh_record_id": "TG-H-20261209-AM-AR-SALTA-PICHANAL9BIRDS-001",
+  "status": "VALIDATED",
+  "country": "Argentina",
+  "country_code": "AR",
+  "region": "Américas",
+  "event_date": null,
+  "event_end_date": null,
+  "event_date_precision": "unknown",
+  "publication_date": "2026-12-09",
+  "publication_date_precision": "day",
+  "date_role": "publication_only_event_day_unconfirmed",
+  "coordinates": {
+    "lat": -23.32206,
+    "lon": -64.22693
+  },
+  "coordinate_precision": "municipality_generalized",
+  "georeference_method": "documented_locality_reference",
+  "georeference_source": "https://mapcarta.com/pt/20028458",
+  "is_exact_seizure_position": false,
+  "fauna_groups_aggregated": [
+    "Aves"
+  ],
+  "modal_primary": "Comércio ilícito de fauna",
+  "quantity_count": 9,
+  "quantity_kind": "animals",
+  "quantity_qualifier": "exact",
+  "quantity_by_group": {
+    "Aves": 9
+  },
+  "quantity_unassigned": 0,
+  "aggregate_operation": false,
+  "exclude_from_totals": true,
+  "trafficking_evidence_level": "DIRECT_TRADE_OR_DOCUMENTED_IRREGULAR_TRANSPORT",
+  "route_audit_status": "NO_UNVERIFIED_ROUTE",
+  "source_label": "prensa.policiadesalta.gob.ar",
+  "source_url": "https://prensa.policiadesalta.gob.ar/?p=23305",
+  "taxon_text": "3 loros e 6 catas (nomes comuns)",
+  "localization_schema_version": 1,
+  "case_context_status": "PT_EN_ES_OSINT_REVIEWED",
+  "source_reconciliation_status": "TG_H_FINAL_ELIGIBLE_AUDIT_2026_12_16",
+  "ingestion_batch": "TG-H-2026-12-16-PUBLICATION-AUTHORIZED-SECOND-LOT",
+  "added_at": "2026-12-16T13:42:31Z",
+  "context_updated_at": "2026-12-16T13:42:31Z",
+  "image_url": null,
+  "image_source_url": null,
+  "image_status": "NOT_VALIDATED",
+  "species_conservation_review": {
+    "review_date": "2026-12-16",
+    "records": [
+      {
+        "id": "TG-H-20261209-AM-AR-SALTA-PICHANAL9BIRDS-001",
+        "taxon": "Psittaciformes — loros",
+        "quantity": 3,
+        "identification": "Vernacular/grupo indeterminado",
+        "iucn": "Indeterminável",
+        "iucn_source": "https://www.iucnredlist.org/",
+        "cites": "Indeterminável",
+        "cites_source": "https://checklist.cites.org/",
+        "cms": "Indeterminável",
+        "cms_source": "https://www.cms.int/species/appendix-i-ii-cms",
+        "caveats": "Vernacular sem laudo; não inferir apêndice comum a toda a ordem."
+      },
+      {
+        "id": "TG-H-20261209-AM-AR-SALTA-PICHANAL9BIRDS-001",
+        "taxon": "Psittaciformes — catas",
+        "quantity": 6,
+        "identification": "Vernacular/grupo indeterminado",
+        "iucn": "Indeterminável",
+        "iucn_source": "https://www.iucnredlist.org/",
+        "cites": "Indeterminável",
+        "cites_source": "https://checklist.cites.org/",
+        "cms": "Indeterminável",
+        "cms_source": "https://www.cms.int/species/appendix-i-ii-cms",
+        "caveats": "Vernacular sem laudo; não inferir espécie."
+      }
+    ],
+    "policy": "IUCN, CITES and CMS only for confirmed taxon; preserve provisional classifications and caveats. No conversion of product mass to individuals."
+  },
+  "context_references": [
+    {
+      "id": "O",
+      "type": "case_source",
+      "label": "[O]",
+      "url": "https://prensa.policiadesalta.gob.ar/?p=23305"
+    },
+    {
+      "id": "O",
+      "type": "case_source",
+      "label": "[O]",
+      "url": "https://www.saltahoy.com.ar/noticia/la-policia-rescato-nueve-aves-silvestres-en-pichanal"
+    },
+    {
+      "id": "S",
+      "type": "scientific_study",
+      "label": "[S]",
+      "url": "https://doi.org/10.1093/ornithapp/duaf012"
+    }
+  ],
+  "context_evidence_audit": {
+    "review_date": "2026-12-16",
+    "categories_present": [
+      "O",
+      "S"
+    ],
+    "no_forced_references": true,
+    "no_route_inference": true,
+    "trade_not_proven": false,
+    "source_case_notes": "TG-H sheet factual audit; canonical ID, URLs, location, date and lot compared. Informational entries excluded from totals. Same Pakistan bulletin describes two distinct enforcement facts."
+  },
+  "title_pt": "Polícia recupera nove aves oferecidas à venda em Pichanal",
+  "location_label_pt": "Pichanal, Salta",
+  "fauna_label_pt": "Aves",
+  "taxon_text_pt": "3 loros e 6 catas (nomes comuns)",
+  "modal_label_pt": "Comércio ilícito de fauna",
+  "quantity_label_pt": "9 aves",
+  "quantity_note_pt": "9 aves",
+  "geographic_note_pt": "Ponto de referência da localidade indicada; não é posição exata da apreensão.",
+  "card_text_pt": "Polícia recupera nove aves oferecidas à venda em Pichanal",
+  "context_pt": "[O] A polícia provincial de Salta informou em 09/12 que, após alerta difundido em redes sociais, agentes identificaram oferta de aves silvestres na via pública em Pichanal, recuperando três loros e seis catas. Uma pessoa foi autuada. Não há data específica da fiscalização, identificação nominal, origem de captura, comprador ou rota. [S] López et al. (2025) documentaram comércio ilegal de aves em rede social em várias províncias argentinas; o estudo oferece contexto nacional, sem demonstrar transação online nesta ocorrência.\n\nData operacional não confirmada; a data de divulgação não equivale ao dia do fato. Registro informativo, excluído dos totais.",
+  "route_audit_note_pt": "Nenhuma rota de tráfico confirmada.",
+  "references_text_pt": "[O] https://prensa.policiadesalta.gob.ar/?p=23305 ; [O] https://www.saltahoy.com.ar/noticia/la-policia-rescato-nueve-aves-silvestres-en-pichanal ; [S] https://doi.org/10.1093/ornithapp/duaf012",
+  "title_en": "Police recover nine birds offered for sale in Pichanal",
+  "location_label_en": "Pichanal, Salta",
+  "fauna_label_en": "Birds",
+  "taxon_text_en": "3 loros and 6 catas (local names)",
+  "modal_label_en": "Illegal wildlife trade",
+  "quantity_label_en": "9 birds",
+  "quantity_note_en": "9 birds",
+  "geographic_note_en": "Reference point for the reported locality; not the exact seizure location.",
+  "card_text_en": "Police recover nine birds offered for sale in Pichanal",
+  "context_en": "[O] Salta provincial police reported on 9 December that following a social media alert, officers detected wild birds offered for sale in public in Pichanal and recovered three parrots and six birds called catas. One person was cited. The precise operation date, species, capture origin, buyer and route are unknown. [S] López et al. (2025) documented online illegal bird trade in several Argentine provinces; this national context does not establish an online transaction in this event.\n\nOperational date unconfirmed; publication date is not the incident date. Informational record, excluded from totals.",
+  "route_audit_note_en": "No trafficking route confirmed.",
+  "references_text_en": "[O] https://prensa.policiadesalta.gob.ar/?p=23305 ; [O] https://www.saltahoy.com.ar/noticia/la-policia-rescato-nueve-aves-silvestres-en-pichanal ; [S] https://doi.org/10.1093/ornithapp/duaf012",
+  "title_es": "Policía recupera nueve aves ofrecidas a la venta en Pichanal",
+  "location_label_es": "Pichanal, Salta",
+  "fauna_label_es": "Aves",
+  "taxon_text_es": "3 loros y 6 catas (nombres comunes)",
+  "modal_label_es": "Comercio ilegal de fauna",
+  "quantity_label_es": "9 aves",
+  "quantity_note_es": "9 aves",
+  "geographic_note_es": "Punto de referencia de la localidad indicada; no es la posición exacta del decomiso.",
+  "card_text_es": "Policía recupera nueve aves ofrecidas a la venta en Pichanal",
+  "context_es": "[O] La Policía de Salta informó el 09/12 que, tras una alerta difundida en redes sociales, constató oferta de aves silvestres en la vía pública de Pichanal y recuperó tres loros y seis catas. Una persona fue infraccionada. Fecha específica, especies, procedencia, comprador y ruta no precisados. [S] López et al. (2025) documentaron comercio ilegal de aves en redes sociales en varias provincias argentinas; no prueba transacción online en este caso.\n\nFecha operativa sin confirmar; la fecha de publicación no equivale al día del hecho. Registro informativo, excluido de los totales.",
+  "route_audit_note_es": "Ninguna ruta de tráfico confirmada.",
+  "references_text_es": "[O] https://prensa.policiadesalta.gob.ar/?p=23305 ; [O] https://www.saltahoy.com.ar/noticia/la-policia-rescato-nueve-aves-silvestres-en-pichanal ; [S] https://doi.org/10.1093/ornithapp/duaf012"
+}

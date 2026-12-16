@@ -15907,6 +15907,44 @@
       "source_url": "https://www.gob.mx/profepa/prensa/profepa-y-policia-federal-aseguran-387-ejemplares-de-fauna-silvestre-y-788-orquideas-en-caseta-de-chalco",
       "geometry_is_schematic": true,
       "route_scope": "documented_partial_movement"
+    },
+    {
+      "id": "tgh-20261210-es-tenerife-23-wild-birds-r01",
+      "event_match": {
+        "event_id": "tgh-20261210-es-tenerife-23-wild-birds"
+      },
+      "status": "DOCUMENTED",
+      "route_type": "planned_movement",
+      "direction": "forward",
+      "line_style": "solid",
+      "label_pt": "Santa Cruz de Tenerife → Agaete (Gran Canaria), rota marítima pretendida documentada",
+      "label_en": "Santa Cruz de Tenerife → Agaete (Gran Canaria), documented intended maritime route",
+      "label_es": "Santa Cruz de Tenerife → Agaete (Gran Canaria), ruta marítima prevista documentada",
+      "segments": [
+        {
+          "from": {
+            "name": "Porto de Santa Cruz de Tenerife",
+            "country": "Espanha",
+            "lat": 28.46028,
+            "lon": -16.24639,
+            "precision": "port_reference"
+          },
+          "to": {
+            "name": "Porto de Las Nieves, Agaete (destino pretendido)",
+            "country": "Espanha",
+            "lat": 28.10151,
+            "lon": -15.70903,
+            "precision": "port_reference"
+          }
+        }
+      ],
+      "evidence_pt": "Santa Cruz de Tenerife → Agaete (Gran Canaria), rota marítima pretendida documentada; interceptação antes do embarque.",
+      "evidence_en": "Santa Cruz de Tenerife → Agaete (Gran Canaria), documented intended maritime route; intercepted before boarding.",
+      "evidence_es": "Santa Cruz de Tenerife → Agaete (Gran Canaria), ruta marítima prevista documentada; interceptada antes del embarque.",
+      "source_label": "www.europapress.es",
+      "source_url": "https://www.europapress.es/islas-canarias/noticia-interceptados-puerto-santa-cruz-tenerife-23-pajaros-iban-ser-trasladados-ilegalmente-20261210131514.html",
+      "geometry_is_schematic": true,
+      "route_scope": "intended_destination_only"
     }
   ],
   "network_context": [

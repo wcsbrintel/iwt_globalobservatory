@@ -1,0 +1,122 @@
+{
+  "id": "tgh-20261208-pk-muzaffargarh-25-partridges",
+  "tgh_record_id": "TG-H-20261208-AS-PK-MUZAFFARGARH25PARTRIDGES-001",
+  "status": "VALIDATED",
+  "country": "Paquistão",
+  "country_code": "PK",
+  "region": "Ásia",
+  "event_date": null,
+  "event_end_date": null,
+  "event_date_precision": "unknown",
+  "publication_date": "2026-12-08",
+  "publication_date_precision": "day",
+  "date_role": "publication_only_event_day_unconfirmed",
+  "coordinates": {
+    "lat": 30.0743,
+    "lon": 71.1906
+  },
+  "coordinate_precision": "district_generalized",
+  "georeference_method": "documented_locality_reference",
+  "georeference_source": "https://mapcarta.com/Muzaffargarh",
+  "is_exact_seizure_position": false,
+  "fauna_groups_aggregated": [
+    "Aves"
+  ],
+  "modal_primary": "Comércio ilícito de fauna",
+  "quantity_count": 25,
+  "quantity_kind": "animals",
+  "quantity_qualifier": "exact",
+  "quantity_by_group": {
+    "Aves": 25
+  },
+  "quantity_unassigned": 0,
+  "aggregate_operation": false,
+  "exclude_from_totals": true,
+  "trafficking_evidence_level": "DIRECT_TRADE_OR_DOCUMENTED_IRREGULAR_TRANSPORT",
+  "route_audit_status": "NO_UNVERIFIED_ROUTE",
+  "source_label": "www.urdupoint.com",
+  "source_url": "https://www.urdupoint.com/daily/livenews/2026-12-08/news-5037467.html",
+  "taxon_text": "Perdizes (espécies não informadas)",
+  "localization_schema_version": 1,
+  "case_context_status": "PT_EN_ES_OSINT_REVIEWED",
+  "source_reconciliation_status": "TG_H_FINAL_ELIGIBLE_AUDIT_2026_12_16",
+  "ingestion_batch": "TG-H-2026-12-16-PUBLICATION-AUTHORIZED-SECOND-LOT",
+  "added_at": "2026-12-16T13:42:31Z",
+  "context_updated_at": "2026-12-16T13:42:31Z",
+  "image_url": null,
+  "image_source_url": null,
+  "image_status": "NOT_VALIDATED",
+  "species_conservation_review": {
+    "review_date": "2026-12-16",
+    "records": [
+      {
+        "id": "TG-H-20261208-AS-PK-MUZAFFARGARH25PARTRIDGES-001",
+        "taxon": "Galliformes indeterminados (perdizes)",
+        "quantity": 25,
+        "identification": "Nome vernacular; espécie incerta",
+        "iucn": "Indeterminável",
+        "iucn_source": "https://www.iucnredlist.org/",
+        "cites": "Indeterminável",
+        "cites_source": "https://checklist.cites.org/",
+        "cms": "Indeterminável",
+        "cms_source": "https://www.cms.int/species/appendix-i-ii-cms",
+        "caveats": "Aves soltas; não atribuir espécie nem data exata."
+      }
+    ],
+    "policy": "IUCN, CITES and CMS only for confirmed taxon; preserve provisional classifications and caveats. No conversion of product mass to individuals."
+  },
+  "context_references": [
+    {
+      "id": "O",
+      "type": "case_source",
+      "label": "[O]",
+      "url": "https://www.urdupoint.com/daily/livenews/2026-12-08/news-5037467.html"
+    }
+  ],
+  "context_evidence_audit": {
+    "review_date": "2026-12-16",
+    "categories_present": [
+      "O"
+    ],
+    "no_forced_references": true,
+    "no_route_inference": true,
+    "trade_not_proven": false,
+    "source_case_notes": "TG-H sheet factual audit; canonical ID, URLs, location, date and lot compared. Informational entries excluded from totals. Same Pakistan bulletin describes two distinct enforcement facts."
+  },
+  "title_pt": "Agentes recuperam 25 perdizes em Muzaffargarh",
+  "location_label_pt": "Muzaffargarh, Punjab",
+  "fauna_label_pt": "Aves",
+  "taxon_text_pt": "Perdizes (espécies não informadas)",
+  "modal_label_pt": "Comércio ilícito de fauna",
+  "quantity_label_pt": "25 aves recuperadas e soltas",
+  "quantity_note_pt": "25 aves recuperadas e soltas",
+  "geographic_note_pt": "Ponto de referência da localidade indicada; não é posição exata da apreensão.",
+  "card_text_pt": "Agentes recuperam 25 perdizes em Muzaffargarh",
+  "context_pt": "[O] Em 08/12/2026, APP divulgou informação do Departamento de Fauna de Punjab sobre ação de agentes de Muzaffargarh que detiveram dois suspeitos de contrabando de perdizes e recuperaram 25 aves. Após instauração de procedimento, as aves foram soltas. Dia da intervenção, espécie, origem de captura, destino e rota não foram especificados.\n\nData operacional não confirmada; a data de divulgação não equivale ao dia do fato. Registro informativo, excluído dos totais.",
+  "route_audit_note_pt": "Nenhuma rota de tráfico confirmada.",
+  "references_text_pt": "[O] https://www.urdupoint.com/daily/livenews/2026-12-08/news-5037467.html",
+  "title_en": "Officers recover 25 partridges in Muzaffargarh",
+  "location_label_en": "Muzaffargarh, Punjab",
+  "fauna_label_en": "Birds",
+  "taxon_text_en": "Partridges (species not disclosed)",
+  "modal_label_en": "Illegal wildlife trade",
+  "quantity_label_en": "25 birds recovered and released",
+  "quantity_note_en": "25 birds recovered and released",
+  "geographic_note_en": "Reference point for the reported locality; not the exact seizure location.",
+  "card_text_en": "Officers recover 25 partridges in Muzaffargarh",
+  "context_en": "[O] On 8 December 2026 APP reported Punjab Wildlife Department information on a Muzaffargarh ranger operation arresting two suspected partridge smugglers and recovering 25 birds, which were released following police proceedings. Exact intervention day, species, capture origin, destination and route were not stated.\n\nOperational date unconfirmed; publication date is not the incident date. Informational record, excluded from totals.",
+  "route_audit_note_en": "No trafficking route confirmed.",
+  "references_text_en": "[O] https://www.urdupoint.com/daily/livenews/2026-12-08/news-5037467.html",
+  "title_es": "Agentes recuperan 25 perdices en Muzaffargarh",
+  "location_label_es": "Muzaffargarh, Punjab",
+  "fauna_label_es": "Aves",
+  "taxon_text_es": "Perdices (especies no informadas)",
+  "modal_label_es": "Comercio ilegal de fauna",
+  "quantity_label_es": "25 aves recuperadas y liberadas",
+  "quantity_note_es": "25 aves recuperadas y liberadas",
+  "geographic_note_es": "Punto de referencia de la localidad indicada; no es la posición exacta del decomiso.",
+  "card_text_es": "Agentes recuperan 25 perdices en Muzaffargarh",
+  "context_es": "[O] El 08/12/2026 APP divulgó información del Departamento de Fauna de Punjab sobre una intervención de guardabosques de Muzaffargarh que detuvieron a dos presuntos contrabandistas de perdices y recuperaron 25 aves, liberadas tras el trámite policial. No se precisaron fecha operativa, especie, origen, destino ni ruta.\n\nFecha operativa sin confirmar; la fecha de publicación no equivale al día del hecho. Registro informativo, excluido de los totales.",
+  "route_audit_note_es": "Ninguna ruta de tráfico confirmada.",
+  "references_text_es": "[O] https://www.urdupoint.com/daily/livenews/2026-12-08/news-5037467.html"
+}

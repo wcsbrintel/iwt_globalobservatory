@@ -1,0 +1,141 @@
+{
+  "id": "tgh-20261205-in-patharkhmah-8-392kg-pangolin-scales",
+  "tgh_record_id": "TG-H-20261205-AS-IN-ML-PATHARKHMAH-PANGOLIN-001",
+  "status": "VALIDATED",
+  "country": "Índia",
+  "country_code": "IN",
+  "region": "Ásia",
+  "event_date": "2026-12-05",
+  "event_end_date": null,
+  "event_date_precision": "day",
+  "publication_date": "2026-12-06",
+  "publication_date_precision": "day",
+  "date_role": "event_and_publication",
+  "coordinates": {
+    "lat": 25.87811,
+    "lon": 91.60706
+  },
+  "coordinate_precision": "locality_generalized",
+  "georeference_method": "documented_locality_reference",
+  "georeference_source": "https://www.cgwb.gov.in/old_website/AQM/NAQUIM_REPORT/Meghalaya/Ri%20Bhoi_report.pdf",
+  "is_exact_seizure_position": false,
+  "fauna_groups_aggregated": [
+    "Mamíferos"
+  ],
+  "modal_primary": "Comércio ilícito de fauna",
+  "quantity_count": null,
+  "quantity_kind": "product_mass_kg",
+  "quantity_qualifier": "exact",
+  "quantity_by_group": {},
+  "quantity_unassigned": 0,
+  "aggregate_operation": false,
+  "exclude_from_totals": false,
+  "trafficking_evidence_level": "DIRECT_TRADE_OR_DOCUMENTED_IRREGULAR_TRANSPORT",
+  "route_audit_status": "NO_UNVERIFIED_ROUTE",
+  "source_label": "m.dailyhunt.in",
+  "source_url": "https://m.dailyhunt.in/news/india/english/gplus%2Benglish-epaper-gpls/pangolin%2Bscales%2Bseized%2Bin%2Bassam%2Bmeghalaya%2Bwildlife%2Btrafficking%2Boperations%2Btwo%2Barrested-newsid-n736121318",
+  "taxon_text": "Manidae indeterminado (escamas)",
+  "localization_schema_version": 1,
+  "case_context_status": "PT_EN_ES_OSINT_REVIEWED",
+  "source_reconciliation_status": "WCCB_REPRODUCTION_AND_PRESS_CORROBORATION_ORIGINAL_UNAVAILABLE",
+  "ingestion_batch": "TG-H-2026-12-16-PUBLICATION-AUTHORIZED-SECOND-LOT",
+  "added_at": "2026-12-16T13:42:31Z",
+  "context_updated_at": "2026-12-16T13:42:31Z",
+  "image_url": null,
+  "image_source_url": null,
+  "image_status": "NOT_VALIDATED",
+  "species_conservation_review": {
+    "review_date": "2026-12-16",
+    "records": [
+      {
+        "id": "TG-H-20261205-AS-IN-ML-PATHARKHMAH-PANGOLIN-001",
+        "taxon": "Manidae indeterminado",
+        "quantity": "8,392 kg de escamas",
+        "identification": "Espécie não diagnosticada",
+        "iucn": "Indeterminável",
+        "iucn_source": "https://www.iucnredlist.org/",
+        "cites": "I (todas as oito espécies de pangolim)",
+        "cites_source": "https://cites.org/sites/default/files/eng/com/sc/74/E-SC74-73.pdf",
+        "cms": "Indeterminável",
+        "cms_source": "https://www.cms.int/species/appendix-i-ii-cms",
+        "caveats": "Aplicação de CITES I a todas as oito espécies; não inferir categoria específica IUCN/CMS, origem geográfica ou número de animais. Verificar listagens vigentes na integração."
+      }
+    ],
+    "policy": "IUCN, CITES and CMS only for confirmed taxon; preserve provisional classifications and caveats. No conversion of product mass to individuals."
+  },
+  "context_references": [
+    {
+      "id": "O",
+      "type": "case_source",
+      "label": "[O]",
+      "url": "https://m.dailyhunt.in/news/india/english/gplus%2Benglish-epaper-gpls/pangolin%2Bscales%2Bseized%2Bin%2Bassam%2Bmeghalaya%2Bwildlife%2Btrafficking%2Boperations%2Btwo%2Barrested-newsid-n736121318"
+    },
+    {
+      "id": "O",
+      "type": "case_source",
+      "label": "[O]",
+      "url": "https://teapaw.org/WCCBHQ/status/2129424285811060911"
+    },
+    {
+      "id": "S",
+      "type": "scientific_study",
+      "label": "[S]",
+      "url": "https://doi.org/10.1007/s10344-023-01708-9"
+    },
+    {
+      "id": "I",
+      "type": "institutional_document",
+      "label": "[I]",
+      "url": "https://www.traffic.org/publications/reports/indias-pangolins-in-illegal-wildlife-trade-2023/"
+    }
+  ],
+  "context_evidence_audit": {
+    "review_date": "2026-12-16",
+    "categories_present": [
+      "O",
+      "S",
+      "I"
+    ],
+    "no_forced_references": true,
+    "no_route_inference": true,
+    "trade_not_proven": false,
+    "source_case_notes": "TG-H sheet factual audit; canonical ID, URLs, location, date and lot compared. Informational entries excluded from totals. Same Pakistan bulletin describes two distinct enforcement facts."
+  },
+  "quantity_mass_kg": 8.392,
+  "title_pt": "Fiscalização apreende 8,392 kg de escamas de pangolim em Patharkhmah",
+  "location_label_pt": "Patharkhmah, Ri-Bhoi, Meghalaya",
+  "fauna_label_pt": "Escamas de pangolim",
+  "taxon_text_pt": "Manidae indeterminado (escamas)",
+  "modal_label_pt": "Comércio ilícito de fauna",
+  "quantity_label_pt": "8,392 kg de escamas; número de animais desconhecido",
+  "quantity_note_pt": "8,392 kg de escamas; número de animais desconhecido",
+  "geographic_note_pt": "Ponto de referência da localidade indicada; não é posição exata da apreensão.",
+  "card_text_pt": "Fiscalização apreende 8,392 kg de escamas de pangolim em Patharkhmah",
+  "context_pt": "[O] Comunicado atribuído ao WCCB informa operação em 05/12 em Patharkhmah, Ri-Bhoi, de sua unidade regional de Guwahati e fiscalização florestal de Meghalaya: 8,392 kg de escamas de pangolim e um veículo apreendidos, uma pessoa detida. Sem identificação específica ou itinerário confirmado. Original não acessível; reprodução consultada. [S] Gomez et al. (2023) analisaram apreensões de pangolins na Índia entre 1991 e 2022 e documentaram o predomínio de escamas no comércio detectado. [I] TRAFFIC/WWF-India (2023) identificaram 342 apreensões no período 2018–2022, evidenciando a persistência do comércio. Esses estudos não identificam a espécie, origem ou destino deste lote. [O] GPlus também publicou a mesma apreensão, data, massa, localidade e equipes; trata-se de repercussão do WCCB, não de confirmação independente do original.",
+  "route_audit_note_pt": "Nenhuma rota de tráfico confirmada.",
+  "references_text_pt": "[O] https://m.dailyhunt.in/news/india/english/gplus%2Benglish-epaper-gpls/pangolin%2Bscales%2Bseized%2Bin%2Bassam%2Bmeghalaya%2Bwildlife%2Btrafficking%2Boperations%2Btwo%2Barrested-newsid-n736121318 ; [O] https://teapaw.org/WCCBHQ/status/2129424285811060911 ; [S] https://doi.org/10.1007/s10344-023-01708-9 ; [I] https://www.traffic.org/publications/reports/indias-pangolins-in-illegal-wildlife-trade-2023/",
+  "title_en": "Authorities seize 8.392 kg of pangolin scales in Patharkhmah",
+  "location_label_en": "Patharkhmah, Ri-Bhoi, Meghalaya",
+  "fauna_label_en": "Pangolin scales",
+  "taxon_text_en": "Unidentified Manidae (scales)",
+  "modal_label_en": "Illegal wildlife trade",
+  "quantity_label_en": "8.392 kg of scales; animal count unknown",
+  "quantity_note_en": "8.392 kg of scales; animal count unknown",
+  "geographic_note_en": "Reference point for the reported locality; not the exact seizure location.",
+  "card_text_en": "Authorities seize 8.392 kg of pangolin scales in Patharkhmah",
+  "context_en": "[O] A statement attributed to WCCB reports a 5 December operation at Patharkhmah, Ri-Bhoi, involving its Guwahati regional unit and Meghalaya Forest: 8.392 kg of pangolin scales and a vehicle seized, one suspect detained. Species and itinerary remain unconfirmed. A reproduced statement was consulted; original inaccessible. [S] Gomez et al. (2023) examined Indian pangolin seizures from 1991 to 2022 and documented the prominence of scales in detected trade. [I] TRAFFIC/WWF-India (2023) analysed 342 seizures in 2018–2022, illustrating persistent trade. Neither study identifies the species, origin or destination of this shipment. [O] GPlus also reported the same seizure, date, weight, locality and teams; its report reproduces WCCB information, rather than providing independent verification of the original.",
+  "route_audit_note_en": "No trafficking route confirmed.",
+  "references_text_en": "[O] https://m.dailyhunt.in/news/india/english/gplus%2Benglish-epaper-gpls/pangolin%2Bscales%2Bseized%2Bin%2Bassam%2Bmeghalaya%2Bwildlife%2Btrafficking%2Boperations%2Btwo%2Barrested-newsid-n736121318 ; [O] https://teapaw.org/WCCBHQ/status/2129424285811060911 ; [S] https://doi.org/10.1007/s10344-023-01708-9 ; [I] https://www.traffic.org/publications/reports/indias-pangolins-in-illegal-wildlife-trade-2023/",
+  "title_es": "Autoridades incautan 8,392 kg de escamas de pangolín en Patharkhmah",
+  "location_label_es": "Patharkhmah, Ri-Bhoi, Meghalaya",
+  "fauna_label_es": "Escamas de pangolín",
+  "taxon_text_es": "Manidae indeterminado (escamas)",
+  "modal_label_es": "Comercio ilegal de fauna",
+  "quantity_label_es": "8,392 kg de escamas; número de animales desconocido",
+  "quantity_note_es": "8,392 kg de escamas; número de animales desconocido",
+  "geographic_note_es": "Punto de referencia de la localidad indicada; no es la posición exacta del decomiso.",
+  "card_text_es": "Autoridades incautan 8,392 kg de escamas de pangolín en Patharkhmah",
+  "context_es": "[O] Un comunicado atribuido al WCCB informa de una operación del 05/12 en Patharkhmah, Ri-Bhoi, de su unidad de Guwahati y la autoridad forestal de Meghalaya: 8,392 kg de escamas y un vehículo incautados, una persona detenida. Sin especie ni itinerario confirmados; original inaccesible, reproducción consultada. [S] Gomez et al. (2023) analizaron incautaciones de pangolines en India entre 1991 y 2022, documentando el predominio de escamas en el comercio detectado. [I] TRAFFIC/WWF-India (2023) analizaron 342 incautaciones de 2018 a 2022, mostrando la persistencia del comercio. Ningún estudio identifica la especie, origen o destino de este lote. [O] GPlus también publicó la misma incautación, fecha, peso, localidad y equipos; reproduce la información del WCCB, no constituye verificación independiente del original.",
+  "route_audit_note_es": "Ninguna ruta de tráfico confirmada.",
+  "references_text_es": "[O] https://m.dailyhunt.in/news/india/english/gplus%2Benglish-epaper-gpls/pangolin%2Bscales%2Bseized%2Bin%2Bassam%2Bmeghalaya%2Bwildlife%2Btrafficking%2Boperations%2Btwo%2Barrested-newsid-n736121318 ; [O] https://teapaw.org/WCCBHQ/status/2129424285811060911 ; [S] https://doi.org/10.1007/s10344-023-01708-9 ; [I] https://www.traffic.org/publications/reports/indias-pangolins-in-illegal-wildlife-trade-2023/"
+}
