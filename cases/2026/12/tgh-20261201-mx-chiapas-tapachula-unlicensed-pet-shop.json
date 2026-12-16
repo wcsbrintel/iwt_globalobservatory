@@ -1,0 +1,188 @@
+{
+  "id": "tgh-20261201-mx-chiapas-tapachula-unlicensed-pet-shop",
+  "tgh_record_id": "TG-H-20261201-MX-CHIS-TAPACHULA-15EXOTIC-001",
+  "status": "VALIDATED",
+  "country": "México",
+  "country_code": "MX",
+  "region": "Américas",
+  "event_date": null,
+  "event_end_date": null,
+  "event_date_precision": "unknown",
+  "publication_date": "2026-12-01",
+  "publication_date_precision": "day",
+  "date_role": "publication_only_event_day_unconfirmed",
+  "coordinates": {
+    "lat": 14.9111,
+    "lon": -92.2644
+  },
+  "coordinate_precision": "municipality_generalized",
+  "georeference_method": "INEGI_cabecera_municipal",
+  "is_exact_seizure_position": false,
+  "fauna_groups_aggregated": [
+    "Répteis",
+    "Aves"
+  ],
+  "modal_primary": "Exibição comercial de fauna sem registro obrigatório",
+  "quantity_count": null,
+  "quantity_kind": "enforcement_no_fauna_seized",
+  "quantity_qualifier": "unknown",
+  "quantity_by_group": {},
+  "quantity_unassigned": 0,
+  "aggregate_operation": false,
+  "exclude_from_totals": true,
+  "trafficking_evidence_level": "OFFICIAL_CONFIRMED_UNLICENSED_COMMERCIAL_DISPLAY_LEGAL_PROVENANCE",
+  "route_audit_status": "NO_UNVERIFIED_ROUTE",
+  "source_label": "PROFEPA",
+  "source_url": "https://www.gob.mx/profepa/prensa/clausura-profepa-establecimiento-ilegal-que-resguarda-ejemplares-de-vida-silvestre-en-chiapas?state=published",
+  "taxon_text": "1 Chamaeleo calyptratus; 14 Melopsittacus undulatus observados; nenhum apreendido",
+  "localization_schema_version": 1,
+  "case_context_status": "PT_EN_ES_OSINT_REVIEWED",
+  "source_reconciliation_status": "TG_H_PUBLICATION_AUDIT_2026_12_16",
+  "ingestion_batch": "TG-H-2026-12-16-USER_PUBLICATION_APPROVED",
+  "image_url": null,
+  "image_source_url": null,
+  "image_status": "NOT_VALIDATED",
+  "species_conservation_review": {
+    "review_date": "2026-12-16",
+    "records": [
+      {
+        "id": "TG-H-20261201-MX-CHIS-TAPACHULA-15EXOTIC-001",
+        "taxon": "Camaleão-de-véu — *Chamaeleo calyptratus*",
+        "quantity": "1 observado",
+        "identification": "Confirmado por PROFEPA",
+        "iucn": "LC — avaliação global 2012",
+        "iucn_source": "https://doi.org/10.2305/IUCN.UK.2012.RLTS.T176306A1437838.en",
+        "cites": "Apêndice II",
+        "cites_source": "https://cites.org/eng/app/appendices.php?gtranslate=ru",
+        "cms": "Não listado na versão CMS vigente de 27/06/2026",
+        "cms_source": "https://www.cms.int/sites/default/files/basic_page_documents/revised-appendices_cop15_e.pdf",
+        "caveats": "Procedência legal comprovada; falta de registro para exibição comercial; zero apreendido."
+      },
+      {
+        "id": "TG-H-20261201-MX-CHIS-TAPACHULA-15EXOTIC-001",
+        "taxon": "Periquito-australiano — *Melopsittacus undulatus*",
+        "quantity": "14 observados",
+        "identification": "Confirmado por PROFEPA",
+        "iucn": "LC global — BirdLife Australia",
+        "iucn_source": "https://birdlife.org.au/bird-profiles/budgerigar/",
+        "cites": "Não listado; exceção expressa de Psittaciformes",
+        "cites_source": "https://cites.org/eng/app/appendices.php?gtranslate=ru",
+        "cms": "Não listado na versão CMS vigente de 27/06/2026",
+        "cms_source": "https://www.cms.int/sites/default/files/basic_page_documents/revised-appendices_cop15_e.pdf",
+        "caveats": "Procedência legal documentada; não atribuir CITES II ao periquito."
+      }
+    ],
+    "policy": "Apply only substantiated taxonomic status; no inference of specimen origin, individual count, or trade from conservation listings."
+  },
+  "context_references": [
+    {
+      "id": "O",
+      "type": "case_source",
+      "label": "[O]",
+      "url": "https://www.gob.mx/profepa/prensa/clausura-profepa-establecimiento-ilegal-que-resguarda-ejemplares-de-vida-silvestre-en-chiapas?state=published"
+    },
+    {
+      "id": "O",
+      "type": "case_source",
+      "label": "[O]",
+      "url": "https://diariodechiapas.com/ultima-hora/profepa-clausura-temporalmente-parte-de-un-establecimiento-comercial-en-tapachula/"
+    },
+    {
+      "id": "I",
+      "type": "institutional_source",
+      "label": "[I]",
+      "url": "https://www.gob.mx/profepa/prensa/exhorta-profepa-a-actuar-con-responsabilidad-y-apego-a-la-legalidad-antes-de-adquirir-fauna-silvestre"
+    },
+    {
+      "id": "T",
+      "type": "technical_source",
+      "label": "[T]",
+      "url": "https://cites.org/eng/app/appendices.php?gtranslate=ru"
+    },
+    {
+      "id": "T",
+      "type": "technical_source",
+      "label": "[T]",
+      "url": "https://doi.org/10.2305/IUCN.UK.2012.RLTS.T176306A1437838.en"
+    },
+    {
+      "id": "T",
+      "type": "technical_source",
+      "label": "[T]",
+      "url": "https://birdlife.org.au/bird-profiles/budgerigar/"
+    },
+    {
+      "id": "T",
+      "type": "technical_source",
+      "label": "[T]",
+      "url": "https://www.cms.int/sites/default/files/basic_page_documents/revised-appendices_cop15_e.pdf"
+    },
+    {
+      "id": "T",
+      "type": "technical_source",
+      "label": "[T]",
+      "url": "https://www.inegi.org.mx/contenidos/productos/prod_serv/contenidos/espanol/bvinegi/productos/nueva_estruc/889463915768.pdf"
+    },
+    {
+      "id": "T",
+      "type": "technical_source",
+      "label": "[T]",
+      "url": "https://www.nationalgeographic.com/animals/reptiles/facts/veiled-chameleon?sf241809520=1"
+    }
+  ],
+  "context_evidence_audit": {
+    "review_date": "2026-12-16",
+    "categories_present": [
+      "O",
+      "I",
+      "T"
+    ],
+    "no_forced_references": true,
+    "no_route_inference": true,
+    "source_case_notes": "Único procedimento de dezembro; comunicado de setembro (3 répteis sem procedência comprovada) é distinto. Nenhuma correspondência nos 87 arquivos revisados.",
+    "canonical_manifest_count_before_publication": 1820,
+    "individual_records_reviewed": 87,
+    "trade_not_proven": true
+  },
+  "observed_count": 15,
+  "observed_quantity_by_group": {
+    "Répteis": 1,
+    "Aves": 14
+  },
+  "title_pt": "Profepa interdita parcialmente loja por exibição comercial de fauna sem registro em Tapachula",
+  "location_label_pt": "Tapachula, Chiapas, México",
+  "fauna_label_pt": "Répteis e aves exóticos",
+  "taxon_text_pt": "1 *Chamaeleo calyptratus* e 14 *Melopsittacus undulatus*",
+  "modal_label_pt": "Exibição comercial sem registro UMA/PIMVS",
+  "quantity_label_pt": "15 animais observados; nenhum apreendido",
+  "quantity_note_pt": "1 réptil e 14 aves observados; zero apreendido. Excluído dos totais de tráfico confirmado.",
+  "geographic_note_pt": "Referência da sede municipal (INEGI). Sem endereço público nem rota documentada.",
+  "card_text_pt": "Profepa constatou 15 animais de procedência legal em loja sem autorização para exposição comercial e determinou interdição parcial.",
+  "context_pt": "[O] Em comunicado de 01/12/2026 (nº 737/2026), a Profepa informou que fiscalizou um comércio de Tapachula e constatou um camaleão-de-véu (*Chamaeleo calyptratus*) e 14 periquitos-australianos (*Melopsittacus undulatus*) exibidos para comercialização. Os animais estavam em condições adequadas e a procedência legal foi comprovada. O estabelecimento não apresentou autorização/registro UMA ou PIMVS da Semarnat, necessário à atividade, sendo determinada interdição temporária parcial e procedimento administrativo. O dia da inspeção não foi publicado; 01/12 é data do comunicado. [I] Orientação pública da Profepa de maio de 2026 distingue comprovação de procedência e requisitos de manejo autorizado; a falta de autorização comercial não implica que os exemplares tenham origem ilegal. [T] O camaleão consta no Apêndice II da CITES e tem categoria IUCN LC (2012); o periquito também é LC e está expressamente excluído dos Apêndices da CITES. Nenhuma apreensão, venda efetivada, contrabando internacional, comprador ou rota foi informada. Registro consultável de irregularidade administrativa, sem atribuir 15 animais às apreensões.",
+  "route_audit_note_pt": "Referência da sede municipal (INEGI). Sem endereço público nem rota documentada.",
+  "references_text_pt": "[O] https://www.gob.mx/profepa/prensa/clausura-profepa-establecimiento-ilegal-que-resguarda-ejemplares-de-vida-silvestre-en-chiapas?state=published ; [O] https://diariodechiapas.com/ultima-hora/profepa-clausura-temporalmente-parte-de-un-establecimiento-comercial-en-tapachula/ ; [I] https://www.gob.mx/profepa/prensa/exhorta-profepa-a-actuar-con-responsabilidad-y-apego-a-la-legalidad-antes-de-adquirir-fauna-silvestre ; [T] https://cites.org/eng/app/appendices.php?gtranslate=ru ; [T] https://doi.org/10.2305/IUCN.UK.2012.RLTS.T176306A1437838.en ; [T] https://birdlife.org.au/bird-profiles/budgerigar/ ; [T] https://www.cms.int/sites/default/files/basic_page_documents/revised-appendices_cop15_e.pdf ; [T] https://www.inegi.org.mx/contenidos/productos/prod_serv/contenidos/espanol/bvinegi/productos/nueva_estruc/889463915768.pdf ; [T] https://www.nationalgeographic.com/animals/reptiles/facts/veiled-chameleon?sf241809520=1",
+  "title_en": "Profepa partially closes Tapachula shop for unauthorized commercial wildlife display",
+  "location_label_en": "Tapachula, Chiapas, Mexico",
+  "fauna_label_en": "Exotic reptiles and birds",
+  "taxon_text_en": "1 *Chamaeleo calyptratus* and 14 *Melopsittacus undulatus*",
+  "modal_label_en": "Unlicensed commercial display (UMA/PIMVS)",
+  "quantity_label_en": "15 animals observed; none seized",
+  "quantity_note_en": "1 reptile and 14 birds observed; zero seized. Excluded from confirmed trafficking totals.",
+  "geographic_note_en": "Municipal reference (INEGI); no public street address or documented route.",
+  "card_text_en": "Profepa found 15 legally sourced animals in a shop lacking authorization for commercial display and ordered partial closure.",
+  "context_en": "[O] In a 1 December 2026 release (No. 737/2026), Profepa reported inspecting a Tapachula shop exhibiting one veiled chameleon (*Chamaeleo calyptratus*) and 14 budgerigars (*Melopsittacus undulatus*) for sale. Animals were reported in appropriate conditions and legal provenance was documented. The establishment did not demonstrate the required Semarnat UMA/PIMVS registration or authorization, resulting in temporary partial closure and administrative proceedings. Exact inspection day was not disclosed; 1 December is the release date. [I] Profepa's May 2026 public guidance distinguishes lawful provenance and authorization requirements; lack of a commercial registration does not demonstrate illegal sourcing. [T] The chameleon is globally LC (2012) and CITES Appendix II; the budgerigar is LC and expressly excluded from the CITES Appendices. No seizure, completed sale, international smuggling, buyer or route was reported. This is a documented administrative commercial irregularity, not a seizure of 15 animals.",
+  "route_audit_note_en": "Municipal reference (INEGI); no public street address or documented route.",
+  "references_text_en": "[O] https://www.gob.mx/profepa/prensa/clausura-profepa-establecimiento-ilegal-que-resguarda-ejemplares-de-vida-silvestre-en-chiapas?state=published ; [O] https://diariodechiapas.com/ultima-hora/profepa-clausura-temporalmente-parte-de-un-establecimiento-comercial-en-tapachula/ ; [I] https://www.gob.mx/profepa/prensa/exhorta-profepa-a-actuar-con-responsabilidad-y-apego-a-la-legalidad-antes-de-adquirir-fauna-silvestre ; [T] https://cites.org/eng/app/appendices.php?gtranslate=ru ; [T] https://doi.org/10.2305/IUCN.UK.2012.RLTS.T176306A1437838.en ; [T] https://birdlife.org.au/bird-profiles/budgerigar/ ; [T] https://www.cms.int/sites/default/files/basic_page_documents/revised-appendices_cop15_e.pdf ; [T] https://www.inegi.org.mx/contenidos/productos/prod_serv/contenidos/espanol/bvinegi/productos/nueva_estruc/889463915768.pdf ; [T] https://www.nationalgeographic.com/animals/reptiles/facts/veiled-chameleon?sf241809520=1",
+  "title_es": "Profepa clausura parcialmente comercio de Tapachula por exhibición comercial de fauna sin registro",
+  "location_label_es": "Tapachula, Chiapas, México",
+  "fauna_label_es": "Reptiles y aves exóticos",
+  "taxon_text_es": "1 *Chamaeleo calyptratus* y 14 *Melopsittacus undulatus*",
+  "modal_label_es": "Exhibición comercial sin registro UMA/PIMVS",
+  "quantity_label_es": "15 animales observados; ninguno asegurado",
+  "quantity_note_es": "1 reptil y 14 aves observados; cero asegurados. Excluido de los totales de tráfico confirmado.",
+  "geographic_note_es": "Referencia de cabecera municipal INEGI; sin dirección pública ni ruta documentada.",
+  "card_text_es": "Profepa encontró 15 animales de procedencia legal en un comercio sin registro de exhibición comercial e impuso clausura parcial.",
+  "context_es": "[O] En comunicado del 01/12/2026 (n.º 737/2026), Profepa informó de una inspección a un comercio de Tapachula con un camaleón de velo (*Chamaeleo calyptratus*) y 14 pericos australianos (*Melopsittacus undulatus*) exhibidos con fines de comercialización. Los animales estaban en condiciones adecuadas y se acreditó su procedencia legal. El comercio no presentó la autorización o registro UMA/PIMVS exigido por Semarnat, por lo que se impuso clausura temporal parcial y se inició un procedimiento administrativo. No se precisó la fecha de inspección; el 01/12 es la fecha del comunicado. [I] La guía pública de Profepa de mayo de 2026 distingue la acreditación de procedencia de la autorización de manejo; la falta de registro comercial no prueba origen ilícito. [T] El camaleón figura en el Apéndice II CITES y tiene condición UICN LC (2012); el perico es LC y está expresamente excluido de los apéndices CITES. No se informó aseguramiento, venta consumada, contrabando internacional, comprador ni ruta. Registro de irregularidad administrativa, sin contar 15 incautaciones.",
+  "route_audit_note_es": "Referencia de cabecera municipal INEGI; sin dirección pública ni ruta documentada.",
+  "references_text_es": "[O] https://www.gob.mx/profepa/prensa/clausura-profepa-establecimiento-ilegal-que-resguarda-ejemplares-de-vida-silvestre-en-chiapas?state=published ; [O] https://diariodechiapas.com/ultima-hora/profepa-clausura-temporalmente-parte-de-un-establecimiento-comercial-en-tapachula/ ; [I] https://www.gob.mx/profepa/prensa/exhorta-profepa-a-actuar-con-responsabilidad-y-apego-a-la-legalidad-antes-de-adquirir-fauna-silvestre ; [T] https://cites.org/eng/app/appendices.php?gtranslate=ru ; [T] https://doi.org/10.2305/IUCN.UK.2012.RLTS.T176306A1437838.en ; [T] https://birdlife.org.au/bird-profiles/budgerigar/ ; [T] https://www.cms.int/sites/default/files/basic_page_documents/revised-appendices_cop15_e.pdf ; [T] https://www.inegi.org.mx/contenidos/productos/prod_serv/contenidos/espanol/bvinegi/productos/nueva_estruc/889463915768.pdf ; [T] https://www.nationalgeographic.com/animals/reptiles/facts/veiled-chameleon?sf241809520=1"
+}
