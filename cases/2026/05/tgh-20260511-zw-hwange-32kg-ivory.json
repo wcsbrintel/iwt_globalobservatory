@@ -1,0 +1,153 @@
+{
+  "id": "tgh-20260511-zw-hwange-32kg-ivory",
+  "tgh_record_id": "TG-H-20261203-ZW-HWANGE-IVORY32KG-SENTENCE-001",
+  "status": "VALIDATED",
+  "country": "Zimbábue",
+  "country_code": "ZW",
+  "region": "África",
+  "event_date": "2026-05-11",
+  "event_end_date": null,
+  "event_date_precision": "day",
+  "publication_date": "2026-12-03",
+  "publication_date_precision": "day",
+  "date_role": "event_and_later_publication",
+  "coordinates": {
+    "lat": -18.36446,
+    "lon": 26.49877
+  },
+  "coordinate_precision": "city_generalized",
+  "georeference_method": "documented_generalized_reference",
+  "is_exact_seizure_position": false,
+  "fauna_groups_aggregated": [
+    "Mamíferos"
+  ],
+  "modal_primary": "Posse ilícita de marfim",
+  "quantity_count": null,
+  "quantity_kind": "product_mass_kg",
+  "quantity_qualifier": "exact",
+  "quantity_by_group": {},
+  "quantity_unassigned": 0,
+  "aggregate_operation": false,
+  "exclude_from_totals": true,
+  "trafficking_evidence_level": "CONVICTED_ILLEGAL_POSSESSION_OF_IVORY",
+  "route_audit_status": "NO_UNVERIFIED_ROUTE",
+  "source_label": "NPAZ via 3-mob / Herald",
+  "source_url": "https://3-mob.com/news/hwange-court-jails-two-men-for-nine-years-over-ivory-possession/",
+  "taxon_text": "Marfim de elefante, espécie não confirmada",
+  "localization_schema_version": 1,
+  "case_context_status": "PT_EN_ES_OSINT_REVIEWED",
+  "source_reconciliation_status": "TG_H_PUBLICATION_AUDIT_2026_12_16",
+  "ingestion_batch": "TG-H-2026-12-16-REMAINING-USER_APPROVED",
+  "image_url": null,
+  "image_source_url": null,
+  "image_status": "NOT_VALIDATED",
+  "species_conservation_review": {
+    "review_date": "2026-12-16",
+    "records": [
+      {
+        "id": "TG-H-20261203-ZW-HWANGE-IVORY32KG-SENTENCE-001",
+        "taxon": "Marfim de elefante — espécie e população não confirmadas",
+        "quantity": "8 peças/32 kg apreendidas em maio de 2026",
+        "identification": "Sem perícia publicada; espécie de savana provável pela geografia, não confirmada",
+        "iucn": "Indeterminável por espécie; nenhuma atribuição de categoria ao material",
+        "iucn_source": "https://doi.org/10.2305/IUCN.UK.2021-1.RLTS.T181008073A181022663.en",
+        "cites": "Indeterminável por população (CITES I/II com anotações conforme táxon e população)",
+        "cites_source": "https://cites.org/eng/prog/terrestrial_fauna/elephants",
+        "cms": "Indeterminável para o material",
+        "cms_source": "https://www.cms.int/sites/default/files/basic_page_documents/revised-appendices_cop15_e.pdf",
+        "caveats": "8 peças integram 32 kg; nenhuma apreensão em dezembro; venda não comprovada. Local de apreensão não prova origem biológica."
+      }
+    ],
+    "policy": "Only substantiated identification; no inference of origin or status."
+  },
+  "context_references": [
+    {
+      "id": "O",
+      "type": "case_source",
+      "label": "[O]",
+      "url": "https://3-mob.com/news/hwange-court-jails-two-men-for-nine-years-over-ivory-possession/"
+    },
+    {
+      "id": "O",
+      "type": "case_source",
+      "label": "[O]",
+      "url": "https://www.heraldonline.co.zw/hwange-duo-jailed-9-years-each-for-illegal-possession-of-ivory/"
+    },
+    {
+      "id": "T",
+      "type": "technical_source",
+      "label": "[T]",
+      "url": "https://www.geonames.org/889942/hwange.html"
+    },
+    {
+      "id": "T",
+      "type": "technical_source",
+      "label": "[T]",
+      "url": "https://cites.org/eng/prog/terrestrial_fauna/elephants"
+    },
+    {
+      "id": "T",
+      "type": "technical_source",
+      "label": "[T]",
+      "url": "https://www.cms.int/sites/default/files/basic_page_documents/revised-appendices_cop15_e.pdf"
+    },
+    {
+      "id": "T",
+      "type": "technical_source",
+      "label": "[T]",
+      "url": "https://cites.org/eng/app/appendices.php"
+    }
+  ],
+  "context_evidence_audit": {
+    "review_date": "2026-12-16",
+    "categories_present": [
+      "O",
+      "T"
+    ],
+    "no_forced_references": true,
+    "no_route_inference": true,
+    "source_case_notes": "Manifesto com 1.825 caminhos e 273 arquivos pertinentes examinados (abril, dezembro, maio/2026, 2022–2023, fevereiro/2024 e termos correlatos). Nenhuma correspondência identificada; datas e quantidades com ressalvas.",
+    "canonical_manifest_count_before_publication": 1825,
+    "individual_records_reviewed": 273,
+    "trade_not_proven": true
+  },
+  "historical_event": true,
+  "quantity_mass_kg": 32,
+  "quantity_parts_count": 8,
+  "title_pt": "Apreensão de oito peças de marfim (32 kg) em Hwange e condenação posterior",
+  "location_label_pt": "Hwange, Matabeleland North, Zimbábue",
+  "fauna_label_pt": "Mamíferos",
+  "taxon_text_pt": "Marfim de elefante, espécie não confirmada",
+  "modal_label_pt": "Posse ilícita de marfim",
+  "quantity_label_pt": "32 kg de marfim (8 peças) em maio",
+  "quantity_note_pt": "8 peças integram 32 kg; nenhuma apreensão em dezembro; venda não comprovada.",
+  "geographic_note_pt": "Referência urbana, não imóvel da diligência.",
+  "card_text_pt": "Apreensão de oito peças de marfim (32 kg) em Hwange e condenação posterior. 32 kg de marfim (8 peças) em maio.",
+  "context_pt": "[O] O Ministério Público do Zimbábue informou em dezembro que duas pessoas foram condenadas a nove anos cada pelo porte ilícito de oito peças de marfim bruto, pesando 32 kg, em Hwange. Segundo The Herald, policiais encontraram o material em uma mala durante ação de 11/05/2026. A sentença constitui um desdobramento judicial na janela 01–10/12, NÃO uma nova apreensão e não prova individualmente a rota, origem de morte dos elefantes ou uma venda. [T] Para elefante-africano-de-savana (*Loxodonta africana*) confirmado, IUCN global EN (2021), população do Zimbábue em CITES II sob anotação restritiva, e CMS II. Mas as peças não foram identificadas à espécie em laudo publicado; não inferir indivíduos a partir dos oito fragmentos. Nenhum dos 32 kg será somado aos totais de dezembro. ",
+  "route_audit_note_pt": "Nenhuma rota documentada.",
+  "references_text_pt": "[O] https://3-mob.com/news/hwange-court-jails-two-men-for-nine-years-over-ivory-possession/ ; [O] https://www.heraldonline.co.zw/hwange-duo-jailed-9-years-each-for-illegal-possession-of-ivory/ ; [T] https://www.geonames.org/889942/hwange.html ; [T] https://cites.org/eng/prog/terrestrial_fauna/elephants ; [T] https://www.cms.int/sites/default/files/basic_page_documents/revised-appendices_cop15_e.pdf ; [T] https://cites.org/eng/app/appendices.php",
+  "title_en": "Eight ivory pieces (32 kg) seized in Hwange; subsequent convictions",
+  "location_label_en": "Hwange, Matabeleland North, Zimbabwe",
+  "fauna_label_en": "Mammals",
+  "taxon_text_en": "Elephant ivory, species unconfirmed",
+  "modal_label_en": "Illegal possession of ivory",
+  "quantity_label_en": "32 kg of ivory (8 pieces) in May",
+  "quantity_note_en": "8 pieces comprise 32 kg; no December seizure; sale not established.",
+  "geographic_note_en": "City reference, not the searched property.",
+  "card_text_en": "Eight ivory pieces (32 kg) seized in Hwange; subsequent convictions. 32 kg of ivory (8 pieces) in May.",
+  "context_en": "[O] Zimbabwean prosecutors reported in early December that two people had each been sentenced to nine years for possession of eight unmarked raw ivory pieces weighing 32 kg in Hwange. The Herald places the ORIGINAL seizure at 11 May 2026, when police recovered the pieces from a suitcase. The December ruling is a judicial development, NOT a fresh seizure or evidence of a particular commercial transaction, ivory origin or trafficking route. [T] If the source is *Loxodonta africana*, the global IUCN assessment is EN (2021), Zimbabwe's population is CITES Appendix II subject to restrictions, and CMS Appendix II. The report contains no species-level forensic identification; eight pieces cannot be converted into eight elephants. Exclude 32 kg from December seizure totals. ",
+  "route_audit_note_en": "No documented route.",
+  "references_text_en": "[O] https://3-mob.com/news/hwange-court-jails-two-men-for-nine-years-over-ivory-possession/ ; [O] https://www.heraldonline.co.zw/hwange-duo-jailed-9-years-each-for-illegal-possession-of-ivory/ ; [T] https://www.geonames.org/889942/hwange.html ; [T] https://cites.org/eng/prog/terrestrial_fauna/elephants ; [T] https://www.cms.int/sites/default/files/basic_page_documents/revised-appendices_cop15_e.pdf ; [T] https://cites.org/eng/app/appendices.php",
+  "title_es": "Ocho piezas de marfil (32 kg) incautadas en Hwange; condenas posteriores",
+  "location_label_es": "Hwange, Matabeleland North, Zimbabue",
+  "fauna_label_es": "Mamíferos",
+  "taxon_text_es": "Marfil de elefante, especie no confirmada",
+  "modal_label_es": "Posesión ilícita de marfil",
+  "quantity_label_es": "32 kg de marfil (8 piezas) en mayo",
+  "quantity_note_es": "8 piezas integran 32 kg; sin incautación en diciembre; venta no acreditada.",
+  "geographic_note_es": "Referencia urbana, no inmueble registrado.",
+  "card_text_es": "Ocho piezas de marfil (32 kg) incautadas en Hwange; condenas posteriores. 32 kg de marfil (8 piezas) en mayo.",
+  "context_es": "[O] La Fiscalía de Zimbabue informó a comienzos de diciembre la condena a nueve años de prisión de dos personas por posesión ilícita de ocho piezas de marfil sin marcas, de 32 kg, en Hwange. Según The Herald, el decomiso ORIGINAL ocurrió el 11 de mayo de 2026. La sentencia es un desarrollo judicial de diciembre, NO un decomiso nuevo ni prueba de venta o ruta. [T] Si el material pertenece a *Loxodonta africana*, la UICN global es EN (2021), la población de Zimbabue figura en CITES II bajo anotación restrictiva y la CMS en II. No se publicó identificación pericial de la especie; ocho piezas no equivalen a ocho animales. No sumar 32 kg al balance de diciembre. ",
+  "route_audit_note_es": "Sin ruta documentada.",
+  "references_text_es": "[O] https://3-mob.com/news/hwange-court-jails-two-men-for-nine-years-over-ivory-possession/ ; [O] https://www.heraldonline.co.zw/hwange-duo-jailed-9-years-each-for-illegal-possession-of-ivory/ ; [T] https://www.geonames.org/889942/hwange.html ; [T] https://cites.org/eng/prog/terrestrial_fauna/elephants ; [T] https://www.cms.int/sites/default/files/basic_page_documents/revised-appendices_cop15_e.pdf ; [T] https://cites.org/eng/app/appendices.php"
+}
