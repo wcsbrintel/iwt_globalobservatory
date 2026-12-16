@@ -1,0 +1,145 @@
+{
+  "id": "tgh-20261203-it-poggiomarino-goldfinch-trafficking-judgment",
+  "tgh_record_id": "TG-H-20261203-EU-IT-NA-POGGIOMARINO-GOLDFINCH-SENTENCE-001",
+  "status": "VALIDATED",
+  "country": "Itália",
+  "country_code": "IT",
+  "region": "Europa",
+  "event_date": null,
+  "event_end_date": null,
+  "event_date_precision": "unknown",
+  "publication_date": "2026-12-03",
+  "publication_date_precision": "day",
+  "date_role": "publication_only_event_day_unconfirmed",
+  "coordinates": {
+    "lat": 40.80114,
+    "lon": 14.54066
+  },
+  "coordinate_precision": "municipality_generalized",
+  "georeference_method": "documented_generalized_reference",
+  "is_exact_seizure_position": false,
+  "fauna_groups_aggregated": [
+    "Aves"
+  ],
+  "modal_primary": "Comércio ilegal histórico, desdobramento judicial",
+  "quantity_count": null,
+  "quantity_kind": "enforcement_no_fauna_seized",
+  "quantity_qualifier": "unknown",
+  "quantity_by_group": {},
+  "quantity_unassigned": 0,
+  "aggregate_operation": false,
+  "exclude_from_totals": true,
+  "trafficking_evidence_level": "JUDICIALLY_CONFIRMED_HISTORICAL_TRADE_NO_NEW_SEIZURE",
+  "route_audit_status": "NO_UNVERIFIED_ROUTE",
+  "source_label": "ANSA",
+  "source_url": "https://www.ansa.it/campania/notizie/2026/12/03/traffico-di-cardellini-nel-napoletano-dure-condanne-per-cinque-imputati_df6d4cbf-6282-4cde-8232-cac9690f4724.html",
+  "taxon_text": "Carduelis carduelis; quantidade não divulgada",
+  "localization_schema_version": 1,
+  "case_context_status": "PT_EN_ES_OSINT_REVIEWED",
+  "source_reconciliation_status": "TG_H_PUBLICATION_AUDIT_2026_12_16",
+  "ingestion_batch": "TG-H-2026-12-16-REMAINING-USER_APPROVED",
+  "image_url": null,
+  "image_source_url": null,
+  "image_status": "NOT_VALIDATED",
+  "species_conservation_review": {
+    "review_date": "2026-12-16",
+    "records": [
+      {
+        "id": "TG-H-20261203-EU-IT-NA-POGGIOMARINO-GOLDFINCH-SENTENCE-001",
+        "taxon": "Pintassilgo-europeu — *Carduelis carduelis*",
+        "quantity": "indivíduos em crimes históricos sem quantidade; zero novos em dezembro",
+        "identification": "Nome científico correspondente ao italiano cardellino",
+        "iucn": "LC — IUCN global (BirdLife DataZone, avaliação 2019)",
+        "iucn_source": "https://datazone.birdlife.org/species/factsheet/european-goldfinch-carduelis-carduelis",
+        "cites": "Sem listagem atribuída — proteção nacional/UE não equivale à CITES",
+        "cites_source": "https://cites.org/eng/app/appendices.php",
+        "cms": "Não listado nominalmente em 27/06/2026",
+        "cms_source": "https://www.cms.int/sites/default/files/basic_page_documents/revised-appendices_cop15_e.pdf",
+        "caveats": "O comércio histórico foi objeto de condenação; volume incerto. Não atribuir CITES II só por constar em programa CITES da polícia."
+      }
+    ],
+    "policy": "Only substantiated identification; no inference of origin or status."
+  },
+  "context_references": [
+    {
+      "id": "O",
+      "type": "case_source",
+      "label": "[O]",
+      "url": "https://www.ansa.it/campania/notizie/2026/12/03/traffico-di-cardellini-nel-napoletano-dure-condanne-per-cinque-imputati_df6d4cbf-6282-4cde-8232-cac9690f4724.html"
+    },
+    {
+      "id": "T",
+      "type": "technical_source",
+      "label": "[T]",
+      "url": "https://datazone.birdlife.org/species/factsheet/european-goldfinch-carduelis-carduelis"
+    },
+    {
+      "id": "T",
+      "type": "technical_source",
+      "label": "[T]",
+      "url": "https://www.geonames.org/search.html?country=IT&q=Kampanien&startRow=50"
+    },
+    {
+      "id": "T",
+      "type": "technical_source",
+      "label": "[T]",
+      "url": "https://www.cms.int/sites/default/files/basic_page_documents/revised-appendices_cop15_e.pdf"
+    },
+    {
+      "id": "T",
+      "type": "technical_source",
+      "label": "[T]",
+      "url": "https://cites.org/eng/app/appendices.php"
+    }
+  ],
+  "context_evidence_audit": {
+    "review_date": "2026-12-16",
+    "categories_present": [
+      "O",
+      "T"
+    ],
+    "no_forced_references": true,
+    "no_route_inference": true,
+    "source_case_notes": "Manifesto com 1.825 caminhos e 273 arquivos pertinentes examinados (abril, dezembro, maio/2026, 2022–2023, fevereiro/2024 e termos correlatos). Nenhuma correspondência identificada; datas e quantidades com ressalvas.",
+    "canonical_manifest_count_before_publication": 1825,
+    "individual_records_reviewed": 273,
+    "trade_not_proven": false
+  },
+  "historical_event": true,
+  "title_pt": "Condenações por rede histórica de comércio ilegal de pintassilgos na Campânia",
+  "location_label_pt": "Poggiomarino, Campânia, Itália",
+  "fauna_label_pt": "Aves",
+  "taxon_text_pt": "*Carduelis carduelis*; quantidade não divulgada",
+  "modal_label_pt": "Comércio ilegal histórico, desdobramento judicial",
+  "quantity_label_pt": "Cinco condenados; nenhuma nova ave contabilizada",
+  "quantity_note_pt": "Não atribuir dia de captura nem número de animais; preços históricos não são quantidade.",
+  "geographic_note_pt": "Referência da base municipal da rede, não local de apreensão.",
+  "card_text_pt": "Condenações por rede histórica de comércio ilegal de pintassilgos na Campânia. Cinco condenados; nenhuma nova ave contabilizada.",
+  "context_pt": "[O] Em 03/12/2026, a ANSA noticiou que o juízo de Torre Annunziata condenou cinco réus pela participação em rede baseada em Poggiomarino, investigada por capturar e revender ilegalmente pintassilgos na Campânia. Os pássaros eram capturados por armadilhas, submetidos a cativeiro para aprimorar o canto e vendidos por valores relatados de €100 a €8 mil por exemplar, segundo o processo; foram descritos também maus-tratos e mortes de rapinantes capturados incidentalmente. O material se refere a crimes de período anterior, sem nova apreensão de dezembro. [T] O pintassilgo *Carduelis carduelis* é globalmente LC na IUCN (BirdLife); status CITES e CMS não atribuídos nesta rodada sem verificação nominal. A proteção italiana e europeia permanece relevante apesar do status LC. [I] Sentença penal não converte a rede histórica em múltiplos casos datados do dia da notícia.  [T] CMS vigente: sem listagem nominal; a proteção europeia é distinta de CITES.",
+  "route_audit_note_pt": "Nenhuma rota documentada.",
+  "references_text_pt": "[O] https://www.ansa.it/campania/notizie/2026/12/03/traffico-di-cardellini-nel-napoletano-dure-condanne-per-cinque-imputati_df6d4cbf-6282-4cde-8232-cac9690f4724.html ; [T] https://datazone.birdlife.org/species/factsheet/european-goldfinch-carduelis-carduelis ; [T] https://www.geonames.org/search.html?country=IT&q=Kampanien&startRow=50 ; [T] https://www.cms.int/sites/default/files/basic_page_documents/revised-appendices_cop15_e.pdf ; [T] https://cites.org/eng/app/appendices.php",
+  "title_en": "Convictions for historical illegal goldfinch trade network in Campania",
+  "location_label_en": "Poggiomarino, Campania, Italy",
+  "fauna_label_en": "Birds",
+  "taxon_text_en": "*Carduelis carduelis*; quantity unreported",
+  "modal_label_en": "Historical illegal trade, judicial development",
+  "quantity_label_en": "Five defendants convicted; no new birds counted",
+  "quantity_note_en": "Do not assign capture day or animal count; historic prices are not quantities.",
+  "geographic_note_en": "Municipal reference for the network base, not a seizure location.",
+  "card_text_en": "Convictions for historical illegal goldfinch trade network in Campania. Five defendants convicted; no new birds counted.",
+  "context_en": "[O] On 3 December 2026, ANSA reported five convictions issued by the Torre Annunziata court in a case involving a Poggiomarino-based network that illegally trapped and resold European goldfinches across Campania. According to the investigation, birds were captured with illegal nets and traps, held to train their song and sold for reportedly EUR 100–8,000 apiece. Reports also describe abuse and incidental killing of protected raptors. The offences and any earlier seizures are not newly dated December events. [T] *Carduelis carduelis* is globally IUCN LC according to BirdLife; individual CITES and CMS listings were not verified here. [I] The court outcome is a procedural milestone, not five new wildlife seizures or individual bird counts.  [T] Current CMS: not named; EU protection differs from CITES.",
+  "route_audit_note_en": "No documented route.",
+  "references_text_en": "[O] https://www.ansa.it/campania/notizie/2026/12/03/traffico-di-cardellini-nel-napoletano-dure-condanne-per-cinque-imputati_df6d4cbf-6282-4cde-8232-cac9690f4724.html ; [T] https://datazone.birdlife.org/species/factsheet/european-goldfinch-carduelis-carduelis ; [T] https://www.geonames.org/search.html?country=IT&q=Kampanien&startRow=50 ; [T] https://www.cms.int/sites/default/files/basic_page_documents/revised-appendices_cop15_e.pdf ; [T] https://cites.org/eng/app/appendices.php",
+  "title_es": "Condenas por red histórica de comercio ilegal de jilgueros en Campania",
+  "location_label_es": "Poggiomarino, Campania, Italia",
+  "fauna_label_es": "Aves",
+  "taxon_text_es": "*Carduelis carduelis*; cantidad no informada",
+  "modal_label_es": "Comercio ilícito histórico, desarrollo judicial",
+  "quantity_label_es": "Cinco condenados; ninguna nueva ave contabilizada",
+  "quantity_note_es": "No asignar día de captura ni número de animales; precios históricos no son cantidades.",
+  "geographic_note_es": "Referencia municipal de la base de la red, no lugar de incautación.",
+  "card_text_es": "Condenas por red histórica de comercio ilegal de jilgueros en Campania. Cinco condenados; ninguna nueva ave contabilizada.",
+  "context_es": "[O] El 3 de diciembre de 2026 ANSA informó de cinco condenas dictadas por un tribunal de Torre Annunziata contra integrantes de una red con base en Poggiomarino que atrapaba y revendía jilgueros de forma ilegal en Campania. Según la investigación, los ejemplares pasaban por cautiverio para mejorar el canto y podían venderse entre 100 y 8.000 euros cada uno; también se describen malos tratos y muerte de rapaces atrapadas accidentalmente. Los delitos y las incautaciones pertenecen al periodo histórico de la causa, no a diciembre. [T] *Carduelis carduelis* es LC global UICN según BirdLife; CITES y CMS no confirmados individualmente. [I] Cinco condenados no son cinco decomisos nuevos.  [T] CMS vigente: sin listado nominal; protección europea distinta de CITES.",
+  "route_audit_note_es": "Sin ruta documentada.",
+  "references_text_es": "[O] https://www.ansa.it/campania/notizie/2026/12/03/traffico-di-cardellini-nel-napoletano-dure-condanne-per-cinque-imputati_df6d4cbf-6282-4cde-8232-cac9690f4724.html ; [T] https://datazone.birdlife.org/species/factsheet/european-goldfinch-carduelis-carduelis ; [T] https://www.geonames.org/search.html?country=IT&q=Kampanien&startRow=50 ; [T] https://www.cms.int/sites/default/files/basic_page_documents/revised-appendices_cop15_e.pdf ; [T] https://cites.org/eng/app/appendices.php"
+}
