@@ -15735,8 +15735,8 @@
           "from": {
             "name": "China continental — localidade não informada",
             "country": "China",
-            "lat": 35.0,
-            "lon": 103.0,
+            "lat": 35,
+            "lon": 103,
             "precision": "country_generalized"
           },
           "to": {
@@ -15753,6 +15753,158 @@
       "evidence_es": "China continental → Lo Wu, entrada interrumpida; origen específico desconocido.",
       "source_label": "www.customs.gov.hk",
       "source_url": "https://www.customs.gov.hk/en/customs-announcement/press-release/index_id_5824.html",
+      "geometry_is_schematic": true,
+      "route_scope": "documented_partial_movement"
+    },
+    {
+      "id": "tg-h-hist-20211015-sr-jap-r01",
+      "event_match": {
+        "event_id": "tg-h-hist-20211015-sr-jap"
+      },
+      "status": "DOCUMENTED_BROAD",
+      "route_type": "planned_movement",
+      "direction": "forward",
+      "line_style": "solid",
+      "label_pt": "Suriname → Países Baixos (destino pretendido)",
+      "label_en": "Suriname → Netherlands (intended destination)",
+      "label_es": "Surinam → Países Bajos (destino previsto)",
+      "segments": [
+        {
+          "from": {
+            "name": "Aeroporto Johan Adolf Pengel",
+            "country": "Suriname",
+            "lat": 5.4528,
+            "lon": -55.1881,
+            "precision": "airport_reference"
+          },
+          "to": {
+            "name": "Países Baixos — cidade não informada",
+            "country": "Países Baixos",
+            "lat": 52.1326,
+            "lon": 5.2913,
+            "precision": "country_generalized"
+          }
+        }
+      ],
+      "evidence_pt": "Tentativa de saída para os Países Baixos interrompida no aeroporto de Suriname; cidade de chegada não divulgada.",
+      "evidence_en": "Attempted departure to the Netherlands intercepted at the Suriname airport; arrival city undisclosed.",
+      "evidence_es": "Intento de salida hacia Países Bajos interrumpido en el aeropuerto de Surinam; ciudad de llegada no divulgada.",
+      "source_label": "Waterkant",
+      "source_url": "https://www.waterkant.net/suriname/2021/10/18/nederlander-probeert-33-zangvogels-te-smokkelen-uit-suriname/",
+      "geometry_is_schematic": true,
+      "route_scope": "intended_country_level_destination"
+    },
+    {
+      "id": "tg-h-hist-20251130-in-kochi-r01",
+      "event_match": {
+        "event_id": "tg-h-hist-20251130-in-kochi"
+      },
+      "status": "DOCUMENTED",
+      "route_type": "documented_movement",
+      "direction": "forward",
+      "line_style": "solid",
+      "label_pt": "Kuala Lumpur → Kochi (trecho aéreo documentado)",
+      "label_en": "Kuala Lumpur → Kochi (documented air leg)",
+      "label_es": "Kuala Lumpur → Kochi (tramo aéreo documentado)",
+      "segments": [
+        {
+          "from": {
+            "name": "Aeroporto de Kuala Lumpur",
+            "country": "Malásia",
+            "lat": 2.7456,
+            "lon": 101.71,
+            "precision": "airport_reference"
+          },
+          "to": {
+            "name": "Aeroporto Internacional de Cochin",
+            "country": "Índia",
+            "lat": 10.1536,
+            "lon": 76.4072,
+            "precision": "airport_reference"
+          }
+        }
+      ],
+      "evidence_pt": "Chegada a Kochi a partir da Tailândia via Kuala Lumpur, conforme Onmanorama; aeroporto inicial não especificado, por isso só se representa o trecho documentado.",
+      "evidence_en": "Arrival at Kochi from Thailand via Kuala Lumpur, as reported by Onmanorama; initial airport unspecified, so only the documented leg is represented.",
+      "evidence_es": "Llegada a Kochi desde Tailandia vía Kuala Lumpur según Onmanorama; aeropuerto inicial sin especificar, por ello se representa solo el tramo documentado.",
+      "source_label": "Onmanorama",
+      "source_url": "https://www.onmanorama.com/news/kerala/2025/12/04/exotic-birds-seized-cochin-airport-smuggling.amp.html",
+      "geometry_is_schematic": true,
+      "route_scope": "documented_partial_movement"
+    },
+    {
+      "id": "tg-h-hist-20180124-br-to-cariri-r01",
+      "event_match": {
+        "event_id": "tg-h-hist-20180124-br-to-cariri"
+      },
+      "status": "DOCUMENTED_BROAD",
+      "route_type": "documented_movement",
+      "direction": "forward",
+      "line_style": "solid",
+      "label_pt": "Belém → Cariri (procedência declarada)",
+      "label_en": "Belém → Cariri (declared origin)",
+      "label_es": "Belém → Cariri (procedencia declarada)",
+      "segments": [
+        {
+          "from": {
+            "name": "Belém, Pará",
+            "country": "Brasil",
+            "lat": -1.456,
+            "lon": -48.504,
+            "precision": "city_generalized"
+          },
+          "to": {
+            "name": "Cariri do Tocantins",
+            "country": "Brasil",
+            "lat": -11.8908,
+            "lon": -49.1611,
+            "precision": "municipality_generalized"
+          }
+        }
+      ],
+      "evidence_pt": "Segundo a Gazeta do Cerrado, pessoas abordadas declararam ter recebido as aves em Belém e que seguiriam para Minas Gerais. Interceptação em Cariri; destino específico não informado e não alcançado.",
+      "evidence_en": "According to Gazeta do Cerrado, intercepted persons said they received the birds in Belém and intended to go to Minas Gerais. Interception in Cariri; specific destination not given or reached.",
+      "evidence_es": "Según Gazeta do Cerrado, los interceptados declararon haber recibido las aves en Belém y que viajarían a Minas Gerais. Interceptación en Cariri; destino específico no informado ni alcanzado.",
+      "source_label": "Gazeta do Cerrado",
+      "source_url": "https://gazetadocerrado.com.br/tocantins/passaros-sao-apreendidos-pela-prf-traficantes-sao-presos/",
+      "geometry_is_schematic": true,
+      "route_scope": "attributed_partial_movement"
+    },
+    {
+      "id": "tg-h-hist-20180526-mx-chalco-r01",
+      "event_match": {
+        "event_id": "tg-h-hist-20180526-mx-chalco"
+      },
+      "status": "DOCUMENTED_BROAD",
+      "route_type": "documented_movement",
+      "direction": "forward",
+      "line_style": "solid",
+      "label_pt": "Acayucan → Chalco (transporte rodoviário interrompido)",
+      "label_en": "Acayucan → Chalco (interrupted road transport)",
+      "label_es": "Acayucan → Chalco (transporte vial interrumpido)",
+      "segments": [
+        {
+          "from": {
+            "name": "Acayucan, Veracruz",
+            "country": "México",
+            "lat": 17.94946,
+            "lon": -94.90898,
+            "precision": "municipality_generalized"
+          },
+          "to": {
+            "name": "Chalco, Estado de México",
+            "country": "México",
+            "lat": 19.2664,
+            "lon": -98.8994,
+            "precision": "municipality_generalized"
+          }
+        }
+      ],
+      "evidence_pt": "PROFEPA informa que o ônibus que levava os psitacídeos era procedente de Acayucan, com destino à Cidade do México, e foi interceptado em Chalco. Somente o trecho até a interceptação é representado; origem silvestre não demonstrada.",
+      "evidence_en": "PROFEPA states that the bus carrying the psittacines departed from Acayucan for Mexico City and was intercepted in Chalco. Only the leg up to interception is shown; wild origin not established.",
+      "evidence_es": "PROFEPA informa que el autobús con psitácidos procedía de Acayucan rumbo a Ciudad de México y fue interceptado en Chalco. Solo se representa el tramo hasta la interceptación; origen silvestre no demostrado.",
+      "source_label": "PROFEPA / Policía Federal",
+      "source_url": "https://www.gob.mx/profepa/prensa/profepa-y-policia-federal-aseguran-387-ejemplares-de-fauna-silvestre-y-788-orquideas-en-caseta-de-chalco",
       "geometry_is_schematic": true,
       "route_scope": "documented_partial_movement"
     }

@@ -12,18 +12,54 @@
   "card_text_pt": "Apreendidas duas garras e 93 penas de harpia, além de um chifre de antílope, em encomenda enviada de Putumayo, interceptada em Bogotá e destinada aos Estados Unidos.",
   "card_text_en": "Two harpy-eagle talons, 93 feathers and an antelope horn were seized from a consignment sent from Putumayo, intercepted in Bogotá and intended for the United States.",
   "card_text_es": "Se decomisaron dos garras y 93 plumas de águila arpía, además de un cuerno de antílope, en un envío remitido desde Putumayo, interceptado en Bogotá y destinado a Estados Unidos.",
-  "context_pt": "[O1] A Secretaria de Ambiente de Bogotá registra duas garras e 93 penas de harpia (*Harpia harpyja*) e um chifre de antílope (*Tragelaphus strepsiceros*) em encomenda sem autorização. A remessa saiu de Putumayo, foi interceptada em Bogotá e tinha destino informado nos Estados Unidos; o trecho internacional era pretendido, não concluído.",
-  "context_en": "[O1] Bogotá environmental authorities documented two talons and 93 feathers of harpy eagle (*Harpia harpyja*) and one antelope horn (*Tragelaphus strepsiceros*) in an unauthorized consignment. Shipped from Putumayo, it was intercepted in Bogotá en route to the stated U.S. destination; the international leg was intended, not completed.",
-  "context_es": "[O1] La autoridad ambiental de Bogotá documentó dos garras y 93 plumas de águila arpía (*Harpia harpyja*) y un cuerno de antílope (*Tragelaphus strepsiceros*) en una encomienda sin autorización. El envío procedía de Putumayo, fue interceptado en Bogotá y tenía destino declarado en Estados Unidos; el trayecto internacional era previsto, no realizado.",
-  "references_text_pt": "[O1] Colômbia — Bogotá — https://bogota.gov.co/mi-ciudad/ambiente/partes-de-un-aguila-y-un-antilope-iban-ser-sacados-del-pais",
-  "references_text_en": "[O1] Colômbia — Bogotá — https://bogota.gov.co/mi-ciudad/ambiente/partes-de-un-aguila-y-un-antilope-iban-ser-sacados-del-pais",
-  "references_text_es": "[O1] Colômbia — Bogotá — https://bogota.gov.co/mi-ciudad/ambiente/partes-de-un-aguila-y-un-antilope-iban-ser-sacados-del-pais",
+  "context_pt": "[O1] A Secretaria de Ambiente de Bogotá registra duas garras e 93 penas de harpia (*Harpia harpyja*) e um chifre de antílope (*Tragelaphus strepsiceros*) em encomenda sem autorização. A remessa saiu de Putumayo, foi interceptada em Bogotá e tinha destino informado nos Estados Unidos; o trecho internacional era pretendido, não concluído.\n[O] A investigação retrospectiva associou o envio a uma rede comercial. A contagem oficial permanece 93 penas e duas garras de harpia, além do chifre; relato retrospectivo diverge em uma pena. [T] *Harpia harpyja*: IUCN VU (2021), CITES I e CMS II (Accipitridae spp.), consulta de 16/12/2026. Partes não equivalem a indivíduos.",
+  "context_en": "[O1] Bogotá environmental authorities documented two talons and 93 feathers of harpy eagle (*Harpia harpyja*) and one antelope horn (*Tragelaphus strepsiceros*) in an unauthorized consignment. Shipped from Putumayo, it was intercepted in Bogotá en route to the stated U.S. destination; the international leg was intended, not completed.\n[O] A later investigation linked the shipment to a trade network. The official inventory remains 93 harpy eagle feathers and two talons, plus the horn; one retrospective report differs by one feather. [T] *Harpia harpyja*: IUCN VU (2021), CITES I and CMS II (Accipitridae spp.), checked 16 December 2026. Parts do not equal individuals.",
+  "context_es": "[O1] La autoridad ambiental de Bogotá documentó dos garras y 93 plumas de águila arpía (*Harpia harpyja*) y un cuerno de antílope (*Tragelaphus strepsiceros*) en una encomienda sin autorización. El envío procedía de Putumayo, fue interceptado en Bogotá y tenía destino declarado en Estados Unidos; el trayecto internacional era previsto, no realizado.\n[O] La investigación posterior vinculó el envío a una red comercial. El inventario oficial conserva 93 plumas y dos garras de águila arpía, más el cuerno; una noticia retrospectiva difiere en una pluma. [T] *Harpia harpyja*: UICN VU (2021), CITES I y CMS II (Accipitridae spp.), consulta 16/12/2026. Las partes no equivalen a individuos.",
+  "references_text_pt": "[O1] Colômbia — Bogotá — https://bogota.gov.co/mi-ciudad/ambiente/partes-de-un-aguila-y-un-antilope-iban-ser-sacados-del-pais\n[O] https://www.elespectador.com/bogota/bogota-incautan-dos-garras-de-aguila-y-un-cuerno-de-antilope-article/\n[O] https://miputumayo.com.co/2024/09/30/caceria-judicial-golpeo-red-de-trafico-de-fauna-en-colombia/\n[O] https://www.traffic.org/site/assets/files/25935/trafico_ilegal_de_vida_silvestre_en_colombia_october_24_2024-2.pdf#page=28\n[T] https://datazone.birdlife.org/species/factsheet/harpy-eagle-harpia-harpyja\n[T] https://cites.org/sites/default/files/eng/app/2023/E-Appendices-2023-01-11.pdf\n[T] https://www.cms.int/sites/default/files/basic_page_documents/revised-appendices_cop15_e.pdf",
+  "references_text_en": "[O1] Colômbia — Bogotá — https://bogota.gov.co/mi-ciudad/ambiente/partes-de-un-aguila-y-un-antilope-iban-ser-sacados-del-pais\n[O] https://www.elespectador.com/bogota/bogota-incautan-dos-garras-de-aguila-y-un-cuerno-de-antilope-article/\n[O] https://miputumayo.com.co/2024/09/30/caceria-judicial-golpeo-red-de-trafico-de-fauna-en-colombia/\n[O] https://www.traffic.org/site/assets/files/25935/trafico_ilegal_de_vida_silvestre_en_colombia_october_24_2024-2.pdf#page=28\n[T] https://datazone.birdlife.org/species/factsheet/harpy-eagle-harpia-harpyja\n[T] https://cites.org/sites/default/files/eng/app/2023/E-Appendices-2023-01-11.pdf\n[T] https://www.cms.int/sites/default/files/basic_page_documents/revised-appendices_cop15_e.pdf",
+  "references_text_es": "[O1] Colômbia — Bogotá — https://bogota.gov.co/mi-ciudad/ambiente/partes-de-un-aguila-y-un-antilope-iban-ser-sacados-del-pais\n[O] https://www.elespectador.com/bogota/bogota-incautan-dos-garras-de-aguila-y-un-cuerno-de-antilope-article/\n[O] https://miputumayo.com.co/2024/09/30/caceria-judicial-golpeo-red-de-trafico-de-fauna-en-colombia/\n[O] https://www.traffic.org/site/assets/files/25935/trafico_ilegal_de_vida_silvestre_en_colombia_october_24_2024-2.pdf#page=28\n[T] https://datazone.birdlife.org/species/factsheet/harpy-eagle-harpia-harpyja\n[T] https://cites.org/sites/default/files/eng/app/2023/E-Appendices-2023-01-11.pdf\n[T] https://www.cms.int/sites/default/files/basic_page_documents/revised-appendices_cop15_e.pdf",
   "context_references": [
     {
       "tag": "O1",
       "type": "event_source",
       "title": "Colômbia — Bogotá",
       "url": "https://bogota.gov.co/mi-ciudad/ambiente/partes-de-un-aguila-y-un-antilope-iban-ser-sacados-del-pais"
+    },
+    {
+      "id": "O",
+      "type": "case_source",
+      "label": "[O]",
+      "url": "https://www.elespectador.com/bogota/bogota-incautan-dos-garras-de-aguila-y-un-cuerno-de-antilope-article/"
+    },
+    {
+      "id": "O",
+      "type": "case_source",
+      "label": "[O]",
+      "url": "https://miputumayo.com.co/2024/09/30/caceria-judicial-golpeo-red-de-trafico-de-fauna-en-colombia/"
+    },
+    {
+      "id": "O",
+      "type": "case_source",
+      "label": "[O]",
+      "url": "https://www.traffic.org/site/assets/files/25935/trafico_ilegal_de_vida_silvestre_en_colombia_october_24_2024-2.pdf#page=28"
+    },
+    {
+      "id": "T",
+      "type": "technical_source",
+      "label": "[T]",
+      "url": "https://datazone.birdlife.org/species/factsheet/harpy-eagle-harpia-harpyja"
+    },
+    {
+      "id": "T",
+      "type": "technical_source",
+      "label": "[T]",
+      "url": "https://cites.org/sites/default/files/eng/app/2023/E-Appendices-2023-01-11.pdf"
+    },
+    {
+      "id": "T",
+      "type": "technical_source",
+      "label": "[T]",
+      "url": "https://www.cms.int/sites/default/files/basic_page_documents/revised-appendices_cop15_e.pdf"
     }
   ],
   "taxon_text": "*Harpia harpyja*; *Tragelaphus strepsiceros*",
@@ -83,5 +119,43 @@
   "ingestion_eligibility": "STAGING_SOURCE_SUPPORTED",
   "geocode_candidate": "Bogotá ciudad, Bogotá, Distrito Capital, RAP (Especial) Central, Colombia",
   "source_url_previous": "https://www.ambientebogota.gov.co/noticias-de-ambiente?_101_assetEntryId=1690329&_101_struts_action=%2Fasset_publisher%2Fview_content&_101_type=content&_101_urlTitle=autoridades-ambientales-incautan-partes-de-aguila-y-antilope-que-iban-a-ser-sacadas-del-pais-de-manera-ilegal&p_p_col_count=2&p_p_col_id=column-2&p_p_col_pos=1&p_p_id=101&p_p_lifecycle=0&p_p_state=maximized",
-  "source_review_note_pt": ""
+  "source_review_note_pt": "",
+  "species_conservation_review": {
+    "review_date": "2026-12-16",
+    "records": [
+      {
+        "id": "TG-H-HIST-20210226-CO-BOGOTA-HARPY",
+        "name": "Harpia harpyja",
+        "taxon": "Harpia harpyja",
+        "quantity": "93 penas; 2 garras; indivíduos desconhecidos",
+        "identification": "Nome científico oficial; partes",
+        "iucn": "VU",
+        "iucn_assessment_note": "VU (2021; NT em 2016)",
+        "iucn_source": "https://datazone.birdlife.org/species/factsheet/harpy-eagle-harpia-harpyja",
+        "iucn_additional_sources": [],
+        "cites": "I",
+        "cites_listing_note": "I",
+        "cites_source": "https://cites.org/sites/default/files/eng/app/2023/E-Appendices-2023-01-11.pdf",
+        "cites_additional_sources": [
+          "https://checklist.cites.org/",
+          "https://cites.org/sites/default/files/eng/app/2023/E-Appendices-2023-01-11.pdf",
+          "https://www.fws.gov/sites/default/files/documents/2026-01/ole-public-bulletin-cites-cop20-amendments-to-appendices-i-and-ii-pb-26-001-01_13_2026.pdf"
+        ],
+        "cms": "II",
+        "cms_listing_note": "II (Accipitridae spp.)",
+        "cms_source": "https://www.cms.int/sites/default/files/basic_page_documents/revised-appendices_cop15_e.pdf",
+        "caveats": "SALVE/ICMBio Brasil (lista anexa 15/12/2026): NT. Elegível — status apenas de táxon-alvo. Status globais e apêndices consultados em 16/12/2026, não necessariamente vigentes na data histórica; o status LC não elimina proteção nacional.  CMS II por inclusão de Accipitridae spp.; número de animais não inferível de partes."
+      }
+    ],
+    "policy": "Focal species review; current conservation status not necessarily historical; no quantity change."
+  },
+  "tgh_historical_reconciliation": {
+    "record_id": "TG-H-HIST-20210226-CO-BOGOTA-HARPY",
+    "review_date": "2026-12-16",
+    "action": "RECONCILED_ALREADY_PUBLISHED",
+    "original_id": "TGH-R34-142",
+    "quantity_unchanged": true,
+    "route_unchanged": true,
+    "source_note": "26/02 conforme retrospectiva; primeiro anúncio 27/02. Fontes oficiais e TRAFFIC 93 penas; notícia retrospectiva 92; manter 93 com ressalva. Não somar partes como animais."
+  }
 }

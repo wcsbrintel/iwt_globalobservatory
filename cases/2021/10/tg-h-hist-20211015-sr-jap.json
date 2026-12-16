@@ -1,0 +1,254 @@
+{
+  "id": "tg-h-hist-20211015-sr-jap",
+  "tgh_record_id": "TG-H-HIST-20211015-SR-JAP",
+  "status": "VALIDATED",
+  "country": "Suriname",
+  "country_code": "SR",
+  "region": "Américas",
+  "event_date": "2021-10-15",
+  "event_end_date": null,
+  "event_date_precision": "day",
+  "publication_date": "2021-10-18",
+  "publication_date_precision": "day",
+  "date_role": "reported_numeric_date_weekday_discrepancy",
+  "event_date_reported": "2021-10-15",
+  "publication_date_reported": "2021-10-18",
+  "historical_event": true,
+  "coordinates": {
+    "lat": 5.4528,
+    "lon": -55.1881
+  },
+  "coordinate_precision": "airport_reference",
+  "georeference_method": "documented_generalized_reference",
+  "georeference_source": "https://en.wikipedia.org/wiki/Johan_Adolf_Pengel_International_Airport",
+  "is_exact_seizure_position": false,
+  "fauna_groups_aggregated": [
+    "Aves"
+  ],
+  "modal_primary": "Aéreo internacional",
+  "quantity_count": 33,
+  "quantity_kind": "animals",
+  "quantity_qualifier": "exact",
+  "quantity_by_group": {
+    "Aves": 33
+  },
+  "quantity_unassigned": 0,
+  "aggregate_operation": false,
+  "exclude_from_totals": false,
+  "trafficking_evidence_level": "DOCUMENTED_EVENT_WITH_ATTRIBUTED_EVIDENCE",
+  "route_audit_status": "DOCUMENTED_ROUTE_RENDERABLE_WITH_SCOPE_QUALIFIERS",
+  "source_label": "Waterkant / GBB / On the Trail",
+  "source_url": "https://www.waterkant.net/suriname/2021/10/18/nederlander-probeert-33-zangvogels-te-smokkelen-uit-suriname/",
+  "taxon_text": "*Sporophila americana*; *Sporophila castaneiventris*; *Sporophila schistacea*",
+  "localization_schema_version": 1,
+  "case_context_status": "PT_EN_ES_OSINT_REVIEWED",
+  "source_reconciliation_status": "TG_H_HISTORICAL_PUBLICATION_AUDIT_2026_12_16",
+  "ingestion_batch": "TG-H-SALVE-2015-2026-USER-APPROVED-20261216",
+  "image_url": null,
+  "image_source_url": null,
+  "image_status": "IMAGE_UNVERIFIED",
+  "species_conservation_review": {
+    "review_date": "2026-12-16",
+    "records": [
+      {
+        "id": "TG-H-HIST-20211015-SR-JAP",
+        "name": "Sporophila americana",
+        "taxon": "Sporophila americana",
+        "quantity": "Não discriminada",
+        "identification": "Compilação secundária",
+        "iucn": "LC",
+        "iucn_assessment_note": "LC (fonte secundária; ano não confirmado)",
+        "iucn_source": "https://datazone.birdlife.org/species/factsheet/wing-barred-seedeater-sporophila-americana",
+        "iucn_additional_sources": [
+          "https://www.worldbirdnames.com/post/wing-barred-seedeater.html"
+        ],
+        "cites": "NC",
+        "cites_listing_note": "Não listada",
+        "cites_source": "https://cites.org/sites/default/files/eng/app/2023/E-Appendices-2023-01-11.pdf",
+        "cites_additional_sources": [
+          "https://checklist.cites.org/",
+          "https://cites.org/sites/default/files/eng/app/2023/E-Appendices-2023-01-11.pdf",
+          "https://www.fws.gov/sites/default/files/documents/2026-01/ole-public-bulletin-cites-cop20-amendments-to-appendices-i-and-ii-pb-26-001-01_13_2026.pdf"
+        ],
+        "cms": "NC",
+        "cms_listing_note": "Não listada",
+        "cms_source": "https://www.cms.int/sites/default/files/basic_page_documents/revised-appendices_cop15_e.pdf",
+        "caveats": "SALVE/ICMBio Brasil (lista anexa 15/12/2026): LC. Elegível — status apenas de táxon-alvo. Status globais e apêndices consultados em 16/12/2026, não necessariamente vigentes na data histórica; o status LC não elimina proteção nacional. Identificação depende de fonte secundária. "
+      },
+      {
+        "id": "TG-H-HIST-20211015-SR-JAP",
+        "name": "Sporophila castaneiventris",
+        "taxon": "Sporophila castaneiventris",
+        "quantity": "Não discriminada",
+        "identification": "Compilação secundária",
+        "iucn": "LC",
+        "iucn_assessment_note": "LC (BirdLife lista nacional; ano não recuperado)",
+        "iucn_source": "https://datazone.birdlife.org/country/factsheet/Peru",
+        "iucn_additional_sources": [],
+        "cites": "NC",
+        "cites_listing_note": "Não listada",
+        "cites_source": "https://cites.org/sites/default/files/eng/app/2023/E-Appendices-2023-01-11.pdf",
+        "cites_additional_sources": [
+          "https://checklist.cites.org/",
+          "https://cites.org/sites/default/files/eng/app/2023/E-Appendices-2023-01-11.pdf",
+          "https://www.fws.gov/sites/default/files/documents/2026-01/ole-public-bulletin-cites-cop20-amendments-to-appendices-i-and-ii-pb-26-001-01_13_2026.pdf"
+        ],
+        "cms": "NC",
+        "cms_listing_note": "Não listada",
+        "cms_source": "https://www.cms.int/sites/default/files/basic_page_documents/revised-appendices_cop15_e.pdf",
+        "caveats": "SALVE/ICMBio Brasil (lista anexa 15/12/2026): LC. Elegível — status apenas de táxon-alvo. Status globais e apêndices consultados em 16/12/2026, não necessariamente vigentes na data histórica; o status LC não elimina proteção nacional. Identificação depende de fonte secundária. "
+      },
+      {
+        "id": "TG-H-HIST-20211015-SR-JAP",
+        "name": "Sporophila schistacea",
+        "taxon": "Sporophila schistacea",
+        "quantity": "Não discriminada",
+        "identification": "Compilação secundária",
+        "iucn": "LC",
+        "iucn_assessment_note": "LC (avaliação 2018)",
+        "iucn_source": "https://datazone.birdlife.org/species/factsheet/slate-colored-seedeater-sporophila-schistacea",
+        "iucn_additional_sources": [
+          "https://www.gbif.org/taxon/6ZD5F"
+        ],
+        "cites": "NC",
+        "cites_listing_note": "Não listada",
+        "cites_source": "https://cites.org/sites/default/files/eng/app/2023/E-Appendices-2023-01-11.pdf",
+        "cites_additional_sources": [
+          "https://checklist.cites.org/",
+          "https://cites.org/sites/default/files/eng/app/2023/E-Appendices-2023-01-11.pdf",
+          "https://www.fws.gov/sites/default/files/documents/2026-01/ole-public-bulletin-cites-cop20-amendments-to-appendices-i-and-ii-pb-26-001-01_13_2026.pdf"
+        ],
+        "cms": "NC",
+        "cms_listing_note": "Não listada",
+        "cms_source": "https://www.cms.int/sites/default/files/basic_page_documents/revised-appendices_cop15_e.pdf",
+        "caveats": "SALVE/ICMBio Brasil (lista anexa 15/12/2026): LC. Elegível — status apenas de táxon-alvo. Status globais e apêndices consultados em 16/12/2026, não necessariamente vigentes na data histórica; o status LC não elimina proteção nacional. Identificação depende de fonte secundária. "
+      }
+    ],
+    "policy": "Status at review date, not historical assertion; target quantities only, provenance not inferred."
+  },
+  "context_references": [
+    {
+      "id": "O",
+      "type": "case_source",
+      "label": "[O]",
+      "url": "https://www.waterkant.net/suriname/2021/10/18/nederlander-probeert-33-zangvogels-te-smokkelen-uit-suriname/"
+    },
+    {
+      "id": "O",
+      "type": "case_source",
+      "label": "[O]",
+      "url": "https://cds.gov.sr/de-boodschap/persbericht-inbeslagname-zangvogels-te-jap-airport/"
+    },
+    {
+      "id": "O",
+      "type": "case_source",
+      "label": "[O]",
+      "url": "https://robindesbois.org.babylon-project.fr/wp-content/uploads/ON_THE_TRAIL_34.pdf#page=147"
+    },
+    {
+      "id": "T",
+      "type": "technical_source",
+      "label": "[T]",
+      "url": "https://datazone.birdlife.org/species/factsheet/wing-barred-seedeater-sporophila-americana"
+    },
+    {
+      "id": "T",
+      "type": "technical_source",
+      "label": "[T]",
+      "url": "https://www.worldbirdnames.com/post/wing-barred-seedeater.html"
+    },
+    {
+      "id": "T",
+      "type": "technical_source",
+      "label": "[T]",
+      "url": "https://checklist.cites.org/"
+    },
+    {
+      "id": "T",
+      "type": "technical_source",
+      "label": "[T]",
+      "url": "https://cites.org/sites/default/files/eng/app/2023/E-Appendices-2023-01-11.pdf"
+    },
+    {
+      "id": "T",
+      "type": "technical_source",
+      "label": "[T]",
+      "url": "https://www.fws.gov/sites/default/files/documents/2026-01/ole-public-bulletin-cites-cop20-amendments-to-appendices-i-and-ii-pb-26-001-01_13_2026.pdf"
+    },
+    {
+      "id": "T",
+      "type": "technical_source",
+      "label": "[T]",
+      "url": "https://www.cms.int/sites/default/files/basic_page_documents/revised-appendices_cop15_e.pdf"
+    },
+    {
+      "id": "T",
+      "type": "technical_source",
+      "label": "[T]",
+      "url": "https://datazone.birdlife.org/country/factsheet/Peru"
+    },
+    {
+      "id": "T",
+      "type": "technical_source",
+      "label": "[T]",
+      "url": "https://datazone.birdlife.org/species/factsheet/slate-colored-seedeater-sporophila-schistacea"
+    },
+    {
+      "id": "T",
+      "type": "technical_source",
+      "label": "[T]",
+      "url": "https://www.gbif.org/taxon/6ZD5F"
+    }
+  ],
+  "context_evidence_audit": {
+    "review_date": "2026-12-16",
+    "categories_present": [
+      "O",
+      "T"
+    ],
+    "no_forced_references": true,
+    "no_route_inference": true,
+    "canonical_manifest_count_before_publication": 1853,
+    "individual_records_reviewed": 271,
+    "case_specific_note": "Data 15/10 indicada por imprensa/autoridade e no corpo do boletim; confirmar taxonomia primária. 8 mortas + 25 liberadas = 33."
+  },
+  "dedup_status": "MANIFEST_1853_AND_271_CANDIDATES_RECONCILED",
+  "title_pt": "Tentativa de contrabando de 33 aves canoras para os Países Baixos",
+  "title_en": "Attempted smuggling of 33 songbirds from Suriname to the Netherlands",
+  "title_es": "Intento de contrabando de 33 aves canoras de Surinam a Países Bajos",
+  "location_label_pt": "Aeroporto Johan Adolf Pengel, Suriname",
+  "fauna_label_pt": "Aves",
+  "taxon_text_pt": "*Sporophila americana*; *Sporophila castaneiventris*; *Sporophila schistacea* (identificação de compilação secundária)",
+  "modal_label_pt": "Aéreo internacional",
+  "quantity_label_pt": "33 aves no lote; 8 mortas, 25 soltas; quantidades por espécie não divulgadas",
+  "quantity_note_pt": "33 aves no lote; 8 mortas, 25 soltas; quantidades por espécie não divulgadas",
+  "geographic_note_pt": "Referência geográfica do aeroporto; não é o ponto exato da intervenção.",
+  "card_text_pt": "Tentativa de contrabando de 33 aves canoras para os Países Baixos. 33 aves no lote; 8 mortas, 25 soltas; quantidades por espécie não divulgadas. Data numérica reportada pelas fontes (15/10/2021); relato local traz dia da semana discrepante.",
+  "context_pt": "[O] O episódio documenta a demanda transfronteiriça por aves canoras e mortalidade durante a tentativa de transporte. As três espécies-alvo constam da compilação retrospectiva; a imprensa local confirma o lote de 33, mas não distribui as quantidades por espécie. A data de 15 de outubro consta tanto da imprensa local quanto do boletim. [T] Status de conservação consultados em 16/12/2026: Sporophila americana: IUCN LC; CITES —; CMS — | Sporophila castaneiventris: IUCN LC; CITES —; CMS — | Sporophila schistacea: IUCN LC; CITES —; CMS —. Traço indica não listada; classificações atuais não necessariamente vigentes no fato.",
+  "route_audit_note_pt": "Aeroporto Johan Adolf Pengel → Países Baixos (destino pretendido; cidade não informada; viagem interrompida).",
+  "references_text_pt": "[O] https://www.waterkant.net/suriname/2021/10/18/nederlander-probeert-33-zangvogels-te-smokkelen-uit-suriname/ ; [O] https://cds.gov.sr/de-boodschap/persbericht-inbeslagname-zangvogels-te-jap-airport/ ; [O] https://robindesbois.org.babylon-project.fr/wp-content/uploads/ON_THE_TRAIL_34.pdf#page=147 ; [T] https://datazone.birdlife.org/species/factsheet/wing-barred-seedeater-sporophila-americana ; [T] https://www.worldbirdnames.com/post/wing-barred-seedeater.html ; [T] https://checklist.cites.org/ ; [T] https://cites.org/sites/default/files/eng/app/2023/E-Appendices-2023-01-11.pdf ; [T] https://www.fws.gov/sites/default/files/documents/2026-01/ole-public-bulletin-cites-cop20-amendments-to-appendices-i-and-ii-pb-26-001-01_13_2026.pdf ; [T] https://www.cms.int/sites/default/files/basic_page_documents/revised-appendices_cop15_e.pdf ; [T] https://datazone.birdlife.org/country/factsheet/Peru ; [T] https://datazone.birdlife.org/species/factsheet/slate-colored-seedeater-sporophila-schistacea ; [T] https://www.gbif.org/taxon/6ZD5F",
+  "location_label_en": "Johan Adolf Pengel Airport, Suriname",
+  "fauna_label_en": "Birds",
+  "taxon_text_en": "*Sporophila americana*; *Sporophila castaneiventris*; *Sporophila schistacea* (secondary compilation identification)",
+  "modal_label_en": "Attempted international air export",
+  "quantity_label_en": "33 birds in the lot; 8 dead, 25 released; quantities by species undisclosed",
+  "quantity_note_en": "33 birds in the lot; 8 dead, 25 released; quantities by species undisclosed",
+  "geographic_note_en": "Airport geographic reference; not the precise intervention point.",
+  "card_text_en": "Attempted smuggling of 33 songbirds from Suriname to the Netherlands. 33 birds in the lot; 8 dead, 25 released; quantities by species undisclosed. Numeric date reported by sources (15 Oct 2021); local report has a conflicting day of week.",
+  "context_en": "[O] The incident documents cross-border songbird demand and mortality during attempted transport. The three target species are listed in the retrospective compilation; local reporting confirms the 33-bird lot but does not allocate quantities by species. October 15 is stated by both local reporting and the bulletin. [T] Conservation status checked on 16 December 2026: Sporophila americana: IUCN LC; CITES —; CMS — | Sporophila castaneiventris: IUCN LC; CITES —; CMS — | Sporophila schistacea: IUCN LC; CITES —; CMS —. A dash indicates not listed; current statuses need not match the event date.",
+  "route_audit_note_en": "Johan Adolf Pengel Airport → Netherlands (intended destination; city unreported; journey interrupted).",
+  "references_text_en": "[O] https://www.waterkant.net/suriname/2021/10/18/nederlander-probeert-33-zangvogels-te-smokkelen-uit-suriname/ ; [O] https://cds.gov.sr/de-boodschap/persbericht-inbeslagname-zangvogels-te-jap-airport/ ; [O] https://robindesbois.org.babylon-project.fr/wp-content/uploads/ON_THE_TRAIL_34.pdf#page=147 ; [T] https://datazone.birdlife.org/species/factsheet/wing-barred-seedeater-sporophila-americana ; [T] https://www.worldbirdnames.com/post/wing-barred-seedeater.html ; [T] https://checklist.cites.org/ ; [T] https://cites.org/sites/default/files/eng/app/2023/E-Appendices-2023-01-11.pdf ; [T] https://www.fws.gov/sites/default/files/documents/2026-01/ole-public-bulletin-cites-cop20-amendments-to-appendices-i-and-ii-pb-26-001-01_13_2026.pdf ; [T] https://www.cms.int/sites/default/files/basic_page_documents/revised-appendices_cop15_e.pdf ; [T] https://datazone.birdlife.org/country/factsheet/Peru ; [T] https://datazone.birdlife.org/species/factsheet/slate-colored-seedeater-sporophila-schistacea ; [T] https://www.gbif.org/taxon/6ZD5F",
+  "location_label_es": "Aeropuerto Johan Adolf Pengel, Surinam",
+  "fauna_label_es": "Aves",
+  "taxon_text_es": "*Sporophila americana*; *Sporophila castaneiventris*; *Sporophila schistacea* (identificación de compilación secundaria)",
+  "modal_label_es": "Intento de exportación aérea internacional",
+  "quantity_label_es": "33 aves en el lote; 8 muertas, 25 liberadas; cantidades por especie no divulgadas",
+  "quantity_note_es": "33 aves en el lote; 8 muertas, 25 liberadas; cantidades por especie no divulgadas",
+  "geographic_note_es": "Referencia geográfica del aeropuerto; no es el punto exacto de intervención.",
+  "card_text_es": "Intento de contrabando de 33 aves canoras de Surinam a Países Bajos. 33 aves en el lote; 8 muertas, 25 liberadas; cantidades por especie no divulgadas. Fecha numérica reportada por las fuentes (15/10/2021); noticia local indica día de semana discrepante.",
+  "context_es": "[O] El caso documenta la demanda transfronteriza de aves canoras y mortalidad durante el intento de transporte. Las tres especies objetivo constan en la compilación retrospectiva; la prensa local confirma el lote de 33, sin desglosar por especie. El 15 de octubre consta tanto en prensa local como en el boletín. [T] Estado de conservación consultado el 16/12/2026: Sporophila americana: IUCN LC; CITES —; CMS — | Sporophila castaneiventris: IUCN LC; CITES —; CMS — | Sporophila schistacea: IUCN LC; CITES —; CMS —. El guion significa no incluida; las clasificaciones actuales no necesariamente regían en la fecha del hecho.",
+  "route_audit_note_es": "Aeropuerto Johan Adolf Pengel → Países Bajos (destino previsto; ciudad no informada; viaje interrumpido).",
+  "references_text_es": "[O] https://www.waterkant.net/suriname/2021/10/18/nederlander-probeert-33-zangvogels-te-smokkelen-uit-suriname/ ; [O] https://cds.gov.sr/de-boodschap/persbericht-inbeslagname-zangvogels-te-jap-airport/ ; [O] https://robindesbois.org.babylon-project.fr/wp-content/uploads/ON_THE_TRAIL_34.pdf#page=147 ; [T] https://datazone.birdlife.org/species/factsheet/wing-barred-seedeater-sporophila-americana ; [T] https://www.worldbirdnames.com/post/wing-barred-seedeater.html ; [T] https://checklist.cites.org/ ; [T] https://cites.org/sites/default/files/eng/app/2023/E-Appendices-2023-01-11.pdf ; [T] https://www.fws.gov/sites/default/files/documents/2026-01/ole-public-bulletin-cites-cop20-amendments-to-appendices-i-and-ii-pb-26-001-01_13_2026.pdf ; [T] https://www.cms.int/sites/default/files/basic_page_documents/revised-appendices_cop15_e.pdf ; [T] https://datazone.birdlife.org/country/factsheet/Peru ; [T] https://datazone.birdlife.org/species/factsheet/slate-colored-seedeater-sporophila-schistacea ; [T] https://www.gbif.org/taxon/6ZD5F",
+  "taxon_resolution": "secondary_compilation_attribution",
+  "quantity_basis": "reported_bird_lot_without_species_allocation"
+}

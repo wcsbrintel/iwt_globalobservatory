@@ -1,0 +1,165 @@
+{
+  "id": "tg-h-hist-20170606-cn-nanchang",
+  "tgh_record_id": "TG-H-HIST-20170606-CN-NANCHANG",
+  "status": "VALIDATED",
+  "country": "China",
+  "country_code": "CN",
+  "region": "Ásia",
+  "event_date": "2017-06-06",
+  "event_end_date": null,
+  "event_date_precision": "day",
+  "publication_date": "2020-03-15",
+  "publication_date_precision": "day",
+  "date_role": "documented_purchase_date_not_seizure",
+  "event_date_reported": "2017-06-06 (transação)",
+  "publication_date_reported": "2020-03-15",
+  "historical_event": true,
+  "coordinates": {
+    "lat": 28.6667,
+    "lon": 115.9
+  },
+  "coordinate_precision": "city_generalized",
+  "georeference_method": "documented_generalized_reference",
+  "georeference_source": "https://digital.library.unt.edu/ark%3A/67531/metadc692255/m2/1/high_res_d/548874.pdf#page=28",
+  "is_exact_seizure_position": false,
+  "fauna_groups_aggregated": [
+    "Aves"
+  ],
+  "modal_primary": "Aquisição sem autorização",
+  "quantity_count": null,
+  "quantity_kind": "unknown",
+  "quantity_qualifier": "unknown",
+  "quantity_by_group": {},
+  "quantity_unassigned": 0,
+  "aggregate_operation": false,
+  "exclude_from_totals": true,
+  "trafficking_evidence_level": "DOCUMENTED_TRADE_OR_INVESTIGATION_NO_QUANTIFIED_TARGET_SEIZURE",
+  "route_audit_status": "NO_RENDERABLE_ROUTE",
+  "source_label": "People's Daily Jiangxi",
+  "source_url": "https://jx.people.com.cn/n2/2020/0315/c190260-33877830.html",
+  "taxon_text": "*Aratinga solstitialis*",
+  "localization_schema_version": 1,
+  "case_context_status": "PT_EN_ES_OSINT_REVIEWED",
+  "source_reconciliation_status": "TG_H_HISTORICAL_PUBLICATION_AUDIT_2026_12_16",
+  "ingestion_batch": "TG-H-SALVE-2015-2026-USER-APPROVED-20261216",
+  "image_url": null,
+  "image_source_url": null,
+  "image_status": "IMAGE_UNVERIFIED",
+  "species_conservation_review": {
+    "review_date": "2026-12-16",
+    "records": [
+      {
+        "id": "TG-H-HIST-20170606-CN-NANCHANG",
+        "name": "Aratinga solstitialis",
+        "taxon": "Aratinga solstitialis",
+        "quantity": 6,
+        "identification": "Nome vernáculo chinês 金太阳鹦鹉 = Aratinga solstitialis; fontes judiciais/imprensa.",
+        "iucn": "EN",
+        "iucn_assessment_note": "EN (avaliação disponível; ano não exibido)",
+        "iucn_source": "https://datazone.birdlife.org/species/factsheet/sun-parakeet-aratinga-solstitialis",
+        "iucn_additional_sources": [],
+        "cites": "II",
+        "cites_listing_note": "II",
+        "cites_source": "https://cites.org/sites/default/files/eng/app/2023/E-Appendices-2023-01-11.pdf",
+        "cites_additional_sources": [
+          "https://checklist.cites.org/",
+          "https://cites.org/sites/default/files/eng/app/2023/E-Appendices-2023-01-11.pdf",
+          "https://www.fws.gov/sites/default/files/documents/2026-01/ole-public-bulletin-cites-cop20-amendments-to-appendices-i-and-ii-pb-26-001-01_13_2026.pdf"
+        ],
+        "cms": "NC",
+        "cms_listing_note": "Não listada",
+        "cms_source": "https://www.cms.int/sites/default/files/basic_page_documents/revised-appendices_cop15_e.pdf",
+        "caveats": "SALVE/ICMBio Brasil (lista anexa 15/12/2026): VU. Seis adquiridas em 2017; sete apreendidas em março de 2020, incluindo filhote — não somar nem antecipar apreensão. Status globais e apêndices consultados em 16/12/2026; não presumir que estavam vigentes à época do fato; LC não elimina proteção nacional."
+      }
+    ],
+    "policy": "Status at review date, not historical assertion; target quantities only, provenance not inferred."
+  },
+  "context_references": [
+    {
+      "id": "O",
+      "type": "case_source",
+      "label": "[O]",
+      "url": "https://jx.people.com.cn/n2/2020/0315/c190260-33877830.html"
+    },
+    {
+      "id": "T",
+      "type": "technical_source",
+      "label": "[T]",
+      "url": "https://datazone.birdlife.org/species/factsheet/sun-parakeet-aratinga-solstitialis"
+    },
+    {
+      "id": "T",
+      "type": "technical_source",
+      "label": "[T]",
+      "url": "https://checklist.cites.org/"
+    },
+    {
+      "id": "T",
+      "type": "technical_source",
+      "label": "[T]",
+      "url": "https://cites.org/sites/default/files/eng/app/2023/E-Appendices-2023-01-11.pdf"
+    },
+    {
+      "id": "T",
+      "type": "technical_source",
+      "label": "[T]",
+      "url": "https://www.fws.gov/sites/default/files/documents/2026-01/ole-public-bulletin-cites-cop20-amendments-to-appendices-i-and-ii-pb-26-001-01_13_2026.pdf"
+    },
+    {
+      "id": "T",
+      "type": "technical_source",
+      "label": "[T]",
+      "url": "https://www.cms.int/sites/default/files/basic_page_documents/revised-appendices_cop15_e.pdf"
+    }
+  ],
+  "context_evidence_audit": {
+    "review_date": "2026-12-16",
+    "categories_present": [
+      "O",
+      "T"
+    ],
+    "no_forced_references": true,
+    "no_route_inference": true,
+    "canonical_manifest_count_before_publication": 1853,
+    "individual_records_reviewed": 271,
+    "case_specific_note": "Seis adquiridas em 2017; sete apreendidas em março de 2020, incluindo filhote — não somar nem antecipar apreensão."
+  },
+  "dedup_status": "MANIFEST_1853_AND_271_CANDIDATES_RECONCILED",
+  "title_pt": "Compra irregular de seis jandaias-sol, revelada em investigação de 2020",
+  "title_en": "Unauthorized purchase of six sun conures in 2017 revealed in 2020",
+  "title_es": "Compra irregular de seis aratingas solares en 2017 revelada en 2020",
+  "location_label_pt": "Nanchang, Jiangxi, China",
+  "fauna_label_pt": "Aves",
+  "taxon_text_pt": "*Aratinga solstitialis*",
+  "modal_label_pt": "Aquisição sem autorização",
+  "quantity_label_pt": "6 aves adquiridas em 2017; não se trata de apreensão de 2017",
+  "quantity_note_pt": "6 aves adquiridas em 2017; não se trata de apreensão de 2017 — excluído dos totais de apreensão.",
+  "geographic_note_pt": "Referência geográfica generalizada da localidade/município informado, não o ponto exato da ação.",
+  "card_text_pt": "Compra irregular de seis jandaias-sol, revelada em investigação de 2020. 6 aves adquiridas em 2017; não se trata de apreensão de 2017. Data da compra, não da apreensão posterior em 2020.",
+  "context_pt": "[O] A aquisição irregular de seis jandaias-sol em 2017 foi revelada por diligência de 2020. A separação entre compra histórica e apreensão posterior evita dupla contagem; não foi determinada a origem biológica. [T] Status de conservação consultados em 16/12/2026: Aratinga solstitialis: IUCN EN; CITES II; CMS —. Traço indica não listada; classificações atuais não necessariamente vigentes no fato.",
+  "route_audit_note_pt": "Empresa em Guixi associada à compra em Nanchang; sem deslocamento demonstrado.",
+  "references_text_pt": "[O] https://jx.people.com.cn/n2/2020/0315/c190260-33877830.html ; [T] https://datazone.birdlife.org/species/factsheet/sun-parakeet-aratinga-solstitialis ; [T] https://checklist.cites.org/ ; [T] https://cites.org/sites/default/files/eng/app/2023/E-Appendices-2023-01-11.pdf ; [T] https://www.fws.gov/sites/default/files/documents/2026-01/ole-public-bulletin-cites-cop20-amendments-to-appendices-i-and-ii-pb-26-001-01_13_2026.pdf ; [T] https://www.cms.int/sites/default/files/basic_page_documents/revised-appendices_cop15_e.pdf",
+  "location_label_en": "Nanchang, Jiangxi, China",
+  "fauna_label_en": "Birds",
+  "taxon_text_en": "*Aratinga solstitialis*",
+  "modal_label_en": "Unauthorized acquisition",
+  "quantity_label_en": "6 birds purchased in 2017; not a 2017 seizure",
+  "quantity_note_en": "6 birds purchased in 2017; not a 2017 seizure — excluded from seizure totals.",
+  "geographic_note_en": "Generalized geographic reference of the reported locality/municipality, not the precise action site.",
+  "card_text_en": "Unauthorized purchase of six sun conures in 2017 revealed in 2020. 6 birds purchased in 2017; not a 2017 seizure. Purchase date, not the later seizure in 2020.",
+  "context_en": "[O] The unlawful purchase of six sun parakeets in 2017 was uncovered by a 2020 investigation. Separating the historical transaction from the subsequent seizure avoids double counting; biological origin was not determined. [T] Conservation status checked on 16 December 2026: Aratinga solstitialis: IUCN EN; CITES II; CMS —. A dash indicates not listed; current statuses need not match the event date.",
+  "route_audit_note_en": "Guixi company linked to purchase in Nanchang; no demonstrated movement.",
+  "references_text_en": "[O] https://jx.people.com.cn/n2/2020/0315/c190260-33877830.html ; [T] https://datazone.birdlife.org/species/factsheet/sun-parakeet-aratinga-solstitialis ; [T] https://checklist.cites.org/ ; [T] https://cites.org/sites/default/files/eng/app/2023/E-Appendices-2023-01-11.pdf ; [T] https://www.fws.gov/sites/default/files/documents/2026-01/ole-public-bulletin-cites-cop20-amendments-to-appendices-i-and-ii-pb-26-001-01_13_2026.pdf ; [T] https://www.cms.int/sites/default/files/basic_page_documents/revised-appendices_cop15_e.pdf",
+  "location_label_es": "Nanchang, Jiangxi, China",
+  "fauna_label_es": "Aves",
+  "taxon_text_es": "*Aratinga solstitialis*",
+  "modal_label_es": "Adquisición sin autorización",
+  "quantity_label_es": "6 aves adquiridas en 2017; no es un decomiso de 2017",
+  "quantity_note_es": "6 aves adquiridas en 2017; no es un decomiso de 2017 — excluido de los totales de decomisos.",
+  "geographic_note_es": "Referencia geográfica generalizada de la localidad/municipio informado, no el punto exacto de la acción.",
+  "card_text_es": "Compra irregular de seis aratingas solares en 2017 revelada en 2020. 6 aves adquiridas en 2017; no es un decomiso de 2017. Fecha de compra, no del decomiso posterior en 2020.",
+  "context_es": "[O] La adquisición irregular de seis aratingas solares en 2017 fue revelada por diligencias de 2020. Separar la compra histórica de la incautación posterior evita doble conteo; no se determinó el origen biológico. [T] Estado de conservación consultado el 16/12/2026: Aratinga solstitialis: IUCN EN; CITES II; CMS —. El guion significa no incluida; las clasificaciones actuales no necesariamente regían en la fecha del hecho.",
+  "route_audit_note_es": "Empresa en Guixi vinculada a compra en Nanchang; desplazamiento no demostrado.",
+  "references_text_es": "[O] https://jx.people.com.cn/n2/2020/0315/c190260-33877830.html ; [T] https://datazone.birdlife.org/species/factsheet/sun-parakeet-aratinga-solstitialis ; [T] https://checklist.cites.org/ ; [T] https://cites.org/sites/default/files/eng/app/2023/E-Appendices-2023-01-11.pdf ; [T] https://www.fws.gov/sites/default/files/documents/2026-01/ole-public-bulletin-cites-cop20-amendments-to-appendices-i-and-ii-pb-26-001-01_13_2026.pdf ; [T] https://www.cms.int/sites/default/files/basic_page_documents/revised-appendices_cop15_e.pdf",
+  "quantity_basis": "not_quantified"
+}

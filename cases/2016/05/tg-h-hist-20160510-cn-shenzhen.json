@@ -1,0 +1,173 @@
+{
+  "id": "tg-h-hist-20160510-cn-shenzhen",
+  "tgh_record_id": "TG-H-HIST-20160510-CN-SHENZHEN",
+  "status": "VALIDATED",
+  "country": "China",
+  "country_code": "CN",
+  "region": "Ásia",
+  "event_date": "2016-05-10",
+  "event_end_date": null,
+  "event_date_precision": "day",
+  "publication_date": "2018-03-30",
+  "publication_date_precision": "day",
+  "date_role": "event_date",
+  "event_date_reported": "2016-05-10",
+  "publication_date_reported": "2018-03-30 (acórdão de apelação)",
+  "historical_event": true,
+  "coordinates": {
+    "lat": 22.55,
+    "lon": 114.12
+  },
+  "coordinate_precision": "city_generalized",
+  "georeference_method": "documented_generalized_reference",
+  "georeference_source": "https://ungegn.un.org/dashboard/cities/details?id=2347",
+  "is_exact_seizure_position": false,
+  "fauna_groups_aggregated": [
+    "Aves"
+  ],
+  "modal_primary": "Aquisição comercial sem autorização; apreensão",
+  "quantity_count": 3,
+  "quantity_kind": "animals",
+  "quantity_qualifier": "minimum",
+  "quantity_by_group": {
+    "Aves": 3
+  },
+  "quantity_unassigned": 0,
+  "aggregate_operation": false,
+  "exclude_from_totals": false,
+  "trafficking_evidence_level": "DOCUMENTED_EVENT_WITH_ATTRIBUTED_EVIDENCE",
+  "route_audit_status": "NO_RENDERABLE_ROUTE",
+  "source_label": "Shenzhen appellate judgment, 30 March 2018",
+  "source_url": "https://npcobserver.com/wp-content/uploads/2024/03/2017-Wang-Parrot-Case_second-instance-judgment.pdf#page=28",
+  "taxon_text": "*Aratinga solstitialis*",
+  "localization_schema_version": 1,
+  "case_context_status": "PT_EN_ES_OSINT_REVIEWED",
+  "source_reconciliation_status": "TG_H_HISTORICAL_PUBLICATION_AUDIT_2026_12_16",
+  "ingestion_batch": "TG-H-SALVE-2015-2026-USER-APPROVED-20261216",
+  "image_url": null,
+  "image_source_url": null,
+  "image_status": "IMAGE_UNVERIFIED",
+  "species_conservation_review": {
+    "review_date": "2026-12-16",
+    "records": [
+      {
+        "id": "TG-H-HIST-20160510-CN-SHENZHEN",
+        "name": "Aratinga solstitialis",
+        "taxon": "Aratinga solstitialis",
+        "quantity": 3,
+        "identification": "Nome vernáculo chinês 金太阳鹦鹉 = Aratinga solstitialis; fontes judiciais/imprensa.",
+        "iucn": "EN",
+        "iucn_assessment_note": "EN (avaliação disponível; ano não exibido)",
+        "iucn_source": "https://datazone.birdlife.org/species/factsheet/sun-parakeet-aratinga-solstitialis",
+        "iucn_additional_sources": [],
+        "cites": "II",
+        "cites_listing_note": "II",
+        "cites_source": "https://cites.org/sites/default/files/eng/app/2023/E-Appendices-2023-01-11.pdf",
+        "cites_additional_sources": [
+          "https://checklist.cites.org/",
+          "https://cites.org/sites/default/files/eng/app/2023/E-Appendices-2023-01-11.pdf",
+          "https://www.fws.gov/sites/default/files/documents/2026-01/ole-public-bulletin-cites-cop20-amendments-to-appendices-i-and-ii-pb-26-001-01_13_2026.pdf"
+        ],
+        "cms": "NC",
+        "cms_listing_note": "Não listada",
+        "cms_source": "https://www.cms.int/sites/default/files/basic_page_documents/revised-appendices_cop15_e.pdf",
+        "caveats": "SALVE/ICMBio Brasil (lista anexa 15/12/2026): VU. Acórdão descreve 3 金太阳鹦鹉 (A. solstitialis); excluir outras 7 aves e outros lotes. Status globais e apêndices consultados em 16/12/2026; não presumir que estavam vigentes à época do fato; LC não elimina proteção nacional."
+      }
+    ],
+    "policy": "Status at review date, not historical assertion; target quantities only, provenance not inferred."
+  },
+  "context_references": [
+    {
+      "id": "O",
+      "type": "case_source",
+      "label": "[O]",
+      "url": "https://npcobserver.com/wp-content/uploads/2024/03/2017-Wang-Parrot-Case_second-instance-judgment.pdf#page=28"
+    },
+    {
+      "id": "O",
+      "type": "case_source",
+      "label": "[O]",
+      "url": "https://npcobserver.com/wp-content/uploads/2024/03/2017-Wang-Parrot-Case_second-instance-judgment.pdf#page=12"
+    },
+    {
+      "id": "T",
+      "type": "technical_source",
+      "label": "[T]",
+      "url": "https://datazone.birdlife.org/species/factsheet/sun-parakeet-aratinga-solstitialis"
+    },
+    {
+      "id": "T",
+      "type": "technical_source",
+      "label": "[T]",
+      "url": "https://checklist.cites.org/"
+    },
+    {
+      "id": "T",
+      "type": "technical_source",
+      "label": "[T]",
+      "url": "https://cites.org/sites/default/files/eng/app/2023/E-Appendices-2023-01-11.pdf"
+    },
+    {
+      "id": "T",
+      "type": "technical_source",
+      "label": "[T]",
+      "url": "https://www.fws.gov/sites/default/files/documents/2026-01/ole-public-bulletin-cites-cop20-amendments-to-appendices-i-and-ii-pb-26-001-01_13_2026.pdf"
+    },
+    {
+      "id": "T",
+      "type": "technical_source",
+      "label": "[T]",
+      "url": "https://www.cms.int/sites/default/files/basic_page_documents/revised-appendices_cop15_e.pdf"
+    }
+  ],
+  "context_evidence_audit": {
+    "review_date": "2026-12-16",
+    "categories_present": [
+      "O",
+      "T"
+    ],
+    "no_forced_references": true,
+    "no_route_inference": true,
+    "canonical_manifest_count_before_publication": 1853,
+    "individual_records_reviewed": 271,
+    "case_specific_note": "Acórdão descreve 3 金太阳鹦鹉 (A. solstitialis); excluir outras 7 aves e outros lotes."
+  },
+  "dedup_status": "MANIFEST_1853_AND_271_CANDIDATES_RECONCILED",
+  "title_pt": "Processo judicial documenta três jandaias-sol em loja de aquários",
+  "title_en": "Court records three sun conures at an aquarium shop",
+  "title_es": "Sentencia documenta tres aratingas solares en una tienda de acuarios",
+  "location_label_pt": "Bao'an, Shenzhen, Guangdong, China",
+  "fauna_label_pt": "Aves",
+  "taxon_text_pt": "*Aratinga solstitialis*",
+  "modal_label_pt": "Aquisição comercial sem autorização; apreensão",
+  "quantity_label_pt": "3 jandaias-sol; 10 psitacídeos no lote da loja",
+  "quantity_note_pt": "3 jandaias-sol; 10 psitacídeos no lote da loja Quantidade estruturada da espécie focal, não do lote multiespécies inteiro.",
+  "geographic_note_pt": "Referência geográfica generalizada da localidade/município informado, não o ponto exato da ação.",
+  "card_text_pt": "Processo judicial documenta três jandaias-sol em loja de aquários. 3 jandaias-sol; 10 psitacídeos no lote da loja.",
+  "context_pt": "[O] O acórdão registra três jandaias-sol em uma loja, associadas a compra anterior em Dongguan. A origem comercial declarada não comprova origem silvestre; o caso mostra o papel do varejo de aves exóticas. [T] Status de conservação consultados em 16/12/2026: Aratinga solstitialis: IUCN EN; CITES II; CMS —. Traço indica não listada; classificações atuais não necessariamente vigentes no fato.",
+  "route_audit_note_pt": "A compra em Dongguan e a loja em Shenzhen são relatadas; trajeto não documentado.",
+  "references_text_pt": "[O] https://npcobserver.com/wp-content/uploads/2024/03/2017-Wang-Parrot-Case_second-instance-judgment.pdf#page=28 ; [O] https://npcobserver.com/wp-content/uploads/2024/03/2017-Wang-Parrot-Case_second-instance-judgment.pdf#page=12 ; [T] https://datazone.birdlife.org/species/factsheet/sun-parakeet-aratinga-solstitialis ; [T] https://checklist.cites.org/ ; [T] https://cites.org/sites/default/files/eng/app/2023/E-Appendices-2023-01-11.pdf ; [T] https://www.fws.gov/sites/default/files/documents/2026-01/ole-public-bulletin-cites-cop20-amendments-to-appendices-i-and-ii-pb-26-001-01_13_2026.pdf ; [T] https://www.cms.int/sites/default/files/basic_page_documents/revised-appendices_cop15_e.pdf",
+  "location_label_en": "Bao'an, Shenzhen, Guangdong, China",
+  "fauna_label_en": "Birds",
+  "taxon_text_en": "*Aratinga solstitialis*",
+  "modal_label_en": "Unauthorized purchase; seizure",
+  "quantity_label_en": "3 sun conures; 10 parrots in the shop lot",
+  "quantity_note_en": "3 sun conures; 10 parrots in the shop lot Structured count of the focal species, not the entire multispecies consignment.",
+  "geographic_note_en": "Generalized geographic reference of the reported locality/municipality, not the precise action site.",
+  "card_text_en": "Court records three sun conures at an aquarium shop. 3 sun conures; 10 parrots in the shop lot.",
+  "context_en": "[O] The judgment records three sun parakeets in a shop, associated with an earlier purchase in Dongguan. Declared commercial provenance does not establish wild origin; the case illustrates exotic-bird retail. [T] Conservation status checked on 16 December 2026: Aratinga solstitialis: IUCN EN; CITES II; CMS —. A dash indicates not listed; current statuses need not match the event date.",
+  "route_audit_note_en": "Purchase in Dongguan and shop in Shenzhen are reported; path unreported.",
+  "references_text_en": "[O] https://npcobserver.com/wp-content/uploads/2024/03/2017-Wang-Parrot-Case_second-instance-judgment.pdf#page=28 ; [O] https://npcobserver.com/wp-content/uploads/2024/03/2017-Wang-Parrot-Case_second-instance-judgment.pdf#page=12 ; [T] https://datazone.birdlife.org/species/factsheet/sun-parakeet-aratinga-solstitialis ; [T] https://checklist.cites.org/ ; [T] https://cites.org/sites/default/files/eng/app/2023/E-Appendices-2023-01-11.pdf ; [T] https://www.fws.gov/sites/default/files/documents/2026-01/ole-public-bulletin-cites-cop20-amendments-to-appendices-i-and-ii-pb-26-001-01_13_2026.pdf ; [T] https://www.cms.int/sites/default/files/basic_page_documents/revised-appendices_cop15_e.pdf",
+  "location_label_es": "Bao'an, Shenzhen, Guangdong, China",
+  "fauna_label_es": "Aves",
+  "taxon_text_es": "*Aratinga solstitialis*",
+  "modal_label_es": "Compra no autorizada; incautación",
+  "quantity_label_es": "3 aratingas solares; 10 psitácidos en el lote de la tienda",
+  "quantity_note_es": "3 aratingas solares; 10 psitácidos en el lote de la tienda Cantidad estructurada de la especie focal, no de todo el lote multiespecífico.",
+  "geographic_note_es": "Referencia geográfica generalizada de la localidad/municipio informado, no el punto exacto de la acción.",
+  "card_text_es": "Sentencia documenta tres aratingas solares en una tienda de acuarios. 3 aratingas solares; 10 psitácidos en el lote de la tienda.",
+  "context_es": "[O] La sentencia registra tres aratingas solares en una tienda, vinculadas a una compra anterior en Dongguan. La procedencia comercial declarada no demuestra origen silvestre; el caso ilustra el comercio minorista de aves exóticas. [T] Estado de conservación consultado el 16/12/2026: Aratinga solstitialis: IUCN EN; CITES II; CMS —. El guion significa no incluida; las clasificaciones actuales no necesariamente regían en la fecha del hecho.",
+  "route_audit_note_es": "Se reporta compra en Dongguan y tienda en Shenzhen; trayecto no documentado.",
+  "references_text_es": "[O] https://npcobserver.com/wp-content/uploads/2024/03/2017-Wang-Parrot-Case_second-instance-judgment.pdf#page=28 ; [O] https://npcobserver.com/wp-content/uploads/2024/03/2017-Wang-Parrot-Case_second-instance-judgment.pdf#page=12 ; [T] https://datazone.birdlife.org/species/factsheet/sun-parakeet-aratinga-solstitialis ; [T] https://checklist.cites.org/ ; [T] https://cites.org/sites/default/files/eng/app/2023/E-Appendices-2023-01-11.pdf ; [T] https://www.fws.gov/sites/default/files/documents/2026-01/ole-public-bulletin-cites-cop20-amendments-to-appendices-i-and-ii-pb-26-001-01_13_2026.pdf ; [T] https://www.cms.int/sites/default/files/basic_page_documents/revised-appendices_cop15_e.pdf",
+  "quantity_basis": "focal_taxon_quantity"
+}

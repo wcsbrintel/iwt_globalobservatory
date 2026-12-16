@@ -1,0 +1,311 @@
+{
+  "batch": "TG-H-SALVE-2015-2026-USER-APPROVED-20261216",
+  "approved": "User explicitly requested publication on 2026-12-16",
+  "review_date": "2026-12-16",
+  "scope": {
+    "start": "2015-01-01",
+    "end": "2026-12-16",
+    "focal_taxa": 48
+  },
+  "case_manifest_before": 1853,
+  "candidate_records_read": 271,
+  "records_reviewed_for_publication": 31,
+  "new_cases": 29,
+  "existing_cases_reconciled": 2,
+  "expected_case_count": 1882,
+  "new_routes": 4,
+  "records": [
+    {
+      "tgh_id": "TG-H-HIST-20200831-BR-MG-LARANJAL",
+      "case_id": "tg-h-hist-20200831-br-mg-laranjal",
+      "path": "cases/2020/08/tg-h-hist-20200831-br-mg-laranjal.json",
+      "action": "new",
+      "quantity": 1,
+      "quantity_kind": "animals",
+      "exclude_from_totals": false
+    },
+    {
+      "tgh_id": "TG-H-HIST-20210304-CO-PLANETARICA",
+      "case_id": "tg-h-hist-20210304-co-planetarica",
+      "path": "cases/2021/03/tg-h-hist-20210304-co-planetarica.json",
+      "action": "new",
+      "quantity": 1,
+      "quantity_kind": "animals",
+      "exclude_from_totals": false
+    },
+    {
+      "tgh_id": "TG-H-HIST-20210312-CN-CHONGQING",
+      "case_id": "tg-h-hist-20210312-cn-chongqing",
+      "path": "cases/2021/03/tg-h-hist-20210312-cn-chongqing.json",
+      "action": "new",
+      "quantity": null,
+      "quantity_kind": "unknown",
+      "exclude_from_totals": true
+    },
+    {
+      "tgh_id": "TG-H-HIST-20211015-SR-JAP",
+      "case_id": "tg-h-hist-20211015-sr-jap",
+      "path": "cases/2021/10/tg-h-hist-20211015-sr-jap.json",
+      "action": "new",
+      "quantity": 33,
+      "quantity_kind": "animals",
+      "exclude_from_totals": false
+    },
+    {
+      "tgh_id": "TG-H-HIST-20230309-PH-PASAY",
+      "case_id": "tg-h-hist-20230309-ph-pasay",
+      "path": "cases/2023/03/tg-h-hist-20230309-ph-pasay.json",
+      "action": "new",
+      "quantity": 29,
+      "quantity_kind": "animals",
+      "exclude_from_totals": false
+    },
+    {
+      "tgh_id": "TG-H-HIST-20230717-VE-CARACAS",
+      "case_id": "tg-h-hist-20230717-ve-caracas",
+      "path": "cases/2023/07/tg-h-hist-20230717-ve-caracas.json",
+      "action": "new",
+      "quantity": 5,
+      "quantity_kind": "animals",
+      "exclude_from_totals": false
+    },
+    {
+      "tgh_id": "TG-H-HIST-20240609-IN-BULANDSHAHR",
+      "case_id": "tg-h-hist-20240609-in-bulandshahr",
+      "path": "cases/2024/06/tg-h-hist-20240609-in-bulandshahr.json",
+      "action": "new",
+      "quantity": null,
+      "quantity_kind": "unknown",
+      "exclude_from_totals": false
+    },
+    {
+      "tgh_id": "TG-H-HIST-20240702-BR-PI-PARNAIBA",
+      "case_id": "tg-h-hist-20240702-br-pi-parnaiba",
+      "path": "cases/2024/07/tg-h-hist-20240702-br-pi-parnaiba.json",
+      "action": "new",
+      "quantity": 3,
+      "quantity_kind": "animals",
+      "exclude_from_totals": false
+    },
+    {
+      "tgh_id": "TG-H-HIST-20250816-RS-HORGOS",
+      "case_id": "tg-h-hist-20250816-rs-horgos",
+      "path": "cases/2025/08/tg-h-hist-20250816-rs-horgos.json",
+      "action": "new",
+      "quantity": 2,
+      "quantity_kind": "animals",
+      "exclude_from_totals": false
+    },
+    {
+      "tgh_id": "TG-H-HIST-20250902-CO-TUMACO",
+      "case_id": "tg-h-hist-20250902-co-tumaco",
+      "path": "cases/2025/09/tg-h-hist-20250902-co-tumaco.json",
+      "action": "new",
+      "quantity": 1,
+      "quantity_kind": "animals",
+      "exclude_from_totals": false
+    },
+    {
+      "tgh_id": "TG-H-HIST-20251130-IN-KOCHI",
+      "case_id": "tg-h-hist-20251130-in-kochi",
+      "path": "cases/2025/11/tg-h-hist-20251130-in-kochi.json",
+      "action": "new",
+      "quantity": 3,
+      "quantity_kind": "animals",
+      "exclude_from_totals": false
+    },
+    {
+      "tgh_id": "TG-H-HIST-20260228-GT-CAPITAL",
+      "case_id": "tg-h-hist-20260228-gt-capital",
+      "path": "cases/2026/02/tg-h-hist-20260228-gt-capital.json",
+      "action": "new",
+      "quantity": 3,
+      "quantity_kind": "animals",
+      "exclude_from_totals": false
+    },
+    {
+      "tgh_id": "TG-H-HIST-20260327-GT-CAPITAL",
+      "case_id": "tg-h-hist-20260327-gt-capital",
+      "path": "cases/2026/03/tg-h-hist-20260327-gt-capital.json",
+      "action": "new",
+      "quantity": 2,
+      "quantity_kind": "animals",
+      "exclude_from_totals": false
+    },
+    {
+      "tgh_id": "TG-H-HIST-20150208-MX-TUXTLA",
+      "case_id": "tg-h-hist-20150208-mx-tuxtla",
+      "path": "cases/2015/02/tg-h-hist-20150208-mx-tuxtla.json",
+      "action": "new",
+      "quantity": 6,
+      "quantity_kind": "animals",
+      "exclude_from_totals": false
+    },
+    {
+      "tgh_id": "TG-H-HIST-20160510-CN-SHENZHEN",
+      "case_id": "tg-h-hist-20160510-cn-shenzhen",
+      "path": "cases/2016/05/tg-h-hist-20160510-cn-shenzhen.json",
+      "action": "new",
+      "quantity": 3,
+      "quantity_kind": "animals",
+      "exclude_from_totals": false
+    },
+    {
+      "tgh_id": "TG-H-HIST-20170122-MX-OAXACA",
+      "case_id": "tg-h-hist-20170122-mx-oaxaca",
+      "path": "cases/2017/01/tg-h-hist-20170122-mx-oaxaca.json",
+      "action": "new",
+      "quantity": 2,
+      "quantity_kind": "animals",
+      "exclude_from_totals": false
+    },
+    {
+      "tgh_id": "TG-H-HIST-20170606-CN-NANCHANG",
+      "case_id": "tg-h-hist-20170606-cn-nanchang",
+      "path": "cases/2017/06/tg-h-hist-20170606-cn-nanchang.json",
+      "action": "new",
+      "quantity": null,
+      "quantity_kind": "unknown",
+      "exclude_from_totals": true
+    },
+    {
+      "tgh_id": "TG-H-HIST-20180124-BR-TO-CARIRI",
+      "case_id": "tg-h-hist-20180124-br-to-cariri",
+      "path": "cases/2018/01/tg-h-hist-20180124-br-to-cariri.json",
+      "action": "new",
+      "quantity": 10,
+      "quantity_kind": "animals",
+      "exclude_from_totals": false
+    },
+    {
+      "tgh_id": "TG-H-HIST-20180329-MX-TABASCO",
+      "case_id": "tg-h-hist-20180329-mx-tabasco",
+      "path": "cases/2018/03/tg-h-hist-20180329-mx-tabasco.json",
+      "action": "new",
+      "quantity": 1,
+      "quantity_kind": "animals",
+      "exclude_from_totals": false
+    },
+    {
+      "tgh_id": "TG-H-HIST-20180515-BR-AM-MANAUS",
+      "case_id": "tg-h-hist-20180515-br-am-manaus",
+      "path": "cases/2018/05/tg-h-hist-20180515-br-am-manaus.json",
+      "action": "new",
+      "quantity": 30,
+      "quantity_kind": "wildlife_items",
+      "exclude_from_totals": false
+    },
+    {
+      "tgh_id": "TG-H-HIST-20180526-MX-CHALCO",
+      "case_id": "tg-h-hist-20180526-mx-chalco",
+      "path": "cases/2018/05/tg-h-hist-20180526-mx-chalco.json",
+      "action": "new",
+      "quantity": 155,
+      "quantity_kind": "animals",
+      "exclude_from_totals": false
+    },
+    {
+      "tgh_id": "TG-H-HIST-20180620-MX-AMEALCO",
+      "case_id": "tg-h-hist-20180620-mx-amealco",
+      "path": "cases/2018/06/tg-h-hist-20180620-mx-amealco.json",
+      "action": "new",
+      "quantity": 6,
+      "quantity_kind": "animals",
+      "exclude_from_totals": false
+    },
+    {
+      "tgh_id": "TG-H-HIST-20180629-MX-CHIMALHUACAN",
+      "case_id": "tg-h-hist-20180629-mx-chimalhuacan",
+      "path": "cases/2018/06/tg-h-hist-20180629-mx-chimalhuacan.json",
+      "action": "new",
+      "quantity": 1,
+      "quantity_kind": "animals",
+      "exclude_from_totals": false
+    },
+    {
+      "tgh_id": "TG-H-HIST-20181114-MX-HUIMANGUILLO",
+      "case_id": "tg-h-hist-20181114-mx-huimanguillo",
+      "path": "cases/2018/11/tg-h-hist-20181114-mx-huimanguillo.json",
+      "action": "new",
+      "quantity": 2,
+      "quantity_kind": "animals",
+      "exclude_from_totals": false
+    },
+    {
+      "tgh_id": "TG-H-HIST-20181008-IN-PUNE",
+      "case_id": "tg-h-hist-20181008-in-pune",
+      "path": "cases/2018/10/tg-h-hist-20181008-in-pune.json",
+      "action": "new",
+      "quantity": 1,
+      "quantity_kind": "animals",
+      "exclude_from_totals": false
+    },
+    {
+      "tgh_id": "TG-H-HIST-201804-CN-JIANDE",
+      "case_id": "tg-h-hist-201804-cn-jiande",
+      "path": "cases/2018/04/tg-h-hist-201804-cn-jiande.json",
+      "action": "new",
+      "quantity": null,
+      "quantity_kind": "unknown",
+      "exclude_from_totals": true
+    },
+    {
+      "tgh_id": "TG-H-HIST-20190401-BR-GO-URUACU",
+      "case_id": "tg-h-hist-20190401-br-go-uruacu",
+      "path": "cases/2019/04/tg-h-hist-20190401-br-go-uruacu.json",
+      "action": "new",
+      "quantity": 2,
+      "quantity_kind": "animals",
+      "exclude_from_totals": false
+    },
+    {
+      "tgh_id": "TG-H-HIST-201907-CN-XINYI",
+      "case_id": "tg-h-hist-201907-cn-xinyi",
+      "path": "cases/2019/07/tg-h-hist-201907-cn-xinyi.json",
+      "action": "new",
+      "quantity": 2,
+      "quantity_kind": "animals",
+      "exclude_from_totals": false
+    },
+    {
+      "tgh_id": "TG-H-HIST-20190822-CN-HUIZHOU",
+      "case_id": "tg-h-hist-20190822-cn-huizhou",
+      "path": "cases/2019/08/tg-h-hist-20190822-cn-huizhou.json",
+      "action": "new",
+      "quantity": null,
+      "quantity_kind": "unknown",
+      "exclude_from_totals": true
+    },
+    {
+      "tgh_id": "TG-H-HIST-20210226-CO-BOGOTA-HARPY",
+      "case_id": "TGH-R34-142",
+      "path": "cases/2021/02/tgh-r34-142.json",
+      "action": "existing_enriched_no_new_count"
+    },
+    {
+      "tgh_id": "TG-H-HIST-20210323-CO-CARTAGENA",
+      "case_id": "TGH-20261027-049",
+      "path": "cases/2021/03/tgh-20261027-049.json",
+      "action": "existing_enriched_no_new_count"
+    }
+  ],
+  "route_ids": [
+    "tg-h-hist-20211015-sr-jap-r01",
+    "tg-h-hist-20251130-in-kochi-r01",
+    "tg-h-hist-20180124-br-to-cariri-r01",
+    "tg-h-hist-20180526-mx-chalco-r01"
+  ],
+  "validation": {
+    "case_store_validate_records": "31 checked, no errors",
+    "schema_new_cases": "29 checked, no errors",
+    "localization": "29 new PT/EN/ES full card fields checked, no errors"
+  },
+  "limits": [
+    "Focal species counts are distinguished from whole mixed consignments; non-seizure historical trade records excluded from seizure totals.",
+    "Publication date used as proxy when event day unreported. Month-only dates carry interval precision; calendar-day anchor is not an exact day.",
+    "No rendered route for Manaus DNA sample until the match to the local news seizure is documented.",
+    "Two existing case IDs retained with no quantity or route changes.",
+    "Pending triage not published.",
+    "Current IUCN, CITES and CMS statuses checked on review date; not necessarily historical listings."
+  ]
+}

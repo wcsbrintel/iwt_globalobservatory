@@ -10,7 +10,7 @@
   "fauna_groups_aggregated": [
     "Aves"
   ],
-  "taxon_text": "Aves",
+  "taxon_text": "*Sporophila bouvronides*; Aves",
   "coordinates": {
     "lat": 10.39972,
     "lon": -75.51444
@@ -37,16 +37,16 @@
   "audit_flags": [],
   "title_pt": "Mercado de Bazurto, Cartagena — Uma operação em setores do mercado de Bazurto, Cartagena, apreendeu 100 aves silvestres de várias categorias",
   "card_text_pt": "Uma operação em setores do mercado de Bazurto, Cartagena, apreendeu 100 aves silvestres de várias categorias.",
-  "context_pt": "[O1] Uma operação em setores do mercado de Bazurto, Cartagena, apreendeu 100 aves silvestres de várias categorias. O confinamento e a circulação de aves vivas exigem separar quantidade apreendida, mortalidade e destino informado. Nomes populares não fornecem sozinhos identificação taxonômica de espécie ou prova do local de captura. Data de ocorrência exata não confirmada na leitura atual. Não inferir local de captura, intermediários ou destino sem evidência específica. [S1] Estudo de síntese de 2021 relaciona comércio de fauna a declínios de populações, sem medir efeitos locais deste caso.",
-  "references_text_pt": "[O1] Caracol Radio: https://caracol.com.co/emisora/2021/03/23/cartagena/1616539433_495293.html\n[S1] Impacts of wildlife trade on terrestrial biodiversity: https://doi.org/10.1038/s41559-021-01399-y",
+  "context_pt": "[O1] Uma operação em setores do mercado de Bazurto, Cartagena, apreendeu 100 aves silvestres de várias categorias. O confinamento e a circulação de aves vivas exigem separar quantidade apreendida, mortalidade e destino informado. Nomes populares não fornecem sozinhos identificação taxonômica de espécie ou prova do local de captura. Data de ocorrência exata não confirmada na leitura atual. Não inferir local de captura, intermediários ou destino sem evidência específica. [S1] Estudo de síntese de 2021 relaciona comércio de fauna a declínios de populações, sem medir efeitos locais deste caso.\n[O] O boletim On the Trail atribui um *Sporophila bouvronides* ao lote do mercado; a identificação individual depende da compilação secundária, não do inventário primário. [T] A espécie é LC na IUCN e não listada em CITES ou CMS (consulta de 16/12/2026). A contagem total da operação foi preservada.",
+  "references_text_pt": "[O1] Caracol Radio: https://caracol.com.co/emisora/2021/03/23/cartagena/1616539433_495293.html\n[S1] Impacts of wildlife trade on terrestrial biodiversity: https://doi.org/10.1038/s41559-021-01399-y\n[O] https://www.eluniversal.com.co/cartagena/2021/03/23/trafico-de-fauna-silvestre-decomisan-100-aves-en-bazurto/\n[O] https://caracol.com.co/emisora/2021/03/23/cartagena/1616539433_495293.html\n[O] https://robindesbois.org.babylon-project.fr/wp-content/uploads/ON_THE_TRAIL_32.pdf#page=161\n[T] https://datazone.birdlife.org/country/factsheet/Peru\n[T] https://cites.org/sites/default/files/eng/app/2023/E-Appendices-2023-01-11.pdf\n[T] https://www.cms.int/sites/default/files/basic_page_documents/revised-appendices_cop15_e.pdf",
   "title_en": "Mercado de Bazurto, Cartagena — An operation across sectors of Bazurto market in Cartagena seized 100 wild birds from several groups",
   "card_text_en": "An operation across sectors of Bazurto market in Cartagena seized 100 wild birds from several groups.",
-  "context_en": "[O1] An operation across sectors of Bazurto market in Cartagena seized 100 wild birds from several groups. Holding and moving live birds requires separating seizure counts, mortality and any stated destination. Common names alone do not establish species-level identification or capture origin. Exact event day remains unconfirmed in this review. Do not infer capture origins, intermediaries or destinations without event-specific evidence. [S1] A 2021 synthesis links wildlife trade with population declines but does not quantify local impacts of this case.",
-  "references_text_en": "[O1] Caracol Radio: https://caracol.com.co/emisora/2021/03/23/cartagena/1616539433_495293.html\n[S1] Impacts of wildlife trade on terrestrial biodiversity: https://doi.org/10.1038/s41559-021-01399-y",
+  "context_en": "[O1] An operation across sectors of Bazurto market in Cartagena seized 100 wild birds from several groups. Holding and moving live birds requires separating seizure counts, mortality and any stated destination. Common names alone do not establish species-level identification or capture origin. Exact event day remains unconfirmed in this review. Do not infer capture origins, intermediaries or destinations without event-specific evidence. [S1] A 2021 synthesis links wildlife trade with population declines but does not quantify local impacts of this case.\n[O] On the Trail attributes one *Sporophila bouvronides* to the market lot; individual identification relies on the secondary compilation rather than the primary inventory. [T] The species is IUCN LC and not listed in CITES or CMS (checked 16 December 2026). The operation's total count is preserved.",
+  "references_text_en": "[O1] Caracol Radio: https://caracol.com.co/emisora/2021/03/23/cartagena/1616539433_495293.html\n[S1] Impacts of wildlife trade on terrestrial biodiversity: https://doi.org/10.1038/s41559-021-01399-y\n[O] https://www.eluniversal.com.co/cartagena/2021/03/23/trafico-de-fauna-silvestre-decomisan-100-aves-en-bazurto/\n[O] https://caracol.com.co/emisora/2021/03/23/cartagena/1616539433_495293.html\n[O] https://robindesbois.org.babylon-project.fr/wp-content/uploads/ON_THE_TRAIL_32.pdf#page=161\n[T] https://datazone.birdlife.org/country/factsheet/Peru\n[T] https://cites.org/sites/default/files/eng/app/2023/E-Appendices-2023-01-11.pdf\n[T] https://www.cms.int/sites/default/files/basic_page_documents/revised-appendices_cop15_e.pdf",
   "title_es": "Mercado de Bazurto, Cartagena — Un operativo en sectores del mercado Bazurto, Cartagena, decomisó 100 aves silvestres de distintas categorías",
   "card_text_es": "Un operativo en sectores del mercado Bazurto, Cartagena, decomisó 100 aves silvestres de distintas categorías.",
-  "context_es": "[O1] Un operativo en sectores del mercado Bazurto, Cartagena, decomisó 100 aves silvestres de distintas categorías. La tenencia y el traslado de aves vivas obligan a separar cantidad intervenida, mortalidad y destino declarado. Los nombres comunes no prueban por sí solos la especie ni el lugar de captura. No se confirmó el día exacto del hecho en esta revisión. No inferir lugar de captura, intermediarios ni destino sin pruebas específicas. [S1] Una síntesis de 2021 relaciona el comercio de fauna con disminuciones poblacionales sin medir los efectos locales de este caso.",
-  "references_text_es": "[O1] Caracol Radio: https://caracol.com.co/emisora/2021/03/23/cartagena/1616539433_495293.html\n[S1] Impacts of wildlife trade on terrestrial biodiversity: https://doi.org/10.1038/s41559-021-01399-y",
+  "context_es": "[O1] Un operativo en sectores del mercado Bazurto, Cartagena, decomisó 100 aves silvestres de distintas categorías. La tenencia y el traslado de aves vivas obligan a separar cantidad intervenida, mortalidad y destino declarado. Los nombres comunes no prueban por sí solos la especie ni el lugar de captura. No se confirmó el día exacto del hecho en esta revisión. No inferir lugar de captura, intermediarios ni destino sin pruebas específicas. [S1] Una síntesis de 2021 relaciona el comercio de fauna con disminuciones poblacionales sin medir los efectos locales de este caso.\n[O] On the Trail atribuye un *Sporophila bouvronides* al lote del mercado; la identificación individual depende de la compilación secundaria, no del inventario primario. [T] La especie es UICN LC y no incluida en CITES ni CMS (consulta 16/12/2026). Se conserva el total del operativo.",
+  "references_text_es": "[O1] Caracol Radio: https://caracol.com.co/emisora/2021/03/23/cartagena/1616539433_495293.html\n[S1] Impacts of wildlife trade on terrestrial biodiversity: https://doi.org/10.1038/s41559-021-01399-y\n[O] https://www.eluniversal.com.co/cartagena/2021/03/23/trafico-de-fauna-silvestre-decomisan-100-aves-en-bazurto/\n[O] https://caracol.com.co/emisora/2021/03/23/cartagena/1616539433_495293.html\n[O] https://robindesbois.org.babylon-project.fr/wp-content/uploads/ON_THE_TRAIL_32.pdf#page=161\n[T] https://datazone.birdlife.org/country/factsheet/Peru\n[T] https://cites.org/sites/default/files/eng/app/2023/E-Appendices-2023-01-11.pdf\n[T] https://www.cms.int/sites/default/files/basic_page_documents/revised-appendices_cop15_e.pdf",
   "audit_source_inventory": [
     {
       "class": "O",
@@ -64,7 +64,7 @@
     }
   ],
   "route_audit_status": "NO_ROUTE_PROPOSED",
-  "taxon_resolution": "higher_taxon_no_species_assertion",
+  "taxon_resolution": "secondary_compilation_attribution; remaining higher taxon",
   "taxonomic_note_pt": "Táxon informado no menor nível seguro a partir da descrição da ocorrência; nomes superiores NÃO equivalem a identificação de espécie.",
   "aggregate_decision_note_pt": "Uma ocorrência/ação operacional com inventário contado uma única vez; subgrupos não criam novos casos.",
   "context_reaudit": "APPROVED_EDITORIAL_UNCHANGED",
@@ -80,5 +80,86 @@
   "image_status": "IMAGE_UNVERIFIED",
   "image_url": null,
   "migration_status": "READY_FOR_CUTOVER",
-  "import_authorization": "USER_APPROVED_2026-10-28_WITH_DOCUMENTED_LIMITATIONS"
+  "import_authorization": "USER_APPROVED_2026-10-28_WITH_DOCUMENTED_LIMITATIONS",
+  "species_conservation_review": {
+    "review_date": "2026-12-16",
+    "records": [
+      {
+        "id": "TG-H-HIST-20210323-CO-CARTAGENA",
+        "name": "Sporophila bouvronides",
+        "taxon": "Sporophila bouvronides",
+        "quantity": "1",
+        "identification": "Identificação científica em compilação secundária",
+        "iucn": "LC",
+        "iucn_assessment_note": "LC (BirdLife lista nacional; ano não recuperado)",
+        "iucn_source": "https://datazone.birdlife.org/country/factsheet/Peru",
+        "iucn_additional_sources": [
+          "https://www.gbif.org/taxon/4ZD3F"
+        ],
+        "cites": "NC",
+        "cites_listing_note": "Não listada",
+        "cites_source": "https://cites.org/sites/default/files/eng/app/2023/E-Appendices-2023-01-11.pdf",
+        "cites_additional_sources": [
+          "https://checklist.cites.org/",
+          "https://cites.org/sites/default/files/eng/app/2023/E-Appendices-2023-01-11.pdf",
+          "https://www.fws.gov/sites/default/files/documents/2026-01/ole-public-bulletin-cites-cop20-amendments-to-appendices-i-and-ii-pb-26-001-01_13_2026.pdf"
+        ],
+        "cms": "NC",
+        "cms_listing_note": "Não listada",
+        "cms_source": "https://www.cms.int/sites/default/files/basic_page_documents/revised-appendices_cop15_e.pdf",
+        "caveats": "SALVE/ICMBio Brasil (lista anexa 15/12/2026): LC. Elegível — status apenas de táxon-alvo. Status globais e apêndices consultados em 16/12/2026, não necessariamente vigentes na data histórica; o status LC não elimina proteção nacional. Identificação depende de fonte secundária. "
+      }
+    ],
+    "policy": "Focal species review; current conservation status not necessarily historical; no quantity change."
+  },
+  "tgh_historical_reconciliation": {
+    "record_id": "TG-H-HIST-20210323-CO-CARTAGENA",
+    "review_date": "2026-12-16",
+    "action": "RECONCILED_ALREADY_PUBLISHED",
+    "original_id": "TGH-20261027-049",
+    "quantity_unchanged": true,
+    "route_unchanged": true,
+    "source_note": "Quantidade global aproximada; taxonomia e 1 alvo conforme boletim secundário; validar auto antes da publicação."
+  },
+  "context_references": [
+    {
+      "id": "O",
+      "type": "case_source",
+      "label": "[O]",
+      "url": "https://www.eluniversal.com.co/cartagena/2021/03/23/trafico-de-fauna-silvestre-decomisan-100-aves-en-bazurto/"
+    },
+    {
+      "id": "O",
+      "type": "case_source",
+      "label": "[O]",
+      "url": "https://caracol.com.co/emisora/2021/03/23/cartagena/1616539433_495293.html"
+    },
+    {
+      "id": "O",
+      "type": "case_source",
+      "label": "[O]",
+      "url": "https://robindesbois.org.babylon-project.fr/wp-content/uploads/ON_THE_TRAIL_32.pdf#page=161"
+    },
+    {
+      "id": "T",
+      "type": "technical_source",
+      "label": "[T]",
+      "url": "https://datazone.birdlife.org/country/factsheet/Peru"
+    },
+    {
+      "id": "T",
+      "type": "technical_source",
+      "label": "[T]",
+      "url": "https://cites.org/sites/default/files/eng/app/2023/E-Appendices-2023-01-11.pdf"
+    },
+    {
+      "id": "T",
+      "type": "technical_source",
+      "label": "[T]",
+      "url": "https://www.cms.int/sites/default/files/basic_page_documents/revised-appendices_cop15_e.pdf"
+    }
+  ],
+  "taxon_text_pt": "*Sporophila bouvronides* (uma ave, compilação secundária); demais aves não discriminadas",
+  "taxon_text_en": "*Sporophila bouvronides* (one bird, secondary compilation); other birds not individually identified",
+  "taxon_text_es": "*Sporophila bouvronides* (un ave, compilación secundaria); demás aves sin identificar individualmente"
 }

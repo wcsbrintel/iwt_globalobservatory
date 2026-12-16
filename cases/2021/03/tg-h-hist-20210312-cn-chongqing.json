@@ -1,0 +1,165 @@
+{
+  "id": "tg-h-hist-20210312-cn-chongqing",
+  "tgh_record_id": "TG-H-HIST-20210312-CN-CHONGQING",
+  "status": "VALIDATED",
+  "country": "China",
+  "country_code": "CN",
+  "region": "Ásia",
+  "event_date": "2021-03-12",
+  "event_end_date": null,
+  "event_date_precision": "day",
+  "publication_date": "2021-03-18",
+  "publication_date_precision": "day",
+  "date_role": "investigative_action_date_not_individual_transaction",
+  "event_date_reported": "2021-03-12",
+  "publication_date_reported": "2021-03-18",
+  "historical_event": true,
+  "coordinates": {
+    "lat": 29.5603,
+    "lon": 106.5577
+  },
+  "coordinate_precision": "city_generalized",
+  "georeference_method": "documented_generalized_reference",
+  "georeference_source": "https://digital.library.unt.edu/explore/locations/p09700/",
+  "is_exact_seizure_position": false,
+  "fauna_groups_aggregated": [
+    "Aves"
+  ],
+  "modal_primary": "Comércio digital; transporte interno",
+  "quantity_count": null,
+  "quantity_kind": "unknown",
+  "quantity_qualifier": "unknown",
+  "quantity_by_group": {},
+  "quantity_unassigned": 0,
+  "aggregate_operation": false,
+  "exclude_from_totals": true,
+  "trafficking_evidence_level": "DOCUMENTED_TRADE_OR_INVESTIGATION_NO_QUANTIFIED_TARGET_SEIZURE",
+  "route_audit_status": "NO_RENDERABLE_ROUTE",
+  "source_label": "China National Radio",
+  "source_url": "https://cq.cnr.cn/ygcq/20210318/t20210318_525439519.shtml",
+  "taxon_text": "*Aratinga solstitialis*",
+  "localization_schema_version": 1,
+  "case_context_status": "PT_EN_ES_OSINT_REVIEWED",
+  "source_reconciliation_status": "TG_H_HISTORICAL_PUBLICATION_AUDIT_2026_12_16",
+  "ingestion_batch": "TG-H-SALVE-2015-2026-USER-APPROVED-20261216",
+  "image_url": null,
+  "image_source_url": null,
+  "image_status": "IMAGE_UNVERIFIED",
+  "species_conservation_review": {
+    "review_date": "2026-12-16",
+    "records": [
+      {
+        "id": "TG-H-HIST-20210312-CN-CHONGQING",
+        "name": "Aratinga solstitialis",
+        "taxon": "Aratinga solstitialis",
+        "quantity": "Não discriminada; comércio relatado",
+        "identification": "Nome comum chinês",
+        "iucn": "EN",
+        "iucn_assessment_note": "EN (avaliação disponível; ano não exibido)",
+        "iucn_source": "https://datazone.birdlife.org/species/factsheet/sun-parakeet-aratinga-solstitialis",
+        "iucn_additional_sources": [],
+        "cites": "II",
+        "cites_listing_note": "II",
+        "cites_source": "https://cites.org/sites/default/files/eng/app/2023/E-Appendices-2023-01-11.pdf",
+        "cites_additional_sources": [
+          "https://checklist.cites.org/",
+          "https://cites.org/sites/default/files/eng/app/2023/E-Appendices-2023-01-11.pdf",
+          "https://www.fws.gov/sites/default/files/documents/2026-01/ole-public-bulletin-cites-cop20-amendments-to-appendices-i-and-ii-pb-26-001-01_13_2026.pdf"
+        ],
+        "cms": "NC",
+        "cms_listing_note": "Não listada",
+        "cms_source": "https://www.cms.int/sites/default/files/basic_page_documents/revised-appendices_cop15_e.pdf",
+        "caveats": "SALVE/ICMBio Brasil (lista anexa 15/12/2026): VU. Elegível — status apenas de táxon-alvo. Status globais e apêndices consultados em 16/12/2026, não necessariamente vigentes na data histórica; o status LC não elimina proteção nacional.  "
+      }
+    ],
+    "policy": "Status at review date, not historical assertion; target quantities only, provenance not inferred."
+  },
+  "context_references": [
+    {
+      "id": "O",
+      "type": "case_source",
+      "label": "[O]",
+      "url": "https://cq.cnr.cn/ygcq/20210318/t20210318_525439519.shtml"
+    },
+    {
+      "id": "T",
+      "type": "technical_source",
+      "label": "[T]",
+      "url": "https://datazone.birdlife.org/species/factsheet/sun-parakeet-aratinga-solstitialis"
+    },
+    {
+      "id": "T",
+      "type": "technical_source",
+      "label": "[T]",
+      "url": "https://checklist.cites.org/"
+    },
+    {
+      "id": "T",
+      "type": "technical_source",
+      "label": "[T]",
+      "url": "https://cites.org/sites/default/files/eng/app/2023/E-Appendices-2023-01-11.pdf"
+    },
+    {
+      "id": "T",
+      "type": "technical_source",
+      "label": "[T]",
+      "url": "https://www.fws.gov/sites/default/files/documents/2026-01/ole-public-bulletin-cites-cop20-amendments-to-appendices-i-and-ii-pb-26-001-01_13_2026.pdf"
+    },
+    {
+      "id": "T",
+      "type": "technical_source",
+      "label": "[T]",
+      "url": "https://www.cms.int/sites/default/files/basic_page_documents/revised-appendices_cop15_e.pdf"
+    }
+  ],
+  "context_evidence_audit": {
+    "review_date": "2026-12-16",
+    "categories_present": [
+      "O",
+      "T"
+    ],
+    "no_forced_references": true,
+    "no_route_inference": true,
+    "canonical_manifest_count_before_publication": 1853,
+    "individual_records_reviewed": 271,
+    "case_specific_note": "金太阳鹦鹉 = sun conure; só venderam alvos sem quantidade publicada; 8 apreendidas NÃO são alvo."
+  },
+  "dedup_status": "MANIFEST_1853_AND_271_CANDIDATES_RECONCILED",
+  "title_pt": "Polícia desarticula venda on-line de psitacídeos, inclusive jandaias-sol",
+  "title_en": "Police investigate online sales of protected parrots, including sun conures",
+  "title_es": "Policía investiga ventas en línea de psitácidos protegidos, incluidas aratingas solares",
+  "location_label_pt": "Yuzhong, Chongqing, China",
+  "fauna_label_pt": "Aves",
+  "taxon_text_pt": "*Aratinga solstitialis*",
+  "modal_label_pt": "Comércio digital; transporte interno",
+  "quantity_label_pt": "Jandaias-sol comercializadas, número não divulgado; oito lóris recuperados não são alvo",
+  "quantity_note_pt": "Jandaias-sol comercializadas, número não divulgado; oito lóris recuperados não são alvo — excluído dos totais de apreensão.",
+  "geographic_note_pt": "Referência geográfica generalizada da localidade/município informado, não o ponto exato da ação.",
+  "card_text_pt": "Polícia desarticula venda on-line de psitacídeos, inclusive jandaias-sol. Jandaias-sol comercializadas, número não divulgado; oito lóris recuperados não são alvo.",
+  "context_pt": "[O] A investigação policial relata comercialização pela internet de psitacídeos protegidos, incluindo jandaias-sol. O lote de oito aves recuperadas era de loris e não deve ser atribuído à espécie-alvo. O registro é evidência de comércio ilícito da espécie, não de uma apreensão quantificável, nem de origem silvestre. [T] Status de conservação consultados em 16/12/2026: Aratinga solstitialis: IUCN EN; CITES II; CMS —. Traço indica não listada; classificações atuais não necessariamente vigentes no fato.",
+  "route_audit_note_pt": "Sem rota geográfica comprovada.",
+  "references_text_pt": "[O] https://cq.cnr.cn/ygcq/20210318/t20210318_525439519.shtml ; [T] https://datazone.birdlife.org/species/factsheet/sun-parakeet-aratinga-solstitialis ; [T] https://checklist.cites.org/ ; [T] https://cites.org/sites/default/files/eng/app/2023/E-Appendices-2023-01-11.pdf ; [T] https://www.fws.gov/sites/default/files/documents/2026-01/ole-public-bulletin-cites-cop20-amendments-to-appendices-i-and-ii-pb-26-001-01_13_2026.pdf ; [T] https://www.cms.int/sites/default/files/basic_page_documents/revised-appendices_cop15_e.pdf",
+  "location_label_en": "Yuzhong, Chongqing, China",
+  "fauna_label_en": "Birds",
+  "taxon_text_en": "*Aratinga solstitialis*",
+  "modal_label_en": "Online trade; domestic transport",
+  "quantity_label_en": "Sun conures sold, number undisclosed; eight recovered lories are not target birds",
+  "quantity_note_en": "Sun conures sold, number undisclosed; eight recovered lories are not target birds — excluded from seizure totals.",
+  "geographic_note_en": "Generalized geographic reference of the reported locality/municipality, not the precise action site.",
+  "card_text_en": "Police investigate online sales of protected parrots, including sun conures. Sun conures sold, number undisclosed; eight recovered lories are not target birds.",
+  "context_en": "[O] The police investigation reports online sales of protected parrots including sun conures. The eight recovered birds were lories and must not be attributed to the target species. This is evidence of unlawful trade in the species, not a quantifiable seizure or proof of wild origin. [T] Conservation status checked on 16 December 2026: Aratinga solstitialis: IUCN EN; CITES II; CMS —. A dash indicates not listed; current statuses need not match the event date.",
+  "route_audit_note_en": "No established geographic route.",
+  "references_text_en": "[O] https://cq.cnr.cn/ygcq/20210318/t20210318_525439519.shtml ; [T] https://datazone.birdlife.org/species/factsheet/sun-parakeet-aratinga-solstitialis ; [T] https://checklist.cites.org/ ; [T] https://cites.org/sites/default/files/eng/app/2023/E-Appendices-2023-01-11.pdf ; [T] https://www.fws.gov/sites/default/files/documents/2026-01/ole-public-bulletin-cites-cop20-amendments-to-appendices-i-and-ii-pb-26-001-01_13_2026.pdf ; [T] https://www.cms.int/sites/default/files/basic_page_documents/revised-appendices_cop15_e.pdf",
+  "location_label_es": "Yuzhong, Chongqing, China",
+  "fauna_label_es": "Aves",
+  "taxon_text_es": "*Aratinga solstitialis*",
+  "modal_label_es": "Comercio digital; transporte interno",
+  "quantity_label_es": "Aratingas solares vendidas, número no divulgado; ocho loris recuperados no son aves objetivo",
+  "quantity_note_es": "Aratingas solares vendidas, número no divulgado; ocho loris recuperados no son aves objetivo — excluido de los totales de decomisos.",
+  "geographic_note_es": "Referencia geográfica generalizada de la localidad/municipio informado, no el punto exacto de la acción.",
+  "card_text_es": "Policía investiga ventas en línea de psitácidos protegidos, incluidas aratingas solares. Aratingas solares vendidas, número no divulgado; ocho loris recuperados no son aves objetivo.",
+  "context_es": "[O] La investigación policial reporta venta por internet de psitácidos protegidos, incluidas jandayas-sol. Las ocho aves recuperadas eran loris y no deben asignarse a la especie objetivo. Es evidencia de comercio ilícito de la especie, no un decomiso cuantificable ni prueba de origen silvestre. [T] Estado de conservación consultado el 16/12/2026: Aratinga solstitialis: IUCN EN; CITES II; CMS —. El guion significa no incluida; las clasificaciones actuales no necesariamente regían en la fecha del hecho.",
+  "route_audit_note_es": "Sin ruta geográfica comprobada.",
+  "references_text_es": "[O] https://cq.cnr.cn/ygcq/20210318/t20210318_525439519.shtml ; [T] https://datazone.birdlife.org/species/factsheet/sun-parakeet-aratinga-solstitialis ; [T] https://checklist.cites.org/ ; [T] https://cites.org/sites/default/files/eng/app/2023/E-Appendices-2023-01-11.pdf ; [T] https://www.fws.gov/sites/default/files/documents/2026-01/ole-public-bulletin-cites-cop20-amendments-to-appendices-i-and-ii-pb-26-001-01_13_2026.pdf ; [T] https://www.cms.int/sites/default/files/basic_page_documents/revised-appendices_cop15_e.pdf",
+  "quantity_basis": "not_quantified"
+}

@@ -1,0 +1,167 @@
+{
+  "id": "tg-h-hist-20250902-co-tumaco",
+  "tgh_record_id": "TG-H-HIST-20250902-CO-TUMACO",
+  "status": "VALIDATED",
+  "country": "Colômbia",
+  "country_code": "CO",
+  "region": "Américas",
+  "event_date": null,
+  "event_end_date": null,
+  "event_date_precision": "unknown",
+  "publication_date": "2025-09-02",
+  "publication_date_precision": "day",
+  "date_role": "publication_only_event_day_unconfirmed",
+  "event_date_reported": "2025-09-02 (publicação/proxy)",
+  "publication_date_reported": "2025-09-02",
+  "historical_event": true,
+  "coordinates": {
+    "lat": 1.8167,
+    "lon": -78.7667
+  },
+  "coordinate_precision": "municipal_reference_generalized",
+  "georeference_method": "documented_generalized_reference",
+  "georeference_source": "https://www.geonames.org/3746821/puerto-de-tumaco.html",
+  "is_exact_seizure_position": false,
+  "fauna_groups_aggregated": [
+    "Aves"
+  ],
+  "modal_primary": "Transporte ilegal",
+  "quantity_count": 1,
+  "quantity_kind": "animals",
+  "quantity_qualifier": "exact",
+  "quantity_by_group": {
+    "Aves": 1
+  },
+  "quantity_unassigned": 0,
+  "aggregate_operation": false,
+  "exclude_from_totals": false,
+  "trafficking_evidence_level": "DOCUMENTED_EVENT_WITH_ATTRIBUTED_EVIDENCE",
+  "route_audit_status": "NO_RENDERABLE_ROUTE",
+  "source_label": "Policía Nacional de Colombia",
+  "source_url": "https://chat.policia.gov.co/noticia/uniformados-rescatan-especie-en-cautiverio",
+  "taxon_text": "*Amazona autumnalis*",
+  "localization_schema_version": 1,
+  "case_context_status": "PT_EN_ES_OSINT_REVIEWED",
+  "source_reconciliation_status": "TG_H_HISTORICAL_PUBLICATION_AUDIT_2026_12_16",
+  "ingestion_batch": "TG-H-SALVE-2015-2026-USER-APPROVED-20261216",
+  "image_url": null,
+  "image_source_url": null,
+  "image_status": "IMAGE_UNVERIFIED",
+  "species_conservation_review": {
+    "review_date": "2026-12-16",
+    "records": [
+      {
+        "id": "TG-H-HIST-20250902-CO-TUMACO",
+        "name": "Amazona autumnalis",
+        "taxon": "Amazona autumnalis",
+        "quantity": "1",
+        "identification": "Nome científico oficial",
+        "iucn": "LC",
+        "iucn_assessment_note": "LC (2018)",
+        "iucn_source": "https://datazone.birdlife.org/species/factsheet/red-lored-amazon-amazona-autumnalis",
+        "iucn_additional_sources": [],
+        "cites": "II",
+        "cites_listing_note": "II",
+        "cites_source": "https://cites.org/sites/default/files/eng/app/2023/E-Appendices-2023-01-11.pdf",
+        "cites_additional_sources": [
+          "https://checklist.cites.org/",
+          "https://cites.org/sites/default/files/eng/app/2023/E-Appendices-2023-01-11.pdf",
+          "https://www.fws.gov/sites/default/files/documents/2026-01/ole-public-bulletin-cites-cop20-amendments-to-appendices-i-and-ii-pb-26-001-01_13_2026.pdf"
+        ],
+        "cms": "NC",
+        "cms_listing_note": "Não listada",
+        "cms_source": "https://www.cms.int/sites/default/files/basic_page_documents/revised-appendices_cop15_e.pdf",
+        "caveats": "SALVE/ICMBio Brasil (lista anexa 15/12/2026): DD. Elegível — status apenas de táxon-alvo. Status globais e apêndices consultados em 16/12/2026, não necessariamente vigentes na data histórica; o status LC não elimina proteção nacional.  "
+      }
+    ],
+    "policy": "Status at review date, not historical assertion; target quantities only, provenance not inferred."
+  },
+  "context_references": [
+    {
+      "id": "O",
+      "type": "case_source",
+      "label": "[O]",
+      "url": "https://chat.policia.gov.co/noticia/uniformados-rescatan-especie-en-cautiverio"
+    },
+    {
+      "id": "T",
+      "type": "technical_source",
+      "label": "[T]",
+      "url": "https://datazone.birdlife.org/species/factsheet/red-lored-amazon-amazona-autumnalis"
+    },
+    {
+      "id": "T",
+      "type": "technical_source",
+      "label": "[T]",
+      "url": "https://checklist.cites.org/"
+    },
+    {
+      "id": "T",
+      "type": "technical_source",
+      "label": "[T]",
+      "url": "https://cites.org/sites/default/files/eng/app/2023/E-Appendices-2023-01-11.pdf"
+    },
+    {
+      "id": "T",
+      "type": "technical_source",
+      "label": "[T]",
+      "url": "https://www.fws.gov/sites/default/files/documents/2026-01/ole-public-bulletin-cites-cop20-amendments-to-appendices-i-and-ii-pb-26-001-01_13_2026.pdf"
+    },
+    {
+      "id": "T",
+      "type": "technical_source",
+      "label": "[T]",
+      "url": "https://www.cms.int/sites/default/files/basic_page_documents/revised-appendices_cop15_e.pdf"
+    }
+  ],
+  "context_evidence_audit": {
+    "review_date": "2026-12-16",
+    "categories_present": [
+      "O",
+      "T"
+    ],
+    "no_forced_references": true,
+    "no_route_inference": true,
+    "canonical_manifest_count_before_publication": 1853,
+    "individual_records_reviewed": 271,
+    "case_specific_note": "Data do anúncio, não necessariamente do ato. Fonte oficial única."
+  },
+  "dedup_status": "MANIFEST_1853_AND_271_CANDIDATES_RECONCILED",
+  "title_pt": "Polícia recupera um loro frentirrojo em transporte para mercado ilegal",
+  "title_en": "Police recover a red-lored amazon transported for an illegal market",
+  "title_es": "Policía recupera un loro frentirrojo transportado para mercado ilegal",
+  "location_label_pt": "La Espriella, Tumaco, Nariño, Colômbia",
+  "fauna_label_pt": "Aves",
+  "taxon_text_pt": "*Amazona autumnalis*",
+  "modal_label_pt": "Transporte ilegal",
+  "quantity_label_pt": "1 *Amazona autumnalis*",
+  "quantity_note_pt": "1 *Amazona autumnalis* Quantidade estruturada da espécie focal, não do lote multiespécies inteiro.",
+  "geographic_note_pt": "Referência no município de Tumaco; não o local exato em La Espriella.",
+  "card_text_pt": "Polícia recupera um loro frentirrojo em transporte para mercado ilegal. 1 *Amazona autumnalis*. Data de comunicação: o dia do fato não foi informado separadamente.",
+  "context_pt": "[O] O relato policial vincula um papagaio ao transporte para o mercado ilegal. A identificação científica permite contextualizar a ocorrência de uma espécie globalmente LC, mas com tendência de declínio. A localidade de interceptação não identifica o local de captura nem o destino efetivo. [T] Status de conservação consultados em 16/12/2026: Amazona autumnalis: IUCN LC; CITES II; CMS —. Traço indica não listada; classificações atuais não necessariamente vigentes no fato.",
+  "route_audit_note_pt": "Sem rota geográfica comprovada.",
+  "references_text_pt": "[O] https://chat.policia.gov.co/noticia/uniformados-rescatan-especie-en-cautiverio ; [T] https://datazone.birdlife.org/species/factsheet/red-lored-amazon-amazona-autumnalis ; [T] https://checklist.cites.org/ ; [T] https://cites.org/sites/default/files/eng/app/2023/E-Appendices-2023-01-11.pdf ; [T] https://www.fws.gov/sites/default/files/documents/2026-01/ole-public-bulletin-cites-cop20-amendments-to-appendices-i-and-ii-pb-26-001-01_13_2026.pdf ; [T] https://www.cms.int/sites/default/files/basic_page_documents/revised-appendices_cop15_e.pdf",
+  "location_label_en": "La Espriella, Tumaco, Nariño, Colombia",
+  "fauna_label_en": "Birds",
+  "taxon_text_en": "*Amazona autumnalis*",
+  "modal_label_en": "Illegal transport",
+  "quantity_label_en": "1 *Amazona autumnalis*",
+  "quantity_note_en": "1 *Amazona autumnalis* Structured count of the focal species, not the entire multispecies consignment.",
+  "geographic_note_en": "Reference within Tumaco municipality; not the precise La Espriella site.",
+  "card_text_en": "Police recover a red-lored amazon transported for an illegal market. 1 *Amazona autumnalis*. Report date: the event day was not separately reported.",
+  "context_en": "[O] The police report links a parrot to transport for an illegal market. Scientific identification allows the case to be contextualized for a globally Least Concern species with a decreasing trend. The interception site identifies neither capture site nor actual destination. [T] Conservation status checked on 16 December 2026: Amazona autumnalis: IUCN LC; CITES II; CMS —. A dash indicates not listed; current statuses need not match the event date.",
+  "route_audit_note_en": "No established geographic route.",
+  "references_text_en": "[O] https://chat.policia.gov.co/noticia/uniformados-rescatan-especie-en-cautiverio ; [T] https://datazone.birdlife.org/species/factsheet/red-lored-amazon-amazona-autumnalis ; [T] https://checklist.cites.org/ ; [T] https://cites.org/sites/default/files/eng/app/2023/E-Appendices-2023-01-11.pdf ; [T] https://www.fws.gov/sites/default/files/documents/2026-01/ole-public-bulletin-cites-cop20-amendments-to-appendices-i-and-ii-pb-26-001-01_13_2026.pdf ; [T] https://www.cms.int/sites/default/files/basic_page_documents/revised-appendices_cop15_e.pdf",
+  "location_label_es": "La Espriella, Tumaco, Nariño, Colombia",
+  "fauna_label_es": "Aves",
+  "taxon_text_es": "*Amazona autumnalis*",
+  "modal_label_es": "Transporte ilegal",
+  "quantity_label_es": "1 *Amazona autumnalis*",
+  "quantity_note_es": "1 *Amazona autumnalis* Cantidad estructurada de la especie focal, no de todo el lote multiespecífico.",
+  "geographic_note_es": "Referencia en el municipio de Tumaco; no el punto exacto en La Espriella.",
+  "card_text_es": "Policía recupera un loro frentirrojo transportado para mercado ilegal. 1 *Amazona autumnalis*. Fecha de comunicación: no se informó por separado el día del hecho.",
+  "context_es": "[O] El informe policial vincula un loro al transporte hacia un mercado ilegal. La identificación científica permite contextualizar el hecho respecto de una especie globalmente de Preocupación Menor, con tendencia decreciente. El lugar de interceptación no identifica captura ni destino efectivo. [T] Estado de conservación consultado el 16/12/2026: Amazona autumnalis: IUCN LC; CITES II; CMS —. El guion significa no incluida; las clasificaciones actuales no necesariamente regían en la fecha del hecho.",
+  "route_audit_note_es": "Sin ruta geográfica comprobada.",
+  "references_text_es": "[O] https://chat.policia.gov.co/noticia/uniformados-rescatan-especie-en-cautiverio ; [T] https://datazone.birdlife.org/species/factsheet/red-lored-amazon-amazona-autumnalis ; [T] https://checklist.cites.org/ ; [T] https://cites.org/sites/default/files/eng/app/2023/E-Appendices-2023-01-11.pdf ; [T] https://www.fws.gov/sites/default/files/documents/2026-01/ole-public-bulletin-cites-cop20-amendments-to-appendices-i-and-ii-pb-26-001-01_13_2026.pdf ; [T] https://www.cms.int/sites/default/files/basic_page_documents/revised-appendices_cop15_e.pdf",
+  "quantity_basis": "focal_taxon_quantity"
+}
