@@ -1,0 +1,184 @@
+{
+  "id": "tgh-20261203-it-sardinia-villasimius-27-tortoises",
+  "tgh_record_id": "TG-H-20261203-EU-IT-SAR-VILLASIMIUS27TORTOISES-001",
+  "status": "VALIDATED",
+  "country": "Itália",
+  "country_code": "IT",
+  "region": "Europa",
+  "event_date": null,
+  "event_end_date": null,
+  "event_date_precision": "unknown",
+  "publication_date": "2026-12-03",
+  "publication_date_precision": "day",
+  "date_role": "publication_only_event_day_unconfirmed",
+  "coordinates": {
+    "lat": 39.1431,
+    "lon": 9.5186
+  },
+  "coordinate_precision": "municipality_generalized",
+  "georeference_method": "Getty_TGN_locality_reference",
+  "is_exact_seizure_position": false,
+  "fauna_groups_aggregated": [
+    "Répteis"
+  ],
+  "modal_primary": "Exploração econômica irregular de fauna em hotel",
+  "quantity_count": 27,
+  "quantity_kind": "animals",
+  "quantity_qualifier": "exact",
+  "quantity_by_group": {
+    "Répteis": 27
+  },
+  "quantity_unassigned": 0,
+  "aggregate_operation": false,
+  "exclude_from_totals": true,
+  "trafficking_evidence_level": "REPORTED_SEIZURE_CONFIRMED_UNREGISTERED_COMMERCIAL_EXHIBITION_NO_SALE",
+  "route_audit_status": "NO_UNVERIFIED_ROUTE",
+  "source_label": "ANSA / RAI / Carabinieri Forestali",
+  "source_url": "https://www.ansa.it/canale_lifestyle/notizie/pets/2026/12/03/testuggini-in-un-hotel-senza-autorizzazione-multa-da-10mila-euro_912121d8-a177-4fd1-ad0e-4490f468bd51.html",
+  "taxon_text": "27 Testudo hermanni e Testudo marginata, sem repartição por espécie",
+  "localization_schema_version": 1,
+  "case_context_status": "PT_EN_ES_OSINT_REVIEWED",
+  "source_reconciliation_status": "TG_H_PUBLICATION_AUDIT_2026_12_16",
+  "ingestion_batch": "TG-H-2026-12-16-USER_PUBLICATION_APPROVED",
+  "image_url": null,
+  "image_source_url": null,
+  "image_status": "NOT_VALIDATED",
+  "species_conservation_review": {
+    "review_date": "2026-12-16",
+    "records": [
+      {
+        "id": "TG-H-20261203-EU-IT-SAR-VILLASIMIUS27TORTOISES-001",
+        "taxon": "Tartaruga-de-Hermann — *Testudo hermanni*",
+        "quantity": "Parte de 27; fração desconhecida",
+        "identification": "Identificada por Carabinieri; fonte jornalística",
+        "iucn": "VU — IUCN global 2024 (Luiselli; substitui NT)",
+        "iucn_source": "https://iucn-tftsg.org/wp-content/uploads/file/ChelonianConservationNews/Chelonian_Conservation_News.3.Dec2025.pdf",
+        "cites": "Apêndice II; UE Anexo A",
+        "cites_source": "https://iucn-tftsg.org/wp-content/uploads/crm.10.checklist.atlas_.v10.2025.pdf",
+        "cms": "Não listado na versão CMS vigente 27/06/2026",
+        "cms_source": "https://www.cms.int/sites/default/files/basic_page_documents/revised-appendices_cop15_e.pdf",
+        "caveats": "Total combinado; fontes ANSA e RAI confirmam apreensão e destinação a Forestas; ausência de registro de exploração econômica não prova venda dos animais."
+      },
+      {
+        "id": "TG-H-20261203-EU-IT-SAR-VILLASIMIUS27TORTOISES-001",
+        "taxon": "Tartaruga-marginada — *Testudo marginata*",
+        "quantity": "Parte de 27; fração desconhecida",
+        "identification": "Identificada por Carabinieri; fonte jornalística",
+        "iucn": "LC — IUCN global 2024 (Luiselli)",
+        "iucn_source": "https://iucn-tftsg.org/wp-content/uploads/file/ChelonianConservationNews/Chelonian_Conservation_News.3.Dec2025.pdf",
+        "cites": "Apêndice II; UE Anexo A",
+        "cites_source": "https://iucn-tftsg.org/cbftt/species-accounts/testudo-marginata-122/",
+        "cms": "Não listado na versão CMS vigente 27/06/2026",
+        "cms_source": "https://www.cms.int/sites/default/files/basic_page_documents/revised-appendices_cop15_e.pdf",
+        "caveats": "Não computar 27 duas vezes; sem data operacional exata nem venda."
+      }
+    ],
+    "policy": "Apply only substantiated taxonomic status; no inference of specimen origin, individual count, or trade from conservation listings."
+  },
+  "context_references": [
+    {
+      "id": "O",
+      "type": "case_source",
+      "label": "[O]",
+      "url": "https://www.ansa.it/canale_lifestyle/notizie/pets/2026/12/03/testuggini-in-un-hotel-senza-autorizzazione-multa-da-10mila-euro_912121d8-a177-4fd1-ad0e-4490f468bd51.html"
+    },
+    {
+      "id": "O",
+      "type": "case_source",
+      "label": "[O]",
+      "url": "https://www.rainews.it/tgr/sardegna/articoli/2026/12/molta-da-10mila-euro-per-le-tartarughe-in-albergo-19044869-7cdf-4a1f-81b6-68760ffbc876.html"
+    },
+    {
+      "id": "O",
+      "type": "case_source",
+      "label": "[O]",
+      "url": "https://www.unionesarda.it/news-sardegna/provincia-cagliari/tartarughe-detenute-in-hotel-a-villasimius-stangata-da-10mila-euro-ta6yfwgh?amp=1"
+    },
+    {
+      "id": "I",
+      "type": "institutional_source",
+      "label": "[I]",
+      "url": "https://vkm.no/english/riskassessments/allpublications/internationaltradeintortoisesandtortoiseproductsimpactonwildpopulations.4.7b2efac418bcc35c66a19c8f.html"
+    },
+    {
+      "id": "T",
+      "type": "technical_source",
+      "label": "[T]",
+      "url": "https://iucn-tftsg.org/wp-content/uploads/file/ChelonianConservationNews/Chelonian_Conservation_News.3.Dec2025.pdf"
+    },
+    {
+      "id": "T",
+      "type": "technical_source",
+      "label": "[T]",
+      "url": "https://iucn-tftsg.org/wp-content/uploads/crm.10.checklist.atlas_.v10.2025.pdf"
+    },
+    {
+      "id": "T",
+      "type": "technical_source",
+      "label": "[T]",
+      "url": "https://iucn-tftsg.org/cbftt/species-accounts/testudo-marginata-122/"
+    },
+    {
+      "id": "T",
+      "type": "technical_source",
+      "label": "[T]",
+      "url": "https://www.cms.int/sites/default/files/basic_page_documents/revised-appendices_cop15_e.pdf"
+    },
+    {
+      "id": "T",
+      "type": "technical_source",
+      "label": "[T]",
+      "url": "https://www.getty.edu/vow/TGNFullDisplay?english=Y&find=&nation=&place=&subjectid=1047468"
+    }
+  ],
+  "context_evidence_audit": {
+    "review_date": "2026-12-16",
+    "categories_present": [
+      "O",
+      "I",
+      "T"
+    ],
+    "no_forced_references": true,
+    "no_route_inference": true,
+    "source_case_notes": "ANSA, RAI e Unione Sarda narram uma fiscalização e uma apreensão de 27 animais. Nenhum registro equivalente entre 87 arquivos examinados.",
+    "canonical_manifest_count_before_publication": 1820,
+    "individual_records_reviewed": 87,
+    "trade_not_proven": true
+  },
+  "title_pt": "Carabinieri apreendem 27 tartarugas em hotel por exploração econômica sem registro em Villasimius",
+  "location_label_pt": "Villasimius, Sardenha, Itália",
+  "fauna_label_pt": "Répteis — quelônios terrestres",
+  "taxon_text_pt": "*Testudo hermanni* e *Testudo marginata*",
+  "modal_label_pt": "Exposição econômica sem registro obrigatório",
+  "quantity_label_pt": "27 tartarugas apreendidas",
+  "quantity_note_pt": "27 total combinado, sem divisão por espécie; uso comercial irregular, sem venda de espécimes documentada.",
+  "geographic_note_pt": "Ponto aproximado da sede municipal; hotel não individualizado; nenhuma rota comprovada.",
+  "card_text_pt": "Fiscalização constatou 27 tartarugas protegidas expostas aos hóspedes sem registro exigido; animais sequestrados e destinados a Forestas.",
+  "context_pt": "[O] Em 03/12/2026, veículos italianos noticiaram fiscalização dos Carabinieri Forestali/Núcleo CITES em hotel de Villasimius. Foram encontradas 27 tartarugas de *Testudo hermanni* e *Testudo marginata* em recinto visível a hóspedes e em área de circulação. A autoridade qualificou a exposição como exploração econômica e sancionou o estabelecimento (EUR 10.000) pela ausência do registro obrigatório. ANSA e RAI informam expressamente que os animais foram apreendidos e destinados ao centro de recuperação de Forestas. As matérias referem-se ao mesmo episódio; a data exata da inspeção nos dias precedentes não foi informada. Não há prova de venda, aquisição ilegal, compradores ou rota. [I] A avaliação do comitê científico norueguês (VKM, 2024) sobre comércio de Testudinidae exemplifica a necessidade de distinguir risco populacional, origem e autorização, sem provar a proveniência dos exemplares. [T] *T. hermanni* é VU na avaliação global IUCN de 2024, que substitui NT, e *T. marginata* é LC (2024); ambas CITES II (não confundir com Anexo A da UE). O total de 27 não pode ser fracionado por espécie. Registro de uso econômico irregular, sem atribuí-lo a venda de animais ou ao núcleo de tráfico comercial confirmado.",
+  "route_audit_note_pt": "Ponto aproximado da sede municipal; hotel não individualizado; nenhuma rota comprovada.",
+  "references_text_pt": "[O] https://www.ansa.it/canale_lifestyle/notizie/pets/2026/12/03/testuggini-in-un-hotel-senza-autorizzazione-multa-da-10mila-euro_912121d8-a177-4fd1-ad0e-4490f468bd51.html ; [O] https://www.rainews.it/tgr/sardegna/articoli/2026/12/molta-da-10mila-euro-per-le-tartarughe-in-albergo-19044869-7cdf-4a1f-81b6-68760ffbc876.html ; [O] https://www.unionesarda.it/news-sardegna/provincia-cagliari/tartarughe-detenute-in-hotel-a-villasimius-stangata-da-10mila-euro-ta6yfwgh?amp=1 ; [I] https://vkm.no/english/riskassessments/allpublications/internationaltradeintortoisesandtortoiseproductsimpactonwildpopulations.4.7b2efac418bcc35c66a19c8f.html ; [T] https://iucn-tftsg.org/wp-content/uploads/file/ChelonianConservationNews/Chelonian_Conservation_News.3.Dec2025.pdf ; [T] https://iucn-tftsg.org/wp-content/uploads/crm.10.checklist.atlas_.v10.2025.pdf ; [T] https://iucn-tftsg.org/cbftt/species-accounts/testudo-marginata-122/ ; [T] https://www.cms.int/sites/default/files/basic_page_documents/revised-appendices_cop15_e.pdf ; [T] https://www.getty.edu/vow/TGNFullDisplay?english=Y&find=&nation=&place=&subjectid=1047468",
+  "title_en": "Carabinieri seize 27 tortoises from a Villasimius hotel over unregistered economic use",
+  "location_label_en": "Villasimius, Sardinia, Italy",
+  "fauna_label_en": "Reptiles — terrestrial tortoises",
+  "taxon_text_en": "*Testudo hermanni* and *Testudo marginata*",
+  "modal_label_en": "Unregistered commercial exhibition",
+  "quantity_label_en": "27 tortoises seized",
+  "quantity_note_en": "27 combined, no species breakdown; unauthorized commercial use, no documented animal sale.",
+  "geographic_note_en": "Approximate municipal reference, unnamed hotel; no proven route.",
+  "card_text_en": "Officers found 27 protected tortoises displayed to guests without required registration; animals seized and transferred to Forestas.",
+  "context_en": "[O] On 3 December 2026 Italian media reported a Forest Carabinieri/CITES inspection at a Villasimius hotel. Officers found 27 tortoises belonging to *Testudo hermanni* and *Testudo marginata* in an enclosure visible along guest circulation areas. Authorities characterized the display as economic exploitation and imposed a EUR 10,000 penalty because the required register was missing. ANSA and RAI explicitly reported the animals were seized and entrusted to Forestas's wildlife recovery center. The reports concern the same inspection; the precise day in the preceding days was not published. No specimen sale, unlawful acquisition, buyer or route was documented. [I] VKM's 2024 scientific risk assessment of trade in Testudinidae illustrates the distinction between population risk, provenance and permits but does not identify the origin of these animals. [T] *T. hermanni* is globally VU in the 2024 IUCN assessment, superseding NT, and *T. marginata* is LC (2024). Both are CITES Appendix II, not to be confused with EU Annex A. The combined 27 cannot be split by species. Record unauthorized economic use, not a proven wildlife-sale event.",
+  "route_audit_note_en": "Approximate municipal reference, unnamed hotel; no proven route.",
+  "references_text_en": "[O] https://www.ansa.it/canale_lifestyle/notizie/pets/2026/12/03/testuggini-in-un-hotel-senza-autorizzazione-multa-da-10mila-euro_912121d8-a177-4fd1-ad0e-4490f468bd51.html ; [O] https://www.rainews.it/tgr/sardegna/articoli/2026/12/molta-da-10mila-euro-per-le-tartarughe-in-albergo-19044869-7cdf-4a1f-81b6-68760ffbc876.html ; [O] https://www.unionesarda.it/news-sardegna/provincia-cagliari/tartarughe-detenute-in-hotel-a-villasimius-stangata-da-10mila-euro-ta6yfwgh?amp=1 ; [I] https://vkm.no/english/riskassessments/allpublications/internationaltradeintortoisesandtortoiseproductsimpactonwildpopulations.4.7b2efac418bcc35c66a19c8f.html ; [T] https://iucn-tftsg.org/wp-content/uploads/file/ChelonianConservationNews/Chelonian_Conservation_News.3.Dec2025.pdf ; [T] https://iucn-tftsg.org/wp-content/uploads/crm.10.checklist.atlas_.v10.2025.pdf ; [T] https://iucn-tftsg.org/cbftt/species-accounts/testudo-marginata-122/ ; [T] https://www.cms.int/sites/default/files/basic_page_documents/revised-appendices_cop15_e.pdf ; [T] https://www.getty.edu/vow/TGNFullDisplay?english=Y&find=&nation=&place=&subjectid=1047468",
+  "title_es": "Carabineros incautan 27 tortugas en hotel por aprovechamiento económico sin registro en Villasimius",
+  "location_label_es": "Villasimius, Cerdeña, Italia",
+  "fauna_label_es": "Reptiles — tortugas terrestres",
+  "taxon_text_es": "*Testudo hermanni* y *Testudo marginata*",
+  "modal_label_es": "Exhibición comercial sin registro obligatorio",
+  "quantity_label_es": "27 tortugas incautadas",
+  "quantity_note_es": "27 total combinado, sin desglose por especie; explotación comercial irregular, sin venta documentada.",
+  "geographic_note_es": "Referencia aproximada municipal; hotel no individualizado, sin ruta comprobada.",
+  "card_text_es": "Fiscalización encontró 27 tortugas expuestas a huéspedes sin registro exigido; animales incautados y trasladados a Forestas.",
+  "context_es": "[O] El 03/12/2026 medios italianos informaron de una inspección de los Carabinieri Forestales/Núcleo CITES en hotel de Villasimius. Encontraron 27 tortugas de *Testudo hermanni* y *Testudo marginata* en un recinto visible al paso de huéspedes. La autoridad calificó la exposición como aprovechamiento económico e impuso una multa de EUR 10.000 por falta del registro obligatorio. ANSA y RAI informan expresamente que los animales fueron incautados y entregados al centro de recuperación de Forestas. Las publicaciones describen una única inspección de días previos cuya fecha exacta no se divulgó. No se documentó venta, adquisición ilegal, comprador ni ruta. [I] La evaluación de VKM de 2024 sobre comercio de Testudinidae ilustra la diferencia entre riesgo poblacional, procedencia y autorización, sin establecer el origen de los animales. [T] *T. hermanni* es VU en la evaluación UICN global de 2024 (sustituye NT) y *T. marginata* es LC (2024). Ambas figuran en CITES II, distinto del Anexo A de la UE. Los 27 no se pueden desglosar por especie. Registro de explotación económica irregular, no de venta de animales confirmada.",
+  "route_audit_note_es": "Referencia aproximada municipal; hotel no individualizado, sin ruta comprobada.",
+  "references_text_es": "[O] https://www.ansa.it/canale_lifestyle/notizie/pets/2026/12/03/testuggini-in-un-hotel-senza-autorizzazione-multa-da-10mila-euro_912121d8-a177-4fd1-ad0e-4490f468bd51.html ; [O] https://www.rainews.it/tgr/sardegna/articoli/2026/12/molta-da-10mila-euro-per-le-tartarughe-in-albergo-19044869-7cdf-4a1f-81b6-68760ffbc876.html ; [O] https://www.unionesarda.it/news-sardegna/provincia-cagliari/tartarughe-detenute-in-hotel-a-villasimius-stangata-da-10mila-euro-ta6yfwgh?amp=1 ; [I] https://vkm.no/english/riskassessments/allpublications/internationaltradeintortoisesandtortoiseproductsimpactonwildpopulations.4.7b2efac418bcc35c66a19c8f.html ; [T] https://iucn-tftsg.org/wp-content/uploads/file/ChelonianConservationNews/Chelonian_Conservation_News.3.Dec2025.pdf ; [T] https://iucn-tftsg.org/wp-content/uploads/crm.10.checklist.atlas_.v10.2025.pdf ; [T] https://iucn-tftsg.org/cbftt/species-accounts/testudo-marginata-122/ ; [T] https://www.cms.int/sites/default/files/basic_page_documents/revised-appendices_cop15_e.pdf ; [T] https://www.getty.edu/vow/TGNFullDisplay?english=Y&find=&nation=&place=&subjectid=1047468"
+}
