@@ -1,0 +1,128 @@
+{
+  "id": "tgh-20261204-bd-rupsa-162-turtles",
+  "tgh_record_id": "TG-H-20261204-AS-BD-KHULNA-RUPSA162TURTLES-001",
+  "status": "VALIDATED",
+  "country": "Bangladesh",
+  "country_code": "BD",
+  "region": "Ásia",
+  "event_date": "2026-12-04",
+  "event_end_date": null,
+  "event_date_precision": "day",
+  "publication_date": "2026-12-05",
+  "publication_date_precision": "day",
+  "date_role": "event_and_publication",
+  "coordinates": {
+    "lat": 22.8192,
+    "lon": 89.6362
+  },
+  "coordinate_precision": "locality_generalized",
+  "georeference_method": "documented_locality_reference",
+  "georeference_source": "https://mapcarta.com/27639588",
+  "is_exact_seizure_position": false,
+  "fauna_groups_aggregated": [
+    "Répteis"
+  ],
+  "modal_primary": "Transporte irregular de fauna",
+  "quantity_count": 162,
+  "quantity_kind": "animals",
+  "quantity_qualifier": "exact",
+  "quantity_by_group": {
+    "Répteis": 162
+  },
+  "quantity_unassigned": 0,
+  "aggregate_operation": false,
+  "exclude_from_totals": false,
+  "trafficking_evidence_level": "DIRECT_TRADE_OR_DOCUMENTED_IRREGULAR_TRANSPORT",
+  "route_audit_status": "NO_UNVERIFIED_ROUTE",
+  "source_label": "www.dainikbangla.com.bd",
+  "source_url": "https://www.dainikbangla.com.bd/wholebd/90749/1796478294",
+  "taxon_text": "Testudines (espécies não divulgadas)",
+  "localization_schema_version": 1,
+  "case_context_status": "PT_EN_ES_OSINT_REVIEWED",
+  "source_reconciliation_status": "TG_H_FINAL_ELIGIBLE_AUDIT_2026_12_16",
+  "ingestion_batch": "TG-H-2026-12-16-PUBLICATION-AUTHORIZED",
+  "added_at": "2026-12-16T13:02:32Z",
+  "context_updated_at": "2026-12-16T13:02:32Z",
+  "image_url": null,
+  "image_source_url": null,
+  "image_status": "NOT_VALIDATED",
+  "species_conservation_review": {
+    "review_date": "2026-12-16",
+    "records": [
+      {
+        "id": "TG-H-20261204-AS-BD-KHULNA-RUPSA162TURTLES-001",
+        "taxon": "Testudines indeterminados",
+        "quantity": "162",
+        "identification": "Espécie não informada",
+        "iucn": "Indeterminável",
+        "iucn_source": "https://www.iucnredlist.org/",
+        "cites": "Indeterminável",
+        "cites_source": "https://checklist.cites.org/",
+        "cms": "Indeterminável",
+        "cms_source": "https://www.cms.int/species/appendix-i-ii-cms",
+        "caveats": "Não deduzir espécie pela distribuição ou raridade alegada."
+      }
+    ],
+    "policy": "IUCN, CITES and CMS only per verified taxon; preserve conditional or pending status; no conversion of product mass or nest units."
+  },
+  "context_references": [
+    {
+      "id": "O",
+      "type": "case_source",
+      "label": "[O]",
+      "url": "https://www.dainikbangla.com.bd/wholebd/90749/1796478294"
+    },
+    {
+      "id": "O",
+      "type": "case_source",
+      "label": "[O]",
+      "url": "https://biswabangla24.tv/article/pacarkale-birl-prjatir-162-kcchp-kost-garder-ovizane-uddhar"
+    }
+  ],
+  "context_evidence_audit": {
+    "review_date": "2026-12-16",
+    "categories_present": [
+      "O"
+    ],
+    "no_forced_references": true,
+    "no_route_inference": true,
+    "trade_not_proven": false,
+    "source_case_notes": "TG-H sheet factual audit, source links and full canonical ID + source + date/locality/lot comparison. Inconclusive species/quantity and date caveats retained."
+  },
+  "title_pt": "Guarda Costeira intercepta 162 quelônios em Rupsa",
+  "location_label_pt": "Rupsa, Khulna",
+  "fauna_label_pt": "Répteis",
+  "taxon_text_pt": "Testudines (espécies não divulgadas)",
+  "modal_label_pt": "Transporte irregular de fauna",
+  "quantity_label_pt": "162 quelônios",
+  "quantity_note_pt": "162 quelônios",
+  "geographic_note_pt": "Ponto de referência generalizado da localidade indicada; não é posição exata da apreensão.",
+  "card_text_pt": "Guarda Costeira intercepta 162 quelônios em Rupsa",
+  "context_pt": "[O] Em 04/12/2026, a Guarda Costeira de Bangladesh interceptou 162 quelônios transportados ilegalmente em um ônibus de passageiros próximo à praça de pedágio de Rupsa, Khulna. Segundo o porta-voz, motorista e auxiliar foram liberados mediante compromisso; o lote foi encaminhado ao departamento local de gestão de fauna e conservação. As fontes não especificam espécies, origem de coleta, ponto de embarque, destino pretendido ou comprador.",
+  "route_audit_note_pt": "Nenhuma rota de tráfico confirmada; deslocamento de custódia ou soltura não constitui rota ilícita.",
+  "references_text_pt": "[O] https://www.dainikbangla.com.bd/wholebd/90749/1796478294 ; [O] https://biswabangla24.tv/article/pacarkale-birl-prjatir-162-kcchp-kost-garder-ovizane-uddhar",
+  "title_en": "Coast Guard intercepts 162 turtles at Rupsa",
+  "location_label_en": "Rupsa, Khulna",
+  "fauna_label_en": "Reptiles",
+  "taxon_text_en": "Testudines (species not disclosed)",
+  "modal_label_en": "Unlawful wildlife transport",
+  "quantity_label_en": "162 turtles",
+  "quantity_note_en": "162 turtles",
+  "geographic_note_en": "Generalized reference point for the reported locality; not the exact seizure location.",
+  "card_text_en": "Coast Guard intercepts 162 turtles at Rupsa",
+  "context_en": "[O] On 4 December 2026, Bangladesh Coast Guard intercepted 162 turtles being illegally transported on a passenger bus near Rupsa toll plaza, Khulna. According to the spokesperson, the driver and helper were released on an undertaking and the turtles transferred to the local wildlife and nature conservation department. Species, capture origin, boarding point, intended destination and buyers were not disclosed.",
+  "route_audit_note_en": "No trafficking route confirmed; custody or release movements are not trafficking routes.",
+  "references_text_en": "[O] https://www.dainikbangla.com.bd/wholebd/90749/1796478294 ; [O] https://biswabangla24.tv/article/pacarkale-birl-prjatir-162-kcchp-kost-garder-ovizane-uddhar",
+  "title_es": "Guardia Costera intercepta 162 quelonios en Rupsa",
+  "location_label_es": "Rupsa, Khulna",
+  "fauna_label_es": "Reptiles",
+  "taxon_text_es": "Testudines (especies no divulgadas)",
+  "modal_label_es": "Transporte ilegal de fauna",
+  "quantity_label_es": "162 quelonios",
+  "quantity_note_es": "162 quelonios",
+  "geographic_note_es": "Punto de referencia generalizado de la localidad indicada; no es la posición exacta del decomiso.",
+  "card_text_es": "Guardia Costera intercepta 162 quelonios en Rupsa",
+  "context_es": "[O] El 04/12/2026, la Guardia Costera de Bangladesh interceptó 162 quelonios transportados ilegalmente en un autobús de pasajeros cerca del peaje de Rupsa, Khulna. Según el portavoz, el conductor y su ayudante fueron liberados previo compromiso; los animales se entregaron al departamento local de fauna y conservación. No se informaron especies, procedencia, lugar de embarque, destino ni compradores.",
+  "route_audit_note_es": "Ninguna ruta de tráfico confirmada; traslado de custodia o liberación no constituye ruta ilícita.",
+  "references_text_es": "[O] https://www.dainikbangla.com.bd/wholebd/90749/1796478294 ; [O] https://biswabangla24.tv/article/pacarkale-birl-prjatir-162-kcchp-kost-garder-ovizane-uddhar"
+}

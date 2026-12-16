@@ -1,0 +1,146 @@
+{
+  "id": "tgh-20261214-np-dolakha-10-47kg-pangolin-scales",
+  "tgh_record_id": "TG-H-20261214-AS-NP-DOLAKHA-FASKU-PANGOLIN-001",
+  "status": "VALIDATED",
+  "country": "Nepal",
+  "country_code": "NP",
+  "region": "Ásia",
+  "event_date": "2026-12-14",
+  "event_end_date": null,
+  "event_date_precision": "day",
+  "publication_date": "2026-12-15",
+  "publication_date_precision": "day",
+  "date_role": "event_and_publication",
+  "coordinates": {
+    "lat": 27.615,
+    "lon": 85.977
+  },
+  "coordinate_precision": "municipality_generalized",
+  "georeference_method": "documented_locality_reference",
+  "georeference_source": "https://openadmindata.org/np/local_units/shailung-np0322405/",
+  "is_exact_seizure_position": false,
+  "fauna_groups_aggregated": [
+    "Mamíferos"
+  ],
+  "modal_primary": "Comércio ilícito de fauna",
+  "quantity_count": null,
+  "quantity_kind": "product_mass_kg",
+  "quantity_qualifier": "exact",
+  "quantity_by_group": {},
+  "quantity_unassigned": 0,
+  "aggregate_operation": false,
+  "exclude_from_totals": false,
+  "trafficking_evidence_level": "DIRECT_TRADE_OR_DOCUMENTED_IRREGULAR_TRANSPORT",
+  "route_audit_status": "NO_UNVERIFIED_ROUTE",
+  "source_label": "patrukar.com",
+  "source_url": "https://patrukar.com/en/news/two-arrested-in-dolakha-with-over-10-kg-of-pangolin-scales",
+  "taxon_text": "Manidae indeterminado (escamas)",
+  "localization_schema_version": 1,
+  "case_context_status": "PT_EN_ES_OSINT_REVIEWED",
+  "source_reconciliation_status": "TG_H_FINAL_ELIGIBLE_AUDIT_2026_12_16",
+  "ingestion_batch": "TG-H-2026-12-16-PUBLICATION-AUTHORIZED",
+  "added_at": "2026-12-16T13:02:32Z",
+  "context_updated_at": "2026-12-16T13:02:32Z",
+  "image_url": null,
+  "image_source_url": null,
+  "image_status": "NOT_VALIDATED",
+  "species_conservation_review": {
+    "review_date": "2026-12-16",
+    "records": [
+      {
+        "id": "TG-H-20261214-AS-NP-DOLAKHA-FASKU-PANGOLIN-001",
+        "taxon": "Manidae indeterminado",
+        "quantity": "10,47 kg escamas",
+        "identification": "Espécie não diagnosticada",
+        "iucn": "Indeterminável",
+        "iucn_source": "https://www.iucnredlist.org/",
+        "cites": "I (todas as oito espécies)",
+        "cites_source": "https://cites.org/sites/default/files/eng/com/sc/74/E-SC74-73.pdf",
+        "cms": "Indeterminável",
+        "cms_source": "https://www.cms.int/species/appendix-i-ii-cms",
+        "caveats": "Não atribuir espécie a partir da distribuição, nem converter massa em indivíduos. Data 14/12."
+      }
+    ],
+    "policy": "IUCN, CITES and CMS only per verified taxon; preserve conditional or pending status; no conversion of product mass or nest units."
+  },
+  "context_references": [
+    {
+      "id": "O",
+      "type": "case_source",
+      "label": "[O]",
+      "url": "https://patrukar.com/en/news/two-arrested-in-dolakha-with-over-10-kg-of-pangolin-scales"
+    },
+    {
+      "id": "O",
+      "type": "case_source",
+      "label": "[O]",
+      "url": "https://english.onlinekhabar.com/two-arrested-with-pangolin-scales.html"
+    },
+    {
+      "id": "O",
+      "type": "case_source",
+      "label": "[O]",
+      "url": "https://ekantipur.com/bagmati-pradesh/2026/12/15/two-arrested-with-10-kg-of-snake-skin-in-dolakha-23-33.html"
+    },
+    {
+      "id": "I",
+      "type": "institutional_document",
+      "label": "[I]",
+      "url": "https://dnpwc.gov.np/media/publication/Pangolin_Action_Plan_2018.pdf"
+    },
+    {
+      "id": "I",
+      "type": "institutional_document",
+      "label": "[I]",
+      "url": "https://cites.org/eng/app/appendices.php"
+    }
+  ],
+  "context_evidence_audit": {
+    "review_date": "2026-12-16",
+    "categories_present": [
+      "O",
+      "I"
+    ],
+    "no_forced_references": true,
+    "no_route_inference": true,
+    "trade_not_proven": false,
+    "source_case_notes": "TG-H sheet factual audit, source links and full canonical ID + source + date/locality/lot comparison. Inconclusive species/quantity and date caveats retained."
+  },
+  "quantity_mass_kg": 10.47,
+  "title_pt": "Polícia apreende 10,47 kg de escamas de pangolim em Dolakha",
+  "location_label_pt": "Shailung, Dolakha",
+  "fauna_label_pt": "Escamas de pangolim",
+  "taxon_text_pt": "Manidae indeterminado (escamas)",
+  "modal_label_pt": "Comércio ilícito de fauna",
+  "quantity_label_pt": "10,47 kg de escamas; número de animais desconhecido",
+  "quantity_note_pt": "10,47 kg de escamas; número de animais desconhecido",
+  "geographic_note_pt": "Ponto de referência generalizado da localidade indicada; não é posição exata da apreensão.",
+  "card_text_pt": "Polícia apreende 10,47 kg de escamas de pangolim em Dolakha",
+  "context_pt": "[O] Em 14/12/2026, polícia distrital de Dolakha apreendeu 10,47 kg de escamas de pangolim em Fasku, Shailung, após informação sobre preparação para venda ilícita. Duas pessoas foram detidas e encaminhadas à autoridade florestal. Espécie, origem de captura, destino e rota não confirmados. [I] O plano técnico nepalês de conservação de pangolins (DNPWC, 2018–2022) identifica comércio de partes como ameaça e estabelece medidas específicas de repressão, monitoramento e cooperação interinstitucional; não demonstra a rota desta ocorrência.\n\n[I] Todas as espécies de pangolim estão no Apêndice I da CITES; a massa não permite estimar o número de animais.",
+  "route_audit_note_pt": "Nenhuma rota de tráfico confirmada; deslocamento de custódia ou soltura não constitui rota ilícita.",
+  "references_text_pt": "[O] https://patrukar.com/en/news/two-arrested-in-dolakha-with-over-10-kg-of-pangolin-scales ; [O] https://english.onlinekhabar.com/two-arrested-with-pangolin-scales.html ; [O] https://ekantipur.com/bagmati-pradesh/2026/12/15/two-arrested-with-10-kg-of-snake-skin-in-dolakha-23-33.html ; [I] https://dnpwc.gov.np/media/publication/Pangolin_Action_Plan_2018.pdf ; [I] https://cites.org/eng/app/appendices.php",
+  "title_en": "Police seize 10.47 kg of pangolin scales in Dolakha",
+  "location_label_en": "Shailung, Dolakha",
+  "fauna_label_en": "Pangolin scales",
+  "taxon_text_en": "Unidentified Manidae (scales)",
+  "modal_label_en": "Illegal wildlife trade",
+  "quantity_label_en": "10.47 kg of scales; animal count unknown",
+  "quantity_note_en": "10.47 kg of scales; animal count unknown",
+  "geographic_note_en": "Generalized reference point for the reported locality; not the exact seizure location.",
+  "card_text_en": "Police seize 10.47 kg of pangolin scales in Dolakha",
+  "context_en": "[O] On 14 December 2026, Dolakha district police seized 10.47 kg of pangolin scales in Fasku, Shailung, following intelligence about an intended illegal sale. Two people were detained and transferred to forestry authorities. Species, capture origin, destination and route were not confirmed. [I] Nepal's Pangolin Conservation Action Plan (DNPWC, 2018–2022) identifies trade in body parts as a threat and outlines targeted enforcement, monitoring and interagency cooperation; it does not establish a route for this incident.\n\n[I] All pangolin species are listed in CITES Appendix I; the mass cannot establish the number of animals.",
+  "route_audit_note_en": "No trafficking route confirmed; custody or release movements are not trafficking routes.",
+  "references_text_en": "[O] https://patrukar.com/en/news/two-arrested-in-dolakha-with-over-10-kg-of-pangolin-scales ; [O] https://english.onlinekhabar.com/two-arrested-with-pangolin-scales.html ; [O] https://ekantipur.com/bagmati-pradesh/2026/12/15/two-arrested-with-10-kg-of-snake-skin-in-dolakha-23-33.html ; [I] https://dnpwc.gov.np/media/publication/Pangolin_Action_Plan_2018.pdf ; [I] https://cites.org/eng/app/appendices.php",
+  "title_es": "Policía incauta 10,47 kg de escamas de pangolín en Dolakha",
+  "location_label_es": "Shailung, Dolakha",
+  "fauna_label_es": "Escamas de pangolín",
+  "taxon_text_es": "Manidae indeterminado (escamas)",
+  "modal_label_es": "Comercio ilegal de fauna",
+  "quantity_label_es": "10,47 kg de escamas; número de animales desconocido",
+  "quantity_note_es": "10,47 kg de escamas; número de animales desconocido",
+  "geographic_note_es": "Punto de referencia generalizado de la localidad indicada; no es la posición exacta del decomiso.",
+  "card_text_es": "Policía incauta 10,47 kg de escamas de pangolín en Dolakha",
+  "context_es": "[O] El 14/12/2026 la policía distrital de Dolakha incautó 10,47 kg de escamas de pangolín en Fasku, Shailung, tras recibir información sobre una venta ilícita prevista. Dos personas fueron detenidas y derivadas a la autoridad forestal. Especie, origen de captura, destino y ruta no confirmados. [I] El plan técnico de Nepal para pangolines (DNPWC, 2018–2022) identifica el comercio de partes como amenaza y establece medidas de fiscalización, seguimiento y cooperación institucional; no demuestra ruta de este caso.\n\n[I] Todas las especies de pangolín figuran en el Apéndice I de CITES; la masa no permite estimar el número de animales.",
+  "route_audit_note_es": "Ninguna ruta de tráfico confirmada; traslado de custodia o liberación no constituye ruta ilícita.",
+  "references_text_es": "[O] https://patrukar.com/en/news/two-arrested-in-dolakha-with-over-10-kg-of-pangolin-scales ; [O] https://english.onlinekhabar.com/two-arrested-with-pangolin-scales.html ; [O] https://ekantipur.com/bagmati-pradesh/2026/12/15/two-arrested-with-10-kg-of-snake-skin-in-dolakha-23-33.html ; [I] https://dnpwc.gov.np/media/publication/Pangolin_Action_Plan_2018.pdf ; [I] https://cites.org/eng/app/appendices.php"
+}

@@ -15510,6 +15510,251 @@
       "evidence_es": "El conductor declaró expedición desde Tanjung Bintang y destino Tangerang; interceptación comprobada en Bakauheni antes de embarcar. Último tramo no consumado.",
       "source_label": "Karantina Indonesia",
       "source_url": "https://karantinaindonesia.go.id/berita/warga-melapor-karantina-lampung-bertindak-357-burung-berhasil-diselamatkan"
+    },
+    {
+      "id": "tgh-20261214-br-guarulhos-949-ant-nests-r01",
+      "event_match": {
+        "event_id": "tgh-20261214-br-guarulhos-949-ant-nests"
+      },
+      "status": "DOCUMENTED",
+      "route_type": "planned_movement",
+      "direction": "forward",
+      "line_style": "solid",
+      "label_pt": "Guarulhos → Paris → Frankfurt (itinerário pretendido",
+      "label_en": "Guarulhos → Paris → Frankfurt (intended itinerary",
+      "label_es": "Guarulhos → París → Fráncfort (itinerario previsto",
+      "segments": [
+        {
+          "from": {
+            "name": "Aeroporto de Guarulhos",
+            "country": "Brasil",
+            "lat": -23.4356,
+            "lon": -46.4731,
+            "precision": "airport_reference"
+          },
+          "to": {
+            "name": "Paris (conexão pretendida)",
+            "country": "França",
+            "lat": 48.8566,
+            "lon": 2.3522,
+            "precision": "city_generalized"
+          }
+        },
+        {
+          "from": {
+            "name": "Paris (conexão pretendida)",
+            "country": "França",
+            "lat": 48.8566,
+            "lon": 2.3522,
+            "precision": "city_generalized"
+          },
+          "to": {
+            "name": "Frankfurt (destino pretendido)",
+            "country": "Alemanha",
+            "lat": 50.1109,
+            "lon": 8.6821,
+            "precision": "city_generalized"
+          }
+        }
+      ],
+      "evidence_pt": "Guarulhos → Paris → Frankfurt (itinerário pretendido; interceptado antes do embarque; Paris/Frankfurt atribuídos ao Conexão Planeta).",
+      "evidence_en": "Guarulhos → Paris → Frankfurt (intended itinerary; intercepted before boarding; Paris/Frankfurt reported by Conexão Planeta).",
+      "evidence_es": "Guarulhos → París → Fráncfort (itinerario previsto; interceptado antes de embarcar; París/Fráncfort atribuidos a Conexão Planeta).",
+      "source_label": "conexaoplaneta.com.br",
+      "source_url": "https://conexaoplaneta.com.br/blog/policia-federal-prende-alemao-com-mais-de-900-ninhos-de-formigas-no-aeroporto-internacional-de-guarulhos/",
+      "geometry_is_schematic": true,
+      "route_scope": "intended_destination_only",
+      "secondary_source_url": "https://www.gov.br/pf/pt-br/assuntos/noticias/2026/12/pf-prende-homem-com-mais-de-900-ninhos-de-formigas-nativas-no-aeroporto-de-guarulhos-sp"
+    },
+    {
+      "id": "tgh-20261209-hk-hkia-20-live-turtles-us-parcel-r01",
+      "event_match": {
+        "event_id": "tgh-20261209-hk-hkia-20-live-turtles-us-parcel"
+      },
+      "status": "DOCUMENTED",
+      "route_type": "documented_movement",
+      "direction": "forward",
+      "line_style": "solid",
+      "label_pt": "Estados Unidos → Hong Kong, remessa interceptada",
+      "label_en": "United States → Hong Kong, intercepted parcel",
+      "label_es": "Estados Unidos → Hong Kong, envío interceptado",
+      "segments": [
+        {
+          "from": {
+            "name": "Estados Unidos — localidade não informada",
+            "country": "Estados Unidos",
+            "lat": 39.8283,
+            "lon": -98.5795,
+            "precision": "country_centroid_generalized"
+          },
+          "to": {
+            "name": "Aeroporto Internacional de Hong Kong",
+            "country": "Hong Kong",
+            "lat": 22.308,
+            "lon": 113.9185,
+            "precision": "airport_reference"
+          }
+        }
+      ],
+      "evidence_pt": "Estados Unidos → Hong Kong, remessa interceptada; localidade de origem não divulgada.",
+      "evidence_en": "United States → Hong Kong, intercepted parcel; exact origin locality not disclosed.",
+      "evidence_es": "Estados Unidos → Hong Kong, envío interceptado; localidad de origen no divulgada.",
+      "source_label": "www.info.gov.hk",
+      "source_url": "https://www.info.gov.hk/gia/general/202612/09/P2026120900828.htm",
+      "geometry_is_schematic": true,
+      "route_scope": "documented_partial_movement"
+    },
+    {
+      "id": "tgh-20261213-hk-hkia-13-live-turtles-us-parcel-r01",
+      "event_match": {
+        "event_id": "tgh-20261213-hk-hkia-13-live-turtles-us-parcel"
+      },
+      "status": "DOCUMENTED",
+      "route_type": "documented_movement",
+      "direction": "forward",
+      "line_style": "solid",
+      "label_pt": "Estados Unidos → Hong Kong, remessa interceptada",
+      "label_en": "United States → Hong Kong, intercepted parcel",
+      "label_es": "Estados Unidos → Hong Kong, envío interceptado",
+      "segments": [
+        {
+          "from": {
+            "name": "Estados Unidos — localidade não informada",
+            "country": "Estados Unidos",
+            "lat": 39.8283,
+            "lon": -98.5795,
+            "precision": "country_centroid_generalized"
+          },
+          "to": {
+            "name": "Aeroporto Internacional de Hong Kong",
+            "country": "Hong Kong",
+            "lat": 22.308,
+            "lon": 113.9185,
+            "precision": "airport_reference"
+          }
+        }
+      ],
+      "evidence_pt": "Estados Unidos → Hong Kong, remessa interceptada; localidade de origem não divulgada.",
+      "evidence_en": "United States → Hong Kong, intercepted parcel; exact origin locality not disclosed.",
+      "evidence_es": "Estados Unidos → Hong Kong, envío interceptado; localidad de origen no divulgada.",
+      "source_label": "www.info.gov.hk",
+      "source_url": "https://www.info.gov.hk/gia/general/202612/13/P2026121300359.htm",
+      "geometry_is_schematic": true,
+      "route_scope": "documented_partial_movement"
+    },
+    {
+      "id": "tgh-20261204-be-brussels-115-reptiles-r01",
+      "event_match": {
+        "event_id": "tgh-20261204-be-brussels-115-reptiles"
+      },
+      "status": "DOCUMENTED",
+      "route_type": "documented_movement",
+      "direction": "forward",
+      "line_style": "solid",
+      "label_pt": "Joanesburgo → Bruxelas, trecho aéreo confirmado.",
+      "label_en": "Johannesburg → Brussels, documented air leg.",
+      "label_es": "Johannesburgo → Bruselas, tramo aéreo documentado.",
+      "segments": [
+        {
+          "from": {
+            "name": "Joanesburgo (procedência do voo)",
+            "country": "África do Sul",
+            "lat": -26.1337,
+            "lon": 28.2423,
+            "precision": "airport_reference_generalized"
+          },
+          "to": {
+            "name": "Aeroporto de Bruxelas",
+            "country": "Bélgica",
+            "lat": 50.9014,
+            "lon": 4.4844,
+            "precision": "airport_reference"
+          }
+        }
+      ],
+      "evidence_pt": "Joanesburgo → Bruxelas, trecho aéreo confirmado.",
+      "evidence_en": "Johannesburg → Brussels, documented air leg.",
+      "evidence_es": "Johannesburgo → Bruselas, tramo aéreo documentado.",
+      "source_label": "news.belgium.be",
+      "source_url": "https://news.belgium.be/fr/la-douane-belge-saisit-115-reptiles-proteges-brussels-airport",
+      "geometry_is_schematic": true,
+      "route_scope": "documented_partial_movement"
+    },
+    {
+      "id": "tgh-20261212-id-surabaya-611-wildlife-r01",
+      "event_match": {
+        "event_id": "tgh-20261212-id-surabaya-611-wildlife"
+      },
+      "status": "DOCUMENTED",
+      "route_type": "documented_movement",
+      "direction": "forward",
+      "line_style": "solid",
+      "label_pt": "Makassar → Surabaya, trecho marítimo documentado",
+      "label_en": "Makassar → Surabaya, documented maritime leg",
+      "label_es": "Makassar → Surabaya, tramo marítimo documentado",
+      "segments": [
+        {
+          "from": {
+            "name": "Makassar",
+            "country": "Indonésia",
+            "lat": -5.1305,
+            "lon": 119.4125,
+            "precision": "city_generalized"
+          },
+          "to": {
+            "name": "Porto Tanjung Perak",
+            "country": "Indonésia",
+            "lat": -7.2046,
+            "lon": 112.7397,
+            "precision": "port_reference"
+          }
+        }
+      ],
+      "evidence_pt": "Makassar → Surabaya, trecho marítimo documentado; destino terrestre desconhecido.",
+      "evidence_en": "Makassar → Surabaya, documented maritime leg; onward land destination unknown.",
+      "evidence_es": "Makassar → Surabaya, tramo marítimo documentado; destino terrestre desconocido.",
+      "source_label": "bbksdajawatimur.id",
+      "source_url": "https://bbksdajawatimur.id/305-satwa-ditemukan-mati-dalam-pengiriman-tanpa-dokumen-di-pelabuhan-tanjung-perak",
+      "geometry_is_schematic": true,
+      "route_scope": "documented_partial_movement"
+    },
+    {
+      "id": "tgh-20261209-hk-lo-wu-2-sugar-gliders-r01",
+      "event_match": {
+        "event_id": "tgh-20261209-hk-lo-wu-2-sugar-gliders"
+      },
+      "status": "DOCUMENTED",
+      "route_type": "documented_movement",
+      "direction": "forward",
+      "line_style": "solid",
+      "label_pt": "China continental → Lo Wu, entrada interrompida",
+      "label_en": "Mainland China → Lo Wu, entry interrupted",
+      "label_es": "China continental → Lo Wu, entrada interrumpida",
+      "segments": [
+        {
+          "from": {
+            "name": "China continental — localidade não informada",
+            "country": "China",
+            "lat": 35.0,
+            "lon": 103.0,
+            "precision": "country_generalized"
+          },
+          "to": {
+            "name": "Lo Wu",
+            "country": "Hong Kong",
+            "lat": 22.5286,
+            "lon": 114.1134,
+            "precision": "border_post_reference"
+          }
+        }
+      ],
+      "evidence_pt": "China continental → Lo Wu, entrada interrompida; origem específica desconhecida.",
+      "evidence_en": "Mainland China → Lo Wu, entry interrupted; specific origin unknown.",
+      "evidence_es": "China continental → Lo Wu, entrada interrumpida; origen específico desconocido.",
+      "source_label": "www.customs.gov.hk",
+      "source_url": "https://www.customs.gov.hk/en/customs-announcement/press-release/index_id_5824.html",
+      "geometry_is_schematic": true,
+      "route_scope": "documented_partial_movement"
     }
   ],
   "network_context": [

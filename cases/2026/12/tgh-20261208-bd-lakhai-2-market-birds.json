@@ -1,0 +1,122 @@
+{
+  "id": "tgh-20261208-bd-lakhai-2-market-birds",
+  "tgh_record_id": "TG-H-20261208-AS-BD-HABIGANJ-LAKHAI2BIRDS-001",
+  "status": "VALIDATED",
+  "country": "Bangladesh",
+  "country_code": "BD",
+  "region": "Ásia",
+  "event_date": "2026-12-08",
+  "event_end_date": null,
+  "event_date_precision": "day",
+  "publication_date": "2026-12-09",
+  "publication_date_precision": "day",
+  "date_role": "event_and_publication",
+  "coordinates": {
+    "lat": 24.341,
+    "lon": 91.2783
+  },
+  "coordinate_precision": "locality_generalized",
+  "georeference_method": "documented_locality_reference",
+  "georeference_source": "https://mapcarta.com/34915678",
+  "is_exact_seizure_position": false,
+  "fauna_groups_aggregated": [
+    "Aves"
+  ],
+  "modal_primary": "Comércio ilícito de fauna",
+  "quantity_count": 2,
+  "quantity_kind": "animals",
+  "quantity_qualifier": "exact",
+  "quantity_by_group": {
+    "Aves": 2
+  },
+  "quantity_unassigned": 0,
+  "aggregate_operation": false,
+  "exclude_from_totals": false,
+  "trafficking_evidence_level": "DIRECT_TRADE_OR_DOCUMENTED_IRREGULAR_TRANSPORT",
+  "route_audit_status": "NO_UNVERIFIED_ROUTE",
+  "source_label": "www.deshchitro.com",
+  "source_url": "https://www.deshchitro.com/details/72538",
+  "taxon_text": "Duas aves chamadas dahuk (espécie não confirmada)",
+  "localization_schema_version": 1,
+  "case_context_status": "PT_EN_ES_OSINT_REVIEWED",
+  "source_reconciliation_status": "TG_H_FINAL_ELIGIBLE_AUDIT_2026_12_16",
+  "ingestion_batch": "TG-H-2026-12-16-PUBLICATION-AUTHORIZED",
+  "added_at": "2026-12-16T13:02:32Z",
+  "context_updated_at": "2026-12-16T13:02:32Z",
+  "image_url": null,
+  "image_source_url": null,
+  "image_status": "NOT_VALIDATED",
+  "species_conservation_review": {
+    "review_date": "2026-12-16",
+    "records": [
+      {
+        "id": "TG-H-20261208-AS-BD-HABIGANJ-LAKHAI2BIRDS-001",
+        "taxon": "Aves — dahuk",
+        "quantity": "2",
+        "identification": "Vernacular/grupo indeterminado",
+        "iucn": "Indeterminável",
+        "iucn_source": "https://www.iucnredlist.org/",
+        "cites": "Indeterminável",
+        "cites_source": "https://checklist.cites.org/",
+        "cms": "Indeterminável",
+        "cms_source": "https://www.cms.int/species/appendix-i-ii-cms",
+        "caveats": "Não atribuir binômio ou categoria sem identificação nominal."
+      }
+    ],
+    "policy": "IUCN, CITES and CMS only per verified taxon; preserve conditional or pending status; no conversion of product mass or nest units."
+  },
+  "context_references": [
+    {
+      "id": "O",
+      "type": "case_source",
+      "label": "[O]",
+      "url": "https://www.deshchitro.com/details/72538"
+    }
+  ],
+  "context_evidence_audit": {
+    "review_date": "2026-12-16",
+    "categories_present": [
+      "O"
+    ],
+    "no_forced_references": true,
+    "no_route_inference": true,
+    "trade_not_proven": false,
+    "source_case_notes": "TG-H sheet factual audit, source links and full canonical ID + source + date/locality/lot comparison. Inconclusive species/quantity and date caveats retained."
+  },
+  "title_pt": "Fiscalização interrompe venda de duas aves em Lakhai",
+  "location_label_pt": "Bulla Bazar, Lakhai, Habiganj",
+  "fauna_label_pt": "Aves",
+  "taxon_text_pt": "Duas aves chamadas dahuk (espécie não confirmada)",
+  "modal_label_pt": "Comércio ilícito de fauna",
+  "quantity_label_pt": "2 aves",
+  "quantity_note_pt": "2 aves",
+  "geographic_note_pt": "Ponto de referência generalizado da localidade indicada; não é posição exata da apreensão.",
+  "card_text_pt": "Fiscalização interrompe venda de duas aves em Lakhai",
+  "context_pt": "[O] Em 08/12/2026, agentes da Divisão de Gestão de Fauna e Conservação da Natureza de Bangladesh recuperaram duas aves chamadas dahuk durante tentativa de venda no mercado Bulla, Lakhai, e detiveram uma pessoa encaminhada ao tribunal florestal. Espécie, procedência, destino comercial e rota não informados. Diligência posterior em Purba Singram envolveu outras três aves e não integra este lote.",
+  "route_audit_note_pt": "Nenhuma rota de tráfico confirmada; deslocamento de custódia ou soltura não constitui rota ilícita.",
+  "references_text_pt": "[O] https://www.deshchitro.com/details/72538",
+  "title_en": "Authorities stop sale of two birds in Lakhai",
+  "location_label_en": "Bulla Bazar, Lakhai, Habiganj",
+  "fauna_label_en": "Birds",
+  "taxon_text_en": "Two birds called dahuk (species unconfirmed)",
+  "modal_label_en": "Illegal wildlife trade",
+  "quantity_label_en": "2 birds",
+  "quantity_note_en": "2 birds",
+  "geographic_note_en": "Generalized reference point for the reported locality; not the exact seizure location.",
+  "card_text_en": "Authorities stop sale of two birds in Lakhai",
+  "context_en": "[O] On 8 December 2026, Bangladesh wildlife management and nature conservation officers recovered two birds locally called dahuk during a sale at Bulla Bazar, Lakhai, detained one person and referred the matter to the forest court. Species, capture origin, commercial destination and route were not reported. A subsequent operation in Purba Singram concerned three other birds and is excluded from this lot.",
+  "route_audit_note_en": "No trafficking route confirmed; custody or release movements are not trafficking routes.",
+  "references_text_en": "[O] https://www.deshchitro.com/details/72538",
+  "title_es": "Autoridades interrumpen venta de dos aves en Lakhai",
+  "location_label_es": "Bulla Bazar, Lakhai, Habiganj",
+  "fauna_label_es": "Aves",
+  "taxon_text_es": "Dos aves llamadas dahuk (especie no confirmada)",
+  "modal_label_es": "Comercio ilegal de fauna",
+  "quantity_label_es": "2 aves",
+  "quantity_note_es": "2 aves",
+  "geographic_note_es": "Punto de referencia generalizado de la localidad indicada; no es la posición exacta del decomiso.",
+  "card_text_es": "Autoridades interrumpen venta de dos aves en Lakhai",
+  "context_es": "[O] El 08/12/2026 agentes de gestión de fauna y conservación de Bangladesh recuperaron dos aves denominadas dahuk durante su venta en Bulla Bazar, Lakhai; una persona fue detenida y remitida al tribunal forestal. No se informaron especie, procedencia, destino comercial ni ruta. Una diligencia posterior en Purba Singram involucró otras tres aves y no integra este lote.",
+  "route_audit_note_es": "Ninguna ruta de tráfico confirmada; traslado de custodia o liberación no constituye ruta ilícita.",
+  "references_text_es": "[O] https://www.deshchitro.com/details/72538"
+}

@@ -1,0 +1,135 @@
+{
+  "id": "tgh-20261209-hk-lo-wu-2-sugar-gliders",
+  "tgh_record_id": "TG-H-20261209-AS-HK-LOWU2SUGARGLIDERS-001",
+  "status": "VALIDATED",
+  "country": "China (Hong Kong, RAE)",
+  "country_code": "HK",
+  "region": "Ásia",
+  "event_date": "2026-12-09",
+  "event_end_date": null,
+  "event_date_precision": "day",
+  "publication_date": "2026-12-10",
+  "publication_date_precision": "day",
+  "date_role": "event_and_publication",
+  "coordinates": {
+    "lat": 22.5286,
+    "lon": 114.1134
+  },
+  "coordinate_precision": "border_post_reference",
+  "georeference_method": "documented_locality_reference",
+  "georeference_source": "Canonical border post reference",
+  "is_exact_seizure_position": false,
+  "fauna_groups_aggregated": [
+    "Mamíferos"
+  ],
+  "modal_primary": "Transporte internacional irregular",
+  "quantity_count": 2,
+  "quantity_kind": "animals",
+  "quantity_qualifier": "exact",
+  "quantity_by_group": {
+    "Mamíferos": 2
+  },
+  "quantity_unassigned": 0,
+  "aggregate_operation": false,
+  "exclude_from_totals": false,
+  "trafficking_evidence_level": "DIRECT_TRADE_OR_DOCUMENTED_IRREGULAR_TRANSPORT",
+  "route_audit_status": "DOCUMENTED_MOVEMENT",
+  "source_label": "www.customs.gov.hk",
+  "source_url": "https://www.customs.gov.hk/en/customs-announcement/press-release/index_id_5824.html",
+  "taxon_text": "Petauros (*Petaurus* sp.; espécie não confirmada)",
+  "localization_schema_version": 1,
+  "case_context_status": "PT_EN_ES_OSINT_REVIEWED",
+  "source_reconciliation_status": "TG_H_FINAL_ELIGIBLE_AUDIT_2026_12_16",
+  "ingestion_batch": "TG-H-2026-12-16-PUBLICATION-AUTHORIZED",
+  "added_at": "2026-12-16T13:02:32Z",
+  "context_updated_at": "2026-12-16T13:02:32Z",
+  "image_url": null,
+  "image_source_url": null,
+  "image_status": "NOT_VALIDATED",
+  "species_conservation_review": {
+    "review_date": "2026-12-16",
+    "records": [
+      {
+        "id": "TG-H-20261209-AS-HK-LOWU2SUGARGLIDERS-001",
+        "taxon": "*Petaurus* sp. (sugar glider)",
+        "quantity": "2",
+        "identification": "Nome comum confirmado; espécie não validada",
+        "iucn": "Indeterminável por espécie",
+        "iucn_source": "https://www.iucnredlist.org/",
+        "cites": "Indeterminável por espécie",
+        "cites_source": "https://checklist.cites.org/",
+        "cms": "Indeterminável por espécie",
+        "cms_source": "https://www.cms.int/species/appendix-i-ii-cms",
+        "caveats": "Não impor *P. breviceps* sem identificação nominal."
+      }
+    ],
+    "policy": "IUCN, CITES and CMS only per verified taxon; preserve conditional or pending status; no conversion of product mass or nest units."
+  },
+  "context_references": [
+    {
+      "id": "O",
+      "type": "case_source",
+      "label": "[O]",
+      "url": "https://www.customs.gov.hk/en/customs-announcement/press-release/index_id_5824.html"
+    },
+    {
+      "id": "O",
+      "type": "case_source",
+      "label": "[O]",
+      "url": "https://www.customs.gov.hk/sc/customs-announcement/press-release/index_id_5824.html"
+    },
+    {
+      "id": "I",
+      "type": "institutional_document",
+      "label": "[I]",
+      "url": "https://www.admcf.org/research-admcf/wild-threatened-farmed-hong-kongs-invisible-pets/"
+    }
+  ],
+  "context_evidence_audit": {
+    "review_date": "2026-12-16",
+    "categories_present": [
+      "O",
+      "I"
+    ],
+    "no_forced_references": true,
+    "no_route_inference": true,
+    "trade_not_proven": false,
+    "source_case_notes": "TG-H sheet factual audit, source links and full canonical ID + source + date/locality/lot comparison. Inconclusive species/quantity and date caveats retained."
+  },
+  "title_pt": "Alfândega intercepta dois petauros vivos em Lo Wu",
+  "location_label_pt": "Posto de Lo Wu, Hong Kong",
+  "fauna_label_pt": "Mamíferos",
+  "taxon_text_pt": "Petauros (*Petaurus* sp.; espécie não confirmada)",
+  "modal_label_pt": "Transporte internacional irregular",
+  "quantity_label_pt": "2 petauros vivos",
+  "quantity_note_pt": "2 petauros vivos",
+  "geographic_note_pt": "Ponto de referência generalizado da localidade indicada; não é posição exata da apreensão.",
+  "card_text_pt": "Alfândega intercepta dois petauros vivos em Lo Wu",
+  "context_pt": "[O] Em 09/12/2026, a alfândega de Hong Kong apreendeu dois petauros vivos em bagagem de passageira que chegava da China continental pelo posto de Lo Wu. O comunicado de 10/12 informa suspeita de importação ilegal, valor de mercado estimado em HK$ 560 e encaminhamento à autoridade de agricultura, pesca e conservação. A passagem fronteiriça está confirmada, mas procedência dos animais, destinatário final e eventual venda não foram informados.\n\n[I] O relatório sobre o mercado de pets exóticos de Hong Kong da ADM Capital Foundation (2022) caracteriza a cidade como mercado de destino e ponto de trânsito de fauna exótica, com lacunas de rastreabilidade e bem-estar; não estabelece finalidade comercial para os dois animais.",
+  "route_audit_note_pt": "China continental → Lo Wu, entrada interrompida; origem específica desconhecida.",
+  "references_text_pt": "[O] https://www.customs.gov.hk/en/customs-announcement/press-release/index_id_5824.html ; [O] https://www.customs.gov.hk/sc/customs-announcement/press-release/index_id_5824.html ; [I] https://www.admcf.org/research-admcf/wild-threatened-farmed-hong-kongs-invisible-pets/",
+  "title_en": "Customs intercept two live sugar gliders at Lo Wu",
+  "location_label_en": "Lo Wu control point, Hong Kong",
+  "fauna_label_en": "Mammals",
+  "taxon_text_en": "Sugar gliders (*Petaurus* sp.; species unconfirmed)",
+  "modal_label_en": "Unlawful international transport",
+  "quantity_label_en": "2 live sugar gliders",
+  "quantity_note_en": "2 live sugar gliders",
+  "geographic_note_en": "Generalized reference point for the reported locality; not the exact seizure location.",
+  "card_text_en": "Customs intercept two live sugar gliders at Lo Wu",
+  "context_en": "[O] On 9 December 2026, Hong Kong Customs seized two live sugar gliders in the luggage of a passenger arriving from mainland China at Lo Wu Control Point. The 10 December release reports suspected unlawful importation, estimated value HKD 560 and referral to the agriculture, fisheries and conservation authority. Cross-border movement is documented; capture origin, final recipient and sale are unknown.\n\n[I] ADM Capital Foundation’s 2022 report on Hong Kong’s exotic pet market identifies the city as both a destination and transit hub, with traceability and welfare gaps; it does not establish a commercial purpose for these two animals.",
+  "route_audit_note_en": "Mainland China → Lo Wu, entry interrupted; specific origin unknown.",
+  "references_text_en": "[O] https://www.customs.gov.hk/en/customs-announcement/press-release/index_id_5824.html ; [O] https://www.customs.gov.hk/sc/customs-announcement/press-release/index_id_5824.html ; [I] https://www.admcf.org/research-admcf/wild-threatened-farmed-hong-kongs-invisible-pets/",
+  "title_es": "Aduanas interceptan dos petauros vivos en Lo Wu",
+  "location_label_es": "Control fronterizo de Lo Wu, Hong Kong",
+  "fauna_label_es": "Mamíferos",
+  "taxon_text_es": "Petauros (*Petaurus* sp.; especie no confirmada)",
+  "modal_label_es": "Transporte internacional irregular",
+  "quantity_label_es": "2 petauros vivos",
+  "quantity_note_es": "2 petauros vivos",
+  "geographic_note_es": "Punto de referencia generalizado de la localidad indicada; no es la posición exacta del decomiso.",
+  "card_text_es": "Aduanas interceptan dos petauros vivos en Lo Wu",
+  "context_es": "[O] El 09/12/2026, Aduanas de Hong Kong incautó dos petauros vivos en el equipaje de una pasajera procedente de China continental en Lo Wu. El comunicado del 10/12 informa sospecha de importación ilegal, valor estimado de HK$ 560 y remisión a la autoridad de agricultura, pesca y conservación. Se confirma el tránsito fronterizo, pero no el origen de captura, destinatario final ni venta.\n\n[I] El informe de ADM Capital Foundation de 2022 sobre mascotas exóticas identifica Hong Kong como mercado de destino y punto de tránsito, con deficiencias de trazabilidad y bienestar; no demuestra finalidad comercial de estos dos animales.",
+  "route_audit_note_es": "China continental → Lo Wu, entrada interrumpida; origen específico desconocido.",
+  "references_text_es": "[O] https://www.customs.gov.hk/en/customs-announcement/press-release/index_id_5824.html ; [O] https://www.customs.gov.hk/sc/customs-announcement/press-release/index_id_5824.html ; [I] https://www.admcf.org/research-admcf/wild-threatened-farmed-hong-kongs-invisible-pets/"
+}

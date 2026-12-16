@@ -1,0 +1,129 @@
+{
+  "id": "tgh-20261202-vn-lang-giang-182-birds",
+  "tgh_record_id": "TG-H-20261202-AS-VN-BACNINH-LANGGIANG182-001",
+  "status": "VALIDATED",
+  "country": "Vietnã",
+  "country_code": "VN",
+  "region": "Ásia",
+  "event_date": "2026-12-02",
+  "event_end_date": null,
+  "event_date_precision": "day",
+  "publication_date": "2026-12-09",
+  "publication_date_precision": "day",
+  "date_role": "event_and_publication",
+  "coordinates": {
+    "lat": 21.3775,
+    "lon": 106.2586
+  },
+  "coordinate_precision": "district_generalized",
+  "georeference_method": "documented_locality_reference",
+  "georeference_source": "https://www.wikidata.org/wiki/Q1924595",
+  "is_exact_seizure_position": false,
+  "fauna_groups_aggregated": [
+    "Aves"
+  ],
+  "modal_primary": "Posse ou cativeiro irregular",
+  "quantity_count": 182,
+  "quantity_kind": "animals",
+  "quantity_qualifier": "exact",
+  "quantity_by_group": {
+    "Aves": 182
+  },
+  "quantity_unassigned": 0,
+  "aggregate_operation": false,
+  "exclude_from_totals": true,
+  "trafficking_evidence_level": "ILLEGAL_CAPTIVITY_NO_PROVEN_TRADE",
+  "route_audit_status": "NO_UNVERIFIED_ROUTE",
+  "source_label": "www.baobacninhtv.vn",
+  "source_url": "https://www.baobacninhtv.vn/bac-ninh-xu-ly-hanh-vi-san-bat-tang-tru-trai-phep-chim-hoang-da-postid459836.bbg",
+  "taxon_text": "*Lonchura punctulata* (identificação da fonte)",
+  "localization_schema_version": 1,
+  "case_context_status": "PT_EN_ES_OSINT_REVIEWED",
+  "source_reconciliation_status": "TG_H_FINAL_ELIGIBLE_AUDIT_2026_12_16",
+  "ingestion_batch": "TG-H-2026-12-16-PUBLICATION-AUTHORIZED",
+  "added_at": "2026-12-16T13:02:32Z",
+  "context_updated_at": "2026-12-16T13:02:32Z",
+  "image_url": null,
+  "image_source_url": null,
+  "image_status": "NOT_VALIDATED",
+  "species_conservation_review": {
+    "review_date": "2026-12-16",
+    "records": [
+      {
+        "id": "TG-H-20261202-AS-VN-BACNINH-LANGGIANG182-001",
+        "taxon": "*Lonchura punctulata*",
+        "quantity": "182",
+        "identification": "Nome binomial na fonte",
+        "iucn": "LC (versão da avaliação a confirmar)",
+        "iucn_source": "https://www.gbif.org/taxon/3VYFF ; https://datazone.birdlife.org/species/factsheet/scaly-breasted-munia-lonchura-punctulata",
+        "cites": "Pendente checagem nominal",
+        "cites_source": "https://checklist.cites.org/",
+        "cms": "Pendente checagem nominal",
+        "cms_source": "https://www.cms.int/species/appendix-i-ii-cms",
+        "caveats": "LC corroborado por GBIF; registrar versão IUCN e confirmar CITES/CMS em listas nominais na integração. Soltura não é rota."
+      }
+    ],
+    "policy": "IUCN, CITES and CMS only per verified taxon; preserve conditional or pending status; no conversion of product mass or nest units."
+  },
+  "context_references": [
+    {
+      "id": "O",
+      "type": "case_source",
+      "label": "[O]",
+      "url": "https://www.baobacninhtv.vn/bac-ninh-xu-ly-hanh-vi-san-bat-tang-tru-trai-phep-chim-hoang-da-postid459836.bbg"
+    },
+    {
+      "id": "I",
+      "type": "institutional_document",
+      "label": "[I]",
+      "url": "https://www.traffic.org/publications/reports/caged-in-the-city/"
+    }
+  ],
+  "context_evidence_audit": {
+    "review_date": "2026-12-16",
+    "categories_present": [
+      "O",
+      "I"
+    ],
+    "no_forced_references": true,
+    "no_route_inference": true,
+    "trade_not_proven": true,
+    "source_case_notes": "TG-H sheet factual audit, source links and full canonical ID + source + date/locality/lot comparison. Inconclusive species/quantity and date caveats retained."
+  },
+  "title_pt": "Fiscalização autua captura e posse de 182 aves em Lạng Giang",
+  "location_label_pt": "Lạng Giang, Bắc Ninh",
+  "fauna_label_pt": "Aves",
+  "taxon_text_pt": "*Lonchura punctulata* (identificação da fonte)",
+  "modal_label_pt": "Posse ou cativeiro irregular",
+  "quantity_label_pt": "182 aves",
+  "quantity_note_pt": "182 aves",
+  "geographic_note_pt": "Ponto de referência generalizado da localidade indicada; não é posição exata da apreensão.",
+  "card_text_pt": "Fiscalização autua captura e posse de 182 aves em Lạng Giang",
+  "context_pt": "[O] A imprensa provincial de Bắc Ninh descreveu infração em 02/12 e decisão administrativa em 03/12 por captura e posse ilegal de 182 aves *Lonchura punctulata* na jurisdição de Lạng Giang, com apreensão de todos os animais em 03/12. O destino previsto para soltura não é rota de tráfico; não há origem de captura nem destino comercial confirmados. [I] O inventário Caged in the City (TRAFFIC, 2017) documentou comércio de aves silvestres em Hanói e Ho Chi Minh, contextualizando a pressão sobre a avifauna vietnamita; não comprova finalidade comercial neste fato.",
+  "route_audit_note_pt": "Nenhuma rota de tráfico confirmada; deslocamento de custódia ou soltura não constitui rota ilícita.",
+  "references_text_pt": "[O] https://www.baobacninhtv.vn/bac-ninh-xu-ly-hanh-vi-san-bat-tang-tru-trai-phep-chim-hoang-da-postid459836.bbg ; [I] https://www.traffic.org/publications/reports/caged-in-the-city/",
+  "title_en": "Authorities penalize unlawful capture and possession of 182 birds in Lạng Giang",
+  "location_label_en": "Lạng Giang, Bắc Ninh",
+  "fauna_label_en": "Birds",
+  "taxon_text_en": "*Lonchura punctulata* (source identification)",
+  "modal_label_en": "Unlawful possession or captivity",
+  "quantity_label_en": "182 birds",
+  "quantity_note_en": "182 birds",
+  "geographic_note_en": "Generalized reference point for the reported locality; not the exact seizure location.",
+  "card_text_en": "Authorities penalize unlawful capture and possession of 182 birds in Lạng Giang",
+  "context_en": "[O] Bắc Ninh provincial media reported a 2 December infringement and a 3 December administrative decision concerning illegal capture and possession of 182 *Lonchura punctulata* in the Lạng Giang jurisdiction; all birds were confiscated on 3 December. The planned release location is not a trafficking route; capture origin and commercial destination remain unconfirmed. [I] Caged in the City (TRAFFIC, 2017) documented wild bird trade in Hanoi and Ho Chi Minh City, providing context for pressure on Vietnamese bird populations; it does not establish a commercial purpose in this incident.",
+  "route_audit_note_en": "No trafficking route confirmed; custody or release movements are not trafficking routes.",
+  "references_text_en": "[O] https://www.baobacninhtv.vn/bac-ninh-xu-ly-hanh-vi-san-bat-tang-tru-trai-phep-chim-hoang-da-postid459836.bbg ; [I] https://www.traffic.org/publications/reports/caged-in-the-city/",
+  "title_es": "Autoridades sancionan captura y tenencia ilegal de 182 aves en Lạng Giang",
+  "location_label_es": "Lạng Giang, Bắc Ninh",
+  "fauna_label_es": "Aves",
+  "taxon_text_es": "*Lonchura punctulata* (identificación de la fuente)",
+  "modal_label_es": "Tenencia o cautiverio irregular",
+  "quantity_label_es": "182 aves",
+  "quantity_note_es": "182 aves",
+  "geographic_note_es": "Punto de referencia generalizado de la localidad indicada; no es la posición exacta del decomiso.",
+  "card_text_es": "Autoridades sancionan captura y tenencia ilegal de 182 aves en Lạng Giang",
+  "context_es": "[O] El medio provincial de Bắc Ninh documentó una infracción del 02/12 y decisión administrativa del 03/12 por captura y tenencia ilegal de 182 aves *Lonchura punctulata* en la jurisdicción de Lạng Giang, con incautación de todas las aves el 03/12. El sitio previsto de liberación no es ruta de tráfico; origen de captura y destino comercial no confirmados. [I] Caged in the City (TRAFFIC, 2017) documentó el comercio de aves silvestres en Hanói y Ciudad Ho Chi Minh, contextualizando la presión sobre la avifauna vietnamita; no demuestra finalidad comercial en este hecho.",
+  "route_audit_note_es": "Ninguna ruta de tráfico confirmada; traslado de custodia o liberación no constituye ruta ilícita.",
+  "references_text_es": "[O] https://www.baobacninhtv.vn/bac-ninh-xu-ly-hanh-vi-san-bat-tang-tru-trai-phep-chim-hoang-da-postid459836.bbg ; [I] https://www.traffic.org/publications/reports/caged-in-the-city/"
+}

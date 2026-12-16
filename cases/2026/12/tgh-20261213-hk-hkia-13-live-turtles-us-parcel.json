@@ -1,0 +1,136 @@
+{
+  "id": "tgh-20261213-hk-hkia-13-live-turtles-us-parcel",
+  "tgh_record_id": "TG-H-20261213-AS-HK-HKIA-13TURTLES-001",
+  "status": "VALIDATED",
+  "country": "China (Hong Kong, RAE)",
+  "country_code": "HK",
+  "region": "Ásia",
+  "event_date": "2026-12-13",
+  "event_end_date": null,
+  "event_date_precision": "day",
+  "publication_date": "2026-12-13",
+  "publication_date_precision": "day",
+  "date_role": "event_and_publication",
+  "coordinates": {
+    "lat": 22.308,
+    "lon": 113.9185
+  },
+  "coordinate_precision": "airport_reference",
+  "georeference_method": "documented_locality_reference",
+  "georeference_source": "Canonical airport reference",
+  "is_exact_seizure_position": false,
+  "fauna_groups_aggregated": [
+    "Répteis"
+  ],
+  "modal_primary": "Transporte aéreo em encomenda",
+  "quantity_count": 13,
+  "quantity_kind": "animals",
+  "quantity_qualifier": "exact",
+  "quantity_by_group": {
+    "Répteis": 13
+  },
+  "quantity_unassigned": 0,
+  "aggregate_operation": false,
+  "exclude_from_totals": false,
+  "trafficking_evidence_level": "DIRECT_TRADE_OR_DOCUMENTED_IRREGULAR_TRANSPORT",
+  "route_audit_status": "DOCUMENTED_MOVEMENT",
+  "source_label": "www.info.gov.hk",
+  "source_url": "https://www.info.gov.hk/gia/general/202612/13/P2026121300359.htm",
+  "taxon_text": "Testudines (espécies não divulgadas)",
+  "localization_schema_version": 1,
+  "case_context_status": "PT_EN_ES_OSINT_REVIEWED",
+  "source_reconciliation_status": "TG_H_FINAL_ELIGIBLE_AUDIT_2026_12_16",
+  "ingestion_batch": "TG-H-2026-12-16-PUBLICATION-AUTHORIZED",
+  "added_at": "2026-12-16T13:02:32Z",
+  "context_updated_at": "2026-12-16T13:02:32Z",
+  "image_url": null,
+  "image_source_url": null,
+  "image_status": "NOT_VALIDATED",
+  "species_conservation_review": {
+    "review_date": "2026-12-16",
+    "records": [
+      {
+        "id": "TG-H-20261213-AS-HK-HKIA-13TURTLES-001",
+        "taxon": "Testudines indeterminados",
+        "quantity": "13",
+        "identification": "Espécie não informada",
+        "iucn": "Indeterminável",
+        "iucn_source": "https://www.iucnredlist.org/",
+        "cites": "Suspeita de espécies controladas; apêndice indeterminado",
+        "cites_source": "https://checklist.cites.org/",
+        "cms": "Indeterminável",
+        "cms_source": "https://www.cms.int/species/appendix-i-ii-cms",
+        "caveats": "Caso distinto do dia 09/12."
+      }
+    ],
+    "policy": "IUCN, CITES and CMS only per verified taxon; preserve conditional or pending status; no conversion of product mass or nest units."
+  },
+  "context_references": [
+    {
+      "id": "O",
+      "type": "case_source",
+      "label": "[O]",
+      "url": "https://www.info.gov.hk/gia/general/202612/13/P2026121300359.htm"
+    },
+    {
+      "id": "S",
+      "type": "scientific_study",
+      "label": "[S]",
+      "url": "https://doi.org/10.1016/j.biocon.2021.109245"
+    },
+    {
+      "id": "I",
+      "type": "institutional_document",
+      "label": "[I]",
+      "url": "https://www.admcf.org/research-admcf/wild-threatened-farmed-hong-kongs-invisible-pets/"
+    }
+  ],
+  "context_evidence_audit": {
+    "review_date": "2026-12-16",
+    "categories_present": [
+      "O",
+      "S",
+      "I"
+    ],
+    "no_forced_references": true,
+    "no_route_inference": true,
+    "trade_not_proven": false,
+    "source_case_notes": "TG-H sheet factual audit, source links and full canonical ID + source + date/locality/lot comparison. Inconclusive species/quantity and date caveats retained."
+  },
+  "title_pt": "Alfândega de Hong Kong apreende 13 tartarugas em remessa dos EUA",
+  "location_label_pt": "Aeroporto Internacional de Hong Kong",
+  "fauna_label_pt": "Répteis",
+  "taxon_text_pt": "Testudines (espécies não divulgadas)",
+  "modal_label_pt": "Transporte aéreo em encomenda",
+  "quantity_label_pt": "13 tartarugas vivas",
+  "quantity_note_pt": "13 tartarugas vivas",
+  "geographic_note_pt": "Ponto de referência generalizado da localidade indicada; não é posição exata da apreensão.",
+  "card_text_pt": "Alfândega de Hong Kong apreende 13 tartarugas em remessa dos EUA",
+  "context_pt": "[O] Em 13/12, a alfândega de Hong Kong apreendeu 13 tartarugas vivas em encomenda dos Estados Unidos declarada como caneca de cerâmica, com valor estimado de HK$ 15.000. A autoridade suspeita de espécies sujeitas ao controle de fauna ameaçada e encaminhou o caso ao Agriculture, Fisheries and Conservation Department. A remessa confirma a rota EUA–Hong Kong; local de coleta, espécie, destinatário final e venda não foram divulgados.\n\n[S] Sung et al. (2021) identificaram comércio potencialmente ilegal de quelônios em plataformas digitais e no mercado físico de Hong Kong; a origem da negociação desta encomenda não foi esclarecida.\n\n[I] O relatório *Wild, Threatened, Farmed* (ADM Capital Foundation, 2022) documenta a expansão do mercado de animais exóticos de Hong Kong e o predomínio de répteis nas importações analisadas; o lote interceptado não foi rastreado a esse mercado.",
+  "route_audit_note_pt": "Estados Unidos → Hong Kong, remessa interceptada; localidade de origem não divulgada.",
+  "references_text_pt": "[O] https://www.info.gov.hk/gia/general/202612/13/P2026121300359.htm ; [S] https://doi.org/10.1016/j.biocon.2021.109245 ; [I] https://www.admcf.org/research-admcf/wild-threatened-farmed-hong-kongs-invisible-pets/",
+  "title_en": "Hong Kong Customs seize 13 live turtles in U.S. parcel",
+  "location_label_en": "Hong Kong International Airport",
+  "fauna_label_en": "Reptiles",
+  "taxon_text_en": "Testudines (species not disclosed)",
+  "modal_label_en": "Air shipment by parcel",
+  "quantity_label_en": "13 live turtles",
+  "quantity_note_en": "13 live turtles",
+  "geographic_note_en": "Generalized reference point for the reported locality; not the exact seizure location.",
+  "card_text_en": "Hong Kong Customs seize 13 live turtles in U.S. parcel",
+  "context_en": "[O] On 13 December, Hong Kong Customs seized 13 live turtles in a US-origin parcel declared as a ceramic mug, with an estimated value of HKD 15.000. Customs suspected controlled endangered species and referred the case to the Agriculture, Fisheries and Conservation Department. The documented shipment route was US–Hong Kong; capture location, species, final recipient and sale were not disclosed.\n\n[S] Sung et al. (2021) identified potentially illegal turtle trade on digital platforms and in Hong Kong’s physical pet market; the origin of the transaction behind this shipment remains unknown.\n\n[I] ADM Capital Foundation’s 2022 report *Wild, Threatened, Farmed* documents Hong Kong’s expanding exotic pet market and the predominance of reptiles in the imports studied; this shipment has not been traced to that market.",
+  "route_audit_note_en": "United States → Hong Kong, intercepted parcel; exact origin locality not disclosed.",
+  "references_text_en": "[O] https://www.info.gov.hk/gia/general/202612/13/P2026121300359.htm ; [S] https://doi.org/10.1016/j.biocon.2021.109245 ; [I] https://www.admcf.org/research-admcf/wild-threatened-farmed-hong-kongs-invisible-pets/",
+  "title_es": "Aduanas de Hong Kong incautan 13 tortugas vivas en envío de EE. UU.",
+  "location_label_es": "Aeropuerto Internacional de Hong Kong",
+  "fauna_label_es": "Reptiles",
+  "taxon_text_es": "Testudines (especies no divulgadas)",
+  "modal_label_es": "Transporte aéreo en encomienda",
+  "quantity_label_es": "13 tortugas vivas",
+  "quantity_note_es": "13 tortugas vivas",
+  "geographic_note_es": "Punto de referencia generalizado de la localidad indicada; no es la posición exacta del decomiso.",
+  "card_text_es": "Aduanas de Hong Kong incautan 13 tortugas vivas en envío de EE. UU.",
+  "context_es": "[O] El 13 de diciembre, la aduana de Hong Kong incautó 13 tortugas vivas en un paquete procedente de Estados Unidos declarado como una taza de cerámica, valorado en HK$ 15.000. La autoridad sospechó de especies protegidas y remitió el caso al departamento de agricultura, pesca y conservación. La ruta documentada fue EE. UU.–Hong Kong; no se informó el lugar de captura, especie, destinatario final ni venta.\n\n[S] Sung et al. (2021) identificaron comercio potencialmente ilegal de quelonios en plataformas digitales y en el mercado físico de Hong Kong; se desconoce si este envío derivó de una negociación.\n\n[I] El informe *Wild, Threatened, Farmed* (ADM Capital Foundation, 2022) documenta la expansión del mercado de mascotas exóticas de Hong Kong y el predominio de reptiles en las importaciones estudiadas; no se vinculó este envío con ese mercado.",
+  "route_audit_note_es": "Estados Unidos → Hong Kong, envío interceptado; localidad de origen no divulgada.",
+  "references_text_es": "[O] https://www.info.gov.hk/gia/general/202612/13/P2026121300359.htm ; [S] https://doi.org/10.1016/j.biocon.2021.109245 ; [I] https://www.admcf.org/research-admcf/wild-threatened-farmed-hong-kongs-invisible-pets/"
+}

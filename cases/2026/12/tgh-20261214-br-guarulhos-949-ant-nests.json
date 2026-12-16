@@ -1,0 +1,189 @@
+{
+  "id": "tgh-20261214-br-guarulhos-949-ant-nests",
+  "tgh_record_id": "TG-H-20261214-AM-BR-SP-GRU-949ANTNESTS-001",
+  "status": "VALIDATED",
+  "country": "Brasil",
+  "country_code": "BR",
+  "region": "Américas",
+  "event_date": "2026-12-14",
+  "event_end_date": null,
+  "event_date_precision": "day",
+  "publication_date": "2026-12-15",
+  "publication_date_precision": "day",
+  "date_role": "event_and_publication",
+  "coordinates": {
+    "lat": -23.4356,
+    "lon": -46.4731
+  },
+  "coordinate_precision": "airport_reference",
+  "georeference_method": "documented_locality_reference",
+  "georeference_source": "Canonical airport reference",
+  "is_exact_seizure_position": false,
+  "fauna_groups_aggregated": [
+    "Insetos"
+  ],
+  "modal_primary": "Tentativa de exportação aérea sem licença",
+  "quantity_count": null,
+  "quantity_kind": "nests",
+  "quantity_qualifier": "non_individual_units",
+  "quantity_by_group": {},
+  "quantity_unassigned": 0,
+  "aggregate_operation": false,
+  "exclude_from_totals": false,
+  "trafficking_evidence_level": "DIRECT_TRADE_OR_DOCUMENTED_IRREGULAR_TRANSPORT",
+  "route_audit_status": "DOCUMENTED_PLANNED_MOVEMENT",
+  "source_label": "www.gov.br",
+  "source_url": "https://www.gov.br/pf/pt-br/assuntos/noticias/2026/12/pf-prende-homem-com-mais-de-900-ninhos-de-formigas-nativas-no-aeroporto-de-guarulhos-sp",
+  "taxon_text": "*Ectatomma* spp. (172 ninhos); *Camponotus brasiliensis* (303 ninhos); *Atta* spp. (474 ninhos); 11 potes",
+  "localization_schema_version": 1,
+  "case_context_status": "PT_EN_ES_OSINT_REVIEWED",
+  "source_reconciliation_status": "TG_H_FINAL_ELIGIBLE_AUDIT_2026_12_16",
+  "ingestion_batch": "TG-H-2026-12-16-PUBLICATION-AUTHORIZED",
+  "added_at": "2026-12-16T13:02:32Z",
+  "context_updated_at": "2026-12-16T13:02:32Z",
+  "image_url": null,
+  "image_source_url": null,
+  "image_status": "NOT_VALIDATED",
+  "species_conservation_review": {
+    "review_date": "2026-12-16",
+    "records": [
+      {
+        "id": "TG-H-20261214-AM-BR-SP-GRU-949ANTNESTS-001",
+        "taxon": "*Ectatomma* spp.",
+        "quantity": "172 ninhos com rainha",
+        "identification": "Gênero declarado à PF",
+        "iucn": "Indeterminável por espécie",
+        "iucn_source": "https://www.iucnredlist.org/",
+        "cites": "Sem listagem identificada na consulta; revisar identificação",
+        "cites_source": "https://checklist.cites.org/",
+        "cms": "Sem listagem identificada",
+        "cms_source": "https://www.cms.int/species/appendix-i-ii-cms",
+        "caveats": "Não contar ninhos como indivíduos; nomes alternativos de Conexão Planeta sem conciliação."
+      },
+      {
+        "id": "TG-H-20261214-AM-BR-SP-GRU-949ANTNESTS-001",
+        "taxon": "*Camponotus brasiliensis*",
+        "quantity": "303 ninhos com rainha",
+        "identification": "Espécie declarada; nome taxonômico AntWeb; laudo ainda não disponível",
+        "iucn": "Não localizada avaliação específica",
+        "iucn_source": "https://www.iucnredlist.org/",
+        "cites": "Sem listagem identificada; não inferir",
+        "cites_source": "https://checklist.cites.org/",
+        "cms": "Sem listagem identificada",
+        "cms_source": "https://www.cms.int/species/appendix-i-ii-cms",
+        "caveats": "AntWeb: https://www.antweb.org/description.do?genus=camponotus&project=worldants&rank=species&species=brasiliensis ; identificação divergente em fonte secundária."
+      },
+      {
+        "id": "TG-H-20261214-AM-BR-SP-GRU-949ANTNESTS-001",
+        "taxon": "*Atta* spp.",
+        "quantity": "474 ninhos",
+        "identification": "Gênero declarado à PF",
+        "iucn": "Indeterminável por espécie",
+        "iucn_source": "https://www.iucnredlist.org/",
+        "cites": "Sem listagem identificada na consulta; revisar identificação",
+        "cites_source": "https://checklist.cites.org/",
+        "cms": "Sem listagem identificada",
+        "cms_source": "https://www.cms.int/species/appendix-i-ii-cms",
+        "caveats": "Fonte secundária cita *Atta sexdens*, sem laudo de conciliação; não substituir gênero no inventário."
+      },
+      {
+        "id": "TG-H-20261214-AM-BR-SP-GRU-949ANTNESTS-001",
+        "taxon": "Formicidae indeterminadas",
+        "quantity": "11 potes",
+        "identification": "Conteúdo e indivíduos não discriminados",
+        "iucn": "Indeterminável",
+        "iucn_source": "https://www.iucnredlist.org/",
+        "cites": "Indeterminável por espécie",
+        "cites_source": "https://checklist.cites.org/",
+        "cms": "Indeterminável por espécie",
+        "cms_source": "https://www.cms.int/species/appendix-i-ii-cms",
+        "caveats": "Unidade distinta dos 949 ninhos; não atribuir indivíduos ou espécie."
+      }
+    ],
+    "policy": "IUCN, CITES and CMS only per verified taxon; preserve conditional or pending status; no conversion of product mass or nest units."
+  },
+  "context_references": [
+    {
+      "id": "O",
+      "type": "case_source",
+      "label": "[O]",
+      "url": "https://www.gov.br/pf/pt-br/assuntos/noticias/2026/12/pf-prende-homem-com-mais-de-900-ninhos-de-formigas-nativas-no-aeroporto-de-guarulhos-sp"
+    },
+    {
+      "id": "O",
+      "type": "case_source",
+      "label": "[O]",
+      "url": "https://conexaoplaneta.com.br/blog/policia-federal-prende-alemao-com-mais-de-900-ninhos-de-formigas-no-aeroporto-internacional-de-guarulhos/"
+    }
+  ],
+  "context_evidence_audit": {
+    "review_date": "2026-12-16",
+    "categories_present": [
+      "O"
+    ],
+    "no_forced_references": true,
+    "no_route_inference": true,
+    "trade_not_proven": false,
+    "source_case_notes": "TG-H sheet factual audit, source links and full canonical ID + source + date/locality/lot comparison. Inconclusive species/quantity and date caveats retained."
+  },
+  "quantity_nests": 949,
+  "quantity_containers": 11,
+  "quantity_components": [
+    {
+      "unit": "nests",
+      "count": 172,
+      "taxon": "Ectatomma spp."
+    },
+    {
+      "unit": "nests",
+      "count": 303,
+      "taxon": "Camponotus brasiliensis"
+    },
+    {
+      "unit": "nests",
+      "count": 474,
+      "taxon": "Atta spp."
+    },
+    {
+      "unit": "containers",
+      "count": 11,
+      "taxon": "Formicidae"
+    }
+  ],
+  "title_pt": "PF intercepta 949 ninhos de formigas nativas em Guarulhos",
+  "location_label_pt": "Aeroporto de Guarulhos, São Paulo",
+  "fauna_label_pt": "Formigas nativas",
+  "taxon_text_pt": "*Ectatomma* spp. (172 ninhos); *Camponotus brasiliensis* (303 ninhos); *Atta* spp. (474 ninhos); 11 potes",
+  "modal_label_pt": "Tentativa de exportação aérea sem licença",
+  "quantity_label_pt": "949 ninhos e 11 potes; não indivíduos",
+  "quantity_note_pt": "949 ninhos e 11 potes; não indivíduos",
+  "geographic_note_pt": "Ponto de referência generalizado da localidade indicada; não é posição exata da apreensão.",
+  "card_text_pt": "PF intercepta 949 ninhos de formigas nativas em Guarulhos",
+  "context_pt": "[O] Em 14/12/2026, a PF interceptou no Aeroporto Internacional de Guarulhos um passageiro que pretendia levar fauna nativa à Alemanha sem licença ambiental. O Ibama apreendeu os espécimes, avaliados em R$ 892.496,50. Conforme a PF, o material declarado compreendia 172 ninhos com rainha de *Ectatomma* spp., 303 ninhos com rainha de *Camponotus brasiliensis*, 474 ninhos de *Atta* spp. e 11 potes adicionais. A apuração começou após comunicação referente à Estação Biológica de Santa Lúcia, Santa Teresa/ES; não confirma a procedência de cada lote. [O] O Conexão Planeta informa conexão pretendida em Paris e destino em Frankfurt, encaminhamento ao Museu de Zoologia da USP e mortalidade não quantificada; atribui outros nomes específicos que não coincidem integralmente com a descrição da PF. A rota foi interrompida em Guarulhos, sem exportação consumada. A venda efetiva do lote não foi comprovada.",
+  "route_audit_note_pt": "Guarulhos → Paris → Frankfurt (itinerário pretendido; interceptado antes do embarque; Paris/Frankfurt atribuídos ao Conexão Planeta).",
+  "references_text_pt": "[O] https://www.gov.br/pf/pt-br/assuntos/noticias/2026/12/pf-prende-homem-com-mais-de-900-ninhos-de-formigas-nativas-no-aeroporto-de-guarulhos-sp ; [O] https://conexaoplaneta.com.br/blog/policia-federal-prende-alemao-com-mais-de-900-ninhos-de-formigas-no-aeroporto-internacional-de-guarulhos/",
+  "title_en": "Brazilian authorities intercept 949 native ant nests at Guarulhos",
+  "location_label_en": "Guarulhos Airport, São Paulo",
+  "fauna_label_en": "Native ants",
+  "taxon_text_en": "*Ectatomma* spp. (172 nests); *Camponotus brasiliensis* (303 nests); *Atta* spp. (474 nests); 11 containers",
+  "modal_label_en": "Attempted unlicensed air export",
+  "quantity_label_en": "949 nests and 11 containers; not individual animals",
+  "quantity_note_en": "949 nests and 11 containers; not individual animals",
+  "geographic_note_en": "Generalized reference point for the reported locality; not the exact seizure location.",
+  "card_text_en": "Brazilian authorities intercept 949 native ant nests at Guarulhos",
+  "context_en": "[O] On 14 December 2026, Federal Police stopped a passenger at Guarulhos International Airport attempting to export native ants to Germany without environmental authorization. Ibama seized the material, valued at BRL 892,496.50. The declared inventory comprised 172 nests with queens of *Ectatomma* spp., 303 nests with queens of *Camponotus brasiliensis*, 474 nests of *Atta* spp. and 11 additional containers. The investigation followed a report concerning Santa Lúcia Biological Station, Santa Teresa, Espírito Santo; the collection origin of each lot is not established. [O] Conexão Planeta reports an intended Paris connection and Frankfurt destination, transfer to the University of São Paulo Zoology Museum and unquantified mortality; its species names do not fully match the police account. The journey was interrupted at Guarulhos. No completed sale of this consignment was established.",
+  "route_audit_note_en": "Guarulhos → Paris → Frankfurt (intended itinerary; intercepted before boarding; Paris/Frankfurt reported by Conexão Planeta).",
+  "references_text_en": "[O] https://www.gov.br/pf/pt-br/assuntos/noticias/2026/12/pf-prende-homem-com-mais-de-900-ninhos-de-formigas-nativas-no-aeroporto-de-guarulhos-sp ; [O] https://conexaoplaneta.com.br/blog/policia-federal-prende-alemao-com-mais-de-900-ninhos-de-formigas-no-aeroporto-internacional-de-guarulhos/",
+  "title_es": "Autoridades brasileñas interceptan 949 nidos de hormigas nativas en Guarulhos",
+  "location_label_es": "Aeropuerto de Guarulhos, São Paulo",
+  "fauna_label_es": "Hormigas nativas",
+  "taxon_text_es": "*Ectatomma* spp. (172 nidos); *Camponotus brasiliensis* (303 nidos); *Atta* spp. (474 nidos); 11 recipientes",
+  "modal_label_es": "Intento de exportación aérea sin licencia",
+  "quantity_label_es": "949 nidos y 11 recipientes; no individuos",
+  "quantity_note_es": "949 nidos y 11 recipientes; no individuos",
+  "geographic_note_es": "Punto de referencia generalizado de la localidad indicada; no es la posición exacta del decomiso.",
+  "card_text_es": "Autoridades brasileñas interceptan 949 nidos de hormigas nativas en Guarulhos",
+  "context_es": "[O] El 14/12/2026 la Policía Federal interceptó en el aeropuerto internacional de Guarulhos a un pasajero que intentaba exportar hormigas nativas a Alemania sin autorización ambiental. Ibama incautó el material, valorado en R$ 892.496,50. El inventario declarado comprendía 172 nidos con reina de *Ectatomma* spp., 303 nidos con reina de *Camponotus brasiliensis*, 474 nidos de *Atta* spp. y 11 recipientes adicionales. La investigación comenzó tras un aviso relativo a la Estación Biológica de Santa Lúcia, Santa Teresa/ES, sin confirmar el origen de recolección de cada lote. [O] Conexão Planeta informa conexión prevista en París y destino en Fráncfort, traslado al Museo de Zoología de la USP y mortalidad no cuantificada; sus identificaciones no coinciden íntegramente con la PF. El viaje fue interrumpido en Guarulhos. No se comprobó la venta de este lote.",
+  "route_audit_note_es": "Guarulhos → París → Fráncfort (itinerario previsto; interceptado antes de embarcar; París/Fráncfort atribuidos a Conexão Planeta).",
+  "references_text_es": "[O] https://www.gov.br/pf/pt-br/assuntos/noticias/2026/12/pf-prende-homem-com-mais-de-900-ninhos-de-formigas-nativas-no-aeroporto-de-guarulhos-sp ; [O] https://conexaoplaneta.com.br/blog/policia-federal-prende-alemao-com-mais-de-900-ninhos-de-formigas-no-aeroporto-internacional-de-guarulhos/"
+}

@@ -1,0 +1,128 @@
+{
+  "id": "tgh-20261208-ec-milagro-10-crocodiles",
+  "tgh_record_id": "TG-H-20261208-AM-EC-GUAYAS-MILAGRO10CROCS-001",
+  "status": "VALIDATED",
+  "country": "Equador",
+  "country_code": "EC",
+  "region": "Américas",
+  "event_date": "2026-12-08",
+  "event_end_date": null,
+  "event_date_precision": "day",
+  "publication_date": "2026-12-10",
+  "publication_date_precision": "day",
+  "date_role": "event_and_publication",
+  "coordinates": {
+    "lat": -2.134,
+    "lon": -79.5934
+  },
+  "coordinate_precision": "city_generalized",
+  "georeference_method": "documented_locality_reference",
+  "georeference_source": "https://gisgp.com/coordinates/ecuador/milagro",
+  "is_exact_seizure_position": false,
+  "fauna_groups_aggregated": [
+    "Répteis"
+  ],
+  "modal_primary": "Posse ou cativeiro irregular",
+  "quantity_count": 10,
+  "quantity_kind": "animals",
+  "quantity_qualifier": "exact",
+  "quantity_by_group": {
+    "Répteis": 10
+  },
+  "quantity_unassigned": 0,
+  "aggregate_operation": false,
+  "exclude_from_totals": true,
+  "trafficking_evidence_level": "ILLEGAL_CAPTIVITY_NO_PROVEN_TRADE",
+  "route_audit_status": "NO_UNVERIFIED_ROUTE",
+  "source_label": "www.fiscalia.gob.ec",
+  "source_url": "https://www.fiscalia.gob.ec/accesibilidad/prision-preventiva-para-5-procesados-por-delitos-contra-la-fauna-silvestre-y-tenencia-no-autorizada-de-armas/",
+  "taxon_text": "Crocodilo-do-litoral — *Crocodylus acutus* (identificação atribuída à imprensa)",
+  "localization_schema_version": 1,
+  "case_context_status": "PT_EN_ES_OSINT_REVIEWED",
+  "source_reconciliation_status": "TG_H_FINAL_ELIGIBLE_AUDIT_2026_12_16",
+  "ingestion_batch": "TG-H-2026-12-16-PUBLICATION-AUTHORIZED",
+  "added_at": "2026-12-16T13:02:32Z",
+  "context_updated_at": "2026-12-16T13:02:32Z",
+  "image_url": null,
+  "image_source_url": null,
+  "image_status": "NOT_VALIDATED",
+  "species_conservation_review": {
+    "review_date": "2026-12-16",
+    "records": [
+      {
+        "id": "TG-H-20261208-AM-EC-GUAYAS-MILAGRO10CROCS-001",
+        "taxon": "Crocodilo-do-litoral *Crocodylus acutus*",
+        "quantity": "10 vivos resgatados",
+        "identification": "Identificação atribuída a notícia e nome comum; confirmar laudo nominal",
+        "iucn": "VU global (versão a confirmar; categoria nacional não equivalente)",
+        "iucn_source": "https://www.gbif.org/taxon/ZKNB ; https://www.gbif.org/pt/dataset/19491596-35ae-4a91-9a98-85cf505f1bd3/taxon/5659",
+        "cites": "I para população de Equador (exceções Colômbia designada, Cuba, México em II; origem dos animais não apurada)",
+        "cites_source": "https://cites.org/eng/app/appendices.php?gtranslate=ru",
+        "cms": "Pendente checagem nominal",
+        "cms_source": "https://www.cms.int/species/appendix-i-ii-cms",
+        "caveats": "Promovido da triagem 502 para elegíveis 220 pelo cativeiro irregular, confirmado processo por delito de fauna. Não contar duas vezes; não presumir origem da população ou comércio."
+      }
+    ],
+    "policy": "IUCN, CITES and CMS only per verified taxon; preserve conditional or pending status; no conversion of product mass or nest units."
+  },
+  "context_references": [
+    {
+      "id": "O",
+      "type": "case_source",
+      "label": "[O]",
+      "url": "https://www.fiscalia.gob.ec/accesibilidad/prision-preventiva-para-5-procesados-por-delitos-contra-la-fauna-silvestre-y-tenencia-no-autorizada-de-armas/"
+    },
+    {
+      "id": "O",
+      "type": "case_source",
+      "label": "[O]",
+      "url": "https://www.primicias.ec/sucesos/cocodrilos-chancheras-operativo-lasaguilas-milagro-policia-fauna-139017/"
+    }
+  ],
+  "context_evidence_audit": {
+    "review_date": "2026-12-16",
+    "categories_present": [
+      "O"
+    ],
+    "no_forced_references": true,
+    "no_route_inference": true,
+    "trade_not_proven": true,
+    "source_case_notes": "TG-H sheet factual audit, source links and full canonical ID + source + date/locality/lot comparison. Inconclusive species/quantity and date caveats retained."
+  },
+  "title_pt": "Autoridades resgatam dez crocodilos em cativeiro irregular em Milagro",
+  "location_label_pt": "Milagro, Guayas",
+  "fauna_label_pt": "Répteis",
+  "taxon_text_pt": "Crocodilo-do-litoral — *Crocodylus acutus* (identificação atribuída à imprensa)",
+  "modal_label_pt": "Posse ou cativeiro irregular",
+  "quantity_label_pt": "10 crocodilos vivos",
+  "quantity_note_pt": "10 crocodilos vivos",
+  "geographic_note_pt": "Ponto de referência generalizado da localidade indicada; não é posição exata da apreensão.",
+  "card_text_pt": "Autoridades resgatam dez crocodilos em cativeiro irregular em Milagro",
+  "context_pt": "[O] Em 08/12/2026, agentes recuperaram dez crocodilos vivos mantidos em imóvel de El Recreo, Milagro. A Fiscalía equatoriana confirmou em 10/12 instauração de processo contra cinco pessoas por delito contra flora e fauna silvestres. A imprensa descreve crocodilos-do-litoral, *Crocodylus acutus*, identificação a confirmar em laudo nominal. Não há comércio, origem de captura ou rota demonstrados; destinação posterior foi custódia da autoridade ambiental.",
+  "route_audit_note_pt": "Nenhuma rota de tráfico confirmada; deslocamento de custódia ou soltura não constitui rota ilícita.",
+  "references_text_pt": "[O] https://www.fiscalia.gob.ec/accesibilidad/prision-preventiva-para-5-procesados-por-delitos-contra-la-fauna-silvestre-y-tenencia-no-autorizada-de-armas/ ; [O] https://www.primicias.ec/sucesos/cocodrilos-chancheras-operativo-lasaguilas-milagro-policia-fauna-139017/",
+  "title_en": "Authorities rescue ten unlawfully held crocodiles in Milagro",
+  "location_label_en": "Milagro, Guayas",
+  "fauna_label_en": "Reptiles",
+  "taxon_text_en": "American crocodile — *Crocodylus acutus* (media identification)",
+  "modal_label_en": "Unlawful possession or captivity",
+  "quantity_label_en": "10 live crocodiles",
+  "quantity_note_en": "10 live crocodiles",
+  "geographic_note_en": "Generalized reference point for the reported locality; not the exact seizure location.",
+  "card_text_en": "Authorities rescue ten unlawfully held crocodiles in Milagro",
+  "context_en": "[O] On 8 December 2026 authorities recovered ten live crocodiles kept at a property in El Recreo, Milagro. Ecuador's prosecutor confirmed on 10 December that five people faced a wildlife offence. Reporting describes American crocodiles, *Crocodylus acutus*, subject to nominal identification confirmation. Trade, capture origin and route were not established; animals were placed in environmental authority custody.",
+  "route_audit_note_en": "No trafficking route confirmed; custody or release movements are not trafficking routes.",
+  "references_text_en": "[O] https://www.fiscalia.gob.ec/accesibilidad/prision-preventiva-para-5-procesados-por-delitos-contra-la-fauna-silvestre-y-tenencia-no-autorizada-de-armas/ ; [O] https://www.primicias.ec/sucesos/cocodrilos-chancheras-operativo-lasaguilas-milagro-policia-fauna-139017/",
+  "title_es": "Autoridades rescatan diez cocodrilos en cautiverio irregular en Milagro",
+  "location_label_es": "Milagro, Guayas",
+  "fauna_label_es": "Reptiles",
+  "taxon_text_es": "Cocodrilo americano — *Crocodylus acutus* (identificación de prensa)",
+  "modal_label_es": "Tenencia o cautiverio irregular",
+  "quantity_label_es": "10 cocodrilos vivos",
+  "quantity_note_es": "10 cocodrilos vivos",
+  "geographic_note_es": "Punto de referencia generalizado de la localidad indicada; no es la posición exacta del decomiso.",
+  "card_text_es": "Autoridades rescatan diez cocodrilos en cautiverio irregular en Milagro",
+  "context_es": "[O] El 08/12/2026 autoridades recuperaron diez cocodrilos vivos mantenidos en un inmueble de El Recreo, Milagro. La Fiscalía confirmó el 10/12 procesamiento de cinco personas por delito contra flora y fauna silvestres. La prensa identifica cocodrilos de la costa, *Crocodylus acutus*, pendiente de confirmar mediante peritaje nominal. No se demostró comercio, origen de captura ni ruta; animales quedaron bajo custodia ambiental.",
+  "route_audit_note_es": "Ninguna ruta de tráfico confirmada; traslado de custodia o liberación no constituye ruta ilícita.",
+  "references_text_es": "[O] https://www.fiscalia.gob.ec/accesibilidad/prision-preventiva-para-5-procesados-por-delitos-contra-la-fauna-silvestre-y-tenencia-no-autorizada-de-armas/ ; [O] https://www.primicias.ec/sucesos/cocodrilos-chancheras-operativo-lasaguilas-milagro-policia-fauna-139017/"
+}

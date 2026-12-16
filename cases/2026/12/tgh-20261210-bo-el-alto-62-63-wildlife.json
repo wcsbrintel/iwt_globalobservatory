@@ -1,0 +1,152 @@
+{
+  "id": "tgh-20261210-bo-el-alto-62-63-wildlife",
+  "tgh_record_id": "TG-H-20261210-AM-BO-LP-ELALTO63-001",
+  "status": "VALIDATED",
+  "country": "Bolívia",
+  "country_code": "BO",
+  "region": "Américas",
+  "event_date": null,
+  "event_end_date": null,
+  "event_date_precision": "range",
+  "publication_date": "2026-12-11",
+  "publication_date_precision": "day",
+  "date_role": "publication_with_documented_event_range",
+  "coordinates": {
+    "lat": -16.5048,
+    "lon": -68.1624
+  },
+  "coordinate_precision": "city_generalized",
+  "georeference_method": "documented_locality_reference",
+  "georeference_source": "Canonical El Alto city reference",
+  "is_exact_seizure_position": false,
+  "fauna_groups_aggregated": [
+    "Aves",
+    "Répteis"
+  ],
+  "modal_primary": "Transporte irregular de fauna",
+  "quantity_count": 62,
+  "quantity_kind": "animals",
+  "quantity_qualifier": "conflicting_reported_counts",
+  "quantity_by_group": {
+    "Aves": 44,
+    "Répteis": 18
+  },
+  "quantity_unassigned": 0,
+  "aggregate_operation": false,
+  "exclude_from_totals": true,
+  "trafficking_evidence_level": "DIRECT_TRADE_DATE_AND_QUANTITY_DISPUTED",
+  "route_audit_status": "NO_UNVERIFIED_ROUTE",
+  "source_label": "conexionbol.com",
+  "source_url": "https://conexionbol.com/departamentos/la-paz/62-animales-silvestres-rescatados-en-el-alto-hay-dos-aprehendidos-y-un-arrestado/",
+  "taxon_text": "18 quelônios, 44 aves (nomes populares, espécies não confirmadas)",
+  "localization_schema_version": 1,
+  "case_context_status": "PT_EN_ES_OSINT_REVIEWED",
+  "source_reconciliation_status": "TG_H_FINAL_ELIGIBLE_AUDIT_2026_12_16",
+  "ingestion_batch": "TG-H-2026-12-16-PUBLICATION-AUTHORIZED",
+  "added_at": "2026-12-16T13:02:32Z",
+  "context_updated_at": "2026-12-16T13:02:32Z",
+  "image_url": null,
+  "image_source_url": null,
+  "image_status": "NOT_VALIDATED",
+  "species_conservation_review": {
+    "review_date": "2026-12-16",
+    "records": [
+      {
+        "id": "TG-H-20261210-AM-BO-LP-ELALTO63-001",
+        "taxon": "Aves e quelônios — nomes comuns",
+        "quantity": "62 inventário policial reportado; CAD 63 (divergência não resolvida)",
+        "identification": "Inventário policial vernacular (18 charapas/taricayas, 15 loros habladores, 13 suris, 12 pericos/catitas, 2 guacamayos rojos, 2 cardeais-de-crista-vermelha); sem identificação nominal.",
+        "iucn": "Indeterminável por espécie",
+        "iucn_source": "https://www.iucnredlist.org/",
+        "cites": "Indeterminável por espécie",
+        "cites_source": "https://checklist.cites.org/",
+        "cms": "Indeterminável por espécie",
+        "cms_source": "https://www.cms.int/species/appendix-i-ii-cms",
+        "caveats": "Inventário policial soma 62; CAD informa 63 e discriminação soma 62, porém subgrupos diferem. Dia operacional 10/11 conflitante. Não inferir identificação."
+      }
+    ],
+    "policy": "IUCN, CITES and CMS only per verified taxon; preserve conditional or pending status; no conversion of product mass or nest units."
+  },
+  "context_references": [
+    {
+      "id": "O",
+      "type": "case_source",
+      "label": "[O]",
+      "url": "https://conexionbol.com/departamentos/la-paz/62-animales-silvestres-rescatados-en-el-alto-hay-dos-aprehendidos-y-un-arrestado/"
+    },
+    {
+      "id": "O",
+      "type": "case_source",
+      "label": "[O]",
+      "url": "https://eldeber.com.bo/pais/alto-rescatan-62-animales-silvestres-iban-ser-comercializados_1797020621"
+    },
+    {
+      "id": "O",
+      "type": "case_source",
+      "label": "[O]",
+      "url": "https://soypaceno.com/operativo-en-el-alto-rescata-62-animales-silvestres-y-detiene-a-tres-personas/"
+    },
+    {
+      "id": "O",
+      "type": "case_source",
+      "label": "[O]",
+      "url": "https://www.eldiario.net/portal/2026/12/12/rescatan-a-63-animales-silvestres-victimas-del-trafico-ilegal-en-el-alto/"
+    },
+    {
+      "id": "S",
+      "type": "scientific_study",
+      "label": "[S]",
+      "url": "https://doi.org/10.1016/j.biocon.2025.111029"
+    }
+  ],
+  "context_evidence_audit": {
+    "review_date": "2026-12-16",
+    "categories_present": [
+      "O",
+      "S"
+    ],
+    "no_forced_references": true,
+    "no_route_inference": true,
+    "trade_not_proven": false,
+    "source_case_notes": "TG-H sheet factual audit, source links and full canonical ID + source + date/locality/lot comparison. Inconclusive species/quantity and date caveats retained."
+  },
+  "event_date_range_start": "2026-12-10",
+  "event_date_range_end": "2026-12-11",
+  "quantity_count_alternate": 63,
+  "title_pt": "FELCDA resgata 62 animais em El Alto; CAD informa 63",
+  "location_label_pt": "El Alto, La Paz",
+  "fauna_label_pt": "Aves e répteis",
+  "taxon_text_pt": "18 quelônios, 44 aves (nomes populares, espécies não confirmadas)",
+  "modal_label_pt": "Transporte irregular de fauna",
+  "quantity_label_pt": "62 pelo inventário policial; 63 pelo CAD (divergência)",
+  "quantity_note_pt": "62 pelo inventário policial; 63 pelo CAD (divergência)",
+  "geographic_note_pt": "Ponto de referência generalizado da localidade indicada; não é posição exata da apreensão.",
+  "card_text_pt": "FELCDA resgata 62 animais em El Alto; CAD informa 63",
+  "context_pt": "[O] Em 11/12/2026, El Deber e Conexión Bolivia reproduziram a informação da FELCDA sobre interceptação de veículo após denúncia na zona Pedro Domingo Murillo, El Alto, com 62 animais destinados a comercialização ilegal. O inventário policial noticiado inclui 18 tartarugas charapas/taricayas, 15 filhotes de loros habladores, 13 suris, 12 pericos/catitas, dois guacamayos rojos e dois cardeais-de-crista-vermelha. Duas pessoas foram apreendidas e outra arrestada. [O] El Diario, em 12/12, informou 63 animais ingressados no CAD em 10/12, com lista que soma 62; Soy Paceño atribui a ação a 11/12. Os relatos são compatíveis com uma única ocorrência, mas divergem quanto à data, total e subgrupos. Adotar 62 como inventário policial reportado, conservar 63 como total do CAD sem adicionar um indivíduo não discriminado. Rota final, origem de captura e identificação científica não confirmadas.\n\n O dia operacional permanece contraditório (10–11/12); não se adota uma data exata.\n\n[S] Um estudo de 2025 sobre psitacídeos bolivianos estimou que a captura para manutenção como animais de estimação nas próprias comunidades é muito mais ampla que a comercialização observada em mercados urbanos. A ocorrência documenta uma etapa distinta, de transporte para comercialização.",
+  "route_audit_note_pt": "Nenhuma rota de tráfico confirmada; deslocamento de custódia ou soltura não constitui rota ilícita.",
+  "references_text_pt": "[O] https://conexionbol.com/departamentos/la-paz/62-animales-silvestres-rescatados-en-el-alto-hay-dos-aprehendidos-y-un-arrestado/ ; [O] https://eldeber.com.bo/pais/alto-rescatan-62-animales-silvestres-iban-ser-comercializados_1797020621 ; [O] https://soypaceno.com/operativo-en-el-alto-rescata-62-animales-silvestres-y-detiene-a-tres-personas/ ; [O] https://www.eldiario.net/portal/2026/12/12/rescatan-a-63-animales-silvestres-victimas-del-trafico-ilegal-en-el-alto/ ; [S] https://doi.org/10.1016/j.biocon.2025.111029",
+  "title_en": "FELCDA rescues 62 animals in El Alto; CAD reports 63",
+  "location_label_en": "El Alto, La Paz",
+  "fauna_label_en": "Birds and reptiles",
+  "taxon_text_en": "18 turtles, 44 birds (vernacular names, species unconfirmed)",
+  "modal_label_en": "Unlawful wildlife transport",
+  "quantity_label_en": "62 by police inventory; 63 by CAD (discrepancy)",
+  "quantity_note_en": "62 by police inventory; 63 by CAD (discrepancy)",
+  "geographic_note_en": "Generalized reference point for the reported locality; not the exact seizure location.",
+  "card_text_en": "FELCDA rescues 62 animals in El Alto; CAD reports 63",
+  "context_en": "[O] On 11 December 2026, El Deber and Conexión Bolivia reported FELCDA's interception of a vehicle following a tip in El Alto's Pedro Domingo Murillo area, with 62 wild animals intended for illegal sale. The reported police inventory comprised 18 charapa/taricaya turtles, 15 talking-parrot chicks, 13 rheas, 12 parakeets, two red macaws and two red-crested cardinals. Two people were apprehended and another arrested. [O] On 12 December El Diario reported 63 animals received by the care centre on 10 December, with a list summing 62; Soy Paceño placed the operation on 11 December. Reports describe one likely event but differ in date, count and subgroup distribution. Use 62 as the reported police inventory; retain 63 as the centre's reported total without adding an unspecified animal. Capture origins, final route and scientific identifications were not established.\n\n The operational day remains disputed (10–11 Dec); no exact date is assigned.\n\n[S] A 2025 study of Bolivian parrots estimated that capture to keep as pets within local communities substantially exceeded sales recorded in urban markets. This event documents a distinct stage: transport for commercial purposes.",
+  "route_audit_note_en": "No trafficking route confirmed; custody or release movements are not trafficking routes.",
+  "references_text_en": "[O] https://conexionbol.com/departamentos/la-paz/62-animales-silvestres-rescatados-en-el-alto-hay-dos-aprehendidos-y-un-arrestado/ ; [O] https://eldeber.com.bo/pais/alto-rescatan-62-animales-silvestres-iban-ser-comercializados_1797020621 ; [O] https://soypaceno.com/operativo-en-el-alto-rescata-62-animales-silvestres-y-detiene-a-tres-personas/ ; [O] https://www.eldiario.net/portal/2026/12/12/rescatan-a-63-animales-silvestres-victimas-del-trafico-ilegal-en-el-alto/ ; [S] https://doi.org/10.1016/j.biocon.2025.111029",
+  "title_es": "FELCDA rescata 62 animales en El Alto; CAD informa 63",
+  "location_label_es": "El Alto, La Paz",
+  "fauna_label_es": "Aves y reptiles",
+  "taxon_text_es": "18 quelonios, 44 aves (nombres comunes, especies no confirmadas)",
+  "modal_label_es": "Transporte ilegal de fauna",
+  "quantity_label_es": "62 según inventario policial; 63 según CAD (discrepancia)",
+  "quantity_note_es": "62 según inventario policial; 63 según CAD (discrepancia)",
+  "geographic_note_es": "Punto de referencia generalizado de la localidad indicada; no es la posición exacta del decomiso.",
+  "card_text_es": "FELCDA rescata 62 animales en El Alto; CAD informa 63",
+  "context_es": "[O] El 11/12/2026, El Deber y Conexión Bolivia reprodujeron información de la FELCDA sobre la interceptación de un vehículo en la zona Pedro Domingo Murillo, El Alto, con 62 animales destinados a comercialización ilegal. El inventario policial reportado incluye 18 tortugas charapas/taricayas, 15 pichones de loros habladores, 13 suris, 12 pericos/catitas, dos guacamayos rojos y dos cardenales de cresta roja. Dos personas fueron aprehendidas y una arrestada. [O] El Diario informó el 12/12 de 63 animales ingresados al CAD el 10/12, con desglose que suma 62; Soy Paceño sitúa el operativo el 11/12. Los informes corresponden probablemente a un solo hecho, aunque difieren en fecha, total y subgrupos. Adoptar 62 como inventario policial reportado y conservar 63 como total del CAD sin sumar un ejemplar no discriminado. No se confirmó procedencia, ruta final ni identificación científica.\n\n El día operativo sigue en conflicto (10–11/12); no se asigna fecha exacta.\n\n[S] Un estudio de 2025 sobre psitácidos bolivianos estimó que la captura para mantenerlos como mascotas en las propias comunidades supera ampliamente el comercio observado en mercados urbanos. Este hecho documenta otra etapa: el transporte para comercialización.",
+  "route_audit_note_es": "Ninguna ruta de tráfico confirmada; traslado de custodia o liberación no constituye ruta ilícita.",
+  "references_text_es": "[O] https://conexionbol.com/departamentos/la-paz/62-animales-silvestres-rescatados-en-el-alto-hay-dos-aprehendidos-y-un-arrestado/ ; [O] https://eldeber.com.bo/pais/alto-rescatan-62-animales-silvestres-iban-ser-comercializados_1797020621 ; [O] https://soypaceno.com/operativo-en-el-alto-rescata-62-animales-silvestres-y-detiene-a-tres-personas/ ; [O] https://www.eldiario.net/portal/2026/12/12/rescatan-a-63-animales-silvestres-victimas-del-trafico-ilegal-en-el-alto/ ; [S] https://doi.org/10.1016/j.biocon.2025.111029"
+}
