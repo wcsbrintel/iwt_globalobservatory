@@ -1,0 +1,172 @@
+{
+  "id": "tgh-20260402-br-sp-litoral-norte-decapoda-1500kg",
+  "tgh_record_id": "TG-H-20260402-BR-SP-LITORAL1500-001",
+  "status": "VALIDATED",
+  "country": "Brasil",
+  "country_code": "BR",
+  "region": "Américas",
+  "event_date": null,
+  "event_end_date": null,
+  "event_date_precision": "unknown",
+  "publication_date": "2026-04-02",
+  "publication_date_precision": "day",
+  "date_role": "publication_only_event_day_unconfirmed",
+  "coordinates": {
+    "lat": -23.56,
+    "lon": -45.28
+  },
+  "coordinate_precision": "coastal_region_generalized",
+  "georeference_method": "regional_midpoint_approximation_documented_litoral_norte_bounds",
+  "is_exact_seizure_position": false,
+  "fauna_groups_aggregated": [
+    "Peixes"
+  ],
+  "modal_primary": "Pesca comercial irregular; arrasto com captura de espécies ameaçadas",
+  "quantity_count": null,
+  "quantity_kind": "product_mass_kg",
+  "quantity_qualifier": "approximate",
+  "quantity_by_group": {},
+  "quantity_unassigned": 0,
+  "aggregate_operation": false,
+  "exclude_from_totals": false,
+  "trafficking_evidence_level": "OFFICIAL_CONFIRMED_COMMERCIAL_FISHING_IRREGULAR_CAPTURE_PROTECTED_SPECIMENS",
+  "route_audit_status": "NO_UNVERIFIED_ROUTE",
+  "source_label": "Ibama",
+  "source_url": "https://www.gov.br/ibama/pt-br/assuntos/noticias/2026/ibama-apreende-1-5-tonelada-de-pescado-irregular-no-litoral-norte-de-sp",
+  "taxon_text": "Pescado misto; 13 exemplares de espécies ameaçadas (peixes-emplastro-pintados, tubarões-anjo e raias-viola); identificação científica não divulgada",
+  "localization_schema_version": 1,
+  "case_context_status": "PT_EN_ES_OSINT_REVIEWED",
+  "source_reconciliation_status": "TG_H_PUBLICATION_AUDIT_2026_12_16",
+  "ingestion_batch": "TG-H-2026-12-16-USER_PUBLICATION_APPROVED",
+  "image_url": null,
+  "image_source_url": null,
+  "image_status": "NOT_VALIDATED",
+  "species_conservation_review": {
+    "review_date": "2026-12-16",
+    "records": [
+      {
+        "id": "TG-H-20260402-BR-SP-LITORAL1500-001",
+        "taxon": "Pescado misto; peixes-emplastro-pintados, tubarões-anjo e raias-viola",
+        "quantity": "1.500 kg; 13 indivíduos de espécies ameaçadas contidos no lote",
+        "identification": "Ibama apresenta nomes vernaculares, sem individualizar táxons ou abundância",
+        "iucn": "Indeterminado em nível de espécie; ameaça nacional não equivale a IUCN global",
+        "iucn_source": "https://www.iucnredlist.org/",
+        "cites": "Indeterminado por espécie; não atribuir apêndice aos 13 em bloco",
+        "cites_source": "https://cites.org/eng/app/appendices.php?gtranslate=ru",
+        "cms": "Indeterminado por espécie; não aplicar listagem de um táxon a todo o lote",
+        "cms_source": "https://www.cms.int/sites/default/files/basic_page_documents/revised-appendices_cop15_e.pdf",
+        "caveats": "13 indivíduos incluídos no total pesado, não somar ao valor em kg. Captura de ameaçados é infração independente do defeso; não prova venda."
+      }
+    ],
+    "policy": "Apply only substantiated taxonomic status; no inference of specimen origin, individual count, or trade from conservation listings."
+  },
+  "context_references": [
+    {
+      "id": "O",
+      "type": "case_source",
+      "label": "[O]",
+      "url": "https://www.gov.br/ibama/pt-br/assuntos/noticias/2026/ibama-apreende-1-5-tonelada-de-pescado-irregular-no-litoral-norte-de-sp"
+    },
+    {
+      "id": "O",
+      "type": "case_source",
+      "label": "[O]",
+      "url": "https://www.canalrural.com.br/seguranca/fiscais-apreendem-15-toneladas-de-pescado-em-operacao/"
+    },
+    {
+      "id": "S",
+      "type": "scientific_source",
+      "label": "[S]",
+      "url": "https://www.sciencedirect.com/science/article/abs/pii/S0165783618301541"
+    },
+    {
+      "id": "S",
+      "type": "scientific_source",
+      "label": "[S]",
+      "url": "https://repositorio.furg.br/bitstreams/34ee29bd-06cf-4dd7-9df2-08753ab25fc8/download"
+    },
+    {
+      "id": "T",
+      "type": "technical_source",
+      "label": "[T]",
+      "url": "https://teses.usp.br/teses/disponiveis/21/21134/tde-16052022-152728/publico/Dissertacao_Ottoni_Iara_Corrigida.pdf"
+    },
+    {
+      "id": "T",
+      "type": "technical_source",
+      "label": "[T]",
+      "url": "https://cites.org/eng/app/appendices.php?gtranslate=ru"
+    },
+    {
+      "id": "T",
+      "type": "technical_source",
+      "label": "[T]",
+      "url": "https://www.cms.int/sites/default/files/basic_page_documents/revised-appendices_cop15_e.pdf"
+    },
+    {
+      "id": "T",
+      "type": "technical_source",
+      "label": "[T]",
+      "url": "https://www.iucnredlist.org/"
+    },
+    {
+      "id": "O",
+      "type": "case_source",
+      "label": "[O]",
+      "url": "https://agroemcampo.ig.com.br/2026/noticias/ibama-apreende-15-tonelada-de-pescado-irregular/"
+    }
+  ],
+  "context_evidence_audit": {
+    "review_date": "2026-12-16",
+    "categories_present": [
+      "O",
+      "S",
+      "T"
+    ],
+    "no_forced_references": true,
+    "no_route_inference": true,
+    "source_case_notes": "Fase III, Litoral Norte SP, um barco e 1.500 kg: independente da fase II RS 32.242 kg e do transporte aeroportuário de Guarulhos 1.250 kg 19/04. Nenhuma ficha equivalente nos 87 arquivos revisados.",
+    "canonical_manifest_count_before_publication": 1820,
+    "individual_records_reviewed": 87,
+    "trade_not_proven": true
+  },
+  "quantity_mass_kg": 1500,
+  "protected_specimens_count": 13,
+  "quantity_component_note": "13 protected specimens within the 1,500 kg lot; do not add to kilogram value or infer species distribution.",
+  "title_pt": "Ibama apreende 1,5 tonelada de pescado irregular de embarcação comercial no Litoral Norte paulista",
+  "location_label_pt": "Litoral Norte de São Paulo, Brasil (região de fiscalização)",
+  "fauna_label_pt": "Pescado misto e elasmobrânquios",
+  "taxon_text_pt": "13 exemplares de espécies ameaçadas; nomes comuns divulgados, espécies não homologadas",
+  "modal_label_pt": "Pesca comercial irregular e captura de espécies ameaçadas",
+  "quantity_label_pt": "Aproximadamente 1.500 kg de pescado; 13 exemplares protegidos incluídos",
+  "quantity_note_pt": "Massa total do lote, não número de animais. Os 13 indivíduos estão incluídos no pescado; não somar unidades distintas.",
+  "geographic_note_pt": "Referência regional aproximada calculada entre extremos da costa norte; não identifica município, porto, embarcação ou local exato. Sem rota.",
+  "card_text_pt": "Embarcação comercial de arrasto foi autuada por captura de 13 exemplares ameaçados e pesca em defeso; cerca de 1.500 kg apreendidos.",
+  "context_pt": "[O] Em 02/04/2026 o Ibama comunicou a apreensão de aproximadamente 1,5 tonelada de pescado durante a terceira fase da Operação Decapoda no Litoral Norte de São Paulo. Uma embarcação de arrasto licenciada para camarão-rosa foi autuada por captura de 13 exemplares de espécies ameaçadas (peixes-emplastro-pintados, tubarões-anjo e raias-viola) e, separadamente, pela pesca durante o defeso do camarão. Multas de R$ 65.000 e R$ 30.700; produto destinado ao Sesc Mesa Brasil. Trata-se de uma fiscalização individualizada de embarcação comercial com captura de fauna ameaçada, não mero enunciado genérico de pesca em defeso. Dia operacional, município, local de captura e composição integral do lote não divulgados; 02/04 é data da publicação. Não foi demonstrada venda do pescado. [S] Pesquisa de identificação genética de tubarões-anjo em desembarques e mercados paulistas mostra riscos de identificação imprecisa e comércio ilegal; trabalho sobre captura acompanhante na pesca de camarão-rosa no Litoral Norte também evidencia diversidade de espécies capturadas. Nenhum deles analisa esta apreensão ou autoriza inferir táxons. [T] Os nomes comuns não permitem estabelecer classificação IUCN, CITES ou CMS específica; ameaça na lista brasileira não equivale a categoria global. Os 13 indivíduos fazem parte dos 1.500 kg; não converter massa em indivíduos nem somar os dois. É distinto do balanço da etapa II no RS e da carga aérea de camarão de Guarulhos de 19/04.",
+  "route_audit_note_pt": "Referência regional aproximada calculada entre extremos da costa norte; não identifica município, porto, embarcação ou local exato. Sem rota.",
+  "references_text_pt": "[O] https://www.gov.br/ibama/pt-br/assuntos/noticias/2026/ibama-apreende-1-5-tonelada-de-pescado-irregular-no-litoral-norte-de-sp ; [O] https://www.canalrural.com.br/seguranca/fiscais-apreendem-15-toneladas-de-pescado-em-operacao/ ; [S] https://www.sciencedirect.com/science/article/abs/pii/S0165783618301541 ; [S] https://repositorio.furg.br/bitstreams/34ee29bd-06cf-4dd7-9df2-08753ab25fc8/download ; [T] https://teses.usp.br/teses/disponiveis/21/21134/tde-16052022-152728/publico/Dissertacao_Ottoni_Iara_Corrigida.pdf ; [T] https://cites.org/eng/app/appendices.php?gtranslate=ru ; [T] https://www.cms.int/sites/default/files/basic_page_documents/revised-appendices_cop15_e.pdf ; [T] https://www.iucnredlist.org/ ; [O] https://agroemcampo.ig.com.br/2026/noticias/ibama-apreende-15-tonelada-de-pescado-irregular/",
+  "title_en": "Ibama seizes 1.5 tonnes of unlawfully caught seafood from commercial vessel off northern São Paulo",
+  "location_label_en": "Northern São Paulo coast, Brazil (enforcement region)",
+  "fauna_label_en": "Mixed seafood and elasmobranchs",
+  "taxon_text_en": "13 specimens of nationally threatened species; vernacular names only",
+  "modal_label_en": "Unlawful commercial trawling and capture of threatened species",
+  "quantity_label_en": "Approximately 1,500 kg of catch; 13 protected specimens included",
+  "quantity_note_en": "Total product mass, not individual count; the 13 specimens are within the lot, not added to kilograms.",
+  "geographic_note_en": "Generalized coastal region midpoint, not a municipality, port, vessel, capture or seizure site. No route.",
+  "card_text_en": "Commercial trawler cited for capturing 13 threatened specimens and fishing during shrimp closure; about 1,500 kg seized.",
+  "context_en": "[O] On 2 April 2026 Ibama announced the seizure of approximately 1.5 tonnes of seafood during phase three of Operation Decapoda off the northern São Paulo coast. A commercial trawler licensed to harvest pink shrimp was cited for capturing 13 specimens of nationally threatened species (vernacular skate, angelshark and guitarfish groups) and separately for fishing during the shrimp closed season. Fines were BRL 65,000 and 30,700; the seafood went to Sesc Mesa Brasil. The enforcement concerned one commercial vessel and a discrete threatened-wildlife capture violation, not merely a generic closed-season record. Exact operational day, municipality, capture location and full species composition were not disclosed; 2 April is the report date. No actual sale was demonstrated. [S] DNA-barcode research on angelsharks from São Paulo landings and markets documents identification and illicit-trade challenges, while a northern São Paulo pink-shrimp bycatch study documents diversity of incidental catch. Neither analyzes this seizure or substantiates species assignments here. [T] Vernacular names do not establish species-level IUCN, CITES or CMS status; national legal threat status does not equal a global category. Thirteen individuals are within the 1,500 kg, which must not be converted to a specimen count. This is distinct from Decapoda phase two in Rio Grande do Sul and the 19 April Guarulhos airport shrimp shipment.",
+  "route_audit_note_en": "Generalized coastal region midpoint, not a municipality, port, vessel, capture or seizure site. No route.",
+  "references_text_en": "[O] https://www.gov.br/ibama/pt-br/assuntos/noticias/2026/ibama-apreende-1-5-tonelada-de-pescado-irregular-no-litoral-norte-de-sp ; [O] https://www.canalrural.com.br/seguranca/fiscais-apreendem-15-toneladas-de-pescado-em-operacao/ ; [S] https://www.sciencedirect.com/science/article/abs/pii/S0165783618301541 ; [S] https://repositorio.furg.br/bitstreams/34ee29bd-06cf-4dd7-9df2-08753ab25fc8/download ; [T] https://teses.usp.br/teses/disponiveis/21/21134/tde-16052022-152728/publico/Dissertacao_Ottoni_Iara_Corrigida.pdf ; [T] https://cites.org/eng/app/appendices.php?gtranslate=ru ; [T] https://www.cms.int/sites/default/files/basic_page_documents/revised-appendices_cop15_e.pdf ; [T] https://www.iucnredlist.org/ ; [O] https://agroemcampo.ig.com.br/2026/noticias/ibama-apreende-15-tonelada-de-pescado-irregular/",
+  "title_es": "Ibama incauta 1,5 toneladas de pescado irregular de una embarcación comercial en el litoral norte paulista",
+  "location_label_es": "Litoral norte de São Paulo, Brasil (región de fiscalización)",
+  "fauna_label_es": "Pescado mixto y elasmobranquios",
+  "taxon_text_es": "13 ejemplares de especies amenazadas; nombres comunes sin identificación científica",
+  "modal_label_es": "Pesca comercial irregular y captura de especies amenazadas",
+  "quantity_label_es": "Aproximadamente 1.500 kg de pescado; 13 ejemplares protegidos incluidos",
+  "quantity_note_es": "Masa total, no número de animales; los 13 ejemplares forman parte del lote y no se suman a los kilogramos.",
+  "geographic_note_es": "Referencia regional aproximada de la costa; no identifica municipio, puerto, barco ni punto exacto. Sin ruta.",
+  "card_text_es": "Arrastrero comercial sancionado por captura de 13 ejemplares amenazados y pesca en veda; unos 1.500 kg incautados.",
+  "context_es": "[O] El 02/04/2026 Ibama comunicó la incautación de aproximadamente 1,5 toneladas de pescado durante la tercera fase de la Operación Decapoda en el litoral norte paulista. Un arrastrero comercial autorizado para camarón rosado fue sancionado por capturar 13 ejemplares de especies amenazadas (grupos vernaculares de rayas, tiburones ángel y peces guitarra) y, por separado, por pesca en veda del camarón. Multas de R$65.000 y R$30.700; pescado destinado a Sesc Mesa Brasil. Es una fiscalización individualizada de embarcación comercial con infracción específica de captura de fauna amenazada, no solo un registro genérico de veda. No se divulgaron día operativo, municipio, punto de captura ni composición completa; 02/04 es fecha de publicación. No se demostró venta. [S] Un estudio de identificación genética de tiburones ángel de desembarques y mercados paulistas documenta problemas de identificación y comercio ilícito; otro estudio de captura incidental de camarón rosado en el litoral norte describe diversidad de especies. Ninguno estudia esta incautación ni permite inferir los taxones. [T] Los nombres comunes no permiten atribuir UICN, CITES o CMS por especie; la amenaza nacional no equivale a categoría global. Los 13 individuos están dentro de los 1.500 kg: no convertir masa en individuos ni sumar unidades. Es un hecho distinto de la fase II en Rio Grande do Sul y del envío de Guarulhos del 19/04.",
+  "route_audit_note_es": "Referencia regional aproximada de la costa; no identifica municipio, puerto, barco ni punto exacto. Sin ruta.",
+  "references_text_es": "[O] https://www.gov.br/ibama/pt-br/assuntos/noticias/2026/ibama-apreende-1-5-tonelada-de-pescado-irregular-no-litoral-norte-de-sp ; [O] https://www.canalrural.com.br/seguranca/fiscais-apreendem-15-toneladas-de-pescado-em-operacao/ ; [S] https://www.sciencedirect.com/science/article/abs/pii/S0165783618301541 ; [S] https://repositorio.furg.br/bitstreams/34ee29bd-06cf-4dd7-9df2-08753ab25fc8/download ; [T] https://teses.usp.br/teses/disponiveis/21/21134/tde-16052022-152728/publico/Dissertacao_Ottoni_Iara_Corrigida.pdf ; [T] https://cites.org/eng/app/appendices.php?gtranslate=ru ; [T] https://www.cms.int/sites/default/files/basic_page_documents/revised-appendices_cop15_e.pdf ; [T] https://www.iucnredlist.org/ ; [O] https://agroemcampo.ig.com.br/2026/noticias/ibama-apreende-15-tonelada-de-pescado-irregular/"
+}
