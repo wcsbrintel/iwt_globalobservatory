@@ -1,6 +1,6 @@
 {
   "schema_version": "1.2",
-  "migration_status": "LIVE_GITHUB_DATA_1825_CASES",
+  "migration_status": "LIVE_GITHUB_DATA_1833_CASES",
   "source_site": {
     "name": "Observatório Global de Tráfico de Animais",
     "live_url": "https://wildlife-trafficking-dashboard.wcs-associa-6434.chatgpt.site",
@@ -10,7 +10,7 @@
   },
   "extracted_from_site_projection_at": "2026-09-22T00:00:00Z",
   "warning": "All 376 records use validated/source-reconciled case structures. PT/EN/ES fields, geodata, structured quantities and route safeguards are maintained. The 2026 sparse-country North Africa/Horn/Levant batch was ingested after full-base deduplication; source quantity discrepancies are preserved explicitly and routes are only rendered where documentary evidence supports them.",
-  "count": 1825,
+  "count": 1833,
   "reconstructed_at": "2026-09-22T08:12:00Z",
   "reconstruction_batches": [
     {
@@ -368,7 +368,7 @@
     "aggregate_flags_reviewed": true,
     "structured_quantities": true,
     "image_source_linkage_new_batch": true,
-    "updated_at": "2026-12-16T06:58:06Z",
+    "updated_at": "2026-12-16T07:07:51Z",
     "latest_ingestion_audit": "audits/2026-10-10-resume-59fd17b.json",
     "note": "Historical audit coverage remains 383 records; the linked latest ingestion audit covers the 28 additions, duplicate merge, date correction and whole-feed structural/UI validation.",
     "last_full_audit_at": "2026-10-10T11:32:58Z"
@@ -532,8 +532,8 @@
       "added_at": "2026-10-10T11:32:58Z"
     }
   ],
-  "updated_at": "2026-12-16T06:58:06Z",
-  "feed_updated_at": "2026-12-16T06:58:06Z",
+  "updated_at": "2026-12-16T07:07:51Z",
+  "feed_updated_at": "2026-12-16T07:07:51Z",
   "cases": [
     {
       "id": "2026-09-13__malkangiri-odisha",
@@ -154102,6 +154102,1391 @@
       "context_es": "[O] El 03/12/2026 medios italianos informaron de una inspección de los Carabinieri Forestales/Núcleo CITES en hotel de Villasimius. Encontraron 27 tortugas de *Testudo hermanni* y *Testudo marginata* en un recinto visible al paso de huéspedes. La autoridad calificó la exposición como aprovechamiento económico e impuso una multa de EUR 10.000 por falta del registro obligatorio. ANSA y RAI informan expresamente que los animales fueron incautados y entregados al centro de recuperación de Forestas. Las publicaciones describen una única inspección de días previos cuya fecha exacta no se divulgó. No se documentó venta, adquisición ilegal, comprador ni ruta. [I] La evaluación de VKM de 2024 sobre comercio de Testudinidae ilustra la diferencia entre riesgo poblacional, procedencia y autorización, sin establecer el origen de los animales. [T] *T. hermanni* es VU en la evaluación UICN global de 2024 (sustituye NT) y *T. marginata* es LC (2024). Ambas figuran en CITES II, distinto del Anexo A de la UE. Los 27 no se pueden desglosar por especie. Registro de explotación económica irregular, no de venta de animales confirmada.",
       "route_audit_note_es": "Referencia aproximada municipal; hotel no individualizado, sin ruta comprobada.",
       "references_text_es": "[O] https://www.ansa.it/canale_lifestyle/notizie/pets/2026/12/03/testuggini-in-un-hotel-senza-autorizzazione-multa-da-10mila-euro_912121d8-a177-4fd1-ad0e-4490f468bd51.html ; [O] https://www.rainews.it/tgr/sardegna/articoli/2026/12/molta-da-10mila-euro-per-le-tartarughe-in-albergo-19044869-7cdf-4a1f-81b6-68760ffbc876.html ; [O] https://www.unionesarda.it/news-sardegna/provincia-cagliari/tartarughe-detenute-in-hotel-a-villasimius-stangata-da-10mila-euro-ta6yfwgh?amp=1 ; [I] https://vkm.no/english/riskassessments/allpublications/internationaltradeintortoisesandtortoiseproductsimpactonwildpopulations.4.7b2efac418bcc35c66a19c8f.html ; [T] https://iucn-tftsg.org/wp-content/uploads/file/ChelonianConservationNews/Chelonian_Conservation_News.3.Dec2025.pdf ; [T] https://iucn-tftsg.org/wp-content/uploads/crm.10.checklist.atlas_.v10.2025.pdf ; [T] https://iucn-tftsg.org/cbftt/species-accounts/testudo-marginata-122/ ; [T] https://www.cms.int/sites/default/files/basic_page_documents/revised-appendices_cop15_e.pdf ; [T] https://www.getty.edu/vow/TGNFullDisplay?english=Y&find=&nation=&place=&subjectid=1047468",
+      "occurred_at": null,
+      "occurred_at_precision": "unknown"
+    },
+    {
+      "id": "tgh-2022-2023-us-florida-california-taiwan-turtle-trafficking",
+      "tgh_record_id": "TG-H-20261204-US-CA-TURTLE-EXPORT-PLEA-001",
+      "status": "VALIDATED",
+      "country": "Estados Unidos",
+      "country_code": "US",
+      "region": "Américas",
+      "event_date": "2022-01-14",
+      "event_end_date": "2023-12-12",
+      "event_date_precision": "range",
+      "publication_date": "2026-12-04",
+      "publication_date_precision": "day",
+      "date_role": "historical_period_publication_later",
+      "coordinates": {
+        "lat": 37.77493,
+        "lon": -122.41942
+      },
+      "coordinate_precision": "city_generalized",
+      "georeference_method": "documented_generalized_reference",
+      "is_exact_seizure_position": false,
+      "fauna_groups_aggregated": [
+        "Répteis"
+      ],
+      "modal_primary": "Comércio e exportação fraudulenta histórica",
+      "quantity_count": null,
+      "quantity_kind": "unknown",
+      "quantity_qualifier": "unknown",
+      "quantity_by_group": {},
+      "quantity_unassigned": 0,
+      "aggregate_operation": false,
+      "exclude_from_totals": true,
+      "trafficking_evidence_level": "JUDICIALLY_ADMITTED_HISTORICAL_TRADE_NO_NEW_SEIZURE",
+      "route_audit_status": "HISTORICAL_CONTEXT_ONLY",
+      "source_label": "US Department of Justice",
+      "source_url": "https://www.justice.gov/opa/pr/california-man-and-company-plead-guilty-trafficking-turtles",
+      "taxon_text": "1.732 loggerhead musk, 106 stripe-neck musk, 16 three-striped mud; nomes científicos condicionais",
+      "localization_schema_version": 1,
+      "case_context_status": "PT_EN_ES_OSINT_REVIEWED",
+      "source_reconciliation_status": "TG_H_PUBLICATION_AUDIT_2026_12_16",
+      "ingestion_batch": "TG-H-2026-12-16-REMAINING-USER_APPROVED",
+      "image_url": null,
+      "image_source_url": null,
+      "image_status": "NOT_VALIDATED",
+      "species_conservation_review": {
+        "review_date": "2026-12-16",
+        "records": [
+          {
+            "id": "TG-H-20261204-US-CA-TURTLE-EXPORT-PLEA-001",
+            "taxon": "Loggerhead musk turtle — *Sternotherus minor* provável",
+            "quantity": "1.732 HISTÓRICOS (2022–2023)",
+            "identification": "Nome comum DOJ; identificação científica por cruzamento vernacular",
+            "iucn": "LC (Brown et al. 2025) — condicional à identificação",
+            "iucn_source": "https://iucn-tftsg.org/wp-content/uploads/crm.10.checklist.atlas_.v10.2025.pdf",
+            "cites": "Apêndice II desde 2023, referência checklist 2025",
+            "cites_source": "https://iucn-tftsg.org/wp-content/uploads/crm.10.checklist.atlas_.v10.2025.pdf",
+            "cms": "Não listado nominalmente na versão vigente de 27/06/2026",
+            "cms_source": "https://www.cms.int/sites/default/files/basic_page_documents/revised-appendices_cop15_e.pdf",
+            "caveats": "Grupo vernacular de compras históricas admitidas; identificação científica condicional; não somar aos >2.000 alegados nem a tentativa de 292."
+          },
+          {
+            "id": "TG-H-20261204-US-CA-TURTLE-EXPORT-PLEA-001",
+            "taxon": "Stripe-neck musk turtle — *Sternotherus peltifer* provável",
+            "quantity": "106 HISTÓRICOS",
+            "identification": "Nome comum DOJ; laudo taxonômico não obtido",
+            "iucn": "DD (2025) — condicional à identificação",
+            "iucn_source": "https://iucn-tftsg.org/wp-content/uploads/crm.10.checklist.atlas_.v10.2025.pdf",
+            "cites": "Apêndice II desde 2023, referência checklist 2025",
+            "cites_source": "https://iucn-tftsg.org/wp-content/uploads/crm.10.checklist.atlas_.v10.2025.pdf",
+            "cms": "Não listado nominalmente na versão vigente de 27/06/2026",
+            "cms_source": "https://www.cms.int/sites/default/files/basic_page_documents/revised-appendices_cop15_e.pdf",
+            "caveats": "Grupo vernacular de compras históricas admitidas; identificação científica condicional; não somar aos >2.000 alegados nem a tentativa de 292."
+          },
+          {
+            "id": "TG-H-20261204-US-CA-TURTLE-EXPORT-PLEA-001",
+            "taxon": "Three-striped mud turtle — *Kinosternon baurii* provável",
+            "quantity": "16 HISTÓRICOS",
+            "identification": "Nome comum DOJ, identificação por hipótese",
+            "iucn": "NT (Johnston et al. 2025) — condicional à identificação",
+            "iucn_source": "https://iucn-tftsg.org/wp-content/uploads/crm.10.checklist.atlas_.v10.2025.pdf",
+            "cites": "Apêndice II desde 2023, referência checklist 2025",
+            "cites_source": "https://iucn-tftsg.org/wp-content/uploads/crm.10.checklist.atlas_.v10.2025.pdf",
+            "cms": "Não listado nominalmente na versão vigente de 27/06/2026",
+            "cms_source": "https://www.cms.int/sites/default/files/basic_page_documents/revised-appendices_cop15_e.pdf",
+            "caveats": "Grupo vernacular de compras históricas admitidas; identificação científica condicional; não somar aos >2.000 alegados nem a tentativa de 292."
+          }
+        ],
+        "policy": "Only substantiated identification; no inference of origin or status."
+      },
+      "context_references": [
+        {
+          "id": "O",
+          "type": "case_source",
+          "label": "[O]",
+          "url": "https://www.justice.gov/opa/pr/california-man-and-company-plead-guilty-trafficking-turtles"
+        },
+        {
+          "id": "O",
+          "type": "case_source",
+          "label": "[O]",
+          "url": "https://www.justice.gov/opa/pr/louisiana-man-detained-turtle-trafficking-charges"
+        },
+        {
+          "id": "O",
+          "type": "case_source",
+          "label": "[O]",
+          "url": "https://www.justice.gov/index.php/enrd/blog/environmental-crimes-bulletin-june-2026"
+        },
+        {
+          "id": "T",
+          "type": "technical_source",
+          "label": "[T]",
+          "url": "https://iucn-tftsg.org/wp-content/uploads/crm.10.checklist.atlas_.v10.2025.pdf"
+        },
+        {
+          "id": "T",
+          "type": "technical_source",
+          "label": "[T]",
+          "url": "https://www.geonames.org/5391959/san-francisco.html"
+        },
+        {
+          "id": "T",
+          "type": "technical_source",
+          "label": "[T]",
+          "url": "https://www.cms.int/sites/default/files/basic_page_documents/revised-appendices_cop15_e.pdf"
+        },
+        {
+          "id": "T",
+          "type": "technical_source",
+          "label": "[T]",
+          "url": "https://cites.org/eng/app/appendices.php"
+        }
+      ],
+      "context_evidence_audit": {
+        "review_date": "2026-12-16",
+        "categories_present": [
+          "O",
+          "T"
+        ],
+        "no_forced_references": true,
+        "no_route_inference": true,
+        "source_case_notes": "Manifesto com 1.825 caminhos e 273 arquivos pertinentes examinados (abril, dezembro, maio/2026, 2022–2023, fevereiro/2024 e termos correlatos). Nenhuma correspondência identificada; datas e quantidades com ressalvas.",
+        "canonical_manifest_count_before_publication": 1825,
+        "individual_records_reviewed": 273,
+        "trade_not_proven": false
+      },
+      "historical_event": true,
+      "related_tgh_ids": [
+        "TG-H-20260428-US-CA-TURTLE-INDICTMENT-001"
+      ],
+      "historical_subject_count": 1854,
+      "historical_attempted_count_not_summed": 292,
+      "title_pt": "Empresa admite esquema histórico de exportação ilegal de tartarugas à Taiwan",
+      "location_label_pt": "San Francisco (exportação histórica), Califórnia, EUA",
+      "fauna_label_pt": "Répteis",
+      "taxon_text_pt": "1.732 loggerhead musk, 106 stripe-neck musk, 16 three-striped mud; nomes científicos condicionais",
+      "modal_label_pt": "Comércio e exportação fraudulenta histórica",
+      "quantity_label_pt": "1.854 tartarugas históricas; nenhuma nova apreensão",
+      "quantity_note_pt": "1.854 compras admitidas em 2022–23, não um lote ou nova apreensão. Não somar >2.000 alegados nem a tentativa de 292.",
+      "geographic_note_pt": "Referência urbana de San Francisco, porto de exportação identificado, sem instalações específicas.",
+      "card_text_pt": "Empresa admite esquema histórico de exportação ilegal de tartarugas à Taiwan. 1.854 tartarugas históricas; nenhuma nova apreensão.",
+      "context_pt": "[O] O DOJ informou que em 04/12/2026 uma empresa e seu diretor admitiram ter adquirido 1.854 tartarugas coletadas ilegalmente na Flórida entre 14/01/2022 e 12/12/2023 e exportado os animais de San Francisco a Taiwan com documentação de reprodução em cativeiro falsa. O indiciamento de 28/04/2026 do fornecedor e o processo contra outro acusado fazem parte do mesmo esquema; mais de 2.000 são alegações da acusação, não um lote adicional. A tentativa de exportar 292 não deve ser somada. [T] DOJ informa inclusão dos grupos em CITES II desde fevereiro de 2023; nomes comuns cruzados com checklist 2025, identificação individual não periciada. Nenhuma apreensão de dezembro; os demais acusados não foram declarados culpados por esta confissão. Flórida → San Francisco → Taiwan, fluxo histórico comprovado; não desenhar remessa de dezembro de 2026. [T] Referências IUCN 2025, condicionais aos nomes científicos: *Sternotherus minor* LC, *Sternotherus peltifer* DD e *Kinosternon baurii* NT; os três CITES II, nenhum nominalmente listado CMS.",
+      "route_audit_note_pt": "Flórida → San Francisco → Taiwan, fluxo histórico comprovado; não desenhar remessa de dezembro de 2026.",
+      "references_text_pt": "[O] https://www.justice.gov/opa/pr/california-man-and-company-plead-guilty-trafficking-turtles ; [O] https://www.justice.gov/opa/pr/louisiana-man-detained-turtle-trafficking-charges ; [O] https://www.justice.gov/index.php/enrd/blog/environmental-crimes-bulletin-june-2026 ; [T] https://iucn-tftsg.org/wp-content/uploads/crm.10.checklist.atlas_.v10.2025.pdf ; [T] https://www.geonames.org/5391959/san-francisco.html ; [T] https://www.cms.int/sites/default/files/basic_page_documents/revised-appendices_cop15_e.pdf ; [T] https://cites.org/eng/app/appendices.php",
+      "title_en": "Company admits historical illegal turtle exports to Taiwan",
+      "location_label_en": "San Francisco (historical export), California, USA",
+      "fauna_label_en": "Reptiles",
+      "taxon_text_en": "1,732 loggerhead musk, 106 stripe-neck musk, 16 three-striped mud; scientific IDs conditional",
+      "modal_label_en": "Historical illegal trade and fraudulent export",
+      "quantity_label_en": "1,854 historical turtles; no new seizure",
+      "quantity_note_en": "1,854 admitted purchases in 2022–23, not one shipment or new seizure. Do not add >2,000 alleged or the attempted 292.",
+      "geographic_note_en": "San Francisco city reference, identified export city, no specific facility.",
+      "card_text_en": "Company admits historical illegal turtle exports to Taiwan. 1,854 historical turtles; no new seizure.",
+      "context_en": "[O] DOJ reported that on 4 December 2026 a company and its executive admitted obtaining 1,854 illegally collected Florida turtles between 14 January 2022 and 12 December 2023 and exporting them from San Francisco to Taiwan using false captive-breeding declarations. The supplier's 28 April 2026 indictment and proceedings against another defendant concern the same scheme; the alleged >2,000 is not a second lot. Do not add the attempted 292. [T] DOJ reports Appendix II listing of the groups since February 2023; the 2025 checklist supports vernacular cross-references, not individual identification. No new December seizure; the plea does not establish guilt of other defendants. Florida → San Francisco → Taiwan, documented historical flow; not a December 2026 shipment. [T] Conditional 2025 IUCN references: *Sternotherus minor* LC, *Sternotherus peltifer* DD and *Kinosternon baurii* NT; all CITES II, none named in CMS.",
+      "route_audit_note_en": "Florida → San Francisco → Taiwan, documented historical flow; not a December 2026 shipment.",
+      "references_text_en": "[O] https://www.justice.gov/opa/pr/california-man-and-company-plead-guilty-trafficking-turtles ; [O] https://www.justice.gov/opa/pr/louisiana-man-detained-turtle-trafficking-charges ; [O] https://www.justice.gov/index.php/enrd/blog/environmental-crimes-bulletin-june-2026 ; [T] https://iucn-tftsg.org/wp-content/uploads/crm.10.checklist.atlas_.v10.2025.pdf ; [T] https://www.geonames.org/5391959/san-francisco.html ; [T] https://www.cms.int/sites/default/files/basic_page_documents/revised-appendices_cop15_e.pdf ; [T] https://cites.org/eng/app/appendices.php",
+      "title_es": "Empresa admite esquema histórico de exportaciones ilícitas de tortugas a Taiwán",
+      "location_label_es": "San Francisco (exportación histórica), California, EE. UU.",
+      "fauna_label_es": "Reptiles",
+      "taxon_text_es": "1.732 loggerhead musk, 106 stripe-neck musk, 16 three-striped mud; identificación científica condicional",
+      "modal_label_es": "Comercio y exportación fraudulenta histórica",
+      "quantity_label_es": "1.854 tortugas históricas; ninguna nueva incautación",
+      "quantity_note_es": "1.854 compras admitidas en 2022–23, no un envío único ni nueva incautación. No sumar >2.000 alegadas ni el intento de 292.",
+      "geographic_note_es": "Referencia urbana de San Francisco, ciudad de exportación identificada, sin instalación específica.",
+      "card_text_es": "Empresa admite esquema histórico de exportaciones ilícitas de tortugas a Taiwán. 1.854 tortugas históricas; ninguna nueva incautación.",
+      "context_es": "[O] El DOJ informó que el 04/12/2026 una empresa y su director admitieron adquirir 1.854 tortugas extraídas ilegalmente de Florida entre 14/01/2022 y 12/12/2023 y exportarlas de San Francisco a Taiwán con falsas declaraciones de cría en cautiverio. La acusación del proveedor del 28/04/2026 y el proceso de otro acusado pertenecen al mismo esquema; las más de 2.000 alegadas no son otro lote. No sumar el intento de 292. [T] DOJ informa inclusión de los grupos en CITES II desde febrero de 2023; la lista de 2025 orienta nombres vernáculos, no identificación individual. Sin incautación de diciembre; la admisión no determina culpabilidad de otros acusados. Florida → San Francisco → Taiwán, flujo histórico documentado; no envío de diciembre de 2026. [T] Referencias UICN 2025 condicionales: *Sternotherus minor* LC, *Sternotherus peltifer* DD y *Kinosternon baurii* NT; los tres CITES II, ninguno listado nominalmente en CMS.",
+      "route_audit_note_es": "Florida → San Francisco → Taiwán, flujo histórico documentado; no envío de diciembre de 2026.",
+      "references_text_es": "[O] https://www.justice.gov/opa/pr/california-man-and-company-plead-guilty-trafficking-turtles ; [O] https://www.justice.gov/opa/pr/louisiana-man-detained-turtle-trafficking-charges ; [O] https://www.justice.gov/index.php/enrd/blog/environmental-crimes-bulletin-june-2026 ; [T] https://iucn-tftsg.org/wp-content/uploads/crm.10.checklist.atlas_.v10.2025.pdf ; [T] https://www.geonames.org/5391959/san-francisco.html ; [T] https://www.cms.int/sites/default/files/basic_page_documents/revised-appendices_cop15_e.pdf ; [T] https://cites.org/eng/app/appendices.php",
+      "occurred_at": "2022-01-14T00:00:00Z",
+      "occurred_at_precision": "range"
+    },
+    {
+      "id": "tgh-20230613-zw-harare-9670g-ivory",
+      "tgh_record_id": "TG-H-20261201-ZW-SUPREME-IVORY9670G-APPEAL-001",
+      "status": "VALIDATED",
+      "country": "Zimbábue",
+      "country_code": "ZW",
+      "region": "África",
+      "event_date": "2023-06-13",
+      "event_end_date": null,
+      "event_date_precision": "day",
+      "publication_date": "2026-12-01",
+      "publication_date_precision": "day",
+      "date_role": "event_and_later_publication",
+      "coordinates": {
+        "lat": -17.803225,
+        "lon": 31.027052
+      },
+      "coordinate_precision": "city_generalized",
+      "georeference_method": "documented_generalized_reference",
+      "is_exact_seizure_position": false,
+      "fauna_groups_aggregated": [
+        "Mamíferos"
+      ],
+      "modal_primary": "Posse ilícita de marfim; busca de compradores alegada",
+      "quantity_count": null,
+      "quantity_kind": "product_mass_kg",
+      "quantity_qualifier": "exact",
+      "quantity_by_group": {},
+      "quantity_unassigned": 0,
+      "aggregate_operation": false,
+      "exclude_from_totals": true,
+      "trafficking_evidence_level": "ILLEGAL_IVORY_POSSESSION_CONVICTED_ALLEGED_SEARCH_FOR_BUYERS",
+      "route_audit_status": "NO_UNVERIFIED_ROUTE",
+      "source_label": "NewZimbabwe (decisão judicial)",
+      "source_url": "https://www.newzimbabwe.com/supreme-court-upholds-convicts-nine-year-jail-term-over-9-67kg-ivory-possession/",
+      "taxon_text": "Marfim de elefante, espécie e população não confirmadas",
+      "localization_schema_version": 1,
+      "case_context_status": "PT_EN_ES_OSINT_REVIEWED",
+      "source_reconciliation_status": "TG_H_PUBLICATION_AUDIT_2026_12_16",
+      "ingestion_batch": "TG-H-2026-12-16-REMAINING-USER_APPROVED",
+      "image_url": null,
+      "image_source_url": null,
+      "image_status": "NOT_VALIDATED",
+      "species_conservation_review": {
+        "review_date": "2026-12-16",
+        "records": [
+          {
+            "id": "TG-H-20261201-ZW-SUPREME-IVORY9670G-APPEAL-001",
+            "taxon": "Marfim de elefante — espécie e população não confirmadas",
+            "quantity": "62 peças, 9,67 kg em 13/06/2023",
+            "identification": "Não informado táxon ou origem do lote",
+            "iucn": "Indeterminável por espécie; nenhuma atribuição de categoria ao material",
+            "iucn_source": "https://iucn.org/news/species/202103/african-elephant-species-now-endangered-and-critically-endangered-iucn-red-list?language=en",
+            "cites": "Indeterminável por população (CITES I/II com anotações conforme táxon e população)",
+            "cites_source": "https://cites.org/eng/prog/terrestrial_fauna/elephants",
+            "cms": "Indeterminável para o material",
+            "cms_source": "https://www.cms.int/sites/default/files/basic_page_documents/revised-appendices_cop15_e.pdf",
+            "caveats": "62 peças compõem o peso; nenhuma apreensão nova em 2026. Local de apreensão não prova origem biológica."
+          }
+        ],
+        "policy": "Only substantiated identification; no inference of origin or status."
+      },
+      "context_references": [
+        {
+          "id": "O",
+          "type": "case_source",
+          "label": "[O]",
+          "url": "https://www.newzimbabwe.com/supreme-court-upholds-convicts-nine-year-jail-term-over-9-67kg-ivory-possession/"
+        },
+        {
+          "id": "T",
+          "type": "technical_source",
+          "label": "[T]",
+          "url": "https://ungegn.un.org/dashboard/cities/details?id=34"
+        },
+        {
+          "id": "T",
+          "type": "technical_source",
+          "label": "[T]",
+          "url": "https://cites.org/eng/prog/terrestrial_fauna/elephants"
+        },
+        {
+          "id": "T",
+          "type": "technical_source",
+          "label": "[T]",
+          "url": "https://www.cms.int/sites/default/files/basic_page_documents/revised-appendices_cop15_e.pdf"
+        },
+        {
+          "id": "T",
+          "type": "technical_source",
+          "label": "[T]",
+          "url": "https://cites.org/eng/app/appendices.php"
+        }
+      ],
+      "context_evidence_audit": {
+        "review_date": "2026-12-16",
+        "categories_present": [
+          "O",
+          "T"
+        ],
+        "no_forced_references": true,
+        "no_route_inference": true,
+        "source_case_notes": "Manifesto com 1.825 caminhos e 273 arquivos pertinentes examinados (abril, dezembro, maio/2026, 2022–2023, fevereiro/2024 e termos correlatos). Nenhuma correspondência identificada; datas e quantidades com ressalvas.",
+        "canonical_manifest_count_before_publication": 1825,
+        "individual_records_reviewed": 273,
+        "trade_not_proven": true
+      },
+      "historical_event": true,
+      "quantity_mass_kg": 9.67,
+      "quantity_parts_count": 62,
+      "title_pt": "Apreensão histórica de 62 peças de marfim em Harare e apelação rejeitada",
+      "location_label_pt": "Harare, Zimbábue",
+      "fauna_label_pt": "Mamíferos",
+      "taxon_text_pt": "Marfim de elefante, espécie e população não confirmadas",
+      "modal_label_pt": "Posse ilícita de marfim; busca de compradores alegada",
+      "quantity_label_pt": "9,67 kg de marfim (62 peças) em 2023",
+      "quantity_note_pt": "62 peças compõem o peso; nenhuma apreensão nova em 2026.",
+      "geographic_note_pt": "Referência urbana UNGEGN; não ponto exato da abordagem.",
+      "card_text_pt": "Apreensão histórica de 62 peças de marfim em Harare e apelação rejeitada. 9,67 kg de marfim (62 peças) em 2023.",
+      "context_pt": "[O] Segundo reportagem de 01/12/2026 sobre decisão da Suprema Corte, a polícia apreendeu 62 peças de marfim somando 9,67 kg em veículo em Harare, em 13/06/2023, após informação de que dois homens procuravam compradores. A condenação por posse ilícita foi mantida; não houve nova apreensão em 2026 nem venda comprovada. [T] A espécie e população de origem não foram identificadas; não atribuir apêndice individual ou número de elefantes. A data é a do flagrante histórico, distinta da notícia da apelação. ",
+      "route_audit_note_pt": "Nenhuma rota documentada.",
+      "references_text_pt": "[O] https://www.newzimbabwe.com/supreme-court-upholds-convicts-nine-year-jail-term-over-9-67kg-ivory-possession/ ; [T] https://ungegn.un.org/dashboard/cities/details?id=34 ; [T] https://cites.org/eng/prog/terrestrial_fauna/elephants ; [T] https://www.cms.int/sites/default/files/basic_page_documents/revised-appendices_cop15_e.pdf ; [T] https://cites.org/eng/app/appendices.php",
+      "title_en": "Historical seizure of 62 ivory pieces in Harare and dismissed appeal",
+      "location_label_en": "Harare, Zimbabwe",
+      "fauna_label_en": "Mammals",
+      "taxon_text_en": "Elephant ivory, species and population unconfirmed",
+      "modal_label_en": "Illegal ivory possession; alleged search for buyers",
+      "quantity_label_en": "9.67 kg of ivory (62 pieces) in 2023",
+      "quantity_note_en": "62 pieces comprise this weight; no new seizure in 2026.",
+      "geographic_note_en": "UNGEGN city reference, not the exact interception point.",
+      "card_text_en": "Historical seizure of 62 ivory pieces in Harare and dismissed appeal. 9.67 kg of ivory (62 pieces) in 2023.",
+      "context_en": "[O] A 1 December 2026 report on the Supreme Court ruling states that police recovered 62 ivory pieces weighing 9.67 kg from a vehicle in Harare on 13 June 2023, after information that two men were seeking buyers. The unlawful-possession conviction was upheld; no new seizure in 2026 or completed sale was established. [T] Species and origin population are unknown; do not assign an individual Appendix or number of elephants. The date is the historical seizure, not the appeal report. ",
+      "route_audit_note_en": "No documented route.",
+      "references_text_en": "[O] https://www.newzimbabwe.com/supreme-court-upholds-convicts-nine-year-jail-term-over-9-67kg-ivory-possession/ ; [T] https://ungegn.un.org/dashboard/cities/details?id=34 ; [T] https://cites.org/eng/prog/terrestrial_fauna/elephants ; [T] https://www.cms.int/sites/default/files/basic_page_documents/revised-appendices_cop15_e.pdf ; [T] https://cites.org/eng/app/appendices.php",
+      "title_es": "Incautación histórica de 62 piezas de marfil en Harare y apelación rechazada",
+      "location_label_es": "Harare, Zimbabue",
+      "fauna_label_es": "Mamíferos",
+      "taxon_text_es": "Marfil de elefante, especie y población no confirmadas",
+      "modal_label_es": "Posesión ilícita de marfil; presunta búsqueda de compradores",
+      "quantity_label_es": "9,67 kg de marfil (62 piezas) en 2023",
+      "quantity_note_es": "62 piezas componen el peso; sin nueva incautación en 2026.",
+      "geographic_note_es": "Referencia urbana UNGEGN, no punto exacto de intervención.",
+      "card_text_es": "Incautación histórica de 62 piezas de marfil en Harare y apelación rechazada. 9,67 kg de marfil (62 piezas) en 2023.",
+      "context_es": "[O] Según noticia del 01/12/2026 sobre fallo de la Corte Suprema, la policía recuperó 62 piezas de marfil de 9,67 kg en un vehículo en Harare el 13/06/2023, tras información de que dos hombres buscaban compradores. Se mantuvo la condena por posesión ilícita; sin nueva incautación en 2026 ni venta acreditada. [T] No se identificaron especie ni población de origen; no asignar apéndice individual ni número de elefantes. Fecha del hecho histórico, no de la noticia de apelación. ",
+      "route_audit_note_es": "Sin ruta documentada.",
+      "references_text_es": "[O] https://www.newzimbabwe.com/supreme-court-upholds-convicts-nine-year-jail-term-over-9-67kg-ivory-possession/ ; [T] https://ungegn.un.org/dashboard/cities/details?id=34 ; [T] https://cites.org/eng/prog/terrestrial_fauna/elephants ; [T] https://www.cms.int/sites/default/files/basic_page_documents/revised-appendices_cop15_e.pdf ; [T] https://cites.org/eng/app/appendices.php",
+      "occurred_at": "2023-06-13T00:00:00Z",
+      "occurred_at_precision": "day"
+    },
+    {
+      "id": "tgh-20240214-au-kakadu-crocodile-eggs",
+      "tgh_record_id": "TG-H-20261207-OC-AU-NT-KAKADU-CROC-EGGS-COURT-001",
+      "status": "VALIDATED",
+      "country": "Austrália",
+      "country_code": "AU",
+      "region": "Oceania",
+      "event_date": "2024-02-14",
+      "event_end_date": null,
+      "event_date_precision": "day",
+      "publication_date": "2026-12-07",
+      "publication_date_precision": "day",
+      "date_role": "event_and_later_publication",
+      "coordinates": {
+        "lat": -13.010833,
+        "lon": 132.519167
+      },
+      "coordinate_precision": "protected_area_generalized",
+      "georeference_method": "documented_generalized_reference",
+      "is_exact_seizure_position": false,
+      "fauna_groups_aggregated": [
+        "Répteis"
+      ],
+      "modal_primary": "Coleta ilegal para cadeia de criadouro",
+      "quantity_count": null,
+      "quantity_kind": "eggs",
+      "quantity_qualifier": "unknown",
+      "quantity_by_group": {},
+      "quantity_unassigned": 0,
+      "aggregate_operation": false,
+      "exclude_from_totals": true,
+      "trafficking_evidence_level": "JUDICIALLY_CONFIRMED_HISTORICAL_ILLEGAL_TAKE_FOR_FARM",
+      "route_audit_status": "HISTORICAL_CONTEXT_ONLY",
+      "source_label": "AAP / ABC News",
+      "source_url": "https://aapnews.aap.com.au/news/park-ban-for-men-who-admitted-stealing-croc-eggs",
+      "taxon_text": "Ovos de Crocodylus porosus",
+      "localization_schema_version": 1,
+      "case_context_status": "PT_EN_ES_OSINT_REVIEWED",
+      "source_reconciliation_status": "TG_H_PUBLICATION_AUDIT_2026_12_16",
+      "ingestion_batch": "TG-H-2026-12-16-REMAINING-USER_APPROVED",
+      "image_url": null,
+      "image_source_url": null,
+      "image_status": "NOT_VALIDATED",
+      "species_conservation_review": {
+        "review_date": "2026-12-16",
+        "records": [
+          {
+            "id": "TG-H-20261207-OC-AU-NT-KAKADU-CROC-EGGS-COURT-001",
+            "taxon": "Crocodilo de água salgada — *Crocodylus porosus*",
+            "quantity": "77 ovos historicamente vinculados a Kakadu de 186 DNA-testados; 973 ovos apreendidos historicamente em criadouro",
+            "identification": "Identificação por espécie explícita em cobertura ABC; coleta original 14/02/2024",
+            "iucn": "LC — IUCN global (avaliado 14/11/2019, publicado 2021)",
+            "iucn_source": "https://doi.org/10.2305/IUCN.UK.2021-2.RLTS.T5668A268788998.en",
+            "cites": "Apêndice II para população australiana; outras populações em I, com exceções específicas",
+            "cites_source": "https://www.legislation.gov.au/F2006B11595/2025-02-07/2025-02-07/text/original/epub/OEBPS/document_1/document_1.html",
+            "cms": "Apêndice II desde 1979",
+            "cms_source": "https://www.cms.int/species/crocodylus-porosus",
+            "caveats": "NÃO imputar 973+186+77 ovos como quantidades independentes. 0 novos ovos apreendidos em 01–10/12. IUCN LC não elimina proteção especial do Parque Kakadu."
+          }
+        ],
+        "policy": "Only substantiated identification; no inference of origin or status."
+      },
+      "context_references": [
+        {
+          "id": "O",
+          "type": "case_source",
+          "label": "[O]",
+          "url": "https://aapnews.aap.com.au/news/park-ban-for-men-who-admitted-stealing-croc-eggs"
+        },
+        {
+          "id": "O",
+          "type": "case_source",
+          "label": "[O]",
+          "url": "https://www.abc.net.au/news/2026-12-04/seb-robinson-outback-wrangler-plead-guilty-croc-egg-theft-kakadu/107447488"
+        },
+        {
+          "id": "O",
+          "type": "case_source",
+          "label": "[O]",
+          "url": "https://aapnews.aap.com.au/news/stolen-kakadu-croc-eggs-found-on-louis-vuitton-farm"
+        },
+        {
+          "id": "T",
+          "type": "technical_source",
+          "label": "[T]",
+          "url": "https://whc.unesco.org/en/list/0147/maps/"
+        },
+        {
+          "id": "T",
+          "type": "technical_source",
+          "label": "[T]",
+          "url": "https://www.cms.int/species/crocodylus-porosus"
+        },
+        {
+          "id": "T",
+          "type": "technical_source",
+          "label": "[T]",
+          "url": "https://www.legislation.gov.au/F2006B11595/2025-02-07/2025-02-07/text/original/epub/OEBPS/document_1/document_1.html"
+        },
+        {
+          "id": "T",
+          "type": "technical_source",
+          "label": "[T]",
+          "url": "https://iucncsg.org/wp-content/uploads/2026/07/Crocodylus-porosus-Red-List.pdf"
+        },
+        {
+          "id": "T",
+          "type": "technical_source",
+          "label": "[T]",
+          "url": "https://www.cms.int/sites/default/files/basic_page_documents/revised-appendices_cop15_e.pdf"
+        },
+        {
+          "id": "T",
+          "type": "technical_source",
+          "label": "[T]",
+          "url": "https://cites.org/eng/app/appendices.php"
+        }
+      ],
+      "context_evidence_audit": {
+        "review_date": "2026-12-16",
+        "categories_present": [
+          "O",
+          "T"
+        ],
+        "no_forced_references": true,
+        "no_route_inference": true,
+        "source_case_notes": "Manifesto com 1.825 caminhos e 273 arquivos pertinentes examinados (abril, dezembro, maio/2026, 2022–2023, fevereiro/2024 e termos correlatos). Nenhuma correspondência identificada; datas e quantidades com ressalvas.",
+        "canonical_manifest_count_before_publication": 1825,
+        "individual_records_reviewed": 273,
+        "trade_not_proven": false
+      },
+      "historical_event": true,
+      "historical_linked_eggs": 77,
+      "historical_dna_tested_eggs": 186,
+      "historical_eggs_seized_at_farm": 973,
+      "title_pt": "Coleta ilegal de ovos de crocodilo em Kakadu em 2024; condenações em 2026",
+      "location_label_pt": "Parque Nacional Kakadu, Território do Norte, Austrália",
+      "fauna_label_pt": "Répteis",
+      "taxon_text_pt": "Ovos de *Crocodylus porosus*",
+      "modal_label_pt": "Coleta ilegal para cadeia de criadouro",
+      "quantity_label_pt": "77 ovos vinculados geneticamente a Kakadu; históricos",
+      "quantity_note_pt": "77 dentro de 186 testados, dentro de 973 apreendidos historicamente; não somar nem contar como indivíduos.",
+      "geographic_note_pt": "Referência UNESCO do parque, não ninhos nem local específico de retirada.",
+      "card_text_pt": "Coleta ilegal de ovos de crocodilo em Kakadu em 2024; condenações em 2026. 77 ovos vinculados geneticamente a Kakadu; históricos.",
+      "context_pt": "[O] Em 07/12/2026, tribunal em Darwin condenou dois acusados que admitiram retirar e deslocar ovos de crocodilo-de-água-salgada do Parque Nacional Kakadu. O fato ocorreu em fevereiro de 2024, quando uma equipe usou helicóptero e forneceu ovos a um criadouro; na investigação, 973 ovos foram apreendidos no estabelecimento, 186 testados por DNA e 77 atribuídos ao parque. As condenações envolveram obrigações de bom comportamento e proibição de entrada ou sobrevoo de Kakadu; processos de outros dois investigados continuam. O vínculo comercial refere-se à cadeia de fornecimento de 2024, não a comércio em dezembro. [I] A retirada de fauna em reserva federal envolve restrições especiais, inclusive direitos e importância cultural para proprietários tradicionais. [T] *Crocodylus porosus* é LC global (IUCN, avaliação 2019 publicada em 2021); a população australiana figura no Apêndice II da CITES, enquanto outras populações podem estar no I; CMS Apêndice II desde 1979. Não contabilizar ovos históricos como nova apreensão. Entrega histórica a Coolibah Crocodile Farm, sem nova rota em 2026; não georreferenciar instalações ou ninhos.",
+      "route_audit_note_pt": "Entrega histórica a Coolibah Crocodile Farm, sem nova rota em 2026; não georreferenciar instalações ou ninhos.",
+      "references_text_pt": "[O] https://aapnews.aap.com.au/news/park-ban-for-men-who-admitted-stealing-croc-eggs ; [O] https://www.abc.net.au/news/2026-12-04/seb-robinson-outback-wrangler-plead-guilty-croc-egg-theft-kakadu/107447488 ; [O] https://aapnews.aap.com.au/news/stolen-kakadu-croc-eggs-found-on-louis-vuitton-farm ; [T] https://whc.unesco.org/en/list/0147/maps/ ; [T] https://www.cms.int/species/crocodylus-porosus ; [T] https://www.legislation.gov.au/F2006B11595/2025-02-07/2025-02-07/text/original/epub/OEBPS/document_1/document_1.html ; [T] https://iucncsg.org/wp-content/uploads/2026/07/Crocodylus-porosus-Red-List.pdf ; [T] https://www.cms.int/sites/default/files/basic_page_documents/revised-appendices_cop15_e.pdf ; [T] https://cites.org/eng/app/appendices.php",
+      "title_en": "Illegal collection of crocodile eggs in Kakadu in 2024; convictions in 2026",
+      "location_label_en": "Kakadu National Park, Northern Territory, Australia",
+      "fauna_label_en": "Reptiles",
+      "taxon_text_en": "*Crocodylus porosus* eggs",
+      "modal_label_en": "Illegal collection for captive-farm supply",
+      "quantity_label_en": "77 eggs genetically linked to Kakadu; historical",
+      "quantity_note_en": "77 within 186 tested, within 973 historically seized; do not add or count as individuals.",
+      "geographic_note_en": "UNESCO park reference, not nests or specific collection sites.",
+      "card_text_en": "Illegal collection of crocodile eggs in Kakadu in 2024; convictions in 2026. 77 eggs genetically linked to Kakadu; historical.",
+      "context_en": "[O] On 7 December 2026, a Darwin court sentenced two defendants who admitted unlawfully collecting and moving saltwater crocodile eggs from Kakadu National Park. The ORIGINAL collection occurred in February 2024, using a helicopter to supply a crocodile farm. Authorities historically seized 973 eggs at the farm, tested 186, and genetically linked 77 of those to Kakadu. The two were placed on good-behaviour bonds and barred from the park; two other defendants' proceedings remain pending. This is a December judicial milestone, not a new seizure or sale. [I] Removing protected wildlife from a Commonwealth national park also harms its Traditional Owners' cultural interests. [T] *Crocodylus porosus* is IUCN LC globally (assessed 2019, published 2021), the Australian population is CITES Appendix II (other populations may be Appendix I), and the species is CMS Appendix II. Historical counts must not increase December totals. Historical delivery to Coolibah Crocodile Farm, no new 2026 route; no facility or nest georeferencing.",
+      "route_audit_note_en": "Historical delivery to Coolibah Crocodile Farm, no new 2026 route; no facility or nest georeferencing.",
+      "references_text_en": "[O] https://aapnews.aap.com.au/news/park-ban-for-men-who-admitted-stealing-croc-eggs ; [O] https://www.abc.net.au/news/2026-12-04/seb-robinson-outback-wrangler-plead-guilty-croc-egg-theft-kakadu/107447488 ; [O] https://aapnews.aap.com.au/news/stolen-kakadu-croc-eggs-found-on-louis-vuitton-farm ; [T] https://whc.unesco.org/en/list/0147/maps/ ; [T] https://www.cms.int/species/crocodylus-porosus ; [T] https://www.legislation.gov.au/F2006B11595/2025-02-07/2025-02-07/text/original/epub/OEBPS/document_1/document_1.html ; [T] https://iucncsg.org/wp-content/uploads/2026/07/Crocodylus-porosus-Red-List.pdf ; [T] https://www.cms.int/sites/default/files/basic_page_documents/revised-appendices_cop15_e.pdf ; [T] https://cites.org/eng/app/appendices.php",
+      "title_es": "Extracción ilegal de huevos de cocodrilo en Kakadu en 2024; condenas en 2026",
+      "location_label_es": "Parque Nacional Kakadu, Territorio del Norte, Australia",
+      "fauna_label_es": "Reptiles",
+      "taxon_text_es": "Huevos de *Crocodylus porosus*",
+      "modal_label_es": "Extracción ilícita para abastecimiento de criadero",
+      "quantity_label_es": "77 huevos vinculados genéticamente a Kakadu; históricos",
+      "quantity_note_es": "77 dentro de 186 analizados, dentro de 973 incautados históricamente; no sumar ni contar como individuos.",
+      "geographic_note_es": "Referencia UNESCO del parque, no nidos ni lugares específicos de extracción.",
+      "card_text_es": "Extracción ilegal de huevos de cocodrilo en Kakadu en 2024; condenas en 2026. 77 huevos vinculados genéticamente a Kakadu; históricos.",
+      "context_es": "[O] El 7 de diciembre de 2026 un tribunal de Darwin condenó a dos personas que admitieron extraer ilegalmente huevos de cocodrilo marino del Parque Nacional Kakadu. La recolección ORIGINAL fue en febrero de 2024, mediante helicóptero para abastecer un criadero. En la investigación se confiscaron 973 huevos, se analizaron 186 y 77 fueron atribuidos genéticamente a Kakadu. Los condenados recibieron obligaciones de buena conducta y prohibición de acceso al parque; otras dos causas siguen pendientes. Es un hito judicial de diciembre, no un decomiso nuevo. [I] La extracción en el parque afecta también a sus propietarios tradicionales. [T] *Crocodylus porosus*: UICN global LC (2019/2021), CITES II para la población australiana (otras pueden ser I), CMS II desde 1979. Las cifras históricas no se suman al mes. Entrega histórica a Coolibah Crocodile Farm, sin nueva ruta de 2026; no georreferenciar instalaciones ni nidos.",
+      "route_audit_note_es": "Entrega histórica a Coolibah Crocodile Farm, sin nueva ruta de 2026; no georreferenciar instalaciones ni nidos.",
+      "references_text_es": "[O] https://aapnews.aap.com.au/news/park-ban-for-men-who-admitted-stealing-croc-eggs ; [O] https://www.abc.net.au/news/2026-12-04/seb-robinson-outback-wrangler-plead-guilty-croc-egg-theft-kakadu/107447488 ; [O] https://aapnews.aap.com.au/news/stolen-kakadu-croc-eggs-found-on-louis-vuitton-farm ; [T] https://whc.unesco.org/en/list/0147/maps/ ; [T] https://www.cms.int/species/crocodylus-porosus ; [T] https://www.legislation.gov.au/F2006B11595/2025-02-07/2025-02-07/text/original/epub/OEBPS/document_1/document_1.html ; [T] https://iucncsg.org/wp-content/uploads/2026/07/Crocodylus-porosus-Red-List.pdf ; [T] https://www.cms.int/sites/default/files/basic_page_documents/revised-appendices_cop15_e.pdf ; [T] https://cites.org/eng/app/appendices.php",
+      "occurred_at": "2024-02-14T00:00:00Z",
+      "occurred_at_precision": "day"
+    },
+    {
+      "id": "tgh-20260420-co-jamundi-two-ocelots",
+      "tgh_record_id": "TG-H-20260420-CO-VALLE-JAMUNDI-2-OCELOTS-001",
+      "status": "VALIDATED",
+      "country": "Colômbia",
+      "country_code": "CO",
+      "region": "Américas",
+      "event_date": null,
+      "event_end_date": null,
+      "event_date_precision": "unknown",
+      "publication_date": "2026-04-20",
+      "publication_date_precision": "day",
+      "date_role": "publication_only_event_day_unconfirmed",
+      "coordinates": {
+        "lat": 3.258751,
+        "lon": -76.538472
+      },
+      "coordinate_precision": "municipality_generalized",
+      "georeference_method": "documented_generalized_reference",
+      "is_exact_seizure_position": false,
+      "fauna_groups_aggregated": [
+        "Mamíferos"
+      ],
+      "modal_primary": "Cativeiro irregular; oferta digital alegada",
+      "quantity_count": 2,
+      "quantity_kind": "animals",
+      "quantity_qualifier": "exact",
+      "quantity_by_group": {
+        "Mamíferos": 2
+      },
+      "quantity_unassigned": 0,
+      "aggregate_operation": false,
+      "exclude_from_totals": true,
+      "trafficking_evidence_level": "WILDLIFE_RECOVERY_AND_ALLEGED_ONLINE_OFFER",
+      "route_audit_status": "NO_UNVERIFIED_ROUTE",
+      "source_label": "CVC / Noticias RCN",
+      "source_url": "https://www.cvc.gov.co/rescatadas-dos-ocelotes-hembras-en-jamundi",
+      "taxon_text": "Duas fêmeas adultas de Leopardus pardalis",
+      "localization_schema_version": 1,
+      "case_context_status": "PT_EN_ES_OSINT_REVIEWED",
+      "source_reconciliation_status": "TG_H_PUBLICATION_AUDIT_2026_12_16",
+      "ingestion_batch": "TG-H-2026-12-16-REMAINING-USER_APPROVED",
+      "image_url": null,
+      "image_source_url": null,
+      "image_status": "NOT_VALIDATED",
+      "species_conservation_review": {
+        "review_date": "2026-12-16",
+        "records": [
+          {
+            "id": "TG-H-20260420-CO-VALLE-JAMUNDI-2-OCELOTS-001",
+            "taxon": "Jaguatirica / ocelote — *Leopardus pardalis*",
+            "quantity": "2 fêmeas adultas",
+            "identification": "Espécie e sexo confirmados pela CVC, corrigindo notícia posterior",
+            "iucn": "LC — IUCN global",
+            "iucn_source": "https://www.gov.br/icmbio/pt-br/assuntos/biodiversidade/pan/pan-grandes-felinos/1-ciclo/produtos/2023-pan-grandes-felinos-acao_3-7_manual_identificacao_partes_de_felinos_capa.pdf",
+            "cites": "Apêndice I",
+            "cites_source": "https://cites.org/sites/default/files/eng/com/ac-pc/ac31-pc25/E-AC31-41-01-PC25-39-01.pdf",
+            "cms": "Não listado nominalmente na versão vigente de 27/06/2026",
+            "cms_source": "https://www.cms.int/sites/default/files/basic_page_documents/revised-appendices_cop15_e.pdf",
+            "caveats": "IUCN LC não significa venda legal; indício de comércio digital exclusivo da reportagem RCN, sem fonte primária. CITES I consistente."
+          }
+        ],
+        "policy": "Only substantiated identification; no inference of origin or status."
+      },
+      "context_references": [
+        {
+          "id": "O",
+          "type": "case_source",
+          "label": "[O]",
+          "url": "https://www.cvc.gov.co/rescatadas-dos-ocelotes-hembras-en-jamundi"
+        },
+        {
+          "id": "O",
+          "type": "case_source",
+          "label": "[O]",
+          "url": "https://www.noticiasrcn.com/colombia/cayo-red-que-tenia-varios-ocelotes-encerrados-en-una-vivienda-en-jamundi-1016560"
+        },
+        {
+          "id": "O",
+          "type": "case_source",
+          "label": "[O]",
+          "url": "https://www.elpais.com.co/judicial/video-detienen-a-mujer-en-jamundi-tras-hallazgo-de-dos-ocelotes-en-cautiverio-en-finca-equina-2028.html"
+        },
+        {
+          "id": "T",
+          "type": "technical_source",
+          "label": "[T]",
+          "url": "https://www.gov.br/icmbio/pt-br/assuntos/biodiversidade/pan/pan-grandes-felinos/1-ciclo/produtos/2023-pan-grandes-felinos-acao_3-7_manual_identificacao_partes_de_felinos_capa.pdf"
+        },
+        {
+          "id": "T",
+          "type": "technical_source",
+          "label": "[T]",
+          "url": "https://www.datos.gov.co/api/views/gdxc-w37w/rows.pdf"
+        },
+        {
+          "id": "T",
+          "type": "technical_source",
+          "label": "[T]",
+          "url": "https://www.cms.int/sites/default/files/basic_page_documents/revised-appendices_cop15_e.pdf"
+        },
+        {
+          "id": "T",
+          "type": "technical_source",
+          "label": "[T]",
+          "url": "https://cites.org/eng/app/appendices.php"
+        }
+      ],
+      "context_evidence_audit": {
+        "review_date": "2026-12-16",
+        "categories_present": [
+          "O",
+          "T"
+        ],
+        "no_forced_references": true,
+        "no_route_inference": true,
+        "source_case_notes": "Manifesto com 1.825 caminhos e 273 arquivos pertinentes examinados (abril, dezembro, maio/2026, 2022–2023, fevereiro/2024 e termos correlatos). Nenhuma correspondência identificada; datas e quantidades com ressalvas.",
+        "canonical_manifest_count_before_publication": 1825,
+        "individual_records_reviewed": 273,
+        "trade_not_proven": true
+      },
+      "title_pt": "CVC resgata duas jaguatiricas em cativeiro irregular em Jamundí",
+      "location_label_pt": "Jamundí, Valle del Cauca, Colômbia",
+      "fauna_label_pt": "Mamíferos",
+      "taxon_text_pt": "Duas fêmeas adultas de *Leopardus pardalis*",
+      "modal_label_pt": "Cativeiro irregular; oferta digital alegada",
+      "quantity_label_pt": "2 jaguatiricas resgatadas",
+      "quantity_note_pt": "CVC confirma duas fêmeas; não duas operações, nem venda consumada.",
+      "geographic_note_pt": "Referência municipal DIVIPOLA; não residência.",
+      "card_text_pt": "CVC resgata duas jaguatiricas em cativeiro irregular em Jamundí. 2 jaguatiricas resgatadas.",
+      "context_pt": "[O] A autoridade CVC resgatou em Jamundí duas fêmeas adultas de jaguatirica (*Leopardus pardalis*) mantidas em condições inadequadas; uma apresentava danos nas unhas. A imprensa local de 28/04 atribuiu aos investigados possível oferta das felinas nas redes sociais, ponto que não está confirmado na nota veterinária original. [T] A IUCN global classifica o ocelote LC; a CITES o inclui no Apêndice I. Essa categoria LC não equivale à ausência de proteção legal. Não há comprador, pagamento nem rota documentados.  [T] Não listado nominalmente em CMS vigente; nenhuma rota estabelecida.",
+      "route_audit_note_pt": "Nenhuma rota documentada.",
+      "references_text_pt": "[O] https://www.cvc.gov.co/rescatadas-dos-ocelotes-hembras-en-jamundi ; [O] https://www.noticiasrcn.com/colombia/cayo-red-que-tenia-varios-ocelotes-encerrados-en-una-vivienda-en-jamundi-1016560 ; [O] https://www.elpais.com.co/judicial/video-detienen-a-mujer-en-jamundi-tras-hallazgo-de-dos-ocelotes-en-cautiverio-en-finca-equina-2028.html ; [T] https://www.gov.br/icmbio/pt-br/assuntos/biodiversidade/pan/pan-grandes-felinos/1-ciclo/produtos/2023-pan-grandes-felinos-acao_3-7_manual_identificacao_partes_de_felinos_capa.pdf ; [T] https://www.datos.gov.co/api/views/gdxc-w37w/rows.pdf ; [T] https://www.cms.int/sites/default/files/basic_page_documents/revised-appendices_cop15_e.pdf ; [T] https://cites.org/eng/app/appendices.php",
+      "title_en": "CVC rescues two ocelots from irregular captivity in Jamundí",
+      "location_label_en": "Jamundí, Valle del Cauca, Colombia",
+      "fauna_label_en": "Mammals",
+      "taxon_text_en": "Two adult female *Leopardus pardalis*",
+      "modal_label_en": "Irregular captivity; alleged online offer",
+      "quantity_label_en": "2 ocelots rescued",
+      "quantity_note_en": "CVC confirmed two females; not two operations or a completed sale.",
+      "geographic_note_en": "Municipal DIVIPOLA reference, not the premises.",
+      "card_text_en": "CVC rescues two ocelots from irregular captivity in Jamundí. 2 ocelots rescued.",
+      "context_en": "[O] CVC rescued two adult female ocelots (*Leopardus pardalis*) from unsuitable captivity in Jamundí; one showed claw damage. A 28 April local report alleged that the animals were being offered online, a claim not corroborated in the original veterinary authority release. [T] The species is globally IUCN LC and CITES Appendix I. This IUCN category does not negate strong legal protection; no buyer, transaction or route was established.  [T] Not named in the current CMS appendices; no route established.",
+      "route_audit_note_en": "No documented route.",
+      "references_text_en": "[O] https://www.cvc.gov.co/rescatadas-dos-ocelotes-hembras-en-jamundi ; [O] https://www.noticiasrcn.com/colombia/cayo-red-que-tenia-varios-ocelotes-encerrados-en-una-vivienda-en-jamundi-1016560 ; [O] https://www.elpais.com.co/judicial/video-detienen-a-mujer-en-jamundi-tras-hallazgo-de-dos-ocelotes-en-cautiverio-en-finca-equina-2028.html ; [T] https://www.gov.br/icmbio/pt-br/assuntos/biodiversidade/pan/pan-grandes-felinos/1-ciclo/produtos/2023-pan-grandes-felinos-acao_3-7_manual_identificacao_partes_de_felinos_capa.pdf ; [T] https://www.datos.gov.co/api/views/gdxc-w37w/rows.pdf ; [T] https://www.cms.int/sites/default/files/basic_page_documents/revised-appendices_cop15_e.pdf ; [T] https://cites.org/eng/app/appendices.php",
+      "title_es": "CVC rescata dos ocelotes en cautiverio irregular en Jamundí",
+      "location_label_es": "Jamundí, Valle del Cauca, Colombia",
+      "fauna_label_es": "Mamíferos",
+      "taxon_text_es": "Dos hembras adultas de *Leopardus pardalis*",
+      "modal_label_es": "Cautiverio irregular; oferta digital alegada",
+      "quantity_label_es": "2 ocelotes rescatados",
+      "quantity_note_es": "CVC confirmó dos hembras; no dos operaciones ni venta consumada.",
+      "geographic_note_es": "Referencia municipal DIVIPOLA, no el inmueble.",
+      "card_text_es": "CVC rescata dos ocelotes en cautiverio irregular en Jamundí. 2 ocelotes rescatados.",
+      "context_es": "[O] La CVC rescató dos ocelotes hembras adultas (*Leopardus pardalis*) en cautiverio inadecuado en Jamundí; una presentaba lesiones en las uñas. Una noticia del 28/04 atribuye a la investigación presuntas ofertas en redes sociales, no confirmadas por el boletín veterinario primario. [T] La especie figura como LC global UICN y en el Apéndice I de CITES. No se demostró comprador, pago ni ruta.  [T] No figura nominalmente en los apéndices CMS vigentes; sin ruta comprobada.",
+      "route_audit_note_es": "Sin ruta documentada.",
+      "references_text_es": "[O] https://www.cvc.gov.co/rescatadas-dos-ocelotes-hembras-en-jamundi ; [O] https://www.noticiasrcn.com/colombia/cayo-red-que-tenia-varios-ocelotes-encerrados-en-una-vivienda-en-jamundi-1016560 ; [O] https://www.elpais.com.co/judicial/video-detienen-a-mujer-en-jamundi-tras-hallazgo-de-dos-ocelotes-en-cautiverio-en-finca-equina-2028.html ; [T] https://www.gov.br/icmbio/pt-br/assuntos/biodiversidade/pan/pan-grandes-felinos/1-ciclo/produtos/2023-pan-grandes-felinos-acao_3-7_manual_identificacao_partes_de_felinos_capa.pdf ; [T] https://www.datos.gov.co/api/views/gdxc-w37w/rows.pdf ; [T] https://www.cms.int/sites/default/files/basic_page_documents/revised-appendices_cop15_e.pdf ; [T] https://cites.org/eng/app/appendices.php",
+      "occurred_at": null,
+      "occurred_at_precision": "unknown"
+    },
+    {
+      "id": "tgh-20260511-zw-hwange-32kg-ivory",
+      "tgh_record_id": "TG-H-20261203-ZW-HWANGE-IVORY32KG-SENTENCE-001",
+      "status": "VALIDATED",
+      "country": "Zimbábue",
+      "country_code": "ZW",
+      "region": "África",
+      "event_date": "2026-05-11",
+      "event_end_date": null,
+      "event_date_precision": "day",
+      "publication_date": "2026-12-03",
+      "publication_date_precision": "day",
+      "date_role": "event_and_later_publication",
+      "coordinates": {
+        "lat": -18.36446,
+        "lon": 26.49877
+      },
+      "coordinate_precision": "city_generalized",
+      "georeference_method": "documented_generalized_reference",
+      "is_exact_seizure_position": false,
+      "fauna_groups_aggregated": [
+        "Mamíferos"
+      ],
+      "modal_primary": "Posse ilícita de marfim",
+      "quantity_count": null,
+      "quantity_kind": "product_mass_kg",
+      "quantity_qualifier": "exact",
+      "quantity_by_group": {},
+      "quantity_unassigned": 0,
+      "aggregate_operation": false,
+      "exclude_from_totals": true,
+      "trafficking_evidence_level": "CONVICTED_ILLEGAL_POSSESSION_OF_IVORY",
+      "route_audit_status": "NO_UNVERIFIED_ROUTE",
+      "source_label": "NPAZ via 3-mob / Herald",
+      "source_url": "https://3-mob.com/news/hwange-court-jails-two-men-for-nine-years-over-ivory-possession/",
+      "taxon_text": "Marfim de elefante, espécie não confirmada",
+      "localization_schema_version": 1,
+      "case_context_status": "PT_EN_ES_OSINT_REVIEWED",
+      "source_reconciliation_status": "TG_H_PUBLICATION_AUDIT_2026_12_16",
+      "ingestion_batch": "TG-H-2026-12-16-REMAINING-USER_APPROVED",
+      "image_url": null,
+      "image_source_url": null,
+      "image_status": "NOT_VALIDATED",
+      "species_conservation_review": {
+        "review_date": "2026-12-16",
+        "records": [
+          {
+            "id": "TG-H-20261203-ZW-HWANGE-IVORY32KG-SENTENCE-001",
+            "taxon": "Marfim de elefante — espécie e população não confirmadas",
+            "quantity": "8 peças/32 kg apreendidas em maio de 2026",
+            "identification": "Sem perícia publicada; espécie de savana provável pela geografia, não confirmada",
+            "iucn": "Indeterminável por espécie; nenhuma atribuição de categoria ao material",
+            "iucn_source": "https://doi.org/10.2305/IUCN.UK.2021-1.RLTS.T181008073A181022663.en",
+            "cites": "Indeterminável por população (CITES I/II com anotações conforme táxon e população)",
+            "cites_source": "https://cites.org/eng/prog/terrestrial_fauna/elephants",
+            "cms": "Indeterminável para o material",
+            "cms_source": "https://www.cms.int/sites/default/files/basic_page_documents/revised-appendices_cop15_e.pdf",
+            "caveats": "8 peças integram 32 kg; nenhuma apreensão em dezembro; venda não comprovada. Local de apreensão não prova origem biológica."
+          }
+        ],
+        "policy": "Only substantiated identification; no inference of origin or status."
+      },
+      "context_references": [
+        {
+          "id": "O",
+          "type": "case_source",
+          "label": "[O]",
+          "url": "https://3-mob.com/news/hwange-court-jails-two-men-for-nine-years-over-ivory-possession/"
+        },
+        {
+          "id": "O",
+          "type": "case_source",
+          "label": "[O]",
+          "url": "https://www.heraldonline.co.zw/hwange-duo-jailed-9-years-each-for-illegal-possession-of-ivory/"
+        },
+        {
+          "id": "T",
+          "type": "technical_source",
+          "label": "[T]",
+          "url": "https://www.geonames.org/889942/hwange.html"
+        },
+        {
+          "id": "T",
+          "type": "technical_source",
+          "label": "[T]",
+          "url": "https://cites.org/eng/prog/terrestrial_fauna/elephants"
+        },
+        {
+          "id": "T",
+          "type": "technical_source",
+          "label": "[T]",
+          "url": "https://www.cms.int/sites/default/files/basic_page_documents/revised-appendices_cop15_e.pdf"
+        },
+        {
+          "id": "T",
+          "type": "technical_source",
+          "label": "[T]",
+          "url": "https://cites.org/eng/app/appendices.php"
+        }
+      ],
+      "context_evidence_audit": {
+        "review_date": "2026-12-16",
+        "categories_present": [
+          "O",
+          "T"
+        ],
+        "no_forced_references": true,
+        "no_route_inference": true,
+        "source_case_notes": "Manifesto com 1.825 caminhos e 273 arquivos pertinentes examinados (abril, dezembro, maio/2026, 2022–2023, fevereiro/2024 e termos correlatos). Nenhuma correspondência identificada; datas e quantidades com ressalvas.",
+        "canonical_manifest_count_before_publication": 1825,
+        "individual_records_reviewed": 273,
+        "trade_not_proven": true
+      },
+      "historical_event": true,
+      "quantity_mass_kg": 32,
+      "quantity_parts_count": 8,
+      "title_pt": "Apreensão de oito peças de marfim (32 kg) em Hwange e condenação posterior",
+      "location_label_pt": "Hwange, Matabeleland North, Zimbábue",
+      "fauna_label_pt": "Mamíferos",
+      "taxon_text_pt": "Marfim de elefante, espécie não confirmada",
+      "modal_label_pt": "Posse ilícita de marfim",
+      "quantity_label_pt": "32 kg de marfim (8 peças) em maio",
+      "quantity_note_pt": "8 peças integram 32 kg; nenhuma apreensão em dezembro; venda não comprovada.",
+      "geographic_note_pt": "Referência urbana, não imóvel da diligência.",
+      "card_text_pt": "Apreensão de oito peças de marfim (32 kg) em Hwange e condenação posterior. 32 kg de marfim (8 peças) em maio.",
+      "context_pt": "[O] O Ministério Público do Zimbábue informou em dezembro que duas pessoas foram condenadas a nove anos cada pelo porte ilícito de oito peças de marfim bruto, pesando 32 kg, em Hwange. Segundo The Herald, policiais encontraram o material em uma mala durante ação de 11/05/2026. A sentença constitui um desdobramento judicial na janela 01–10/12, NÃO uma nova apreensão e não prova individualmente a rota, origem de morte dos elefantes ou uma venda. [T] Para elefante-africano-de-savana (*Loxodonta africana*) confirmado, IUCN global EN (2021), população do Zimbábue em CITES II sob anotação restritiva, e CMS II. Mas as peças não foram identificadas à espécie em laudo publicado; não inferir indivíduos a partir dos oito fragmentos. Nenhum dos 32 kg será somado aos totais de dezembro. ",
+      "route_audit_note_pt": "Nenhuma rota documentada.",
+      "references_text_pt": "[O] https://3-mob.com/news/hwange-court-jails-two-men-for-nine-years-over-ivory-possession/ ; [O] https://www.heraldonline.co.zw/hwange-duo-jailed-9-years-each-for-illegal-possession-of-ivory/ ; [T] https://www.geonames.org/889942/hwange.html ; [T] https://cites.org/eng/prog/terrestrial_fauna/elephants ; [T] https://www.cms.int/sites/default/files/basic_page_documents/revised-appendices_cop15_e.pdf ; [T] https://cites.org/eng/app/appendices.php",
+      "title_en": "Eight ivory pieces (32 kg) seized in Hwange; subsequent convictions",
+      "location_label_en": "Hwange, Matabeleland North, Zimbabwe",
+      "fauna_label_en": "Mammals",
+      "taxon_text_en": "Elephant ivory, species unconfirmed",
+      "modal_label_en": "Illegal possession of ivory",
+      "quantity_label_en": "32 kg of ivory (8 pieces) in May",
+      "quantity_note_en": "8 pieces comprise 32 kg; no December seizure; sale not established.",
+      "geographic_note_en": "City reference, not the searched property.",
+      "card_text_en": "Eight ivory pieces (32 kg) seized in Hwange; subsequent convictions. 32 kg of ivory (8 pieces) in May.",
+      "context_en": "[O] Zimbabwean prosecutors reported in early December that two people had each been sentenced to nine years for possession of eight unmarked raw ivory pieces weighing 32 kg in Hwange. The Herald places the ORIGINAL seizure at 11 May 2026, when police recovered the pieces from a suitcase. The December ruling is a judicial development, NOT a fresh seizure or evidence of a particular commercial transaction, ivory origin or trafficking route. [T] If the source is *Loxodonta africana*, the global IUCN assessment is EN (2021), Zimbabwe's population is CITES Appendix II subject to restrictions, and CMS Appendix II. The report contains no species-level forensic identification; eight pieces cannot be converted into eight elephants. Exclude 32 kg from December seizure totals. ",
+      "route_audit_note_en": "No documented route.",
+      "references_text_en": "[O] https://3-mob.com/news/hwange-court-jails-two-men-for-nine-years-over-ivory-possession/ ; [O] https://www.heraldonline.co.zw/hwange-duo-jailed-9-years-each-for-illegal-possession-of-ivory/ ; [T] https://www.geonames.org/889942/hwange.html ; [T] https://cites.org/eng/prog/terrestrial_fauna/elephants ; [T] https://www.cms.int/sites/default/files/basic_page_documents/revised-appendices_cop15_e.pdf ; [T] https://cites.org/eng/app/appendices.php",
+      "title_es": "Ocho piezas de marfil (32 kg) incautadas en Hwange; condenas posteriores",
+      "location_label_es": "Hwange, Matabeleland North, Zimbabue",
+      "fauna_label_es": "Mamíferos",
+      "taxon_text_es": "Marfil de elefante, especie no confirmada",
+      "modal_label_es": "Posesión ilícita de marfil",
+      "quantity_label_es": "32 kg de marfil (8 piezas) en mayo",
+      "quantity_note_es": "8 piezas integran 32 kg; sin incautación en diciembre; venta no acreditada.",
+      "geographic_note_es": "Referencia urbana, no inmueble registrado.",
+      "card_text_es": "Ocho piezas de marfil (32 kg) incautadas en Hwange; condenas posteriores. 32 kg de marfil (8 piezas) en mayo.",
+      "context_es": "[O] La Fiscalía de Zimbabue informó a comienzos de diciembre la condena a nueve años de prisión de dos personas por posesión ilícita de ocho piezas de marfil sin marcas, de 32 kg, en Hwange. Según The Herald, el decomiso ORIGINAL ocurrió el 11 de mayo de 2026. La sentencia es un desarrollo judicial de diciembre, NO un decomiso nuevo ni prueba de venta o ruta. [T] Si el material pertenece a *Loxodonta africana*, la UICN global es EN (2021), la población de Zimbabue figura en CITES II bajo anotación restrictiva y la CMS en II. No se publicó identificación pericial de la especie; ocho piezas no equivalen a ocho animales. No sumar 32 kg al balance de diciembre. ",
+      "route_audit_note_es": "Sin ruta documentada.",
+      "references_text_es": "[O] https://3-mob.com/news/hwange-court-jails-two-men-for-nine-years-over-ivory-possession/ ; [O] https://www.heraldonline.co.zw/hwange-duo-jailed-9-years-each-for-illegal-possession-of-ivory/ ; [T] https://www.geonames.org/889942/hwange.html ; [T] https://cites.org/eng/prog/terrestrial_fauna/elephants ; [T] https://www.cms.int/sites/default/files/basic_page_documents/revised-appendices_cop15_e.pdf ; [T] https://cites.org/eng/app/appendices.php",
+      "occurred_at": "2026-05-11T00:00:00Z",
+      "occurred_at_precision": "day"
+    },
+    {
+      "id": "tgh-20261201-in-bagalkot-tiger-trafficking-arrest",
+      "tgh_record_id": "TG-H-20261204-AS-IN-MP-KARNATAKA-TIGER-SUSPECT-001",
+      "status": "VALIDATED",
+      "country": "Índia",
+      "country_code": "IN",
+      "region": "Ásia",
+      "event_date": "2026-12-01",
+      "event_end_date": null,
+      "event_date_precision": "day",
+      "publication_date": "2026-12-04",
+      "publication_date_precision": "day",
+      "date_role": "event_and_later_publication",
+      "coordinates": {
+        "lat": 16.172536,
+        "lon": 75.655719
+      },
+      "coordinate_precision": "district_headquarters_generalized",
+      "georeference_method": "documented_generalized_reference",
+      "is_exact_seizure_position": false,
+      "fauna_groups_aggregated": [
+        "Mamíferos"
+      ],
+      "modal_primary": "Prisão em investigação de tráfico histórico",
+      "quantity_count": null,
+      "quantity_kind": "enforcement_no_fauna_seized",
+      "quantity_qualifier": "unknown",
+      "quantity_by_group": {},
+      "quantity_unassigned": 0,
+      "aggregate_operation": false,
+      "exclude_from_totals": true,
+      "trafficking_evidence_level": "ARREST_IN_HISTORICAL_TIGER_TRAFFICKING_INVESTIGATION",
+      "route_audit_status": "NO_UNVERIFIED_ROUTE",
+      "source_label": "STSF MP / Times of India",
+      "source_url": "https://www.stsfmp.org/blog/pr-89-2026",
+      "taxon_text": "Panthera tigris — investigação, sem espécime novo",
+      "localization_schema_version": 1,
+      "case_context_status": "PT_EN_ES_OSINT_REVIEWED",
+      "source_reconciliation_status": "TG_H_PUBLICATION_AUDIT_2026_12_16",
+      "ingestion_batch": "TG-H-2026-12-16-REMAINING-USER_APPROVED",
+      "image_url": null,
+      "image_source_url": null,
+      "image_status": "NOT_VALIDATED",
+      "species_conservation_review": {
+        "review_date": "2026-12-16",
+        "records": [
+          {
+            "id": "TG-H-20261204-AS-IN-MP-KARNATAKA-TIGER-SUSPECT-001",
+            "taxon": "Tigre *Panthera tigris*, relacionado a investigação sem apreensão nova",
+            "quantity": "0 animais novos; quantidade histórica não divulgada",
+            "identification": "Táxon da STSF no título; não houve amostra de dezembro",
+            "iucn": "EN — avaliação global IUCN 2022",
+            "iucn_source": "https://doi.org/10.2305/IUCN.UK.2022-1.RLTS.T15955A214862019.en",
+            "cites": "Apêndice I",
+            "cites_source": "https://cites.org/eng/app/appendices.php",
+            "cms": "Não listado nominalmente em 27/06/2026",
+            "cms_source": "https://www.cms.int/sites/default/files/basic_page_documents/revised-appendices_cop15_e.pdf",
+            "caveats": "Prisão em 01/12; anúncio 04/12; sem espécimes ou produtos novos."
+          }
+        ],
+        "policy": "Only substantiated identification; no inference of origin or status."
+      },
+      "context_references": [
+        {
+          "id": "O",
+          "type": "case_source",
+          "label": "[O]",
+          "url": "https://www.stsfmp.org/blog/pr-89-2026"
+        },
+        {
+          "id": "O",
+          "type": "case_source",
+          "label": "[O]",
+          "url": "https://timesofindia.indiatimes.com/city/bhopal/mp-poaching-suspects-follow-veerappans-sandalwood-route-to-karnataka-cbi-and-tiger-strike-force-track-down-2-fugitives-wanted-in-major-wildlife-trafficking-cases/articleshow/136459041.cms"
+        },
+        {
+          "id": "T",
+          "type": "technical_source",
+          "label": "[T]",
+          "url": "https://www.ecbc.in/resources/state/Karnataka.pdf"
+        },
+        {
+          "id": "T",
+          "type": "technical_source",
+          "label": "[T]",
+          "url": "https://doi.org/10.2305/IUCN.UK.2022-1.RLTS.T15955A214862019.en"
+        },
+        {
+          "id": "T",
+          "type": "technical_source",
+          "label": "[T]",
+          "url": "https://www.cms.int/sites/default/files/basic_page_documents/revised-appendices_cop15_e.pdf"
+        },
+        {
+          "id": "T",
+          "type": "technical_source",
+          "label": "[T]",
+          "url": "https://cites.org/eng/app/appendices.php"
+        }
+      ],
+      "context_evidence_audit": {
+        "review_date": "2026-12-16",
+        "categories_present": [
+          "O",
+          "T"
+        ],
+        "no_forced_references": true,
+        "no_route_inference": true,
+        "source_case_notes": "Manifesto com 1.825 caminhos e 273 arquivos pertinentes examinados (abril, dezembro, maio/2026, 2022–2023, fevereiro/2024 e termos correlatos). Nenhuma correspondência identificada; datas e quantidades com ressalvas.",
+        "canonical_manifest_count_before_publication": 1825,
+        "individual_records_reviewed": 273,
+        "trade_not_proven": true
+      },
+      "title_pt": "STSF anuncia prisão ligada a investigação de tráfico de tigres em Karnataka",
+      "location_label_pt": "Distrito de Bagalkot, Karnataka, Índia",
+      "fauna_label_pt": "Mamíferos",
+      "taxon_text_pt": "*Panthera tigris* — investigação, sem espécime novo",
+      "modal_label_pt": "Prisão em investigação de tráfico histórico",
+      "quantity_label_pt": "Nenhuma apreensão nova informada",
+      "quantity_note_pt": "Prisão 01/12, divulgação 04/12; nenhum produto ou espécime atribuído.",
+      "geographic_note_pt": "Referência administrativa de Bagalkot; município e local exato da prisão não divulgados.",
+      "card_text_pt": "STSF anuncia prisão ligada a investigação de tráfico de tigres em Karnataka. Nenhuma apreensão nova informada.",
+      "context_pt": "[O] A STSF de Madhya Pradesh anunciou em 04/12/2026 a prisão de investigado por caça e tráfico internacional de partes de tigre. A imprensa, citando autoridades, situa a prisão em 01/12 no distrito de Bagalkot e a investigação em 2024–2025; não houve descrição de nova apreensão de fauna nesta prisão. A acusação não é condenação. [T] *Panthera tigris* é EN na IUCN 2022 e CITES I; não listado nominalmente nos apêndices CMS de 27/06/2026. Não atribuir rota contemporânea nem outras cargas da investigação. ",
+      "route_audit_note_pt": "Nenhuma rota documentada.",
+      "references_text_pt": "[O] https://www.stsfmp.org/blog/pr-89-2026 ; [O] https://timesofindia.indiatimes.com/city/bhopal/mp-poaching-suspects-follow-veerappans-sandalwood-route-to-karnataka-cbi-and-tiger-strike-force-track-down-2-fugitives-wanted-in-major-wildlife-trafficking-cases/articleshow/136459041.cms ; [T] https://www.ecbc.in/resources/state/Karnataka.pdf ; [T] https://doi.org/10.2305/IUCN.UK.2022-1.RLTS.T15955A214862019.en ; [T] https://www.cms.int/sites/default/files/basic_page_documents/revised-appendices_cop15_e.pdf ; [T] https://cites.org/eng/app/appendices.php",
+      "title_en": "STSF announces arrest linked to tiger trafficking investigation in Karnataka",
+      "location_label_en": "Bagalkot district, Karnataka, India",
+      "fauna_label_en": "Mammals",
+      "taxon_text_en": "*Panthera tigris* — investigation, no new specimen",
+      "modal_label_en": "Arrest in historical trafficking investigation",
+      "quantity_label_en": "No new seizure reported",
+      "quantity_note_en": "Arrest 1 December, announcement 4 December; no product or specimen assigned.",
+      "geographic_note_en": "Bagalkot administrative reference; municipality and exact arrest point unreported.",
+      "card_text_en": "STSF announces arrest linked to tiger trafficking investigation in Karnataka. No new seizure reported.",
+      "context_en": "[O] Madhya Pradesh STSF announced on 4 December 2026 the arrest of a suspect investigated for tiger poaching and international parts trafficking. Press citing authorities dates the arrest to 1 December in Bagalkot district and the investigation to 2024–25; no new wildlife seizure was described at this arrest. Allegations are not convictions. [T] *Panthera tigris* is EN in IUCN 2022 and CITES I; not named in the CMS appendices effective 27 June 2026. No contemporary route or other case quantities assigned. ",
+      "route_audit_note_en": "No documented route.",
+      "references_text_en": "[O] https://www.stsfmp.org/blog/pr-89-2026 ; [O] https://timesofindia.indiatimes.com/city/bhopal/mp-poaching-suspects-follow-veerappans-sandalwood-route-to-karnataka-cbi-and-tiger-strike-force-track-down-2-fugitives-wanted-in-major-wildlife-trafficking-cases/articleshow/136459041.cms ; [T] https://www.ecbc.in/resources/state/Karnataka.pdf ; [T] https://doi.org/10.2305/IUCN.UK.2022-1.RLTS.T15955A214862019.en ; [T] https://www.cms.int/sites/default/files/basic_page_documents/revised-appendices_cop15_e.pdf ; [T] https://cites.org/eng/app/appendices.php",
+      "title_es": "STSF anuncia detención ligada a investigación de tráfico de tigres en Karnataka",
+      "location_label_es": "Distrito de Bagalkot, Karnataka, India",
+      "fauna_label_es": "Mamíferos",
+      "taxon_text_es": "*Panthera tigris* — investigación, sin nuevo espécimen",
+      "modal_label_es": "Detención en investigación de tráfico histórico",
+      "quantity_label_es": "Sin nueva incautación informada",
+      "quantity_note_es": "Detención 01/12, anuncio 04/12; ningún producto ni espécimen atribuido.",
+      "geographic_note_es": "Referencia administrativa de Bagalkot; municipio y punto exacto de detención no informados.",
+      "card_text_es": "STSF anuncia detención ligada a investigación de tráfico de tigres en Karnataka. Sin nueva incautación informada.",
+      "context_es": "[O] La STSF de Madhya Pradesh anunció el 04/12/2026 la detención de un investigado por caza y tráfico internacional de partes de tigre. La prensa, citando autoridades, sitúa la detención el 01/12 en el distrito de Bagalkot y la investigación en 2024–25; no se describió nueva incautación de fauna en esta detención. La acusación no equivale a condena. [T] *Panthera tigris* es EN en UICN 2022 y CITES I; no figura nominalmente en los apéndices CMS de 27/06/2026. No asignar ruta contemporánea ni otras cantidades. ",
+      "route_audit_note_es": "Sin ruta documentada.",
+      "references_text_es": "[O] https://www.stsfmp.org/blog/pr-89-2026 ; [O] https://timesofindia.indiatimes.com/city/bhopal/mp-poaching-suspects-follow-veerappans-sandalwood-route-to-karnataka-cbi-and-tiger-strike-force-track-down-2-fugitives-wanted-in-major-wildlife-trafficking-cases/articleshow/136459041.cms ; [T] https://www.ecbc.in/resources/state/Karnataka.pdf ; [T] https://doi.org/10.2305/IUCN.UK.2022-1.RLTS.T15955A214862019.en ; [T] https://www.cms.int/sites/default/files/basic_page_documents/revised-appendices_cop15_e.pdf ; [T] https://cites.org/eng/app/appendices.php",
+      "occurred_at": "2026-12-01T00:00:00Z",
+      "occurred_at_precision": "day"
+    },
+    {
+      "id": "tgh-20261203-id-bakauheni-357-birds",
+      "tgh_record_id": "TG-H-20261203-AS-ID-LAMPUNG357BIRDS-001",
+      "status": "VALIDATED",
+      "country": "Indonésia",
+      "country_code": "ID",
+      "region": "Ásia",
+      "event_date": "2026-12-03",
+      "event_end_date": null,
+      "event_date_precision": "day",
+      "publication_date": "2026-12-03",
+      "publication_date_precision": "day",
+      "date_role": "event_and_publication",
+      "coordinates": {
+        "lat": -5.87014,
+        "lon": 105.75455
+      },
+      "coordinate_precision": "port_reference_generalized",
+      "georeference_method": "documented_generalized_reference",
+      "is_exact_seizure_position": false,
+      "fauna_groups_aggregated": [
+        "Aves"
+      ],
+      "modal_primary": "Transporte irregular de fauna",
+      "quantity_count": 357,
+      "quantity_kind": "animals",
+      "quantity_qualifier": "exact",
+      "quantity_by_group": {
+        "Aves": 357
+      },
+      "quantity_unassigned": 0,
+      "aggregate_operation": false,
+      "exclude_from_totals": true,
+      "trafficking_evidence_level": "UNDOCUMENTED_WILDLIFE_TRANSPORT_CONFIRMED_TRADE_NOT_PROVEN",
+      "route_audit_status": "DOCUMENTED_PLANNED_MOVEMENT",
+      "source_label": "Karantina Indonesia",
+      "source_url": "https://karantinaindonesia.go.id/berita/warga-melapor-karantina-lampung-bertindak-357-burung-berhasil-diselamatkan",
+      "taxon_text": "357 aves; oito grupos vernaculares, espécies não confirmadas",
+      "localization_schema_version": 1,
+      "case_context_status": "PT_EN_ES_OSINT_REVIEWED",
+      "source_reconciliation_status": "TG_H_PUBLICATION_AUDIT_2026_12_16",
+      "ingestion_batch": "TG-H-2026-12-16-REMAINING-USER_APPROVED",
+      "image_url": null,
+      "image_source_url": null,
+      "image_status": "NOT_VALIDATED",
+      "species_conservation_review": {
+        "review_date": "2026-12-16",
+        "records": [
+          {
+            "id": "TG-H-20261203-AS-ID-LAMPUNG357BIRDS-001",
+            "taxon": "trocokan (nome vernacular, sem espécie homologada)",
+            "quantity": "120 aves; parte das 357 totais",
+            "identification": "Nome comum oficial; sem identificação científica individual",
+            "iucn": "Indeterminável sem identificação",
+            "iucn_source": "https://www.iucnredlist.org/",
+            "cites": "Indeterminável sem identificação",
+            "cites_source": "https://cites.org/eng/app/appendices.php",
+            "cms": "Indeterminável sem identificação",
+            "cms_source": "https://www.cms.int/sites/default/files/basic_page_documents/revised-appendices_cop15_e.pdf",
+            "caveats": "Subgrupo das 357 aves; não atribuir categoria por hipótese."
+          },
+          {
+            "id": "TG-H-20261203-AS-ID-LAMPUNG357BIRDS-001",
+            "taxon": "ciblek (nome vernacular, sem espécie homologada)",
+            "quantity": "60 aves; parte das 357 totais",
+            "identification": "Nome comum oficial; sem identificação científica individual",
+            "iucn": "Indeterminável sem identificação",
+            "iucn_source": "https://www.iucnredlist.org/",
+            "cites": "Indeterminável sem identificação",
+            "cites_source": "https://cites.org/eng/app/appendices.php",
+            "cms": "Indeterminável sem identificação",
+            "cms_source": "https://www.cms.int/sites/default/files/basic_page_documents/revised-appendices_cop15_e.pdf",
+            "caveats": "Subgrupo das 357 aves; não atribuir categoria por hipótese."
+          },
+          {
+            "id": "TG-H-20261203-AS-ID-LAMPUNG357BIRDS-001",
+            "taxon": "kutilang Sumatera (nome vernacular, sem espécie homologada)",
+            "quantity": "30 aves; parte das 357 totais",
+            "identification": "Nome comum oficial; sem identificação científica individual",
+            "iucn": "Indeterminável sem identificação",
+            "iucn_source": "https://www.iucnredlist.org/",
+            "cites": "Indeterminável sem identificação",
+            "cites_source": "https://cites.org/eng/app/appendices.php",
+            "cms": "Indeterminável sem identificação",
+            "cms_source": "https://www.cms.int/sites/default/files/basic_page_documents/revised-appendices_cop15_e.pdf",
+            "caveats": "Subgrupo das 357 aves; não atribuir categoria por hipótese."
+          },
+          {
+            "id": "TG-H-20261203-AS-ID-LAMPUNG357BIRDS-001",
+            "taxon": "prenjak (nome vernacular, sem espécie homologada)",
+            "quantity": "118 aves; parte das 357 totais",
+            "identification": "Nome comum oficial; sem identificação científica individual",
+            "iucn": "Indeterminável sem identificação",
+            "iucn_source": "https://www.iucnredlist.org/",
+            "cites": "Indeterminável sem identificação",
+            "cites_source": "https://cites.org/eng/app/appendices.php",
+            "cms": "Indeterminável sem identificação",
+            "cms_source": "https://www.cms.int/sites/default/files/basic_page_documents/revised-appendices_cop15_e.pdf",
+            "caveats": "Subgrupo das 357 aves; não atribuir categoria por hipótese."
+          },
+          {
+            "id": "TG-H-20261203-AS-ID-LAMPUNG357BIRDS-001",
+            "taxon": "kerak basi (nome vernacular, sem espécie homologada)",
+            "quantity": "5 aves; parte das 357 totais",
+            "identification": "Nome comum oficial; sem identificação científica individual",
+            "iucn": "Indeterminável sem identificação",
+            "iucn_source": "https://www.iucnredlist.org/",
+            "cites": "Indeterminável sem identificação",
+            "cites_source": "https://cites.org/eng/app/appendices.php",
+            "cms": "Indeterminável sem identificação",
+            "cms_source": "https://www.cms.int/sites/default/files/basic_page_documents/revised-appendices_cop15_e.pdf",
+            "caveats": "Subgrupo das 357 aves; não atribuir categoria por hipótese."
+          },
+          {
+            "id": "TG-H-20261203-AS-ID-LAMPUNG357BIRDS-001",
+            "taxon": "perkutut (nome vernacular, sem espécie homologada)",
+            "quantity": "10 aves; parte das 357 totais",
+            "identification": "Nome comum oficial; sem identificação científica individual",
+            "iucn": "Indeterminável sem identificação",
+            "iucn_source": "https://www.iucnredlist.org/",
+            "cites": "Indeterminável sem identificação",
+            "cites_source": "https://cites.org/eng/app/appendices.php",
+            "cms": "Indeterminável sem identificação",
+            "cms_source": "https://www.cms.int/sites/default/files/basic_page_documents/revised-appendices_cop15_e.pdf",
+            "caveats": "Subgrupo das 357 aves; não atribuir categoria por hipótese."
+          },
+          {
+            "id": "TG-H-20261203-AS-ID-LAMPUNG357BIRDS-001",
+            "taxon": "jalak kebo (nome vernacular, sem espécie homologada)",
+            "quantity": "4 aves; parte das 357 totais",
+            "identification": "Nome comum oficial; sem identificação científica individual",
+            "iucn": "Indeterminável sem identificação",
+            "iucn_source": "https://www.iucnredlist.org/",
+            "cites": "Indeterminável sem identificação",
+            "cites_source": "https://cites.org/eng/app/appendices.php",
+            "cms": "Indeterminável sem identificação",
+            "cms_source": "https://www.cms.int/sites/default/files/basic_page_documents/revised-appendices_cop15_e.pdf",
+            "caveats": "Subgrupo das 357 aves; não atribuir categoria por hipótese."
+          },
+          {
+            "id": "TG-H-20261203-AS-ID-LAMPUNG357BIRDS-001",
+            "taxon": "gelatik (nome vernacular, sem espécie homologada)",
+            "quantity": "10 aves; parte das 357 totais",
+            "identification": "Nome comum oficial; sem identificação científica individual",
+            "iucn": "Indeterminável sem identificação",
+            "iucn_source": "https://www.iucnredlist.org/",
+            "cites": "Indeterminável sem identificação",
+            "cites_source": "https://cites.org/eng/app/appendices.php",
+            "cms": "Indeterminável sem identificação",
+            "cms_source": "https://www.cms.int/sites/default/files/basic_page_documents/revised-appendices_cop15_e.pdf",
+            "caveats": "Subgrupo das 357 aves; não atribuir categoria por hipótese."
+          }
+        ],
+        "policy": "Only substantiated identification; no inference of origin or status."
+      },
+      "context_references": [
+        {
+          "id": "O",
+          "type": "case_source",
+          "label": "[O]",
+          "url": "https://karantinaindonesia.go.id/berita/warga-melapor-karantina-lampung-bertindak-357-burung-berhasil-diselamatkan"
+        },
+        {
+          "id": "O",
+          "type": "case_source",
+          "label": "[O]",
+          "url": "https://rri.co.id/waykanan/regional/2953292/ratusan-ekor-burung-tanpa-dokumen-diamankan-di-bakauheni"
+        },
+        {
+          "id": "S",
+          "type": "scientific_source",
+          "label": "[S]",
+          "url": "https://doi.org/10.1016/j.gecco.2026.e04193"
+        },
+        {
+          "id": "T",
+          "type": "technical_source",
+          "label": "[T]",
+          "url": "https://monitoringkapal.com/pelabuhan/bakauheni/"
+        },
+        {
+          "id": "T",
+          "type": "technical_source",
+          "label": "[T]",
+          "url": "https://mapcarta.com/27678214"
+        },
+        {
+          "id": "T",
+          "type": "technical_source",
+          "label": "[T]",
+          "url": "https://www.geonames.org/1625084/tangerang.html"
+        },
+        {
+          "id": "T",
+          "type": "technical_source",
+          "label": "[T]",
+          "url": "https://www.cms.int/sites/default/files/basic_page_documents/revised-appendices_cop15_e.pdf"
+        },
+        {
+          "id": "T",
+          "type": "technical_source",
+          "label": "[T]",
+          "url": "https://cites.org/eng/app/appendices.php"
+        }
+      ],
+      "context_evidence_audit": {
+        "review_date": "2026-12-16",
+        "categories_present": [
+          "O",
+          "S",
+          "T"
+        ],
+        "no_forced_references": true,
+        "no_route_inference": true,
+        "source_case_notes": "Manifesto com 1.825 caminhos e 273 arquivos pertinentes examinados (abril, dezembro, maio/2026, 2022–2023, fevereiro/2024 e termos correlatos). Nenhuma correspondência identificada; datas e quantidades com ressalvas.",
+        "canonical_manifest_count_before_publication": 1825,
+        "individual_records_reviewed": 273,
+        "trade_not_proven": true
+      },
+      "title_pt": "Quarentena retém 357 aves sem documentos em Bakauheni",
+      "location_label_pt": "Bakauheni, Lampung, Indonésia",
+      "fauna_label_pt": "Aves",
+      "taxon_text_pt": "357 aves; oito grupos vernaculares, espécies não confirmadas",
+      "modal_label_pt": "Transporte irregular de fauna",
+      "quantity_label_pt": "357 aves vivas retidas",
+      "quantity_note_pt": "357, sem contagem adicional por espécie; nomes comuns não comprovam táxons.",
+      "geographic_note_pt": "Referência portuária, não ponto exato da diligência.",
+      "card_text_pt": "Quarentena retém 357 aves sem documentos em Bakauheni. 357 aves vivas retidas.",
+      "context_pt": "[O] Em 03/12/2026 a quarentena de Lampung, polícia portuária e organização de proteção de aves retiveram 357 aves vivas sem documentos em minivan no porto de Bakauheni. A fonte discrimina 120 trocokan, 60 ciblek, 30 kutilang Sumatera, 118 prenjak, 5 kerak basi, 10 perkutut, 4 jalak kebo e 10 gelatik. O motorista declarou expedição de Tanjung Bintang e entrega pretendida em Tangerang, sem comprovação de captura silvestre ou venda. [S] Miller et al. (2026) estudaram fiscalização e mercados de aves em Kalimantan: contexto regional, não prova de vínculo neste lote. [T] Identificação vernacular insuficiente para atribuir IUCN, CITES ou CMS ao lote; nenhuma chegada à Java comprovada. Tanjung Bintang (expedição declarada) → Bakauheni (interceptação); Tangerang (destino pretendido, não alcançado).",
+      "route_audit_note_pt": "Tanjung Bintang (expedição declarada) → Bakauheni (interceptação); Tangerang (destino pretendido, não alcançado).",
+      "references_text_pt": "[O] https://karantinaindonesia.go.id/berita/warga-melapor-karantina-lampung-bertindak-357-burung-berhasil-diselamatkan ; [O] https://rri.co.id/waykanan/regional/2953292/ratusan-ekor-burung-tanpa-dokumen-diamankan-di-bakauheni ; [S] https://doi.org/10.1016/j.gecco.2026.e04193 ; [T] https://monitoringkapal.com/pelabuhan/bakauheni/ ; [T] https://mapcarta.com/27678214 ; [T] https://www.geonames.org/1625084/tangerang.html ; [T] https://www.cms.int/sites/default/files/basic_page_documents/revised-appendices_cop15_e.pdf ; [T] https://cites.org/eng/app/appendices.php",
+      "title_en": "Quarantine officers detain 357 undocumented birds at Bakauheni",
+      "location_label_en": "Bakauheni, Lampung, Indonesia",
+      "fauna_label_en": "Birds",
+      "taxon_text_en": "357 birds; eight vernacular groups, species unconfirmed",
+      "modal_label_en": "Undocumented wildlife transport",
+      "quantity_label_en": "357 live birds detained",
+      "quantity_note_en": "357, with no additional species counts; vernacular names do not establish taxa.",
+      "geographic_note_en": "General port reference, not the exact interception point.",
+      "card_text_en": "Quarantine officers detain 357 undocumented birds at Bakauheni. 357 live birds detained.",
+      "context_en": "[O] On 3 December 2026 Lampung quarantine, port police and a bird protection group detained 357 live undocumented birds in a minivan at Bakauheni port. The official breakdown is 120 trocokan, 60 ciblek, 30 kutilang Sumatera, 118 prenjak, 5 kerak basi, 10 perkutut, 4 jalak kebo and 10 gelatik. The driver reported dispatch from Tanjung Bintang and intended delivery in Tangerang; neither wild capture nor sale was established. [S] Miller et al. (2026) studied enforcement and bird markets in Kalimantan, providing regional context rather than proof of linkage. [T] Vernacular identification cannot establish IUCN, CITES or CMS status for the lot; arrival in Java was not established. Tanjung Bintang (declared dispatch) → Bakauheni (interception); Tangerang (intended destination, not reached).",
+      "route_audit_note_en": "Tanjung Bintang (declared dispatch) → Bakauheni (interception); Tangerang (intended destination, not reached).",
+      "references_text_en": "[O] https://karantinaindonesia.go.id/berita/warga-melapor-karantina-lampung-bertindak-357-burung-berhasil-diselamatkan ; [O] https://rri.co.id/waykanan/regional/2953292/ratusan-ekor-burung-tanpa-dokumen-diamankan-di-bakauheni ; [S] https://doi.org/10.1016/j.gecco.2026.e04193 ; [T] https://monitoringkapal.com/pelabuhan/bakauheni/ ; [T] https://mapcarta.com/27678214 ; [T] https://www.geonames.org/1625084/tangerang.html ; [T] https://www.cms.int/sites/default/files/basic_page_documents/revised-appendices_cop15_e.pdf ; [T] https://cites.org/eng/app/appendices.php",
+      "title_es": "Cuarentena retiene 357 aves sin documentos en Bakauheni",
+      "location_label_es": "Bakauheni, Lampung, Indonesia",
+      "fauna_label_es": "Aves",
+      "taxon_text_es": "357 aves; ocho grupos vernáculos, especies no confirmadas",
+      "modal_label_es": "Transporte irregular de fauna",
+      "quantity_label_es": "357 aves vivas retenidas",
+      "quantity_note_es": "357, sin recuentos adicionales por especie; los nombres comunes no acreditan taxones.",
+      "geographic_note_es": "Referencia portuaria general, no punto exacto de intervención.",
+      "card_text_es": "Cuarentena retiene 357 aves sin documentos en Bakauheni. 357 aves vivas retenidas.",
+      "context_es": "[O] El 03/12/2026 cuarentena de Lampung, policía portuaria y una organización de protección de aves retuvieron 357 aves vivas sin documentos en una miniván en Bakauheni. El desglose oficial es 120 trocokan, 60 ciblek, 30 kutilang Sumatera, 118 prenjak, 5 kerak basi, 10 perkutut, 4 jalak kebo y 10 gelatik. El conductor declaró expedición desde Tanjung Bintang y entrega prevista en Tangerang; no se acreditó captura silvestre ni venta. [S] Miller et al. (2026) estudiaron fiscalización y mercados de aves en Kalimantan, contexto regional y no prueba de vínculo. [T] Los nombres vernáculos no permiten asignar UICN, CITES ni CMS al lote; no se confirmó llegada a Java. Tanjung Bintang (expedición declarada) → Bakauheni (interceptación); Tangerang (destino previsto, no alcanzado).",
+      "route_audit_note_es": "Tanjung Bintang (expedición declarada) → Bakauheni (interceptación); Tangerang (destino previsto, no alcanzado).",
+      "references_text_es": "[O] https://karantinaindonesia.go.id/berita/warga-melapor-karantina-lampung-bertindak-357-burung-berhasil-diselamatkan ; [O] https://rri.co.id/waykanan/regional/2953292/ratusan-ekor-burung-tanpa-dokumen-diamankan-di-bakauheni ; [S] https://doi.org/10.1016/j.gecco.2026.e04193 ; [T] https://monitoringkapal.com/pelabuhan/bakauheni/ ; [T] https://mapcarta.com/27678214 ; [T] https://www.geonames.org/1625084/tangerang.html ; [T] https://www.cms.int/sites/default/files/basic_page_documents/revised-appendices_cop15_e.pdf ; [T] https://cites.org/eng/app/appendices.php",
+      "occurred_at": "2026-12-03T00:00:00Z",
+      "occurred_at_precision": "day"
+    },
+    {
+      "id": "tgh-20261203-it-poggiomarino-goldfinch-trafficking-judgment",
+      "tgh_record_id": "TG-H-20261203-EU-IT-NA-POGGIOMARINO-GOLDFINCH-SENTENCE-001",
+      "status": "VALIDATED",
+      "country": "Itália",
+      "country_code": "IT",
+      "region": "Europa",
+      "event_date": null,
+      "event_end_date": null,
+      "event_date_precision": "unknown",
+      "publication_date": "2026-12-03",
+      "publication_date_precision": "day",
+      "date_role": "publication_only_event_day_unconfirmed",
+      "coordinates": {
+        "lat": 40.80114,
+        "lon": 14.54066
+      },
+      "coordinate_precision": "municipality_generalized",
+      "georeference_method": "documented_generalized_reference",
+      "is_exact_seizure_position": false,
+      "fauna_groups_aggregated": [
+        "Aves"
+      ],
+      "modal_primary": "Comércio ilegal histórico, desdobramento judicial",
+      "quantity_count": null,
+      "quantity_kind": "enforcement_no_fauna_seized",
+      "quantity_qualifier": "unknown",
+      "quantity_by_group": {},
+      "quantity_unassigned": 0,
+      "aggregate_operation": false,
+      "exclude_from_totals": true,
+      "trafficking_evidence_level": "JUDICIALLY_CONFIRMED_HISTORICAL_TRADE_NO_NEW_SEIZURE",
+      "route_audit_status": "NO_UNVERIFIED_ROUTE",
+      "source_label": "ANSA",
+      "source_url": "https://www.ansa.it/campania/notizie/2026/12/03/traffico-di-cardellini-nel-napoletano-dure-condanne-per-cinque-imputati_df6d4cbf-6282-4cde-8232-cac9690f4724.html",
+      "taxon_text": "Carduelis carduelis; quantidade não divulgada",
+      "localization_schema_version": 1,
+      "case_context_status": "PT_EN_ES_OSINT_REVIEWED",
+      "source_reconciliation_status": "TG_H_PUBLICATION_AUDIT_2026_12_16",
+      "ingestion_batch": "TG-H-2026-12-16-REMAINING-USER_APPROVED",
+      "image_url": null,
+      "image_source_url": null,
+      "image_status": "NOT_VALIDATED",
+      "species_conservation_review": {
+        "review_date": "2026-12-16",
+        "records": [
+          {
+            "id": "TG-H-20261203-EU-IT-NA-POGGIOMARINO-GOLDFINCH-SENTENCE-001",
+            "taxon": "Pintassilgo-europeu — *Carduelis carduelis*",
+            "quantity": "indivíduos em crimes históricos sem quantidade; zero novos em dezembro",
+            "identification": "Nome científico correspondente ao italiano cardellino",
+            "iucn": "LC — IUCN global (BirdLife DataZone, avaliação 2019)",
+            "iucn_source": "https://datazone.birdlife.org/species/factsheet/european-goldfinch-carduelis-carduelis",
+            "cites": "Sem listagem atribuída — proteção nacional/UE não equivale à CITES",
+            "cites_source": "https://cites.org/eng/app/appendices.php",
+            "cms": "Não listado nominalmente em 27/06/2026",
+            "cms_source": "https://www.cms.int/sites/default/files/basic_page_documents/revised-appendices_cop15_e.pdf",
+            "caveats": "O comércio histórico foi objeto de condenação; volume incerto. Não atribuir CITES II só por constar em programa CITES da polícia."
+          }
+        ],
+        "policy": "Only substantiated identification; no inference of origin or status."
+      },
+      "context_references": [
+        {
+          "id": "O",
+          "type": "case_source",
+          "label": "[O]",
+          "url": "https://www.ansa.it/campania/notizie/2026/12/03/traffico-di-cardellini-nel-napoletano-dure-condanne-per-cinque-imputati_df6d4cbf-6282-4cde-8232-cac9690f4724.html"
+        },
+        {
+          "id": "T",
+          "type": "technical_source",
+          "label": "[T]",
+          "url": "https://datazone.birdlife.org/species/factsheet/european-goldfinch-carduelis-carduelis"
+        },
+        {
+          "id": "T",
+          "type": "technical_source",
+          "label": "[T]",
+          "url": "https://www.geonames.org/search.html?country=IT&q=Kampanien&startRow=50"
+        },
+        {
+          "id": "T",
+          "type": "technical_source",
+          "label": "[T]",
+          "url": "https://www.cms.int/sites/default/files/basic_page_documents/revised-appendices_cop15_e.pdf"
+        },
+        {
+          "id": "T",
+          "type": "technical_source",
+          "label": "[T]",
+          "url": "https://cites.org/eng/app/appendices.php"
+        }
+      ],
+      "context_evidence_audit": {
+        "review_date": "2026-12-16",
+        "categories_present": [
+          "O",
+          "T"
+        ],
+        "no_forced_references": true,
+        "no_route_inference": true,
+        "source_case_notes": "Manifesto com 1.825 caminhos e 273 arquivos pertinentes examinados (abril, dezembro, maio/2026, 2022–2023, fevereiro/2024 e termos correlatos). Nenhuma correspondência identificada; datas e quantidades com ressalvas.",
+        "canonical_manifest_count_before_publication": 1825,
+        "individual_records_reviewed": 273,
+        "trade_not_proven": false
+      },
+      "historical_event": true,
+      "title_pt": "Condenações por rede histórica de comércio ilegal de pintassilgos na Campânia",
+      "location_label_pt": "Poggiomarino, Campânia, Itália",
+      "fauna_label_pt": "Aves",
+      "taxon_text_pt": "*Carduelis carduelis*; quantidade não divulgada",
+      "modal_label_pt": "Comércio ilegal histórico, desdobramento judicial",
+      "quantity_label_pt": "Cinco condenados; nenhuma nova ave contabilizada",
+      "quantity_note_pt": "Não atribuir dia de captura nem número de animais; preços históricos não são quantidade.",
+      "geographic_note_pt": "Referência da base municipal da rede, não local de apreensão.",
+      "card_text_pt": "Condenações por rede histórica de comércio ilegal de pintassilgos na Campânia. Cinco condenados; nenhuma nova ave contabilizada.",
+      "context_pt": "[O] Em 03/12/2026, a ANSA noticiou que o juízo de Torre Annunziata condenou cinco réus pela participação em rede baseada em Poggiomarino, investigada por capturar e revender ilegalmente pintassilgos na Campânia. Os pássaros eram capturados por armadilhas, submetidos a cativeiro para aprimorar o canto e vendidos por valores relatados de €100 a €8 mil por exemplar, segundo o processo; foram descritos também maus-tratos e mortes de rapinantes capturados incidentalmente. O material se refere a crimes de período anterior, sem nova apreensão de dezembro. [T] O pintassilgo *Carduelis carduelis* é globalmente LC na IUCN (BirdLife); status CITES e CMS não atribuídos nesta rodada sem verificação nominal. A proteção italiana e europeia permanece relevante apesar do status LC. [I] Sentença penal não converte a rede histórica em múltiplos casos datados do dia da notícia.  [T] CMS vigente: sem listagem nominal; a proteção europeia é distinta de CITES.",
+      "route_audit_note_pt": "Nenhuma rota documentada.",
+      "references_text_pt": "[O] https://www.ansa.it/campania/notizie/2026/12/03/traffico-di-cardellini-nel-napoletano-dure-condanne-per-cinque-imputati_df6d4cbf-6282-4cde-8232-cac9690f4724.html ; [T] https://datazone.birdlife.org/species/factsheet/european-goldfinch-carduelis-carduelis ; [T] https://www.geonames.org/search.html?country=IT&q=Kampanien&startRow=50 ; [T] https://www.cms.int/sites/default/files/basic_page_documents/revised-appendices_cop15_e.pdf ; [T] https://cites.org/eng/app/appendices.php",
+      "title_en": "Convictions for historical illegal goldfinch trade network in Campania",
+      "location_label_en": "Poggiomarino, Campania, Italy",
+      "fauna_label_en": "Birds",
+      "taxon_text_en": "*Carduelis carduelis*; quantity unreported",
+      "modal_label_en": "Historical illegal trade, judicial development",
+      "quantity_label_en": "Five defendants convicted; no new birds counted",
+      "quantity_note_en": "Do not assign capture day or animal count; historic prices are not quantities.",
+      "geographic_note_en": "Municipal reference for the network base, not a seizure location.",
+      "card_text_en": "Convictions for historical illegal goldfinch trade network in Campania. Five defendants convicted; no new birds counted.",
+      "context_en": "[O] On 3 December 2026, ANSA reported five convictions issued by the Torre Annunziata court in a case involving a Poggiomarino-based network that illegally trapped and resold European goldfinches across Campania. According to the investigation, birds were captured with illegal nets and traps, held to train their song and sold for reportedly EUR 100–8,000 apiece. Reports also describe abuse and incidental killing of protected raptors. The offences and any earlier seizures are not newly dated December events. [T] *Carduelis carduelis* is globally IUCN LC according to BirdLife; individual CITES and CMS listings were not verified here. [I] The court outcome is a procedural milestone, not five new wildlife seizures or individual bird counts.  [T] Current CMS: not named; EU protection differs from CITES.",
+      "route_audit_note_en": "No documented route.",
+      "references_text_en": "[O] https://www.ansa.it/campania/notizie/2026/12/03/traffico-di-cardellini-nel-napoletano-dure-condanne-per-cinque-imputati_df6d4cbf-6282-4cde-8232-cac9690f4724.html ; [T] https://datazone.birdlife.org/species/factsheet/european-goldfinch-carduelis-carduelis ; [T] https://www.geonames.org/search.html?country=IT&q=Kampanien&startRow=50 ; [T] https://www.cms.int/sites/default/files/basic_page_documents/revised-appendices_cop15_e.pdf ; [T] https://cites.org/eng/app/appendices.php",
+      "title_es": "Condenas por red histórica de comercio ilegal de jilgueros en Campania",
+      "location_label_es": "Poggiomarino, Campania, Italia",
+      "fauna_label_es": "Aves",
+      "taxon_text_es": "*Carduelis carduelis*; cantidad no informada",
+      "modal_label_es": "Comercio ilícito histórico, desarrollo judicial",
+      "quantity_label_es": "Cinco condenados; ninguna nueva ave contabilizada",
+      "quantity_note_es": "No asignar día de captura ni número de animales; precios históricos no son cantidades.",
+      "geographic_note_es": "Referencia municipal de la base de la red, no lugar de incautación.",
+      "card_text_es": "Condenas por red histórica de comercio ilegal de jilgueros en Campania. Cinco condenados; ninguna nueva ave contabilizada.",
+      "context_es": "[O] El 3 de diciembre de 2026 ANSA informó de cinco condenas dictadas por un tribunal de Torre Annunziata contra integrantes de una red con base en Poggiomarino que atrapaba y revendía jilgueros de forma ilegal en Campania. Según la investigación, los ejemplares pasaban por cautiverio para mejorar el canto y podían venderse entre 100 y 8.000 euros cada uno; también se describen malos tratos y muerte de rapaces atrapadas accidentalmente. Los delitos y las incautaciones pertenecen al periodo histórico de la causa, no a diciembre. [T] *Carduelis carduelis* es LC global UICN según BirdLife; CITES y CMS no confirmados individualmente. [I] Cinco condenados no son cinco decomisos nuevos.  [T] CMS vigente: sin listado nominal; protección europea distinta de CITES.",
+      "route_audit_note_es": "Sin ruta documentada.",
+      "references_text_es": "[O] https://www.ansa.it/campania/notizie/2026/12/03/traffico-di-cardellini-nel-napoletano-dure-condanne-per-cinque-imputati_df6d4cbf-6282-4cde-8232-cac9690f4724.html ; [T] https://datazone.birdlife.org/species/factsheet/european-goldfinch-carduelis-carduelis ; [T] https://www.geonames.org/search.html?country=IT&q=Kampanien&startRow=50 ; [T] https://www.cms.int/sites/default/files/basic_page_documents/revised-appendices_cop15_e.pdf ; [T] https://cites.org/eng/app/appendices.php",
       "occurred_at": null,
       "occurred_at_precision": "unknown"
     }
