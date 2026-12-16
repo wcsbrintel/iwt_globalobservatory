@@ -1,6 +1,6 @@
 {
   "schema_version": "1.0",
-  "updated_at": "2026-11-30",
+  "updated_at": "2026-12-16",
   "audited_through": "2026-10-28",
   "base_rule": "Render only movements or corridors explicitly documented in a source or explicitly attributed in the case record. Never infer an origin, destination, intermediate stop, direction, or criminal linkage from species range, nationality, geography, or contextual/historical material.",
   "rendering": {
@@ -15458,6 +15458,58 @@
       "source_url": "https://www.countryandpolitics.in/2026/11/29/three-arrested-with-seven-elephant-tusks-near-muthyalamaduvu-in-anekal/",
       "geometry_is_schematic": true,
       "route_scope": "intended_destination_only"
+    },
+    {
+      "id": "tgh-20261203-id-bakauheni-357-birds-r01",
+      "event_match": {
+        "event_id": "tgh-20261203-id-bakauheni-357-birds"
+      },
+      "status": "DOCUMENTED",
+      "route_type": "planned_movement",
+      "direction": "forward",
+      "line_style": "solid",
+      "label_pt": "Tanjung Bintang → Bakauheni → Tangerang (pretendido)",
+      "label_en": "Tanjung Bintang → Bakauheni → Tangerang (intended)",
+      "label_es": "Tanjung Bintang → Bakauheni → Tangerang (previsto)",
+      "segments": [
+        {
+          "from": {
+            "name": "Tanjung Bintang (expedição declarada)",
+            "country": "Indonésia",
+            "lat": -5.41727,
+            "lon": 105.42104,
+            "precision": "locality_generalized"
+          },
+          "to": {
+            "name": "Bakauheni (porto de interceptação)",
+            "country": "Indonésia",
+            "lat": -5.87014,
+            "lon": 105.75455,
+            "precision": "port_reference_generalized"
+          }
+        },
+        {
+          "from": {
+            "name": "Bakauheni (porto de interceptação)",
+            "country": "Indonésia",
+            "lat": -5.87014,
+            "lon": 105.75455,
+            "precision": "port_reference_generalized"
+          },
+          "to": {
+            "name": "Tangerang (destino pretendido)",
+            "country": "Indonésia",
+            "lat": -6.17806,
+            "lon": 106.63,
+            "precision": "city_generalized"
+          }
+        }
+      ],
+      "evidence_pt": "Motorista declarou expedição de Tanjung Bintang e destino em Tangerang; interceptação comprovada em Bakauheni antes de embarque. Último trecho não realizado.",
+      "evidence_en": "Driver reported dispatch from Tanjung Bintang and destination in Tangerang; confirmed interception in Bakauheni before boarding. Last segment was not completed.",
+      "evidence_es": "El conductor declaró expedición desde Tanjung Bintang y destino Tangerang; interceptación comprobada en Bakauheni antes de embarcar. Último tramo no consumado.",
+      "source_label": "Karantina Indonesia",
+      "source_url": "https://karantinaindonesia.go.id/berita/warga-melapor-karantina-lampung-bertindak-357-burung-berhasil-diselamatkan"
     }
   ],
   "network_context": [
