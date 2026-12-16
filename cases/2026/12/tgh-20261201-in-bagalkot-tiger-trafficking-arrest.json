@@ -1,0 +1,150 @@
+{
+  "id": "tgh-20261201-in-bagalkot-tiger-trafficking-arrest",
+  "tgh_record_id": "TG-H-20261204-AS-IN-MP-KARNATAKA-TIGER-SUSPECT-001",
+  "status": "VALIDATED",
+  "country": "Índia",
+  "country_code": "IN",
+  "region": "Ásia",
+  "event_date": "2026-12-01",
+  "event_end_date": null,
+  "event_date_precision": "day",
+  "publication_date": "2026-12-04",
+  "publication_date_precision": "day",
+  "date_role": "event_and_later_publication",
+  "coordinates": {
+    "lat": 16.172536,
+    "lon": 75.655719
+  },
+  "coordinate_precision": "district_headquarters_generalized",
+  "georeference_method": "documented_generalized_reference",
+  "is_exact_seizure_position": false,
+  "fauna_groups_aggregated": [
+    "Mamíferos"
+  ],
+  "modal_primary": "Prisão em investigação de tráfico histórico",
+  "quantity_count": null,
+  "quantity_kind": "enforcement_no_fauna_seized",
+  "quantity_qualifier": "unknown",
+  "quantity_by_group": {},
+  "quantity_unassigned": 0,
+  "aggregate_operation": false,
+  "exclude_from_totals": true,
+  "trafficking_evidence_level": "ARREST_IN_HISTORICAL_TIGER_TRAFFICKING_INVESTIGATION",
+  "route_audit_status": "NO_UNVERIFIED_ROUTE",
+  "source_label": "STSF MP / Times of India",
+  "source_url": "https://www.stsfmp.org/blog/pr-89-2026",
+  "taxon_text": "Panthera tigris — investigação, sem espécime novo",
+  "localization_schema_version": 1,
+  "case_context_status": "PT_EN_ES_OSINT_REVIEWED",
+  "source_reconciliation_status": "TG_H_PUBLICATION_AUDIT_2026_12_16",
+  "ingestion_batch": "TG-H-2026-12-16-REMAINING-USER_APPROVED",
+  "image_url": null,
+  "image_source_url": null,
+  "image_status": "NOT_VALIDATED",
+  "species_conservation_review": {
+    "review_date": "2026-12-16",
+    "records": [
+      {
+        "id": "TG-H-20261204-AS-IN-MP-KARNATAKA-TIGER-SUSPECT-001",
+        "taxon": "Tigre *Panthera tigris*, relacionado a investigação sem apreensão nova",
+        "quantity": "0 animais novos; quantidade histórica não divulgada",
+        "identification": "Táxon da STSF no título; não houve amostra de dezembro",
+        "iucn": "EN — avaliação global IUCN 2022",
+        "iucn_source": "https://doi.org/10.2305/IUCN.UK.2022-1.RLTS.T15955A214862019.en",
+        "cites": "Apêndice I",
+        "cites_source": "https://cites.org/eng/app/appendices.php",
+        "cms": "Não listado nominalmente em 27/06/2026",
+        "cms_source": "https://www.cms.int/sites/default/files/basic_page_documents/revised-appendices_cop15_e.pdf",
+        "caveats": "Prisão em 01/12; anúncio 04/12; sem espécimes ou produtos novos."
+      }
+    ],
+    "policy": "Only substantiated identification; no inference of origin or status."
+  },
+  "context_references": [
+    {
+      "id": "O",
+      "type": "case_source",
+      "label": "[O]",
+      "url": "https://www.stsfmp.org/blog/pr-89-2026"
+    },
+    {
+      "id": "O",
+      "type": "case_source",
+      "label": "[O]",
+      "url": "https://timesofindia.indiatimes.com/city/bhopal/mp-poaching-suspects-follow-veerappans-sandalwood-route-to-karnataka-cbi-and-tiger-strike-force-track-down-2-fugitives-wanted-in-major-wildlife-trafficking-cases/articleshow/136459041.cms"
+    },
+    {
+      "id": "T",
+      "type": "technical_source",
+      "label": "[T]",
+      "url": "https://www.ecbc.in/resources/state/Karnataka.pdf"
+    },
+    {
+      "id": "T",
+      "type": "technical_source",
+      "label": "[T]",
+      "url": "https://doi.org/10.2305/IUCN.UK.2022-1.RLTS.T15955A214862019.en"
+    },
+    {
+      "id": "T",
+      "type": "technical_source",
+      "label": "[T]",
+      "url": "https://www.cms.int/sites/default/files/basic_page_documents/revised-appendices_cop15_e.pdf"
+    },
+    {
+      "id": "T",
+      "type": "technical_source",
+      "label": "[T]",
+      "url": "https://cites.org/eng/app/appendices.php"
+    }
+  ],
+  "context_evidence_audit": {
+    "review_date": "2026-12-16",
+    "categories_present": [
+      "O",
+      "T"
+    ],
+    "no_forced_references": true,
+    "no_route_inference": true,
+    "source_case_notes": "Manifesto com 1.825 caminhos e 273 arquivos pertinentes examinados (abril, dezembro, maio/2026, 2022–2023, fevereiro/2024 e termos correlatos). Nenhuma correspondência identificada; datas e quantidades com ressalvas.",
+    "canonical_manifest_count_before_publication": 1825,
+    "individual_records_reviewed": 273,
+    "trade_not_proven": true
+  },
+  "title_pt": "STSF anuncia prisão ligada a investigação de tráfico de tigres em Karnataka",
+  "location_label_pt": "Distrito de Bagalkot, Karnataka, Índia",
+  "fauna_label_pt": "Mamíferos",
+  "taxon_text_pt": "*Panthera tigris* — investigação, sem espécime novo",
+  "modal_label_pt": "Prisão em investigação de tráfico histórico",
+  "quantity_label_pt": "Nenhuma apreensão nova informada",
+  "quantity_note_pt": "Prisão 01/12, divulgação 04/12; nenhum produto ou espécime atribuído.",
+  "geographic_note_pt": "Referência administrativa de Bagalkot; município e local exato da prisão não divulgados.",
+  "card_text_pt": "STSF anuncia prisão ligada a investigação de tráfico de tigres em Karnataka. Nenhuma apreensão nova informada.",
+  "context_pt": "[O] A STSF de Madhya Pradesh anunciou em 04/12/2026 a prisão de investigado por caça e tráfico internacional de partes de tigre. A imprensa, citando autoridades, situa a prisão em 01/12 no distrito de Bagalkot e a investigação em 2024–2025; não houve descrição de nova apreensão de fauna nesta prisão. A acusação não é condenação. [T] *Panthera tigris* é EN na IUCN 2022 e CITES I; não listado nominalmente nos apêndices CMS de 27/06/2026. Não atribuir rota contemporânea nem outras cargas da investigação. ",
+  "route_audit_note_pt": "Nenhuma rota documentada.",
+  "references_text_pt": "[O] https://www.stsfmp.org/blog/pr-89-2026 ; [O] https://timesofindia.indiatimes.com/city/bhopal/mp-poaching-suspects-follow-veerappans-sandalwood-route-to-karnataka-cbi-and-tiger-strike-force-track-down-2-fugitives-wanted-in-major-wildlife-trafficking-cases/articleshow/136459041.cms ; [T] https://www.ecbc.in/resources/state/Karnataka.pdf ; [T] https://doi.org/10.2305/IUCN.UK.2022-1.RLTS.T15955A214862019.en ; [T] https://www.cms.int/sites/default/files/basic_page_documents/revised-appendices_cop15_e.pdf ; [T] https://cites.org/eng/app/appendices.php",
+  "title_en": "STSF announces arrest linked to tiger trafficking investigation in Karnataka",
+  "location_label_en": "Bagalkot district, Karnataka, India",
+  "fauna_label_en": "Mammals",
+  "taxon_text_en": "*Panthera tigris* — investigation, no new specimen",
+  "modal_label_en": "Arrest in historical trafficking investigation",
+  "quantity_label_en": "No new seizure reported",
+  "quantity_note_en": "Arrest 1 December, announcement 4 December; no product or specimen assigned.",
+  "geographic_note_en": "Bagalkot administrative reference; municipality and exact arrest point unreported.",
+  "card_text_en": "STSF announces arrest linked to tiger trafficking investigation in Karnataka. No new seizure reported.",
+  "context_en": "[O] Madhya Pradesh STSF announced on 4 December 2026 the arrest of a suspect investigated for tiger poaching and international parts trafficking. Press citing authorities dates the arrest to 1 December in Bagalkot district and the investigation to 2024–25; no new wildlife seizure was described at this arrest. Allegations are not convictions. [T] *Panthera tigris* is EN in IUCN 2022 and CITES I; not named in the CMS appendices effective 27 June 2026. No contemporary route or other case quantities assigned. ",
+  "route_audit_note_en": "No documented route.",
+  "references_text_en": "[O] https://www.stsfmp.org/blog/pr-89-2026 ; [O] https://timesofindia.indiatimes.com/city/bhopal/mp-poaching-suspects-follow-veerappans-sandalwood-route-to-karnataka-cbi-and-tiger-strike-force-track-down-2-fugitives-wanted-in-major-wildlife-trafficking-cases/articleshow/136459041.cms ; [T] https://www.ecbc.in/resources/state/Karnataka.pdf ; [T] https://doi.org/10.2305/IUCN.UK.2022-1.RLTS.T15955A214862019.en ; [T] https://www.cms.int/sites/default/files/basic_page_documents/revised-appendices_cop15_e.pdf ; [T] https://cites.org/eng/app/appendices.php",
+  "title_es": "STSF anuncia detención ligada a investigación de tráfico de tigres en Karnataka",
+  "location_label_es": "Distrito de Bagalkot, Karnataka, India",
+  "fauna_label_es": "Mamíferos",
+  "taxon_text_es": "*Panthera tigris* — investigación, sin nuevo espécimen",
+  "modal_label_es": "Detención en investigación de tráfico histórico",
+  "quantity_label_es": "Sin nueva incautación informada",
+  "quantity_note_es": "Detención 01/12, anuncio 04/12; ningún producto ni espécimen atribuido.",
+  "geographic_note_es": "Referencia administrativa de Bagalkot; municipio y punto exacto de detención no informados.",
+  "card_text_es": "STSF anuncia detención ligada a investigación de tráfico de tigres en Karnataka. Sin nueva incautación informada.",
+  "context_es": "[O] La STSF de Madhya Pradesh anunció el 04/12/2026 la detención de un investigado por caza y tráfico internacional de partes de tigre. La prensa, citando autoridades, sitúa la detención el 01/12 en el distrito de Bagalkot y la investigación en 2024–25; no se describió nueva incautación de fauna en esta detención. La acusación no equivale a condena. [T] *Panthera tigris* es EN en UICN 2022 y CITES I; no figura nominalmente en los apéndices CMS de 27/06/2026. No asignar ruta contemporánea ni otras cantidades. ",
+  "route_audit_note_es": "Sin ruta documentada.",
+  "references_text_es": "[O] https://www.stsfmp.org/blog/pr-89-2026 ; [O] https://timesofindia.indiatimes.com/city/bhopal/mp-poaching-suspects-follow-veerappans-sandalwood-route-to-karnataka-cbi-and-tiger-strike-force-track-down-2-fugitives-wanted-in-major-wildlife-trafficking-cases/articleshow/136459041.cms ; [T] https://www.ecbc.in/resources/state/Karnataka.pdf ; [T] https://doi.org/10.2305/IUCN.UK.2022-1.RLTS.T15955A214862019.en ; [T] https://www.cms.int/sites/default/files/basic_page_documents/revised-appendices_cop15_e.pdf ; [T] https://cites.org/eng/app/appendices.php"
+}
