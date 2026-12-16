@@ -2,7 +2,7 @@
   "store_schema": 1,
   "source_file": "cases.json",
   "source_sha256": "a55bb9b4069ee6071a859cc47f4ee410a4c8325eac53ba5937b24af433f1d349",
-  "record_count": 1882,
+  "record_count": 1891,
   "top_level": "object",
   "records_key": "cases",
   "passthrough": {
@@ -2422,7 +2422,16 @@
     "2025/09/tg-h-hist-20250902-co-tumaco.json",
     "2025/11/tg-h-hist-20251130-in-kochi.json",
     "2026/02/tg-h-hist-20260228-gt-capital.json",
-    "2026/03/tg-h-hist-20260327-gt-capital.json"
+    "2026/03/tg-h-hist-20260327-gt-capital.json",
+    "2026/12/tgh-20261203-us-fort-walton-beach-reptile-investigation.json",
+    "2026/12/tgh-20261205-in-patharkhmah-8-392kg-pangolin-scales.json",
+    "2026/12/tgh-20261208-pk-lahore-10-scorpions.json",
+    "2026/12/tgh-20261208-pk-muzaffargarh-25-partridges.json",
+    "2026/12/tgh-20261209-ar-pichanal-9-market-birds.json",
+    "2026/12/tgh-20261210-es-tenerife-23-wild-birds.json",
+    "2026/12/tgh-20261212-mx-cdmx-82-parcel-turtles.json",
+    "2026/12/tgh-20261213-co-chigorodo-felid-skin.json",
+    "2026/12/tgh-20261215-in-delhi-78-live-turtles-cbi.json"
   ],
-  "compiled_sha256": "7ac5ea751c215c20e8c844fc8e013b2522538291ecb0d24499ba0b4ed62600c1"
+  "compiled_sha256": "4c77aeeec556d827d6369dccdc5fe89923cf664cc28985cbbd6574e005118e96"
 }
