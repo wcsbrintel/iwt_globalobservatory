@@ -1,0 +1,188 @@
+{
+  "id": "tgh-2022-2023-us-florida-california-taiwan-turtle-trafficking",
+  "tgh_record_id": "TG-H-20261204-US-CA-TURTLE-EXPORT-PLEA-001",
+  "status": "VALIDATED",
+  "country": "Estados Unidos",
+  "country_code": "US",
+  "region": "Américas",
+  "event_date": "2022-01-14",
+  "event_end_date": "2023-12-12",
+  "event_date_precision": "range",
+  "publication_date": "2026-12-04",
+  "publication_date_precision": "day",
+  "date_role": "historical_period_publication_later",
+  "coordinates": {
+    "lat": 37.77493,
+    "lon": -122.41942
+  },
+  "coordinate_precision": "city_generalized",
+  "georeference_method": "documented_generalized_reference",
+  "is_exact_seizure_position": false,
+  "fauna_groups_aggregated": [
+    "Répteis"
+  ],
+  "modal_primary": "Comércio e exportação fraudulenta histórica",
+  "quantity_count": null,
+  "quantity_kind": "unknown",
+  "quantity_qualifier": "unknown",
+  "quantity_by_group": {},
+  "quantity_unassigned": 0,
+  "aggregate_operation": false,
+  "exclude_from_totals": true,
+  "trafficking_evidence_level": "JUDICIALLY_ADMITTED_HISTORICAL_TRADE_NO_NEW_SEIZURE",
+  "route_audit_status": "HISTORICAL_CONTEXT_ONLY",
+  "source_label": "US Department of Justice",
+  "source_url": "https://www.justice.gov/opa/pr/california-man-and-company-plead-guilty-trafficking-turtles",
+  "taxon_text": "1.732 loggerhead musk, 106 stripe-neck musk, 16 three-striped mud; nomes científicos condicionais",
+  "localization_schema_version": 1,
+  "case_context_status": "PT_EN_ES_OSINT_REVIEWED",
+  "source_reconciliation_status": "TG_H_PUBLICATION_AUDIT_2026_12_16",
+  "ingestion_batch": "TG-H-2026-12-16-REMAINING-USER_APPROVED",
+  "image_url": null,
+  "image_source_url": null,
+  "image_status": "NOT_VALIDATED",
+  "species_conservation_review": {
+    "review_date": "2026-12-16",
+    "records": [
+      {
+        "id": "TG-H-20261204-US-CA-TURTLE-EXPORT-PLEA-001",
+        "taxon": "Loggerhead musk turtle — *Sternotherus minor* provável",
+        "quantity": "1.732 HISTÓRICOS (2022–2023)",
+        "identification": "Nome comum DOJ; identificação científica por cruzamento vernacular",
+        "iucn": "LC (Brown et al. 2025) — condicional à identificação",
+        "iucn_source": "https://iucn-tftsg.org/wp-content/uploads/crm.10.checklist.atlas_.v10.2025.pdf",
+        "cites": "Apêndice II desde 2023, referência checklist 2025",
+        "cites_source": "https://iucn-tftsg.org/wp-content/uploads/crm.10.checklist.atlas_.v10.2025.pdf",
+        "cms": "Não listado nominalmente na versão vigente de 27/06/2026",
+        "cms_source": "https://www.cms.int/sites/default/files/basic_page_documents/revised-appendices_cop15_e.pdf",
+        "caveats": "Grupo vernacular de compras históricas admitidas; identificação científica condicional; não somar aos >2.000 alegados nem a tentativa de 292."
+      },
+      {
+        "id": "TG-H-20261204-US-CA-TURTLE-EXPORT-PLEA-001",
+        "taxon": "Stripe-neck musk turtle — *Sternotherus peltifer* provável",
+        "quantity": "106 HISTÓRICOS",
+        "identification": "Nome comum DOJ; laudo taxonômico não obtido",
+        "iucn": "DD (2025) — condicional à identificação",
+        "iucn_source": "https://iucn-tftsg.org/wp-content/uploads/crm.10.checklist.atlas_.v10.2025.pdf",
+        "cites": "Apêndice II desde 2023, referência checklist 2025",
+        "cites_source": "https://iucn-tftsg.org/wp-content/uploads/crm.10.checklist.atlas_.v10.2025.pdf",
+        "cms": "Não listado nominalmente na versão vigente de 27/06/2026",
+        "cms_source": "https://www.cms.int/sites/default/files/basic_page_documents/revised-appendices_cop15_e.pdf",
+        "caveats": "Grupo vernacular de compras históricas admitidas; identificação científica condicional; não somar aos >2.000 alegados nem a tentativa de 292."
+      },
+      {
+        "id": "TG-H-20261204-US-CA-TURTLE-EXPORT-PLEA-001",
+        "taxon": "Three-striped mud turtle — *Kinosternon baurii* provável",
+        "quantity": "16 HISTÓRICOS",
+        "identification": "Nome comum DOJ, identificação por hipótese",
+        "iucn": "NT (Johnston et al. 2025) — condicional à identificação",
+        "iucn_source": "https://iucn-tftsg.org/wp-content/uploads/crm.10.checklist.atlas_.v10.2025.pdf",
+        "cites": "Apêndice II desde 2023, referência checklist 2025",
+        "cites_source": "https://iucn-tftsg.org/wp-content/uploads/crm.10.checklist.atlas_.v10.2025.pdf",
+        "cms": "Não listado nominalmente na versão vigente de 27/06/2026",
+        "cms_source": "https://www.cms.int/sites/default/files/basic_page_documents/revised-appendices_cop15_e.pdf",
+        "caveats": "Grupo vernacular de compras históricas admitidas; identificação científica condicional; não somar aos >2.000 alegados nem a tentativa de 292."
+      }
+    ],
+    "policy": "Only substantiated identification; no inference of origin or status."
+  },
+  "context_references": [
+    {
+      "id": "O",
+      "type": "case_source",
+      "label": "[O]",
+      "url": "https://www.justice.gov/opa/pr/california-man-and-company-plead-guilty-trafficking-turtles"
+    },
+    {
+      "id": "O",
+      "type": "case_source",
+      "label": "[O]",
+      "url": "https://www.justice.gov/opa/pr/louisiana-man-detained-turtle-trafficking-charges"
+    },
+    {
+      "id": "O",
+      "type": "case_source",
+      "label": "[O]",
+      "url": "https://www.justice.gov/index.php/enrd/blog/environmental-crimes-bulletin-june-2026"
+    },
+    {
+      "id": "T",
+      "type": "technical_source",
+      "label": "[T]",
+      "url": "https://iucn-tftsg.org/wp-content/uploads/crm.10.checklist.atlas_.v10.2025.pdf"
+    },
+    {
+      "id": "T",
+      "type": "technical_source",
+      "label": "[T]",
+      "url": "https://www.geonames.org/5391959/san-francisco.html"
+    },
+    {
+      "id": "T",
+      "type": "technical_source",
+      "label": "[T]",
+      "url": "https://www.cms.int/sites/default/files/basic_page_documents/revised-appendices_cop15_e.pdf"
+    },
+    {
+      "id": "T",
+      "type": "technical_source",
+      "label": "[T]",
+      "url": "https://cites.org/eng/app/appendices.php"
+    }
+  ],
+  "context_evidence_audit": {
+    "review_date": "2026-12-16",
+    "categories_present": [
+      "O",
+      "T"
+    ],
+    "no_forced_references": true,
+    "no_route_inference": true,
+    "source_case_notes": "Manifesto com 1.825 caminhos e 273 arquivos pertinentes examinados (abril, dezembro, maio/2026, 2022–2023, fevereiro/2024 e termos correlatos). Nenhuma correspondência identificada; datas e quantidades com ressalvas.",
+    "canonical_manifest_count_before_publication": 1825,
+    "individual_records_reviewed": 273,
+    "trade_not_proven": false
+  },
+  "historical_event": true,
+  "related_tgh_ids": [
+    "TG-H-20260428-US-CA-TURTLE-INDICTMENT-001"
+  ],
+  "historical_subject_count": 1854,
+  "historical_attempted_count_not_summed": 292,
+  "title_pt": "Empresa admite esquema histórico de exportação ilegal de tartarugas à Taiwan",
+  "location_label_pt": "San Francisco (exportação histórica), Califórnia, EUA",
+  "fauna_label_pt": "Répteis",
+  "taxon_text_pt": "1.732 loggerhead musk, 106 stripe-neck musk, 16 three-striped mud; nomes científicos condicionais",
+  "modal_label_pt": "Comércio e exportação fraudulenta histórica",
+  "quantity_label_pt": "1.854 tartarugas históricas; nenhuma nova apreensão",
+  "quantity_note_pt": "1.854 compras admitidas em 2022–23, não um lote ou nova apreensão. Não somar >2.000 alegados nem a tentativa de 292.",
+  "geographic_note_pt": "Referência urbana de San Francisco, porto de exportação identificado, sem instalações específicas.",
+  "card_text_pt": "Empresa admite esquema histórico de exportação ilegal de tartarugas à Taiwan. 1.854 tartarugas históricas; nenhuma nova apreensão.",
+  "context_pt": "[O] O DOJ informou que em 04/12/2026 uma empresa e seu diretor admitiram ter adquirido 1.854 tartarugas coletadas ilegalmente na Flórida entre 14/01/2022 e 12/12/2023 e exportado os animais de San Francisco a Taiwan com documentação de reprodução em cativeiro falsa. O indiciamento de 28/04/2026 do fornecedor e o processo contra outro acusado fazem parte do mesmo esquema; mais de 2.000 são alegações da acusação, não um lote adicional. A tentativa de exportar 292 não deve ser somada. [T] DOJ informa inclusão dos grupos em CITES II desde fevereiro de 2023; nomes comuns cruzados com checklist 2025, identificação individual não periciada. Nenhuma apreensão de dezembro; os demais acusados não foram declarados culpados por esta confissão. Flórida → San Francisco → Taiwan, fluxo histórico comprovado; não desenhar remessa de dezembro de 2026. [T] Referências IUCN 2025, condicionais aos nomes científicos: *Sternotherus minor* LC, *Sternotherus peltifer* DD e *Kinosternon baurii* NT; os três CITES II, nenhum nominalmente listado CMS.",
+  "route_audit_note_pt": "Flórida → San Francisco → Taiwan, fluxo histórico comprovado; não desenhar remessa de dezembro de 2026.",
+  "references_text_pt": "[O] https://www.justice.gov/opa/pr/california-man-and-company-plead-guilty-trafficking-turtles ; [O] https://www.justice.gov/opa/pr/louisiana-man-detained-turtle-trafficking-charges ; [O] https://www.justice.gov/index.php/enrd/blog/environmental-crimes-bulletin-june-2026 ; [T] https://iucn-tftsg.org/wp-content/uploads/crm.10.checklist.atlas_.v10.2025.pdf ; [T] https://www.geonames.org/5391959/san-francisco.html ; [T] https://www.cms.int/sites/default/files/basic_page_documents/revised-appendices_cop15_e.pdf ; [T] https://cites.org/eng/app/appendices.php",
+  "title_en": "Company admits historical illegal turtle exports to Taiwan",
+  "location_label_en": "San Francisco (historical export), California, USA",
+  "fauna_label_en": "Reptiles",
+  "taxon_text_en": "1,732 loggerhead musk, 106 stripe-neck musk, 16 three-striped mud; scientific IDs conditional",
+  "modal_label_en": "Historical illegal trade and fraudulent export",
+  "quantity_label_en": "1,854 historical turtles; no new seizure",
+  "quantity_note_en": "1,854 admitted purchases in 2022–23, not one shipment or new seizure. Do not add >2,000 alleged or the attempted 292.",
+  "geographic_note_en": "San Francisco city reference, identified export city, no specific facility.",
+  "card_text_en": "Company admits historical illegal turtle exports to Taiwan. 1,854 historical turtles; no new seizure.",
+  "context_en": "[O] DOJ reported that on 4 December 2026 a company and its executive admitted obtaining 1,854 illegally collected Florida turtles between 14 January 2022 and 12 December 2023 and exporting them from San Francisco to Taiwan using false captive-breeding declarations. The supplier's 28 April 2026 indictment and proceedings against another defendant concern the same scheme; the alleged >2,000 is not a second lot. Do not add the attempted 292. [T] DOJ reports Appendix II listing of the groups since February 2023; the 2025 checklist supports vernacular cross-references, not individual identification. No new December seizure; the plea does not establish guilt of other defendants. Florida → San Francisco → Taiwan, documented historical flow; not a December 2026 shipment. [T] Conditional 2025 IUCN references: *Sternotherus minor* LC, *Sternotherus peltifer* DD and *Kinosternon baurii* NT; all CITES II, none named in CMS.",
+  "route_audit_note_en": "Florida → San Francisco → Taiwan, documented historical flow; not a December 2026 shipment.",
+  "references_text_en": "[O] https://www.justice.gov/opa/pr/california-man-and-company-plead-guilty-trafficking-turtles ; [O] https://www.justice.gov/opa/pr/louisiana-man-detained-turtle-trafficking-charges ; [O] https://www.justice.gov/index.php/enrd/blog/environmental-crimes-bulletin-june-2026 ; [T] https://iucn-tftsg.org/wp-content/uploads/crm.10.checklist.atlas_.v10.2025.pdf ; [T] https://www.geonames.org/5391959/san-francisco.html ; [T] https://www.cms.int/sites/default/files/basic_page_documents/revised-appendices_cop15_e.pdf ; [T] https://cites.org/eng/app/appendices.php",
+  "title_es": "Empresa admite esquema histórico de exportaciones ilícitas de tortugas a Taiwán",
+  "location_label_es": "San Francisco (exportación histórica), California, EE. UU.",
+  "fauna_label_es": "Reptiles",
+  "taxon_text_es": "1.732 loggerhead musk, 106 stripe-neck musk, 16 three-striped mud; identificación científica condicional",
+  "modal_label_es": "Comercio y exportación fraudulenta histórica",
+  "quantity_label_es": "1.854 tortugas históricas; ninguna nueva incautación",
+  "quantity_note_es": "1.854 compras admitidas en 2022–23, no un envío único ni nueva incautación. No sumar >2.000 alegadas ni el intento de 292.",
+  "geographic_note_es": "Referencia urbana de San Francisco, ciudad de exportación identificada, sin instalación específica.",
+  "card_text_es": "Empresa admite esquema histórico de exportaciones ilícitas de tortugas a Taiwán. 1.854 tortugas históricas; ninguna nueva incautación.",
+  "context_es": "[O] El DOJ informó que el 04/12/2026 una empresa y su director admitieron adquirir 1.854 tortugas extraídas ilegalmente de Florida entre 14/01/2022 y 12/12/2023 y exportarlas de San Francisco a Taiwán con falsas declaraciones de cría en cautiverio. La acusación del proveedor del 28/04/2026 y el proceso de otro acusado pertenecen al mismo esquema; las más de 2.000 alegadas no son otro lote. No sumar el intento de 292. [T] DOJ informa inclusión de los grupos en CITES II desde febrero de 2023; la lista de 2025 orienta nombres vernáculos, no identificación individual. Sin incautación de diciembre; la admisión no determina culpabilidad de otros acusados. Florida → San Francisco → Taiwán, flujo histórico documentado; no envío de diciembre de 2026. [T] Referencias UICN 2025 condicionales: *Sternotherus minor* LC, *Sternotherus peltifer* DD y *Kinosternon baurii* NT; los tres CITES II, ninguno listado nominalmente en CMS.",
+  "route_audit_note_es": "Florida → San Francisco → Taiwán, flujo histórico documentado; no envío de diciembre de 2026.",
+  "references_text_es": "[O] https://www.justice.gov/opa/pr/california-man-and-company-plead-guilty-trafficking-turtles ; [O] https://www.justice.gov/opa/pr/louisiana-man-detained-turtle-trafficking-charges ; [O] https://www.justice.gov/index.php/enrd/blog/environmental-crimes-bulletin-june-2026 ; [T] https://iucn-tftsg.org/wp-content/uploads/crm.10.checklist.atlas_.v10.2025.pdf ; [T] https://www.geonames.org/5391959/san-francisco.html ; [T] https://www.cms.int/sites/default/files/basic_page_documents/revised-appendices_cop15_e.pdf ; [T] https://cites.org/eng/app/appendices.php"
+}
