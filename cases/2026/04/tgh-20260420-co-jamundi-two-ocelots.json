@@ -1,0 +1,158 @@
+{
+  "id": "tgh-20260420-co-jamundi-two-ocelots",
+  "tgh_record_id": "TG-H-20260420-CO-VALLE-JAMUNDI-2-OCELOTS-001",
+  "status": "VALIDATED",
+  "country": "Colômbia",
+  "country_code": "CO",
+  "region": "Américas",
+  "event_date": null,
+  "event_end_date": null,
+  "event_date_precision": "unknown",
+  "publication_date": "2026-04-20",
+  "publication_date_precision": "day",
+  "date_role": "publication_only_event_day_unconfirmed",
+  "coordinates": {
+    "lat": 3.258751,
+    "lon": -76.538472
+  },
+  "coordinate_precision": "municipality_generalized",
+  "georeference_method": "documented_generalized_reference",
+  "is_exact_seizure_position": false,
+  "fauna_groups_aggregated": [
+    "Mamíferos"
+  ],
+  "modal_primary": "Cativeiro irregular; oferta digital alegada",
+  "quantity_count": 2,
+  "quantity_kind": "animals",
+  "quantity_qualifier": "exact",
+  "quantity_by_group": {
+    "Mamíferos": 2
+  },
+  "quantity_unassigned": 0,
+  "aggregate_operation": false,
+  "exclude_from_totals": true,
+  "trafficking_evidence_level": "WILDLIFE_RECOVERY_AND_ALLEGED_ONLINE_OFFER",
+  "route_audit_status": "NO_UNVERIFIED_ROUTE",
+  "source_label": "CVC / Noticias RCN",
+  "source_url": "https://www.cvc.gov.co/rescatadas-dos-ocelotes-hembras-en-jamundi",
+  "taxon_text": "Duas fêmeas adultas de Leopardus pardalis",
+  "localization_schema_version": 1,
+  "case_context_status": "PT_EN_ES_OSINT_REVIEWED",
+  "source_reconciliation_status": "TG_H_PUBLICATION_AUDIT_2026_12_16",
+  "ingestion_batch": "TG-H-2026-12-16-REMAINING-USER_APPROVED",
+  "image_url": null,
+  "image_source_url": null,
+  "image_status": "NOT_VALIDATED",
+  "species_conservation_review": {
+    "review_date": "2026-12-16",
+    "records": [
+      {
+        "id": "TG-H-20260420-CO-VALLE-JAMUNDI-2-OCELOTS-001",
+        "taxon": "Jaguatirica / ocelote — *Leopardus pardalis*",
+        "quantity": "2 fêmeas adultas",
+        "identification": "Espécie e sexo confirmados pela CVC, corrigindo notícia posterior",
+        "iucn": "LC — IUCN global",
+        "iucn_source": "https://www.gov.br/icmbio/pt-br/assuntos/biodiversidade/pan/pan-grandes-felinos/1-ciclo/produtos/2023-pan-grandes-felinos-acao_3-7_manual_identificacao_partes_de_felinos_capa.pdf",
+        "cites": "Apêndice I",
+        "cites_source": "https://cites.org/sites/default/files/eng/com/ac-pc/ac31-pc25/E-AC31-41-01-PC25-39-01.pdf",
+        "cms": "Não listado nominalmente na versão vigente de 27/06/2026",
+        "cms_source": "https://www.cms.int/sites/default/files/basic_page_documents/revised-appendices_cop15_e.pdf",
+        "caveats": "IUCN LC não significa venda legal; indício de comércio digital exclusivo da reportagem RCN, sem fonte primária. CITES I consistente."
+      }
+    ],
+    "policy": "Only substantiated identification; no inference of origin or status."
+  },
+  "context_references": [
+    {
+      "id": "O",
+      "type": "case_source",
+      "label": "[O]",
+      "url": "https://www.cvc.gov.co/rescatadas-dos-ocelotes-hembras-en-jamundi"
+    },
+    {
+      "id": "O",
+      "type": "case_source",
+      "label": "[O]",
+      "url": "https://www.noticiasrcn.com/colombia/cayo-red-que-tenia-varios-ocelotes-encerrados-en-una-vivienda-en-jamundi-1016560"
+    },
+    {
+      "id": "O",
+      "type": "case_source",
+      "label": "[O]",
+      "url": "https://www.elpais.com.co/judicial/video-detienen-a-mujer-en-jamundi-tras-hallazgo-de-dos-ocelotes-en-cautiverio-en-finca-equina-2028.html"
+    },
+    {
+      "id": "T",
+      "type": "technical_source",
+      "label": "[T]",
+      "url": "https://www.gov.br/icmbio/pt-br/assuntos/biodiversidade/pan/pan-grandes-felinos/1-ciclo/produtos/2023-pan-grandes-felinos-acao_3-7_manual_identificacao_partes_de_felinos_capa.pdf"
+    },
+    {
+      "id": "T",
+      "type": "technical_source",
+      "label": "[T]",
+      "url": "https://www.datos.gov.co/api/views/gdxc-w37w/rows.pdf"
+    },
+    {
+      "id": "T",
+      "type": "technical_source",
+      "label": "[T]",
+      "url": "https://www.cms.int/sites/default/files/basic_page_documents/revised-appendices_cop15_e.pdf"
+    },
+    {
+      "id": "T",
+      "type": "technical_source",
+      "label": "[T]",
+      "url": "https://cites.org/eng/app/appendices.php"
+    }
+  ],
+  "context_evidence_audit": {
+    "review_date": "2026-12-16",
+    "categories_present": [
+      "O",
+      "T"
+    ],
+    "no_forced_references": true,
+    "no_route_inference": true,
+    "source_case_notes": "Manifesto com 1.825 caminhos e 273 arquivos pertinentes examinados (abril, dezembro, maio/2026, 2022–2023, fevereiro/2024 e termos correlatos). Nenhuma correspondência identificada; datas e quantidades com ressalvas.",
+    "canonical_manifest_count_before_publication": 1825,
+    "individual_records_reviewed": 273,
+    "trade_not_proven": true
+  },
+  "title_pt": "CVC resgata duas jaguatiricas em cativeiro irregular em Jamundí",
+  "location_label_pt": "Jamundí, Valle del Cauca, Colômbia",
+  "fauna_label_pt": "Mamíferos",
+  "taxon_text_pt": "Duas fêmeas adultas de *Leopardus pardalis*",
+  "modal_label_pt": "Cativeiro irregular; oferta digital alegada",
+  "quantity_label_pt": "2 jaguatiricas resgatadas",
+  "quantity_note_pt": "CVC confirma duas fêmeas; não duas operações, nem venda consumada.",
+  "geographic_note_pt": "Referência municipal DIVIPOLA; não residência.",
+  "card_text_pt": "CVC resgata duas jaguatiricas em cativeiro irregular em Jamundí. 2 jaguatiricas resgatadas.",
+  "context_pt": "[O] A autoridade CVC resgatou em Jamundí duas fêmeas adultas de jaguatirica (*Leopardus pardalis*) mantidas em condições inadequadas; uma apresentava danos nas unhas. A imprensa local de 28/04 atribuiu aos investigados possível oferta das felinas nas redes sociais, ponto que não está confirmado na nota veterinária original. [T] A IUCN global classifica o ocelote LC; a CITES o inclui no Apêndice I. Essa categoria LC não equivale à ausência de proteção legal. Não há comprador, pagamento nem rota documentados.  [T] Não listado nominalmente em CMS vigente; nenhuma rota estabelecida.",
+  "route_audit_note_pt": "Nenhuma rota documentada.",
+  "references_text_pt": "[O] https://www.cvc.gov.co/rescatadas-dos-ocelotes-hembras-en-jamundi ; [O] https://www.noticiasrcn.com/colombia/cayo-red-que-tenia-varios-ocelotes-encerrados-en-una-vivienda-en-jamundi-1016560 ; [O] https://www.elpais.com.co/judicial/video-detienen-a-mujer-en-jamundi-tras-hallazgo-de-dos-ocelotes-en-cautiverio-en-finca-equina-2028.html ; [T] https://www.gov.br/icmbio/pt-br/assuntos/biodiversidade/pan/pan-grandes-felinos/1-ciclo/produtos/2023-pan-grandes-felinos-acao_3-7_manual_identificacao_partes_de_felinos_capa.pdf ; [T] https://www.datos.gov.co/api/views/gdxc-w37w/rows.pdf ; [T] https://www.cms.int/sites/default/files/basic_page_documents/revised-appendices_cop15_e.pdf ; [T] https://cites.org/eng/app/appendices.php",
+  "title_en": "CVC rescues two ocelots from irregular captivity in Jamundí",
+  "location_label_en": "Jamundí, Valle del Cauca, Colombia",
+  "fauna_label_en": "Mammals",
+  "taxon_text_en": "Two adult female *Leopardus pardalis*",
+  "modal_label_en": "Irregular captivity; alleged online offer",
+  "quantity_label_en": "2 ocelots rescued",
+  "quantity_note_en": "CVC confirmed two females; not two operations or a completed sale.",
+  "geographic_note_en": "Municipal DIVIPOLA reference, not the premises.",
+  "card_text_en": "CVC rescues two ocelots from irregular captivity in Jamundí. 2 ocelots rescued.",
+  "context_en": "[O] CVC rescued two adult female ocelots (*Leopardus pardalis*) from unsuitable captivity in Jamundí; one showed claw damage. A 28 April local report alleged that the animals were being offered online, a claim not corroborated in the original veterinary authority release. [T] The species is globally IUCN LC and CITES Appendix I. This IUCN category does not negate strong legal protection; no buyer, transaction or route was established.  [T] Not named in the current CMS appendices; no route established.",
+  "route_audit_note_en": "No documented route.",
+  "references_text_en": "[O] https://www.cvc.gov.co/rescatadas-dos-ocelotes-hembras-en-jamundi ; [O] https://www.noticiasrcn.com/colombia/cayo-red-que-tenia-varios-ocelotes-encerrados-en-una-vivienda-en-jamundi-1016560 ; [O] https://www.elpais.com.co/judicial/video-detienen-a-mujer-en-jamundi-tras-hallazgo-de-dos-ocelotes-en-cautiverio-en-finca-equina-2028.html ; [T] https://www.gov.br/icmbio/pt-br/assuntos/biodiversidade/pan/pan-grandes-felinos/1-ciclo/produtos/2023-pan-grandes-felinos-acao_3-7_manual_identificacao_partes_de_felinos_capa.pdf ; [T] https://www.datos.gov.co/api/views/gdxc-w37w/rows.pdf ; [T] https://www.cms.int/sites/default/files/basic_page_documents/revised-appendices_cop15_e.pdf ; [T] https://cites.org/eng/app/appendices.php",
+  "title_es": "CVC rescata dos ocelotes en cautiverio irregular en Jamundí",
+  "location_label_es": "Jamundí, Valle del Cauca, Colombia",
+  "fauna_label_es": "Mamíferos",
+  "taxon_text_es": "Dos hembras adultas de *Leopardus pardalis*",
+  "modal_label_es": "Cautiverio irregular; oferta digital alegada",
+  "quantity_label_es": "2 ocelotes rescatados",
+  "quantity_note_es": "CVC confirmó dos hembras; no dos operaciones ni venta consumada.",
+  "geographic_note_es": "Referencia municipal DIVIPOLA, no el inmueble.",
+  "card_text_es": "CVC rescata dos ocelotes en cautiverio irregular en Jamundí. 2 ocelotes rescatados.",
+  "context_es": "[O] La CVC rescató dos ocelotes hembras adultas (*Leopardus pardalis*) en cautiverio inadecuado en Jamundí; una presentaba lesiones en las uñas. Una noticia del 28/04 atribuye a la investigación presuntas ofertas en redes sociales, no confirmadas por el boletín veterinario primario. [T] La especie figura como LC global UICN y en el Apéndice I de CITES. No se demostró comprador, pago ni ruta.  [T] No figura nominalmente en los apéndices CMS vigentes; sin ruta comprobada.",
+  "route_audit_note_es": "Sin ruta documentada.",
+  "references_text_es": "[O] https://www.cvc.gov.co/rescatadas-dos-ocelotes-hembras-en-jamundi ; [O] https://www.noticiasrcn.com/colombia/cayo-red-que-tenia-varios-ocelotes-encerrados-en-una-vivienda-en-jamundi-1016560 ; [O] https://www.elpais.com.co/judicial/video-detienen-a-mujer-en-jamundi-tras-hallazgo-de-dos-ocelotes-en-cautiverio-en-finca-equina-2028.html ; [T] https://www.gov.br/icmbio/pt-br/assuntos/biodiversidade/pan/pan-grandes-felinos/1-ciclo/produtos/2023-pan-grandes-felinos-acao_3-7_manual_identificacao_partes_de_felinos_capa.pdf ; [T] https://www.datos.gov.co/api/views/gdxc-w37w/rows.pdf ; [T] https://www.cms.int/sites/default/files/basic_page_documents/revised-appendices_cop15_e.pdf ; [T] https://cites.org/eng/app/appendices.php"
+}
