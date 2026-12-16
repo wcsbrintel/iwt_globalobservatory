@@ -1,0 +1,172 @@
+{
+  "id": "tgh-20240214-au-kakadu-crocodile-eggs",
+  "tgh_record_id": "TG-H-20261207-OC-AU-NT-KAKADU-CROC-EGGS-COURT-001",
+  "status": "VALIDATED",
+  "country": "Austrália",
+  "country_code": "AU",
+  "region": "Oceania",
+  "event_date": "2024-02-14",
+  "event_end_date": null,
+  "event_date_precision": "day",
+  "publication_date": "2026-12-07",
+  "publication_date_precision": "day",
+  "date_role": "event_and_later_publication",
+  "coordinates": {
+    "lat": -13.010833,
+    "lon": 132.519167
+  },
+  "coordinate_precision": "protected_area_generalized",
+  "georeference_method": "documented_generalized_reference",
+  "is_exact_seizure_position": false,
+  "fauna_groups_aggregated": [
+    "Répteis"
+  ],
+  "modal_primary": "Coleta ilegal para cadeia de criadouro",
+  "quantity_count": null,
+  "quantity_kind": "eggs",
+  "quantity_qualifier": "unknown",
+  "quantity_by_group": {},
+  "quantity_unassigned": 0,
+  "aggregate_operation": false,
+  "exclude_from_totals": true,
+  "trafficking_evidence_level": "JUDICIALLY_CONFIRMED_HISTORICAL_ILLEGAL_TAKE_FOR_FARM",
+  "route_audit_status": "HISTORICAL_CONTEXT_ONLY",
+  "source_label": "AAP / ABC News",
+  "source_url": "https://aapnews.aap.com.au/news/park-ban-for-men-who-admitted-stealing-croc-eggs",
+  "taxon_text": "Ovos de Crocodylus porosus",
+  "localization_schema_version": 1,
+  "case_context_status": "PT_EN_ES_OSINT_REVIEWED",
+  "source_reconciliation_status": "TG_H_PUBLICATION_AUDIT_2026_12_16",
+  "ingestion_batch": "TG-H-2026-12-16-REMAINING-USER_APPROVED",
+  "image_url": null,
+  "image_source_url": null,
+  "image_status": "NOT_VALIDATED",
+  "species_conservation_review": {
+    "review_date": "2026-12-16",
+    "records": [
+      {
+        "id": "TG-H-20261207-OC-AU-NT-KAKADU-CROC-EGGS-COURT-001",
+        "taxon": "Crocodilo de água salgada — *Crocodylus porosus*",
+        "quantity": "77 ovos historicamente vinculados a Kakadu de 186 DNA-testados; 973 ovos apreendidos historicamente em criadouro",
+        "identification": "Identificação por espécie explícita em cobertura ABC; coleta original 14/02/2024",
+        "iucn": "LC — IUCN global (avaliado 14/11/2019, publicado 2021)",
+        "iucn_source": "https://doi.org/10.2305/IUCN.UK.2021-2.RLTS.T5668A268788998.en",
+        "cites": "Apêndice II para população australiana; outras populações em I, com exceções específicas",
+        "cites_source": "https://www.legislation.gov.au/F2006B11595/2025-02-07/2025-02-07/text/original/epub/OEBPS/document_1/document_1.html",
+        "cms": "Apêndice II desde 1979",
+        "cms_source": "https://www.cms.int/species/crocodylus-porosus",
+        "caveats": "NÃO imputar 973+186+77 ovos como quantidades independentes. 0 novos ovos apreendidos em 01–10/12. IUCN LC não elimina proteção especial do Parque Kakadu."
+      }
+    ],
+    "policy": "Only substantiated identification; no inference of origin or status."
+  },
+  "context_references": [
+    {
+      "id": "O",
+      "type": "case_source",
+      "label": "[O]",
+      "url": "https://aapnews.aap.com.au/news/park-ban-for-men-who-admitted-stealing-croc-eggs"
+    },
+    {
+      "id": "O",
+      "type": "case_source",
+      "label": "[O]",
+      "url": "https://www.abc.net.au/news/2026-12-04/seb-robinson-outback-wrangler-plead-guilty-croc-egg-theft-kakadu/107447488"
+    },
+    {
+      "id": "O",
+      "type": "case_source",
+      "label": "[O]",
+      "url": "https://aapnews.aap.com.au/news/stolen-kakadu-croc-eggs-found-on-louis-vuitton-farm"
+    },
+    {
+      "id": "T",
+      "type": "technical_source",
+      "label": "[T]",
+      "url": "https://whc.unesco.org/en/list/0147/maps/"
+    },
+    {
+      "id": "T",
+      "type": "technical_source",
+      "label": "[T]",
+      "url": "https://www.cms.int/species/crocodylus-porosus"
+    },
+    {
+      "id": "T",
+      "type": "technical_source",
+      "label": "[T]",
+      "url": "https://www.legislation.gov.au/F2006B11595/2025-02-07/2025-02-07/text/original/epub/OEBPS/document_1/document_1.html"
+    },
+    {
+      "id": "T",
+      "type": "technical_source",
+      "label": "[T]",
+      "url": "https://iucncsg.org/wp-content/uploads/2026/07/Crocodylus-porosus-Red-List.pdf"
+    },
+    {
+      "id": "T",
+      "type": "technical_source",
+      "label": "[T]",
+      "url": "https://www.cms.int/sites/default/files/basic_page_documents/revised-appendices_cop15_e.pdf"
+    },
+    {
+      "id": "T",
+      "type": "technical_source",
+      "label": "[T]",
+      "url": "https://cites.org/eng/app/appendices.php"
+    }
+  ],
+  "context_evidence_audit": {
+    "review_date": "2026-12-16",
+    "categories_present": [
+      "O",
+      "T"
+    ],
+    "no_forced_references": true,
+    "no_route_inference": true,
+    "source_case_notes": "Manifesto com 1.825 caminhos e 273 arquivos pertinentes examinados (abril, dezembro, maio/2026, 2022–2023, fevereiro/2024 e termos correlatos). Nenhuma correspondência identificada; datas e quantidades com ressalvas.",
+    "canonical_manifest_count_before_publication": 1825,
+    "individual_records_reviewed": 273,
+    "trade_not_proven": false
+  },
+  "historical_event": true,
+  "historical_linked_eggs": 77,
+  "historical_dna_tested_eggs": 186,
+  "historical_eggs_seized_at_farm": 973,
+  "title_pt": "Coleta ilegal de ovos de crocodilo em Kakadu em 2024; condenações em 2026",
+  "location_label_pt": "Parque Nacional Kakadu, Território do Norte, Austrália",
+  "fauna_label_pt": "Répteis",
+  "taxon_text_pt": "Ovos de *Crocodylus porosus*",
+  "modal_label_pt": "Coleta ilegal para cadeia de criadouro",
+  "quantity_label_pt": "77 ovos vinculados geneticamente a Kakadu; históricos",
+  "quantity_note_pt": "77 dentro de 186 testados, dentro de 973 apreendidos historicamente; não somar nem contar como indivíduos.",
+  "geographic_note_pt": "Referência UNESCO do parque, não ninhos nem local específico de retirada.",
+  "card_text_pt": "Coleta ilegal de ovos de crocodilo em Kakadu em 2024; condenações em 2026. 77 ovos vinculados geneticamente a Kakadu; históricos.",
+  "context_pt": "[O] Em 07/12/2026, tribunal em Darwin condenou dois acusados que admitiram retirar e deslocar ovos de crocodilo-de-água-salgada do Parque Nacional Kakadu. O fato ocorreu em fevereiro de 2024, quando uma equipe usou helicóptero e forneceu ovos a um criadouro; na investigação, 973 ovos foram apreendidos no estabelecimento, 186 testados por DNA e 77 atribuídos ao parque. As condenações envolveram obrigações de bom comportamento e proibição de entrada ou sobrevoo de Kakadu; processos de outros dois investigados continuam. O vínculo comercial refere-se à cadeia de fornecimento de 2024, não a comércio em dezembro. [I] A retirada de fauna em reserva federal envolve restrições especiais, inclusive direitos e importância cultural para proprietários tradicionais. [T] *Crocodylus porosus* é LC global (IUCN, avaliação 2019 publicada em 2021); a população australiana figura no Apêndice II da CITES, enquanto outras populações podem estar no I; CMS Apêndice II desde 1979. Não contabilizar ovos históricos como nova apreensão. Entrega histórica a Coolibah Crocodile Farm, sem nova rota em 2026; não georreferenciar instalações ou ninhos.",
+  "route_audit_note_pt": "Entrega histórica a Coolibah Crocodile Farm, sem nova rota em 2026; não georreferenciar instalações ou ninhos.",
+  "references_text_pt": "[O] https://aapnews.aap.com.au/news/park-ban-for-men-who-admitted-stealing-croc-eggs ; [O] https://www.abc.net.au/news/2026-12-04/seb-robinson-outback-wrangler-plead-guilty-croc-egg-theft-kakadu/107447488 ; [O] https://aapnews.aap.com.au/news/stolen-kakadu-croc-eggs-found-on-louis-vuitton-farm ; [T] https://whc.unesco.org/en/list/0147/maps/ ; [T] https://www.cms.int/species/crocodylus-porosus ; [T] https://www.legislation.gov.au/F2006B11595/2025-02-07/2025-02-07/text/original/epub/OEBPS/document_1/document_1.html ; [T] https://iucncsg.org/wp-content/uploads/2026/07/Crocodylus-porosus-Red-List.pdf ; [T] https://www.cms.int/sites/default/files/basic_page_documents/revised-appendices_cop15_e.pdf ; [T] https://cites.org/eng/app/appendices.php",
+  "title_en": "Illegal collection of crocodile eggs in Kakadu in 2024; convictions in 2026",
+  "location_label_en": "Kakadu National Park, Northern Territory, Australia",
+  "fauna_label_en": "Reptiles",
+  "taxon_text_en": "*Crocodylus porosus* eggs",
+  "modal_label_en": "Illegal collection for captive-farm supply",
+  "quantity_label_en": "77 eggs genetically linked to Kakadu; historical",
+  "quantity_note_en": "77 within 186 tested, within 973 historically seized; do not add or count as individuals.",
+  "geographic_note_en": "UNESCO park reference, not nests or specific collection sites.",
+  "card_text_en": "Illegal collection of crocodile eggs in Kakadu in 2024; convictions in 2026. 77 eggs genetically linked to Kakadu; historical.",
+  "context_en": "[O] On 7 December 2026, a Darwin court sentenced two defendants who admitted unlawfully collecting and moving saltwater crocodile eggs from Kakadu National Park. The ORIGINAL collection occurred in February 2024, using a helicopter to supply a crocodile farm. Authorities historically seized 973 eggs at the farm, tested 186, and genetically linked 77 of those to Kakadu. The two were placed on good-behaviour bonds and barred from the park; two other defendants' proceedings remain pending. This is a December judicial milestone, not a new seizure or sale. [I] Removing protected wildlife from a Commonwealth national park also harms its Traditional Owners' cultural interests. [T] *Crocodylus porosus* is IUCN LC globally (assessed 2019, published 2021), the Australian population is CITES Appendix II (other populations may be Appendix I), and the species is CMS Appendix II. Historical counts must not increase December totals. Historical delivery to Coolibah Crocodile Farm, no new 2026 route; no facility or nest georeferencing.",
+  "route_audit_note_en": "Historical delivery to Coolibah Crocodile Farm, no new 2026 route; no facility or nest georeferencing.",
+  "references_text_en": "[O] https://aapnews.aap.com.au/news/park-ban-for-men-who-admitted-stealing-croc-eggs ; [O] https://www.abc.net.au/news/2026-12-04/seb-robinson-outback-wrangler-plead-guilty-croc-egg-theft-kakadu/107447488 ; [O] https://aapnews.aap.com.au/news/stolen-kakadu-croc-eggs-found-on-louis-vuitton-farm ; [T] https://whc.unesco.org/en/list/0147/maps/ ; [T] https://www.cms.int/species/crocodylus-porosus ; [T] https://www.legislation.gov.au/F2006B11595/2025-02-07/2025-02-07/text/original/epub/OEBPS/document_1/document_1.html ; [T] https://iucncsg.org/wp-content/uploads/2026/07/Crocodylus-porosus-Red-List.pdf ; [T] https://www.cms.int/sites/default/files/basic_page_documents/revised-appendices_cop15_e.pdf ; [T] https://cites.org/eng/app/appendices.php",
+  "title_es": "Extracción ilegal de huevos de cocodrilo en Kakadu en 2024; condenas en 2026",
+  "location_label_es": "Parque Nacional Kakadu, Territorio del Norte, Australia",
+  "fauna_label_es": "Reptiles",
+  "taxon_text_es": "Huevos de *Crocodylus porosus*",
+  "modal_label_es": "Extracción ilícita para abastecimiento de criadero",
+  "quantity_label_es": "77 huevos vinculados genéticamente a Kakadu; históricos",
+  "quantity_note_es": "77 dentro de 186 analizados, dentro de 973 incautados históricamente; no sumar ni contar como individuos.",
+  "geographic_note_es": "Referencia UNESCO del parque, no nidos ni lugares específicos de extracción.",
+  "card_text_es": "Extracción ilegal de huevos de cocodrilo en Kakadu en 2024; condenas en 2026. 77 huevos vinculados genéticamente a Kakadu; históricos.",
+  "context_es": "[O] El 7 de diciembre de 2026 un tribunal de Darwin condenó a dos personas que admitieron extraer ilegalmente huevos de cocodrilo marino del Parque Nacional Kakadu. La recolección ORIGINAL fue en febrero de 2024, mediante helicóptero para abastecer un criadero. En la investigación se confiscaron 973 huevos, se analizaron 186 y 77 fueron atribuidos genéticamente a Kakadu. Los condenados recibieron obligaciones de buena conducta y prohibición de acceso al parque; otras dos causas siguen pendientes. Es un hito judicial de diciembre, no un decomiso nuevo. [I] La extracción en el parque afecta también a sus propietarios tradicionales. [T] *Crocodylus porosus*: UICN global LC (2019/2021), CITES II para la población australiana (otras pueden ser I), CMS II desde 1979. Las cifras históricas no se suman al mes. Entrega histórica a Coolibah Crocodile Farm, sin nueva ruta de 2026; no georreferenciar instalaciones ni nidos.",
+  "route_audit_note_es": "Entrega histórica a Coolibah Crocodile Farm, sin nueva ruta de 2026; no georreferenciar instalaciones ni nidos.",
+  "references_text_es": "[O] https://aapnews.aap.com.au/news/park-ban-for-men-who-admitted-stealing-croc-eggs ; [O] https://www.abc.net.au/news/2026-12-04/seb-robinson-outback-wrangler-plead-guilty-croc-egg-theft-kakadu/107447488 ; [O] https://aapnews.aap.com.au/news/stolen-kakadu-croc-eggs-found-on-louis-vuitton-farm ; [T] https://whc.unesco.org/en/list/0147/maps/ ; [T] https://www.cms.int/species/crocodylus-porosus ; [T] https://www.legislation.gov.au/F2006B11595/2025-02-07/2025-02-07/text/original/epub/OEBPS/document_1/document_1.html ; [T] https://iucncsg.org/wp-content/uploads/2026/07/Crocodylus-porosus-Red-List.pdf ; [T] https://www.cms.int/sites/default/files/basic_page_documents/revised-appendices_cop15_e.pdf ; [T] https://cites.org/eng/app/appendices.php"
+}
