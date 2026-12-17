@@ -1,6 +1,6 @@
 {
   "schema_version": "1.2",
-  "migration_status": "LIVE_GITHUB_DATA_1910_CASES",
+  "migration_status": "LIVE_GITHUB_DATA_1913_CASES",
   "source_site": {
     "name": "Observatório Global de Tráfico de Animais",
     "live_url": "https://wildlife-trafficking-dashboard.wcs-associa-6434.chatgpt.site",
@@ -10,7 +10,7 @@
   },
   "extracted_from_site_projection_at": "2026-09-22T00:00:00Z",
   "warning": "All 376 records use validated/source-reconciled case structures. PT/EN/ES fields, geodata, structured quantities and route safeguards are maintained. The 2026 sparse-country North Africa/Horn/Levant batch was ingested after full-base deduplication; source quantity discrepancies are preserved explicitly and routes are only rendered where documentary evidence supports them.",
-  "count": 1910,
+  "count": 1913,
   "reconstructed_at": "2026-09-22T08:12:00Z",
   "reconstruction_batches": [
     {
@@ -368,7 +368,7 @@
     "aggregate_flags_reviewed": true,
     "structured_quantities": true,
     "image_source_linkage_new_batch": true,
-    "updated_at": "2026-12-17T15:26:44Z",
+    "updated_at": "2026-12-17T17:44:26Z",
     "latest_ingestion_audit": "audits/2026-10-10-resume-59fd17b.json",
     "note": "Historical audit coverage remains 383 records; the linked latest ingestion audit covers the 28 additions, duplicate merge, date correction and whole-feed structural/UI validation.",
     "last_full_audit_at": "2026-10-10T11:32:58Z"
@@ -532,8 +532,8 @@
       "added_at": "2026-10-10T11:32:58Z"
     }
   ],
-  "updated_at": "2026-12-17T15:26:44Z",
-  "feed_updated_at": "2026-12-17T15:26:44Z",
+  "updated_at": "2026-12-17T17:44:26Z",
+  "feed_updated_at": "2026-12-17T17:44:26Z",
   "cases": [
     {
       "id": "2026-09-13__malkangiri-odisha",
@@ -168444,6 +168444,515 @@
       "references_text_es": "[O] https://www.gov.br/pf/pt-br/assuntos/noticias/2026/05/pf-cumpre-mandado-de-busca-e-apreensao-contra-suspeito-de-liderar-esquema-internacional-de-trafico-de-animais-silvestres ; [O] https://www.osaogoncalo.com.br/seguranca-publica/165075/pf-cumpre-mandado-de-busca-e-apreensao-contra-suspeito-de-liderar-esquema-internacional-de-trafico-de-animais-silvestres ; [T] https://www.gbif.org/taxon/3T6ZV ; [T] https://vnforest.gov.vn/wp-content/uploads/2026/04/E-Appendices-2026-03-05.pdf ; [T] https://www.cms.int/sites/default/files/uploads/revised-appendices_cop14_e.pdf",
       "occurred_at": "2026-05-01T00:00:00Z",
       "occurred_at_precision": "day"
+    },
+    {
+      "id": "tgh-20261209-cn-shenzhen-futian-four-ball-pythons",
+      "tgh_record_id": "TG-H-20261209-AS-CN-SHENZHEN4PYTHONS-001",
+      "status": "VALIDATED",
+      "country": "China",
+      "country_code": "CN",
+      "region": "Ásia",
+      "event_date": null,
+      "event_end_date": null,
+      "event_date_precision": "unknown",
+      "publication_date": "2026-12-09",
+      "publication_date_precision": "day",
+      "date_role": "publication_only_event_day_unconfirmed",
+      "coordinates": {
+        "lat": 22.5158,
+        "lon": 114.069
+      },
+      "coordinate_precision": "BORDER_PORT_REFERENCE_APPROXIMATE",
+      "georeference_method": "documented_locality_reference",
+      "georeference_source": "https://en.wikipedia.org/wiki/Futian_Port",
+      "is_exact_seizure_position": false,
+      "fauna_groups_aggregated": [
+        "Répteis"
+      ],
+      "modal_primary": "Ingresso fronteiriço não declarado",
+      "quantity_count": 4,
+      "quantity_kind": "animals",
+      "quantity_qualifier": "exact",
+      "quantity_by_group": {
+        "Répteis": 4
+      },
+      "quantity_unassigned": 0,
+      "aggregate_operation": false,
+      "exclude_from_totals": true,
+      "trafficking_evidence_level": "DIRECT_TRADE_OR_DOCUMENTED_IRREGULAR_TRANSPORT",
+      "route_audit_status": "ATTEMPTED_BORDER_CROSSING_ONLY",
+      "source_label": "The Paper / comunicado da Alfândega de Huanggang",
+      "source_url": "https://www.thepaper.cn/newsDetail_forward_34662842",
+      "taxon_text": "Python regius — píton-real",
+      "localization_schema_version": 1,
+      "case_context_status": "PT_EN_ES_OSINT_REVIEWED",
+      "source_reconciliation_status": "TG_H_PUBLICATION_AUDIT_2026_12_17",
+      "ingestion_batch": "TG-H-2026-12-17-GLOBAL-USER-PUBLICATION-APPROVED",
+      "added_at": "2026-12-17T17:43:17Z",
+      "context_updated_at": "2026-12-17T17:43:17Z",
+      "image_url": null,
+      "image_source_url": null,
+      "image_status": "NOT_VALIDATED",
+      "species_conservation_review": {
+        "review_date": "2026-12-17",
+        "records": [
+          {
+            "id": "TG-H-20261209-AS-CN-SHENZHEN4PYTHONS-001",
+            "taxon": "Python regius",
+            "quantity": 4,
+            "identification": "Identificação técnica da alfândega",
+            "iucn": "NT — global (WTI e iNaturalist)",
+            "iucn_source": "https://www.wti.org.in/wp-content/uploads/2025/12/SPECIES-ID-GUIDE_WCCD.pdf ; https://www.inaturalist.org/taxa/32158",
+            "cites": "II",
+            "cites_source": "https://www.thepaper.cn/newsDetail_forward_34662842",
+            "cms": "Não listado nos apêndices CMS COP15",
+            "cms_source": "https://www.cms.int/sites/default/files/basic_page_documents/revised-appendices_cop15_e.pdf",
+            "caveats": "Status IUCN corroborado por fonte secundária; não se localizou ficha primária atual diretamente."
+          }
+        ],
+        "policy": "Record IUCN/CITES/CMS with taxonomic uncertainty explicit. Status of cf. taxa applies only if identification is confirmed. No inference of individuals from derivatives."
+      },
+      "context_references": [
+        {
+          "id": "O",
+          "type": "case_source",
+          "label": "[O]",
+          "url": "https://www.thepaper.cn/newsDetail_forward_34662842"
+        },
+        {
+          "id": "T",
+          "type": "other_source",
+          "label": "[T]",
+          "url": "https://www.wti.org.in/wp-content/uploads/2025/12/SPECIES-ID-GUIDE_WCCD.pdf"
+        },
+        {
+          "id": "T",
+          "type": "other_source",
+          "label": "[T]",
+          "url": "https://www.cms.int/sites/default/files/basic_page_documents/revised-appendices_cop15_e.pdf"
+        }
+      ],
+      "context_evidence_audit": {
+        "review_date": "2026-12-17",
+        "categories_present": [
+          "O",
+          "T"
+        ],
+        "no_forced_references": true,
+        "no_route_inference": true,
+        "trade_not_proven": true,
+        "source_case_notes": "CITES II confirmado pela fonte aduaneira; IUCN NT corroborada em guia WTI e iNaturalist; data do fato não informada. | Fonte principal reaberta; deduplicação por local, data, fonte e itens contra a base e a TG-H."
+      },
+      "title_pt": "Alfândega de Futian intercepta quatro pítons-reais vivas",
+      "location_label_pt": "Posto de Futian, Shenzhen, Guangdong",
+      "fauna_label_pt": "Répteis",
+      "taxon_text_pt": "Python regius — píton-real",
+      "modal_label_pt": "Ingresso fronteiriço não declarado",
+      "quantity_label_pt": "4 pítons-reais vivas",
+      "quantity_note_pt": "Quatro indivíduos identificados pelo laboratório aduaneiro; dia da ocorrência não informado, excluído dos totais por data.",
+      "geographic_note_pt": "Ponto de referência do posto de fronteira, não da posição exata da fiscalização.",
+      "card_text_pt": "Alfândega de Futian intercepta quatro pítons-reais vivas",
+      "context_pt": "[O] Em 09/12, The Paper reproduziu comunicado aduaneiro de interceptação de quatro serpentes vivas na entrada de Futian, identificadas pelo laboratório como Python regius. O caso foi enviado à unidade anticontrabando. [T] A píton-real encontra-se NT na IUCN e CITES II, e não é listada nominalmente nos apêndices CMS vigentes. A passagem documenta o ingresso em Shenzhen, não a origem de captura ou destino comercial.\n\nQuatro indivíduos identificados pelo laboratório aduaneiro; dia da ocorrência não informado, excluído dos totais por data.",
+      "route_audit_note_pt": "Ingresso no território continental documentado, sem trajeto anterior ou destino comercial; nenhuma rota inferida.",
+      "references_text_pt": "[O] https://www.thepaper.cn/newsDetail_forward_34662842 ; [T] https://www.wti.org.in/wp-content/uploads/2025/12/SPECIES-ID-GUIDE_WCCD.pdf ; [T] https://www.cms.int/sites/default/files/basic_page_documents/revised-appendices_cop15_e.pdf",
+      "title_en": "Futian customs intercept four live ball pythons",
+      "location_label_en": "Futian checkpoint, Shenzhen, Guangdong",
+      "fauna_label_en": "Reptiles",
+      "taxon_text_en": "Python regius — ball python",
+      "modal_label_en": "Undeclared border entry",
+      "quantity_label_en": "4 live ball pythons",
+      "quantity_note_en": "Four animals identified by customs laboratory; incident day unknown, excluded from date-based totals.",
+      "geographic_note_en": "Border checkpoint reference point, not the precise inspection position.",
+      "card_text_en": "Futian customs intercept four live ball pythons",
+      "context_en": "[O] On 9 December The Paper reproduced a customs notice of four live snakes intercepted at Futian and identified by the customs laboratory as Python regius. The case was referred to anti-smuggling authorities. [T] Ball python is IUCN NT, CITES II and not listed in CMS appendices. The crossing establishes entry into Shenzhen, not capture origin or ultimate commercial destination.\n\nFour animals identified by customs laboratory; incident day unknown, excluded from date-based totals.",
+      "route_audit_note_en": "Mainland entry documented, but prior itinerary and commercial destination unknown; no inferred route.",
+      "references_text_en": "[O] https://www.thepaper.cn/newsDetail_forward_34662842 ; [T] https://www.wti.org.in/wp-content/uploads/2025/12/SPECIES-ID-GUIDE_WCCD.pdf ; [T] https://www.cms.int/sites/default/files/basic_page_documents/revised-appendices_cop15_e.pdf",
+      "title_es": "Aduanas de Futian interceptan cuatro pitones reales vivas",
+      "location_label_es": "Puesto fronterizo de Futian, Shenzhen, Guangdong",
+      "fauna_label_es": "Reptiles",
+      "taxon_text_es": "Python regius — pitón real",
+      "modal_label_es": "Entrada fronteriza no declarada",
+      "quantity_label_es": "4 pitones reales vivas",
+      "quantity_note_es": "Cuatro ejemplares identificados por laboratorio aduanero; día del hecho desconocido, excluido de totales por fecha.",
+      "geographic_note_es": "Referencia del puesto fronterizo, no de la posición exacta de la inspección.",
+      "card_text_es": "Aduanas de Futian interceptan cuatro pitones reales vivas",
+      "context_es": "[O] El 09/12 The Paper reprodujo un comunicado aduanero sobre cuatro serpientes vivas interceptadas en Futian e identificadas en laboratorio como Python regius. Se remitió a la unidad anticontrabando. [T] La pitón real es NT según UICN, CITES II y no figura en los apéndices CMS. El cruce acredita entrada a Shenzhen, no origen de captura ni destino comercial.\n\nCuatro ejemplares identificados por laboratorio aduanero; día del hecho desconocido, excluido de totales por fecha.",
+      "route_audit_note_es": "Entrada al territorio continental documentada, sin itinerario previo ni destino comercial; no se infiere ruta.",
+      "references_text_es": "[O] https://www.thepaper.cn/newsDetail_forward_34662842 ; [T] https://www.wti.org.in/wp-content/uploads/2025/12/SPECIES-ID-GUIDE_WCCD.pdf ; [T] https://www.cms.int/sites/default/files/basic_page_documents/revised-appendices_cop15_e.pdf",
+      "occurred_at": null,
+      "occurred_at_precision": "unknown"
+    },
+    {
+      "id": "tgh-20261210-br-registro-10-wildlife-craft-items",
+      "tgh_record_id": "TG-H-20261210-BR-SP-REGISTRO10PARTS-001",
+      "status": "VALIDATED",
+      "country": "Brasil",
+      "country_code": "BR",
+      "region": "Américas",
+      "event_date": "2026-12-10",
+      "event_end_date": null,
+      "event_date_precision": "day",
+      "publication_date": "2026-12-11",
+      "publication_date_precision": "day",
+      "date_role": "event_and_publication",
+      "coordinates": {
+        "lat": -24.488,
+        "lon": -47.844
+      },
+      "coordinate_precision": "municipality_reference_generalized",
+      "georeference_method": "documented_locality_reference",
+      "georeference_source": "https://geoftp.ibge.gov.br/cartas_e_mapas/mapas_para_fins_de_levantamentos_estatisticos/contagem_da_populacao_e_censo_agropecuario_2007/mapas_municipais_estatisticos/sp/registro.pdf",
+      "is_exact_seizure_position": false,
+      "fauna_groups_aggregated": [
+        "Mamíferos",
+        "Aves"
+      ],
+      "modal_primary": "Comércio físico irregular de derivados",
+      "quantity_count": 10,
+      "quantity_kind": "wildlife_items",
+      "quantity_qualifier": "exact",
+      "quantity_by_group": {},
+      "quantity_unassigned": 10,
+      "aggregate_operation": false,
+      "exclude_from_totals": false,
+      "trafficking_evidence_level": "DIRECT_TRADE_OR_DOCUMENTED_IRREGULAR_TRANSPORT",
+      "route_audit_status": "NO_DOCUMENTED_ROUTE",
+      "source_label": "Polícia Militar do Estado de São Paulo",
+      "source_url": "https://portaldenoticias.policiamilitar.sp.gov.br/artesao-e-multado-em-r-95-mil-por-comercializar-partes-de-animais-silvestres-em-registro/",
+      "taxon_text": "Lobo-guará, jaguatirica, macaco-prego, tamanduá-mirim, carcará, coruja-orelhuda e tatu (nomes comuns)",
+      "localization_schema_version": 1,
+      "case_context_status": "PT_EN_ES_OSINT_REVIEWED",
+      "source_reconciliation_status": "TG_H_PUBLICATION_AUDIT_2026_12_17",
+      "ingestion_batch": "TG-H-2026-12-17-GLOBAL-USER-PUBLICATION-APPROVED",
+      "added_at": "2026-12-17T17:43:17Z",
+      "context_updated_at": "2026-12-17T17:43:17Z",
+      "image_url": null,
+      "image_source_url": null,
+      "image_status": "NOT_VALIDATED",
+      "species_conservation_review": {
+        "review_date": "2026-12-17",
+        "records": [
+          {
+            "id": "TG-H-20261210-BR-SP-REGISTRO10PARTS-001",
+            "taxon": "cf. Chrysocyon brachyurus — lobo-guará",
+            "quantity": "Não discriminada; 1 pata mencionada",
+            "identification": "Vernacular; espécie provável (cf.), não laudo nominal",
+            "iucn": "NT — avaliação global 2015",
+            "iucn_source": "https://iucnredlist.yesdonations.com/species/4819/88135664",
+            "cites": "II",
+            "cites_source": "https://www.fishsec.org/app/uploads/2023/07/CITES-Appendix-2023-05-21.pdf#page=8 ; https://eur-lex.europa.eu/legal-content/EN/TXT/PDF/?uri=OJ%3AL_202601383",
+            "cms": "Não listado nos apêndices CMS COP15",
+            "cms_source": "https://www.cms.int/sites/default/files/basic_page_documents/revised-appendices_cop15_e.pdf",
+            "caveats": "Condicional à identificação científica; peças não indivíduos."
+          },
+          {
+            "id": "TG-H-20261210-BR-SP-REGISTRO10PARTS-001",
+            "taxon": "cf. Leopardus pardalis — jaguatirica",
+            "quantity": "Não discriminada",
+            "identification": "Vernacular; espécie provável (cf.), não laudo nominal",
+            "iucn": "LC — global",
+            "iucn_source": "https://datazone.darwinfoundation.org/en/checklist/?species=25375",
+            "cites": "I",
+            "cites_source": "https://cites.org/sites/default/files/esp/app/2025/S-Appendices-2025-02-07.pdf#page=10 ; https://eur-lex.europa.eu/legal-content/EN/TXT/PDF/?uri=OJ%3AL_202601383",
+            "cms": "Não listado nos apêndices CMS COP15",
+            "cms_source": "https://www.cms.int/sites/default/files/basic_page_documents/revised-appendices_cop15_e.pdf",
+            "caveats": "Condicional; não derivar contagem de animais."
+          },
+          {
+            "id": "TG-H-20261210-BR-SP-REGISTRO10PARTS-001",
+            "taxon": "cf. Tamandua tetradactyla — tamanduá-mirim",
+            "quantity": "Não discriminada",
+            "identification": "Vernacular; espécie provável (cf.), não laudo nominal",
+            "iucn": "LC — avaliação 2024/2025",
+            "iucn_source": "https://iucnredlist.yesdonations.com/species/21350/210445394",
+            "cites": "Não listado nominalmente; T. mexicana é III, não confundir",
+            "cites_source": "https://eur-lex.europa.eu/legal-content/EN/TXT/PDF/?uri=OJ%3AL_202601383",
+            "cms": "Não listado nos apêndices CMS COP15",
+            "cms_source": "https://www.cms.int/sites/default/files/basic_page_documents/revised-appendices_cop15_e.pdf",
+            "caveats": "Status condicionado; consulta regulamento UE 2026 refletindo CoP20, não confundir espécies."
+          },
+          {
+            "id": "TG-H-20261210-BR-SP-REGISTRO10PARTS-001",
+            "taxon": "cf. Caracara plancus — carcará",
+            "quantity": "Não discriminada",
+            "identification": "Vernacular; espécie provável (cf.), não laudo nominal",
+            "iucn": "LC — global (BirdLife)",
+            "iucn_source": "https://datazone.birdlife.org/country/factsheet/Peru",
+            "cites": "II",
+            "cites_source": "https://www.informea.org/sites/default/files/legislation/files/act-protocol-1990-01-18-specially-protected-areas-and-wildlife-eng-2023-11-30.pdf#page=38",
+            "cms": "Não localizado nominalmente; CMS II abrange Falco spp., não generalizar família",
+            "cms_source": "https://www.cms.int/sites/default/files/basic_page_documents/revised-appendices_cop15_e.pdf",
+            "caveats": "Condicional à confirmação do nome científico."
+          },
+          {
+            "id": "TG-H-20261210-BR-SP-REGISTRO10PARTS-001",
+            "taxon": "cf. Asio clamator — coruja-orelhuda",
+            "quantity": "Não discriminada",
+            "identification": "Vernacular; espécie provável (cf.), não laudo nominal",
+            "iucn": "LC — 2021",
+            "iucn_source": "https://datazone.birdlife.org/species/factsheet/striped-owl-asio-clamator",
+            "cites": "II — Strigiformes, ressalvadas exceções",
+            "cites_source": "https://eur-lex.europa.eu/legal-content/EN/TXT/PDF/?uri=OJ%3AL_202601383",
+            "cms": "Não listado nos apêndices CMS COP15",
+            "cms_source": "https://www.cms.int/sites/default/files/basic_page_documents/revised-appendices_cop15_e.pdf",
+            "caveats": "Nome comum, confirmação taxonômica necessária."
+          },
+          {
+            "id": "TG-H-20261210-BR-SP-REGISTRO10PARTS-001",
+            "taxon": "Cebidae / macaco-prego (Sapajus/Cebus indet.)",
+            "quantity": "Não discriminada",
+            "identification": "Gênero/espécie não confirmados",
+            "iucn": "Indeterminado — identificação insuficiente",
+            "iucn_source": "https://www.iucnredlist.org/",
+            "cites": "I ou II — primatas; depende da espécie",
+            "cites_source": "https://eur-lex.europa.eu/legal-content/EN/TXT/PDF/?uri=OJ%3AL_202601383",
+            "cms": "Indeterminado — identificação insuficiente",
+            "cms_source": "https://www.cms.int/sites/default/files/basic_page_documents/revised-appendices_cop15_e.pdf",
+            "caveats": "Não atribuir categoria IUCN ou apêndice específico."
+          },
+          {
+            "id": "TG-H-20261210-BR-SP-REGISTRO10PARTS-001",
+            "taxon": "Cingulata — tatu",
+            "quantity": "Não discriminada",
+            "identification": "Ordem; espécie indeterminada",
+            "iucn": "Indeterminado — identificação insuficiente",
+            "iucn_source": "https://www.iucnredlist.org/",
+            "cites": "Indeterminado — identificação insuficiente",
+            "cites_source": "https://cites.org/eng/app/appendices.php?gtranslate=ru",
+            "cms": "Indeterminado — identificação insuficiente",
+            "cms_source": "https://www.cms.int/sites/default/files/basic_page_documents/revised-appendices_cop15_e.pdf",
+            "caveats": "Sem identificação suficiente para listar espécie."
+          }
+        ],
+        "policy": "Record IUCN/CITES/CMS with taxonomic uncertainty explicit. Status of cf. taxa applies only if identification is confirmed. No inference of individuals from derivatives."
+      },
+      "context_references": [
+        {
+          "id": "O",
+          "type": "case_source",
+          "label": "[O]",
+          "url": "https://portaldenoticias.policiamilitar.sp.gov.br/artesao-e-multado-em-r-95-mil-por-comercializar-partes-de-animais-silvestres-em-registro/"
+        },
+        {
+          "id": "O",
+          "type": "case_source",
+          "label": "[O]",
+          "url": "https://www.ovaledoribeira.com.br/2026/12/vale-do-ribeira-artesao-multado-em-9-5-mil-reais-vender-partes-animais-silvestres-registro-sp.html"
+        },
+        {
+          "id": "T",
+          "type": "other_source",
+          "label": "[T]",
+          "url": "https://iucnredlist.yesdonations.com/species/4819/88135664"
+        },
+        {
+          "id": "T",
+          "type": "other_source",
+          "label": "[T]",
+          "url": "https://cites.org/eng/app/appendices.php?gtranslate=ru"
+        },
+        {
+          "id": "T",
+          "type": "other_source",
+          "label": "[T]",
+          "url": "https://www.cms.int/sites/default/files/basic_page_documents/revised-appendices_cop15_e.pdf"
+        }
+      ],
+      "context_evidence_audit": {
+        "review_date": "2026-12-17",
+        "categories_present": [
+          "O",
+          "T"
+        ],
+        "no_forced_references": true,
+        "no_route_inference": true,
+        "trade_not_proven": false,
+        "source_case_notes": "Status por espécie presumida; não extrapolar número de indivíduos; sem prova de captura deliberada. | Fonte principal reaberta; deduplicação por local, data, fonte e itens contra a base e a TG-H."
+      },
+      "title_pt": "Apreensão de dez peças de fauna silvestre em banca de artesanato de Registro",
+      "location_label_pt": "Registro, Vale do Ribeira, São Paulo",
+      "fauna_label_pt": "Mamíferos e aves",
+      "taxon_text_pt": "Lobo-guará, jaguatirica, macaco-prego, tamanduá-mirim, carcará, coruja-orelhuda e tatu (nomes comuns)",
+      "modal_label_pt": "Comércio físico irregular de derivados",
+      "quantity_label_pt": "10 peças/derivados — não equivalem a 10 animais",
+      "quantity_note_pt": "Dez peças, sem distribuição quantitativa por táxon; não contar indivíduos a partir de partes.",
+      "geographic_note_pt": "Referência cartográfica municipal; não é a localização exata da banca.",
+      "card_text_pt": "Apreensão de dez peças de fauna silvestre em banca de artesanato de Registro",
+      "context_pt": "[O] No dia 10/12 a PM Ambiental apreendeu dez peças de fauna em uma banca no centro de Registro, com identificação de sete grupos por biólogo. Multa de R$ 9,5 mil; origem rodoviária alegada pelo artesão, sem comprovação. O caso mostra a demanda por derivados e a dificuldade de provar a origem do material. [T] Lobo-guará (cf. Chrysocyon brachyurus) NT/CITES II e jaguatirica (cf. Leopardus pardalis) LC/CITES I; veja a revisão taxonômica. Não há rota demonstrada.\n\nDez peças, sem distribuição quantitativa por táxon; não contar indivíduos a partir de partes.",
+      "route_audit_note_pt": "Nenhuma rota documentada; alegação de origem em atropelamentos não comprovada.",
+      "references_text_pt": "[O] https://portaldenoticias.policiamilitar.sp.gov.br/artesao-e-multado-em-r-95-mil-por-comercializar-partes-de-animais-silvestres-em-registro/ ; [O] https://www.ovaledoribeira.com.br/2026/12/vale-do-ribeira-artesao-multado-em-9-5-mil-reais-vender-partes-animais-silvestres-registro-sp.html ; [T] https://iucnredlist.yesdonations.com/species/4819/88135664 ; [T] https://cites.org/eng/app/appendices.php?gtranslate=ru ; [T] https://www.cms.int/sites/default/files/basic_page_documents/revised-appendices_cop15_e.pdf",
+      "title_en": "Ten wildlife-derived craft items seized at a stall in Registro",
+      "location_label_en": "Registro, Vale do Ribeira, São Paulo",
+      "fauna_label_en": "Mammals and birds",
+      "taxon_text_en": "Maned wolf, ocelot, capuchin monkey, southern tamandua, crested caracara, striped owl and armadillo (common names)",
+      "modal_label_en": "Illegal in-person trade in wildlife derivatives",
+      "quantity_label_en": "10 items/derivatives — not 10 animals",
+      "quantity_note_en": "Ten items, breakdown by taxon not supplied; no inference of animal numbers from parts.",
+      "geographic_note_en": "Municipal reference point; not the precise location of the stall.",
+      "card_text_en": "Ten wildlife-derived craft items seized at a stall in Registro",
+      "context_en": "[O] On 10 December environmental police seized ten wildlife-derived craft items at a stall in Registro, identifying seven vernacular groups with a biologist. The fine was BRL 9,500; the claim that the animals were roadkill remains unverified. The case illustrates the demand for wildlife derivatives and difficulty establishing provenance. [T] If confirmed, maned wolf is NT/CITES II and ocelot LC/CITES I. No trade route was demonstrated.\n\nTen items, breakdown by taxon not supplied; no inference of animal numbers from parts.",
+      "route_audit_note_en": "No documented route; the claimed roadkill origin is unverified.",
+      "references_text_en": "[O] https://portaldenoticias.policiamilitar.sp.gov.br/artesao-e-multado-em-r-95-mil-por-comercializar-partes-de-animais-silvestres-em-registro/ ; [O] https://www.ovaledoribeira.com.br/2026/12/vale-do-ribeira-artesao-multado-em-9-5-mil-reais-vender-partes-animais-silvestres-registro-sp.html ; [T] https://iucnredlist.yesdonations.com/species/4819/88135664 ; [T] https://cites.org/eng/app/appendices.php?gtranslate=ru ; [T] https://www.cms.int/sites/default/files/basic_page_documents/revised-appendices_cop15_e.pdf",
+      "title_es": "Diez piezas artesanales de fauna silvestre incautadas en Registro",
+      "location_label_es": "Registro, Vale do Ribeira, São Paulo",
+      "fauna_label_es": "Mamíferos y aves",
+      "taxon_text_es": "Aguará guazú, ocelote, mono capuchino, tamandúa, caracara, búho listado y armadillo (nombres comunes)",
+      "modal_label_es": "Comercio presencial irregular de derivados de fauna",
+      "quantity_label_es": "10 piezas/derivados — no equivalen a 10 animales",
+      "quantity_note_es": "Diez piezas, sin desglose por taxón; no inferir número de animales a partir de partes.",
+      "geographic_note_es": "Referencia municipal; no es el lugar exacto del puesto.",
+      "card_text_es": "Diez piezas artesanales de fauna silvestre incautadas en Registro",
+      "context_es": "[O] El 10/12 la Policía Ambiental incautó diez piezas artesanales de fauna en Registro, identificando siete grupos vernáculos con un biólogo. Multa de R$ 9.500; la procedencia alegada de animales atropellados no está comprobada. El caso ilustra la demanda de derivados y problemas de trazabilidad. [T] Si se confirman, el aguará guazú es NT/CITES II y el ocelote LC/CITES I. No se acredita ruta.\n\nDiez piezas, sin desglose por taxón; no inferir número de animales a partir de partes.",
+      "route_audit_note_es": "Ninguna ruta documentada; origen alegado de animales atropellados sin comprobar.",
+      "references_text_es": "[O] https://portaldenoticias.policiamilitar.sp.gov.br/artesao-e-multado-em-r-95-mil-por-comercializar-partes-de-animais-silvestres-em-registro/ ; [O] https://www.ovaledoribeira.com.br/2026/12/vale-do-ribeira-artesao-multado-em-9-5-mil-reais-vender-partes-animais-silvestres-registro-sp.html ; [T] https://iucnredlist.yesdonations.com/species/4819/88135664 ; [T] https://cites.org/eng/app/appendices.php?gtranslate=ru ; [T] https://www.cms.int/sites/default/files/basic_page_documents/revised-appendices_cop15_e.pdf",
+      "occurred_at": "2026-12-10T00:00:00Z",
+      "occurred_at_precision": "day"
+    },
+    {
+      "id": "tgh-20261212-eg-cairo-67-live-snakes-dubai",
+      "tgh_record_id": "TG-H-20261212-AF-EG-CAIRO67SNAKES-001",
+      "status": "VALIDATED",
+      "country": "Egito",
+      "country_code": "EG",
+      "region": "África",
+      "event_date": null,
+      "event_end_date": null,
+      "event_date_precision": "unknown",
+      "publication_date": "2026-12-12",
+      "publication_date_precision": "day",
+      "date_role": "publication_only_event_day_unconfirmed",
+      "coordinates": {
+        "lat": 30.111534,
+        "lon": 31.396694
+      },
+      "coordinate_precision": "airport_reference_generalized",
+      "georeference_method": "documented_locality_reference",
+      "georeference_source": "https://findmycoordinates.com/airport-coordinates/heca",
+      "is_exact_seizure_position": false,
+      "fauna_groups_aggregated": [
+        "Répteis"
+      ],
+      "modal_primary": "Contrabando aéreo — bagagem",
+      "quantity_count": 67,
+      "quantity_kind": "animals",
+      "quantity_qualifier": "unknown",
+      "quantity_by_group": {
+        "Répteis": 67
+      },
+      "quantity_unassigned": 0,
+      "aggregate_operation": false,
+      "exclude_from_totals": true,
+      "trafficking_evidence_level": "DIRECT_TRADE_OR_DOCUMENTED_IRREGULAR_TRANSPORT",
+      "route_audit_status": "DOCUMENTED_PARTIAL_MOVEMENT",
+      "source_label": "Al-Shorouk",
+      "source_url": "https://www.shorouknews.com/news/view.aspx?cdate=12122026&id=967c12f7-92f5-4945-b69c-3d40ad63b5e5",
+      "taxon_text": "Serpentes indeterminadas",
+      "localization_schema_version": 1,
+      "case_context_status": "PT_EN_ES_OSINT_REVIEWED",
+      "source_reconciliation_status": "TG_H_PUBLICATION_AUDIT_2026_12_17",
+      "ingestion_batch": "TG-H-2026-12-17-GLOBAL-USER-PUBLICATION-APPROVED",
+      "added_at": "2026-12-17T17:43:17Z",
+      "context_updated_at": "2026-12-17T17:43:17Z",
+      "image_url": null,
+      "image_source_url": null,
+      "image_status": "NOT_VALIDATED",
+      "species_conservation_review": {
+        "review_date": "2026-12-17",
+        "records": [
+          {
+            "id": "TG-H-20261212-AF-EG-CAIRO67SNAKES-001",
+            "taxon": "Serpentes indeterminadas",
+            "quantity": "67 provisório; outra fonte 76",
+            "identification": "Grupo, sem inventário nominal",
+            "iucn": "Indeterminado — identificação insuficiente",
+            "iucn_source": "https://www.iucnredlist.org/",
+            "cites": "II parcial segundo fonte; taxa e proporção não informados",
+            "cites_source": "https://www.shorouknews.com/news/view.aspx?cdate=12122026&id=967c12f7-92f5-4945-b69c-3d40ad63b5e5",
+            "cms": "Indeterminado — identificação insuficiente",
+            "cms_source": "https://www.cms.int/sites/default/files/basic_page_documents/revised-appendices_cop15_e.pdf",
+            "caveats": "Quantidade divergente. Não atribuir status global ou CMS do grupo."
+          }
+        ],
+        "policy": "Record IUCN/CITES/CMS with taxonomic uncertainty explicit. Status of cf. taxa applies only if identification is confirmed. No inference of individuals from derivatives."
+      },
+      "context_references": [
+        {
+          "id": "O",
+          "type": "case_source",
+          "label": "[O]",
+          "url": "https://www.shorouknews.com/news/view.aspx?cdate=12122026&id=967c12f7-92f5-4945-b69c-3d40ad63b5e5"
+        },
+        {
+          "id": "O",
+          "type": "case_source",
+          "label": "[O]",
+          "url": "https://www.egypttelegraph.com/news/305428"
+        },
+        {
+          "id": "T",
+          "type": "other_source",
+          "label": "[T]",
+          "url": "https://cites.org/eng/app/appendices.php?gtranslate=ru"
+        },
+        {
+          "id": "T",
+          "type": "other_source",
+          "label": "[T]",
+          "url": "https://www.cms.int/sites/default/files/basic_page_documents/revised-appendices_cop15_e.pdf"
+        }
+      ],
+      "context_evidence_audit": {
+        "review_date": "2026-12-17",
+        "categories_present": [
+          "O",
+          "T"
+        ],
+        "no_forced_references": true,
+        "no_route_inference": true,
+        "trade_not_proven": true,
+        "source_case_notes": "Data de referência = publicação; não usar 76 adicionalmente. IUCN/CMS indeterminados; CITES II parcial segundo fonte. | Fonte principal reaberta; deduplicação por local, data, fonte e itens contra a base e a TG-H."
+      },
+      "quantity_alternative_reported": 76,
+      "quantity_reconciliation_status": "DISPUTED_SOURCE_COUNT_PROVISIONAL",
+      "documented_route_id": "tgh-20261212-eg-cairo-67-live-snakes-dubai-r01",
+      "title_pt": "Alfândega do Cairo intercepta serpentes vivas de viajante procedente de Dubai",
+      "location_label_pt": "Aeroporto Internacional do Cairo, Egito",
+      "fauna_label_pt": "Répteis",
+      "taxon_text_pt": "Serpentes indeterminadas",
+      "modal_label_pt": "Contrabando aéreo — bagagem",
+      "quantity_label_pt": "67 serpentes vivas (provisório); fonte posterior relata 76",
+      "quantity_note_pt": "67 na notícia de 12/12 e 76 em 14/12, provável mesmo episódio; não somar. Dia do fato desconhecido; fora dos totais até confirmação.",
+      "geographic_note_pt": "Referência do aeroporto; ponto não indica a posição exata da fiscalização.",
+      "card_text_pt": "Alfândega do Cairo intercepta serpentes vivas de viajante procedente de Dubai",
+      "context_pt": "[O] A imprensa egípcia reportou em 12/12 interceptação aduaneira de 67 serpentes vivas de passageiro procedente de Dubai. Outra publicação de 14/12 menciona 76; ambas descrevem o mesmo episódio, com 32 bolsas. Algumas espécies foram reportadas como CITES II, sem lista nominal. A evidência confirma deslocamento aéreo Dubai–Cairo, não origem de captura nem destino final. A divergência impede total definitivo e reforça necessidade do inventário oficial.\n\n67 na notícia de 12/12 e 76 em 14/12, provável mesmo episódio; não somar. Dia do fato desconhecido; fora dos totais até confirmação.",
+      "route_audit_note_pt": "Dubai → Cairo é o trecho de voo documentado, não a origem biológica nem destino final; origem representada pela cidade, aeroporto de partida não especificado.",
+      "references_text_pt": "[O] https://www.shorouknews.com/news/view.aspx?cdate=12122026&id=967c12f7-92f5-4945-b69c-3d40ad63b5e5 ; [O] https://www.egypttelegraph.com/news/305428 ; [T] https://cites.org/eng/app/appendices.php?gtranslate=ru ; [T] https://www.cms.int/sites/default/files/basic_page_documents/revised-appendices_cop15_e.pdf",
+      "title_en": "Cairo customs intercept live snakes from a passenger arriving from Dubai",
+      "location_label_en": "Cairo International Airport, Egypt",
+      "fauna_label_en": "Reptiles",
+      "taxon_text_en": "Unidentified snakes",
+      "modal_label_en": "Air smuggling — passenger luggage",
+      "quantity_label_en": "67 live snakes (provisional); subsequent source reports 76",
+      "quantity_note_en": "67 reported on 12 Dec and 76 on 14 Dec, apparently the same incident; do not add. Incident day unidentified; excluded from totals pending confirmation.",
+      "geographic_note_en": "Airport reference point; not the exact inspection position.",
+      "card_text_en": "Cairo customs intercept live snakes from a passenger arriving from Dubai",
+      "context_en": "[O] Egyptian reporting on 12 December described a customs seizure of 67 live snakes from a traveler arriving from Dubai. A 14 December account reported 76; both concern the same episode and 32 bags. Some snakes were reportedly CITES Appendix II, but no species inventory was published. The flight establishes Dubai–Cairo transit, not biological origin or ultimate destination. The count discrepancy requires official inventory.\n\n67 reported on 12 Dec and 76 on 14 Dec, apparently the same incident; do not add. Incident day unidentified; excluded from totals pending confirmation.",
+      "route_audit_note_en": "Dubai → Cairo is the documented flight segment, not biological origin or final destination; Dubai represented by a city reference, departure airport unspecified.",
+      "references_text_en": "[O] https://www.shorouknews.com/news/view.aspx?cdate=12122026&id=967c12f7-92f5-4945-b69c-3d40ad63b5e5 ; [O] https://www.egypttelegraph.com/news/305428 ; [T] https://cites.org/eng/app/appendices.php?gtranslate=ru ; [T] https://www.cms.int/sites/default/files/basic_page_documents/revised-appendices_cop15_e.pdf",
+      "title_es": "Aduanas de El Cairo interceptan serpientes vivas de un viajero procedente de Dubái",
+      "location_label_es": "Aeropuerto Internacional de El Cairo, Egipto",
+      "fauna_label_es": "Reptiles",
+      "taxon_text_es": "Serpientes no identificadas",
+      "modal_label_es": "Contrabando aéreo — equipaje",
+      "quantity_label_es": "67 serpientes vivas (provisional); fuente posterior informa 76",
+      "quantity_note_es": "67 en noticia del 12/12 y 76 del 14/12, probablemente el mismo hecho; no sumar. Día del hecho desconocido; excluido de totales hasta confirmación.",
+      "geographic_note_es": "Referencia aeroportuaria; no señala la posición exacta de la inspección.",
+      "card_text_es": "Aduanas de El Cairo interceptan serpientes vivas de un viajero procedente de Dubái",
+      "context_es": "[O] La prensa egipcia del 12/12 informó la incautación aduanera de 67 serpientes vivas de un viajero procedente de Dubái. Otra noticia del 14/12 indicó 76; ambas describen 32 bolsas del mismo hecho. Se mencionan especies CITES II sin inventario nominal. El vuelo acredita el tramo Dubái–El Cairo, no origen biológico ni destino final. La discrepancia requiere inventario oficial.\n\n67 en noticia del 12/12 y 76 del 14/12, probablemente el mismo hecho; no sumar. Día del hecho desconocido; excluido de totales hasta confirmación.",
+      "route_audit_note_es": "Dubái → El Cairo es el tramo de vuelo documentado, no origen biológico ni destino final; Dubái representado por referencia urbana, aeropuerto de partida sin precisar.",
+      "references_text_es": "[O] https://www.shorouknews.com/news/view.aspx?cdate=12122026&id=967c12f7-92f5-4945-b69c-3d40ad63b5e5 ; [O] https://www.egypttelegraph.com/news/305428 ; [T] https://cites.org/eng/app/appendices.php?gtranslate=ru ; [T] https://www.cms.int/sites/default/files/basic_page_documents/revised-appendices_cop15_e.pdf",
+      "occurred_at": null,
+      "occurred_at_precision": "unknown"
     }
   ]
 }
