@@ -1,0 +1,144 @@
+{
+  "id": "tgh-20261212-eg-cairo-67-live-snakes-dubai",
+  "tgh_record_id": "TG-H-20261212-AF-EG-CAIRO67SNAKES-001",
+  "status": "VALIDATED",
+  "country": "Egito",
+  "country_code": "EG",
+  "region": "África",
+  "event_date": null,
+  "event_end_date": null,
+  "event_date_precision": "unknown",
+  "publication_date": "2026-12-12",
+  "publication_date_precision": "day",
+  "date_role": "publication_only_event_day_unconfirmed",
+  "coordinates": {
+    "lat": 30.111534,
+    "lon": 31.396694
+  },
+  "coordinate_precision": "airport_reference_generalized",
+  "georeference_method": "documented_locality_reference",
+  "georeference_source": "https://findmycoordinates.com/airport-coordinates/heca",
+  "is_exact_seizure_position": false,
+  "fauna_groups_aggregated": [
+    "Répteis"
+  ],
+  "modal_primary": "Contrabando aéreo — bagagem",
+  "quantity_count": 67,
+  "quantity_kind": "animals",
+  "quantity_qualifier": "unknown",
+  "quantity_by_group": {
+    "Répteis": 67
+  },
+  "quantity_unassigned": 0,
+  "aggregate_operation": false,
+  "exclude_from_totals": true,
+  "trafficking_evidence_level": "DIRECT_TRADE_OR_DOCUMENTED_IRREGULAR_TRANSPORT",
+  "route_audit_status": "DOCUMENTED_PARTIAL_MOVEMENT",
+  "source_label": "Al-Shorouk",
+  "source_url": "https://www.shorouknews.com/news/view.aspx?cdate=12122026&id=967c12f7-92f5-4945-b69c-3d40ad63b5e5",
+  "taxon_text": "Serpentes indeterminadas",
+  "localization_schema_version": 1,
+  "case_context_status": "PT_EN_ES_OSINT_REVIEWED",
+  "source_reconciliation_status": "TG_H_PUBLICATION_AUDIT_2026_12_17",
+  "ingestion_batch": "TG-H-2026-12-17-GLOBAL-USER-PUBLICATION-APPROVED",
+  "added_at": "2026-12-17T17:43:17Z",
+  "context_updated_at": "2026-12-17T17:43:17Z",
+  "image_url": null,
+  "image_source_url": null,
+  "image_status": "NOT_VALIDATED",
+  "species_conservation_review": {
+    "review_date": "2026-12-17",
+    "records": [
+      {
+        "id": "TG-H-20261212-AF-EG-CAIRO67SNAKES-001",
+        "taxon": "Serpentes indeterminadas",
+        "quantity": "67 provisório; outra fonte 76",
+        "identification": "Grupo, sem inventário nominal",
+        "iucn": "Indeterminado — identificação insuficiente",
+        "iucn_source": "https://www.iucnredlist.org/",
+        "cites": "II parcial segundo fonte; taxa e proporção não informados",
+        "cites_source": "https://www.shorouknews.com/news/view.aspx?cdate=12122026&id=967c12f7-92f5-4945-b69c-3d40ad63b5e5",
+        "cms": "Indeterminado — identificação insuficiente",
+        "cms_source": "https://www.cms.int/sites/default/files/basic_page_documents/revised-appendices_cop15_e.pdf",
+        "caveats": "Quantidade divergente. Não atribuir status global ou CMS do grupo."
+      }
+    ],
+    "policy": "Record IUCN/CITES/CMS with taxonomic uncertainty explicit. Status of cf. taxa applies only if identification is confirmed. No inference of individuals from derivatives."
+  },
+  "context_references": [
+    {
+      "id": "O",
+      "type": "case_source",
+      "label": "[O]",
+      "url": "https://www.shorouknews.com/news/view.aspx?cdate=12122026&id=967c12f7-92f5-4945-b69c-3d40ad63b5e5"
+    },
+    {
+      "id": "O",
+      "type": "case_source",
+      "label": "[O]",
+      "url": "https://www.egypttelegraph.com/news/305428"
+    },
+    {
+      "id": "T",
+      "type": "other_source",
+      "label": "[T]",
+      "url": "https://cites.org/eng/app/appendices.php?gtranslate=ru"
+    },
+    {
+      "id": "T",
+      "type": "other_source",
+      "label": "[T]",
+      "url": "https://www.cms.int/sites/default/files/basic_page_documents/revised-appendices_cop15_e.pdf"
+    }
+  ],
+  "context_evidence_audit": {
+    "review_date": "2026-12-17",
+    "categories_present": [
+      "O",
+      "T"
+    ],
+    "no_forced_references": true,
+    "no_route_inference": true,
+    "trade_not_proven": true,
+    "source_case_notes": "Data de referência = publicação; não usar 76 adicionalmente. IUCN/CMS indeterminados; CITES II parcial segundo fonte. | Fonte principal reaberta; deduplicação por local, data, fonte e itens contra a base e a TG-H."
+  },
+  "quantity_alternative_reported": 76,
+  "quantity_reconciliation_status": "DISPUTED_SOURCE_COUNT_PROVISIONAL",
+  "documented_route_id": "tgh-20261212-eg-cairo-67-live-snakes-dubai-r01",
+  "title_pt": "Alfândega do Cairo intercepta serpentes vivas de viajante procedente de Dubai",
+  "location_label_pt": "Aeroporto Internacional do Cairo, Egito",
+  "fauna_label_pt": "Répteis",
+  "taxon_text_pt": "Serpentes indeterminadas",
+  "modal_label_pt": "Contrabando aéreo — bagagem",
+  "quantity_label_pt": "67 serpentes vivas (provisório); fonte posterior relata 76",
+  "quantity_note_pt": "67 na notícia de 12/12 e 76 em 14/12, provável mesmo episódio; não somar. Dia do fato desconhecido; fora dos totais até confirmação.",
+  "geographic_note_pt": "Referência do aeroporto; ponto não indica a posição exata da fiscalização.",
+  "card_text_pt": "Alfândega do Cairo intercepta serpentes vivas de viajante procedente de Dubai",
+  "context_pt": "[O] A imprensa egípcia reportou em 12/12 interceptação aduaneira de 67 serpentes vivas de passageiro procedente de Dubai. Outra publicação de 14/12 menciona 76; ambas descrevem o mesmo episódio, com 32 bolsas. Algumas espécies foram reportadas como CITES II, sem lista nominal. A evidência confirma deslocamento aéreo Dubai–Cairo, não origem de captura nem destino final. A divergência impede total definitivo e reforça necessidade do inventário oficial.\n\n67 na notícia de 12/12 e 76 em 14/12, provável mesmo episódio; não somar. Dia do fato desconhecido; fora dos totais até confirmação.",
+  "route_audit_note_pt": "Dubai → Cairo é o trecho de voo documentado, não a origem biológica nem destino final; origem representada pela cidade, aeroporto de partida não especificado.",
+  "references_text_pt": "[O] https://www.shorouknews.com/news/view.aspx?cdate=12122026&id=967c12f7-92f5-4945-b69c-3d40ad63b5e5 ; [O] https://www.egypttelegraph.com/news/305428 ; [T] https://cites.org/eng/app/appendices.php?gtranslate=ru ; [T] https://www.cms.int/sites/default/files/basic_page_documents/revised-appendices_cop15_e.pdf",
+  "title_en": "Cairo customs intercept live snakes from a passenger arriving from Dubai",
+  "location_label_en": "Cairo International Airport, Egypt",
+  "fauna_label_en": "Reptiles",
+  "taxon_text_en": "Unidentified snakes",
+  "modal_label_en": "Air smuggling — passenger luggage",
+  "quantity_label_en": "67 live snakes (provisional); subsequent source reports 76",
+  "quantity_note_en": "67 reported on 12 Dec and 76 on 14 Dec, apparently the same incident; do not add. Incident day unidentified; excluded from totals pending confirmation.",
+  "geographic_note_en": "Airport reference point; not the exact inspection position.",
+  "card_text_en": "Cairo customs intercept live snakes from a passenger arriving from Dubai",
+  "context_en": "[O] Egyptian reporting on 12 December described a customs seizure of 67 live snakes from a traveler arriving from Dubai. A 14 December account reported 76; both concern the same episode and 32 bags. Some snakes were reportedly CITES Appendix II, but no species inventory was published. The flight establishes Dubai–Cairo transit, not biological origin or ultimate destination. The count discrepancy requires official inventory.\n\n67 reported on 12 Dec and 76 on 14 Dec, apparently the same incident; do not add. Incident day unidentified; excluded from totals pending confirmation.",
+  "route_audit_note_en": "Dubai → Cairo is the documented flight segment, not biological origin or final destination; Dubai represented by a city reference, departure airport unspecified.",
+  "references_text_en": "[O] https://www.shorouknews.com/news/view.aspx?cdate=12122026&id=967c12f7-92f5-4945-b69c-3d40ad63b5e5 ; [O] https://www.egypttelegraph.com/news/305428 ; [T] https://cites.org/eng/app/appendices.php?gtranslate=ru ; [T] https://www.cms.int/sites/default/files/basic_page_documents/revised-appendices_cop15_e.pdf",
+  "title_es": "Aduanas de El Cairo interceptan serpientes vivas de un viajero procedente de Dubái",
+  "location_label_es": "Aeropuerto Internacional de El Cairo, Egipto",
+  "fauna_label_es": "Reptiles",
+  "taxon_text_es": "Serpientes no identificadas",
+  "modal_label_es": "Contrabando aéreo — equipaje",
+  "quantity_label_es": "67 serpientes vivas (provisional); fuente posterior informa 76",
+  "quantity_note_es": "67 en noticia del 12/12 y 76 del 14/12, probablemente el mismo hecho; no sumar. Día del hecho desconocido; excluido de totales hasta confirmación.",
+  "geographic_note_es": "Referencia aeroportuaria; no señala la posición exacta de la inspección.",
+  "card_text_es": "Aduanas de El Cairo interceptan serpientes vivas de un viajero procedente de Dubái",
+  "context_es": "[O] La prensa egipcia del 12/12 informó la incautación aduanera de 67 serpientes vivas de un viajero procedente de Dubái. Otra noticia del 14/12 indicó 76; ambas describen 32 bolsas del mismo hecho. Se mencionan especies CITES II sin inventario nominal. El vuelo acredita el tramo Dubái–El Cairo, no origen biológico ni destino final. La discrepancia requiere inventario oficial.\n\n67 en noticia del 12/12 y 76 del 14/12, probablemente el mismo hecho; no sumar. Día del hecho desconocido; excluido de totales hasta confirmación.",
+  "route_audit_note_es": "Dubái → El Cairo es el tramo de vuelo documentado, no origen biológico ni destino final; Dubái representado por referencia urbana, aeropuerto de partida sin precisar.",
+  "references_text_es": "[O] https://www.shorouknews.com/news/view.aspx?cdate=12122026&id=967c12f7-92f5-4945-b69c-3d40ad63b5e5 ; [O] https://www.egypttelegraph.com/news/305428 ; [T] https://cites.org/eng/app/appendices.php?gtranslate=ru ; [T] https://www.cms.int/sites/default/files/basic_page_documents/revised-appendices_cop15_e.pdf"
+}

@@ -1,0 +1,135 @@
+{
+  "id": "tgh-20261209-cn-shenzhen-futian-four-ball-pythons",
+  "tgh_record_id": "TG-H-20261209-AS-CN-SHENZHEN4PYTHONS-001",
+  "status": "VALIDATED",
+  "country": "China",
+  "country_code": "CN",
+  "region": "Ásia",
+  "event_date": null,
+  "event_end_date": null,
+  "event_date_precision": "unknown",
+  "publication_date": "2026-12-09",
+  "publication_date_precision": "day",
+  "date_role": "publication_only_event_day_unconfirmed",
+  "coordinates": {
+    "lat": 22.5158,
+    "lon": 114.069
+  },
+  "coordinate_precision": "BORDER_PORT_REFERENCE_APPROXIMATE",
+  "georeference_method": "documented_locality_reference",
+  "georeference_source": "https://en.wikipedia.org/wiki/Futian_Port",
+  "is_exact_seizure_position": false,
+  "fauna_groups_aggregated": [
+    "Répteis"
+  ],
+  "modal_primary": "Ingresso fronteiriço não declarado",
+  "quantity_count": 4,
+  "quantity_kind": "animals",
+  "quantity_qualifier": "exact",
+  "quantity_by_group": {
+    "Répteis": 4
+  },
+  "quantity_unassigned": 0,
+  "aggregate_operation": false,
+  "exclude_from_totals": true,
+  "trafficking_evidence_level": "DIRECT_TRADE_OR_DOCUMENTED_IRREGULAR_TRANSPORT",
+  "route_audit_status": "ATTEMPTED_BORDER_CROSSING_ONLY",
+  "source_label": "The Paper / comunicado da Alfândega de Huanggang",
+  "source_url": "https://www.thepaper.cn/newsDetail_forward_34662842",
+  "taxon_text": "Python regius — píton-real",
+  "localization_schema_version": 1,
+  "case_context_status": "PT_EN_ES_OSINT_REVIEWED",
+  "source_reconciliation_status": "TG_H_PUBLICATION_AUDIT_2026_12_17",
+  "ingestion_batch": "TG-H-2026-12-17-GLOBAL-USER-PUBLICATION-APPROVED",
+  "added_at": "2026-12-17T17:43:17Z",
+  "context_updated_at": "2026-12-17T17:43:17Z",
+  "image_url": null,
+  "image_source_url": null,
+  "image_status": "NOT_VALIDATED",
+  "species_conservation_review": {
+    "review_date": "2026-12-17",
+    "records": [
+      {
+        "id": "TG-H-20261209-AS-CN-SHENZHEN4PYTHONS-001",
+        "taxon": "Python regius",
+        "quantity": 4,
+        "identification": "Identificação técnica da alfândega",
+        "iucn": "NT — global (WTI e iNaturalist)",
+        "iucn_source": "https://www.wti.org.in/wp-content/uploads/2025/12/SPECIES-ID-GUIDE_WCCD.pdf ; https://www.inaturalist.org/taxa/32158",
+        "cites": "II",
+        "cites_source": "https://www.thepaper.cn/newsDetail_forward_34662842",
+        "cms": "Não listado nos apêndices CMS COP15",
+        "cms_source": "https://www.cms.int/sites/default/files/basic_page_documents/revised-appendices_cop15_e.pdf",
+        "caveats": "Status IUCN corroborado por fonte secundária; não se localizou ficha primária atual diretamente."
+      }
+    ],
+    "policy": "Record IUCN/CITES/CMS with taxonomic uncertainty explicit. Status of cf. taxa applies only if identification is confirmed. No inference of individuals from derivatives."
+  },
+  "context_references": [
+    {
+      "id": "O",
+      "type": "case_source",
+      "label": "[O]",
+      "url": "https://www.thepaper.cn/newsDetail_forward_34662842"
+    },
+    {
+      "id": "T",
+      "type": "other_source",
+      "label": "[T]",
+      "url": "https://www.wti.org.in/wp-content/uploads/2025/12/SPECIES-ID-GUIDE_WCCD.pdf"
+    },
+    {
+      "id": "T",
+      "type": "other_source",
+      "label": "[T]",
+      "url": "https://www.cms.int/sites/default/files/basic_page_documents/revised-appendices_cop15_e.pdf"
+    }
+  ],
+  "context_evidence_audit": {
+    "review_date": "2026-12-17",
+    "categories_present": [
+      "O",
+      "T"
+    ],
+    "no_forced_references": true,
+    "no_route_inference": true,
+    "trade_not_proven": true,
+    "source_case_notes": "CITES II confirmado pela fonte aduaneira; IUCN NT corroborada em guia WTI e iNaturalist; data do fato não informada. | Fonte principal reaberta; deduplicação por local, data, fonte e itens contra a base e a TG-H."
+  },
+  "title_pt": "Alfândega de Futian intercepta quatro pítons-reais vivas",
+  "location_label_pt": "Posto de Futian, Shenzhen, Guangdong",
+  "fauna_label_pt": "Répteis",
+  "taxon_text_pt": "Python regius — píton-real",
+  "modal_label_pt": "Ingresso fronteiriço não declarado",
+  "quantity_label_pt": "4 pítons-reais vivas",
+  "quantity_note_pt": "Quatro indivíduos identificados pelo laboratório aduaneiro; dia da ocorrência não informado, excluído dos totais por data.",
+  "geographic_note_pt": "Ponto de referência do posto de fronteira, não da posição exata da fiscalização.",
+  "card_text_pt": "Alfândega de Futian intercepta quatro pítons-reais vivas",
+  "context_pt": "[O] Em 09/12, The Paper reproduziu comunicado aduaneiro de interceptação de quatro serpentes vivas na entrada de Futian, identificadas pelo laboratório como Python regius. O caso foi enviado à unidade anticontrabando. [T] A píton-real encontra-se NT na IUCN e CITES II, e não é listada nominalmente nos apêndices CMS vigentes. A passagem documenta o ingresso em Shenzhen, não a origem de captura ou destino comercial.\n\nQuatro indivíduos identificados pelo laboratório aduaneiro; dia da ocorrência não informado, excluído dos totais por data.",
+  "route_audit_note_pt": "Ingresso no território continental documentado, sem trajeto anterior ou destino comercial; nenhuma rota inferida.",
+  "references_text_pt": "[O] https://www.thepaper.cn/newsDetail_forward_34662842 ; [T] https://www.wti.org.in/wp-content/uploads/2025/12/SPECIES-ID-GUIDE_WCCD.pdf ; [T] https://www.cms.int/sites/default/files/basic_page_documents/revised-appendices_cop15_e.pdf",
+  "title_en": "Futian customs intercept four live ball pythons",
+  "location_label_en": "Futian checkpoint, Shenzhen, Guangdong",
+  "fauna_label_en": "Reptiles",
+  "taxon_text_en": "Python regius — ball python",
+  "modal_label_en": "Undeclared border entry",
+  "quantity_label_en": "4 live ball pythons",
+  "quantity_note_en": "Four animals identified by customs laboratory; incident day unknown, excluded from date-based totals.",
+  "geographic_note_en": "Border checkpoint reference point, not the precise inspection position.",
+  "card_text_en": "Futian customs intercept four live ball pythons",
+  "context_en": "[O] On 9 December The Paper reproduced a customs notice of four live snakes intercepted at Futian and identified by the customs laboratory as Python regius. The case was referred to anti-smuggling authorities. [T] Ball python is IUCN NT, CITES II and not listed in CMS appendices. The crossing establishes entry into Shenzhen, not capture origin or ultimate commercial destination.\n\nFour animals identified by customs laboratory; incident day unknown, excluded from date-based totals.",
+  "route_audit_note_en": "Mainland entry documented, but prior itinerary and commercial destination unknown; no inferred route.",
+  "references_text_en": "[O] https://www.thepaper.cn/newsDetail_forward_34662842 ; [T] https://www.wti.org.in/wp-content/uploads/2025/12/SPECIES-ID-GUIDE_WCCD.pdf ; [T] https://www.cms.int/sites/default/files/basic_page_documents/revised-appendices_cop15_e.pdf",
+  "title_es": "Aduanas de Futian interceptan cuatro pitones reales vivas",
+  "location_label_es": "Puesto fronterizo de Futian, Shenzhen, Guangdong",
+  "fauna_label_es": "Reptiles",
+  "taxon_text_es": "Python regius — pitón real",
+  "modal_label_es": "Entrada fronteriza no declarada",
+  "quantity_label_es": "4 pitones reales vivas",
+  "quantity_note_es": "Cuatro ejemplares identificados por laboratorio aduanero; día del hecho desconocido, excluido de totales por fecha.",
+  "geographic_note_es": "Referencia del puesto fronterizo, no de la posición exacta de la inspección.",
+  "card_text_es": "Aduanas de Futian interceptan cuatro pitones reales vivas",
+  "context_es": "[O] El 09/12 The Paper reprodujo un comunicado aduanero sobre cuatro serpientes vivas interceptadas en Futian e identificadas en laboratorio como Python regius. Se remitió a la unidad anticontrabando. [T] La pitón real es NT según UICN, CITES II y no figura en los apéndices CMS. El cruce acredita entrada a Shenzhen, no origen de captura ni destino comercial.\n\nCuatro ejemplares identificados por laboratorio aduanero; día del hecho desconocido, excluido de totales por fecha.",
+  "route_audit_note_es": "Entrada al territorio continental documentada, sin itinerario previo ni destino comercial; no se infiere ruta.",
+  "references_text_es": "[O] https://www.thepaper.cn/newsDetail_forward_34662842 ; [T] https://www.wti.org.in/wp-content/uploads/2025/12/SPECIES-ID-GUIDE_WCCD.pdf ; [T] https://www.cms.int/sites/default/files/basic_page_documents/revised-appendices_cop15_e.pdf"
+}

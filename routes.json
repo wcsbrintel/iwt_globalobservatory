@@ -1,6 +1,6 @@
 {
   "schema_version": "1.0",
-  "updated_at": "2026-12-16",
+  "updated_at": "2026-12-17",
   "audited_through": "2026-10-28",
   "base_rule": "Render only movements or corridors explicitly documented in a source or explicitly attributed in the case record. Never infer an origin, destination, intermediate stop, direction, or criminal linkage from species range, nationality, geography, or contextual/historical material.",
   "rendering": {
@@ -15945,6 +15945,44 @@
       "source_url": "https://www.europapress.es/islas-canarias/noticia-interceptados-puerto-santa-cruz-tenerife-23-pajaros-iban-ser-trasladados-ilegalmente-20261210131514.html",
       "geometry_is_schematic": true,
       "route_scope": "intended_destination_only"
+    },
+    {
+      "id": "tgh-20261212-eg-cairo-67-live-snakes-dubai-r01",
+      "event_match": {
+        "event_id": "tgh-20261212-eg-cairo-67-live-snakes-dubai"
+      },
+      "status": "DOCUMENTED",
+      "route_type": "documented_movement",
+      "direction": "forward",
+      "line_style": "solid",
+      "label_pt": "Dubai → Cairo, voo interceptado na chegada",
+      "label_en": "Dubai → Cairo, intercepted on arrival",
+      "label_es": "Dubái → El Cairo, interceptación a la llegada",
+      "segments": [
+        {
+          "from": {
+            "name": "Dubai — aeroporto de partida não especificado",
+            "country": "Emirados Árabes Unidos",
+            "lat": 25.2048,
+            "lon": 55.2708,
+            "precision": "city_generalized"
+          },
+          "to": {
+            "name": "Aeroporto Internacional do Cairo",
+            "country": "Egito",
+            "lat": 30.111534,
+            "lon": 31.396694,
+            "precision": "airport_reference"
+          }
+        }
+      ],
+      "evidence_pt": "Dubai → Cairo é o trecho de voo documentado, não a origem biológica nem destino final; origem representada pela cidade, aeroporto de partida não especificado.",
+      "evidence_en": "Dubai → Cairo is the documented flight segment, not biological origin or final destination; Dubai represented by a city reference, departure airport unspecified.",
+      "evidence_es": "Dubái → El Cairo es el tramo de vuelo documentado, no origen biológico ni destino final; Dubái representado por referencia urbana, aeropuerto de partida sin precisar.",
+      "source_label": "Al-Shorouk",
+      "source_url": "https://www.shorouknews.com/news/view.aspx?cdate=12122026&id=967c12f7-92f5-4945-b69c-3d40ad63b5e5",
+      "geometry_is_schematic": true,
+      "route_scope": "documented_partial_movement"
     }
   ],
   "network_context": [
