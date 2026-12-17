@@ -1,0 +1,140 @@
+{
+  "id": "tg-h-eleg-20260510-br-ba-vitoriaconquista",
+  "tgh_record_id": "TG-H-ELEG-20260510-BR-BA-VITORIACONQUISTA",
+  "status": "VALIDATED",
+  "country": "Brasil",
+  "country_code": "BR",
+  "region": "Américas",
+  "event_date": "2026-05-10",
+  "event_end_date": null,
+  "event_date_precision": "day",
+  "publication_date": "2026-05-11",
+  "publication_date_precision": "day",
+  "date_role": "event_and_publication",
+  "coordinates": {
+    "lat": -14.8615,
+    "lon": -40.8442
+  },
+  "coordinate_precision": "municipality_reference_generalized",
+  "georeference_method": "municipality_reference_from_public_coordinates_dataset",
+  "georeference_source": "https://github.com/kelvins/municipios-brasileiros/blob/main/csv/municipios.csv",
+  "is_exact_seizure_position": false,
+  "fauna_groups_aggregated": [
+    "Aves"
+  ],
+  "modal_primary": "Oferta/venda em feira e pontos físicos",
+  "quantity_count": 47,
+  "quantity_kind": "animals",
+  "quantity_qualifier": "exact",
+  "quantity_by_group": {
+    "Aves": 47
+  },
+  "quantity_unassigned": 0,
+  "aggregate_operation": false,
+  "exclude_from_totals": false,
+  "trafficking_evidence_level": "DOCUMENTED_MARKET_TRADE",
+  "route_audit_status": "NO_GEOGRAPHIC_ROUTE_DOCUMENTED",
+  "source_label": "Correio 24 Horas",
+  "source_url": "https://www.correio24horas.com.br/bahia/quase-50-aves-silvestres-sao-resgatadas-em-feira-do-rolo-na-bahia-0526",
+  "taxon_text": "Aves silvestres indeterminadas",
+  "localization_schema_version": 1,
+  "case_context_status": "PT_EN_ES_OSINT_REVIEWED",
+  "source_reconciliation_status": "TG_H_PUBLICATION_AUDIT_2026_12_17",
+  "ingestion_batch": "TG-H-2026-12-17-USER_PUBLICATION_APPROVED",
+  "image_url": null,
+  "image_source_url": null,
+  "image_status": "NOT_VALIDATED",
+  "species_conservation_review": {
+    "review_date": "2026-12-17",
+    "records": [
+      {
+        "id": "TG-H-ELEG-20260510-BR-BA-VITORIACONQUISTA",
+        "taxon": "Aves indet.",
+        "quantity": "47",
+        "identification": "Sem lista específica.",
+        "iucn": "Indeterminado — sem identificação específica",
+        "iucn_source": "https://www.iucnredlist.org/",
+        "cites": "Indeterminado — depende do táxon",
+        "cites_source": "https://cites.org/eng/app/appendices.php ; https://vnforest.gov.vn/wp-content/uploads/2026/04/E-Appendices-2026-03-05.pdf ; https://checklist.cites.org/",
+        "cms": "Indeterminado — depende do táxon",
+        "cms_source": "https://www.cms.int/sites/default/files/uploads/revised-appendices_cop14_e.pdf",
+        "caveats": "CITES vigência 05/03/2026; CMS CoP14 em vigor em maio/2026; IUCN global consultada em 17/12/2026. "
+      }
+    ],
+    "policy": "Status of identified taxa from TG-H conservation review; conditional vernacular identifications are not confirmed species records. CITES/CMS as applicable in May 2026; global IUCN status is not the national legal status. Counts by taxon are not additive unless individually reported."
+  },
+  "context_references": [
+    {
+      "id": "O",
+      "type": "case_source",
+      "label": "[O]",
+      "url": "https://www.correio24horas.com.br/bahia/quase-50-aves-silvestres-sao-resgatadas-em-feira-do-rolo-na-bahia-0526"
+    },
+    {
+      "id": "O",
+      "type": "case_source",
+      "label": "[O]",
+      "url": "https://agenciasertao.com/2026/05/11/operacao-resgatou-47-passaros-silvestres-em-vitoria-da-conquista/"
+    },
+    {
+      "id": "T",
+      "type": "technical_source",
+      "label": "[T]",
+      "url": "https://vnforest.gov.vn/wp-content/uploads/2026/04/E-Appendices-2026-03-05.pdf"
+    },
+    {
+      "id": "T",
+      "type": "technical_source",
+      "label": "[T]",
+      "url": "https://www.cms.int/sites/default/files/uploads/revised-appendices_cop14_e.pdf"
+    }
+  ],
+  "context_evidence_audit": {
+    "review_date": "2026-12-17",
+    "categories_present": [
+      "O",
+      "T"
+    ],
+    "no_forced_references": true,
+    "no_route_inference": true,
+    "trade_not_proven": false,
+    "deduplication": "Directed review of 1,891-entry manifest, May 2026 Brazilian cases and adjacent-window identifiers; no matching incident identified. Not full semantic audit of all historic records.",
+    "source_case_notes": "17/12/2026 | Distinto da Feira do Rolo de Alagoinhas em 16/05."
+  },
+  "title_pt": "Fiscalização resgata 47 aves em pontos de comércio irregular em Vitória da Conquista",
+  "location_label_pt": "Vitória da Conquista (BA), Feira do Rolo e outros pontos",
+  "fauna_label_pt": "Aves",
+  "taxon_text_pt": "Aves silvestres indeterminadas",
+  "modal_label_pt": "Oferta/venda em feira e pontos físicos",
+  "quantity_label_pt": "47 aves",
+  "quantity_note_pt": "47 aves. Contagem do lote reportado; sem somar subgrupos ou balanços duplicados.",
+  "geographic_note_pt": "Referência aproximada do município, não posição exata da ocorrência; sem rota documentada.",
+  "route_audit_note_pt": "Referência aproximada do município, não posição exata da ocorrência; sem rota documentada.",
+  "card_text_pt": "Fiscalização resgata 47 aves em pontos de comércio irregular em Vitória da Conquista. 47 aves.",
+  "context_pt": "[O] A ação municipal detectou oferta clandestina em pontos distintos, incluindo feira livre. O acondicionamento precário evidencia risco de bem-estar. Não se pode repartir o lote por local ou inferir origem, compradores e rotas. Contagem do lote reportado; sem somar subgrupos ou balanços duplicados. Referência aproximada do município, não posição exata da ocorrência; sem rota documentada.",
+  "references_text_pt": "[O] https://www.correio24horas.com.br/bahia/quase-50-aves-silvestres-sao-resgatadas-em-feira-do-rolo-na-bahia-0526 ; [O] https://agenciasertao.com/2026/05/11/operacao-resgatou-47-passaros-silvestres-em-vitoria-da-conquista/ ; [T] https://vnforest.gov.vn/wp-content/uploads/2026/04/E-Appendices-2026-03-05.pdf ; [T] https://www.cms.int/sites/default/files/uploads/revised-appendices_cop14_e.pdf",
+  "title_en": "Inspectors rescue 47 birds at illegal trade sites in Vitória da Conquista",
+  "location_label_en": "Vitória da Conquista (BA), Feira do Rolo and other sites",
+  "fauna_label_en": "Birds",
+  "taxon_text_en": "Unidentified wild birds",
+  "modal_label_en": "Offer/sale at market and physical sites",
+  "quantity_label_en": "47 birds",
+  "quantity_note_en": "47 birds. Count of the reported lot; no duplicate subtotal or operation total added.",
+  "geographic_note_en": "Approximate municipal reference, not exact incident position; no documented route.",
+  "route_audit_note_en": "Approximate municipal reference, not exact incident position; no documented route.",
+  "card_text_en": "Inspectors rescue 47 birds at illegal trade sites in Vitória da Conquista. 47 birds.",
+  "context_en": "[O] Municipal inspection identified illicit trade at several sites including a street market. Poor containment shows welfare risks; the lot cannot be allocated by site and origin, buyers and routes are unknown. Count of the reported lot; no duplicate subtotal or operation total added. Approximate municipal reference, not exact incident position; no documented route.",
+  "references_text_en": "[O] https://www.correio24horas.com.br/bahia/quase-50-aves-silvestres-sao-resgatadas-em-feira-do-rolo-na-bahia-0526 ; [O] https://agenciasertao.com/2026/05/11/operacao-resgatou-47-passaros-silvestres-em-vitoria-da-conquista/ ; [T] https://vnforest.gov.vn/wp-content/uploads/2026/04/E-Appendices-2026-03-05.pdf ; [T] https://www.cms.int/sites/default/files/uploads/revised-appendices_cop14_e.pdf",
+  "title_es": "Fiscalización rescata 47 aves en puntos de comercio irregular en Vitória da Conquista",
+  "location_label_es": "Vitória da Conquista (BA), Feira do Rolo y otros sitios",
+  "fauna_label_es": "Aves",
+  "taxon_text_es": "Aves silvestres indeterminadas",
+  "modal_label_es": "Oferta/venta en feria y puntos físicos",
+  "quantity_label_es": "47 aves",
+  "quantity_note_es": "47 aves. Conteo del lote informado; no sumar subtotales ni balances duplicados.",
+  "geographic_note_es": "Referencia municipal aproximada, no posición exacta del hecho; sin ruta documentada.",
+  "route_audit_note_es": "Referencia municipal aproximada, no posición exacta del hecho; sin ruta documentada.",
+  "card_text_es": "Fiscalización rescata 47 aves en puntos de comercio irregular en Vitória da Conquista. 47 aves.",
+  "context_es": "[O] La inspección municipal detectó comercio clandestino en varios lugares, incluida una feria. Las condiciones inadecuadas reflejan riesgo para el bienestar; no puede dividirse el lote por lugar ni inferirse origen, compradores o rutas. Conteo del lote informado; no sumar subtotales ni balances duplicados. Referencia municipal aproximada, no posición exacta del hecho; sin ruta documentada.",
+  "references_text_es": "[O] https://www.correio24horas.com.br/bahia/quase-50-aves-silvestres-sao-resgatadas-em-feira-do-rolo-na-bahia-0526 ; [O] https://agenciasertao.com/2026/05/11/operacao-resgatou-47-passaros-silvestres-em-vitoria-da-conquista/ ; [T] https://vnforest.gov.vn/wp-content/uploads/2026/04/E-Appendices-2026-03-05.pdf ; [T] https://www.cms.int/sites/default/files/uploads/revised-appendices_cop14_e.pdf"
+}

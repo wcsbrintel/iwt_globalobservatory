@@ -1,0 +1,174 @@
+{
+  "id": "tg-h-eleg-20260503-br-al-maceio-passarolivre",
+  "tgh_record_id": "TG-H-ELEG-20260503-BR-AL-MACEIO-PASSAROLIVRE",
+  "status": "VALIDATED",
+  "country": "Brasil",
+  "country_code": "BR",
+  "region": "Américas",
+  "event_date": "2026-05-03",
+  "event_end_date": null,
+  "event_date_precision": "day",
+  "publication_date": "2026-05-04",
+  "publication_date_precision": "day",
+  "date_role": "event_and_publication",
+  "coordinates": {
+    "lat": -9.66599,
+    "lon": -35.735
+  },
+  "coordinate_precision": "municipality_reference_generalized",
+  "georeference_method": "municipality_reference_from_public_coordinates_dataset",
+  "georeference_source": "https://github.com/kelvins/municipios-brasileiros/blob/main/csv/municipios.csv",
+  "is_exact_seizure_position": false,
+  "fauna_groups_aggregated": [
+    "Aves",
+    "Crustáceos"
+  ],
+  "modal_primary": "Oferta/venda em feiras",
+  "quantity_count": 66,
+  "quantity_kind": "animals",
+  "quantity_qualifier": "minimum",
+  "quantity_by_group": {
+    "Aves": 31,
+    "Crustáceos": 35
+  },
+  "quantity_unassigned": 0,
+  "aggregate_operation": false,
+  "exclude_from_totals": false,
+  "trafficking_evidence_level": "DOCUMENTED_MARKET_TRADE",
+  "route_audit_status": "NO_GEOGRAPHIC_ROUTE_DOCUMENTED",
+  "source_label": "Tribuna do Sertão",
+  "source_url": "https://www.tribunadosertao.com.br/alagoas/2026/05/04/896264-policia-militar-apreende-arma-de-fogo-e-resgata-mais-de-100-animais-silvestres-em-alagoas",
+  "taxon_text": "Aves nativas; cf. Tangara seledon (identificação condicional); caranguejos (Brachyura indet.)",
+  "localization_schema_version": 1,
+  "case_context_status": "PT_EN_ES_OSINT_REVIEWED",
+  "source_reconciliation_status": "TG_H_PUBLICATION_AUDIT_2026_12_17",
+  "ingestion_batch": "TG-H-2026-12-17-USER_PUBLICATION_APPROVED",
+  "image_url": null,
+  "image_source_url": null,
+  "image_status": "NOT_VALIDATED",
+  "species_conservation_review": {
+    "review_date": "2026-12-17",
+    "records": [
+      {
+        "id": "TG-H-ELEG-20260503-BR-AL-MACEIO-PASSAROLIVRE",
+        "taxon": "Aves indet.",
+        "quantity": "Mais de 30",
+        "identification": "Total agregado de aves incluindo 3 saíras; não somar componentes.",
+        "iucn": "Indeterminado — sem identificação específica",
+        "iucn_source": "https://www.iucnredlist.org/",
+        "cites": "Indeterminado — depende do táxon",
+        "cites_source": "https://cites.org/eng/app/appendices.php ; https://vnforest.gov.vn/wp-content/uploads/2026/04/E-Appendices-2026-03-05.pdf ; https://checklist.cites.org/",
+        "cms": "Indeterminado — depende do táxon",
+        "cms_source": "https://www.cms.int/sites/default/files/uploads/revised-appendices_cop14_e.pdf",
+        "caveats": "CITES vigência 05/03/2026; CMS CoP14 em vigor em maio/2026; IUCN global consultada em 17/12/2026. "
+      },
+      {
+        "id": "TG-H-ELEG-20260503-BR-AL-MACEIO-PASSAROLIVRE",
+        "taxon": "cf. Tangara seledon",
+        "quantity": "3 (subconjunto)",
+        "identification": "Nome popular saíra-sete-cores; identificação condicional, não confirmado por laudo",
+        "iucn": "LC (se T. seledon)",
+        "iucn_source": "https://www.gbif.org/taxon/7BKFG",
+        "cites": "Não listado (se T. seledon)",
+        "cites_source": "https://cites.org/eng/app/appendices.php ; https://vnforest.gov.vn/wp-content/uploads/2026/04/E-Appendices-2026-03-05.pdf ; https://checklist.cites.org/",
+        "cms": "Não listado (se T. seledon)",
+        "cms_source": "https://www.cms.int/sites/default/files/uploads/revised-appendices_cop14_e.pdf",
+        "caveats": "CITES vigência 05/03/2026; CMS CoP14 em vigor em maio/2026; IUCN global consultada em 17/12/2026. A imprensa afirma ameaça, mas IUCN global de T. seledon é LC; não confundir com saíra-pintor nem com listas nacionais."
+      },
+      {
+        "id": "TG-H-ELEG-20260503-BR-AL-MACEIO-PASSAROLIVRE",
+        "taxon": "Brachyura indet. (caranguejos)",
+        "quantity": "35",
+        "identification": "Nome popular genérico; não assumir Ucides cordatus.",
+        "iucn": "Indeterminado — sem identificação específica",
+        "iucn_source": "https://www.iucnredlist.org/",
+        "cites": "Indeterminado — depende do táxon",
+        "cites_source": "https://cites.org/eng/app/appendices.php ; https://vnforest.gov.vn/wp-content/uploads/2026/04/E-Appendices-2026-03-05.pdf ; https://checklist.cites.org/",
+        "cms": "Indeterminado — depende do táxon",
+        "cms_source": "https://www.cms.int/sites/default/files/uploads/revised-appendices_cop14_e.pdf",
+        "caveats": "CITES vigência 05/03/2026; CMS CoP14 em vigor em maio/2026; IUCN global consultada em 17/12/2026. "
+      }
+    ],
+    "policy": "Status of identified taxa from TG-H conservation review; conditional vernacular identifications are not confirmed species records. CITES/CMS as applicable in May 2026; global IUCN status is not the national legal status. Counts by taxon are not additive unless individually reported."
+  },
+  "context_references": [
+    {
+      "id": "O",
+      "type": "case_source",
+      "label": "[O]",
+      "url": "https://www.tribunadosertao.com.br/alagoas/2026/05/04/896264-policia-militar-apreende-arma-de-fogo-e-resgata-mais-de-100-animais-silvestres-em-alagoas"
+    },
+    {
+      "id": "O",
+      "type": "case_source",
+      "label": "[O]",
+      "url": "https://www.7segundos.com.br/maceio/noticias/2026/05/04/299084-policia-militar-apreende-arma-de-fogo-animais-silvestres-e-realiza-soltura-em-alagoas"
+    },
+    {
+      "id": "T",
+      "type": "technical_source",
+      "label": "[T]",
+      "url": "https://vnforest.gov.vn/wp-content/uploads/2026/04/E-Appendices-2026-03-05.pdf"
+    },
+    {
+      "id": "T",
+      "type": "technical_source",
+      "label": "[T]",
+      "url": "https://www.cms.int/sites/default/files/uploads/revised-appendices_cop14_e.pdf"
+    },
+    {
+      "id": "T",
+      "type": "technical_source",
+      "label": "[T]",
+      "url": "https://www.gbif.org/taxon/7BKFG"
+    }
+  ],
+  "context_evidence_audit": {
+    "review_date": "2026-12-17",
+    "categories_present": [
+      "O",
+      "T"
+    ],
+    "no_forced_references": true,
+    "no_route_inference": true,
+    "trade_not_proven": false,
+    "deduplication": "Directed review of 1,891-entry manifest, May 2026 Brazilian cases and adjacent-window identifiers; no matching incident identified. Not full semantic audit of all historic records.",
+    "source_case_notes": "17/12/2026 | Operação única com dois locais, não recontar 14 dentro de >30; 35 caranguejos separados; 53 aves da operação Onda Verde em triagem distinta."
+  },
+  "title_pt": "Operação Pássaro Livre flagra venda ilegal de aves e caranguejos em Maceió",
+  "location_label_pt": "Maceió (AL), feiras de Benedito Bentes e Tabuleiro dos Martins",
+  "fauna_label_pt": "Aves e crustáceos",
+  "taxon_text_pt": "Aves nativas; cf. Tangara seledon (identificação condicional); caranguejos (Brachyura indet.)",
+  "modal_label_pt": "Oferta/venda em feiras",
+  "quantity_label_pt": "Mais de 30 aves e 35 caranguejos",
+  "quantity_note_pt": "Mais de 30 aves e 35 caranguejos. Mínimo matemático de 31 aves (mais de 30) e 35 caranguejos: 66 indivíduos no mínimo. Não somar novamente 14 aves nem três saíras; as 53 aves de outra operação são distintas. Contagem do lote reportado; sem somar subgrupos ou balanços duplicados.",
+  "geographic_note_pt": "Referência aproximada do município, não posição exata da ocorrência; sem rota documentada.",
+  "route_audit_note_pt": "Referência aproximada do município, não posição exata da ocorrência; sem rota documentada.",
+  "card_text_pt": "Operação Pássaro Livre flagra venda ilegal de aves e caranguejos em Maceió. Mais de 30 aves e 35 caranguejos.",
+  "context_pt": "[O] As duas feiras constituem pontos de venda física identificados. O total de aves divulgado é agregado; 14 são de Benedito Bentes, sem atribuir os três exemplares de saíra a uma feira. Caranguejos contabilizados à parte. Origem, preços e compradores desconhecidos. Mínimo matemático de 31 aves (mais de 30) e 35 caranguejos: 66 indivíduos no mínimo. Não somar novamente 14 aves nem três saíras; as 53 aves de outra operação são distintas. Contagem do lote reportado; sem somar subgrupos ou balanços duplicados. Referência aproximada do município, não posição exata da ocorrência; sem rota documentada.",
+  "references_text_pt": "[O] https://www.tribunadosertao.com.br/alagoas/2026/05/04/896264-policia-militar-apreende-arma-de-fogo-e-resgata-mais-de-100-animais-silvestres-em-alagoas ; [O] https://www.7segundos.com.br/maceio/noticias/2026/05/04/299084-policia-militar-apreende-arma-de-fogo-animais-silvestres-e-realiza-soltura-em-alagoas ; [T] https://vnforest.gov.vn/wp-content/uploads/2026/04/E-Appendices-2026-03-05.pdf ; [T] https://www.cms.int/sites/default/files/uploads/revised-appendices_cop14_e.pdf ; [T] https://www.gbif.org/taxon/7BKFG",
+  "title_en": "Operation Pássaro Livre identifies illegal bird and crab sales in Maceió",
+  "location_label_en": "Maceió (AL), Benedito Bentes and Tabuleiro dos Martins markets",
+  "fauna_label_en": "Birds and crustaceans",
+  "taxon_text_en": "Native birds; cf. Tangara seledon (conditional identification); crabs (Brachyura indet.)",
+  "modal_label_en": "Market offer/sale",
+  "quantity_label_en": "More than 30 birds and 35 crabs",
+  "quantity_note_en": "More than 30 birds and 35 crabs. Mathematical minimum of 31 birds (more than 30) and 35 crabs: at least 66 individuals. Do not add 14 birds or three tanagers again; the 53 birds of another operation are distinct. Count of the reported lot; no duplicate subtotal or operation total added.",
+  "geographic_note_en": "Approximate municipal reference, not exact incident position; no documented route.",
+  "route_audit_note_en": "Approximate municipal reference, not exact incident position; no documented route.",
+  "card_text_en": "Operation Pássaro Livre identifies illegal bird and crab sales in Maceió. More than 30 birds and 35 crabs.",
+  "context_en": "[O] Two markets were identified as physical sale points. The reported bird total is aggregate, including 14 at Benedito Bentes; the three tanagers cannot be allocated to either market. Crabs are kept separate. Origin, prices and buyers unknown. Mathematical minimum of 31 birds (more than 30) and 35 crabs: at least 66 individuals. Do not add 14 birds or three tanagers again; the 53 birds of another operation are distinct. Count of the reported lot; no duplicate subtotal or operation total added. Approximate municipal reference, not exact incident position; no documented route.",
+  "references_text_en": "[O] https://www.tribunadosertao.com.br/alagoas/2026/05/04/896264-policia-militar-apreende-arma-de-fogo-e-resgata-mais-de-100-animais-silvestres-em-alagoas ; [O] https://www.7segundos.com.br/maceio/noticias/2026/05/04/299084-policia-militar-apreende-arma-de-fogo-animais-silvestres-e-realiza-soltura-em-alagoas ; [T] https://vnforest.gov.vn/wp-content/uploads/2026/04/E-Appendices-2026-03-05.pdf ; [T] https://www.cms.int/sites/default/files/uploads/revised-appendices_cop14_e.pdf ; [T] https://www.gbif.org/taxon/7BKFG",
+  "title_es": "Operación Pássaro Livre detecta venta ilegal de aves y cangrejos en Maceió",
+  "location_label_es": "Maceió (AL), ferias de Benedito Bentes y Tabuleiro dos Martins",
+  "fauna_label_es": "Aves y crustáceos",
+  "taxon_text_es": "Aves nativas; cf. Tangara seledon (identificación condicional); cangrejos (Brachyura indet.)",
+  "modal_label_es": "Oferta/venta en ferias",
+  "quantity_label_es": "Más de 30 aves y 35 cangrejos",
+  "quantity_note_es": "Más de 30 aves y 35 cangrejos. Mínimo matemático de 31 aves (más de 30) y 35 cangrejos: al menos 66 individuos. No volver a sumar 14 aves ni tres tangaras; las 53 aves de otra operación son distintas. Conteo del lote informado; no sumar subtotales ni balances duplicados.",
+  "geographic_note_es": "Referencia municipal aproximada, no posición exacta del hecho; sin ruta documentada.",
+  "route_audit_note_es": "Referencia municipal aproximada, no posición exacta del hecho; sin ruta documentada.",
+  "card_text_es": "Operación Pássaro Livre detecta venta ilegal de aves y cangrejos en Maceió. Más de 30 aves y 35 cangrejos.",
+  "context_es": "[O] Se identificaron dos ferias como puntos físicos de venta. El total de aves es agregado, incluidas 14 en Benedito Bentes; las tres tangaras no se asignan a ninguna feria. Cangrejos por separado. Origen, precios y compradores desconocidos. Mínimo matemático de 31 aves (más de 30) y 35 cangrejos: al menos 66 individuos. No volver a sumar 14 aves ni tres tangaras; las 53 aves de otra operación son distintas. Conteo del lote informado; no sumar subtotales ni balances duplicados. Referencia municipal aproximada, no posición exacta del hecho; sin ruta documentada.",
+  "references_text_es": "[O] https://www.tribunadosertao.com.br/alagoas/2026/05/04/896264-policia-militar-apreende-arma-de-fogo-e-resgata-mais-de-100-animais-silvestres-em-alagoas ; [O] https://www.7segundos.com.br/maceio/noticias/2026/05/04/299084-policia-militar-apreende-arma-de-fogo-animais-silvestres-e-realiza-soltura-em-alagoas ; [T] https://vnforest.gov.vn/wp-content/uploads/2026/04/E-Appendices-2026-03-05.pdf ; [T] https://www.cms.int/sites/default/files/uploads/revised-appendices_cop14_e.pdf ; [T] https://www.gbif.org/taxon/7BKFG"
+}

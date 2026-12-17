@@ -1,0 +1,164 @@
+{
+  "id": "tg-h-eleg-20260525-br-pi-teresina",
+  "tgh_record_id": "TG-H-ELEG-20260525-BR-PI-TERESINA",
+  "status": "VALIDATED",
+  "country": "Brasil",
+  "country_code": "BR",
+  "region": "Américas",
+  "event_date": "2026-05-25",
+  "event_end_date": null,
+  "event_date_precision": "day",
+  "publication_date": "2026-05-25",
+  "publication_date_precision": "day",
+  "date_role": "event_and_publication",
+  "coordinates": {
+    "lat": -5.09194,
+    "lon": -42.8034
+  },
+  "coordinate_precision": "municipality_reference_generalized",
+  "georeference_method": "municipality_reference_from_public_coordinates_dataset",
+  "georeference_source": "https://github.com/kelvins/municipios-brasileiros/blob/main/csv/municipios.csv",
+  "is_exact_seizure_position": false,
+  "fauna_groups_aggregated": [
+    "Aves"
+  ],
+  "modal_primary": "Captura e transporte terrestre irregular",
+  "quantity_count": 7,
+  "quantity_kind": "animals",
+  "quantity_qualifier": "minimum",
+  "quantity_by_group": {
+    "Aves": 7
+  },
+  "quantity_unassigned": 0,
+  "aggregate_operation": false,
+  "exclude_from_totals": true,
+  "trafficking_evidence_level": "TRANSPORT_VIOLATION_TRADE_NOT_ESTABLISHED",
+  "route_audit_status": "NO_GEOGRAPHIC_ROUTE_DOCUMENTED",
+  "source_label": "Pensar Piauí",
+  "source_url": "https://pensarpiaui.com/noticias/policia-ambiental-apreende-aves-silvestres-em-operacao-na-zona-sudeste-de-teresina/75341",
+  "taxon_text": "Bigode (cf. Sporophila lineola; identificação condicional)",
+  "localization_schema_version": 1,
+  "case_context_status": "PT_EN_ES_OSINT_REVIEWED",
+  "source_reconciliation_status": "TG_H_PUBLICATION_AUDIT_2026_12_17",
+  "ingestion_batch": "TG-H-2026-12-17-USER_PUBLICATION_APPROVED",
+  "image_url": null,
+  "image_source_url": null,
+  "image_status": "NOT_VALIDATED",
+  "species_conservation_review": {
+    "review_date": "2026-12-17",
+    "records": [
+      {
+        "id": "TG-H-ELEG-20260525-BR-PI-TERESINA",
+        "taxon": "cf. Sporophila lineola (bigode)",
+        "quantity": "7",
+        "identification": "7 em maioria das fontes; O Dia ≥8. Nome vernacular mapeado a S. lineola em pesquisa etno-ornitológica PI; identificação condicional, sem laudo.",
+        "iucn": "LC (se S. lineola)",
+        "iucn_source": "https://www.peruaves.org/thraupidae/lined-seedeater-sporophila-lineola/ ; https://repositorio.ufpi.br/xmlui/bitstream/handle/123456789/802/DEIMES%20DO%20NASCIMENTO%20GOMES.pdf?sequence=1#page=113",
+        "cites": "Não listado (se S. lineola)",
+        "cites_source": "https://cites.org/eng/app/appendices.php ; https://vnforest.gov.vn/wp-content/uploads/2026/04/E-Appendices-2026-03-05.pdf ; https://checklist.cites.org/",
+        "cms": "Não listado (se S. lineola)",
+        "cms_source": "https://www.cms.int/sites/default/files/uploads/revised-appendices_cop14_e.pdf",
+        "caveats": "CITES vigência 05/03/2026; CMS CoP14 em vigor em maio/2026; IUCN global consultada em 17/12/2026. "
+      }
+    ],
+    "policy": "Status of identified taxa from TG-H conservation review; conditional vernacular identifications are not confirmed species records. CITES/CMS as applicable in May 2026; global IUCN status is not the national legal status. Counts by taxon are not additive unless individually reported."
+  },
+  "context_references": [
+    {
+      "id": "O",
+      "type": "case_source",
+      "label": "[O]",
+      "url": "https://pensarpiaui.com/noticias/policia-ambiental-apreende-aves-silvestres-em-operacao-na-zona-sudeste-de-teresina/75341"
+    },
+    {
+      "id": "O",
+      "type": "case_source",
+      "label": "[O]",
+      "url": "https://conectapiaui.com.br/blog/plantao-policial/amp/bpa-resgata-aves-silvestres-e-flagra-transporte-ilegal-na-zona-sudeste-de-teresina-29622.html"
+    },
+    {
+      "id": "O",
+      "type": "case_source",
+      "label": "[O]",
+      "url": "https://portalodia.com/noticias/policia/video-operacao-resgata-aves-da-especie-bigode-e-autua-suspeitos-em-flagrante-457542.html"
+    },
+    {
+      "id": "O",
+      "type": "case_source",
+      "label": "[O]",
+      "url": "https://bandpiaui.com.br/noticias/policia/aves-silvestres-e-materiais-utilizados-em-captura-ilegal-sao-apreendidos-pelo-bpa-pi-13635.html"
+    },
+    {
+      "id": "T",
+      "type": "technical_source",
+      "label": "[T]",
+      "url": "https://www.peruaves.org/thraupidae/lined-seedeater-sporophila-lineola/"
+    },
+    {
+      "id": "T",
+      "type": "technical_source",
+      "label": "[T]",
+      "url": "https://repositorio.ufpi.br/xmlui/bitstream/handle/123456789/802/DEIMES%20DO%20NASCIMENTO%20GOMES.pdf?sequence=1#page=113"
+    },
+    {
+      "id": "T",
+      "type": "technical_source",
+      "label": "[T]",
+      "url": "https://vnforest.gov.vn/wp-content/uploads/2026/04/E-Appendices-2026-03-05.pdf"
+    },
+    {
+      "id": "T",
+      "type": "technical_source",
+      "label": "[T]",
+      "url": "https://www.cms.int/sites/default/files/uploads/revised-appendices_cop14_e.pdf"
+    }
+  ],
+  "context_evidence_audit": {
+    "review_date": "2026-12-17",
+    "categories_present": [
+      "O",
+      "T"
+    ],
+    "no_forced_references": true,
+    "no_route_inference": true,
+    "trade_not_proven": true,
+    "deduplication": "Directed review of 1,891-entry manifest, May 2026 Brazilian cases and adjacent-window identifiers; no matching incident identified. Not full semantic audit of all historic records.",
+    "source_case_notes": "17/12/2026 | Conecta Piauí e Band PI confirmam 7; O Dia reporta 8+: https://portalodia.com/noticias/policia/video-operacao-resgata-aves-da-especie-bigode-e-autua-suspeitos-em-flagrante-457542.html ; https://bandpiaui.com.br/noticias/policia/aves-silvestres-e-materiais-utilizados-em-captura-ilegal-sao-apreendidos-pelo-bpa-pi-13635.html. Manter número predominante com ressalva e uma ocorrência agregada, sem repartir por suspeito."
+  },
+  "title_pt": "BPA intercepta transporte irregular de aves silvestres em Teresina",
+  "location_label_pt": "Teresina, Piauí, Brasil",
+  "fauna_label_pt": "Aves",
+  "taxon_text_pt": "Bigode (cf. Sporophila lineola; identificação condicional)",
+  "modal_label_pt": "Captura e transporte terrestre irregular",
+  "quantity_label_pt": "7 aves reportadas; uma fonte informa pelo menos 8",
+  "quantity_note_pt": "7 aves reportadas; uma fonte informa pelo menos 8. Registro informativo, excluído dos totais por limites da evidência ou da contagem.",
+  "geographic_note_pt": "Referência aproximada do município, não posição exata da ocorrência; sem rota documentada.",
+  "route_audit_note_pt": "Referência aproximada do município, não posição exata da ocorrência; sem rota documentada.",
+  "card_text_pt": "BPA intercepta transporte irregular de aves silvestres em Teresina. 7 aves reportadas; uma fonte informa pelo menos 8.",
+  "context_pt": "[O] Apreensão de sete aves reportada por três veículos locais; O Dia informou pelo menos oito. A combinação de captura e transporte em vias locais revela uma etapa de movimentação da fauna, sem prova de comprador ou rota de comércio. Registro informativo, excluído dos totais por limites da evidência ou da contagem. Referência aproximada do município, não posição exata da ocorrência; sem rota documentada.",
+  "references_text_pt": "[O] https://pensarpiaui.com/noticias/policia-ambiental-apreende-aves-silvestres-em-operacao-na-zona-sudeste-de-teresina/75341 ; [O] https://conectapiaui.com.br/blog/plantao-policial/amp/bpa-resgata-aves-silvestres-e-flagra-transporte-ilegal-na-zona-sudeste-de-teresina-29622.html ; [O] https://portalodia.com/noticias/policia/video-operacao-resgata-aves-da-especie-bigode-e-autua-suspeitos-em-flagrante-457542.html ; [O] https://bandpiaui.com.br/noticias/policia/aves-silvestres-e-materiais-utilizados-em-captura-ilegal-sao-apreendidos-pelo-bpa-pi-13635.html ; [T] https://www.peruaves.org/thraupidae/lined-seedeater-sporophila-lineola/ ; [T] https://repositorio.ufpi.br/xmlui/bitstream/handle/123456789/802/DEIMES%20DO%20NASCIMENTO%20GOMES.pdf?sequence=1#page=113 ; [T] https://vnforest.gov.vn/wp-content/uploads/2026/04/E-Appendices-2026-03-05.pdf ; [T] https://www.cms.int/sites/default/files/uploads/revised-appendices_cop14_e.pdf",
+  "title_en": "Environmental police intercept unauthorized bird transport in Teresina",
+  "location_label_en": "Teresina, Piauí, Brazil",
+  "fauna_label_en": "Birds",
+  "taxon_text_en": "Lined seedeater (cf. Sporophila lineola; conditional identification)",
+  "modal_label_en": "Capture and unauthorized road transport",
+  "quantity_label_en": "7 birds reported; one outlet reports at least 8",
+  "quantity_note_en": "7 birds reported; one outlet reports at least 8. Informational record excluded from totals due to evidence or count limitations.",
+  "geographic_note_en": "Approximate municipal reference, not exact incident position; no documented route.",
+  "route_audit_note_en": "Approximate municipal reference, not exact incident position; no documented route.",
+  "card_text_en": "Environmental police intercept unauthorized bird transport in Teresina. 7 birds reported; one outlet reports at least 8.",
+  "context_en": "[O] Three local outlets reported seven birds while O Dia reported at least eight. Capture equipment and unlawful local transport indicate wildlife movement, but no buyer or commercial route was established. Informational record excluded from totals due to evidence or count limitations. Approximate municipal reference, not exact incident position; no documented route.",
+  "references_text_en": "[O] https://pensarpiaui.com/noticias/policia-ambiental-apreende-aves-silvestres-em-operacao-na-zona-sudeste-de-teresina/75341 ; [O] https://conectapiaui.com.br/blog/plantao-policial/amp/bpa-resgata-aves-silvestres-e-flagra-transporte-ilegal-na-zona-sudeste-de-teresina-29622.html ; [O] https://portalodia.com/noticias/policia/video-operacao-resgata-aves-da-especie-bigode-e-autua-suspeitos-em-flagrante-457542.html ; [O] https://bandpiaui.com.br/noticias/policia/aves-silvestres-e-materiais-utilizados-em-captura-ilegal-sao-apreendidos-pelo-bpa-pi-13635.html ; [T] https://www.peruaves.org/thraupidae/lined-seedeater-sporophila-lineola/ ; [T] https://repositorio.ufpi.br/xmlui/bitstream/handle/123456789/802/DEIMES%20DO%20NASCIMENTO%20GOMES.pdf?sequence=1#page=113 ; [T] https://vnforest.gov.vn/wp-content/uploads/2026/04/E-Appendices-2026-03-05.pdf ; [T] https://www.cms.int/sites/default/files/uploads/revised-appendices_cop14_e.pdf",
+  "title_es": "Policía Ambiental intercepta transporte irregular de aves en Teresina",
+  "location_label_es": "Teresina, Piauí, Brasil",
+  "fauna_label_es": "Aves",
+  "taxon_text_es": "Bigodinho (cf. Sporophila lineola; identificación condicional)",
+  "modal_label_es": "Captura y transporte terrestre irregular",
+  "quantity_label_es": "7 aves informadas; un medio informa al menos 8",
+  "quantity_note_es": "7 aves informadas; un medio informa al menos 8. Registro informativo excluido de los totales por limitaciones de evidencia o conteo.",
+  "geographic_note_es": "Referencia municipal aproximada, no posición exacta del hecho; sin ruta documentada.",
+  "route_audit_note_es": "Referencia municipal aproximada, no posición exacta del hecho; sin ruta documentada.",
+  "card_text_es": "Policía Ambiental intercepta transporte irregular de aves en Teresina. 7 aves informadas; un medio informa al menos 8.",
+  "context_es": "[O] Tres medios locales informaron de siete aves, mientras O Dia indicó al menos ocho. Los instrumentos de captura y el transporte ilegal local evidencian movimiento de fauna, pero no comprador ni ruta comercial. Registro informativo excluido de los totales por limitaciones de evidencia o conteo. Referencia municipal aproximada, no posición exacta del hecho; sin ruta documentada.",
+  "references_text_es": "[O] https://pensarpiaui.com/noticias/policia-ambiental-apreende-aves-silvestres-em-operacao-na-zona-sudeste-de-teresina/75341 ; [O] https://conectapiaui.com.br/blog/plantao-policial/amp/bpa-resgata-aves-silvestres-e-flagra-transporte-ilegal-na-zona-sudeste-de-teresina-29622.html ; [O] https://portalodia.com/noticias/policia/video-operacao-resgata-aves-da-especie-bigode-e-autua-suspeitos-em-flagrante-457542.html ; [O] https://bandpiaui.com.br/noticias/policia/aves-silvestres-e-materiais-utilizados-em-captura-ilegal-sao-apreendidos-pelo-bpa-pi-13635.html ; [T] https://www.peruaves.org/thraupidae/lined-seedeater-sporophila-lineola/ ; [T] https://repositorio.ufpi.br/xmlui/bitstream/handle/123456789/802/DEIMES%20DO%20NASCIMENTO%20GOMES.pdf?sequence=1#page=113 ; [T] https://vnforest.gov.vn/wp-content/uploads/2026/04/E-Appendices-2026-03-05.pdf ; [T] https://www.cms.int/sites/default/files/uploads/revised-appendices_cop14_e.pdf"
+}

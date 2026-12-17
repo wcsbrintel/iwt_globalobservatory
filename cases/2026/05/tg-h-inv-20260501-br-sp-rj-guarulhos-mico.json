@@ -1,0 +1,157 @@
+{
+  "id": "tg-h-inv-20260501-br-sp-rj-guarulhos-mico",
+  "tgh_record_id": "TG-H-INV-20260501-BR-SP-RJ-GUARULHOS-MICO",
+  "status": "VALIDATED",
+  "country": "Brasil",
+  "country_code": "BR",
+  "region": "Américas",
+  "event_date": "2026-05-01",
+  "event_end_date": null,
+  "event_date_precision": "day",
+  "publication_date": "2026-05-01",
+  "publication_date_precision": "day",
+  "date_role": "event_and_publication",
+  "coordinates": {
+    "lat": -23.4356,
+    "lon": -46.4731
+  },
+  "coordinate_precision": "airport_reference_generalized",
+  "georeference_method": "existing_named_airport_reference",
+  "georeference_source": "Existing Observatory airport reference",
+  "is_exact_seizure_position": false,
+  "fauna_groups_aggregated": [
+    "Mamíferos"
+  ],
+  "modal_primary": "Diligência de investigação de tráfico",
+  "quantity_count": null,
+  "quantity_kind": "unknown",
+  "quantity_qualifier": "unknown",
+  "quantity_by_group": {},
+  "quantity_unassigned": 0,
+  "aggregate_operation": false,
+  "exclude_from_totals": true,
+  "trafficking_evidence_level": "TRAFFICKING_INVESTIGATION_NO_WILDLIFE_SEIZURE",
+  "route_audit_status": "NO_GEOGRAPHIC_ROUTE_DOCUMENTED",
+  "source_label": "Polícia Federal",
+  "source_url": "https://www.gov.br/pf/pt-br/assuntos/noticias/2026/05/pf-cumpre-mandado-de-busca-e-apreensao-contra-suspeito-de-liderar-esquema-internacional-de-trafico-de-animais-silvestres",
+  "taxon_text": "Leontopithecus rosalia (objeto da investigação); outros táxons não especificados",
+  "localization_schema_version": 1,
+  "case_context_status": "PT_EN_ES_OSINT_REVIEWED",
+  "source_reconciliation_status": "TG_H_PUBLICATION_AUDIT_2026_12_17",
+  "ingestion_batch": "TG-H-2026-12-17-USER_PUBLICATION_APPROVED",
+  "image_url": null,
+  "image_source_url": null,
+  "image_status": "NOT_VALIDATED",
+  "species_conservation_review": {
+    "review_date": "2026-12-17",
+    "records": [
+      {
+        "id": "TG-H-INV-20260501-BR-SP-RJ-GUARULHOS-MICO",
+        "taxon": "Leontopithecus rosalia",
+        "quantity": "Sem apreensão de fauna noticiada",
+        "identification": "Espécie objeto declarado da investigação, não lote apreendido.",
+        "iucn": "EN",
+        "iucn_source": "https://www.gbif.org/taxon/3T6ZV",
+        "cites": "I",
+        "cites_source": "https://cites.org/eng/app/appendices.php ; https://vnforest.gov.vn/wp-content/uploads/2026/04/E-Appendices-2026-03-05.pdf ; https://checklist.cites.org/",
+        "cms": "Não listado (vigente em maio/2026)",
+        "cms_source": "https://www.cms.int/sites/default/files/uploads/revised-appendices_cop14_e.pdf",
+        "caveats": "Apêndices CITES (vigência 05/03/2026) e CMS COP14 (vigente maio/2026); IUCN global consultada em 2026-12-17. Não contar indivíduos; sem rota atribuída."
+      },
+      {
+        "id": "TG-H-INV-20260501-BR-SP-RJ-GUARULHOS-MICO",
+        "taxon": "Outras espécies ameaçadas não especificadas",
+        "quantity": "Não informada",
+        "identification": "Grupo indicado pela PF sem identificação.",
+        "iucn": "Indeterminada — identificação insuficiente",
+        "iucn_source": "https://www.iucnredlist.org/",
+        "cites": "Indeterminado — identificação insuficiente",
+        "cites_source": "https://cites.org/eng/app/appendices.php ; https://vnforest.gov.vn/wp-content/uploads/2026/04/E-Appendices-2026-03-05.pdf ; https://checklist.cites.org/",
+        "cms": "Indeterminado — identificação insuficiente",
+        "cms_source": "https://www.cms.int/sites/default/files/uploads/revised-appendices_cop14_e.pdf",
+        "caveats": "Apêndices CITES (vigência 05/03/2026) e CMS COP14 (vigente maio/2026); IUCN global consultada em 2026-12-17. Sem status individual."
+      }
+    ],
+    "policy": "Status of identified taxa from TG-H conservation review; conditional vernacular identifications are not confirmed species records. CITES/CMS as applicable in May 2026; global IUCN status is not the national legal status. Counts by taxon are not additive unless individually reported."
+  },
+  "context_references": [
+    {
+      "id": "O",
+      "type": "case_source",
+      "label": "[O]",
+      "url": "https://www.gov.br/pf/pt-br/assuntos/noticias/2026/05/pf-cumpre-mandado-de-busca-e-apreensao-contra-suspeito-de-liderar-esquema-internacional-de-trafico-de-animais-silvestres"
+    },
+    {
+      "id": "O",
+      "type": "case_source",
+      "label": "[O]",
+      "url": "https://www.osaogoncalo.com.br/seguranca-publica/165075/pf-cumpre-mandado-de-busca-e-apreensao-contra-suspeito-de-liderar-esquema-internacional-de-trafico-de-animais-silvestres"
+    },
+    {
+      "id": "T",
+      "type": "technical_source",
+      "label": "[T]",
+      "url": "https://www.gbif.org/taxon/3T6ZV"
+    },
+    {
+      "id": "T",
+      "type": "technical_source",
+      "label": "[T]",
+      "url": "https://vnforest.gov.vn/wp-content/uploads/2026/04/E-Appendices-2026-03-05.pdf"
+    },
+    {
+      "id": "T",
+      "type": "technical_source",
+      "label": "[T]",
+      "url": "https://www.cms.int/sites/default/files/uploads/revised-appendices_cop14_e.pdf"
+    }
+  ],
+  "context_evidence_audit": {
+    "review_date": "2026-12-17",
+    "categories_present": [
+      "O",
+      "T"
+    ],
+    "no_forced_references": true,
+    "no_route_inference": true,
+    "trade_not_proven": true,
+    "deduplication": "Directed review of 1,891-entry manifest, May 2026 Brazilian cases and adjacent-window identifiers; no matching incident identified. Not full semantic audit of all historic records.",
+    "source_case_notes": "Revisão 2026-12-17; Contar a diligência como evento de investigação, não como apreensão nem nova exportação; não duplicar entre SP e RJ. Não atualizar canônico sem autorização."
+  },
+  "title_pt": "PF cumpre mandado em investigação de tráfico internacional de micos-leões-dourados",
+  "location_label_pt": "Aeroporto de Guarulhos (SP), investigação no RJ",
+  "fauna_label_pt": "Mamíferos",
+  "taxon_text_pt": "Leontopithecus rosalia (objeto da investigação); outros táxons não especificados",
+  "modal_label_pt": "Diligência de investigação de tráfico",
+  "quantity_label_pt": "Sem apreensão de fauna informada",
+  "quantity_note_pt": "Sem apreensão de fauna informada. Registro informativo, excluído dos totais por limites da evidência ou da contagem.",
+  "geographic_note_pt": "Localização aproximada do aeroporto; não representa local de captura, nem rota de fauna.",
+  "route_audit_note_pt": "Localização aproximada do aeroporto; não representa local de captura, nem rota de fauna.",
+  "card_text_pt": "PF cumpre mandado em investigação de tráfico internacional de micos-leões-dourados. Sem apreensão de fauna informada.",
+  "context_pt": "[O] A PF apreendeu dispositivos eletrônicos em Guarulhos enquanto apurava suspeita transnacional ligada ao mico-leão-dourado. Leontopithecus rosalia é EN global e consta no Apêndice I CITES. O exame pericial pode apoiar a identificação de vínculos, mas o mandado não comprova exportação, destino, compradores ou apreensão de animais; não imputar responsabilidade definitiva. Registro informativo, excluído dos totais por limites da evidência ou da contagem. Localização aproximada do aeroporto; não representa local de captura, nem rota de fauna.",
+  "references_text_pt": "[O] https://www.gov.br/pf/pt-br/assuntos/noticias/2026/05/pf-cumpre-mandado-de-busca-e-apreensao-contra-suspeito-de-liderar-esquema-internacional-de-trafico-de-animais-silvestres ; [O] https://www.osaogoncalo.com.br/seguranca-publica/165075/pf-cumpre-mandado-de-busca-e-apreensao-contra-suspeito-de-liderar-esquema-internacional-de-trafico-de-animais-silvestres ; [T] https://www.gbif.org/taxon/3T6ZV ; [T] https://vnforest.gov.vn/wp-content/uploads/2026/04/E-Appendices-2026-03-05.pdf ; [T] https://www.cms.int/sites/default/files/uploads/revised-appendices_cop14_e.pdf",
+  "title_en": "Federal Police execute warrant in international golden lion tamarin trafficking investigation",
+  "location_label_en": "Guarulhos Airport (SP), investigation in RJ",
+  "fauna_label_en": "Mammals",
+  "taxon_text_en": "Leontopithecus rosalia (subject of investigation); other unspecified taxa",
+  "modal_label_en": "Wildlife trafficking investigation",
+  "quantity_label_en": "No wildlife seizure reported",
+  "quantity_note_en": "No wildlife seizure reported. Informational record excluded from totals due to evidence or count limitations.",
+  "geographic_note_en": "Approximate airport reference; not a capture site or wildlife route.",
+  "route_audit_note_en": "Approximate airport reference; not a capture site or wildlife route.",
+  "card_text_en": "Federal Police execute warrant in international golden lion tamarin trafficking investigation. No wildlife seizure reported.",
+  "context_en": "[O] Federal Police seized electronic devices at Guarulhos during a transnational investigation involving golden lion tamarins. Leontopithecus rosalia is globally EN and is in CITES Appendix I. Forensics may clarify links but the warrant does not establish export, destination, buyers or wildlife seizure; do not presume guilt. Informational record excluded from totals due to evidence or count limitations. Approximate airport reference; not a capture site or wildlife route.",
+  "references_text_en": "[O] https://www.gov.br/pf/pt-br/assuntos/noticias/2026/05/pf-cumpre-mandado-de-busca-e-apreensao-contra-suspeito-de-liderar-esquema-internacional-de-trafico-de-animais-silvestres ; [O] https://www.osaogoncalo.com.br/seguranca-publica/165075/pf-cumpre-mandado-de-busca-e-apreensao-contra-suspeito-de-liderar-esquema-internacional-de-trafico-de-animais-silvestres ; [T] https://www.gbif.org/taxon/3T6ZV ; [T] https://vnforest.gov.vn/wp-content/uploads/2026/04/E-Appendices-2026-03-05.pdf ; [T] https://www.cms.int/sites/default/files/uploads/revised-appendices_cop14_e.pdf",
+  "title_es": "Policía Federal ejecuta diligencia en investigación de tráfico internacional de titíes león dorados",
+  "location_label_es": "Aeropuerto de Guarulhos (SP), investigación en RJ",
+  "fauna_label_es": "Mamíferos",
+  "taxon_text_es": "Leontopithecus rosalia (objeto de investigación); otros taxones no especificados",
+  "modal_label_es": "Diligencia de investigación de tráfico",
+  "quantity_label_es": "Sin decomiso de fauna informado",
+  "quantity_note_es": "Sin decomiso de fauna informado. Registro informativo excluido de los totales por limitaciones de evidencia o conteo.",
+  "geographic_note_es": "Referencia aproximada del aeropuerto; no representa lugar de captura ni ruta de fauna.",
+  "route_audit_note_es": "Referencia aproximada del aeropuerto; no representa lugar de captura ni ruta de fauna.",
+  "card_text_es": "Policía Federal ejecuta diligencia en investigación de tráfico internacional de titíes león dorados. Sin decomiso de fauna informado.",
+  "context_es": "[O] La Policía Federal incautó dispositivos electrónicos en Guarulhos durante una investigación transnacional sobre titíes león dorados. Leontopithecus rosalia es EN global y figura en el Apéndice I de CITES. El peritaje puede aclarar vínculos, pero la diligencia no prueba exportación, destino, compradores ni incautación de fauna; no presumir culpabilidad. Registro informativo excluido de los totales por limitaciones de evidencia o conteo. Referencia aproximada del aeropuerto; no representa lugar de captura ni ruta de fauna.",
+  "references_text_es": "[O] https://www.gov.br/pf/pt-br/assuntos/noticias/2026/05/pf-cumpre-mandado-de-busca-e-apreensao-contra-suspeito-de-liderar-esquema-internacional-de-trafico-de-animais-silvestres ; [O] https://www.osaogoncalo.com.br/seguranca-publica/165075/pf-cumpre-mandado-de-busca-e-apreensao-contra-suspeito-de-liderar-esquema-internacional-de-trafico-de-animais-silvestres ; [T] https://www.gbif.org/taxon/3T6ZV ; [T] https://vnforest.gov.vn/wp-content/uploads/2026/04/E-Appendices-2026-03-05.pdf ; [T] https://www.cms.int/sites/default/files/uploads/revised-appendices_cop14_e.pdf"
+}

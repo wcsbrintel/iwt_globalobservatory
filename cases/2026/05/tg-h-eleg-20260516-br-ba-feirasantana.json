@@ -1,0 +1,267 @@
+{
+  "id": "tg-h-eleg-20260516-br-ba-feirasantana",
+  "tgh_record_id": "TG-H-ELEG-20260516-BR-BA-FEIRASANTANA",
+  "status": "VALIDATED",
+  "country": "Brasil",
+  "country_code": "BR",
+  "region": "Américas",
+  "event_date": "2026-05-16",
+  "event_end_date": "2026-05-17",
+  "event_date_precision": "range",
+  "publication_date": "2026-05-18",
+  "publication_date_precision": "day",
+  "date_role": "event_and_publication",
+  "coordinates": {
+    "lat": -12.2664,
+    "lon": -38.9663
+  },
+  "coordinate_precision": "municipality_reference_generalized",
+  "georeference_method": "municipality_reference_from_public_coordinates_dataset",
+  "georeference_source": "https://github.com/kelvins/municipios-brasileiros/blob/main/csv/municipios.csv",
+  "is_exact_seizure_position": false,
+  "fauna_groups_aggregated": [
+    "Aves"
+  ],
+  "modal_primary": "Oferta/venda em feira",
+  "quantity_count": 17,
+  "quantity_kind": "animals",
+  "quantity_qualifier": "exact",
+  "quantity_by_group": {
+    "Aves": 17
+  },
+  "quantity_unassigned": 0,
+  "aggregate_operation": false,
+  "exclude_from_totals": false,
+  "trafficking_evidence_level": "DOCUMENTED_MARKET_TRADE",
+  "route_audit_status": "NO_GEOGRAPHIC_ROUTE_DOCUMENTED",
+  "source_label": "Acorda Cidade",
+  "source_url": "https://www.acordacidade.com.br/policia/policia-militar-combate-trafico-de-animais-e-resgata-65-aves-em-feira-de-santana-e-alagoinhas/",
+  "taxon_text": "Aves indeterminadas; lista conjunta da operação não alocável ao município",
+  "localization_schema_version": 1,
+  "case_context_status": "PT_EN_ES_OSINT_REVIEWED",
+  "source_reconciliation_status": "TG_H_PUBLICATION_AUDIT_2026_12_17",
+  "ingestion_batch": "TG-H-2026-12-17-USER_PUBLICATION_APPROVED",
+  "image_url": null,
+  "image_source_url": null,
+  "image_status": "NOT_VALIDATED",
+  "species_conservation_review": {
+    "review_date": "2026-12-17",
+    "records": [
+      {
+        "id": "TG-H-ELEG-20260516-BR-BA-FEIRASANTANA",
+        "taxon": "Aves indet. (lista da operação compartilhada)",
+        "quantity": "17",
+        "identification": "Lista vernacular conjunta de municípios; não atribuir espécie específica a Feira de Santana.",
+        "iucn": "Indeterminado — sem identificação específica",
+        "iucn_source": "https://www.iucnredlist.org/",
+        "cites": "Indeterminado — depende do táxon",
+        "cites_source": "https://cites.org/eng/app/appendices.php ; https://vnforest.gov.vn/wp-content/uploads/2026/04/E-Appendices-2026-03-05.pdf ; https://checklist.cites.org/",
+        "cms": "Indeterminado — depende do táxon",
+        "cms_source": "https://www.cms.int/sites/default/files/uploads/revised-appendices_cop14_e.pdf",
+        "caveats": "CITES vigência 05/03/2026; CMS CoP14 em vigor em maio/2026; IUCN global consultada em 17/12/2026. "
+      },
+      {
+        "id": "TG-H-ELEG-20260516-BR-BA-FEIRASANTANA",
+        "taxon": "cf. Sicalis flaveola",
+        "quantity": "Não discriminada",
+        "identification": "Lista associada ao balanço conjunto 65 aves; alocação municipal não confirmada.",
+        "iucn": "LC",
+        "iucn_source": "https://datazone.birdlife.org/species/factsheet/saffron-finch-sicalis-flaveola",
+        "cites": "Não listado",
+        "cites_source": "https://cites.org/eng/app/appendices.php ; https://vnforest.gov.vn/wp-content/uploads/2026/04/E-Appendices-2026-03-05.pdf ; https://checklist.cites.org/",
+        "cms": "Não listado em maio/2026",
+        "cms_source": "https://www.cms.int/sites/default/files/uploads/revised-appendices_cop14_e.pdf",
+        "caveats": "CITES vigência 05/03/2026; CMS CoP14 em vigor em maio/2026; IUCN global consultada em 17/12/2026. "
+      },
+      {
+        "id": "TG-H-ELEG-20260516-BR-BA-FEIRASANTANA",
+        "taxon": "cf. Sporophila angolensis",
+        "quantity": "Não discriminada",
+        "identification": "Lista conjunta; alocação municipal não confirmada.",
+        "iucn": "LC",
+        "iucn_source": "https://datazone.birdlife.org/species/factsheet/chestnut-bellied-seed-finch-sporophila-angolensis",
+        "cites": "II",
+        "cites_source": "https://cites.org/eng/app/appendices.php ; https://vnforest.gov.vn/wp-content/uploads/2026/04/E-Appendices-2026-03-05.pdf ; https://checklist.cites.org/",
+        "cms": "Não listado em maio/2026",
+        "cms_source": "https://www.cms.int/sites/default/files/uploads/revised-appendices_cop14_e.pdf",
+        "caveats": "CITES vigência 05/03/2026; CMS CoP14 em vigor em maio/2026; IUCN global consultada em 17/12/2026. "
+      },
+      {
+        "id": "TG-H-ELEG-20260516-BR-BA-FEIRASANTANA",
+        "taxon": "cf. Cyanoloxia brissonii",
+        "quantity": "Não discriminada",
+        "identification": "Lista conjunta; alocação municipal não confirmada.",
+        "iucn": "LC",
+        "iucn_source": "https://datazone.birdlife.org/species/factsheet/ultramarine-grosbeak-cyanoloxia-brissonii",
+        "cites": "Não listado",
+        "cites_source": "https://cites.org/eng/app/appendices.php ; https://vnforest.gov.vn/wp-content/uploads/2026/04/E-Appendices-2026-03-05.pdf ; https://checklist.cites.org/",
+        "cms": "Não listado em maio/2026",
+        "cms_source": "https://www.cms.int/sites/default/files/uploads/revised-appendices_cop14_e.pdf",
+        "caveats": "CITES vigência 05/03/2026; CMS CoP14 em vigor em maio/2026; IUCN global consultada em 17/12/2026. "
+      },
+      {
+        "id": "TG-H-ELEG-20260516-BR-BA-FEIRASANTANA",
+        "taxon": "cf. Volatinia jacarina",
+        "quantity": "Não discriminada",
+        "identification": "Lista conjunta; alocação municipal não confirmada.",
+        "iucn": "LC",
+        "iucn_source": "https://datazone.birdlife.org/species/factsheet/blue-black-grassquit-volatinia-jacarina",
+        "cites": "Não listado",
+        "cites_source": "https://cites.org/eng/app/appendices.php ; https://vnforest.gov.vn/wp-content/uploads/2026/04/E-Appendices-2026-03-05.pdf ; https://checklist.cites.org/",
+        "cms": "Não listado em maio/2026",
+        "cms_source": "https://www.cms.int/sites/default/files/uploads/revised-appendices_cop14_e.pdf",
+        "caveats": "CITES vigência 05/03/2026; CMS CoP14 em vigor em maio/2026; IUCN global consultada em 17/12/2026. "
+      },
+      {
+        "id": "TG-H-ELEG-20260516-BR-BA-FEIRASANTANA",
+        "taxon": "cf. Sporophila caerulescens",
+        "quantity": "Não discriminada",
+        "identification": "Lista conjunta; alocação municipal não confirmada.",
+        "iucn": "LC",
+        "iucn_source": "https://datazone.birdlife.org/species/factsheet/double-collared-seedeater-sporophila-caerulescens",
+        "cites": "Não listado",
+        "cites_source": "https://cites.org/eng/app/appendices.php ; https://vnforest.gov.vn/wp-content/uploads/2026/04/E-Appendices-2026-03-05.pdf ; https://checklist.cites.org/",
+        "cms": "Não listado em maio/2026",
+        "cms_source": "https://www.cms.int/sites/default/files/uploads/revised-appendices_cop14_e.pdf",
+        "caveats": "CITES vigência 05/03/2026; CMS CoP14 em vigor em maio/2026; IUCN global consultada em 17/12/2026. "
+      },
+      {
+        "id": "TG-H-ELEG-20260516-BR-BA-FEIRASANTANA",
+        "taxon": "cf. Sporophila lineola",
+        "quantity": "Não discriminada",
+        "identification": "Bigodinho; lista conjunta; não atribuir por município",
+        "iucn": "LC",
+        "iucn_source": "https://www.peruaves.org/thraupidae/lined-seedeater-sporophila-lineola/",
+        "cites": "Não listado",
+        "cites_source": "https://cites.org/eng/app/appendices.php ; https://vnforest.gov.vn/wp-content/uploads/2026/04/E-Appendices-2026-03-05.pdf ; https://checklist.cites.org/",
+        "cms": "Não listado em maio/2026",
+        "cms_source": "https://www.cms.int/sites/default/files/uploads/revised-appendices_cop14_e.pdf",
+        "caveats": "CITES vigência 05/03/2026; CMS CoP14 em vigor em maio/2026; IUCN global consultada em 17/12/2026. "
+      },
+      {
+        "id": "TG-H-ELEG-20260516-BR-BA-FEIRASANTANA",
+        "taxon": "Outras aves (sabiás, tico-ticos, papa-capins, cardeais, chupa-laranja, bicos-de-veludo, brejal, gaturamos, pássaros-pretos)",
+        "quantity": "Não discriminada",
+        "identification": "Termos vernaculares/atribuição municipal insuficientes.",
+        "iucn": "Indeterminado — sem identificação específica",
+        "iucn_source": "https://www.iucnredlist.org/",
+        "cites": "Indeterminado — depende do táxon",
+        "cites_source": "https://cites.org/eng/app/appendices.php ; https://vnforest.gov.vn/wp-content/uploads/2026/04/E-Appendices-2026-03-05.pdf ; https://checklist.cites.org/",
+        "cms": "Indeterminado — depende do táxon",
+        "cms_source": "https://www.cms.int/sites/default/files/uploads/revised-appendices_cop14_e.pdf",
+        "caveats": "CITES vigência 05/03/2026; CMS CoP14 em vigor em maio/2026; IUCN global consultada em 17/12/2026. "
+      }
+    ],
+    "policy": "Status of identified taxa from TG-H conservation review; conditional vernacular identifications are not confirmed species records. CITES/CMS as applicable in May 2026; global IUCN status is not the national legal status. Counts by taxon are not additive unless individually reported."
+  },
+  "context_references": [
+    {
+      "id": "O",
+      "type": "case_source",
+      "label": "[O]",
+      "url": "https://www.acordacidade.com.br/policia/policia-militar-combate-trafico-de-animais-e-resgata-65-aves-em-feira-de-santana-e-alagoinhas/"
+    },
+    {
+      "id": "O",
+      "type": "case_source",
+      "label": "[O]",
+      "url": "https://www.correio24horas.com.br/bahia/aves-silvestres-sao-resgatadas-durante-acao-na-bahia-e-tres-pessoas-sao-presas-0526"
+    },
+    {
+      "id": "T",
+      "type": "technical_source",
+      "label": "[T]",
+      "url": "https://vnforest.gov.vn/wp-content/uploads/2026/04/E-Appendices-2026-03-05.pdf"
+    },
+    {
+      "id": "T",
+      "type": "technical_source",
+      "label": "[T]",
+      "url": "https://www.cms.int/sites/default/files/uploads/revised-appendices_cop14_e.pdf"
+    },
+    {
+      "id": "T",
+      "type": "technical_source",
+      "label": "[T]",
+      "url": "https://datazone.birdlife.org/species/factsheet/saffron-finch-sicalis-flaveola"
+    },
+    {
+      "id": "T",
+      "type": "technical_source",
+      "label": "[T]",
+      "url": "https://datazone.birdlife.org/species/factsheet/chestnut-bellied-seed-finch-sporophila-angolensis"
+    },
+    {
+      "id": "T",
+      "type": "technical_source",
+      "label": "[T]",
+      "url": "https://datazone.birdlife.org/species/factsheet/ultramarine-grosbeak-cyanoloxia-brissonii"
+    },
+    {
+      "id": "T",
+      "type": "technical_source",
+      "label": "[T]",
+      "url": "https://datazone.birdlife.org/species/factsheet/blue-black-grassquit-volatinia-jacarina"
+    },
+    {
+      "id": "T",
+      "type": "technical_source",
+      "label": "[T]",
+      "url": "https://datazone.birdlife.org/species/factsheet/double-collared-seedeater-sporophila-caerulescens"
+    },
+    {
+      "id": "T",
+      "type": "technical_source",
+      "label": "[T]",
+      "url": "https://www.peruaves.org/thraupidae/lined-seedeater-sporophila-lineola/"
+    }
+  ],
+  "context_evidence_audit": {
+    "review_date": "2026-12-17",
+    "categories_present": [
+      "O",
+      "T"
+    ],
+    "no_forced_references": true,
+    "no_route_inference": true,
+    "trade_not_proven": false,
+    "deduplication": "Directed review of 1,891-entry manifest, May 2026 Brazilian cases and adjacent-window identifiers; no matching incident identified. Not full semantic audit of all historic records.",
+    "source_case_notes": "17/12/2026 | 17 em Feira, 48 em Alagoinhas; total 65 não registrado separadamente. Data intervalo reportado."
+  },
+  "title_pt": "COPPA resgata 17 aves em operação de combate ao comércio ilegal em Feira de Santana",
+  "location_label_pt": "Feira de Santana, Bahia, Brasil",
+  "fauna_label_pt": "Aves",
+  "taxon_text_pt": "Aves indeterminadas; lista conjunta da operação não alocável ao município",
+  "modal_label_pt": "Oferta/venda em feira",
+  "quantity_label_pt": "17 aves",
+  "quantity_note_pt": "17 aves. Operação realizada no fim de semana de 16–17/05; data exata não individualizada. A lista de espécies é conjunta de ambas as cidades. Contagem do lote reportado; sem somar subgrupos ou balanços duplicados.",
+  "geographic_note_pt": "Referência aproximada do município, não posição exata da ocorrência; sem rota documentada.",
+  "route_audit_note_pt": "Referência aproximada do município, não posição exata da ocorrência; sem rota documentada.",
+  "card_text_pt": "COPPA resgata 17 aves em operação de combate ao comércio ilegal em Feira de Santana. 17 aves.",
+  "context_pt": "[O] O lote de Feira de Santana pertence ao mesmo balanço de 65 aves, mas a outro local e grupo de conduzidos. A listagem de espécies publicada para a operação não individualiza todos os exemplares por feira; nenhuma rota foi documentada. Operação realizada no fim de semana de 16–17/05; data exata não individualizada. A lista de espécies é conjunta de ambas as cidades. Contagem do lote reportado; sem somar subgrupos ou balanços duplicados. Referência aproximada do município, não posição exata da ocorrência; sem rota documentada.",
+  "references_text_pt": "[O] https://www.acordacidade.com.br/policia/policia-militar-combate-trafico-de-animais-e-resgata-65-aves-em-feira-de-santana-e-alagoinhas/ ; [O] https://www.correio24horas.com.br/bahia/aves-silvestres-sao-resgatadas-durante-acao-na-bahia-e-tres-pessoas-sao-presas-0526 ; [T] https://vnforest.gov.vn/wp-content/uploads/2026/04/E-Appendices-2026-03-05.pdf ; [T] https://www.cms.int/sites/default/files/uploads/revised-appendices_cop14_e.pdf ; [T] https://datazone.birdlife.org/species/factsheet/saffron-finch-sicalis-flaveola ; [T] https://datazone.birdlife.org/species/factsheet/chestnut-bellied-seed-finch-sporophila-angolensis ; [T] https://datazone.birdlife.org/species/factsheet/ultramarine-grosbeak-cyanoloxia-brissonii ; [T] https://datazone.birdlife.org/species/factsheet/blue-black-grassquit-volatinia-jacarina ; [T] https://datazone.birdlife.org/species/factsheet/double-collared-seedeater-sporophila-caerulescens ; [T] https://www.peruaves.org/thraupidae/lined-seedeater-sporophila-lineola/",
+  "title_en": "Environmental police rescue 17 birds in illegal trade operation in Feira de Santana",
+  "location_label_en": "Feira de Santana, Bahia, Brazil",
+  "fauna_label_en": "Birds",
+  "taxon_text_en": "Unidentified birds; operation-wide list not allocated to municipality",
+  "modal_label_en": "Market offer/sale",
+  "quantity_label_en": "17 birds",
+  "quantity_note_en": "17 birds. Operation on weekend 16–17 May; exact day not specified. The species list concerns both cities jointly. Count of the reported lot; no duplicate subtotal or operation total added.",
+  "geographic_note_en": "Approximate municipal reference, not exact incident position; no documented route.",
+  "route_audit_note_en": "Approximate municipal reference, not exact incident position; no documented route.",
+  "card_text_en": "Environmental police rescue 17 birds in illegal trade operation in Feira de Santana. 17 birds.",
+  "context_en": "[O] The Feira de Santana lot belongs to the same 65-bird operation total but a different site and group of suspects. The reported species list may span both markets; no route was documented. Operation on weekend 16–17 May; exact day not specified. The species list concerns both cities jointly. Count of the reported lot; no duplicate subtotal or operation total added. Approximate municipal reference, not exact incident position; no documented route.",
+  "references_text_en": "[O] https://www.acordacidade.com.br/policia/policia-militar-combate-trafico-de-animais-e-resgata-65-aves-em-feira-de-santana-e-alagoinhas/ ; [O] https://www.correio24horas.com.br/bahia/aves-silvestres-sao-resgatadas-durante-acao-na-bahia-e-tres-pessoas-sao-presas-0526 ; [T] https://vnforest.gov.vn/wp-content/uploads/2026/04/E-Appendices-2026-03-05.pdf ; [T] https://www.cms.int/sites/default/files/uploads/revised-appendices_cop14_e.pdf ; [T] https://datazone.birdlife.org/species/factsheet/saffron-finch-sicalis-flaveola ; [T] https://datazone.birdlife.org/species/factsheet/chestnut-bellied-seed-finch-sporophila-angolensis ; [T] https://datazone.birdlife.org/species/factsheet/ultramarine-grosbeak-cyanoloxia-brissonii ; [T] https://datazone.birdlife.org/species/factsheet/blue-black-grassquit-volatinia-jacarina ; [T] https://datazone.birdlife.org/species/factsheet/double-collared-seedeater-sporophila-caerulescens ; [T] https://www.peruaves.org/thraupidae/lined-seedeater-sporophila-lineola/",
+  "title_es": "COPPA rescata 17 aves en operación contra el comercio ilegal en Feira de Santana",
+  "location_label_es": "Feira de Santana, Bahia, Brasil",
+  "fauna_label_es": "Aves",
+  "taxon_text_es": "Aves indeterminadas; lista conjunta no asignable al municipio",
+  "modal_label_es": "Oferta/venta en feria",
+  "quantity_label_es": "17 aves",
+  "quantity_note_es": "17 aves. Operación realizada el fin de semana del 16–17/05; fecha exacta no individualizada. La lista de especies corresponde conjuntamente a ambas ciudades. Conteo del lote informado; no sumar subtotales ni balances duplicados.",
+  "geographic_note_es": "Referencia municipal aproximada, no posición exacta del hecho; sin ruta documentada.",
+  "route_audit_note_es": "Referencia municipal aproximada, no posición exacta del hecho; sin ruta documentada.",
+  "card_text_es": "COPPA rescata 17 aves en operación contra el comercio ilegal en Feira de Santana. 17 aves.",
+  "context_es": "[O] El lote de Feira de Santana pertenece al mismo saldo de 65 aves, pero a otro lugar y grupo de conducidos. La lista de especies puede abarcar ambas ferias; no se documentó ruta. Operación realizada el fin de semana del 16–17/05; fecha exacta no individualizada. La lista de especies corresponde conjuntamente a ambas ciudades. Conteo del lote informado; no sumar subtotales ni balances duplicados. Referencia municipal aproximada, no posición exacta del hecho; sin ruta documentada.",
+  "references_text_es": "[O] https://www.acordacidade.com.br/policia/policia-militar-combate-trafico-de-animais-e-resgata-65-aves-em-feira-de-santana-e-alagoinhas/ ; [O] https://www.correio24horas.com.br/bahia/aves-silvestres-sao-resgatadas-durante-acao-na-bahia-e-tres-pessoas-sao-presas-0526 ; [T] https://vnforest.gov.vn/wp-content/uploads/2026/04/E-Appendices-2026-03-05.pdf ; [T] https://www.cms.int/sites/default/files/uploads/revised-appendices_cop14_e.pdf ; [T] https://datazone.birdlife.org/species/factsheet/saffron-finch-sicalis-flaveola ; [T] https://datazone.birdlife.org/species/factsheet/chestnut-bellied-seed-finch-sporophila-angolensis ; [T] https://datazone.birdlife.org/species/factsheet/ultramarine-grosbeak-cyanoloxia-brissonii ; [T] https://datazone.birdlife.org/species/factsheet/blue-black-grassquit-volatinia-jacarina ; [T] https://datazone.birdlife.org/species/factsheet/double-collared-seedeater-sporophila-caerulescens ; [T] https://www.peruaves.org/thraupidae/lined-seedeater-sporophila-lineola/"
+}

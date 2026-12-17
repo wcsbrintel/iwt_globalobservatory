@@ -1,0 +1,161 @@
+{
+  "id": "tg-h-eleg-20260509-br-am-iranduba-anhanga2",
+  "tgh_record_id": "TG-H-ELEG-20260509-BR-AM-IRANDUBA-ANHANGA2",
+  "status": "VALIDATED",
+  "country": "Brasil",
+  "country_code": "BR",
+  "region": "Américas",
+  "event_date": "2026-05-09",
+  "event_end_date": null,
+  "event_date_precision": "day",
+  "publication_date": "2026-05-09",
+  "publication_date_precision": "day",
+  "date_role": "event_and_publication",
+  "coordinates": {
+    "lat": -3.27479,
+    "lon": -60.19
+  },
+  "coordinate_precision": "municipality_reference_generalized",
+  "georeference_method": "municipality_reference_from_public_coordinates_dataset",
+  "georeference_source": "https://github.com/kelvins/municipios-brasileiros/blob/main/csv/municipios.csv",
+  "is_exact_seizure_position": false,
+  "fauna_groups_aggregated": [
+    "Répteis",
+    "Mamíferos"
+  ],
+  "modal_primary": "Exploração comercial em serviço turístico; venda não demonstrada",
+  "quantity_count": 3,
+  "quantity_kind": "animals",
+  "quantity_qualifier": "exact",
+  "quantity_by_group": {
+    "Répteis": 2,
+    "Mamíferos": 1
+  },
+  "quantity_unassigned": 0,
+  "aggregate_operation": false,
+  "exclude_from_totals": true,
+  "trafficking_evidence_level": "DOCUMENTED_COMMERCIAL_EXPLOITATION_NO_TRANSFER_OR_SALE",
+  "route_audit_status": "NO_GEOGRAPHIC_ROUTE_DOCUMENTED",
+  "source_label": "Polícia Civil do Amazonas",
+  "source_url": "https://www.policiacivil.am.gov.br/?p=30932",
+  "taxon_text": "2 jacarés (Crocodylia); 1 preguiça (Folivora)",
+  "localization_schema_version": 1,
+  "case_context_status": "PT_EN_ES_OSINT_REVIEWED",
+  "source_reconciliation_status": "TG_H_PUBLICATION_AUDIT_2026_12_17",
+  "ingestion_batch": "TG-H-2026-12-17-USER_PUBLICATION_APPROVED",
+  "image_url": null,
+  "image_source_url": null,
+  "image_status": "NOT_VALIDATED",
+  "species_conservation_review": {
+    "review_date": "2026-12-17",
+    "records": [
+      {
+        "id": "TG-H-ELEG-20260509-BR-AM-IRANDUBA-ANHANGA2",
+        "taxon": "Crocodylia (jacarés)",
+        "quantity": "2",
+        "identification": "Ordem; espécie indeterminada",
+        "iucn": "Indeterminado",
+        "iucn_source": "Identificação específica não publicada",
+        "cites": "I/II — conforme espécie/população",
+        "cites_source": "https://cites.org/eng/app/appendices.php ; https://vnforest.gov.vn/wp-content/uploads/2026/04/E-Appendices-2026-03-05.pdf",
+        "cms": "Indeterminado",
+        "cms_source": "https://www.cms.int/sites/default/files/uploads/revised-appendices_cop14_e.pdf",
+        "caveats": "Não inferir espécie de jacaré; CITES abrange Crocodylia."
+      },
+      {
+        "id": "TG-H-ELEG-20260509-BR-AM-IRANDUBA-ANHANGA2",
+        "taxon": "Folivora (preguiça)",
+        "quantity": "1",
+        "identification": "Grupo; espécie indeterminada",
+        "iucn": "Indeterminado",
+        "iucn_source": "Identificação específica não publicada",
+        "cites": "Variável por espécie: I/II/III ou não listada",
+        "cites_source": "https://cites.org/eng/app/appendices.php ; https://vnforest.gov.vn/wp-content/uploads/2026/04/E-Appendices-2026-03-05.pdf",
+        "cms": "Indeterminado",
+        "cms_source": "https://www.cms.int/sites/default/files/uploads/revised-appendices_cop14_e.pdf",
+        "caveats": "Estudo de Bradypus variegatus é contexto, não identificação do indivíduo."
+      }
+    ],
+    "policy": "Status of identified taxa from TG-H conservation review; conditional vernacular identifications are not confirmed species records. CITES/CMS as applicable in May 2026; global IUCN status is not the national legal status. Counts by taxon are not additive unless individually reported."
+  },
+  "context_references": [
+    {
+      "id": "O",
+      "type": "case_source",
+      "label": "[O]",
+      "url": "https://www.policiacivil.am.gov.br/?p=30932"
+    },
+    {
+      "id": "O",
+      "type": "case_source",
+      "label": "[O]",
+      "url": "https://emtempo.com.br/465362/policia/animais-fotos-turistas/"
+    },
+    {
+      "id": "T",
+      "type": "technical_source",
+      "label": "[T]",
+      "url": "https://vnforest.gov.vn/wp-content/uploads/2026/04/E-Appendices-2026-03-05.pdf"
+    },
+    {
+      "id": "T",
+      "type": "technical_source",
+      "label": "[T]",
+      "url": "https://www.cms.int/sites/default/files/uploads/revised-appendices_cop14_e.pdf"
+    },
+    {
+      "id": "T",
+      "type": "technical_source",
+      "label": "[T]",
+      "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC6262464/"
+    }
+  ],
+  "context_evidence_audit": {
+    "review_date": "2026-12-17",
+    "categories_present": [
+      "O",
+      "T"
+    ],
+    "no_forced_references": true,
+    "no_route_inference": true,
+    "trade_not_proven": true,
+    "deduplication": "Directed review of 1,891-entry manifest, May 2026 Brazilian cases and adjacent-window identifiers; no matching incident identified. Not full semantic audit of all historic records.",
+    "source_case_notes": "Escopo: exploração remunerada documentada, não venda/transferência. Revisão humana da classificação antes de publicação."
+  },
+  "title_pt": "Operação Anhangá 2 resgata fauna usada em interação turística remunerada em Iranduba",
+  "location_label_pt": "Iranduba (AM), lago do Janauari",
+  "fauna_label_pt": "Répteis e mamíferos",
+  "taxon_text_pt": "2 jacarés (Crocodylia); 1 preguiça (Folivora)",
+  "modal_label_pt": "Exploração comercial em serviço turístico; venda não demonstrada",
+  "quantity_label_pt": "2 jacarés e 1 preguiça vivos",
+  "quantity_note_pt": "2 jacarés e 1 preguiça vivos. Exploração econômica de fauna em interação turística; não demonstra venda, transferência ou transporte comercial de animais. Identificação em ordem/grupo; a suspeita de sedação requer perícia. Registro informativo, excluído dos totais por limites da evidência ou da contagem.",
+  "geographic_note_pt": "Referência aproximada do município, não posição exata da ocorrência; sem rota documentada.",
+  "route_audit_note_pt": "Referência aproximada do município, não posição exata da ocorrência; sem rota documentada.",
+  "card_text_pt": "Operação Anhangá 2 resgata fauna usada em interação turística remunerada em Iranduba. 2 jacarés e 1 preguiça vivos.",
+  "context_pt": "[O] Três animais resgatados de serviço turístico ilegal mediante pagamento, com quatro prisões em flagrante; suspeita de sedação depende de perícia. [T] Pesquisa de 2018 documenta riscos de bem-estar do uso de preguiças como adereços fotográficos em Manaus e Peru. A ação PC-AM/Ipaam confirma exploração econômica irregular. A elegibilidade decorre do serviço comercial, não de venda dos animais; nenhuma rota ou espécie científica foi estabelecida. Não generalizar a conduta à comunidade. Exploração econômica de fauna em interação turística; não demonstra venda, transferência ou transporte comercial de animais. Identificação em ordem/grupo; a suspeita de sedação requer perícia. Registro informativo, excluído dos totais por limites da evidência ou da contagem. Referência aproximada do município, não posição exata da ocorrência; sem rota documentada.",
+  "references_text_pt": "[O] https://www.policiacivil.am.gov.br/?p=30932 ; [O] https://emtempo.com.br/465362/policia/animais-fotos-turistas/ ; [T] https://vnforest.gov.vn/wp-content/uploads/2026/04/E-Appendices-2026-03-05.pdf ; [T] https://www.cms.int/sites/default/files/uploads/revised-appendices_cop14_e.pdf ; [T] https://pmc.ncbi.nlm.nih.gov/articles/PMC6262464/",
+  "title_en": "Operation Anhangá 2 rescues wildlife used in paid tourist interactions in Iranduba",
+  "location_label_en": "Iranduba (AM), Lake Janauari",
+  "fauna_label_en": "Reptiles and mammals",
+  "taxon_text_en": "2 caimans (Crocodylia); 1 sloth (Folivora)",
+  "modal_label_en": "Commercial exploitation in tourist services; sale not demonstrated",
+  "quantity_label_en": "2 live caimans and 1 live sloth",
+  "quantity_note_en": "2 live caimans and 1 live sloth. Commercial exploitation of wildlife in tourist interactions; does not establish sale, transfer or commercial transport of animals. Identification only to order/group; suspected sedation requires forensic examination. Informational record excluded from totals due to evidence or count limitations.",
+  "geographic_note_en": "Approximate municipal reference, not exact incident position; no documented route.",
+  "route_audit_note_en": "Approximate municipal reference, not exact incident position; no documented route.",
+  "card_text_en": "Operation Anhangá 2 rescues wildlife used in paid tourist interactions in Iranduba. 2 live caimans and 1 live sloth.",
+  "context_en": "[O] Three animals were rescued from illegal paid tourist interaction; four people were arrested in flagrante, and suspected sedation requires forensic confirmation. [T] A 2018 study documents welfare risks from the use of sloths as tourist photo props in Manaus and Peru. PC-AM/Ipaam confirm illegal commercial exploitation. Eligibility rests on the paid service, not sale of the animals; no route or species-level identification is established. Do not generalize to the community. Commercial exploitation of wildlife in tourist interactions; does not establish sale, transfer or commercial transport of animals. Identification only to order/group; suspected sedation requires forensic examination. Informational record excluded from totals due to evidence or count limitations. Approximate municipal reference, not exact incident position; no documented route.",
+  "references_text_en": "[O] https://www.policiacivil.am.gov.br/?p=30932 ; [O] https://emtempo.com.br/465362/policia/animais-fotos-turistas/ ; [T] https://vnforest.gov.vn/wp-content/uploads/2026/04/E-Appendices-2026-03-05.pdf ; [T] https://www.cms.int/sites/default/files/uploads/revised-appendices_cop14_e.pdf ; [T] https://pmc.ncbi.nlm.nih.gov/articles/PMC6262464/",
+  "title_es": "Operación Anhangá 2 rescata fauna usada en interacción turística remunerada en Iranduba",
+  "location_label_es": "Iranduba (AM), lago Janauari",
+  "fauna_label_es": "Reptiles y mamíferos",
+  "taxon_text_es": "2 caimanes (Crocodylia); 1 perezoso (Folivora)",
+  "modal_label_es": "Explotación comercial en servicio turístico; venta no demostrada",
+  "quantity_label_es": "2 caimanes y 1 perezoso vivos",
+  "quantity_note_es": "2 caimanes y 1 perezoso vivos. Explotación económica de fauna en interacción turística; no demuestra venta, transferencia ni transporte comercial. Identificación por orden/grupo; posible sedación requiere peritaje. Registro informativo excluido de los totales por limitaciones de evidencia o conteo.",
+  "geographic_note_es": "Referencia municipal aproximada, no posición exacta del hecho; sin ruta documentada.",
+  "route_audit_note_es": "Referencia municipal aproximada, no posición exacta del hecho; sin ruta documentada.",
+  "card_text_es": "Operación Anhangá 2 rescata fauna usada en interacción turística remunerada en Iranduba. 2 caimanes y 1 perezoso vivos.",
+  "context_es": "[O] Tres animales rescatados de interacción turística ilegal remunerada; cuatro personas detenidas en flagrancia; la posible sedación requiere confirmación pericial. [T] Un estudio de 2018 documenta riesgos para el bienestar de perezosos utilizados como accesorios fotográficos en Manaus y Perú. PC-AM/Ipaam confirman explotación comercial irregular. La elegibilidad se basa en el servicio remunerado, no en la venta de animales; no hay ruta ni identificación científica de especie. No generalizar a la comunidad. Explotación económica de fauna en interacción turística; no demuestra venta, transferencia ni transporte comercial. Identificación por orden/grupo; posible sedación requiere peritaje. Registro informativo excluido de los totales por limitaciones de evidencia o conteo. Referencia municipal aproximada, no posición exacta del hecho; sin ruta documentada.",
+  "references_text_es": "[O] https://www.policiacivil.am.gov.br/?p=30932 ; [O] https://emtempo.com.br/465362/policia/animais-fotos-turistas/ ; [T] https://vnforest.gov.vn/wp-content/uploads/2026/04/E-Appendices-2026-03-05.pdf ; [T] https://www.cms.int/sites/default/files/uploads/revised-appendices_cop14_e.pdf ; [T] https://pmc.ncbi.nlm.nih.gov/articles/PMC6262464/"
+}

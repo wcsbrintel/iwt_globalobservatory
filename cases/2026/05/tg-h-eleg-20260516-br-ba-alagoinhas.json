@@ -1,0 +1,159 @@
+{
+  "id": "tg-h-eleg-20260516-br-ba-alagoinhas",
+  "tgh_record_id": "TG-H-ELEG-20260516-BR-BA-ALAGOINHAS",
+  "status": "VALIDATED",
+  "country": "Brasil",
+  "country_code": "BR",
+  "region": "Américas",
+  "event_date": "2026-05-16",
+  "event_end_date": "2026-05-17",
+  "event_date_precision": "range",
+  "publication_date": "2026-05-18",
+  "publication_date_precision": "day",
+  "date_role": "event_and_publication",
+  "coordinates": {
+    "lat": -12.1335,
+    "lon": -38.4208
+  },
+  "coordinate_precision": "municipality_reference_generalized",
+  "georeference_method": "municipality_reference_from_public_coordinates_dataset",
+  "georeference_source": "https://github.com/kelvins/municipios-brasileiros/blob/main/csv/municipios.csv",
+  "is_exact_seizure_position": false,
+  "fauna_groups_aggregated": [
+    "Aves"
+  ],
+  "modal_primary": "Oferta/venda em feira",
+  "quantity_count": 48,
+  "quantity_kind": "animals",
+  "quantity_qualifier": "exact",
+  "quantity_by_group": {
+    "Aves": 48
+  },
+  "quantity_unassigned": 0,
+  "aggregate_operation": false,
+  "exclude_from_totals": false,
+  "trafficking_evidence_level": "DOCUMENTED_MARKET_TRADE",
+  "route_audit_status": "NO_GEOGRAPHIC_ROUTE_DOCUMENTED",
+  "source_label": "Correio 24 Horas",
+  "source_url": "https://www.correio24horas.com.br/bahia/quase-50-aves-silvestres-sao-resgatadas-durante-operacao-em-feira-livre-na-bahia-0526",
+  "taxon_text": "Curiós, cardeais, canários, papa-capins e pássaros-pretos; espécies não confirmadas",
+  "localization_schema_version": 1,
+  "case_context_status": "PT_EN_ES_OSINT_REVIEWED",
+  "source_reconciliation_status": "TG_H_PUBLICATION_AUDIT_2026_12_17",
+  "ingestion_batch": "TG-H-2026-12-17-USER_PUBLICATION_APPROVED",
+  "image_url": null,
+  "image_source_url": null,
+  "image_status": "NOT_VALIDATED",
+  "species_conservation_review": {
+    "review_date": "2026-12-17",
+    "records": [
+      {
+        "id": "TG-H-ELEG-20260516-BR-BA-ALAGOINHAS",
+        "taxon": "cf. Sporophila angolensis",
+        "quantity": "Não discriminada",
+        "identification": "Nome curió; provável, sem confirmação científica.",
+        "iucn": "LC",
+        "iucn_source": "https://datazone.birdlife.org/species/factsheet/chestnut-bellied-seed-finch-sporophila-angolensis",
+        "cites": "II (vigente desde 05/03/2026)",
+        "cites_source": "https://cites.org/eng/app/appendices.php ; https://vnforest.gov.vn/wp-content/uploads/2026/04/E-Appendices-2026-03-05.pdf ; https://checklist.cites.org/",
+        "cms": "Não listado em maio/2026",
+        "cms_source": "https://www.cms.int/sites/default/files/uploads/revised-appendices_cop14_e.pdf",
+        "caveats": "CITES vigência 05/03/2026; CMS CoP14 em vigor em maio/2026; IUCN global consultada em 17/12/2026. "
+      },
+      {
+        "id": "TG-H-ELEG-20260516-BR-BA-ALAGOINHAS",
+        "taxon": "Paroaria spp.; Sporophila spp.; Aves indet. (canários, papa-capins, pássaros-pretos)",
+        "quantity": "48 total",
+        "identification": "Listagem vernacular; sem alocar quantidades ou categorias por espécie.",
+        "iucn": "Indeterminado — sem identificação específica",
+        "iucn_source": "https://www.iucnredlist.org/",
+        "cites": "Indeterminado — depende do táxon",
+        "cites_source": "https://cites.org/eng/app/appendices.php ; https://vnforest.gov.vn/wp-content/uploads/2026/04/E-Appendices-2026-03-05.pdf ; https://checklist.cites.org/",
+        "cms": "Indeterminado — depende do táxon",
+        "cms_source": "https://www.cms.int/sites/default/files/uploads/revised-appendices_cop14_e.pdf",
+        "caveats": "CITES vigência 05/03/2026; CMS CoP14 em vigor em maio/2026; IUCN global consultada em 17/12/2026. "
+      }
+    ],
+    "policy": "Status of identified taxa from TG-H conservation review; conditional vernacular identifications are not confirmed species records. CITES/CMS as applicable in May 2026; global IUCN status is not the national legal status. Counts by taxon are not additive unless individually reported."
+  },
+  "context_references": [
+    {
+      "id": "O",
+      "type": "case_source",
+      "label": "[O]",
+      "url": "https://www.correio24horas.com.br/bahia/quase-50-aves-silvestres-sao-resgatadas-durante-operacao-em-feira-livre-na-bahia-0526"
+    },
+    {
+      "id": "O",
+      "type": "case_source",
+      "label": "[O]",
+      "url": "https://www.acordacidade.com.br/policia/policia-militar-combate-trafico-de-animais-e-resgata-65-aves-em-feira-de-santana-e-alagoinhas/"
+    },
+    {
+      "id": "T",
+      "type": "technical_source",
+      "label": "[T]",
+      "url": "https://datazone.birdlife.org/species/factsheet/chestnut-bellied-seed-finch-sporophila-angolensis"
+    },
+    {
+      "id": "T",
+      "type": "technical_source",
+      "label": "[T]",
+      "url": "https://vnforest.gov.vn/wp-content/uploads/2026/04/E-Appendices-2026-03-05.pdf"
+    },
+    {
+      "id": "T",
+      "type": "technical_source",
+      "label": "[T]",
+      "url": "https://www.cms.int/sites/default/files/uploads/revised-appendices_cop14_e.pdf"
+    }
+  ],
+  "context_evidence_audit": {
+    "review_date": "2026-12-17",
+    "categories_present": [
+      "O",
+      "T"
+    ],
+    "no_forced_references": true,
+    "no_route_inference": true,
+    "trade_not_proven": false,
+    "deduplication": "Directed review of 1,891-entry manifest, May 2026 Brazilian cases and adjacent-window identifiers; no matching incident identified. Not full semantic audit of all historic records.",
+    "source_case_notes": "17/12/2026 | Correio diz sexta (16), mas 16/05/2026 foi sábado; confirmação da operação no fim de semana; manter data numérica com ressalva."
+  },
+  "title_pt": "COPPA apreende 48 aves oferecidas à venda em Alagoinhas",
+  "location_label_pt": "Alagoinhas, Bahia, Brasil",
+  "fauna_label_pt": "Aves",
+  "taxon_text_pt": "Curiós, cardeais, canários, papa-capins e pássaros-pretos; espécies não confirmadas",
+  "modal_label_pt": "Oferta/venda em feira",
+  "quantity_label_pt": "48 aves",
+  "quantity_note_pt": "48 aves. Data numérica 16/05 informada pela notícia, mas o dia da semana é contraditório. A operação ocorreu no fim de semana de 16–17/05; data exata em revisão. Contagem do lote reportado; sem somar subgrupos ou balanços duplicados.",
+  "geographic_note_pt": "Referência aproximada do município, não posição exata da ocorrência; sem rota documentada.",
+  "route_audit_note_pt": "Referência aproximada do município, não posição exata da ocorrência; sem rota documentada.",
+  "card_text_pt": "COPPA apreende 48 aves oferecidas à venda em Alagoinhas. 48 aves.",
+  "context_pt": "[O] A fiscalização identificou um ponto varejista distinto de Vitória da Conquista. O balanço regional de 65 aves compreende 48 em Alagoinhas e 17 em Feira de Santana; só os números locais são contabilizados. Não há origem ou destino conhecidos. Data numérica 16/05 informada pela notícia, mas o dia da semana é contraditório. A operação ocorreu no fim de semana de 16–17/05; data exata em revisão. Contagem do lote reportado; sem somar subgrupos ou balanços duplicados. Referência aproximada do município, não posição exata da ocorrência; sem rota documentada.",
+  "references_text_pt": "[O] https://www.correio24horas.com.br/bahia/quase-50-aves-silvestres-sao-resgatadas-durante-operacao-em-feira-livre-na-bahia-0526 ; [O] https://www.acordacidade.com.br/policia/policia-militar-combate-trafico-de-animais-e-resgata-65-aves-em-feira-de-santana-e-alagoinhas/ ; [T] https://datazone.birdlife.org/species/factsheet/chestnut-bellied-seed-finch-sporophila-angolensis ; [T] https://vnforest.gov.vn/wp-content/uploads/2026/04/E-Appendices-2026-03-05.pdf ; [T] https://www.cms.int/sites/default/files/uploads/revised-appendices_cop14_e.pdf",
+  "title_en": "Environmental police seize 48 birds offered for sale in Alagoinhas",
+  "location_label_en": "Alagoinhas, Bahia, Brazil",
+  "fauna_label_en": "Birds",
+  "taxon_text_en": "Seed-finches, cardinals, canaries, seedeaters and blackbirds; species unverified",
+  "modal_label_en": "Market offer/sale",
+  "quantity_label_en": "48 birds",
+  "quantity_note_en": "48 birds. Numeric date 16 May reported by the article, but weekday is inconsistent. The operation was on the weekend of 16–17 May; exact date unresolved. Count of the reported lot; no duplicate subtotal or operation total added.",
+  "geographic_note_en": "Approximate municipal reference, not exact incident position; no documented route.",
+  "route_audit_note_en": "Approximate municipal reference, not exact incident position; no documented route.",
+  "card_text_en": "Environmental police seize 48 birds offered for sale in Alagoinhas. 48 birds.",
+  "context_en": "[O] Inspection identified a retail point distinct from Vitória da Conquista. The regional total of 65 comprises 48 in Alagoinhas and 17 in Feira de Santana; only local counts are recorded. Origin and destination unknown. Numeric date 16 May reported by the article, but weekday is inconsistent. The operation was on the weekend of 16–17 May; exact date unresolved. Count of the reported lot; no duplicate subtotal or operation total added. Approximate municipal reference, not exact incident position; no documented route.",
+  "references_text_en": "[O] https://www.correio24horas.com.br/bahia/quase-50-aves-silvestres-sao-resgatadas-durante-operacao-em-feira-livre-na-bahia-0526 ; [O] https://www.acordacidade.com.br/policia/policia-militar-combate-trafico-de-animais-e-resgata-65-aves-em-feira-de-santana-e-alagoinhas/ ; [T] https://datazone.birdlife.org/species/factsheet/chestnut-bellied-seed-finch-sporophila-angolensis ; [T] https://vnforest.gov.vn/wp-content/uploads/2026/04/E-Appendices-2026-03-05.pdf ; [T] https://www.cms.int/sites/default/files/uploads/revised-appendices_cop14_e.pdf",
+  "title_es": "COPPA incauta 48 aves ofrecidas en venta en Alagoinhas",
+  "location_label_es": "Alagoinhas, Bahia, Brasil",
+  "fauna_label_es": "Aves",
+  "taxon_text_es": "Curiós, cardenales, canarios, semilleros y aves negras; especies no verificadas",
+  "modal_label_es": "Oferta/venta en feria",
+  "quantity_label_es": "48 aves",
+  "quantity_note_es": "48 aves. Fecha numérica 16/05 informada por la noticia, pero el día de semana es contradictorio. La operación ocurrió el fin de semana del 16–17/05; fecha exacta sin resolver. Conteo del lote informado; no sumar subtotales ni balances duplicados.",
+  "geographic_note_es": "Referencia municipal aproximada, no posición exacta del hecho; sin ruta documentada.",
+  "route_audit_note_es": "Referencia municipal aproximada, no posición exacta del hecho; sin ruta documentada.",
+  "card_text_es": "COPPA incauta 48 aves ofrecidas en venta en Alagoinhas. 48 aves.",
+  "context_es": "[O] La inspección identificó un punto minorista distinto del de Vitória da Conquista. El total regional de 65 incluye 48 en Alagoinhas y 17 en Feira de Santana; se contabilizan solo los datos locales. Origen y destino desconocidos. Fecha numérica 16/05 informada por la noticia, pero el día de semana es contradictorio. La operación ocurrió el fin de semana del 16–17/05; fecha exacta sin resolver. Conteo del lote informado; no sumar subtotales ni balances duplicados. Referencia municipal aproximada, no posición exacta del hecho; sin ruta documentada.",
+  "references_text_es": "[O] https://www.correio24horas.com.br/bahia/quase-50-aves-silvestres-sao-resgatadas-durante-operacao-em-feira-livre-na-bahia-0526 ; [O] https://www.acordacidade.com.br/policia/policia-militar-combate-trafico-de-animais-e-resgata-65-aves-em-feira-de-santana-e-alagoinhas/ ; [T] https://datazone.birdlife.org/species/factsheet/chestnut-bellied-seed-finch-sporophila-angolensis ; [T] https://vnforest.gov.vn/wp-content/uploads/2026/04/E-Appendices-2026-03-05.pdf ; [T] https://www.cms.int/sites/default/files/uploads/revised-appendices_cop14_e.pdf"
+}

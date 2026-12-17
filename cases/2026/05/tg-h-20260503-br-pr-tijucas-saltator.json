@@ -1,0 +1,165 @@
+{
+  "id": "tg-h-20260503-br-pr-tijucas-saltator",
+  "tgh_record_id": "TG-H-20260503-BR-PR-TIJUCAS-SALTATOR",
+  "status": "VALIDATED",
+  "country": "Brasil",
+  "country_code": "BR",
+  "region": "Américas",
+  "event_date": "2026-05-03",
+  "event_end_date": null,
+  "event_date_precision": "day",
+  "publication_date": "2026-05-04",
+  "publication_date_precision": "day",
+  "date_role": "event_and_publication",
+  "coordinates": {
+    "lat": -25.9311,
+    "lon": -49.195
+  },
+  "coordinate_precision": "municipality_reference_generalized",
+  "georeference_method": "municipality_reference_from_public_coordinates_dataset",
+  "georeference_source": "https://github.com/kelvins/municipios-brasileiros/blob/main/csv/municipios.csv",
+  "is_exact_seizure_position": false,
+  "fauna_groups_aggregated": [
+    "Aves"
+  ],
+  "modal_primary": "Transporte terrestre não autorizado",
+  "quantity_count": 26,
+  "quantity_kind": "animals",
+  "quantity_qualifier": "exact",
+  "quantity_by_group": {
+    "Aves": 26
+  },
+  "quantity_unassigned": 0,
+  "aggregate_operation": false,
+  "exclude_from_totals": true,
+  "trafficking_evidence_level": "TRANSPORT_VIOLATION_TRADE_NOT_ESTABLISHED",
+  "route_audit_status": "NO_GEOGRAPHIC_ROUTE_DOCUMENTED",
+  "source_label": "O Bemdito",
+  "source_url": "https://obemdito.com.br/noticia/434094/aves-silvestres-apreendidas-parana-transporte-ilegal",
+  "taxon_text": "Saltator fuliginosus (10); Saltator similis (16)",
+  "localization_schema_version": 1,
+  "case_context_status": "PT_EN_ES_OSINT_REVIEWED",
+  "source_reconciliation_status": "TG_H_PUBLICATION_AUDIT_2026_12_17",
+  "ingestion_batch": "TG-H-2026-12-17-USER_PUBLICATION_APPROVED",
+  "image_url": null,
+  "image_source_url": null,
+  "image_status": "NOT_VALIDATED",
+  "species_conservation_review": {
+    "review_date": "2026-12-17",
+    "records": [
+      {
+        "id": "TG-H-20260503-BR-PR-TIJUCAS-SALTATOR",
+        "taxon": "Saltator fuliginosus",
+        "quantity": "10",
+        "identification": "Espécie indicada nos autos.",
+        "iucn": "LC",
+        "iucn_source": "https://datazone.birdlife.org/species/factsheet/black-throated-grosbeak-saltator-fuliginosus",
+        "cites": "Não listado",
+        "cites_source": "https://vnforest.gov.vn/wp-content/uploads/2026/04/E-Appendices-2026-03-05.pdf ; https://cites.org/eng/app/appendices.php",
+        "cms": "Não listado (vigente em maio/2026)",
+        "cms_source": "https://www.cms.int/sites/default/files/uploads/revised-appendices_cop14_e.pdf",
+        "caveats": "Apêndices na janela de maio/2026; IUCN global conforme avaliação recuperada em 17/12/2026. Não equivale a status nacional. "
+      },
+      {
+        "id": "TG-H-20260503-BR-PR-TIJUCAS-SALTATOR",
+        "taxon": "Saltator similis",
+        "quantity": "16",
+        "identification": "Espécie indicada nos autos.",
+        "iucn": "LC",
+        "iucn_source": "https://datazone.birdlife.org/species/factsheet/green-winged-saltator-saltator-similis",
+        "cites": "Não listado",
+        "cites_source": "https://vnforest.gov.vn/wp-content/uploads/2026/04/E-Appendices-2026-03-05.pdf ; https://cites.org/eng/app/appendices.php",
+        "cms": "Não listado (vigente em maio/2026)",
+        "cms_source": "https://www.cms.int/sites/default/files/uploads/revised-appendices_cop14_e.pdf",
+        "caveats": "Apêndices na janela de maio/2026; IUCN global conforme avaliação recuperada em 17/12/2026. Não equivale a status nacional. "
+      }
+    ],
+    "policy": "Status of identified taxa from TG-H conservation review; conditional vernacular identifications are not confirmed species records. CITES/CMS as applicable in May 2026; global IUCN status is not the national legal status. Counts by taxon are not additive unless individually reported."
+  },
+  "context_references": [
+    {
+      "id": "O",
+      "type": "case_source",
+      "label": "[O]",
+      "url": "https://obemdito.com.br/noticia/434094/aves-silvestres-apreendidas-parana-transporte-ilegal"
+    },
+    {
+      "id": "O",
+      "type": "case_source",
+      "label": "[O]",
+      "url": "https://www.iat.pr.gov.br/sites/agua-terra/files/documento/2026-06/2026-05-autos_infracao_lavrados.pdf#page=7"
+    },
+    {
+      "id": "T",
+      "type": "technical_source",
+      "label": "[T]",
+      "url": "https://datazone.birdlife.org/species/factsheet/black-throated-grosbeak-saltator-fuliginosus"
+    },
+    {
+      "id": "T",
+      "type": "technical_source",
+      "label": "[T]",
+      "url": "https://vnforest.gov.vn/wp-content/uploads/2026/04/E-Appendices-2026-03-05.pdf"
+    },
+    {
+      "id": "T",
+      "type": "technical_source",
+      "label": "[T]",
+      "url": "https://www.cms.int/sites/default/files/uploads/revised-appendices_cop14_e.pdf"
+    },
+    {
+      "id": "T",
+      "type": "technical_source",
+      "label": "[T]",
+      "url": "https://datazone.birdlife.org/species/factsheet/green-winged-saltator-saltator-similis"
+    }
+  ],
+  "context_evidence_audit": {
+    "review_date": "2026-12-17",
+    "categories_present": [
+      "O",
+      "T"
+    ],
+    "no_forced_references": true,
+    "no_route_inference": true,
+    "trade_not_proven": true,
+    "deduplication": "Directed review of 1,891-entry manifest, May 2026 Brazilian cases and adjacent-window identifiers; no matching incident identified. Not full semantic audit of all historic records.",
+    "source_case_notes": "Revisão 17/12/2026; fontes independentes e autos vinculados. Não inferir venda nem rota. Status em maio para apêndices; LC é global, não dispensa proteção nacional."
+  },
+  "title_pt": "26 aves transportadas sem autorização em Tijucas do Sul",
+  "location_label_pt": "Tijucas do Sul, Paraná, Brasil",
+  "fauna_label_pt": "Aves",
+  "taxon_text_pt": "Saltator fuliginosus (10); Saltator similis (16)",
+  "modal_label_pt": "Transporte terrestre não autorizado",
+  "quantity_label_pt": "26 aves vivas",
+  "quantity_note_pt": "26 aves vivas. Registro informativo, excluído dos totais por limites da evidência ou da contagem.",
+  "geographic_note_pt": "Referência aproximada do município, não posição exata da ocorrência; sem rota documentada.",
+  "route_audit_note_pt": "Referência aproximada do município, não posição exata da ocorrência; sem rota documentada.",
+  "card_text_pt": "26 aves transportadas sem autorização em Tijucas do Sul. 26 aves vivas.",
+  "context_pt": "[O] Apreensão de 26 aves em trânsito rodoviário sem autorização em Tijucas do Sul. O comércio de aves vivas pode envolver captura, manutenção e transporte; este caso não demonstra captura, compradores ou associação criminosa. Registros e identificação individual são elementos de rastreabilidade. Ambos os táxons LC, sem inclusão CITES/CMS em maio; a proteção nacional permanece. Registro informativo, excluído dos totais por limites da evidência ou da contagem. Referência aproximada do município, não posição exata da ocorrência; sem rota documentada.",
+  "references_text_pt": "[O] https://obemdito.com.br/noticia/434094/aves-silvestres-apreendidas-parana-transporte-ilegal ; [O] https://www.iat.pr.gov.br/sites/agua-terra/files/documento/2026-06/2026-05-autos_infracao_lavrados.pdf#page=7 ; [T] https://datazone.birdlife.org/species/factsheet/black-throated-grosbeak-saltator-fuliginosus ; [T] https://vnforest.gov.vn/wp-content/uploads/2026/04/E-Appendices-2026-03-05.pdf ; [T] https://www.cms.int/sites/default/files/uploads/revised-appendices_cop14_e.pdf ; [T] https://datazone.birdlife.org/species/factsheet/green-winged-saltator-saltator-similis",
+  "title_en": "26 birds transported without authorization in Tijucas do Sul",
+  "location_label_en": "Tijucas do Sul, Paraná, Brazil",
+  "fauna_label_en": "Birds",
+  "taxon_text_en": "Saltator fuliginosus (10); Saltator similis (16)",
+  "modal_label_en": "Unauthorized road transport",
+  "quantity_label_en": "26 live birds",
+  "quantity_note_en": "26 live birds. Informational record excluded from totals due to evidence or count limitations.",
+  "geographic_note_en": "Approximate municipal reference, not exact incident position; no documented route.",
+  "route_audit_note_en": "Approximate municipal reference, not exact incident position; no documented route.",
+  "card_text_en": "26 birds transported without authorization in Tijucas do Sul. 26 live birds.",
+  "context_en": "[O] Twenty-six birds were seized during unauthorized road transport in Tijucas do Sul. Live-bird trade may involve capture, keeping and transport; this case does not establish capture, buyers or a criminal network. Registration and individual identification support traceability. Both taxa are LC and not CITES/CMS-listed in May; national protection still applies. Informational record excluded from totals due to evidence or count limitations. Approximate municipal reference, not exact incident position; no documented route.",
+  "references_text_en": "[O] https://obemdito.com.br/noticia/434094/aves-silvestres-apreendidas-parana-transporte-ilegal ; [O] https://www.iat.pr.gov.br/sites/agua-terra/files/documento/2026-06/2026-05-autos_infracao_lavrados.pdf#page=7 ; [T] https://datazone.birdlife.org/species/factsheet/black-throated-grosbeak-saltator-fuliginosus ; [T] https://vnforest.gov.vn/wp-content/uploads/2026/04/E-Appendices-2026-03-05.pdf ; [T] https://www.cms.int/sites/default/files/uploads/revised-appendices_cop14_e.pdf ; [T] https://datazone.birdlife.org/species/factsheet/green-winged-saltator-saltator-similis",
+  "title_es": "26 aves transportadas sin autorización en Tijucas do Sul",
+  "location_label_es": "Tijucas do Sul, Paraná, Brasil",
+  "fauna_label_es": "Aves",
+  "taxon_text_es": "Saltator fuliginosus (10); Saltator similis (16)",
+  "modal_label_es": "Transporte terrestre no autorizado",
+  "quantity_label_es": "26 aves vivas",
+  "quantity_note_es": "26 aves vivas. Registro informativo excluido de los totales por limitaciones de evidencia o conteo.",
+  "geographic_note_es": "Referencia municipal aproximada, no posición exacta del hecho; sin ruta documentada.",
+  "route_audit_note_es": "Referencia municipal aproximada, no posición exacta del hecho; sin ruta documentada.",
+  "card_text_es": "26 aves transportadas sin autorización en Tijucas do Sul. 26 aves vivas.",
+  "context_es": "[O] Se incautaron 26 aves durante transporte terrestre no autorizado en Tijucas do Sul. El comercio de aves vivas puede involucrar captura, tenencia y transporte; este caso no demuestra captura, compradores ni red criminal. El registro y la identificación individual facilitan la trazabilidad. Ambos taxones son LC y no estaban incluidos en CITES/CMS en mayo; sigue vigente la protección nacional. Registro informativo excluido de los totales por limitaciones de evidencia o conteo. Referencia municipal aproximada, no posición exacta del hecho; sin ruta documentada.",
+  "references_text_es": "[O] https://obemdito.com.br/noticia/434094/aves-silvestres-apreendidas-parana-transporte-ilegal ; [O] https://www.iat.pr.gov.br/sites/agua-terra/files/documento/2026-06/2026-05-autos_infracao_lavrados.pdf#page=7 ; [T] https://datazone.birdlife.org/species/factsheet/black-throated-grosbeak-saltator-fuliginosus ; [T] https://vnforest.gov.vn/wp-content/uploads/2026/04/E-Appendices-2026-03-05.pdf ; [T] https://www.cms.int/sites/default/files/uploads/revised-appendices_cop14_e.pdf ; [T] https://datazone.birdlife.org/species/factsheet/green-winged-saltator-saltator-similis"
+}

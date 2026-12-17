@@ -1,0 +1,268 @@
+{
+  "id": "tg-h-eleg-20260512-br-ba-ninhofalcao",
+  "tgh_record_id": "TG-H-ELEG-20260512-BR-BA-NINHOFALCAO",
+  "status": "VALIDATED",
+  "country": "Brasil",
+  "country_code": "BR",
+  "region": "Américas",
+  "event_date": "2026-05-12",
+  "event_end_date": null,
+  "event_date_precision": "day",
+  "publication_date": "2026-05-12",
+  "publication_date_precision": "day",
+  "date_role": "event_and_publication",
+  "coordinates": {
+    "lat": -17.3707,
+    "lon": -40.2238
+  },
+  "coordinate_precision": "municipality_reference_generalized",
+  "georeference_method": "municipality_reference_from_public_coordinates_dataset",
+  "georeference_source": "https://github.com/kelvins/municipios-brasileiros/blob/main/csv/municipios.csv",
+  "is_exact_seizure_position": false,
+  "fauna_groups_aggregated": [
+    "Aves"
+  ],
+  "modal_primary": "Investigação e comércio interestadual de aves",
+  "quantity_count": 373,
+  "quantity_kind": "animals",
+  "quantity_qualifier": "exact",
+  "quantity_by_group": {
+    "Aves": 373
+  },
+  "quantity_unassigned": 0,
+  "aggregate_operation": false,
+  "exclude_from_totals": false,
+  "trafficking_evidence_level": "OFFICIAL_DOCUMENTED_INTERSTATE_TRADE_NETWORK",
+  "route_audit_status": "INVESTIGATIVE_COMMERCIAL_LINK_DOCUMENTED_NO_PHYSICAL_ROUTE_CONFIRMED",
+  "source_label": "MPPE / GAECO",
+  "source_url": "https://portal.mppe.mp.br/group/guest/w/gaeco/pe-atua-em-opera%C3%A7%C3%A3o-interestadual-contra-o-tr%C3%A1fico-de-animais-silvestre",
+  "taxon_text": "Canários-da-terra, papa-capins, cardeais, azulões, trinca-ferros, periquitos e corrupiões; identificações vernaculares",
+  "localization_schema_version": 1,
+  "case_context_status": "PT_EN_ES_OSINT_REVIEWED",
+  "source_reconciliation_status": "TG_H_PUBLICATION_AUDIT_2026_12_17",
+  "ingestion_batch": "TG-H-2026-12-17-USER_PUBLICATION_APPROVED",
+  "image_url": null,
+  "image_source_url": null,
+  "image_status": "NOT_VALIDATED",
+  "species_conservation_review": {
+    "review_date": "2026-12-17",
+    "records": [
+      {
+        "id": "TG-H-ELEG-20260512-BR-BA-NINHOFALCAO",
+        "taxon": "cf. Sicalis flaveola",
+        "quantity": "Não discriminada",
+        "identification": "Identificação vernacular provável, não laudo; quantidade por espécie não informada",
+        "iucn": "LC",
+        "iucn_source": "https://datazone.birdlife.org/species/factsheet/saffron-finch-sicalis-flaveola",
+        "cites": "Não listado",
+        "cites_source": "https://cites.org/eng/app/appendices.php ; https://vnforest.gov.vn/wp-content/uploads/2026/04/E-Appendices-2026-03-05.pdf ; https://checklist.cites.org/",
+        "cms": "Não listado em maio/2026",
+        "cms_source": "https://www.cms.int/sites/default/files/uploads/revised-appendices_cop14_e.pdf",
+        "caveats": "CITES vigência 05/03/2026; CMS CoP14 em vigor em maio/2026; IUCN global consultada em 17/12/2026. "
+      },
+      {
+        "id": "TG-H-ELEG-20260512-BR-BA-NINHOFALCAO",
+        "taxon": "cf. Cyanoloxia brissonii",
+        "quantity": "Não discriminada",
+        "identification": "Identificação vernacular provável, não laudo; quantidade por espécie não informada",
+        "iucn": "LC",
+        "iucn_source": "https://datazone.birdlife.org/species/factsheet/ultramarine-grosbeak-cyanoloxia-brissonii",
+        "cites": "Não listado",
+        "cites_source": "https://cites.org/eng/app/appendices.php ; https://vnforest.gov.vn/wp-content/uploads/2026/04/E-Appendices-2026-03-05.pdf ; https://checklist.cites.org/",
+        "cms": "Não listado em maio/2026",
+        "cms_source": "https://www.cms.int/sites/default/files/uploads/revised-appendices_cop14_e.pdf",
+        "caveats": "CITES vigência 05/03/2026; CMS CoP14 em vigor em maio/2026; IUCN global consultada em 17/12/2026. "
+      },
+      {
+        "id": "TG-H-ELEG-20260512-BR-BA-NINHOFALCAO",
+        "taxon": "cf. Saltator similis",
+        "quantity": "Não discriminada",
+        "identification": "Identificação vernacular provável, não laudo; quantidade por espécie não informada",
+        "iucn": "LC",
+        "iucn_source": "https://datazone.birdlife.org/species/factsheet/green-winged-saltator-saltator-similis",
+        "cites": "Não listado",
+        "cites_source": "https://cites.org/eng/app/appendices.php ; https://vnforest.gov.vn/wp-content/uploads/2026/04/E-Appendices-2026-03-05.pdf ; https://checklist.cites.org/",
+        "cms": "Não listado em maio/2026",
+        "cms_source": "https://www.cms.int/sites/default/files/uploads/revised-appendices_cop14_e.pdf",
+        "caveats": "CITES vigência 05/03/2026; CMS CoP14 em vigor em maio/2026; IUCN global consultada em 17/12/2026. "
+      },
+      {
+        "id": "TG-H-ELEG-20260512-BR-BA-NINHOFALCAO",
+        "taxon": "cf. Icterus jamacaii",
+        "quantity": "Não discriminada",
+        "identification": "Identificação vernacular provável, não laudo; quantidade por espécie não informada",
+        "iucn": "LC",
+        "iucn_source": "https://datazone.birdlife.org/species/factsheet/campo-troupial-icterus-jamacaii",
+        "cites": "Não listado",
+        "cites_source": "https://cites.org/eng/app/appendices.php ; https://vnforest.gov.vn/wp-content/uploads/2026/04/E-Appendices-2026-03-05.pdf ; https://checklist.cites.org/",
+        "cms": "Não listado em maio/2026",
+        "cms_source": "https://www.cms.int/sites/default/files/uploads/revised-appendices_cop14_e.pdf",
+        "caveats": "CITES vigência 05/03/2026; CMS CoP14 em vigor em maio/2026; IUCN global consultada em 17/12/2026. "
+      },
+      {
+        "id": "TG-H-ELEG-20260512-BR-BA-NINHOFALCAO",
+        "taxon": "Sporophila spp. (papa-capins)",
+        "quantity": "Não discriminada",
+        "identification": "Nome coletivo; Apêndices variam por espécie (incl. S. angolensis II / S. maximiliani I); não imputar táxon.",
+        "iucn": "Indeterminado — sem identificação específica",
+        "iucn_source": "https://www.iucnredlist.org/",
+        "cites": "Indeterminado — depende do táxon",
+        "cites_source": "https://cites.org/eng/app/appendices.php ; https://vnforest.gov.vn/wp-content/uploads/2026/04/E-Appendices-2026-03-05.pdf ; https://checklist.cites.org/",
+        "cms": "Indeterminado — depende do táxon",
+        "cms_source": "https://www.cms.int/sites/default/files/uploads/revised-appendices_cop14_e.pdf",
+        "caveats": "CITES vigência 05/03/2026; CMS CoP14 em vigor em maio/2026; IUCN global consultada em 17/12/2026. "
+      },
+      {
+        "id": "TG-H-ELEG-20260512-BR-BA-NINHOFALCAO",
+        "taxon": "Paroaria spp. (cardeais)",
+        "quantity": "Não discriminada",
+        "identification": "Nome coletivo; sem confirmação da espécie.",
+        "iucn": "Indeterminado — sem identificação específica",
+        "iucn_source": "https://www.iucnredlist.org/",
+        "cites": "Indeterminado — depende do táxon",
+        "cites_source": "https://cites.org/eng/app/appendices.php ; https://vnforest.gov.vn/wp-content/uploads/2026/04/E-Appendices-2026-03-05.pdf ; https://checklist.cites.org/",
+        "cms": "Indeterminado — depende do táxon",
+        "cms_source": "https://www.cms.int/sites/default/files/uploads/revised-appendices_cop14_e.pdf",
+        "caveats": "CITES vigência 05/03/2026; CMS CoP14 em vigor em maio/2026; IUCN global consultada em 17/12/2026. "
+      },
+      {
+        "id": "TG-H-ELEG-20260512-BR-BA-NINHOFALCAO",
+        "taxon": "Psittaciformes indet. (periquitos)",
+        "quantity": "Não discriminada",
+        "identification": "Nome coletivo, possível variação de Apêndice e exceções",
+        "iucn": "Indeterminado",
+        "iucn_source": "https://www.iucnredlist.org/",
+        "cites": "I/II ou exceção — depende da espécie",
+        "cites_source": "https://cites.org/eng/app/appendices.php ; https://vnforest.gov.vn/wp-content/uploads/2026/04/E-Appendices-2026-03-05.pdf ; https://checklist.cites.org/",
+        "cms": "Indeterminado",
+        "cms_source": "https://www.cms.int/sites/default/files/uploads/revised-appendices_cop14_e.pdf",
+        "caveats": "CITES vigência 05/03/2026; CMS CoP14 em vigor em maio/2026; IUCN global consultada em 17/12/2026. Não inferir espécie ou quantidade."
+      },
+      {
+        "id": "TG-H-ELEG-20260512-BR-BA-NINHOFALCAO",
+        "taxon": "Aves indet. — total da operação",
+        "quantity": "373 vivas; 3 mortas",
+        "identification": "Total; não somar aos táxons listados sem quantidade.",
+        "iucn": "Indeterminado — sem identificação específica",
+        "iucn_source": "https://www.iucnredlist.org/",
+        "cites": "Indeterminado — depende do táxon",
+        "cites_source": "https://cites.org/eng/app/appendices.php ; https://vnforest.gov.vn/wp-content/uploads/2026/04/E-Appendices-2026-03-05.pdf ; https://checklist.cites.org/",
+        "cms": "Indeterminado — depende do táxon",
+        "cms_source": "https://www.cms.int/sites/default/files/uploads/revised-appendices_cop14_e.pdf",
+        "caveats": "CITES vigência 05/03/2026; CMS CoP14 em vigor em maio/2026; IUCN global consultada em 17/12/2026. "
+      }
+    ],
+    "policy": "Status of identified taxa from TG-H conservation review; conditional vernacular identifications are not confirmed species records. CITES/CMS as applicable in May 2026; global IUCN status is not the national legal status. Counts by taxon are not additive unless individually reported."
+  },
+  "context_references": [
+    {
+      "id": "O",
+      "type": "case_source",
+      "label": "[O]",
+      "url": "https://portal.mppe.mp.br/group/guest/w/gaeco/pe-atua-em-opera%C3%A7%C3%A3o-interestadual-contra-o-tr%C3%A1fico-de-animais-silvestre"
+    },
+    {
+      "id": "O",
+      "type": "case_source",
+      "label": "[O]",
+      "url": "https://informebaiano.com.br/520405"
+    },
+    {
+      "id": "O",
+      "type": "case_source",
+      "label": "[O]",
+      "url": "https://www.correio24horas.com.br/minha-bahia/duas-pessoas-sao-presas-e-mais-de-370-aves-silvestres-sao-resgatadas-em-operacao-na-bahia-0526"
+    },
+    {
+      "id": "O",
+      "type": "case_source",
+      "label": "[O]",
+      "url": "https://liberdadenews.com.br/policia/50923-operacao-ninho-de-falcao-cippa-e-gaeco-apreendem-373-passaros-silvestres-e-prendem-dois-por-trafico-interestadual-em-medeiros-neto"
+    },
+    {
+      "id": "T",
+      "type": "technical_source",
+      "label": "[T]",
+      "url": "https://datazone.birdlife.org/species/factsheet/saffron-finch-sicalis-flaveola"
+    },
+    {
+      "id": "T",
+      "type": "technical_source",
+      "label": "[T]",
+      "url": "https://vnforest.gov.vn/wp-content/uploads/2026/04/E-Appendices-2026-03-05.pdf"
+    },
+    {
+      "id": "T",
+      "type": "technical_source",
+      "label": "[T]",
+      "url": "https://www.cms.int/sites/default/files/uploads/revised-appendices_cop14_e.pdf"
+    },
+    {
+      "id": "T",
+      "type": "technical_source",
+      "label": "[T]",
+      "url": "https://datazone.birdlife.org/species/factsheet/ultramarine-grosbeak-cyanoloxia-brissonii"
+    },
+    {
+      "id": "T",
+      "type": "technical_source",
+      "label": "[T]",
+      "url": "https://datazone.birdlife.org/species/factsheet/green-winged-saltator-saltator-similis"
+    },
+    {
+      "id": "T",
+      "type": "technical_source",
+      "label": "[T]",
+      "url": "https://datazone.birdlife.org/species/factsheet/campo-troupial-icterus-jamacaii"
+    }
+  ],
+  "context_evidence_audit": {
+    "review_date": "2026-12-17",
+    "categories_present": [
+      "O",
+      "T"
+    ],
+    "no_forced_references": true,
+    "no_route_inference": true,
+    "trade_not_proven": false,
+    "deduplication": "Directed review of 1,891-entry manifest, May 2026 Brazilian cases and adjacent-window identifiers; no matching incident identified. Not full semantic audit of all historic records.",
+    "source_case_notes": "17/12/2026 | Fonte primária MPPE; caso único BA/PE/AL; 373+3 sem dupla soma; não confundir rota investigativa com transporte desta carga. Jornal regional PE: https://www.diariodepernambuco.com.br/vida-urbana/2026/05/11714057-quadrilha-especializada-no-trafico-de-animais-silvestre-e-alvo-de-operacao-em-pernambuco-e-na-bahia.html ; https://www.jornaldealagoas.com.br/policia/2026/05/12/11913-operacao-mira-grupo-interestadual-de-trafico-de-animais-silvestres."
+  },
+  "quantity_dead": 3,
+  "title_pt": "Operação Ninho de Falcão encontra 373 aves vivas e 3 mortas em investigação interestadual",
+  "location_label_pt": "Medeiros Neto (BA); diligência em Jaboatão dos Guararapes (PE)",
+  "fauna_label_pt": "Aves",
+  "taxon_text_pt": "Canários-da-terra, papa-capins, cardeais, azulões, trinca-ferros, periquitos e corrupiões; identificações vernaculares",
+  "modal_label_pt": "Investigação e comércio interestadual de aves",
+  "quantity_label_pt": "373 aves vivas e 3 mortas, em separado",
+  "quantity_note_pt": "373 aves vivas e 3 mortas, em separado. 373 vivos na contagem; três mortos registrados separadamente, não acrescentados ao total de vivos. A investigação descreve vínculo BA–PE, não uma rota física percorrida ou entrega concluída. Contagem do lote reportado; sem somar subgrupos ou balanços duplicados.",
+  "geographic_note_pt": "Referência municipal aproximada de Medeiros Neto; vínculo investigativo com Pernambuco, sem trajeto comprovado.",
+  "route_audit_note_pt": "Referência municipal aproximada de Medeiros Neto; vínculo investigativo com Pernambuco, sem trajeto comprovado.",
+  "card_text_pt": "Operação Ninho de Falcão encontra 373 aves vivas e 3 mortas em investigação interestadual. 373 aves vivas e 3 mortas, em separado.",
+  "context_pt": "[O] A investigação de mais de um ano demonstrou coordenação entre captura/fornecimento na Bahia e recepção remunerada em Pernambuco. Na operação, 373 aves vivas e três mortas foram encontradas na Bahia; a diligência em PE encontrou cativeiro vazio. O MPAL participou, sem apreensão registrada em AL. Não inferir trajeto viário ou carga efetivamente entregue. 373 vivos na contagem; três mortos registrados separadamente, não acrescentados ao total de vivos. A investigação descreve vínculo BA–PE, não uma rota física percorrida ou entrega concluída. Contagem do lote reportado; sem somar subgrupos ou balanços duplicados. Referência municipal aproximada de Medeiros Neto; vínculo investigativo com Pernambuco, sem trajeto comprovado.",
+  "references_text_pt": "[O] https://portal.mppe.mp.br/group/guest/w/gaeco/pe-atua-em-opera%C3%A7%C3%A3o-interestadual-contra-o-tr%C3%A1fico-de-animais-silvestre ; [O] https://informebaiano.com.br/520405 ; [O] https://www.correio24horas.com.br/minha-bahia/duas-pessoas-sao-presas-e-mais-de-370-aves-silvestres-sao-resgatadas-em-operacao-na-bahia-0526 ; [O] https://liberdadenews.com.br/policia/50923-operacao-ninho-de-falcao-cippa-e-gaeco-apreendem-373-passaros-silvestres-e-prendem-dois-por-trafico-interestadual-em-medeiros-neto ; [T] https://datazone.birdlife.org/species/factsheet/saffron-finch-sicalis-flaveola ; [T] https://vnforest.gov.vn/wp-content/uploads/2026/04/E-Appendices-2026-03-05.pdf ; [T] https://www.cms.int/sites/default/files/uploads/revised-appendices_cop14_e.pdf ; [T] https://datazone.birdlife.org/species/factsheet/ultramarine-grosbeak-cyanoloxia-brissonii ; [T] https://datazone.birdlife.org/species/factsheet/green-winged-saltator-saltator-similis ; [T] https://datazone.birdlife.org/species/factsheet/campo-troupial-icterus-jamacaii",
+  "title_en": "Operation Ninho de Falcão finds 373 live and three dead birds in interstate investigation",
+  "location_label_en": "Medeiros Neto (BA); warrant in Jaboatão dos Guararapes (PE)",
+  "fauna_label_en": "Birds",
+  "taxon_text_en": "Saffron finches, seedeaters, cardinals, grosbeaks, saltators, parakeets and troupials; vernacular identifications",
+  "modal_label_en": "Interstate bird trade investigation",
+  "quantity_label_en": "373 live birds and 3 dead birds, recorded separately",
+  "quantity_note_en": "373 live birds and 3 dead birds, recorded separately. 373 live birds counted, three dead birds recorded separately and not added to the live count. The investigation describes a BA–PE link, not a completed physical route or delivery. Count of the reported lot; no duplicate subtotal or operation total added.",
+  "geographic_note_en": "Approximate municipal reference for Medeiros Neto; investigative link with Pernambuco, no verified journey.",
+  "route_audit_note_en": "Approximate municipal reference for Medeiros Neto; investigative link with Pernambuco, no verified journey.",
+  "card_text_en": "Operation Ninho de Falcão finds 373 live and three dead birds in interstate investigation. 373 live birds and 3 dead birds, recorded separately.",
+  "context_en": "[O] A year-long investigation documented coordination between capture/supply in Bahia and paid reception in Pernambuco. The operation found 373 live birds and three dead animals in Bahia; the Pernambuco premises held no animals. Alagoas prosecutors participated without a reported seizure there. No specific vehicle route or completed delivery is inferred. 373 live birds counted, three dead birds recorded separately and not added to the live count. The investigation describes a BA–PE link, not a completed physical route or delivery. Count of the reported lot; no duplicate subtotal or operation total added. Approximate municipal reference for Medeiros Neto; investigative link with Pernambuco, no verified journey.",
+  "references_text_en": "[O] https://portal.mppe.mp.br/group/guest/w/gaeco/pe-atua-em-opera%C3%A7%C3%A3o-interestadual-contra-o-tr%C3%A1fico-de-animais-silvestre ; [O] https://informebaiano.com.br/520405 ; [O] https://www.correio24horas.com.br/minha-bahia/duas-pessoas-sao-presas-e-mais-de-370-aves-silvestres-sao-resgatadas-em-operacao-na-bahia-0526 ; [O] https://liberdadenews.com.br/policia/50923-operacao-ninho-de-falcao-cippa-e-gaeco-apreendem-373-passaros-silvestres-e-prendem-dois-por-trafico-interestadual-em-medeiros-neto ; [T] https://datazone.birdlife.org/species/factsheet/saffron-finch-sicalis-flaveola ; [T] https://vnforest.gov.vn/wp-content/uploads/2026/04/E-Appendices-2026-03-05.pdf ; [T] https://www.cms.int/sites/default/files/uploads/revised-appendices_cop14_e.pdf ; [T] https://datazone.birdlife.org/species/factsheet/ultramarine-grosbeak-cyanoloxia-brissonii ; [T] https://datazone.birdlife.org/species/factsheet/green-winged-saltator-saltator-similis ; [T] https://datazone.birdlife.org/species/factsheet/campo-troupial-icterus-jamacaii",
+  "title_es": "Operación Ninho de Falcão halla 373 aves vivas y tres muertas en investigación interestatal",
+  "location_label_es": "Medeiros Neto (BA); diligencia en Jaboatão dos Guararapes (PE)",
+  "fauna_label_es": "Aves",
+  "taxon_text_es": "Canarios de tejado, semilleros, cardenales, picogruesos, saltadores, periquitos y turpiales; identificaciones vernaculares",
+  "modal_label_es": "Investigación y comercio interestatal de aves",
+  "quantity_label_es": "373 aves vivas y 3 muertas, registradas por separado",
+  "quantity_note_es": "373 aves vivas y 3 muertas, registradas por separado. Se cuentan 373 aves vivas; tres muertas se registran por separado, sin sumar a las vivas. La investigación describe un vínculo BA–PE, no un recorrido físico ni entrega cumplida. Conteo del lote informado; no sumar subtotales ni balances duplicados.",
+  "geographic_note_es": "Referencia municipal aproximada de Medeiros Neto; vínculo investigativo con Pernambuco, sin trayecto comprobado.",
+  "route_audit_note_es": "Referencia municipal aproximada de Medeiros Neto; vínculo investigativo con Pernambuco, sin trayecto comprobado.",
+  "card_text_es": "Operación Ninho de Falcão halla 373 aves vivas y tres muertas en investigación interestatal. 373 aves vivas y 3 muertas, registradas por separado.",
+  "context_es": "[O] Una investigación de más de un año documentó coordinación entre captura/suministro en Bahía y recepción remunerada en Pernambuco. Se hallaron 373 aves vivas y tres animales muertos en Bahía; el recinto de Pernambuco estaba vacío. Participó la fiscalía de Alagoas sin decomiso reportado allí. No se infiere itinerario vial ni entrega realizada. Se cuentan 373 aves vivas; tres muertas se registran por separado, sin sumar a las vivas. La investigación describe un vínculo BA–PE, no un recorrido físico ni entrega cumplida. Conteo del lote informado; no sumar subtotales ni balances duplicados. Referencia municipal aproximada de Medeiros Neto; vínculo investigativo con Pernambuco, sin trayecto comprobado.",
+  "references_text_es": "[O] https://portal.mppe.mp.br/group/guest/w/gaeco/pe-atua-em-opera%C3%A7%C3%A3o-interestadual-contra-o-tr%C3%A1fico-de-animais-silvestre ; [O] https://informebaiano.com.br/520405 ; [O] https://www.correio24horas.com.br/minha-bahia/duas-pessoas-sao-presas-e-mais-de-370-aves-silvestres-sao-resgatadas-em-operacao-na-bahia-0526 ; [O] https://liberdadenews.com.br/policia/50923-operacao-ninho-de-falcao-cippa-e-gaeco-apreendem-373-passaros-silvestres-e-prendem-dois-por-trafico-interestadual-em-medeiros-neto ; [T] https://datazone.birdlife.org/species/factsheet/saffron-finch-sicalis-flaveola ; [T] https://vnforest.gov.vn/wp-content/uploads/2026/04/E-Appendices-2026-03-05.pdf ; [T] https://www.cms.int/sites/default/files/uploads/revised-appendices_cop14_e.pdf ; [T] https://datazone.birdlife.org/species/factsheet/ultramarine-grosbeak-cyanoloxia-brissonii ; [T] https://datazone.birdlife.org/species/factsheet/green-winged-saltator-saltator-similis ; [T] https://datazone.birdlife.org/species/factsheet/campo-troupial-icterus-jamacaii"
+}

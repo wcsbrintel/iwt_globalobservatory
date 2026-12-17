@@ -1,0 +1,165 @@
+{
+  "id": "tg-h-eleg-20260526-br-mg-riocasca",
+  "tgh_record_id": "TG-H-ELEG-20260526-BR-MG-RIOCASCA",
+  "status": "VALIDATED",
+  "country": "Brasil",
+  "country_code": "BR",
+  "region": "Américas",
+  "event_date": "2026-05-26",
+  "event_end_date": null,
+  "event_date_precision": "day_reported",
+  "publication_date": "2026-05-29",
+  "publication_date_precision": "day",
+  "date_role": "event_and_publication",
+  "coordinates": {
+    "lat": -20.2285,
+    "lon": -42.6462
+  },
+  "coordinate_precision": "municipality_reference_generalized",
+  "georeference_method": "municipality_reference_from_public_coordinates_dataset",
+  "georeference_source": "https://github.com/kelvins/municipios-brasileiros/blob/main/csv/municipios.csv",
+  "is_exact_seizure_position": false,
+  "fauna_groups_aggregated": [
+    "Aves"
+  ],
+  "modal_primary": "Transporte terrestre sem autorização",
+  "quantity_count": 5,
+  "quantity_kind": "animals",
+  "quantity_qualifier": "exact",
+  "quantity_by_group": {
+    "Aves": 5
+  },
+  "quantity_unassigned": 0,
+  "aggregate_operation": false,
+  "exclude_from_totals": true,
+  "trafficking_evidence_level": "TRANSPORT_VIOLATION_TRADE_NOT_ESTABLISHED",
+  "route_audit_status": "NO_GEOGRAPHIC_ROUTE_DOCUMENTED",
+  "source_label": "PRF",
+  "source_url": "https://www.gov.br/prf/pt-br/noticias/estaduais/minas-gerais/2026/maio/prf-prende-homem-por-crimes-ambientais-e-porte-ilegal-de-arma-na-br-262-em-rio-casca-mg",
+  "taxon_text": "4 cf. Sicalis flaveola; 1 cf. Sporophila angolensis",
+  "localization_schema_version": 1,
+  "case_context_status": "PT_EN_ES_OSINT_REVIEWED",
+  "source_reconciliation_status": "TG_H_PUBLICATION_AUDIT_2026_12_17",
+  "ingestion_batch": "TG-H-2026-12-17-USER_PUBLICATION_APPROVED",
+  "image_url": null,
+  "image_source_url": null,
+  "image_status": "NOT_VALIDATED",
+  "species_conservation_review": {
+    "review_date": "2026-12-17",
+    "records": [
+      {
+        "id": "TG-H-ELEG-20260526-BR-MG-RIOCASCA",
+        "taxon": "Sicalis flaveola",
+        "quantity": "4",
+        "identification": "Identificação provável pelo nome canário-da-terra.",
+        "iucn": "LC",
+        "iucn_source": "https://datazone.birdlife.org/species/factsheet/saffron-finch-sicalis-flaveola",
+        "cites": "Não listado",
+        "cites_source": "https://cites.org/eng/app/appendices.php ; https://vnforest.gov.vn/wp-content/uploads/2026/04/E-Appendices-2026-03-05.pdf ; https://checklist.cites.org/",
+        "cms": "Não listado (vigente em maio/2026)",
+        "cms_source": "https://www.cms.int/sites/default/files/uploads/revised-appendices_cop14_e.pdf",
+        "caveats": "Apêndices CITES (vigência 05/03/2026) e CMS COP14 (vigente maio/2026); IUCN global consultada em 2026-12-17. Sem laudo taxonômico publicado."
+      },
+      {
+        "id": "TG-H-ELEG-20260526-BR-MG-RIOCASCA",
+        "taxon": "Sporophila angolensis",
+        "quantity": "1",
+        "identification": "Identificação provável pelo nome curió.",
+        "iucn": "LC (2018)",
+        "iucn_source": "https://datazone.birdlife.org/species/factsheet/chestnut-bellied-seed-finch-sporophila-angolensis",
+        "cites": "II (desde 05/03/2026)",
+        "cites_source": "https://cites.org/eng/app/appendices.php ; https://vnforest.gov.vn/wp-content/uploads/2026/04/E-Appendices-2026-03-05.pdf ; https://checklist.cites.org/",
+        "cms": "Não listado (vigente em maio/2026)",
+        "cms_source": "https://www.cms.int/sites/default/files/uploads/revised-appendices_cop14_e.pdf",
+        "caveats": "Apêndices CITES (vigência 05/03/2026) e CMS COP14 (vigente maio/2026); IUCN global consultada em 2026-12-17. Sem laudo taxonômico; CITES II, proteção nacional distinta."
+      }
+    ],
+    "policy": "Status of identified taxa from TG-H conservation review; conditional vernacular identifications are not confirmed species records. CITES/CMS as applicable in May 2026; global IUCN status is not the national legal status. Counts by taxon are not additive unless individually reported."
+  },
+  "context_references": [
+    {
+      "id": "O",
+      "type": "case_source",
+      "label": "[O]",
+      "url": "https://www.gov.br/prf/pt-br/noticias/estaduais/minas-gerais/2026/maio/prf-prende-homem-por-crimes-ambientais-e-porte-ilegal-de-arma-na-br-262-em-rio-casca-mg"
+    },
+    {
+      "id": "O",
+      "type": "case_source",
+      "label": "[O]",
+      "url": "https://anoticiaregional.com.br/noticias/policia/prf-prende-condutor-com-passaros-silvestres-e-arma-ilegal-na-br-262/"
+    },
+    {
+      "id": "T",
+      "type": "technical_source",
+      "label": "[T]",
+      "url": "https://datazone.birdlife.org/species/factsheet/saffron-finch-sicalis-flaveola"
+    },
+    {
+      "id": "T",
+      "type": "technical_source",
+      "label": "[T]",
+      "url": "https://vnforest.gov.vn/wp-content/uploads/2026/04/E-Appendices-2026-03-05.pdf"
+    },
+    {
+      "id": "T",
+      "type": "technical_source",
+      "label": "[T]",
+      "url": "https://www.cms.int/sites/default/files/uploads/revised-appendices_cop14_e.pdf"
+    },
+    {
+      "id": "T",
+      "type": "technical_source",
+      "label": "[T]",
+      "url": "https://datazone.birdlife.org/species/factsheet/chestnut-bellied-seed-finch-sporophila-angolensis"
+    }
+  ],
+  "context_evidence_audit": {
+    "review_date": "2026-12-17",
+    "categories_present": [
+      "O",
+      "T"
+    ],
+    "no_forced_references": true,
+    "no_route_inference": true,
+    "trade_not_proven": true,
+    "deduplication": "Directed review of 1,891-entry manifest, May 2026 Brazilian cases and adjacent-window identifiers; no matching incident identified. Not full semantic audit of all historic records.",
+    "source_case_notes": "Revisão 2026-12-17; A fiscalização de saúde animal para filé não comprova pesca ou comércio ilegal; manter 80 kg fora do total de aves e de tráfico. Não atualizar canônico sem autorização."
+  },
+  "title_pt": "PRF intercepta cinco aves anilhadas sem autorização de transporte em Rio Casca",
+  "location_label_pt": "Rio Casca (MG), BR-262",
+  "fauna_label_pt": "Aves",
+  "taxon_text_pt": "4 cf. Sicalis flaveola; 1 cf. Sporophila angolensis",
+  "modal_label_pt": "Transporte terrestre sem autorização",
+  "quantity_label_pt": "5 aves vivas",
+  "quantity_note_pt": "5 aves vivas. Data de 26/05 reportada por fonte regional; a nota PRF de 29/05 menciona abordagem anterior distinta em 25/05. Os 80 kg de filé de tilápia eram uma infração sanitária separada e não integram o caso de fauna. Registro informativo, excluído dos totais por limites da evidência ou da contagem.",
+  "geographic_note_pt": "Referência aproximada do município, não posição exata da ocorrência; sem rota documentada.",
+  "route_audit_note_pt": "Referência aproximada do município, não posição exata da ocorrência; sem rota documentada.",
+  "card_text_pt": "PRF intercepta cinco aves anilhadas sem autorização de transporte em Rio Casca. 5 aves vivas.",
+  "context_pt": "[O] Cinco aves anilhadas foram apreendidas em transporte sem autorização. Passeriformes de canto são recorrentes no comércio de fauna brasileiro; as anilhas não comprovam por si sós origem lícita ou ilegal. Ausência dos documentos de trânsito sustenta o flagrante; não há comprador ou destino divulgado. Curió, se espécie confirmada, LC global e CITES II vigente em maio. Data de 26/05 reportada por fonte regional; a nota PRF de 29/05 menciona abordagem anterior distinta em 25/05. Os 80 kg de filé de tilápia eram uma infração sanitária separada e não integram o caso de fauna. Registro informativo, excluído dos totais por limites da evidência ou da contagem. Referência aproximada do município, não posição exata da ocorrência; sem rota documentada.",
+  "references_text_pt": "[O] https://www.gov.br/prf/pt-br/noticias/estaduais/minas-gerais/2026/maio/prf-prende-homem-por-crimes-ambientais-e-porte-ilegal-de-arma-na-br-262-em-rio-casca-mg ; [O] https://anoticiaregional.com.br/noticias/policia/prf-prende-condutor-com-passaros-silvestres-e-arma-ilegal-na-br-262/ ; [T] https://datazone.birdlife.org/species/factsheet/saffron-finch-sicalis-flaveola ; [T] https://vnforest.gov.vn/wp-content/uploads/2026/04/E-Appendices-2026-03-05.pdf ; [T] https://www.cms.int/sites/default/files/uploads/revised-appendices_cop14_e.pdf ; [T] https://datazone.birdlife.org/species/factsheet/chestnut-bellied-seed-finch-sporophila-angolensis",
+  "title_en": "Federal Highway Police intercept five ringed birds transported without authorization in Rio Casca",
+  "location_label_en": "Rio Casca (MG), BR-262",
+  "fauna_label_en": "Birds",
+  "taxon_text_en": "4 cf. Sicalis flaveola; 1 cf. Sporophila angolensis",
+  "modal_label_en": "Unauthorized road transport",
+  "quantity_label_en": "5 live birds",
+  "quantity_note_en": "5 live birds. 26 May reported by a regional source; the PRF release on 29 May mentions a separate earlier stop on 25 May. The 80 kg of tilapia fillets concerned a separate sanitary violation and are not counted as wildlife. Informational record excluded from totals due to evidence or count limitations.",
+  "geographic_note_en": "Approximate municipal reference, not exact incident position; no documented route.",
+  "route_audit_note_en": "Approximate municipal reference, not exact incident position; no documented route.",
+  "card_text_en": "Federal Highway Police intercept five ringed birds transported without authorization in Rio Casca. 5 live birds.",
+  "context_en": "[O] Five ringed birds were seized during unauthorized transport. Songbirds recur in Brazilian wildlife trade; rings alone establish neither legal nor illegal origin. Missing transit documents support the violation; no buyer or destination is reported. Chestnut-bellied seed-finch, if confirmed, is globally LC and CITES II in May. 26 May reported by a regional source; the PRF release on 29 May mentions a separate earlier stop on 25 May. The 80 kg of tilapia fillets concerned a separate sanitary violation and are not counted as wildlife. Informational record excluded from totals due to evidence or count limitations. Approximate municipal reference, not exact incident position; no documented route.",
+  "references_text_en": "[O] https://www.gov.br/prf/pt-br/noticias/estaduais/minas-gerais/2026/maio/prf-prende-homem-por-crimes-ambientais-e-porte-ilegal-de-arma-na-br-262-em-rio-casca-mg ; [O] https://anoticiaregional.com.br/noticias/policia/prf-prende-condutor-com-passaros-silvestres-e-arma-ilegal-na-br-262/ ; [T] https://datazone.birdlife.org/species/factsheet/saffron-finch-sicalis-flaveola ; [T] https://vnforest.gov.vn/wp-content/uploads/2026/04/E-Appendices-2026-03-05.pdf ; [T] https://www.cms.int/sites/default/files/uploads/revised-appendices_cop14_e.pdf ; [T] https://datazone.birdlife.org/species/factsheet/chestnut-bellied-seed-finch-sporophila-angolensis",
+  "title_es": "PRF intercepta cinco aves anilladas sin autorización de transporte en Rio Casca",
+  "location_label_es": "Rio Casca (MG), BR-262",
+  "fauna_label_es": "Aves",
+  "taxon_text_es": "4 cf. Sicalis flaveola; 1 cf. Sporophila angolensis",
+  "modal_label_es": "Transporte terrestre sin autorización",
+  "quantity_label_es": "5 aves vivas",
+  "quantity_note_es": "5 aves vivas. Fecha del 26/05 informada por medio regional; la nota PRF del 29/05 cita un control anterior separado del 25/05. Los 80 kg de filete de tilapia correspondían a infracción sanitaria aparte y no se contabilizan como fauna. Registro informativo excluido de los totales por limitaciones de evidencia o conteo.",
+  "geographic_note_es": "Referencia municipal aproximada, no posición exacta del hecho; sin ruta documentada.",
+  "route_audit_note_es": "Referencia municipal aproximada, no posición exacta del hecho; sin ruta documentada.",
+  "card_text_es": "PRF intercepta cinco aves anilladas sin autorización de transporte en Rio Casca. 5 aves vivas.",
+  "context_es": "[O] Cinco aves anilladas fueron decomisadas durante transporte no autorizado. Las aves canoras son recurrentes en el comercio brasileño de fauna; las anillas no prueban por sí solas procedencia lícita o ilícita. La falta de documentos sustenta la infracción; no se informó comprador ni destino. El curió, si se confirma, es LC global y CITES II en mayo. Fecha del 26/05 informada por medio regional; la nota PRF del 29/05 cita un control anterior separado del 25/05. Los 80 kg de filete de tilapia correspondían a infracción sanitaria aparte y no se contabilizan como fauna. Registro informativo excluido de los totales por limitaciones de evidencia o conteo. Referencia municipal aproximada, no posición exacta del hecho; sin ruta documentada.",
+  "references_text_es": "[O] https://www.gov.br/prf/pt-br/noticias/estaduais/minas-gerais/2026/maio/prf-prende-homem-por-crimes-ambientais-e-porte-ilegal-de-arma-na-br-262-em-rio-casca-mg ; [O] https://anoticiaregional.com.br/noticias/policia/prf-prende-condutor-com-passaros-silvestres-e-arma-ilegal-na-br-262/ ; [T] https://datazone.birdlife.org/species/factsheet/saffron-finch-sicalis-flaveola ; [T] https://vnforest.gov.vn/wp-content/uploads/2026/04/E-Appendices-2026-03-05.pdf ; [T] https://www.cms.int/sites/default/files/uploads/revised-appendices_cop14_e.pdf ; [T] https://datazone.birdlife.org/species/factsheet/chestnut-bellied-seed-finch-sporophila-angolensis"
+}

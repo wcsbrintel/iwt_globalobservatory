@@ -1,0 +1,140 @@
+{
+  "id": "tg-h-eleg-20260523-br-se-itabaiana",
+  "tgh_record_id": "TG-H-ELEG-20260523-BR-SE-ITABAIANA",
+  "status": "VALIDATED",
+  "country": "Brasil",
+  "country_code": "BR",
+  "region": "Américas",
+  "event_date": "2026-05-23",
+  "event_end_date": null,
+  "event_date_precision": "day",
+  "publication_date": "2026-05-26",
+  "publication_date_precision": "day",
+  "date_role": "event_and_publication",
+  "coordinates": {
+    "lat": -10.6826,
+    "lon": -37.4273
+  },
+  "coordinate_precision": "municipality_reference_generalized",
+  "georeference_method": "municipality_reference_from_public_coordinates_dataset",
+  "georeference_source": "https://github.com/kelvins/municipios-brasileiros/blob/main/csv/municipios.csv",
+  "is_exact_seizure_position": false,
+  "fauna_groups_aggregated": [
+    "Aves"
+  ],
+  "modal_primary": "Oferta/venda em feira",
+  "quantity_count": 136,
+  "quantity_kind": "animals",
+  "quantity_qualifier": "minimum",
+  "quantity_by_group": {
+    "Aves": 136
+  },
+  "quantity_unassigned": 0,
+  "aggregate_operation": false,
+  "exclude_from_totals": false,
+  "trafficking_evidence_level": "DOCUMENTED_MARKET_TRADE",
+  "route_audit_status": "NO_GEOGRAPHIC_ROUTE_DOCUMENTED",
+  "source_label": "Infonet",
+  "source_url": "https://infonet.com.br/noticias/cidade/mais-de-130-aves-silvestres-sao-resgatadas-no-agreste-sergipano/",
+  "taxon_text": "Aves silvestres indeterminadas",
+  "localization_schema_version": 1,
+  "case_context_status": "PT_EN_ES_OSINT_REVIEWED",
+  "source_reconciliation_status": "TG_H_PUBLICATION_AUDIT_2026_12_17",
+  "ingestion_batch": "TG-H-2026-12-17-USER_PUBLICATION_APPROVED",
+  "image_url": null,
+  "image_source_url": null,
+  "image_status": "NOT_VALIDATED",
+  "species_conservation_review": {
+    "review_date": "2026-12-17",
+    "records": [
+      {
+        "id": "TG-H-ELEG-20260523-BR-SE-ITABAIANA",
+        "taxon": "Aves indet.",
+        "quantity": "136",
+        "identification": "Lote confirmado; espécie não discriminada.",
+        "iucn": "Indeterminado — sem identificação específica",
+        "iucn_source": "https://www.iucnredlist.org/",
+        "cites": "Indeterminado — depende do táxon",
+        "cites_source": "https://cites.org/eng/app/appendices.php ; https://vnforest.gov.vn/wp-content/uploads/2026/04/E-Appendices-2026-03-05.pdf ; https://checklist.cites.org/",
+        "cms": "Indeterminado — depende do táxon",
+        "cms_source": "https://www.cms.int/sites/default/files/uploads/revised-appendices_cop14_e.pdf",
+        "caveats": "CITES vigência 05/03/2026; CMS CoP14 em vigor em maio/2026; IUCN global consultada em 17/12/2026. "
+      }
+    ],
+    "policy": "Status of identified taxa from TG-H conservation review; conditional vernacular identifications are not confirmed species records. CITES/CMS as applicable in May 2026; global IUCN status is not the national legal status. Counts by taxon are not additive unless individually reported."
+  },
+  "context_references": [
+    {
+      "id": "O",
+      "type": "case_source",
+      "label": "[O]",
+      "url": "https://infonet.com.br/noticias/cidade/mais-de-130-aves-silvestres-sao-resgatadas-no-agreste-sergipano/"
+    },
+    {
+      "id": "O",
+      "type": "case_source",
+      "label": "[O]",
+      "url": "https://sergipenews.com/operacao-resgata-mais-de-150-aves-silvestres-no-agreste-de-sergipe/"
+    },
+    {
+      "id": "T",
+      "type": "technical_source",
+      "label": "[T]",
+      "url": "https://vnforest.gov.vn/wp-content/uploads/2026/04/E-Appendices-2026-03-05.pdf"
+    },
+    {
+      "id": "T",
+      "type": "technical_source",
+      "label": "[T]",
+      "url": "https://www.cms.int/sites/default/files/uploads/revised-appendices_cop14_e.pdf"
+    }
+  ],
+  "context_evidence_audit": {
+    "review_date": "2026-12-17",
+    "categories_present": [
+      "O",
+      "T"
+    ],
+    "no_forced_references": true,
+    "no_route_inference": true,
+    "trade_not_proven": false,
+    "deduplication": "Directed review of 1,891-entry manifest, May 2026 Brazilian cases and adjacent-window identifiers; no matching incident identified. Not full semantic audit of all historic records.",
+    "source_case_notes": "17/12/2026 | 19 aves de Moita Bonita, cativeiro, separadas na triagem; Campo do Brito só desmatamento."
+  },
+  "title_pt": "Polícia Ambiental apreende 136 aves expostas à venda em Itabaiana",
+  "location_label_pt": "Itabaiana, Sergipe, Brasil",
+  "fauna_label_pt": "Aves",
+  "taxon_text_pt": "Aves silvestres indeterminadas",
+  "modal_label_pt": "Oferta/venda em feira",
+  "quantity_label_pt": "136 aves no lote confirmado",
+  "quantity_note_pt": "136 aves no lote confirmado. Contagem do lote reportado; sem somar subgrupos ou balanços duplicados.",
+  "geographic_note_pt": "Referência aproximada do município, não posição exata da ocorrência; sem rota documentada.",
+  "route_audit_note_pt": "Referência aproximada do município, não posição exata da ocorrência; sem rota documentada.",
+  "card_text_pt": "Polícia Ambiental apreende 136 aves expostas à venda em Itabaiana. 136 aves no lote confirmado.",
+  "context_pt": "[O] A fiscalização flagrou mercado físico de fauna, como em Lagarto no mesmo mês. O lote de 136 aves é confirmado; há menção a uma venda unitária na mesma feira, sem somá-la por precaução. Não há listagem das espécies ou cadeia de fornecedores. Contagem do lote reportado; sem somar subgrupos ou balanços duplicados. Referência aproximada do município, não posição exata da ocorrência; sem rota documentada.",
+  "references_text_pt": "[O] https://infonet.com.br/noticias/cidade/mais-de-130-aves-silvestres-sao-resgatadas-no-agreste-sergipano/ ; [O] https://sergipenews.com/operacao-resgata-mais-de-150-aves-silvestres-no-agreste-de-sergipe/ ; [T] https://vnforest.gov.vn/wp-content/uploads/2026/04/E-Appendices-2026-03-05.pdf ; [T] https://www.cms.int/sites/default/files/uploads/revised-appendices_cop14_e.pdf",
+  "title_en": "Environmental police seize 136 birds offered for sale in Itabaiana",
+  "location_label_en": "Itabaiana, Sergipe, Brazil",
+  "fauna_label_en": "Birds",
+  "taxon_text_en": "Unidentified wild birds",
+  "modal_label_en": "Market offer/sale",
+  "quantity_label_en": "136 birds in confirmed lot",
+  "quantity_note_en": "136 birds in confirmed lot. Count of the reported lot; no duplicate subtotal or operation total added.",
+  "geographic_note_en": "Approximate municipal reference, not exact incident position; no documented route.",
+  "route_audit_note_en": "Approximate municipal reference, not exact incident position; no documented route.",
+  "card_text_en": "Environmental police seize 136 birds offered for sale in Itabaiana. 136 birds in confirmed lot.",
+  "context_en": "[O] Inspection identified a physical wildlife market, comparable to Lagarto that month. The 136-bird lot is confirmed; a single-bird sale mentioned at the same market is not added conservatively. Species and supplier chain were not reported. Count of the reported lot; no duplicate subtotal or operation total added. Approximate municipal reference, not exact incident position; no documented route.",
+  "references_text_en": "[O] https://infonet.com.br/noticias/cidade/mais-de-130-aves-silvestres-sao-resgatadas-no-agreste-sergipano/ ; [O] https://sergipenews.com/operacao-resgata-mais-de-150-aves-silvestres-no-agreste-de-sergipe/ ; [T] https://vnforest.gov.vn/wp-content/uploads/2026/04/E-Appendices-2026-03-05.pdf ; [T] https://www.cms.int/sites/default/files/uploads/revised-appendices_cop14_e.pdf",
+  "title_es": "Policía Ambiental incauta 136 aves ofrecidas en venta en Itabaiana",
+  "location_label_es": "Itabaiana, Sergipe, Brasil",
+  "fauna_label_es": "Aves",
+  "taxon_text_es": "Aves silvestres indeterminadas",
+  "modal_label_es": "Oferta/venta en feria",
+  "quantity_label_es": "136 aves en el lote confirmado",
+  "quantity_note_es": "136 aves en el lote confirmado. Conteo del lote informado; no sumar subtotales ni balances duplicados.",
+  "geographic_note_es": "Referencia municipal aproximada, no posición exacta del hecho; sin ruta documentada.",
+  "route_audit_note_es": "Referencia municipal aproximada, no posición exacta del hecho; sin ruta documentada.",
+  "card_text_es": "Policía Ambiental incauta 136 aves ofrecidas en venta en Itabaiana. 136 aves en el lote confirmado.",
+  "context_es": "[O] La inspección detectó un mercado físico de fauna, comparable al de Lagarto ese mes. Se confirma el lote de 136 aves; por cautela no se suma la venta de un ave mencionada en la misma feria. No se divulgaron especies ni proveedores. Conteo del lote informado; no sumar subtotales ni balances duplicados. Referencia municipal aproximada, no posición exacta del hecho; sin ruta documentada.",
+  "references_text_es": "[O] https://infonet.com.br/noticias/cidade/mais-de-130-aves-silvestres-sao-resgatadas-no-agreste-sergipano/ ; [O] https://sergipenews.com/operacao-resgata-mais-de-150-aves-silvestres-no-agreste-de-sergipe/ ; [T] https://vnforest.gov.vn/wp-content/uploads/2026/04/E-Appendices-2026-03-05.pdf ; [T] https://www.cms.int/sites/default/files/uploads/revised-appendices_cop14_e.pdf"
+}

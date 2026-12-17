@@ -1,0 +1,139 @@
+{
+  "id": "tg-h-eleg-20260524-br-to-palmas-aureny1",
+  "tgh_record_id": "TG-H-ELEG-20260524-BR-TO-PALMAS-AURENY1",
+  "status": "VALIDATED",
+  "country": "Brasil",
+  "country_code": "BR",
+  "region": "Américas",
+  "event_date": "2026-05-24",
+  "event_end_date": null,
+  "event_date_precision": "day",
+  "publication_date": "2026-05-25",
+  "publication_date_precision": "day",
+  "date_role": "event_and_publication",
+  "coordinates": {
+    "lat": -10.24,
+    "lon": -48.3558
+  },
+  "coordinate_precision": "municipality_reference_generalized",
+  "georeference_method": "municipality_reference_from_public_coordinates_dataset",
+  "georeference_source": "https://github.com/kelvins/municipios-brasileiros/blob/main/csv/municipios.csv",
+  "is_exact_seizure_position": false,
+  "fauna_groups_aggregated": [
+    "Peixes"
+  ],
+  "modal_primary": "Comércio irregular de pescado",
+  "quantity_count": null,
+  "quantity_kind": "product_mass_kg",
+  "quantity_qualifier": "exact",
+  "quantity_by_group": {},
+  "quantity_unassigned": 0,
+  "aggregate_operation": false,
+  "exclude_from_totals": true,
+  "trafficking_evidence_level": "DOCUMENTED_UNLAWFUL_COMMERCE_WILD_ORIGIN_UNCONFIRMED",
+  "route_audit_status": "NO_GEOGRAPHIC_ROUTE_DOCUMENTED",
+  "source_label": "Prefeitura de Palmas",
+  "source_url": "https://www.palmas.to.gov.br/core/noticias/guarda-ambiental-apreende-mais-de-90-kg-de-pescado-irregular-e-combate-pesca-predatoria-em-palmas/",
+  "taxon_text": "Pescado não identificado",
+  "localization_schema_version": 1,
+  "case_context_status": "PT_EN_ES_OSINT_REVIEWED",
+  "source_reconciliation_status": "TG_H_PUBLICATION_AUDIT_2026_12_17",
+  "ingestion_batch": "TG-H-2026-12-17-USER_PUBLICATION_APPROVED",
+  "image_url": null,
+  "image_source_url": null,
+  "image_status": "NOT_VALIDATED",
+  "species_conservation_review": {
+    "review_date": "2026-12-17",
+    "records": [
+      {
+        "id": "TG-H-ELEG-20260524-BR-TO-PALMAS-AURENY1",
+        "taxon": "Actinopterygii? (pescado indeterminado)",
+        "quantity": "25",
+        "identification": "kg; identificação e origem não divulgadas",
+        "iucn": "Indeterminado",
+        "iucn_source": "Sem identificação publicada",
+        "cites": "Indeterminado",
+        "cites_source": "https://cites.org/eng/app/appendices.php ; https://vnforest.gov.vn/wp-content/uploads/2026/04/E-Appendices-2026-03-05.pdf",
+        "cms": "Indeterminado",
+        "cms_source": "https://www.cms.int/sites/default/files/uploads/revised-appendices_cop14_e.pdf",
+        "caveats": "Não transferir espécies do Taquari para este lote."
+      }
+    ],
+    "policy": "Status of identified taxa from TG-H conservation review; conditional vernacular identifications are not confirmed species records. CITES/CMS as applicable in May 2026; global IUCN status is not the national legal status. Counts by taxon are not additive unless individually reported."
+  },
+  "context_references": [
+    {
+      "id": "O",
+      "type": "case_source",
+      "label": "[O]",
+      "url": "https://www.palmas.to.gov.br/core/noticias/guarda-ambiental-apreende-mais-de-90-kg-de-pescado-irregular-e-combate-pesca-predatoria-em-palmas/"
+    },
+    {
+      "id": "O",
+      "type": "case_source",
+      "label": "[O]",
+      "url": "https://focotocantins.com.br/noticia/6438/guarda-ambiental-apreende-mais-de-90-quilos-de-pescado-irregular-em-palmas/amp"
+    },
+    {
+      "id": "T",
+      "type": "technical_source",
+      "label": "[T]",
+      "url": "https://vnforest.gov.vn/wp-content/uploads/2026/04/E-Appendices-2026-03-05.pdf"
+    },
+    {
+      "id": "T",
+      "type": "technical_source",
+      "label": "[T]",
+      "url": "https://www.cms.int/sites/default/files/uploads/revised-appendices_cop14_e.pdf"
+    }
+  ],
+  "context_evidence_audit": {
+    "review_date": "2026-12-17",
+    "categories_present": [
+      "O",
+      "T"
+    ],
+    "no_forced_references": true,
+    "no_route_inference": true,
+    "trade_not_proven": false,
+    "deduplication": "Directed review of 1,891-entry manifest, May 2026 Brazilian cases and adjacent-window identifiers; no matching incident identified. Not full semantic audit of all historic records.",
+    "source_case_notes": "Classificação por comércio irregular ambiental sem documentação de procedência; origem de captura versus aquicultura a conferir."
+  },
+  "quantity_mass_kg": 25,
+  "title_pt": "Guarda Ambiental apreende 25 kg de pescado sem documentação de origem na Feira do Aureny I, Palmas",
+  "location_label_pt": "Palmas (TO), Feira do Aureny I",
+  "fauna_label_pt": "Peixes",
+  "taxon_text_pt": "Pescado não identificado",
+  "modal_label_pt": "Comércio irregular de pescado",
+  "quantity_label_pt": "25 kg de pescado",
+  "quantity_note_pt": "25 kg de pescado. Massa de produto; não converter em indivíduos. Origem silvestre não confirmada. Registro informativo, excluído dos totais por limites da evidência ou da contagem.",
+  "geographic_note_pt": "Referência aproximada do município, não posição exata da ocorrência; sem rota documentada.",
+  "route_audit_note_pt": "Referência aproximada do município, não posição exata da ocorrência; sem rota documentada.",
+  "card_text_pt": "Guarda Ambiental apreende 25 kg de pescado sem documentação de origem na Feira do Aureny I, Palmas. 25 kg de pescado.",
+  "context_pt": "[O] Lote de 25 kg vendido em feira sem documentos de origem, separado do Taquari. Pesca artesanal abastece mercados regionais; controle de procedência reduz entrada de lotes irregulares. Fiscalização e destinação a associações confirmadas. Origem silvestre versus cultivo e espécie não comprovadas; não inferir rota ou defeso. Registro informativo, excluído dos totais por limites da evidência ou da contagem. Referência aproximada do município, não posição exata da ocorrência; sem rota documentada.",
+  "references_text_pt": "[O] https://www.palmas.to.gov.br/core/noticias/guarda-ambiental-apreende-mais-de-90-kg-de-pescado-irregular-e-combate-pesca-predatoria-em-palmas/ ; [O] https://focotocantins.com.br/noticia/6438/guarda-ambiental-apreende-mais-de-90-quilos-de-pescado-irregular-em-palmas/amp ; [T] https://vnforest.gov.vn/wp-content/uploads/2026/04/E-Appendices-2026-03-05.pdf ; [T] https://www.cms.int/sites/default/files/uploads/revised-appendices_cop14_e.pdf",
+  "title_en": "Environmental Guard seizes 25 kg of fish without provenance documents at Aureny I market, Palmas",
+  "location_label_en": "Palmas (TO), Aureny I market",
+  "fauna_label_en": "Fish",
+  "taxon_text_en": "Unidentified fish",
+  "modal_label_en": "Unlawful fish commerce",
+  "quantity_label_en": "25 kg of fish",
+  "quantity_note_en": "25 kg of fish. Product mass; do not convert to individual counts. Wild origin unconfirmed. Informational record excluded from totals due to evidence or count limitations.",
+  "geographic_note_en": "Approximate municipal reference, not exact incident position; no documented route.",
+  "route_audit_note_en": "Approximate municipal reference, not exact incident position; no documented route.",
+  "card_text_en": "Environmental Guard seizes 25 kg of fish without provenance documents at Aureny I market, Palmas. 25 kg of fish.",
+  "context_en": "[O] A 25 kg lot sold at a market without origin documents, distinct from Taquari. Artisanal fisheries supply regional markets; origin checks reduce entry of irregular consignments. The municipal inspection and donation to associations are confirmed. Wild versus farmed origin and species are unverified; no route or closed-season inference. Informational record excluded from totals due to evidence or count limitations. Approximate municipal reference, not exact incident position; no documented route.",
+  "references_text_en": "[O] https://www.palmas.to.gov.br/core/noticias/guarda-ambiental-apreende-mais-de-90-kg-de-pescado-irregular-e-combate-pesca-predatoria-em-palmas/ ; [O] https://focotocantins.com.br/noticia/6438/guarda-ambiental-apreende-mais-de-90-quilos-de-pescado-irregular-em-palmas/amp ; [T] https://vnforest.gov.vn/wp-content/uploads/2026/04/E-Appendices-2026-03-05.pdf ; [T] https://www.cms.int/sites/default/files/uploads/revised-appendices_cop14_e.pdf",
+  "title_es": "Guardia Ambiental incauta 25 kg de pescado sin documentación de origen en feria Aureny I, Palmas",
+  "location_label_es": "Palmas (TO), feria de Aureny I",
+  "fauna_label_es": "Peces",
+  "taxon_text_es": "Pescado no identificado",
+  "modal_label_es": "Comercio irregular de pescado",
+  "quantity_label_es": "25 kg de pescado",
+  "quantity_note_es": "25 kg de pescado. Masa de producto; no convertir en individuos. Origen silvestre no confirmado. Registro informativo excluido de los totales por limitaciones de evidencia o conteo.",
+  "geographic_note_es": "Referencia municipal aproximada, no posición exacta del hecho; sin ruta documentada.",
+  "route_audit_note_es": "Referencia municipal aproximada, no posición exacta del hecho; sin ruta documentada.",
+  "card_text_es": "Guardia Ambiental incauta 25 kg de pescado sin documentación de origen en feria Aureny I, Palmas. 25 kg de pescado.",
+  "context_es": "[O] Lote de 25 kg vendido en feria sin documentos de origen, distinto de Taquari. La pesca artesanal abastece mercados regionales; el control de procedencia reduce la entrada de lotes irregulares. Fiscalización y donación a asociaciones confirmadas. Origen silvestre frente a cultivo y especie no comprobados; sin inferir ruta o veda. Registro informativo excluido de los totales por limitaciones de evidencia o conteo. Referencia municipal aproximada, no posición exacta del hecho; sin ruta documentada.",
+  "references_text_es": "[O] https://www.palmas.to.gov.br/core/noticias/guarda-ambiental-apreende-mais-de-90-kg-de-pescado-irregular-e-combate-pesca-predatoria-em-palmas/ ; [O] https://focotocantins.com.br/noticia/6438/guarda-ambiental-apreende-mais-de-90-quilos-de-pescado-irregular-em-palmas/amp ; [T] https://vnforest.gov.vn/wp-content/uploads/2026/04/E-Appendices-2026-03-05.pdf ; [T] https://www.cms.int/sites/default/files/uploads/revised-appendices_cop14_e.pdf"
+}

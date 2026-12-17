@@ -1,0 +1,152 @@
+{
+  "id": "tg-h-eleg-20260522-br-ce-itaitinga",
+  "tgh_record_id": "TG-H-ELEG-20260522-BR-CE-ITAITINGA",
+  "status": "VALIDATED",
+  "country": "Brasil",
+  "country_code": "BR",
+  "region": "Américas",
+  "event_date": "2026-05-22",
+  "event_end_date": null,
+  "event_date_precision": "day",
+  "publication_date": "2026-05-25",
+  "publication_date_precision": "day",
+  "date_role": "event_and_publication",
+  "coordinates": {
+    "lat": -3.96577,
+    "lon": -38.5298
+  },
+  "coordinate_precision": "municipality_reference_generalized",
+  "georeference_method": "municipality_reference_from_public_coordinates_dataset",
+  "georeference_source": "https://github.com/kelvins/municipios-brasileiros/blob/main/csv/municipios.csv",
+  "is_exact_seizure_position": false,
+  "fauna_groups_aggregated": [
+    "Mamíferos"
+  ],
+  "modal_primary": "Comércio ilegal; canal não divulgado",
+  "quantity_count": 1,
+  "quantity_kind": "animals",
+  "quantity_qualifier": "exact",
+  "quantity_by_group": {
+    "Mamíferos": 1
+  },
+  "quantity_unassigned": 0,
+  "aggregate_operation": false,
+  "exclude_from_totals": false,
+  "trafficking_evidence_level": "OFFICIAL_CONFIRMED_ILLEGAL_TRADE",
+  "route_audit_status": "NO_GEOGRAPHIC_ROUTE_DOCUMENTED",
+  "source_label": "Semace / Governo do Ceará",
+  "source_url": "https://www.ce.gov.br/semace/2026/05/25/semace-e-dpma-resgatam-macaco-prego-durante-acao-de-combate-ao-trafico-de-animais-silvestres/",
+  "taxon_text": "Sapajus libidinosus",
+  "localization_schema_version": 1,
+  "case_context_status": "PT_EN_ES_OSINT_REVIEWED",
+  "source_reconciliation_status": "TG_H_PUBLICATION_AUDIT_2026_12_17",
+  "ingestion_batch": "TG-H-2026-12-17-USER_PUBLICATION_APPROVED",
+  "image_url": null,
+  "image_source_url": null,
+  "image_status": "NOT_VALIDATED",
+  "species_conservation_review": {
+    "review_date": "2026-12-17",
+    "records": [
+      {
+        "id": "TG-H-ELEG-20260522-BR-CE-ITAITINGA",
+        "taxon": "Sapajus libidinosus",
+        "quantity": "1",
+        "identification": "Nome científico explícito na nota oficial",
+        "iucn": "NT",
+        "iucn_source": "https://www.iucnredlist.org/species/136346/192593226 ; https://www.mammaldiversity.org/taxon/1000846/",
+        "cites": "II",
+        "cites_source": "https://cites.org/eng/app/appendices.php ; https://vnforest.gov.vn/wp-content/uploads/2026/04/E-Appendices-2026-03-05.pdf ; https://checklist.cites.org/",
+        "cms": "Não listado em maio/2026",
+        "cms_source": "https://www.cms.int/sites/default/files/uploads/revised-appendices_cop14_e.pdf",
+        "caveats": "IUCN global NT confirmada pelo Mammal Diversity Database; CITES II; CMS COP14 em maio/2026. Verificação 17/12/2026."
+      }
+    ],
+    "policy": "Status of identified taxa from TG-H conservation review; conditional vernacular identifications are not confirmed species records. CITES/CMS as applicable in May 2026; global IUCN status is not the national legal status. Counts by taxon are not additive unless individually reported."
+  },
+  "context_references": [
+    {
+      "id": "O",
+      "type": "case_source",
+      "label": "[O]",
+      "url": "https://www.ce.gov.br/semace/2026/05/25/semace-e-dpma-resgatam-macaco-prego-durante-acao-de-combate-ao-trafico-de-animais-silvestres/"
+    },
+    {
+      "id": "O",
+      "type": "case_source",
+      "label": "[O]",
+      "url": "https://www.ce.gov.br/2026/05/25/semace-e-dpma-realizam-acao-integrada-de-combate-ao-trafico-de-animais-silvestres/"
+    },
+    {
+      "id": "T",
+      "type": "technical_source",
+      "label": "[T]",
+      "url": "https://www.iucnredlist.org/species/136346/192593226"
+    },
+    {
+      "id": "T",
+      "type": "technical_source",
+      "label": "[T]",
+      "url": "https://www.mammaldiversity.org/taxon/1000846/"
+    },
+    {
+      "id": "T",
+      "type": "technical_source",
+      "label": "[T]",
+      "url": "https://vnforest.gov.vn/wp-content/uploads/2026/04/E-Appendices-2026-03-05.pdf"
+    },
+    {
+      "id": "T",
+      "type": "technical_source",
+      "label": "[T]",
+      "url": "https://www.cms.int/sites/default/files/uploads/revised-appendices_cop14_e.pdf"
+    }
+  ],
+  "context_evidence_audit": {
+    "review_date": "2026-12-17",
+    "categories_present": [
+      "O",
+      "T"
+    ],
+    "no_forced_references": true,
+    "no_route_inference": true,
+    "trade_not_proven": false,
+    "deduplication": "Directed review of 1,891-entry manifest, May 2026 Brazilian cases and adjacent-window identifiers; no matching incident identified. Not full semantic audit of all historic records.",
+    "source_case_notes": "17/12/2026 | Nota oficial indexada; página governamental redirecionou em leitura ao vivo. Não inferir relação com operação posterior."
+  },
+  "title_pt": "Semace e Polícia Civil resgatam macaco-prego vítima de comércio ilegal",
+  "location_label_pt": "Itaitinga, Ceará, Brasil",
+  "fauna_label_pt": "Mamíferos",
+  "taxon_text_pt": "Sapajus libidinosus",
+  "modal_label_pt": "Comércio ilegal; canal não divulgado",
+  "quantity_label_pt": "1 macaco-prego vivo",
+  "quantity_note_pt": "1 macaco-prego vivo. Sapajus libidinosus: IUCN NT; CITES II; não listado na CMS em maio de 2026. Nota oficial indexada corroborada pela comunicação estadual. Contagem do lote reportado; sem somar subgrupos ou balanços duplicados.",
+  "geographic_note_pt": "Referência aproximada do município, não posição exata da ocorrência; sem rota documentada.",
+  "route_audit_note_pt": "Referência aproximada do município, não posição exata da ocorrência; sem rota documentada.",
+  "card_text_pt": "Semace e Polícia Civil resgatam macaco-prego vítima de comércio ilegal. 1 macaco-prego vivo.",
+  "context_pt": "[O] O resgate de um primata por Semace/DPMA documenta comércio ilegal e a necessidade de reabilitação especializada. A fonte identifica três autuados, mas não divulga valor, modo de oferta ou origem de captura. Sapajus libidinosus: IUCN NT; CITES II; não listado na CMS em maio de 2026. Nota oficial indexada corroborada pela comunicação estadual. Contagem do lote reportado; sem somar subgrupos ou balanços duplicados. Referência aproximada do município, não posição exata da ocorrência; sem rota documentada.",
+  "references_text_pt": "[O] https://www.ce.gov.br/semace/2026/05/25/semace-e-dpma-resgatam-macaco-prego-durante-acao-de-combate-ao-trafico-de-animais-silvestres/ ; [O] https://www.ce.gov.br/2026/05/25/semace-e-dpma-realizam-acao-integrada-de-combate-ao-trafico-de-animais-silvestres/ ; [T] https://www.iucnredlist.org/species/136346/192593226 ; [T] https://www.mammaldiversity.org/taxon/1000846/ ; [T] https://vnforest.gov.vn/wp-content/uploads/2026/04/E-Appendices-2026-03-05.pdf ; [T] https://www.cms.int/sites/default/files/uploads/revised-appendices_cop14_e.pdf",
+  "title_en": "Semace and Civil Police rescue bearded capuchin from illegal trade",
+  "location_label_en": "Itaitinga, Ceará, Brazil",
+  "fauna_label_en": "Mammals",
+  "taxon_text_en": "Sapajus libidinosus",
+  "modal_label_en": "Illegal trade; channel undisclosed",
+  "quantity_label_en": "1 live bearded capuchin",
+  "quantity_note_en": "1 live bearded capuchin. Sapajus libidinosus: IUCN NT; CITES II; not CMS-listed in May 2026. Indexed official release corroborated by the state communications release. Count of the reported lot; no duplicate subtotal or operation total added.",
+  "geographic_note_en": "Approximate municipal reference, not exact incident position; no documented route.",
+  "route_audit_note_en": "Approximate municipal reference, not exact incident position; no documented route.",
+  "card_text_en": "Semace and Civil Police rescue bearded capuchin from illegal trade. 1 live bearded capuchin.",
+  "context_en": "[O] Semace and environmental police rescued one primate and cited three people for illegal trade; specialized rehabilitation is needed. No price, sales channel or capture origin was disclosed. Sapajus libidinosus: IUCN NT; CITES II; not CMS-listed in May 2026. Indexed official release corroborated by the state communications release. Count of the reported lot; no duplicate subtotal or operation total added. Approximate municipal reference, not exact incident position; no documented route.",
+  "references_text_en": "[O] https://www.ce.gov.br/semace/2026/05/25/semace-e-dpma-resgatam-macaco-prego-durante-acao-de-combate-ao-trafico-de-animais-silvestres/ ; [O] https://www.ce.gov.br/2026/05/25/semace-e-dpma-realizam-acao-integrada-de-combate-ao-trafico-de-animais-silvestres/ ; [T] https://www.iucnredlist.org/species/136346/192593226 ; [T] https://www.mammaldiversity.org/taxon/1000846/ ; [T] https://vnforest.gov.vn/wp-content/uploads/2026/04/E-Appendices-2026-03-05.pdf ; [T] https://www.cms.int/sites/default/files/uploads/revised-appendices_cop14_e.pdf",
+  "title_es": "Semace y Policía Civil rescatan capuchino barbudo víctima de comercio ilegal",
+  "location_label_es": "Itaitinga, Ceará, Brasil",
+  "fauna_label_es": "Mamíferos",
+  "taxon_text_es": "Sapajus libidinosus",
+  "modal_label_es": "Comercio ilegal; canal no informado",
+  "quantity_label_es": "1 capuchino barbudo vivo",
+  "quantity_note_es": "1 capuchino barbudo vivo. Sapajus libidinosus: UICN NT; CITES II; no incluido en CMS en mayo de 2026. Nota oficial indexada corroborada por comunicación estatal. Conteo del lote informado; no sumar subtotales ni balances duplicados.",
+  "geographic_note_es": "Referencia municipal aproximada, no posición exacta del hecho; sin ruta documentada.",
+  "route_audit_note_es": "Referencia municipal aproximada, no posición exacta del hecho; sin ruta documentada.",
+  "card_text_es": "Semace y Policía Civil rescatan capuchino barbudo víctima de comercio ilegal. 1 capuchino barbudo vivo.",
+  "context_es": "[O] Semace y policía ambiental rescataron un primate y sancionaron a tres personas por comercio ilegal; requiere rehabilitación especializada. No se informó precio, canal de venta ni origen de captura. Sapajus libidinosus: UICN NT; CITES II; no incluido en CMS en mayo de 2026. Nota oficial indexada corroborada por comunicación estatal. Conteo del lote informado; no sumar subtotales ni balances duplicados. Referencia municipal aproximada, no posición exacta del hecho; sin ruta documentada.",
+  "references_text_es": "[O] https://www.ce.gov.br/semace/2026/05/25/semace-e-dpma-resgatam-macaco-prego-durante-acao-de-combate-ao-trafico-de-animais-silvestres/ ; [O] https://www.ce.gov.br/2026/05/25/semace-e-dpma-realizam-acao-integrada-de-combate-ao-trafico-de-animais-silvestres/ ; [T] https://www.iucnredlist.org/species/136346/192593226 ; [T] https://www.mammaldiversity.org/taxon/1000846/ ; [T] https://vnforest.gov.vn/wp-content/uploads/2026/04/E-Appendices-2026-03-05.pdf ; [T] https://www.cms.int/sites/default/files/uploads/revised-appendices_cop14_e.pdf"
+}

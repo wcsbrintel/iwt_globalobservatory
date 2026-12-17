@@ -1,0 +1,177 @@
+{
+  "id": "tg-h-eleg-20260524-br-rj-tijuca-feira",
+  "tgh_record_id": "TG-H-ELEG-20260524-BR-RJ-TIJUCA-FEIRA",
+  "status": "VALIDATED",
+  "country": "Brasil",
+  "country_code": "BR",
+  "region": "Américas",
+  "event_date": "2026-05-24",
+  "event_end_date": null,
+  "event_date_precision": "day",
+  "publication_date": "2026-05-25",
+  "publication_date_precision": "day",
+  "date_role": "event_and_publication",
+  "coordinates": {
+    "lat": -22.9129,
+    "lon": -43.2003
+  },
+  "coordinate_precision": "municipality_reference_generalized",
+  "georeference_method": "municipality_reference_from_public_coordinates_dataset",
+  "georeference_source": "https://github.com/kelvins/municipios-brasileiros/blob/main/csv/municipios.csv",
+  "is_exact_seizure_position": false,
+  "fauna_groups_aggregated": [
+    "Aves"
+  ],
+  "modal_primary": "Oferta/venda em feira",
+  "quantity_count": null,
+  "quantity_kind": "unknown",
+  "quantity_qualifier": "unknown",
+  "quantity_by_group": {},
+  "quantity_unassigned": 0,
+  "aggregate_operation": false,
+  "exclude_from_totals": true,
+  "trafficking_evidence_level": "DOCUMENTED_MARKET_TRADE_MIXED_NATIVE_DOMESTIC_TOTAL",
+  "route_audit_status": "NO_GEOGRAPHIC_ROUTE_DOCUMENTED",
+  "source_label": "Prefeitura do Rio — SEOP",
+  "source_url": "https://ordempublica.prefeitura.rio/noticias/agentes-da-seop-subprefeitura-da-tijuca-e-comando-de-policia-ambiental-da-pm-resgatam-passaros-vendidos-clandestinamente-em-feira-da-tijuca/",
+  "taxon_text": "Canário-da-terra (cf. Sicalis flaveola), canário-belga doméstico e outras aves não identificadas",
+  "localization_schema_version": 1,
+  "case_context_status": "PT_EN_ES_OSINT_REVIEWED",
+  "source_reconciliation_status": "TG_H_PUBLICATION_AUDIT_2026_12_17",
+  "ingestion_batch": "TG-H-2026-12-17-USER_PUBLICATION_APPROVED",
+  "image_url": null,
+  "image_source_url": null,
+  "image_status": "NOT_VALIDATED",
+  "species_conservation_review": {
+    "review_date": "2026-12-17",
+    "records": [
+      {
+        "id": "TG-H-ELEG-20260524-BR-RJ-TIJUCA-FEIRA",
+        "taxon": "Sicalis flaveola",
+        "quantity": "Não informada",
+        "identification": "Identificação provável pelo nome; quantidade não individualizada.",
+        "iucn": "LC",
+        "iucn_source": "https://datazone.birdlife.org/species/factsheet/saffron-finch-sicalis-flaveola",
+        "cites": "Não listado",
+        "cites_source": "https://cites.org/eng/app/appendices.php ; https://vnforest.gov.vn/wp-content/uploads/2026/04/E-Appendices-2026-03-05.pdf ; https://checklist.cites.org/",
+        "cms": "Não listado (vigente em maio/2026)",
+        "cms_source": "https://www.cms.int/sites/default/files/uploads/revised-appendices_cop14_e.pdf",
+        "caveats": "Apêndices CITES (vigência 05/03/2026) e CMS COP14 (vigente maio/2026); IUCN global consultada em 2026-12-17. Total misto 20; não atribuir peso ou número."
+      },
+      {
+        "id": "TG-H-ELEG-20260524-BR-RJ-TIJUCA-FEIRA",
+        "taxon": "Serinus canaria (forma doméstica)",
+        "quantity": "Não informada",
+        "identification": "Canário-belga (forma doméstica provável).",
+        "iucn": "LC — população silvestre; não aplicável à forma doméstica",
+        "iucn_source": "https://datazone.birdlife.org/species/factsheet/island-canary-serinus-canaria",
+        "cites": "Não listado",
+        "cites_source": "https://cites.org/eng/app/appendices.php ; https://vnforest.gov.vn/wp-content/uploads/2026/04/E-Appendices-2026-03-05.pdf ; https://checklist.cites.org/",
+        "cms": "Não listado (vigente em maio/2026)",
+        "cms_source": "https://www.cms.int/sites/default/files/uploads/revised-appendices_cop14_e.pdf",
+        "caveats": "Apêndices CITES (vigência 05/03/2026) e CMS COP14 (vigente maio/2026); IUCN global consultada em 2026-12-17. Não computar como silvestre. Categoria refere-se à população natural, não à forma doméstica."
+      },
+      {
+        "id": "TG-H-ELEG-20260524-BR-RJ-TIJUCA-FEIRA",
+        "taxon": "Outros pássaros não identificados",
+        "quantity": "Não informada",
+        "identification": "Sem identificação.",
+        "iucn": "Indeterminada — identificação insuficiente",
+        "iucn_source": "https://www.iucnredlist.org/",
+        "cites": "Indeterminado — identificação insuficiente",
+        "cites_source": "https://cites.org/eng/app/appendices.php ; https://vnforest.gov.vn/wp-content/uploads/2026/04/E-Appendices-2026-03-05.pdf ; https://checklist.cites.org/",
+        "cms": "Indeterminado — identificação insuficiente",
+        "cms_source": "https://www.cms.int/sites/default/files/uploads/revised-appendices_cop14_e.pdf",
+        "caveats": "Apêndices CITES (vigência 05/03/2026) e CMS COP14 (vigente maio/2026); IUCN global consultada em 2026-12-17. Não imputar todo o total a aves nativas."
+      }
+    ],
+    "policy": "Status of identified taxa from TG-H conservation review; conditional vernacular identifications are not confirmed species records. CITES/CMS as applicable in May 2026; global IUCN status is not the national legal status. Counts by taxon are not additive unless individually reported."
+  },
+  "context_references": [
+    {
+      "id": "O",
+      "type": "case_source",
+      "label": "[O]",
+      "url": "https://ordempublica.prefeitura.rio/noticias/agentes-da-seop-subprefeitura-da-tijuca-e-comando-de-policia-ambiental-da-pm-resgatam-passaros-vendidos-clandestinamente-em-feira-da-tijuca/"
+    },
+    {
+      "id": "O",
+      "type": "case_source",
+      "label": "[O]",
+      "url": "https://odia.ig.com.br/rio-de-janeiro/2026/05/amp/7255984-operacao-resulta-no-resgate-de-20-passaros-colocados-para-venda-clandestina-em-feira-na-tijuca.html"
+    },
+    {
+      "id": "T",
+      "type": "technical_source",
+      "label": "[T]",
+      "url": "https://datazone.birdlife.org/species/factsheet/saffron-finch-sicalis-flaveola"
+    },
+    {
+      "id": "T",
+      "type": "technical_source",
+      "label": "[T]",
+      "url": "https://vnforest.gov.vn/wp-content/uploads/2026/04/E-Appendices-2026-03-05.pdf"
+    },
+    {
+      "id": "T",
+      "type": "technical_source",
+      "label": "[T]",
+      "url": "https://www.cms.int/sites/default/files/uploads/revised-appendices_cop14_e.pdf"
+    },
+    {
+      "id": "T",
+      "type": "technical_source",
+      "label": "[T]",
+      "url": "https://datazone.birdlife.org/species/factsheet/island-canary-serinus-canaria"
+    }
+  ],
+  "context_evidence_audit": {
+    "review_date": "2026-12-17",
+    "categories_present": [
+      "O",
+      "T"
+    ],
+    "no_forced_references": true,
+    "no_route_inference": true,
+    "trade_not_proven": false,
+    "deduplication": "Directed review of 1,891-entry manifest, May 2026 Brazilian cases and adjacent-window identifiers; no matching incident identified. Not full semantic audit of all historic records.",
+    "source_case_notes": "Revisão 2026-12-17; Não atribuir 20 ao total de aves silvestres ou a canário-da-terra; canário-belga doméstico não é fauna silvestre contabilizável. Não atualizar canônico sem autorização."
+  },
+  "reported_mixed_count": 20,
+  "title_pt": "Fiscalização flagra venda clandestina de pássaros na Feira da Tijuca",
+  "location_label_pt": "Feira da Tijuca, Rio de Janeiro (RJ)",
+  "fauna_label_pt": "Aves nativas e domésticas",
+  "taxon_text_pt": "Canário-da-terra (cf. Sicalis flaveola), canário-belga doméstico e outras aves não identificadas",
+  "modal_label_pt": "Oferta/venda em feira",
+  "quantity_label_pt": "20 pássaros no lote misto; total silvestre não determinado",
+  "quantity_note_pt": "20 pássaros no lote misto; total silvestre não determinado. O lote total contém aves domésticas; número de aves nativas desconhecido. O total de 20 não é contabilizado como aves silvestres. Registro informativo, excluído dos totais por limites da evidência ou da contagem.",
+  "geographic_note_pt": "Referência aproximada do município, não posição exata da ocorrência; sem rota documentada.",
+  "route_audit_note_pt": "Referência aproximada do município, não posição exata da ocorrência; sem rota documentada.",
+  "card_text_pt": "Fiscalização flagra venda clandestina de pássaros na Feira da Tijuca. 20 pássaros no lote misto; total silvestre não determinado.",
+  "context_pt": "[O] Fiscalização identificou venda irregular de pássaros em feira urbana, incluindo aves nativas e canários domésticos; três pessoas conduzidas e 20 animais recolhidos. A oferta de aves de canto em mercados é padrão conhecido de comércio ilegal, mas o caso não confirma procedência silvestre de cada exemplar. Separar oferta comprovada, número de animais mistos e status de cada táxon; fila de compradores/rotas não divulgada. O lote total contém aves domésticas; número de aves nativas desconhecido. O total de 20 não é contabilizado como aves silvestres. Registro informativo, excluído dos totais por limites da evidência ou da contagem. Referência aproximada do município, não posição exata da ocorrência; sem rota documentada.",
+  "references_text_pt": "[O] https://ordempublica.prefeitura.rio/noticias/agentes-da-seop-subprefeitura-da-tijuca-e-comando-de-policia-ambiental-da-pm-resgatam-passaros-vendidos-clandestinamente-em-feira-da-tijuca/ ; [O] https://odia.ig.com.br/rio-de-janeiro/2026/05/amp/7255984-operacao-resulta-no-resgate-de-20-passaros-colocados-para-venda-clandestina-em-feira-na-tijuca.html ; [T] https://datazone.birdlife.org/species/factsheet/saffron-finch-sicalis-flaveola ; [T] https://vnforest.gov.vn/wp-content/uploads/2026/04/E-Appendices-2026-03-05.pdf ; [T] https://www.cms.int/sites/default/files/uploads/revised-appendices_cop14_e.pdf ; [T] https://datazone.birdlife.org/species/factsheet/island-canary-serinus-canaria",
+  "title_en": "Inspectors detect illicit bird sales at Tijuca market",
+  "location_label_en": "Tijuca market, Rio de Janeiro (RJ)",
+  "fauna_label_en": "Native and domestic birds",
+  "taxon_text_en": "Saffron finch (cf. Sicalis flaveola), domestic canary and unidentified birds",
+  "modal_label_en": "Market offer/sale",
+  "quantity_label_en": "20 birds in mixed lot; wild bird total undetermined",
+  "quantity_note_en": "20 birds in mixed lot; wild bird total undetermined. The lot includes domestic birds; native count is unknown. The total of 20 is not counted as wild birds. Informational record excluded from totals due to evidence or count limitations.",
+  "geographic_note_en": "Approximate municipal reference, not exact incident position; no documented route.",
+  "route_audit_note_en": "Approximate municipal reference, not exact incident position; no documented route.",
+  "card_text_en": "Inspectors detect illicit bird sales at Tijuca market. 20 birds in mixed lot; wild bird total undetermined.",
+  "context_en": "[O] Inspectors identified unlawful bird sales in an urban fair, including native and domestic canaries; three people were taken to police and 20 birds recovered. Songbird sales at markets are a known pattern of wildlife trade, but wild origin is not established for each specimen. Distinguish observed sale, mixed animal count and taxon status; buyers and routes are not disclosed. The lot includes domestic birds; native count is unknown. The total of 20 is not counted as wild birds. Informational record excluded from totals due to evidence or count limitations. Approximate municipal reference, not exact incident position; no documented route.",
+  "references_text_en": "[O] https://ordempublica.prefeitura.rio/noticias/agentes-da-seop-subprefeitura-da-tijuca-e-comando-de-policia-ambiental-da-pm-resgatam-passaros-vendidos-clandestinamente-em-feira-da-tijuca/ ; [O] https://odia.ig.com.br/rio-de-janeiro/2026/05/amp/7255984-operacao-resulta-no-resgate-de-20-passaros-colocados-para-venda-clandestina-em-feira-na-tijuca.html ; [T] https://datazone.birdlife.org/species/factsheet/saffron-finch-sicalis-flaveola ; [T] https://vnforest.gov.vn/wp-content/uploads/2026/04/E-Appendices-2026-03-05.pdf ; [T] https://www.cms.int/sites/default/files/uploads/revised-appendices_cop14_e.pdf ; [T] https://datazone.birdlife.org/species/factsheet/island-canary-serinus-canaria",
+  "title_es": "Fiscalización detecta venta clandestina de aves en la feria de Tijuca",
+  "location_label_es": "Feria de Tijuca, Río de Janeiro (RJ)",
+  "fauna_label_es": "Aves nativas y domésticas",
+  "taxon_text_es": "Canario de tejado (cf. Sicalis flaveola), canario doméstico y otras aves no identificadas",
+  "modal_label_es": "Oferta/venta en feria",
+  "quantity_label_es": "20 aves en lote mixto; total silvestre indeterminado",
+  "quantity_note_es": "20 aves en lote mixto; total silvestre indeterminado. El lote incluye aves domésticas; número de aves nativas desconocido. El total de 20 no se cuenta como fauna silvestre. Registro informativo excluido de los totales por limitaciones de evidencia o conteo.",
+  "geographic_note_es": "Referencia municipal aproximada, no posición exacta del hecho; sin ruta documentada.",
+  "route_audit_note_es": "Referencia municipal aproximada, no posición exacta del hecho; sin ruta documentada.",
+  "card_text_es": "Fiscalización detecta venta clandestina de aves en la feria de Tijuca. 20 aves en lote mixto; total silvestre indeterminado.",
+  "context_es": "[O] La fiscalización identificó venta irregular de aves en una feria urbana, incluidos canarios nativos y domésticos; tres personas fueron conducidas y 20 aves recuperadas. La venta de aves canoras en mercados es un patrón conocido, pero no se acreditó origen silvestre individual. Distinguir oferta observada, total mixto y categorías por taxón; sin compradores ni rutas publicados. El lote incluye aves domésticas; número de aves nativas desconocido. El total de 20 no se cuenta como fauna silvestre. Registro informativo excluido de los totales por limitaciones de evidencia o conteo. Referencia municipal aproximada, no posición exacta del hecho; sin ruta documentada.",
+  "references_text_es": "[O] https://ordempublica.prefeitura.rio/noticias/agentes-da-seop-subprefeitura-da-tijuca-e-comando-de-policia-ambiental-da-pm-resgatam-passaros-vendidos-clandestinamente-em-feira-da-tijuca/ ; [O] https://odia.ig.com.br/rio-de-janeiro/2026/05/amp/7255984-operacao-resulta-no-resgate-de-20-passaros-colocados-para-venda-clandestina-em-feira-na-tijuca.html ; [T] https://datazone.birdlife.org/species/factsheet/saffron-finch-sicalis-flaveola ; [T] https://vnforest.gov.vn/wp-content/uploads/2026/04/E-Appendices-2026-03-05.pdf ; [T] https://www.cms.int/sites/default/files/uploads/revised-appendices_cop14_e.pdf ; [T] https://datazone.birdlife.org/species/factsheet/island-canary-serinus-canaria"
+}
