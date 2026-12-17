@@ -2,7 +2,7 @@
   "store_schema": 1,
   "source_file": "cases.json",
   "source_sha256": "a55bb9b4069ee6071a859cc47f4ee410a4c8325eac53ba5937b24af433f1d349",
-  "record_count": 1891,
+  "record_count": 1910,
   "top_level": "object",
   "records_key": "cases",
   "passthrough": {
@@ -2431,7 +2431,26 @@
     "2026/12/tgh-20261210-es-tenerife-23-wild-birds.json",
     "2026/12/tgh-20261212-mx-cdmx-82-parcel-turtles.json",
     "2026/12/tgh-20261213-co-chigorodo-felid-skin.json",
-    "2026/12/tgh-20261215-in-delhi-78-live-turtles-cbi.json"
+    "2026/12/tgh-20261215-in-delhi-78-live-turtles-cbi.json",
+    "2026/05/tg-h-20260503-br-pr-tijucas-saltator.json",
+    "2026/05/tg-h-eleg-20260503-br-al-maceio-passarolivre.json",
+    "2026/05/tg-h-eleg-20260503-br-pe-serratalhada.json",
+    "2026/05/tg-h-eleg-20260506-br-rn-canguaretama.json",
+    "2026/05/tg-h-eleg-20260506-br-rn-goianinha.json",
+    "2026/05/tg-h-eleg-20260509-br-am-iranduba-anhanga2.json",
+    "2026/05/tg-h-eleg-20260510-br-ba-vitoriaconquista.json",
+    "2026/05/tg-h-eleg-20260512-br-ba-ninhofalcao.json",
+    "2026/05/tg-h-eleg-20260516-br-ba-alagoinhas.json",
+    "2026/05/tg-h-eleg-20260516-br-ba-feirasantana.json",
+    "2026/05/tg-h-eleg-20260520-br-sp-americana-pescado.json",
+    "2026/05/tg-h-eleg-20260522-br-ce-itaitinga.json",
+    "2026/05/tg-h-eleg-20260523-br-se-itabaiana.json",
+    "2026/05/tg-h-eleg-20260524-br-rj-tijuca-feira.json",
+    "2026/05/tg-h-eleg-20260524-br-to-palmas-aureny1.json",
+    "2026/05/tg-h-eleg-20260524-br-to-palmas-taquari.json",
+    "2026/05/tg-h-eleg-20260525-br-pi-teresina.json",
+    "2026/05/tg-h-eleg-20260526-br-mg-riocasca.json",
+    "2026/05/tg-h-inv-20260501-br-sp-rj-guarulhos-mico.json"
   ],
-  "compiled_sha256": "4c77aeeec556d827d6369dccdc5fe89923cf664cc28985cbbd6574e005118e96"
+  "compiled_sha256": "bfa4c5a80c749754aa508337384668dfd0771969ebae036b8b8eb48b4f728bd7"
 }
