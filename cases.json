@@ -1,6 +1,6 @@
 {
   "schema_version": "1.2",
-  "migration_status": "LIVE_GITHUB_DATA_1913_CASES",
+  "migration_status": "LIVE_GITHUB_DATA_1927_CASES",
   "source_site": {
     "name": "Observatório Global de Tráfico de Animais",
     "live_url": "https://wildlife-trafficking-dashboard.wcs-associa-6434.chatgpt.site",
@@ -10,7 +10,7 @@
   },
   "extracted_from_site_projection_at": "2026-09-22T00:00:00Z",
   "warning": "All 376 records use validated/source-reconciled case structures. PT/EN/ES fields, geodata, structured quantities and route safeguards are maintained. The 2026 sparse-country North Africa/Horn/Levant batch was ingested after full-base deduplication; source quantity discrepancies are preserved explicitly and routes are only rendered where documentary evidence supports them.",
-  "count": 1913,
+  "count": 1927,
   "reconstructed_at": "2026-09-22T08:12:00Z",
   "reconstruction_batches": [
     {
@@ -368,7 +368,7 @@
     "aggregate_flags_reviewed": true,
     "structured_quantities": true,
     "image_source_linkage_new_batch": true,
-    "updated_at": "2026-12-17T17:44:26Z",
+    "updated_at": "2026-12-18T18:31:43Z",
     "latest_ingestion_audit": "audits/2026-10-10-resume-59fd17b.json",
     "note": "Historical audit coverage remains 383 records; the linked latest ingestion audit covers the 28 additions, duplicate merge, date correction and whole-feed structural/UI validation.",
     "last_full_audit_at": "2026-10-10T11:32:58Z"
@@ -532,8 +532,8 @@
       "added_at": "2026-10-10T11:32:58Z"
     }
   ],
-  "updated_at": "2026-12-17T17:44:26Z",
-  "feed_updated_at": "2026-12-17T17:44:26Z",
+  "updated_at": "2026-12-18T18:31:43Z",
+  "feed_updated_at": "2026-12-18T18:31:43Z",
   "cases": [
     {
       "id": "2026-09-13__malkangiri-odisha",
@@ -168953,6 +168953,2468 @@
       "references_text_es": "[O] https://www.shorouknews.com/news/view.aspx?cdate=12122026&id=967c12f7-92f5-4945-b69c-3d40ad63b5e5 ; [O] https://www.egypttelegraph.com/news/305428 ; [T] https://cites.org/eng/app/appendices.php?gtranslate=ru ; [T] https://www.cms.int/sites/default/files/basic_page_documents/revised-appendices_cop15_e.pdf",
       "occurred_at": null,
       "occurred_at_precision": "unknown"
+    },
+    {
+      "id": "tgh-20260501-br-varzea-grande-465kg-fish",
+      "tgh_record_id": "TG-H-20260501-BR-MT-VARZEAGRANDE-465KG-001",
+      "status": "VALIDATED",
+      "country": "Brasil",
+      "country_code": "BR",
+      "region": "Américas",
+      "event_date": "2026-05-01",
+      "event_end_date": null,
+      "event_date_precision": "day",
+      "publication_date": "2026-05-02",
+      "publication_date_precision": "day",
+      "date_role": "event_confirmed_publication_separate",
+      "coordinates": {
+        "lat": -15.64667,
+        "lon": -56.1325
+      },
+      "coordinate_precision": "locality_generalized",
+      "georeference_method": "documented_locality_reference",
+      "georeference_source": "https://www.geonames.org/3445451/varzea-grande.html",
+      "is_exact_seizure_position": false,
+      "fauna_groups_aggregated": [
+        "Peixes"
+      ],
+      "modal_primary": "Rodoviário — transporte de pescado",
+      "quantity_count": null,
+      "quantity_kind": "product_mass_kg",
+      "quantity_qualifier": "exact",
+      "quantity_by_group": {},
+      "quantity_unassigned": 0,
+      "aggregate_operation": false,
+      "exclude_from_totals": true,
+      "trafficking_evidence_level": "DOCUMENTED_IRREGULAR_TRANSPORT_TRADE_UNCONFIRMED",
+      "route_audit_status": "NO_GEOGRAPHIC_ROUTE_DOCUMENTED",
+      "source_label": "noticiaexata.com.br",
+      "source_url": "https://noticiaexata.com.br/policia/policia-militar-ambiental-apreende-quase-465-kg-de-pescado-irregular-e-recupera-veiculo-com-registro-de-roubo/",
+      "taxon_text": "Pintado, jaú, cachara, corimba, pacu e piranha",
+      "localization_schema_version": 1,
+      "case_context_status": "PT_EN_ES_OSINT_REVIEWED",
+      "source_reconciliation_status": "TG_H_PUBLICATION_AUDIT_2026_12_18",
+      "ingestion_batch": "TG-H-2026-12-18-GLOBAL-USER-PUBLICATION-APPROVED",
+      "image_url": null,
+      "image_source_url": null,
+      "image_status": "NOT_VALIDATED",
+      "species_conservation_review": {
+        "review_date": "2026-12-18",
+        "records": [
+          {
+            "id": "TG-H-20260501-BR-MT-VARZEAGRANDE-465KG-001",
+            "taxon": "Pintado — Pseudoplatystoma corruscans",
+            "quantity": "51 peças; 397,26 kg",
+            "identification": "Hipótese pelo nome popular e contexto regional, não laudo",
+            "iucn": "NT global (2020)",
+            "iucn_source": "https://www.fishbase.se/Fieldguide/FieldGuideSummary.php?c_code=032&genusname=Pseudoplatystoma&speciesname=corruscans",
+            "cites": "Não listado",
+            "cites_source": "https://eur-lex.europa.eu/eli/reg/2026/1383/oj/eng/pdf",
+            "cms": "Não listado em maio; II desde 27/06/2026",
+            "cms_source": "https://www.cms.int/sites/default/files/uploads/revised-appendices_cop14_e.pdf ; https://www.cms.int/sites/default/files/basic_page_documents/revised-appendices_cop15_e.pdf",
+            "caveats": "Não retroagir CMS; identificação vernacular. "
+          },
+          {
+            "id": "TG-H-20260501-BR-MT-VARZEAGRANDE-465KG-001",
+            "taxon": "Jaú — Zungaro jahu",
+            "quantity": "5 peças; 47,52 kg",
+            "identification": "Hipótese pelo nome popular e contexto regional, não laudo",
+            "iucn": "NT global",
+            "iucn_source": "https://www.fishbase.se/Fieldguide/FieldGuideSummary.php?c_code=076&genusname=Zungaro&speciesname=jahu",
+            "cites": "Não listado",
+            "cites_source": "https://eur-lex.europa.eu/eli/reg/2026/1383/oj/eng/pdf",
+            "cms": "Não listado em maio",
+            "cms_source": "https://www.cms.int/sites/default/files/uploads/revised-appendices_cop14_e.pdf",
+            "caveats": "Pode referir-se a Z. zungaro em outra bacia; origem não comprovada. "
+          },
+          {
+            "id": "TG-H-20260501-BR-MT-VARZEAGRANDE-465KG-001",
+            "taxon": "Cachara — Pseudoplatystoma reticulatum",
+            "quantity": "3 peças; 14,93 kg",
+            "identification": "Hipótese pelo nome popular e contexto regional, não laudo",
+            "iucn": "LC global (2020)",
+            "iucn_source": "https://fishbase.org/FieldGuide/FieldGuideSummary.php?GenusName=Pseudoplatystoma&SpeciesName=reticulatum&print=&sps=",
+            "cites": "Não listado",
+            "cites_source": "https://eur-lex.europa.eu/eli/reg/2026/1383/oj/eng/pdf",
+            "cms": "Não listado em maio",
+            "cms_source": "https://www.cms.int/sites/default/files/uploads/revised-appendices_cop14_e.pdf",
+            "caveats": "Hipótese regional; sem laudo. "
+          },
+          {
+            "id": "TG-H-20260501-BR-MT-VARZEAGRANDE-465KG-001",
+            "taxon": "Corimba — Prochilodus lineatus",
+            "quantity": "6 peças; 3,29 kg",
+            "identification": "Hipótese pelo nome popular e contexto regional, não laudo",
+            "iucn": "LC global (2020)",
+            "iucn_source": "https://www.fishbase.net.br/FieldGuide/FieldGuideSummary.php?GenusName=Prochilodus&SpeciesName=lineatus&pda=1&sps=",
+            "cites": "Não listado",
+            "cites_source": "https://eur-lex.europa.eu/eli/reg/2026/1383/oj/eng/pdf",
+            "cms": "Não listado em maio",
+            "cms_source": "https://www.cms.int/sites/default/files/uploads/revised-appendices_cop14_e.pdf",
+            "caveats": "Nome popular variável conforme bacia; confirmar. "
+          },
+          {
+            "id": "TG-H-20260501-BR-MT-VARZEAGRANDE-465KG-001",
+            "taxon": "Pacu — Piaractus mesopotamicus",
+            "quantity": "1 peça; peso não informado",
+            "identification": "Hipótese pelo nome popular e contexto regional, não laudo",
+            "iucn": "NT global (2020)",
+            "iucn_source": "https://www.fishbase.se/FieldGuide/FieldGuideSummary.php?c_code=076&genusname=Piaractus&speciesname=mesopotamicus",
+            "cites": "Não listado",
+            "cites_source": "https://eur-lex.europa.eu/eli/reg/2026/1383/oj/eng/pdf",
+            "cms": "Não listado em maio",
+            "cms_source": "https://www.cms.int/sites/default/files/uploads/revised-appendices_cop14_e.pdf",
+            "caveats": "Nome popular não é diagnóstico. "
+          },
+          {
+            "id": "TG-H-20260501-BR-MT-VARZEAGRANDE-465KG-001",
+            "taxon": "Piranha — indet.",
+            "quantity": "1 peça; 0,36 kg",
+            "identification": "Identificação insuficiente / nome vernacular",
+            "iucn": "Indeterminado",
+            "iucn_source": null,
+            "cites": "Indeterminado",
+            "cites_source": null,
+            "cms": "Indeterminado",
+            "cms_source": null,
+            "caveats": "Sem extrapolar espécie ou quantidade. "
+          }
+        ],
+        "policy": "Conservation statuses retain uncertainty and use the listing effective at the event date. No conversion of mass to animals."
+      },
+      "context_references": [
+        {
+          "id": "O",
+          "type": "case_source",
+          "label": "[O]",
+          "url": "https://noticiaexata.com.br/policia/policia-militar-ambiental-apreende-quase-465-kg-de-pescado-irregular-e-recupera-veiculo-com-registro-de-roubo/"
+        },
+        {
+          "id": "O",
+          "type": "case_source",
+          "label": "[O]",
+          "url": "https://www.olhardireto.com.br/noticias/policia-militar-apreende-465-quilos-de-pescado-ilegal-e-prende-homem-em-varzea-grande"
+        },
+        {
+          "id": "O",
+          "type": "case_source",
+          "label": "[O]",
+          "url": "https://www.vgnoticias.com.br/policia/homem-e-preso-com-cerca-de-465-kg-de-peixe-ilegal-em-vg/145775"
+        },
+        {
+          "id": "T",
+          "type": "technical_reference",
+          "label": "[T]",
+          "url": "https://sema.mt.gov.br/site/index.php/pesca/category/497-pesca-profissional"
+        },
+        {
+          "id": "T",
+          "type": "technical_reference",
+          "label": "[T]",
+          "url": "https://www.cms.int/sites/default/files/document/2026-03/cms_cop15_inf.30.2.17_additional-information_spotted%20sorubim.pdf#page=1"
+        },
+        {
+          "id": "T",
+          "type": "technical_reference",
+          "label": "[T]",
+          "url": "https://sema.mt.gov.br/site/phocadownload/CEPESCA/Lei%20da%20PESCA%209096_2009%20e%20suas%20alteraoes.pdf#page=15"
+        },
+        {
+          "id": "T",
+          "type": "technical_reference",
+          "label": "[T]",
+          "url": "https://www.cms.int/sites/default/files/uploads/revised-appendices_cop14_e.pdf"
+        },
+        {
+          "id": "T",
+          "type": "technical_reference",
+          "label": "[T]",
+          "url": "https://www.cms.int/sites/default/files/basic_page_documents/revised-appendices_cop15_e.pdf"
+        },
+        {
+          "id": "T",
+          "type": "technical_reference",
+          "label": "[T]",
+          "url": "https://eur-lex.europa.eu/eli/reg/2026/1383/oj/eng/pdf"
+        },
+        {
+          "id": "T",
+          "type": "technical_reference",
+          "label": "[T]",
+          "url": "https://www.fishbase.se/Fieldguide/FieldGuideSummary.php?c_code=032&genusname=Pseudoplatystoma&speciesname=corruscans"
+        },
+        {
+          "id": "T",
+          "type": "technical_reference",
+          "label": "[T]",
+          "url": "https://www.fishbase.se/Fieldguide/FieldGuideSummary.php?c_code=076&genusname=Zungaro&speciesname=jahu"
+        },
+        {
+          "id": "T",
+          "type": "technical_reference",
+          "label": "[T]",
+          "url": "https://fishbase.org/FieldGuide/FieldGuideSummary.php?GenusName=Pseudoplatystoma&SpeciesName=reticulatum&print=&sps="
+        },
+        {
+          "id": "T",
+          "type": "technical_reference",
+          "label": "[T]",
+          "url": "https://www.fishbase.net.br/FieldGuide/FieldGuideSummary.php?GenusName=Prochilodus&SpeciesName=lineatus&pda=1&sps="
+        },
+        {
+          "id": "T",
+          "type": "technical_reference",
+          "label": "[T]",
+          "url": "https://www.fishbase.se/FieldGuide/FieldGuideSummary.php?c_code=076&genusname=Piaractus&speciesname=mesopotamicus"
+        }
+      ],
+      "context_evidence_audit": {
+        "review_date": "2026-12-18",
+        "categories_present": [
+          "O",
+          "T"
+        ],
+        "no_forced_references": true,
+        "no_route_inference": true,
+        "trade_not_proven": true,
+        "source_case_notes": "Fontes locais convergentes, base policial comum; não inferir rede/comércio nem origem. Peças ≠ indivíduos. IUCN por hipótese taxonômica.",
+        "deduplication": "Canonical manifest (1913 records) and relevant monthly directory lists compared; similar localities/distinct dates checked. Not full semantic audit."
+      },
+      "quantity_mass_kg": 464.98,
+      "quantity_mass_qualifier": "exact",
+      "quantity_components": [
+        {
+          "taxon": "pintado",
+          "pieces": 51,
+          "mass_kg": 397.26
+        },
+        {
+          "taxon": "jaú",
+          "pieces": 5,
+          "mass_kg": 47.52
+        },
+        {
+          "taxon": "cachara",
+          "pieces": 3,
+          "mass_kg": 14.93
+        },
+        {
+          "taxon": "corimba",
+          "pieces": 6,
+          "mass_kg": 3.29
+        },
+        {
+          "taxon": "pacu",
+          "pieces": 1
+        },
+        {
+          "taxon": "piranha",
+          "pieces": 1,
+          "mass_kg": 0.36
+        }
+      ],
+      "title_pt": "Polícia apreende 464,98 kg de pescado transportado irregularmente em Várzea Grande",
+      "location_label_pt": "Várzea Grande",
+      "fauna_label_pt": "Peixes",
+      "taxon_text_pt": "Pintado, jaú, cachara, corimba, pacu e piranha",
+      "modal_label_pt": "Rodoviário — transporte de pescado",
+      "quantity_label_pt": "464,98 kg de pescado",
+      "quantity_note_pt": "67 peças, não indivíduos; massas por espécie incompletas; venda não demonstrada. Registro informativo, fora dos totais confirmados.",
+      "geographic_note_pt": "Referência aproximada da localidade documentada, não posição exata da apreensão.",
+      "card_text_pt": "Polícia apreende 464,98 kg de pescado transportado irregularmente em Várzea Grande. 67 peças, não indivíduos; massas por espécie incompletas; venda não demonstrada.",
+      "context_pt": "[O] Fiscalização da PM Ambiental apreendeu 464,98 kg de pescado irregular e deteve um homem; a imprensa local relata veículo roubado e placa adulterada. A escala e o transporte são indícios de circulação; nenhuma venda ou destino comprovados. [T] Restrições estaduais de transporte/armazenamento de grupos de peixes (SEMA-MT); lista regulatória não equivale à ameaça global. Documento científico/institucional da CMS CoP15 contextualiza migração do pintado e pressões sobre populações; sua entrada no Ap. II somente em 27/06/2026, não vigente na data. [T] Pintado P. corruscans NT, jaú Z. jahu NT e pacu P. mesopotamicus NT são hipóteses taxonômicas, cachara P. reticulatum LC, corimba P. lineatus LC; piranha indeterminada. Sem rota.",
+      "route_audit_note_pt": "Nenhuma rota de tráfico confirmada.",
+      "references_text_pt": "[O] https://noticiaexata.com.br/policia/policia-militar-ambiental-apreende-quase-465-kg-de-pescado-irregular-e-recupera-veiculo-com-registro-de-roubo/ ; [O] https://www.olhardireto.com.br/noticias/policia-militar-apreende-465-quilos-de-pescado-ilegal-e-prende-homem-em-varzea-grande ; [O] https://www.vgnoticias.com.br/policia/homem-e-preso-com-cerca-de-465-kg-de-peixe-ilegal-em-vg/145775 ; [T] https://sema.mt.gov.br/site/index.php/pesca/category/497-pesca-profissional ; [T] https://www.cms.int/sites/default/files/document/2026-03/cms_cop15_inf.30.2.17_additional-information_spotted%20sorubim.pdf#page=1 ; [T] https://sema.mt.gov.br/site/phocadownload/CEPESCA/Lei%20da%20PESCA%209096_2009%20e%20suas%20alteraoes.pdf#page=15 ; [T] https://www.cms.int/sites/default/files/uploads/revised-appendices_cop14_e.pdf ; [T] https://www.cms.int/sites/default/files/basic_page_documents/revised-appendices_cop15_e.pdf ; [T] https://eur-lex.europa.eu/eli/reg/2026/1383/oj/eng/pdf ; [T] https://www.fishbase.se/Fieldguide/FieldGuideSummary.php?c_code=032&genusname=Pseudoplatystoma&speciesname=corruscans ; [T] https://www.fishbase.se/Fieldguide/FieldGuideSummary.php?c_code=076&genusname=Zungaro&speciesname=jahu ; [T] https://fishbase.org/FieldGuide/FieldGuideSummary.php?GenusName=Pseudoplatystoma&SpeciesName=reticulatum&print=&sps= ; [T] https://www.fishbase.net.br/FieldGuide/FieldGuideSummary.php?GenusName=Prochilodus&SpeciesName=lineatus&pda=1&sps= ; [T] https://www.fishbase.se/FieldGuide/FieldGuideSummary.php?c_code=076&genusname=Piaractus&speciesname=mesopotamicus",
+      "title_en": "Police seize 464.98 kg of illegally transported fish in Várzea Grande",
+      "location_label_en": "Várzea Grande, Mato Grosso",
+      "fauna_label_en": "Fish",
+      "taxon_text_en": "Pintado, jaú, cachara, corimba, pacu and piranha; vernacular names",
+      "modal_label_en": "Unlawful road transport",
+      "quantity_label_en": "464.98 kg of fish",
+      "quantity_note_en": "67 pieces, not individuals; incomplete weights; sale unproven. Informational record, excluded from confirmed totals.",
+      "geographic_note_en": "Approximate reference for reported locality, not exact seizure position.",
+      "card_text_en": "Police seize 464.98 kg of illegally transported fish in Várzea Grande. 67 pieces, not individuals; incomplete weights; sale unproven.",
+      "context_en": "[O] Environmental police seized 464.98 kg of unlawfully transported fish and detained one man; local press reports a stolen vehicle with altered plates. Scale and transport indicate possible circulation, not proven sale or destination. [T] State restrictions on fish transport/storage and CMS CoP15 scientific information contextualize pressure on migratory spotted sorubim; its Appendix II listing only took effect 27 June 2026, not in May. [T] Probable P. corruscans, Z. jahu and P. mesopotamicus NT, P. reticulatum and P. lineatus LC; piranha unresolved. No route.",
+      "route_audit_note_en": "No confirmed trafficking route.",
+      "references_text_en": "[O] https://noticiaexata.com.br/policia/policia-militar-ambiental-apreende-quase-465-kg-de-pescado-irregular-e-recupera-veiculo-com-registro-de-roubo/ ; [O] https://www.olhardireto.com.br/noticias/policia-militar-apreende-465-quilos-de-pescado-ilegal-e-prende-homem-em-varzea-grande ; [O] https://www.vgnoticias.com.br/policia/homem-e-preso-com-cerca-de-465-kg-de-peixe-ilegal-em-vg/145775 ; [T] https://sema.mt.gov.br/site/index.php/pesca/category/497-pesca-profissional ; [T] https://www.cms.int/sites/default/files/document/2026-03/cms_cop15_inf.30.2.17_additional-information_spotted%20sorubim.pdf#page=1 ; [T] https://sema.mt.gov.br/site/phocadownload/CEPESCA/Lei%20da%20PESCA%209096_2009%20e%20suas%20alteraoes.pdf#page=15 ; [T] https://www.cms.int/sites/default/files/uploads/revised-appendices_cop14_e.pdf ; [T] https://www.cms.int/sites/default/files/basic_page_documents/revised-appendices_cop15_e.pdf ; [T] https://eur-lex.europa.eu/eli/reg/2026/1383/oj/eng/pdf ; [T] https://www.fishbase.se/Fieldguide/FieldGuideSummary.php?c_code=032&genusname=Pseudoplatystoma&speciesname=corruscans ; [T] https://www.fishbase.se/Fieldguide/FieldGuideSummary.php?c_code=076&genusname=Zungaro&speciesname=jahu ; [T] https://fishbase.org/FieldGuide/FieldGuideSummary.php?GenusName=Pseudoplatystoma&SpeciesName=reticulatum&print=&sps= ; [T] https://www.fishbase.net.br/FieldGuide/FieldGuideSummary.php?GenusName=Prochilodus&SpeciesName=lineatus&pda=1&sps= ; [T] https://www.fishbase.se/FieldGuide/FieldGuideSummary.php?c_code=076&genusname=Piaractus&speciesname=mesopotamicus",
+      "title_es": "Policía decomisa 464,98 kg de pescado transportado irregularmente en Várzea Grande",
+      "location_label_es": "Várzea Grande, Mato Grosso",
+      "fauna_label_es": "Peces",
+      "taxon_text_es": "Pintado, jaú, cachara, corimba, pacú y piraña; nombres vernáculos",
+      "modal_label_es": "Transporte terrestre irregular",
+      "quantity_label_es": "464,98 kg de pescado",
+      "quantity_note_es": "67 piezas, no individuos; pesos incompletos; venta no probada. Registro informativo, excluido de los totales confirmados.",
+      "geographic_note_es": "Referencia aproximada de localidad documentada, no posición exacta del decomiso.",
+      "card_text_es": "Policía decomisa 464,98 kg de pescado transportado irregularmente en Várzea Grande. 67 piezas, no individuos; pesos incompletos; venta no probada.",
+      "context_es": "[O] Policía ambiental incautó 464,98 kg de pescado transportado irregularmente y detuvo a un hombre; prensa local informa vehículo robado y placa alterada. Escala y transporte indican posible circulación, no venta ni destino demostrado. [T] Restricciones estatales al transporte/almacenamiento y documento científico de CMS CoP15 contextualizan presiones sobre pintado migratorio; Apéndice II solo vigente desde 27/06/2026, no en mayo. [T] Probables P. corruscans, Z. jahu, P. mesopotamicus NT, P. reticulatum y P. lineatus LC; piraña indeterminada. Sin ruta.",
+      "route_audit_note_es": "Ninguna ruta de tráfico confirmada.",
+      "references_text_es": "[O] https://noticiaexata.com.br/policia/policia-militar-ambiental-apreende-quase-465-kg-de-pescado-irregular-e-recupera-veiculo-com-registro-de-roubo/ ; [O] https://www.olhardireto.com.br/noticias/policia-militar-apreende-465-quilos-de-pescado-ilegal-e-prende-homem-em-varzea-grande ; [O] https://www.vgnoticias.com.br/policia/homem-e-preso-com-cerca-de-465-kg-de-peixe-ilegal-em-vg/145775 ; [T] https://sema.mt.gov.br/site/index.php/pesca/category/497-pesca-profissional ; [T] https://www.cms.int/sites/default/files/document/2026-03/cms_cop15_inf.30.2.17_additional-information_spotted%20sorubim.pdf#page=1 ; [T] https://sema.mt.gov.br/site/phocadownload/CEPESCA/Lei%20da%20PESCA%209096_2009%20e%20suas%20alteraoes.pdf#page=15 ; [T] https://www.cms.int/sites/default/files/uploads/revised-appendices_cop14_e.pdf ; [T] https://www.cms.int/sites/default/files/basic_page_documents/revised-appendices_cop15_e.pdf ; [T] https://eur-lex.europa.eu/eli/reg/2026/1383/oj/eng/pdf ; [T] https://www.fishbase.se/Fieldguide/FieldGuideSummary.php?c_code=032&genusname=Pseudoplatystoma&speciesname=corruscans ; [T] https://www.fishbase.se/Fieldguide/FieldGuideSummary.php?c_code=076&genusname=Zungaro&speciesname=jahu ; [T] https://fishbase.org/FieldGuide/FieldGuideSummary.php?GenusName=Pseudoplatystoma&SpeciesName=reticulatum&print=&sps= ; [T] https://www.fishbase.net.br/FieldGuide/FieldGuideSummary.php?GenusName=Prochilodus&SpeciesName=lineatus&pda=1&sps= ; [T] https://www.fishbase.se/FieldGuide/FieldGuideSummary.php?c_code=076&genusname=Piaractus&speciesname=mesopotamicus",
+      "occurred_at": "2026-05-01T00:00:00Z",
+      "occurred_at_precision": "day"
+    },
+    {
+      "id": "tgh-20260505-br-nova-xavantina-25-songbirds",
+      "tgh_record_id": "TG-H-20260505-BR-MT-NOVAXAVANTINA-25AVES-001",
+      "status": "VALIDATED",
+      "country": "Brasil",
+      "country_code": "BR",
+      "region": "Américas",
+      "event_date": "2026-05-05",
+      "event_end_date": null,
+      "event_date_precision": "day",
+      "publication_date": "2026-05-06",
+      "publication_date_precision": "day",
+      "date_role": "event_confirmed_publication_separate",
+      "coordinates": {
+        "lat": -14.69753,
+        "lon": -52.34921
+      },
+      "coordinate_precision": "locality_generalized",
+      "georeference_method": "documented_locality_reference",
+      "georeference_source": "https://geoftp.ibge.gov.br/informacoes_sobre_posicionamento_geodesico/rbmc/relatorio/Descritivo_MTNX.pdf#page=1",
+      "is_exact_seizure_position": false,
+      "fauna_groups_aggregated": [
+        "Aves"
+      ],
+      "modal_primary": "Cativeiro irregular; suspeita de fraude documental",
+      "quantity_count": 25,
+      "quantity_kind": "animals",
+      "quantity_qualifier": "exact",
+      "quantity_by_group": {
+        "Aves": 25
+      },
+      "quantity_unassigned": 0,
+      "aggregate_operation": false,
+      "exclude_from_totals": true,
+      "trafficking_evidence_level": "SUSPECTED_DOCUMENT_FRAUD_TRADE_UNCONFIRMED",
+      "route_audit_status": "NO_GEOGRAPHIC_ROUTE_DOCUMENTED",
+      "source_label": "www.pm.mt.gov.br",
+      "source_url": "https://www.pm.mt.gov.br/web/pjc/w/pol%C3%ADcia-civil-apreende-25-aves-silvestres-em-opera%C3%A7%C3%A3o-contra-o-tr%C3%A1fico-de-fauna-em-nova-xavantina",
+      "taxon_text": "Bicudos (provável Sporophila maximiliani) e curiós (provável S. angolensis)",
+      "localization_schema_version": 1,
+      "case_context_status": "PT_EN_ES_OSINT_REVIEWED",
+      "source_reconciliation_status": "TG_H_PUBLICATION_AUDIT_2026_12_18",
+      "ingestion_batch": "TG-H-2026-12-18-GLOBAL-USER-PUBLICATION-APPROVED",
+      "image_url": null,
+      "image_source_url": null,
+      "image_status": "NOT_VALIDATED",
+      "species_conservation_review": {
+        "review_date": "2026-12-18",
+        "records": [
+          {
+            "id": "TG-H-20260505-BR-MT-NOVAXAVANTINA-25AVES-001",
+            "taxon": "Bicudo — Sporophila maximiliani",
+            "quantity": "Parte de 25; sem divisão",
+            "identification": "Hipótese pelo nome popular e contexto regional, não laudo",
+            "iucn": "EN global (2017)",
+            "iucn_source": "https://datazone.birdlife.org/species/factsheet/great-billed-seed-finch-sporophila-maximiliani",
+            "cites": "I (desde 05/03/2026)",
+            "cites_source": "https://www.fws.gov/sites/default/files/documents/2026-01/ole-public-bulletin-cites-cop20-amendments-to-appendices-i-and-ii-pb-26-001-01_13_2026.pdf#page=3",
+            "cms": "Não listado em maio",
+            "cms_source": "https://www.cms.int/sites/default/files/uploads/revised-appendices_cop14_e.pdf",
+            "caveats": "CR nacional; não confundir com EN global. "
+          },
+          {
+            "id": "TG-H-20260505-BR-MT-NOVAXAVANTINA-25AVES-001",
+            "taxon": "Curió — Sporophila angolensis",
+            "quantity": "Parte de 25; sem divisão",
+            "identification": "Hipótese pelo nome popular e contexto regional, não laudo",
+            "iucn": "LC global",
+            "iucn_source": "https://datazone.birdlife.org/species/factsheet/chestnut-bellied-seed-finch-sporophila-angolensis",
+            "cites": "II (desde 05/03/2026)",
+            "cites_source": "https://www.fws.gov/sites/default/files/documents/2026-01/ole-public-bulletin-cites-cop20-amendments-to-appendices-i-and-ii-pb-26-001-01_13_2026.pdf#page=3",
+            "cms": "Não listado em maio",
+            "cms_source": "https://www.cms.int/sites/default/files/uploads/revised-appendices_cop14_e.pdf",
+            "caveats": "Não dividir o total de 25. "
+          }
+        ],
+        "policy": "Conservation statuses retain uncertainty and use the listing effective at the event date. No conversion of mass to animals."
+      },
+      "context_references": [
+        {
+          "id": "O",
+          "type": "case_source",
+          "label": "[O]",
+          "url": "https://www.pm.mt.gov.br/web/pjc/w/pol%C3%ADcia-civil-apreende-25-aves-silvestres-em-opera%C3%A7%C3%A3o-contra-o-tr%C3%A1fico-de-fauna-em-nova-xavantina"
+        },
+        {
+          "id": "O",
+          "type": "case_source",
+          "label": "[O]",
+          "url": "https://primeirapagina.com.br/seguranca/video-25-bicudos-e-curios-sao-resgatados-em-gaiolas-de-cativeiro-irregular/"
+        },
+        {
+          "id": "O",
+          "type": "case_source",
+          "label": "[O]",
+          "url": "https://aguaboanews.com.br/noticias/exibir.asp?id=46153&noticia=operacao-contra-o-trafico-de-fauna-resulta-na-apreensao-de-25-aves-silvestres-em-nova-xavantina"
+        },
+        {
+          "id": "T",
+          "type": "technical_reference",
+          "label": "[T]",
+          "url": "https://www.gov.br/ibama/pt-br/assuntos/noticias/2026/passaros-canoros-brasileiros-ameacados-de-extincao-ganham-protecao-especial/"
+        },
+        {
+          "id": "T",
+          "type": "technical_reference",
+          "label": "[T]",
+          "url": "https://www.fws.gov/sites/default/files/documents/2026-01/ole-public-bulletin-cites-cop20-amendments-to-appendices-i-and-ii-pb-26-001-01_13_2026.pdf#page=3"
+        },
+        {
+          "id": "T",
+          "type": "technical_reference",
+          "label": "[T]",
+          "url": "https://link.springer.com/article/10.1186/s13002-020-00365-5"
+        },
+        {
+          "id": "T",
+          "type": "technical_reference",
+          "label": "[T]",
+          "url": "https://datazone.birdlife.org/species/factsheet/great-billed-seed-finch-sporophila-maximiliani"
+        },
+        {
+          "id": "T",
+          "type": "technical_reference",
+          "label": "[T]",
+          "url": "https://datazone.birdlife.org/species/factsheet/chestnut-bellied-seed-finch-sporophila-angolensis"
+        },
+        {
+          "id": "T",
+          "type": "technical_reference",
+          "label": "[T]",
+          "url": "https://www.cms.int/sites/default/files/uploads/revised-appendices_cop14_e.pdf"
+        }
+      ],
+      "context_evidence_audit": {
+        "review_date": "2026-12-18",
+        "categories_present": [
+          "O",
+          "T"
+        ],
+        "no_forced_references": true,
+        "no_route_inference": true,
+        "trade_not_proven": true,
+        "source_case_notes": "Comunicado oficial e jornais locais; reprodução de nota não implica fonte independente. Suspeita ainda investigativa. IUCN global ≠ lista nacional.",
+        "deduplication": "Canonical manifest (1913 records) and relevant monthly directory lists compared; similar localities/distinct dates checked. Not full semantic audit."
+      },
+      "quantity_alive": 25,
+      "title_pt": "Operação Canto da Liberdade apreende 25 bicudos e curiós em Nova Xavantina",
+      "location_label_pt": "Nova Xavantina",
+      "fauna_label_pt": "Aves",
+      "taxon_text_pt": "Bicudos (provável Sporophila maximiliani) e curiós (provável S. angolensis)",
+      "modal_label_pt": "Cativeiro irregular; suspeita de fraude documental",
+      "quantity_label_pt": "25 aves vivas; sem desagregação",
+      "quantity_note_pt": "Lote único, sem divisão por espécie ou venda comprovada. Registro informativo, fora dos totais confirmados.",
+      "geographic_note_pt": "Referência aproximada da localidade documentada, não posição exata da apreensão.",
+      "card_text_pt": "Operação Canto da Liberdade apreende 25 bicudos e curiós em Nova Xavantina. Lote único, sem divisão por espécie ou venda comprovada.",
+      "context_pt": "[O] PC/IBAMA/PMA apreenderam 25 bicudos e curiós de cativeiro irregular. A investigação aponta possível fraude de anilhas e registros para dar aparência lícita à circulação e comércio; responsáveis não localizados. [T] IBAMA identifica captura ilegal e demanda pelo canto como ameaças; bicudo CR nacional, EN global; CITES I para S. maximiliani e II para S. angolensis desde 05/03/2026; curió LC global. [T] Estudo sobre uso/comércio de aves no Nordeste contextualiza demanda por aves de canto, não prova cadeia local. [T] Identificações condicionais; nenhum dos dois listado na CMS em maio. Sem origem/destino.",
+      "route_audit_note_pt": "Nenhuma rota de tráfico confirmada.",
+      "references_text_pt": "[O] https://www.pm.mt.gov.br/web/pjc/w/pol%C3%ADcia-civil-apreende-25-aves-silvestres-em-opera%C3%A7%C3%A3o-contra-o-tr%C3%A1fico-de-fauna-em-nova-xavantina ; [O] https://primeirapagina.com.br/seguranca/video-25-bicudos-e-curios-sao-resgatados-em-gaiolas-de-cativeiro-irregular/ ; [O] https://aguaboanews.com.br/noticias/exibir.asp?id=46153&noticia=operacao-contra-o-trafico-de-fauna-resulta-na-apreensao-de-25-aves-silvestres-em-nova-xavantina ; [T] https://www.gov.br/ibama/pt-br/assuntos/noticias/2026/passaros-canoros-brasileiros-ameacados-de-extincao-ganham-protecao-especial/ ; [T] https://www.fws.gov/sites/default/files/documents/2026-01/ole-public-bulletin-cites-cop20-amendments-to-appendices-i-and-ii-pb-26-001-01_13_2026.pdf#page=3 ; [T] https://link.springer.com/article/10.1186/s13002-020-00365-5 ; [T] https://datazone.birdlife.org/species/factsheet/great-billed-seed-finch-sporophila-maximiliani ; [T] https://datazone.birdlife.org/species/factsheet/chestnut-bellied-seed-finch-sporophila-angolensis ; [T] https://www.cms.int/sites/default/files/uploads/revised-appendices_cop14_e.pdf",
+      "title_en": "Canto da Liberdade operation seizes 25 seed-finches in Nova Xavantina",
+      "location_label_en": "Nova Xavantina, Mato Grosso",
+      "fauna_label_en": "Birds",
+      "taxon_text_en": "Great-billed and chestnut-bellied seed-finches — cf. Sporophila maximiliani and S. angolensis",
+      "modal_label_en": "Unlawful captivity; suspected documentation fraud",
+      "quantity_label_en": "25 live birds",
+      "quantity_note_en": "Single lot, no species breakdown or proven sale. Informational record, excluded from confirmed totals.",
+      "geographic_note_en": "Approximate reference for reported locality, not exact seizure position.",
+      "card_text_en": "Canto da Liberdade operation seizes 25 seed-finches in Nova Xavantina. Single lot, no species breakdown or proven sale.",
+      "context_en": "[O] Joint raid seized 25 irregularly captive seed-finches; investigators suspect ring and registry fraud intended to legitimize circulation and trade; owners not located. [T] IBAMA identifies illegal capture and songbird demand as threats; great-billed seed-finch nationally CR, globally EN, CITES I; chestnut-bellied seed-finch globally LC, CITES II, both effective 5 March 2026. [T] Northeast Brazil bird-use/trade study is background only, not local chain evidence. [T] Taxonomy provisional; neither CMS-listed in May. No origin/destination.",
+      "route_audit_note_en": "No confirmed trafficking route.",
+      "references_text_en": "[O] https://www.pm.mt.gov.br/web/pjc/w/pol%C3%ADcia-civil-apreende-25-aves-silvestres-em-opera%C3%A7%C3%A3o-contra-o-tr%C3%A1fico-de-fauna-em-nova-xavantina ; [O] https://primeirapagina.com.br/seguranca/video-25-bicudos-e-curios-sao-resgatados-em-gaiolas-de-cativeiro-irregular/ ; [O] https://aguaboanews.com.br/noticias/exibir.asp?id=46153&noticia=operacao-contra-o-trafico-de-fauna-resulta-na-apreensao-de-25-aves-silvestres-em-nova-xavantina ; [T] https://www.gov.br/ibama/pt-br/assuntos/noticias/2026/passaros-canoros-brasileiros-ameacados-de-extincao-ganham-protecao-especial/ ; [T] https://www.fws.gov/sites/default/files/documents/2026-01/ole-public-bulletin-cites-cop20-amendments-to-appendices-i-and-ii-pb-26-001-01_13_2026.pdf#page=3 ; [T] https://link.springer.com/article/10.1186/s13002-020-00365-5 ; [T] https://datazone.birdlife.org/species/factsheet/great-billed-seed-finch-sporophila-maximiliani ; [T] https://datazone.birdlife.org/species/factsheet/chestnut-bellied-seed-finch-sporophila-angolensis ; [T] https://www.cms.int/sites/default/files/uploads/revised-appendices_cop14_e.pdf",
+      "title_es": "Operación Canto da Liberdade decomisa 25 semilleros en Nova Xavantina",
+      "location_label_es": "Nova Xavantina, Mato Grosso",
+      "fauna_label_es": "Aves",
+      "taxon_text_es": "Bicudos y curiós — cf. Sporophila maximiliani y S. angolensis",
+      "modal_label_es": "Cautiverio irregular; presunto fraude documental",
+      "quantity_label_es": "25 aves vivas",
+      "quantity_note_es": "Lote único, sin desglose por especie ni venta probada. Registro informativo, excluido de los totales confirmados.",
+      "geographic_note_es": "Referencia aproximada de localidad documentada, no posición exacta del decomiso.",
+      "card_text_es": "Operación Canto da Liberdade decomisa 25 semilleros en Nova Xavantina. Lote único, sin desglose por especie ni venta probada.",
+      "context_es": "[O] Operación conjunta incautó 25 semilleros en cautiverio irregular; se investiga posible fraude de anillas y registros para aparentar circulación y comercio legal; responsables no localizados. [T] IBAMA identifica captura ilegal y demanda de aves canoras; bicudo CR nacional, EN global, CITES I; curió LC global, CITES II, vigentes desde 05/03/2026. [T] Estudio de uso/comercio de aves del Nordeste brasileño solo como contexto, no prueba de cadena local. [T] Taxonomía provisional; ninguno listado por CMS en mayo. Sin origen/destino.",
+      "route_audit_note_es": "Ninguna ruta de tráfico confirmada.",
+      "references_text_es": "[O] https://www.pm.mt.gov.br/web/pjc/w/pol%C3%ADcia-civil-apreende-25-aves-silvestres-em-opera%C3%A7%C3%A3o-contra-o-tr%C3%A1fico-de-fauna-em-nova-xavantina ; [O] https://primeirapagina.com.br/seguranca/video-25-bicudos-e-curios-sao-resgatados-em-gaiolas-de-cativeiro-irregular/ ; [O] https://aguaboanews.com.br/noticias/exibir.asp?id=46153&noticia=operacao-contra-o-trafico-de-fauna-resulta-na-apreensao-de-25-aves-silvestres-em-nova-xavantina ; [T] https://www.gov.br/ibama/pt-br/assuntos/noticias/2026/passaros-canoros-brasileiros-ameacados-de-extincao-ganham-protecao-especial/ ; [T] https://www.fws.gov/sites/default/files/documents/2026-01/ole-public-bulletin-cites-cop20-amendments-to-appendices-i-and-ii-pb-26-001-01_13_2026.pdf#page=3 ; [T] https://link.springer.com/article/10.1186/s13002-020-00365-5 ; [T] https://datazone.birdlife.org/species/factsheet/great-billed-seed-finch-sporophila-maximiliani ; [T] https://datazone.birdlife.org/species/factsheet/chestnut-bellied-seed-finch-sporophila-angolensis ; [T] https://www.cms.int/sites/default/files/uploads/revised-appendices_cop14_e.pdf",
+      "occurred_at": "2026-05-05T00:00:00Z",
+      "occurred_at_precision": "day"
+    },
+    {
+      "id": "tgh-20261202-za-langebaan-288-lobster-tails",
+      "tgh_record_id": "TG-H-20261202-AF-ZA-LANGEBAAN288LOBSTER-001",
+      "status": "VALIDATED",
+      "country": "África do Sul",
+      "country_code": "ZA",
+      "region": "África",
+      "event_date": "2026-12-02",
+      "event_end_date": null,
+      "event_date_precision": "day",
+      "publication_date": "2026-12-10",
+      "publication_date_precision": "day",
+      "date_role": "event_confirmed_publication_separate",
+      "coordinates": {
+        "lat": -33.0907,
+        "lon": 18.0349
+      },
+      "coordinate_precision": "locality_generalized",
+      "georeference_method": "documented_locality_reference",
+      "georeference_source": "https://mapcarta.com/pt/Langebaan",
+      "is_exact_seizure_position": false,
+      "fauna_groups_aggregated": [
+        "Crustáceos"
+      ],
+      "modal_primary": "Transporte terrestre suspeito de pescado ilícito",
+      "quantity_count": 288,
+      "quantity_kind": "wildlife_items",
+      "quantity_qualifier": "exact",
+      "quantity_by_group": {
+        "Crustáceos": 288
+      },
+      "quantity_unassigned": 0,
+      "aggregate_operation": false,
+      "exclude_from_totals": true,
+      "trafficking_evidence_level": "DOCUMENTED_IRREGULAR_TRANSPORT_TRADE_UNCONFIRMED",
+      "route_audit_status": "NO_GEOGRAPHIC_ROUTE_DOCUMENTED",
+      "source_label": "www.gov.za",
+      "source_url": "https://www.gov.za/news/media-statements/forestry-fisheries-and-environment-confirms-arrest-two-suspects-langebaan-288",
+      "taxon_text": "West Coast Rock Lobster — Jasus lalandii (nome específico comercial reconhecido)",
+      "localization_schema_version": 1,
+      "case_context_status": "PT_EN_ES_OSINT_REVIEWED",
+      "source_reconciliation_status": "TG_H_PUBLICATION_AUDIT_2026_12_18",
+      "ingestion_batch": "TG-H-2026-12-18-GLOBAL-USER-PUBLICATION-APPROVED",
+      "image_url": null,
+      "image_source_url": null,
+      "image_status": "NOT_VALIDATED",
+      "species_conservation_review": {
+        "review_date": "2026-12-18",
+        "records": [
+          {
+            "id": "TG-H-20261202-AF-ZA-LANGEBAAN288LOBSTER-001",
+            "taxon": "Jasus lalandii",
+            "quantity": "288 caudas; 241 fêmeas dentro do total",
+            "identification": "Nome comum específico, corroborado pelo DFFE (relatório da pescaria)",
+            "iucn": "LC, 03/12/2009",
+            "iucn_source": "https://sealifebase.org/FieldGuide/FieldGuideSummary.php?GenusName=Jasus&SpeciesName=lalandii&pda=&sps=",
+            "cites": "Não localizado; acesso direto lista CITES limitado",
+            "cites_source": "https://cites.org/eng/app/appendices.php?gtranslate=ru",
+            "cms": "Não localizado na listagem consultada",
+            "cms_source": "https://www.cms.int/sites/default/files/basic_page_documents/revised-appendices_cop15_e.pdf",
+            "caveats": "IUCN global não reflete necessariamente redução de estoque regional."
+          }
+        ],
+        "policy": "Conservation statuses retain uncertainty and use the listing effective at the event date. No conversion of mass to animals."
+      },
+      "context_references": [
+        {
+          "id": "O",
+          "type": "case_source",
+          "label": "[O]",
+          "url": "https://www.gov.za/news/media-statements/forestry-fisheries-and-environment-confirms-arrest-two-suspects-langebaan-288"
+        },
+        {
+          "id": "O",
+          "type": "case_source",
+          "label": "[O]",
+          "url": "https://novanews.co.za/weslander/lobster-seizures-expose-scale-of-west-coast-poaching-threat/"
+        },
+        {
+          "id": "O",
+          "type": "case_source",
+          "label": "[O]",
+          "url": "https://www.citizen.co.za/news/two-suspects-arrested-in-langebaan-after-288-undersized-lobster-tails-seized/"
+        },
+        {
+          "id": "T",
+          "type": "technical_reference",
+          "label": "[T]",
+          "url": "https://www.scielo.org.za/scielo.php?pid=S1991-38772020000100005&script=sci_arttext"
+        },
+        {
+          "id": "T",
+          "type": "technical_reference",
+          "label": "[T]",
+          "url": "https://www.dffe.gov.za/sites/default/files/reports/wcrl2021.2022fishingseasonCAF_MLRAspecialreport.pdf"
+        },
+        {
+          "id": "T",
+          "type": "technical_reference",
+          "label": "[T]",
+          "url": "https://sealifebase.org/FieldGuide/FieldGuideSummary.php?GenusName=Jasus&SpeciesName=lalandii&pda=&sps="
+        },
+        {
+          "id": "T",
+          "type": "technical_reference",
+          "label": "[T]",
+          "url": "https://cites.org/eng/app/appendices.php?gtranslate=ru"
+        },
+        {
+          "id": "T",
+          "type": "technical_reference",
+          "label": "[T]",
+          "url": "https://www.cms.int/sites/default/files/basic_page_documents/revised-appendices_cop15_e.pdf"
+        }
+      ],
+      "context_evidence_audit": {
+        "review_date": "2026-12-18",
+        "categories_present": [
+          "O",
+          "T"
+        ],
+        "no_forced_references": true,
+        "no_route_inference": true,
+        "trade_not_proven": true,
+        "source_case_notes": "18/12 — órgão e imprensa local, data operacional confirmada. Categoria LC global é antiga; legalidade independente da IUCN. Acesso direto lista CITES limitado; registrar ausência de listagem localizada, não afirmar verificação exaustiva.",
+        "deduplication": "Canonical manifest (1913 records) and relevant monthly directory lists compared; similar localities/distinct dates checked. Not full semantic audit."
+      },
+      "title_pt": "DFFE apreende 288 caudas de lagosta-da-costa-oeste abaixo do tamanho permitido em Langebaan",
+      "location_label_pt": "Langebaan, West Coast",
+      "fauna_label_pt": "Crustáceos",
+      "taxon_text_pt": "West Coast Rock Lobster — Jasus lalandii (nome específico comercial reconhecido)",
+      "modal_label_pt": "Transporte terrestre suspeito de pescado ilícito",
+      "quantity_label_pt": "288 caudas (241 de fêmeas, subconjunto)",
+      "quantity_note_pt": "241 caudas de fêmeas são subconjunto; venda ou comprador não comprovados. Registro informativo, fora dos totais confirmados.",
+      "geographic_note_pt": "Referência aproximada da localidade documentada, não posição exata da apreensão.",
+      "card_text_pt": "DFFE apreende 288 caudas de lagosta-da-costa-oeste abaixo do tamanho permitido em Langebaan. 241 caudas de fêmeas são subconjunto; venda ou comprador não comprovados.",
+      "context_pt": "[O] DFFE confirmou 288 caudas de lagosta abaixo do tamanho permitido, 241 oriundas de fêmeas cujos ovos haviam sido removidos, e apreensão do veículo supostamente usado no transporte irregular. [T] Estudos sobre pesca ilícita e avaliação da pescaria DFFE documentam pressão sobre J. lalandii e riscos à recuperação do estoque. [T] IUCN LC (2009; não equivale a estoque local saudável); não localizada listagem CITES/CMS. Não inferir exportação ou comprador.",
+      "route_audit_note_pt": "Nenhuma rota de tráfico confirmada.",
+      "references_text_pt": "[O] https://www.gov.za/news/media-statements/forestry-fisheries-and-environment-confirms-arrest-two-suspects-langebaan-288 ; [O] https://novanews.co.za/weslander/lobster-seizures-expose-scale-of-west-coast-poaching-threat/ ; [O] https://www.citizen.co.za/news/two-suspects-arrested-in-langebaan-after-288-undersized-lobster-tails-seized/ ; [T] https://www.scielo.org.za/scielo.php?pid=S1991-38772020000100005&script=sci_arttext ; [T] https://www.dffe.gov.za/sites/default/files/reports/wcrl2021.2022fishingseasonCAF_MLRAspecialreport.pdf ; [T] https://sealifebase.org/FieldGuide/FieldGuideSummary.php?GenusName=Jasus&SpeciesName=lalandii&pda=&sps= ; [T] https://cites.org/eng/app/appendices.php?gtranslate=ru ; [T] https://www.cms.int/sites/default/files/basic_page_documents/revised-appendices_cop15_e.pdf",
+      "title_en": "DFFE seizes 288 undersized West Coast rock lobster tails in Langebaan",
+      "location_label_en": "Langebaan, Western Cape",
+      "fauna_label_en": "Crustaceans",
+      "taxon_text_en": "West Coast rock lobster — Jasus lalandii",
+      "modal_label_en": "Unlawful seafood transport",
+      "quantity_label_en": "288 tails",
+      "quantity_note_en": "241 female tails are a subset; no sale or buyer proven. Informational record, excluded from confirmed totals.",
+      "geographic_note_en": "Approximate reference for reported locality, not exact seizure position.",
+      "card_text_en": "DFFE seizes 288 undersized West Coast rock lobster tails in Langebaan. 241 female tails are a subset; no sale or buyer proven.",
+      "context_en": "[O] DFFE confirmed 288 undersized lobster tails, including 241 from females whose eggs had been removed, and seizure of the vehicle allegedly used for illicit transport. [T] Studies of illegal fishing and DFFE fishery assessment document pressure on J. lalandii and depletion risks. [T] IUCN LC (2009; not equivalent to healthy local stocks); CITES/CMS listing not located. No inferred export or buyer.",
+      "route_audit_note_en": "No confirmed trafficking route.",
+      "references_text_en": "[O] https://www.gov.za/news/media-statements/forestry-fisheries-and-environment-confirms-arrest-two-suspects-langebaan-288 ; [O] https://novanews.co.za/weslander/lobster-seizures-expose-scale-of-west-coast-poaching-threat/ ; [O] https://www.citizen.co.za/news/two-suspects-arrested-in-langebaan-after-288-undersized-lobster-tails-seized/ ; [T] https://www.scielo.org.za/scielo.php?pid=S1991-38772020000100005&script=sci_arttext ; [T] https://www.dffe.gov.za/sites/default/files/reports/wcrl2021.2022fishingseasonCAF_MLRAspecialreport.pdf ; [T] https://sealifebase.org/FieldGuide/FieldGuideSummary.php?GenusName=Jasus&SpeciesName=lalandii&pda=&sps= ; [T] https://cites.org/eng/app/appendices.php?gtranslate=ru ; [T] https://www.cms.int/sites/default/files/basic_page_documents/revised-appendices_cop15_e.pdf",
+      "title_es": "DFFE decomisa 288 colas de langosta de talla inferior a la permitida en Langebaan",
+      "location_label_es": "Langebaan, Cabo Occidental",
+      "fauna_label_es": "Crustáceos",
+      "taxon_text_es": "Langosta de la costa occidental — Jasus lalandii",
+      "modal_label_es": "Transporte irregular de pescado",
+      "quantity_label_es": "288 colas",
+      "quantity_note_es": "241 de hembras son subconjunto; venta o comprador no probados. Registro informativo, excluido de los totales confirmados.",
+      "geographic_note_es": "Referencia aproximada de localidad documentada, no posición exacta del decomiso.",
+      "card_text_es": "DFFE decomisa 288 colas de langosta de talla inferior a la permitida en Langebaan. 241 de hembras son subconjunto; venta o comprador no probados.",
+      "context_es": "[O] DFFE confirmó 288 colas de langosta por debajo de la talla permitida, incluidas 241 de hembras cuyos huevos habían sido retirados, y el decomiso del vehículo supuestamente empleado en transporte irregular. [T] Estudios de pesca ilegal y evaluación de la pesquería DFFE documentan presión sobre J. lalandii y riesgos de agotamiento. [T] UICN LC (2009; no equivale a stock local saludable); no se localizó inclusión CITES/CMS. No inferir exportación ni comprador.",
+      "route_audit_note_es": "Ninguna ruta de tráfico confirmada.",
+      "references_text_es": "[O] https://www.gov.za/news/media-statements/forestry-fisheries-and-environment-confirms-arrest-two-suspects-langebaan-288 ; [O] https://novanews.co.za/weslander/lobster-seizures-expose-scale-of-west-coast-poaching-threat/ ; [O] https://www.citizen.co.za/news/two-suspects-arrested-in-langebaan-after-288-undersized-lobster-tails-seized/ ; [T] https://www.scielo.org.za/scielo.php?pid=S1991-38772020000100005&script=sci_arttext ; [T] https://www.dffe.gov.za/sites/default/files/reports/wcrl2021.2022fishingseasonCAF_MLRAspecialreport.pdf ; [T] https://sealifebase.org/FieldGuide/FieldGuideSummary.php?GenusName=Jasus&SpeciesName=lalandii&pda=&sps= ; [T] https://cites.org/eng/app/appendices.php?gtranslate=ru ; [T] https://www.cms.int/sites/default/files/basic_page_documents/revised-appendices_cop15_e.pdf",
+      "occurred_at": "2026-12-02T00:00:00Z",
+      "occurred_at_precision": "day"
+    },
+    {
+      "id": "tgh-20261204-br-angra-22t-sardines",
+      "tgh_record_id": "TG-H-20261204-AM-BR-RJ-ANGRA22TSARDINE-001",
+      "status": "VALIDATED",
+      "country": "Brasil",
+      "country_code": "BR",
+      "region": "Américas",
+      "event_date": null,
+      "event_end_date": null,
+      "event_date_precision": "unknown",
+      "publication_date": "2026-12-04",
+      "publication_date_precision": "day",
+      "date_role": "publication_only_event_day_unconfirmed",
+      "coordinates": {
+        "lat": -23.007,
+        "lon": -44.318
+      },
+      "coordinate_precision": "locality_generalized",
+      "georeference_method": "documented_locality_reference",
+      "georeference_source": "https://ungegn.un.org/dashboard/cities/details?id=826",
+      "is_exact_seizure_position": false,
+      "fauna_groups_aggregated": [
+        "Peixes"
+      ],
+      "modal_primary": "Estoque e carga em caminhão",
+      "quantity_count": null,
+      "quantity_kind": "product_mass_kg",
+      "quantity_qualifier": "approximate",
+      "quantity_by_group": {},
+      "quantity_unassigned": 0,
+      "aggregate_operation": false,
+      "exclude_from_totals": true,
+      "trafficking_evidence_level": "DIRECT_TRADE_OR_DOCUMENTED_IRREGULAR_TRANSPORT",
+      "route_audit_status": "NO_GEOGRAPHIC_ROUTE_DOCUMENTED",
+      "source_label": "odia.ig.com.br",
+      "source_url": "https://odia.ig.com.br/angra-dos-reis/2026/12/7328685-fiscalizacao-flagrou-22-toneladas-de-pescado-durante-o-defeso.html",
+      "taxon_text": "Sardinha — identificação vulgar; cf. Sardinella brasiliensis a confirmar",
+      "localization_schema_version": 1,
+      "case_context_status": "PT_EN_ES_OSINT_REVIEWED",
+      "source_reconciliation_status": "TG_H_PUBLICATION_AUDIT_2026_12_18",
+      "ingestion_batch": "TG-H-2026-12-18-GLOBAL-USER-PUBLICATION-APPROVED",
+      "image_url": null,
+      "image_source_url": null,
+      "image_status": "NOT_VALIDATED",
+      "species_conservation_review": {
+        "review_date": "2026-12-18",
+        "records": [
+          {
+            "id": "TG-H-20261204-AM-BR-RJ-ANGRA22TSARDINE-001",
+            "taxon": "Sardinha; cf. Sardinella brasiliensis",
+            "quantity": "22 t (lote total)",
+            "identification": "Nome vulgar, sem inventário",
+            "iucn": "DD (2017), somente se S. brasiliensis confirmada",
+            "iucn_source": "https://www.fishbase.se/FieldGuide/FieldGuideSummary.php?c_code=558&genusname=Sardinella&speciesname=brasiliensis",
+            "cites": "Não localizado para táxon provável",
+            "cites_source": "https://eur-lex.europa.eu/eli/reg/2026/1383/oj/eng/pdf",
+            "cms": "Não localizado para táxon provável",
+            "cms_source": "https://www.cms.int/sites/default/files/basic_page_documents/revised-appendices_cop15_e.pdf",
+            "caveats": "Não aplicar status a todo lote sem laudo; quantidade em massa."
+          }
+        ],
+        "policy": "Conservation statuses retain uncertainty and use the listing effective at the event date. No conversion of mass to animals."
+      },
+      "context_references": [
+        {
+          "id": "O",
+          "type": "case_source",
+          "label": "[O]",
+          "url": "https://odia.ig.com.br/angra-dos-reis/2026/12/7328685-fiscalizacao-flagrou-22-toneladas-de-pescado-durante-o-defeso.html"
+        },
+        {
+          "id": "O",
+          "type": "case_source",
+          "label": "[O]",
+          "url": "https://leiaaqui.com.br/2026/12/04/carga-de-22-toneladas-de-sardinha-e-apreendida-e-suspeitos-sao-detidos-em-angra-dos-reis/"
+        },
+        {
+          "id": "O",
+          "type": "case_source",
+          "label": "[O]",
+          "url": "https://angranews.com.br/2026/12/08/ibama-apreende-22-toneladas-de-sardinha-em-angra/"
+        },
+        {
+          "id": "T",
+          "type": "technical_reference",
+          "label": "[T]",
+          "url": "https://www.fishbase.se/FieldGuide/FieldGuideSummary.php?c_code=558&genusname=Sardinella&speciesname=brasiliensis"
+        },
+        {
+          "id": "T",
+          "type": "technical_reference",
+          "label": "[T]",
+          "url": "https://eur-lex.europa.eu/eli/reg/2026/1383/oj/eng/pdf"
+        },
+        {
+          "id": "T",
+          "type": "technical_reference",
+          "label": "[T]",
+          "url": "https://www.cms.int/sites/default/files/basic_page_documents/revised-appendices_cop15_e.pdf"
+        }
+      ],
+      "context_evidence_audit": {
+        "review_date": "2026-12-18",
+        "categories_present": [
+          "O",
+          "T"
+        ],
+        "no_forced_references": true,
+        "no_route_inference": true,
+        "trade_not_proven": false,
+        "source_case_notes": "18/12/2026 — fontes locais coincidentes; data, taxonomia e proveniência de captura não confirmadas. Classificação como suspeita documentada de comércio, não condenação.",
+        "deduplication": "Canonical manifest (1913 records) and relevant monthly directory lists compared; similar localities/distinct dates checked. Not full semantic audit."
+      },
+      "quantity_mass_kg": 22000,
+      "quantity_mass_qualifier": "approximate",
+      "title_pt": "Ibama apreende cerca de 22 toneladas de sardinha durante defeso em Angra dos Reis",
+      "location_label_pt": "Angra dos Reis",
+      "fauna_label_pt": "Peixes",
+      "taxon_text_pt": "Sardinha — identificação vulgar; cf. Sardinella brasiliensis a confirmar",
+      "modal_label_pt": "Estoque e carga em caminhão",
+      "quantity_label_pt": "Cerca de 22 toneladas de pescado",
+      "quantity_note_pt": "14 t congeladas mais 8 t frescas; massa, não indivíduos; data do fato desconhecida. Registro informativo, fora dos totais confirmados.",
+      "geographic_note_pt": "Referência aproximada da localidade documentada, não posição exata da apreensão.",
+      "card_text_pt": "Ibama apreende cerca de 22 toneladas de sardinha durante defeso em Angra dos Reis. 14 t congeladas mais 8 t frescas; massa, não indivíduos; data do fato desconhecida.",
+      "context_pt": "[O] A imprensa local relata apreensão pelo Ibama de 14 t congeladas e 8 t frescas, durante o defeso, com apuração pela PF. A regulação sazonal da pesca protege o ciclo reprodutivo; o caso documenta suspeita de comércio irregular, não necessariamente captura na data da apreensão. [T] Sardinha é nome genérico; se S. brasiliensis for confirmada, consta DD (2017); sem listagem CITES/CMS encontrada para esse táxon provável. Não extrapolar a outras sardinhas.",
+      "route_audit_note_pt": "Nenhuma rota de tráfico confirmada.",
+      "references_text_pt": "[O] https://odia.ig.com.br/angra-dos-reis/2026/12/7328685-fiscalizacao-flagrou-22-toneladas-de-pescado-durante-o-defeso.html ; [O] https://leiaaqui.com.br/2026/12/04/carga-de-22-toneladas-de-sardinha-e-apreendida-e-suspeitos-sao-detidos-em-angra-dos-reis/ ; [O] https://angranews.com.br/2026/12/08/ibama-apreende-22-toneladas-de-sardinha-em-angra/ ; [T] https://www.fishbase.se/FieldGuide/FieldGuideSummary.php?c_code=558&genusname=Sardinella&speciesname=brasiliensis ; [T] https://eur-lex.europa.eu/eli/reg/2026/1383/oj/eng/pdf ; [T] https://www.cms.int/sites/default/files/basic_page_documents/revised-appendices_cop15_e.pdf",
+      "title_en": "Ibama seizes approximately 22 tonnes of sardines in Angra dos Reis",
+      "location_label_en": "Angra dos Reis, Rio de Janeiro",
+      "fauna_label_en": "Fish",
+      "taxon_text_en": "Sardines; cf. Sardinella brasiliensis, provisional",
+      "modal_label_en": "Storage and transport; suspected trade",
+      "quantity_label_en": "Approximately 22 tonnes of fish",
+      "quantity_note_en": "14 t frozen and 8 t fresh; mass, not individuals. Event date unknown. Informational record, excluded from confirmed totals.",
+      "geographic_note_en": "Approximate reference for reported locality, not exact seizure position.",
+      "card_text_en": "Ibama seizes approximately 22 tonnes of sardines in Angra dos Reis. 14 t frozen and 8 t fresh; mass, not individuals. Event date unknown.",
+      "context_en": "[O] Local reports describe Ibama seizing 14 t of frozen and 8 t of fresh sardines during the closed season, with federal police investigation. Seasonal regulation protects reproductive cycles; the alleged illegal trade does not establish the capture date. [T] Sardine is a generic name; if S. brasiliensis is confirmed, DD (2017) applies; no CITES/CMS listing found for that probable taxon. Do not extrapolate to other sardines.",
+      "route_audit_note_en": "No confirmed trafficking route.",
+      "references_text_en": "[O] https://odia.ig.com.br/angra-dos-reis/2026/12/7328685-fiscalizacao-flagrou-22-toneladas-de-pescado-durante-o-defeso.html ; [O] https://leiaaqui.com.br/2026/12/04/carga-de-22-toneladas-de-sardinha-e-apreendida-e-suspeitos-sao-detidos-em-angra-dos-reis/ ; [O] https://angranews.com.br/2026/12/08/ibama-apreende-22-toneladas-de-sardinha-em-angra/ ; [T] https://www.fishbase.se/FieldGuide/FieldGuideSummary.php?c_code=558&genusname=Sardinella&speciesname=brasiliensis ; [T] https://eur-lex.europa.eu/eli/reg/2026/1383/oj/eng/pdf ; [T] https://www.cms.int/sites/default/files/basic_page_documents/revised-appendices_cop15_e.pdf",
+      "title_es": "Ibama decomisa unas 22 toneladas de sardina en Angra dos Reis",
+      "location_label_es": "Angra dos Reis, Río de Janeiro",
+      "fauna_label_es": "Peces",
+      "taxon_text_es": "Sardina; cf. Sardinella brasiliensis, provisional",
+      "modal_label_es": "Almacenamiento y transporte; comercio investigado",
+      "quantity_label_es": "Alrededor de 22 t de pescado",
+      "quantity_note_es": "14 t congeladas y 8 t frescas; masa, no individuos. Fecha desconocida. Registro informativo, excluido de los totales confirmados.",
+      "geographic_note_es": "Referencia aproximada de localidad documentada, no posición exacta del decomiso.",
+      "card_text_es": "Ibama decomisa unas 22 toneladas de sardina en Angra dos Reis. 14 t congeladas y 8 t frescas; masa, no individuos. Fecha desconocida.",
+      "context_es": "[O] La prensa local relata el decomiso por Ibama de 14 t congeladas y 8 t frescas durante la veda, con investigación de la policía federal. La regulación estacional protege la reproducción; el comercio presuntamente irregular no establece la fecha de captura. [T] Sardina es un nombre genérico; si se confirma S. brasiliensis corresponde DD (2017); no se localizó inclusión CITES/CMS para ese taxón probable. No extrapolar a otras sardinas.",
+      "route_audit_note_es": "Ninguna ruta de tráfico confirmada.",
+      "references_text_es": "[O] https://odia.ig.com.br/angra-dos-reis/2026/12/7328685-fiscalizacao-flagrou-22-toneladas-de-pescado-durante-o-defeso.html ; [O] https://leiaaqui.com.br/2026/12/04/carga-de-22-toneladas-de-sardinha-e-apreendida-e-suspeitos-sao-detidos-em-angra-dos-reis/ ; [O] https://angranews.com.br/2026/12/08/ibama-apreende-22-toneladas-de-sardinha-em-angra/ ; [T] https://www.fishbase.se/FieldGuide/FieldGuideSummary.php?c_code=558&genusname=Sardinella&speciesname=brasiliensis ; [T] https://eur-lex.europa.eu/eli/reg/2026/1383/oj/eng/pdf ; [T] https://www.cms.int/sites/default/files/basic_page_documents/revised-appendices_cop15_e.pdf",
+      "occurred_at": null,
+      "occurred_at_precision": "unknown"
+    },
+    {
+      "id": "tgh-20261204-dz-boudouaou-goldfinch-market",
+      "tgh_record_id": "TG-H-20261204-AF-DZ-BOUDOUAOU-GOLDFINCH-001",
+      "status": "VALIDATED",
+      "country": "Argélia",
+      "country_code": "DZ",
+      "region": "África",
+      "event_date": "2026-12-04",
+      "event_end_date": null,
+      "event_date_precision": "day",
+      "publication_date": "2026-12-06",
+      "publication_date_precision": "day",
+      "date_role": "event_confirmed_publication_separate",
+      "coordinates": {
+        "lat": 36.72735,
+        "lon": 3.40995
+      },
+      "coordinate_precision": "locality_generalized",
+      "georeference_method": "documented_locality_reference",
+      "georeference_source": "https://www.geonames.org/2503229/boudouaou.html",
+      "is_exact_seizure_position": false,
+      "fauna_groups_aggregated": [
+        "Aves"
+      ],
+      "modal_primary": "Comércio presencial — mercado",
+      "quantity_count": null,
+      "quantity_kind": "unknown",
+      "quantity_qualifier": "unknown",
+      "quantity_by_group": {},
+      "quantity_unassigned": 0,
+      "aggregate_operation": false,
+      "exclude_from_totals": true,
+      "trafficking_evidence_level": "DIRECT_TRADE_OR_DOCUMENTED_IRREGULAR_TRANSPORT",
+      "route_audit_status": "NO_GEOGRAPHIC_ROUTE_DOCUMENTED",
+      "source_label": "lecourrier-dalgerie.com",
+      "source_url": "https://lecourrier-dalgerie.com/coup-de-filet-contre-la-vente-illicite-du-chardonneret-au-marche-hebdomadaire-de-boudouaou/",
+      "taxon_text": "Chardonnerets; provável pintassilgo-europeu (Carduelis carduelis), sem identificação científica explícita",
+      "localization_schema_version": 1,
+      "case_context_status": "PT_EN_ES_OSINT_REVIEWED",
+      "source_reconciliation_status": "TG_H_PUBLICATION_AUDIT_2026_12_18",
+      "ingestion_batch": "TG-H-2026-12-18-GLOBAL-USER-PUBLICATION-APPROVED",
+      "image_url": null,
+      "image_source_url": null,
+      "image_status": "NOT_VALIDATED",
+      "species_conservation_review": {
+        "review_date": "2026-12-18",
+        "records": [
+          {
+            "id": "TG-H-20261204-AF-DZ-BOUDOUAOU-GOLDFINCH-001",
+            "taxon": "Carduelis carduelis (provável; chardonneret)",
+            "quantity": "Aves; número não divulgado",
+            "identification": "Nome vernacular em fonte local; identificação científica condicional",
+            "iucn": "LC (global; BirdLife) ",
+            "iucn_source": "https://datazone.birdlife.org/species/factsheet/european-goldfinch-carduelis-carduelis",
+            "cites": "III — somente população da Ucrânia; origem não divulgada; não atribuir ao lote argelino",
+            "cites_source": "https://eur-lex.europa.eu/legal-content/EN/TXT/PDF/?uri=CELEX%3A32026R1383 ; https://cites.org/sites/default/files/notifications/E-Notif-2021-026-R1.pdf",
+            "cms": "Não listado nos apêndices consultados",
+            "cms_source": "https://www.cms.int/sites/default/files/basic_page_documents/revised-appendices_cop15_e.pdf",
+            "caveats": "Proteção nacional referida pela fonte; espécie provável; não é prova de origem ucraniana."
+          }
+        ],
+        "policy": "Conservation statuses retain uncertainty and use the listing effective at the event date. No conversion of mass to animals."
+      },
+      "context_references": [
+        {
+          "id": "O",
+          "type": "case_source",
+          "label": "[O]",
+          "url": "https://lecourrier-dalgerie.com/coup-de-filet-contre-la-vente-illicite-du-chardonneret-au-marche-hebdomadaire-de-boudouaou/"
+        },
+        {
+          "id": "T",
+          "type": "technical_reference",
+          "label": "[T]",
+          "url": "https://doi.org/10.1016/j.jnc.2026.127303"
+        },
+        {
+          "id": "T",
+          "type": "technical_reference",
+          "label": "[T]",
+          "url": "https://datazone.birdlife.org/species/factsheet/european-goldfinch-carduelis-carduelis"
+        },
+        {
+          "id": "T",
+          "type": "technical_reference",
+          "label": "[T]",
+          "url": "https://eur-lex.europa.eu/legal-content/EN/TXT/PDF/?uri=CELEX%3A32026R1383"
+        },
+        {
+          "id": "T",
+          "type": "technical_reference",
+          "label": "[T]",
+          "url": "https://www.cms.int/sites/default/files/basic_page_documents/revised-appendices_cop15_e.pdf"
+        },
+        {
+          "id": "T",
+          "type": "technical_reference",
+          "label": "[T]",
+          "url": "https://cites.org/sites/default/files/notifications/E-Notif-2021-026-R1.pdf"
+        }
+      ],
+      "context_evidence_audit": {
+        "review_date": "2026-12-18",
+        "categories_present": [
+          "O",
+          "T"
+        ],
+        "no_forced_references": true,
+        "no_route_inference": true,
+        "trade_not_proven": false,
+        "source_case_notes": "Uma fonte jornalística detalhada; a edição impressa é a mesma fonte, não corroboração independente. Espécie condicional; nenhuma quantidade ou rota inferida.",
+        "deduplication": "Canonical manifest (1913 records) and relevant monthly directory lists compared; similar localities/distinct dates checked. Not full semantic audit."
+      },
+      "title_pt": "Fiscalização apreende pintassilgos vendidos ilicitamente no mercado de Boudouaou",
+      "location_label_pt": "Mercado semanal de Boudouaou",
+      "fauna_label_pt": "Aves",
+      "taxon_text_pt": "Chardonnerets; provável pintassilgo-europeu (Carduelis carduelis), sem identificação científica explícita",
+      "modal_label_pt": "Comércio presencial — mercado",
+      "quantity_label_pt": "Quantidade não informada",
+      "quantity_note_pt": "Sem inventário ou estimativa; identificação provisória. Registro informativo, fora dos totais confirmados.",
+      "geographic_note_pt": "Referência aproximada da localidade documentada, não posição exata da apreensão.",
+      "card_text_pt": "Fiscalização apreende pintassilgos vendidos ilicitamente no mercado de Boudouaou. Sem inventário ou estimativa; identificação provisória.",
+      "context_pt": "[O] Autoridade florestal e parceiros fiscalizaram a venda ilícita de chardonnerets em mercado, apreenderam aves e iniciaram procedimentos legais. [T] Estudo regional de 2026 associa pressão de captura e demanda por aves de canto à redução da distribuição de pintassilgos na Argélia; contexto externo ao repositório científico, não prova de origem ou rede específica. [T] C. carduelis é identificação provável pelo nome popular, IUCN LC global; CITES III somente população da Ucrânia; CMS sem listagem encontrada nos apêndices atuais. Sem quantificar indivíduos.",
+      "route_audit_note_pt": "Nenhuma rota de tráfico confirmada.",
+      "references_text_pt": "[O] https://lecourrier-dalgerie.com/coup-de-filet-contre-la-vente-illicite-du-chardonneret-au-marche-hebdomadaire-de-boudouaou/ ; [T] https://doi.org/10.1016/j.jnc.2026.127303 ; [T] https://datazone.birdlife.org/species/factsheet/european-goldfinch-carduelis-carduelis ; [T] https://eur-lex.europa.eu/legal-content/EN/TXT/PDF/?uri=CELEX%3A32026R1383 ; [T] https://www.cms.int/sites/default/files/basic_page_documents/revised-appendices_cop15_e.pdf ; [T] https://cites.org/sites/default/files/notifications/E-Notif-2021-026-R1.pdf",
+      "title_en": "Enforcement seizes goldfinches sold unlawfully at Boudouaou market",
+      "location_label_en": "Weekly market, Boudouaou",
+      "fauna_label_en": "Birds",
+      "taxon_text_en": "Goldfinches; cf. Carduelis carduelis",
+      "modal_label_en": "In-person market trade",
+      "quantity_label_en": "Number of birds not disclosed",
+      "quantity_note_en": "No inventory or estimate; provisional identification. Informational record, excluded from confirmed totals.",
+      "geographic_note_en": "Approximate reference for reported locality, not exact seizure position.",
+      "card_text_en": "Enforcement seizes goldfinches sold unlawfully at Boudouaou market. No inventory or estimate; provisional identification.",
+      "context_en": "[O] Forestry authorities and partners inspected unlawful goldfinch sales at a market, seized birds and started legal proceedings. [T] A 2026 regional study links capture pressure and demand for songbirds with range contraction in Algeria; external scientific context, not proof of case-specific origin or network. [T] C. carduelis is probable from the vernacular name, globally LC; CITES III only the Ukrainian population; no CMS listing found in current appendices. No specimen count.",
+      "route_audit_note_en": "No confirmed trafficking route.",
+      "references_text_en": "[O] https://lecourrier-dalgerie.com/coup-de-filet-contre-la-vente-illicite-du-chardonneret-au-marche-hebdomadaire-de-boudouaou/ ; [T] https://doi.org/10.1016/j.jnc.2026.127303 ; [T] https://datazone.birdlife.org/species/factsheet/european-goldfinch-carduelis-carduelis ; [T] https://eur-lex.europa.eu/legal-content/EN/TXT/PDF/?uri=CELEX%3A32026R1383 ; [T] https://www.cms.int/sites/default/files/basic_page_documents/revised-appendices_cop15_e.pdf ; [T] https://cites.org/sites/default/files/notifications/E-Notif-2021-026-R1.pdf",
+      "title_es": "Fiscalización decomisa jilgueros vendidos ilícitamente en Boudouaou",
+      "location_label_es": "Mercado semanal, Boudouaou",
+      "fauna_label_es": "Aves",
+      "taxon_text_es": "Jilgueros; cf. Carduelis carduelis",
+      "modal_label_es": "Comercio presencial en mercado",
+      "quantity_label_es": "Número de aves no divulgado",
+      "quantity_note_es": "Sin inventario ni estimación; identificación provisional. Registro informativo, excluido de los totales confirmados.",
+      "geographic_note_es": "Referencia aproximada de localidad documentada, no posición exacta del decomiso.",
+      "card_text_es": "Fiscalización decomisa jilgueros vendidos ilícitamente en Boudouaou. Sin inventario ni estimación; identificación provisional.",
+      "context_es": "[O] La autoridad forestal y sus socios fiscalizaron la venta ilícita de jilgueros en un mercado, decomisaron aves e iniciaron procedimientos legales. [T] Un estudio regional de 2026 vincula la presión de captura y demanda de aves cantoras con la reducción de la distribución en Argelia; contexto científico externo, no demuestra origen ni red del caso. [T] C. carduelis es probable por el nombre común, LC global; CITES III solo población ucraniana; sin inscripción CMS encontrada en apéndices vigentes. Sin cantidad.",
+      "route_audit_note_es": "Ninguna ruta de tráfico confirmada.",
+      "references_text_es": "[O] https://lecourrier-dalgerie.com/coup-de-filet-contre-la-vente-illicite-du-chardonneret-au-marche-hebdomadaire-de-boudouaou/ ; [T] https://doi.org/10.1016/j.jnc.2026.127303 ; [T] https://datazone.birdlife.org/species/factsheet/european-goldfinch-carduelis-carduelis ; [T] https://eur-lex.europa.eu/legal-content/EN/TXT/PDF/?uri=CELEX%3A32026R1383 ; [T] https://www.cms.int/sites/default/files/basic_page_documents/revised-appendices_cop15_e.pdf ; [T] https://cites.org/sites/default/files/notifications/E-Notif-2021-026-R1.pdf",
+      "occurred_at": "2026-12-04T00:00:00Z",
+      "occurred_at_precision": "day"
+    },
+    {
+      "id": "tgh-20261204-sz-zandondo-one-python",
+      "tgh_record_id": "TG-H-20261204-AF-SZ-ZANDONDO1PYTHON-001",
+      "status": "VALIDATED",
+      "country": "Eswatini",
+      "country_code": "SZ",
+      "region": "África",
+      "event_date": "2026-12-04",
+      "event_end_date": null,
+      "event_date_precision": "day",
+      "publication_date": "2026-12-05",
+      "publication_date_precision": "day",
+      "date_role": "event_confirmed_publication_separate",
+      "coordinates": {
+        "lat": -26.23975,
+        "lon": 31.58273
+      },
+      "coordinate_precision": "area_reference_generalized",
+      "georeference_method": "documented_locality_reference",
+      "georeference_source": "https://mapcarta.com/14215596",
+      "is_exact_seizure_position": false,
+      "fauna_groups_aggregated": [
+        "Répteis"
+      ],
+      "modal_primary": "Oferta online e posse em imóvel",
+      "quantity_count": 1,
+      "quantity_kind": "animals",
+      "quantity_qualifier": "exact",
+      "quantity_by_group": {
+        "Répteis": 1
+      },
+      "quantity_unassigned": 0,
+      "aggregate_operation": false,
+      "exclude_from_totals": false,
+      "trafficking_evidence_level": "DIRECT_TRADE_OR_DOCUMENTED_IRREGULAR_TRANSPORT",
+      "route_audit_status": "NO_GEOGRAPHIC_ROUTE_DOCUMENTED",
+      "source_label": "eswatinipositivenews.online",
+      "source_url": "https://eswatinipositivenews.online/timshele-over-skinned-python-sale/",
+      "taxon_text": "Pythonidae spp. (cf. Python natalensis, não confirmado)",
+      "localization_schema_version": 1,
+      "case_context_status": "PT_EN_ES_OSINT_REVIEWED",
+      "source_reconciliation_status": "TG_H_PUBLICATION_AUDIT_2026_12_18",
+      "ingestion_batch": "TG-H-2026-12-18-GLOBAL-USER-PUBLICATION-APPROVED",
+      "image_url": null,
+      "image_source_url": null,
+      "image_status": "NOT_VALIDATED",
+      "species_conservation_review": {
+        "review_date": "2026-12-18",
+        "records": [
+          {
+            "id": "TG-H-20261204-AF-SZ-ZANDONDO1PYTHON-001",
+            "taxon": "Pythonidae; cf. Python natalensis",
+            "quantity": "1 morto/esfolado",
+            "identification": "Nome comum; cf. por distribuição, não laudo",
+            "iucn": "LC (2021) se P. natalensis confirmada",
+            "iucn_source": "https://doi.org/10.2305/IUCN.UK.2021-2.RLTS.T13300560A13300564.en ; https://www.ewade.co.sz/wp-content/uploads/2026/02/MNWAP-1B-ESIA_ESMP.pdf#page=133",
+            "cites": "II para P. natalensis, se confirmado",
+            "cites_source": "https://biodiversityadvisor.sanbi.org/search/detail/81238",
+            "cms": "Não localizado na listagem consultada para P. natalensis",
+            "cms_source": "https://www.cms.int/sites/default/files/basic_page_documents/revised-appendices_cop15_e.pdf",
+            "caveats": "Não aplicar a toda família automaticamente."
+          }
+        ],
+        "policy": "Conservation statuses retain uncertainty and use the listing effective at the event date. No conversion of mass to animals."
+      },
+      "context_references": [
+        {
+          "id": "O",
+          "type": "case_source",
+          "label": "[O]",
+          "url": "https://eswatinipositivenews.online/timshele-over-skinned-python-sale/"
+        },
+        {
+          "id": "O",
+          "type": "case_source",
+          "label": "[O]",
+          "url": "https://fliphtml5.com/xoczu/qnua/"
+        },
+        {
+          "id": "T",
+          "type": "technical_reference",
+          "label": "[T]",
+          "url": "https://www.ewade.co.sz/wp-content/uploads/2026/02/MNWAP-1B-ESIA_ESMP.pdf#page=133"
+        },
+        {
+          "id": "T",
+          "type": "technical_reference",
+          "label": "[T]",
+          "url": "https://doi.org/10.2305/IUCN.UK.2021-2.RLTS.T13300560A13300564.en"
+        },
+        {
+          "id": "T",
+          "type": "technical_reference",
+          "label": "[T]",
+          "url": "https://biodiversityadvisor.sanbi.org/search/detail/81238"
+        },
+        {
+          "id": "T",
+          "type": "technical_reference",
+          "label": "[T]",
+          "url": "https://www.cms.int/sites/default/files/basic_page_documents/revised-appendices_cop15_e.pdf"
+        }
+      ],
+      "context_evidence_audit": {
+        "review_date": "2026-12-18",
+        "categories_present": [
+          "O",
+          "T"
+        ],
+        "no_forced_references": true,
+        "no_route_inference": true,
+        "trade_not_proven": false,
+        "source_case_notes": "18/12 — duas fontes locais, data e indício de oferta; identificação condicional, sem itinerário, comprador ou operação internacional.",
+        "deduplication": "Canonical manifest (1913 records) and relevant monthly directory lists compared; similar localities/distinct dates checked. Not full semantic audit."
+      },
+      "quantity_dead": 1,
+      "title_pt": "Polícia recupera píton morta após denúncia de anúncio de venda em Zandondo",
+      "location_label_pt": "Zandondo — área de atuação da polícia de Mliba",
+      "fauna_label_pt": "Répteis",
+      "taxon_text_pt": "Pythonidae spp. (cf. Python natalensis, não confirmado)",
+      "modal_label_pt": "Oferta online e posse em imóvel",
+      "quantity_label_pt": "1 espécime morto/esfolado",
+      "quantity_note_pt": "Um espécime; identificação da espécie pendente.",
+      "geographic_note_pt": "Referência de Mliba; posição exata em Zandondo desconhecida.",
+      "card_text_pt": "Polícia recupera píton morta após denúncia de anúncio de venda em Zandondo. Um espécime; identificação da espécie pendente.",
+      "context_pt": "[O] Em Zandondo, polícia de Mliba apreendeu uma píton morta e esfolada após denúncia de anúncio para compradores em rede social. O jornal Eswatini Observer corroborou a data e local. [T] O documento ambiental de Eswatini identifica P. natalensis como espécie nativa protegida e fornece contexto, mas não confirma o exemplar. [T] P. natalensis, se confirmado, LC (2021), CITES II e sem listagem CMS encontrada; outros pitonídeos podem ter proteção diferente. Não inferir motivação comercial específica.",
+      "route_audit_note_pt": "Nenhuma rota de tráfico confirmada.",
+      "references_text_pt": "[O] https://eswatinipositivenews.online/timshele-over-skinned-python-sale/ ; [O] https://fliphtml5.com/xoczu/qnua/ ; [T] https://www.ewade.co.sz/wp-content/uploads/2026/02/MNWAP-1B-ESIA_ESMP.pdf#page=133 ; [T] https://doi.org/10.2305/IUCN.UK.2021-2.RLTS.T13300560A13300564.en ; [T] https://biodiversityadvisor.sanbi.org/search/detail/81238 ; [T] https://www.cms.int/sites/default/files/basic_page_documents/revised-appendices_cop15_e.pdf",
+      "title_en": "Police recover dead python after reported sale advertisement in Zandondo",
+      "location_label_en": "Zandondo, Mliba area, Manzini",
+      "fauna_label_en": "Reptiles",
+      "taxon_text_en": "Pythonidae; cf. Python natalensis, unconfirmed",
+      "modal_label_en": "Online offer and possession",
+      "quantity_label_en": "1 dead, skinned python",
+      "quantity_note_en": "One specimen; species pending.",
+      "geographic_note_en": "Mliba reference; exact Zandondo position unknown.",
+      "card_text_en": "Police recover dead python after reported sale advertisement in Zandondo. One specimen; species pending.",
+      "context_en": "[O] At Zandondo, Mliba police recovered a dead, skinned python after a reported social-media sale advertisement. Eswatini Observer corroborated the date and place. [T] Eswatini environmental documentation identifies P. natalensis as native and protected, but does not identify this specimen. [T] If P. natalensis is confirmed, LC (2021), CITES II and no CMS listing found; other pythons may have different protection. Do not infer a particular end use.",
+      "route_audit_note_en": "No confirmed trafficking route.",
+      "references_text_en": "[O] https://eswatinipositivenews.online/timshele-over-skinned-python-sale/ ; [O] https://fliphtml5.com/xoczu/qnua/ ; [T] https://www.ewade.co.sz/wp-content/uploads/2026/02/MNWAP-1B-ESIA_ESMP.pdf#page=133 ; [T] https://doi.org/10.2305/IUCN.UK.2021-2.RLTS.T13300560A13300564.en ; [T] https://biodiversityadvisor.sanbi.org/search/detail/81238 ; [T] https://www.cms.int/sites/default/files/basic_page_documents/revised-appendices_cop15_e.pdf",
+      "title_es": "Policía recupera pitón muerta tras denuncia de anuncio de venta en Zandondo",
+      "location_label_es": "Zandondo, zona de Mliba, Manzini",
+      "fauna_label_es": "Reptiles",
+      "taxon_text_es": "Pythonidae; cf. Python natalensis, sin confirmar",
+      "modal_label_es": "Oferta en línea y posesión",
+      "quantity_label_es": "1 pitón muerta y desollada",
+      "quantity_note_es": "Un ejemplar; especie pendiente.",
+      "geographic_note_es": "Referencia de Mliba; ubicación exacta de Zandondo desconocida.",
+      "card_text_es": "Policía recupera pitón muerta tras denuncia de anuncio de venta en Zandondo. Un ejemplar; especie pendiente.",
+      "context_es": "[O] En Zandondo, la policía de Mliba recuperó una pitón muerta y desollada tras una denuncia por anuncio de venta en redes sociales. Eswatini Observer corroboró fecha y lugar. [T] Documentación ambiental de Eswatini identifica P. natalensis como nativa y protegida, sin identificar el ejemplar. [T] Si se confirma P. natalensis, LC (2021), CITES II y sin listado CMS encontrado; otras pitones pueden tener protección distinta. No inferir el uso final.",
+      "route_audit_note_es": "Ninguna ruta de tráfico confirmada.",
+      "references_text_es": "[O] https://eswatinipositivenews.online/timshele-over-skinned-python-sale/ ; [O] https://fliphtml5.com/xoczu/qnua/ ; [T] https://www.ewade.co.sz/wp-content/uploads/2026/02/MNWAP-1B-ESIA_ESMP.pdf#page=133 ; [T] https://doi.org/10.2305/IUCN.UK.2021-2.RLTS.T13300560A13300564.en ; [T] https://biodiversityadvisor.sanbi.org/search/detail/81238 ; [T] https://www.cms.int/sites/default/files/basic_page_documents/revised-appendices_cop15_e.pdf",
+      "occurred_at": "2026-12-04T00:00:00Z",
+      "occurred_at_precision": "day"
+    },
+    {
+      "id": "tgh-20261210-br-itumbiara-14-birds",
+      "tgh_record_id": "TG-H-20261210-AM-BR-GO-ITUMBIARA14BIRDS-001",
+      "status": "VALIDATED",
+      "country": "Brasil",
+      "country_code": "BR",
+      "region": "Américas",
+      "event_date": "2026-12-10",
+      "event_end_date": null,
+      "event_date_precision": "day",
+      "publication_date": "2026-12-12",
+      "publication_date_precision": "day",
+      "date_role": "event_confirmed_publication_separate",
+      "coordinates": {
+        "lat": -18.3295,
+        "lon": -49.4418
+      },
+      "coordinate_precision": "locality_generalized",
+      "georeference_method": "documented_locality_reference",
+      "georeference_source": "https://mapcarta.com/pt/24993680",
+      "is_exact_seizure_position": false,
+      "fauna_groups_aggregated": [
+        "Aves"
+      ],
+      "modal_primary": "Veículo / guarda e comércio",
+      "quantity_count": 14,
+      "quantity_kind": "animals",
+      "quantity_qualifier": "exact",
+      "quantity_by_group": {
+        "Aves": 14
+      },
+      "quantity_unassigned": 0,
+      "aggregate_operation": false,
+      "exclude_from_totals": false,
+      "trafficking_evidence_level": "DIRECT_TRADE_OR_DOCUMENTED_IRREGULAR_TRANSPORT",
+      "route_audit_status": "NO_GEOGRAPHIC_ROUTE_DOCUMENTED",
+      "source_label": "www.gynnoticias.com.br",
+      "source_url": "https://www.gynnoticias.com.br/policia/homem-e-preso-suspeito-de-comercio-irregular-de-aves-silvestres-em-itumbiara/6427",
+      "taxon_text": "2 azulões (cf. Cyanoloxia brissonii); 3 trinca-ferros (cf. Saltator similis); 9 canários-da-terra-peruanos (cf. Sicalis flaveola; subespécie incerta)",
+      "localization_schema_version": 1,
+      "case_context_status": "PT_EN_ES_OSINT_REVIEWED",
+      "source_reconciliation_status": "TG_H_PUBLICATION_AUDIT_2026_12_18",
+      "ingestion_batch": "TG-H-2026-12-18-GLOBAL-USER-PUBLICATION-APPROVED",
+      "image_url": null,
+      "image_source_url": null,
+      "image_status": "NOT_VALIDATED",
+      "species_conservation_review": {
+        "review_date": "2026-12-18",
+        "records": [
+          {
+            "id": "TG-H-20261210-AM-BR-GO-ITUMBIARA14BIRDS-001",
+            "taxon": "cf. Cyanoloxia brissonii (azulão)",
+            "quantity": "2",
+            "identification": "Nome vulgar; cf.",
+            "iucn": "LC (se confirmado)",
+            "iucn_source": "https://datazone.birdlife.org/species/factsheet/ultramarine-grosbeak-cyanoloxia-brissonii",
+            "cites": "Não localizado para táxon provável",
+            "cites_source": "https://eur-lex.europa.eu/eli/reg/2026/1383/oj/eng/pdf",
+            "cms": "Não localizado para táxon provável",
+            "cms_source": "https://www.cms.int/sites/default/files/basic_page_documents/revised-appendices_cop15_e.pdf",
+            "caveats": "Correspondência nominal provável; confirmar espécie."
+          },
+          {
+            "id": "TG-H-20261210-AM-BR-GO-ITUMBIARA14BIRDS-001",
+            "taxon": "cf. Saltator similis (trinca-ferro)",
+            "quantity": "3",
+            "identification": "Nome vulgar; cf.",
+            "iucn": "LC (se confirmado)",
+            "iucn_source": "https://datazone.birdlife.org/species/factsheet/green-winged-saltator-saltator-similis",
+            "cites": "Não localizado para táxon provável",
+            "cites_source": "https://eur-lex.europa.eu/eli/reg/2026/1383/oj/eng/pdf",
+            "cms": "Não localizado para táxon provável",
+            "cms_source": "https://www.cms.int/sites/default/files/basic_page_documents/revised-appendices_cop15_e.pdf",
+            "caveats": "Confirmar espécie; dois teriam sido negociados."
+          },
+          {
+            "id": "TG-H-20261210-AM-BR-GO-ITUMBIARA14BIRDS-001",
+            "taxon": "cf. Sicalis flaveola (canário-da-terra-peruano)",
+            "quantity": "9",
+            "identification": "Nome vulgar; subespécie não confirmada",
+            "iucn": "LC (se confirmado)",
+            "iucn_source": "https://datazone.birdlife.org/species/factsheet/saffron-finch-sicalis-flaveola",
+            "cites": "Não localizado para táxon provável",
+            "cites_source": "https://eur-lex.europa.eu/eli/reg/2026/1383/oj/eng/pdf",
+            "cms": "Não localizado para táxon provável",
+            "cms_source": "https://www.cms.int/sites/default/files/basic_page_documents/revised-appendices_cop15_e.pdf",
+            "caveats": "Não inferir origem peruana pelo nome do animal."
+          }
+        ],
+        "policy": "Conservation statuses retain uncertainty and use the listing effective at the event date. No conversion of mass to animals."
+      },
+      "context_references": [
+        {
+          "id": "O",
+          "type": "case_source",
+          "label": "[O]",
+          "url": "https://www.gynnoticias.com.br/policia/homem-e-preso-suspeito-de-comercio-irregular-de-aves-silvestres-em-itumbiara/6427"
+        },
+        {
+          "id": "O",
+          "type": "case_source",
+          "label": "[O]",
+          "url": "https://jornalogoias.com.br/policia/homem-e-preso-em-itumbiara-por-suspeita-de-comercio-ilegal-de-aves-silvestres/"
+        },
+        {
+          "id": "T",
+          "type": "technical_reference",
+          "label": "[T]",
+          "url": "https://doi.org/10.1017/S095927091200010X"
+        },
+        {
+          "id": "T",
+          "type": "technical_reference",
+          "label": "[T]",
+          "url": "https://doi.org/10.1016/j.biocon.2012.02.009"
+        },
+        {
+          "id": "T",
+          "type": "technical_reference",
+          "label": "[T]",
+          "url": "https://datazone.birdlife.org/species/factsheet/ultramarine-grosbeak-cyanoloxia-brissonii"
+        },
+        {
+          "id": "T",
+          "type": "technical_reference",
+          "label": "[T]",
+          "url": "https://datazone.birdlife.org/species/factsheet/green-winged-saltator-saltator-similis"
+        },
+        {
+          "id": "T",
+          "type": "technical_reference",
+          "label": "[T]",
+          "url": "https://datazone.birdlife.org/species/factsheet/saffron-finch-sicalis-flaveola"
+        },
+        {
+          "id": "T",
+          "type": "technical_reference",
+          "label": "[T]",
+          "url": "https://eur-lex.europa.eu/eli/reg/2026/1383/oj/eng/pdf"
+        },
+        {
+          "id": "T",
+          "type": "technical_reference",
+          "label": "[T]",
+          "url": "https://www.cms.int/sites/default/files/basic_page_documents/revised-appendices_cop15_e.pdf"
+        }
+      ],
+      "context_evidence_audit": {
+        "review_date": "2026-12-18",
+        "categories_present": [
+          "O",
+          "T"
+        ],
+        "no_forced_references": true,
+        "no_route_inference": true,
+        "trade_not_proven": false,
+        "source_case_notes": "18/12/2026 — cruzamento de fontes locais, unidade, indício comercial, datas e táxons; nomes científicos condicionais; sem imputar rota.",
+        "deduplication": "Canonical manifest (1913 records) and relevant monthly directory lists compared; similar localities/distinct dates checked. Not full semantic audit."
+      },
+      "quantity_alive": 14,
+      "title_pt": "Polícia apreende 14 aves silvestres em investigação de comércio em Itumbiara",
+      "location_label_pt": "Itumbiara",
+      "fauna_label_pt": "Aves",
+      "taxon_text_pt": "2 azulões (cf. Cyanoloxia brissonii); 3 trinca-ferros (cf. Saltator similis); 9 canários-da-terra-peruanos (cf. Sicalis flaveola; subespécie incerta)",
+      "modal_label_pt": "Veículo / guarda e comércio",
+      "quantity_label_pt": "14 aves vivas; 37 gaiolas separadamente",
+      "quantity_note_pt": "37 gaiolas separadas; duas negociações anteriores relatadas não constituem aves adicionais.",
+      "geographic_note_pt": "Referência aproximada da localidade documentada, não posição exata da apreensão.",
+      "card_text_pt": "Polícia apreende 14 aves silvestres em investigação de comércio em Itumbiara. 37 gaiolas separadas; duas negociações anteriores relatadas não constituem aves adicionais.",
+      "context_pt": "[O] Polícia relatou 14 aves e 37 gaiolas; dois trinca-ferros já teriam sido negociados para revenda. A declaração de aquisição em SP não comprova origem de captura. [T] Estudos do comércio brasileiro de aves documentam demanda de passeriformes para cativeiro; isso contextualiza, mas não prova vínculo com outras redes. [T] Os três táxons prováveis são LC; CITES/CMS sem listagem nominal localizada para os táxons prováveis. Aves devem ser identificadas por especialista.",
+      "route_audit_note_pt": "Nenhuma rota de tráfico confirmada.",
+      "references_text_pt": "[O] https://www.gynnoticias.com.br/policia/homem-e-preso-suspeito-de-comercio-irregular-de-aves-silvestres-em-itumbiara/6427 ; [O] https://jornalogoias.com.br/policia/homem-e-preso-em-itumbiara-por-suspeita-de-comercio-ilegal-de-aves-silvestres/ ; [T] https://doi.org/10.1017/S095927091200010X ; [T] https://doi.org/10.1016/j.biocon.2012.02.009 ; [T] https://datazone.birdlife.org/species/factsheet/ultramarine-grosbeak-cyanoloxia-brissonii ; [T] https://datazone.birdlife.org/species/factsheet/green-winged-saltator-saltator-similis ; [T] https://datazone.birdlife.org/species/factsheet/saffron-finch-sicalis-flaveola ; [T] https://eur-lex.europa.eu/eli/reg/2026/1383/oj/eng/pdf ; [T] https://www.cms.int/sites/default/files/basic_page_documents/revised-appendices_cop15_e.pdf",
+      "title_en": "Police seize 14 wild birds in Itumbiara trade investigation",
+      "location_label_en": "Itumbiara, Goiás",
+      "fauna_label_en": "Birds",
+      "taxon_text_en": "2 grosbeaks, 3 saltators, 9 saffron finches; provisional IDs",
+      "modal_label_en": "Transport and suspected trade",
+      "quantity_label_en": "14 live birds",
+      "quantity_note_en": "37 cages separately; do not add two earlier reported transactions.",
+      "geographic_note_en": "Approximate reference for reported locality, not exact seizure position.",
+      "card_text_en": "Police seize 14 wild birds in Itumbiara trade investigation. 37 cages separately; do not add two earlier reported transactions.",
+      "context_en": "[O] Police reported 14 birds and 37 cages; two saltators had reportedly been negotiated for resale. The reported purchase in São Paulo does not establish capture origin. [T] Studies of Brazilian bird trade document demand for captive passerines, but do not establish connections with other networks. [T] All three probable taxa are LC; no CITES/CMS listing found for those probable taxa. Expert identification is needed.",
+      "route_audit_note_en": "No confirmed trafficking route.",
+      "references_text_en": "[O] https://www.gynnoticias.com.br/policia/homem-e-preso-suspeito-de-comercio-irregular-de-aves-silvestres-em-itumbiara/6427 ; [O] https://jornalogoias.com.br/policia/homem-e-preso-em-itumbiara-por-suspeita-de-comercio-ilegal-de-aves-silvestres/ ; [T] https://doi.org/10.1017/S095927091200010X ; [T] https://doi.org/10.1016/j.biocon.2012.02.009 ; [T] https://datazone.birdlife.org/species/factsheet/ultramarine-grosbeak-cyanoloxia-brissonii ; [T] https://datazone.birdlife.org/species/factsheet/green-winged-saltator-saltator-similis ; [T] https://datazone.birdlife.org/species/factsheet/saffron-finch-sicalis-flaveola ; [T] https://eur-lex.europa.eu/eli/reg/2026/1383/oj/eng/pdf ; [T] https://www.cms.int/sites/default/files/basic_page_documents/revised-appendices_cop15_e.pdf",
+      "title_es": "Policía decomisa 14 aves silvestres en investigación de comercio en Itumbiara",
+      "location_label_es": "Itumbiara, Goiás",
+      "fauna_label_es": "Aves",
+      "taxon_text_es": "2 azulones, 3 saltadores, 9 canarios de tierra peruanos; identificación provisional",
+      "modal_label_es": "Transporte y comercio investigado",
+      "quantity_label_es": "14 aves vivas",
+      "quantity_note_es": "37 jaulas por separado; no sumar las dos negociaciones previas.",
+      "geographic_note_es": "Referencia aproximada de localidad documentada, no posición exacta del decomiso.",
+      "card_text_es": "Policía decomisa 14 aves silvestres en investigación de comercio en Itumbiara. 37 jaulas por separado; no sumar las dos negociaciones previas.",
+      "context_es": "[O] La policía informó 14 aves y 37 jaulas; dos saltadores habrían sido negociados para reventa. La compra declarada en São Paulo no demuestra el origen de captura. [T] Estudios del comercio brasileño de aves documentan demanda de paseriformes cautivos, sin demostrar vínculos con otras redes. [T] Los tres taxones probables son LC; no se localizó inclusión CITES/CMS para ellos. Se requiere identificación experta.",
+      "route_audit_note_es": "Ninguna ruta de tráfico confirmada.",
+      "references_text_es": "[O] https://www.gynnoticias.com.br/policia/homem-e-preso-suspeito-de-comercio-irregular-de-aves-silvestres-em-itumbiara/6427 ; [O] https://jornalogoias.com.br/policia/homem-e-preso-em-itumbiara-por-suspeita-de-comercio-ilegal-de-aves-silvestres/ ; [T] https://doi.org/10.1017/S095927091200010X ; [T] https://doi.org/10.1016/j.biocon.2012.02.009 ; [T] https://datazone.birdlife.org/species/factsheet/ultramarine-grosbeak-cyanoloxia-brissonii ; [T] https://datazone.birdlife.org/species/factsheet/green-winged-saltator-saltator-similis ; [T] https://datazone.birdlife.org/species/factsheet/saffron-finch-sicalis-flaveola ; [T] https://eur-lex.europa.eu/eli/reg/2026/1383/oj/eng/pdf ; [T] https://www.cms.int/sites/default/files/basic_page_documents/revised-appendices_cop15_e.pdf",
+      "occurred_at": "2026-12-10T00:00:00Z",
+      "occurred_at_precision": "day"
+    },
+    {
+      "id": "tgh-20261215-in-pusad-one-live-pangolin",
+      "tgh_record_id": "TG-H-20261215-AS-IN-MH-PUSAD-PANGOLIN-001",
+      "status": "VALIDATED",
+      "country": "Índia",
+      "country_code": "IN",
+      "region": "Ásia",
+      "event_date": "2026-12-15",
+      "event_end_date": null,
+      "event_date_precision": "day",
+      "publication_date": "2026-12-17",
+      "publication_date_precision": "day",
+      "date_role": "event_confirmed_publication_separate",
+      "coordinates": {
+        "lat": 19.9081,
+        "lon": 77.5707
+      },
+      "coordinate_precision": "locality_generalized",
+      "georeference_method": "documented_locality_reference",
+      "georeference_source": "https://mapcarta.com/pt/14863986",
+      "is_exact_seizure_position": false,
+      "fauna_groups_aggregated": [
+        "Mamíferos"
+      ],
+      "modal_primary": "Operação policial/florestal",
+      "quantity_count": 1,
+      "quantity_kind": "animals",
+      "quantity_qualifier": "exact",
+      "quantity_by_group": {
+        "Mamíferos": 1
+      },
+      "quantity_unassigned": 0,
+      "aggregate_operation": false,
+      "exclude_from_totals": false,
+      "trafficking_evidence_level": "DIRECT_TRADE_OR_DOCUMENTED_IRREGULAR_TRANSPORT",
+      "route_audit_status": "NO_GEOGRAPHIC_ROUTE_DOCUMENTED",
+      "source_label": "www.loksatta.com",
+      "source_url": "https://www.loksatta.com/nagpur/wccb-mumbai-and-pusad-forest-officials-bust-pangolin-smuggling-in-yavatmal-amy-95-6327451/",
+      "taxon_text": "Pangolim (Manidae; espécie não confirmada)",
+      "localization_schema_version": 1,
+      "case_context_status": "PT_EN_ES_OSINT_REVIEWED",
+      "source_reconciliation_status": "TG_H_PUBLICATION_AUDIT_2026_12_18",
+      "ingestion_batch": "TG-H-2026-12-18-GLOBAL-USER-PUBLICATION-APPROVED",
+      "image_url": null,
+      "image_source_url": null,
+      "image_status": "NOT_VALIDATED",
+      "species_conservation_review": {
+        "review_date": "2026-12-18",
+        "records": [
+          {
+            "id": "TG-H-20261215-AS-IN-MH-PUSAD-PANGOLIN-001",
+            "taxon": "Manidae",
+            "quantity": "1 indivíduo vivo",
+            "identification": "Família reportada; espécie não informada",
+            "iucn": "Indeterminado; EN/CR/VU variam por espécie",
+            "iucn_source": "https://avs.nparks.gov.sg/wildlife/wildlife-trade/wildlife-forensics/fauna-identification/pangolins/",
+            "cites": "I — toda Manidae",
+            "cites_source": "https://avs.nparks.gov.sg/wildlife/wildlife-trade/wildlife-forensics/fauna-identification/pangolins/",
+            "cms": "Não localizado na lista vigente",
+            "cms_source": "https://www.cms.int/sites/default/files/basic_page_documents/revised-appendices_cop15_e.pdf",
+            "caveats": "Não inferir espécie a partir de local; candidatos asiáticos M. crassicaudata EN e M. pentadactyla CR."
+          }
+        ],
+        "policy": "Conservation statuses retain uncertainty and use the listing effective at the event date. No conversion of mass to animals."
+      },
+      "context_references": [
+        {
+          "id": "O",
+          "type": "case_source",
+          "label": "[O]",
+          "url": "https://www.loksatta.com/nagpur/wccb-mumbai-and-pusad-forest-officials-bust-pangolin-smuggling-in-yavatmal-amy-95-6327451/"
+        },
+        {
+          "id": "O",
+          "type": "case_source",
+          "label": "[O]",
+          "url": "https://www.bhaskarhindi.com/city/yavatmal/yavatmal-pusad-news-pangolin-ki-taskari-karte-11-aaropi-girftar-ek-jeevit-vanyaprani-mukt-karaya-1408110"
+        },
+        {
+          "id": "T",
+          "type": "technical_reference",
+          "label": "[T]",
+          "url": "https://www.traffic.org/publications/reports/indias-pangolins-in-illegal-wildlife-trade-2023/"
+        },
+        {
+          "id": "T",
+          "type": "technical_reference",
+          "label": "[T]",
+          "url": "https://avs.nparks.gov.sg/wildlife/wildlife-trade/wildlife-forensics/fauna-identification/pangolins/"
+        },
+        {
+          "id": "T",
+          "type": "technical_reference",
+          "label": "[T]",
+          "url": "https://www.cms.int/sites/default/files/basic_page_documents/revised-appendices_cop15_e.pdf"
+        }
+      ],
+      "context_evidence_audit": {
+        "review_date": "2026-12-18",
+        "categories_present": [
+          "O",
+          "T"
+        ],
+        "no_forced_references": true,
+        "no_route_inference": true,
+        "trade_not_proven": false,
+        "source_case_notes": "Duas notícias locais em idiomas distintos; suspeita de articulação internacional não é rota nem venda concluída.",
+        "deduplication": "Canonical manifest (1913 records) and relevant monthly directory lists compared; similar localities/distinct dates checked. Not full semantic audit."
+      },
+      "quantity_alive": 1,
+      "title_pt": "Operação conjunta recupera um pangolim vivo em Pusad",
+      "location_label_pt": "Jyotinagar, área de Ghatodi, Pusad",
+      "fauna_label_pt": "Mamíferos",
+      "taxon_text_pt": "Pangolim (Manidae; espécie não confirmada)",
+      "modal_label_pt": "Operação policial/florestal",
+      "quantity_label_pt": "1 indivíduo vivo",
+      "quantity_note_pt": "Onze suspeitos, um animal.",
+      "geographic_note_pt": "Referência aproximada da localidade documentada, não posição exata da apreensão.",
+      "card_text_pt": "Operação conjunta recupera um pangolim vivo em Pusad. Onze suspeitos, um animal.",
+      "context_pt": "[O] Operação do WCCB e agentes de Pusad retirou um pangolim vivo de uma rede suspeita; procedência, comprador e preço permanecem sob investigação. [T] TRAFFIC/WWF-India documentaram 342 episódios de apreensão de pangolins em 2018–2022. Não prova ligação com rede interestadual ou internacional. Manidae: CITES I; IUCN por espécie indeterminada (M. crassicaudata EN, M. pentadactyla CR, condicionais); sem CMS encontrada.",
+      "route_audit_note_pt": "Nenhuma rota de tráfico confirmada.",
+      "references_text_pt": "[O] https://www.loksatta.com/nagpur/wccb-mumbai-and-pusad-forest-officials-bust-pangolin-smuggling-in-yavatmal-amy-95-6327451/ ; [O] https://www.bhaskarhindi.com/city/yavatmal/yavatmal-pusad-news-pangolin-ki-taskari-karte-11-aaropi-girftar-ek-jeevit-vanyaprani-mukt-karaya-1408110 ; [T] https://www.traffic.org/publications/reports/indias-pangolins-in-illegal-wildlife-trade-2023/ ; [T] https://avs.nparks.gov.sg/wildlife/wildlife-trade/wildlife-forensics/fauna-identification/pangolins/ ; [T] https://www.cms.int/sites/default/files/basic_page_documents/revised-appendices_cop15_e.pdf",
+      "title_en": "Joint operation recovers one live pangolin in Pusad",
+      "location_label_en": "Jyotinagar, Ghatodi, Pusad",
+      "fauna_label_en": "Mammals",
+      "taxon_text_en": "Manidae; species unconfirmed",
+      "modal_label_en": "Anti-trafficking operation",
+      "quantity_label_en": "1 live pangolin",
+      "quantity_note_en": "Eleven suspects, one animal.",
+      "geographic_note_en": "Approximate reference for reported locality, not exact seizure position.",
+      "card_text_en": "Joint operation recovers one live pangolin in Pusad. Eleven suspects, one animal.",
+      "context_en": "[O] WCCB and Pusad officers recovered one live pangolin from a suspected network; source, buyer and price remain under investigation. [T] TRAFFIC/WWF-India documented 342 pangolin seizure incidents in 2018–2022. This does not establish an interstate or international link. Manidae: CITES I; species-level IUCN unresolved (M. crassicaudata EN, M. pentadactyla CR if confirmed); no CMS listing found.",
+      "route_audit_note_en": "No confirmed trafficking route.",
+      "references_text_en": "[O] https://www.loksatta.com/nagpur/wccb-mumbai-and-pusad-forest-officials-bust-pangolin-smuggling-in-yavatmal-amy-95-6327451/ ; [O] https://www.bhaskarhindi.com/city/yavatmal/yavatmal-pusad-news-pangolin-ki-taskari-karte-11-aaropi-girftar-ek-jeevit-vanyaprani-mukt-karaya-1408110 ; [T] https://www.traffic.org/publications/reports/indias-pangolins-in-illegal-wildlife-trade-2023/ ; [T] https://avs.nparks.gov.sg/wildlife/wildlife-trade/wildlife-forensics/fauna-identification/pangolins/ ; [T] https://www.cms.int/sites/default/files/basic_page_documents/revised-appendices_cop15_e.pdf",
+      "title_es": "Operación conjunta recupera un pangolín vivo en Pusad",
+      "location_label_es": "Jyotinagar, Ghatodi, Pusad",
+      "fauna_label_es": "Mamíferos",
+      "taxon_text_es": "Manidae; especie no confirmada",
+      "modal_label_es": "Operación contra tráfico",
+      "quantity_label_es": "1 pangolín vivo",
+      "quantity_note_es": "Once sospechosos, un animal.",
+      "geographic_note_es": "Referencia aproximada de localidad documentada, no posición exacta del decomiso.",
+      "card_text_es": "Operación conjunta recupera un pangolín vivo en Pusad. Once sospechosos, un animal.",
+      "context_es": "[O] WCCB y agentes de Pusad recuperaron un pangolín vivo de una presunta red; procedencia, comprador y precio siguen bajo investigación. [T] TRAFFIC/WWF-India documentaron 342 decomisos de pangolines en 2018–2022. No demuestra vínculo interestatal o internacional. Manidae: CITES I; UICN por especie indeterminada (M. crassicaudata EN, M. pentadactyla CR, condicionales); sin listado CMS encontrado.",
+      "route_audit_note_es": "Ninguna ruta de tráfico confirmada.",
+      "references_text_es": "[O] https://www.loksatta.com/nagpur/wccb-mumbai-and-pusad-forest-officials-bust-pangolin-smuggling-in-yavatmal-amy-95-6327451/ ; [O] https://www.bhaskarhindi.com/city/yavatmal/yavatmal-pusad-news-pangolin-ki-taskari-karte-11-aaropi-girftar-ek-jeevit-vanyaprani-mukt-karaya-1408110 ; [T] https://www.traffic.org/publications/reports/indias-pangolins-in-illegal-wildlife-trade-2023/ ; [T] https://avs.nparks.gov.sg/wildlife/wildlife-trade/wildlife-forensics/fauna-identification/pangolins/ ; [T] https://www.cms.int/sites/default/files/basic_page_documents/revised-appendices_cop15_e.pdf",
+      "occurred_at": "2026-12-15T00:00:00Z",
+      "occurred_at_precision": "day"
+    },
+    {
+      "id": "tgh-20261215-mg-analamanga-seven-turtles",
+      "tgh_record_id": "TG-H-20261215-AF-MG-ANALAMANGA7TORTOISES-001",
+      "status": "VALIDATED",
+      "country": "Madagascar",
+      "country_code": "MG",
+      "region": "África",
+      "event_date": null,
+      "event_end_date": null,
+      "event_date_precision": "unknown",
+      "publication_date": "2026-12-15",
+      "publication_date_precision": "day",
+      "date_role": "publication_only_event_day_unconfirmed",
+      "coordinates": {
+        "lat": -18.45,
+        "lon": 47.5
+      },
+      "coordinate_precision": "regional_reference_generalized",
+      "georeference_method": "documented_locality_reference",
+      "georeference_source": "https://www.geonames.org/7670856/analamanga.html",
+      "is_exact_seizure_position": false,
+      "fauna_groups_aggregated": [
+        "Répteis"
+      ],
+      "modal_primary": "Ofertas online e recuperação em operação de fiscalização",
+      "quantity_count": 7,
+      "quantity_kind": "animals",
+      "quantity_qualifier": "exact",
+      "quantity_by_group": {
+        "Répteis": 7
+      },
+      "quantity_unassigned": 0,
+      "aggregate_operation": false,
+      "exclude_from_totals": true,
+      "trafficking_evidence_level": "DIRECT_TRADE_OR_DOCUMENTED_IRREGULAR_TRANSPORT",
+      "route_audit_status": "NO_GEOGRAPHIC_ROUTE_DOCUMENTED",
+      "source_label": "www.environnement.mg",
+      "source_url": "https://www.environnement.mg/actualites/redd-analamanga-trafic-de-tortues-sur-facebook-sept-specimens-recuperes-a-la-suite-dune-operation-de-controle/",
+      "taxon_text": "Tartarugas (Testudines spp.); espécie não divulgada",
+      "localization_schema_version": 1,
+      "case_context_status": "PT_EN_ES_OSINT_REVIEWED",
+      "source_reconciliation_status": "TG_H_PUBLICATION_AUDIT_2026_12_18",
+      "ingestion_batch": "TG-H-2026-12-18-GLOBAL-USER-PUBLICATION-APPROVED",
+      "image_url": null,
+      "image_source_url": null,
+      "image_status": "NOT_VALIDATED",
+      "species_conservation_review": {
+        "review_date": "2026-12-18",
+        "records": [
+          {
+            "id": "TG-H-20261215-AF-MG-ANALAMANGA7TORTOISES-001",
+            "taxon": "Testudines spp.",
+            "quantity": "7",
+            "identification": "Tartarugas, sem identificação científica",
+            "iucn": "Indeterminado — identificação insuficiente",
+            "iucn_source": null,
+            "cites": "Indeterminado — identificação insuficiente; CITES conforme espécie",
+            "cites_source": "https://cites.org/eng/app/appendices.php?gtranslate=ru",
+            "cms": "Indeterminado — identificação insuficiente",
+            "cms_source": "https://www.cms.int/sites/default/files/basic_page_documents/revised-appendices_cop15_e.pdf",
+            "caveats": "Nenhuma atribuição específica; não presumir tartaruga-radiada."
+          }
+        ],
+        "policy": "Conservation statuses retain uncertainty and use the listing effective at the event date. No conversion of mass to animals."
+      },
+      "context_references": [
+        {
+          "id": "O",
+          "type": "case_source",
+          "label": "[O]",
+          "url": "https://www.environnement.mg/actualites/redd-analamanga-trafic-de-tortues-sur-facebook-sept-specimens-recuperes-a-la-suite-dune-operation-de-controle/"
+        },
+        {
+          "id": "T",
+          "type": "technical_reference",
+          "label": "[T]",
+          "url": "https://globalinitiative.net/analysis/illegal-online-trade-in-reptiles-from-madagascar/"
+        },
+        {
+          "id": "T",
+          "type": "technical_reference",
+          "label": "[T]",
+          "url": "https://www.traffic.org/site/assets/files/28032/wildlife_crime_court_cases_in_madagascar-full.pdf"
+        },
+        {
+          "id": "T",
+          "type": "technical_reference",
+          "label": "[T]",
+          "url": "https://doi.org/10.1038/s41598-026-65026-1"
+        },
+        {
+          "id": "T",
+          "type": "technical_reference",
+          "label": "[T]",
+          "url": "https://cites.org/eng/app/appendices.php?gtranslate=ru"
+        },
+        {
+          "id": "T",
+          "type": "technical_reference",
+          "label": "[T]",
+          "url": "https://www.cms.int/sites/default/files/basic_page_documents/revised-appendices_cop15_e.pdf"
+        }
+      ],
+      "context_evidence_audit": {
+        "review_date": "2026-12-18",
+        "categories_present": [
+          "O",
+          "T"
+        ],
+        "no_forced_references": true,
+        "no_route_inference": true,
+        "trade_not_proven": false,
+        "source_case_notes": "18/12 — comunicado oficial aberto e lido; dois anúncios sem alocação de exemplares. Data de publicação substituta e identificação insuficiente.",
+        "deduplication": "Canonical manifest (1913 records) and relevant monthly directory lists compared; similar localities/distinct dates checked. Not full semantic audit."
+      },
+      "title_pt": "MEDD recupera sete tartarugas associadas a ofertas de venda online em Analamanga",
+      "location_label_pt": "Região de Analamanga — ação conjunta de Avaradrano/Atsimondrano; endereço não divulgado",
+      "fauna_label_pt": "Répteis",
+      "taxon_text_pt": "Tartarugas (Testudines spp.); espécie não divulgada",
+      "modal_label_pt": "Ofertas online e recuperação em operação de fiscalização",
+      "quantity_label_pt": "7 espécimes recuperados",
+      "quantity_note_pt": "Dois anúncios, não dois lotes adicionais; data do fato desconhecida. Registro informativo, fora dos totais confirmados.",
+      "geographic_note_pt": "Referência regional de Analamanga; local exato não divulgado.",
+      "card_text_pt": "MEDD recupera sete tartarugas associadas a ofertas de venda online em Analamanga. Dois anúncios, não dois lotes adicionais; data do fato desconhecida.",
+      "context_pt": "[O] O MEDD comunicou recuperação de sete tartarugas associadas a duas publicações de venda no Facebook, em ação conjunta dos serviços de Analamanga; três pessoas estão sob investigação. [T] A análise da Global Initiative e relatório TRAFFIC documentam a relevância do comércio digital e de processos por tráfico de répteis em Madagascar. [T] Estudos de comércio online de quelônios ajudam a interpretar a modalidade, sem estabelecer vínculo entre redes. [T] Identificação insuficiente para IUCN, CITES e CMS específicos; não presumir A. radiata.",
+      "route_audit_note_pt": "Nenhuma rota de tráfico confirmada.",
+      "references_text_pt": "[O] https://www.environnement.mg/actualites/redd-analamanga-trafic-de-tortues-sur-facebook-sept-specimens-recuperes-a-la-suite-dune-operation-de-controle/ ; [T] https://globalinitiative.net/analysis/illegal-online-trade-in-reptiles-from-madagascar/ ; [T] https://www.traffic.org/site/assets/files/28032/wildlife_crime_court_cases_in_madagascar-full.pdf ; [T] https://doi.org/10.1038/s41598-026-65026-1 ; [T] https://cites.org/eng/app/appendices.php?gtranslate=ru ; [T] https://www.cms.int/sites/default/files/basic_page_documents/revised-appendices_cop15_e.pdf",
+      "title_en": "MEDD recovers seven turtles associated with online sale offers in Analamanga",
+      "location_label_en": "Analamanga Region (Avaradrano/Atsimondrano)",
+      "fauna_label_en": "Reptiles",
+      "taxon_text_en": "Testudines; species undisclosed",
+      "modal_label_en": "Online sale offers; recovery",
+      "quantity_label_en": "7 turtles",
+      "quantity_note_en": "Two advertisements, not two additional lots; event date unknown. Informational record, excluded from confirmed totals.",
+      "geographic_note_en": "Analamanga regional reference; exact site undisclosed.",
+      "card_text_en": "MEDD recovers seven turtles associated with online sale offers in Analamanga. Two advertisements, not two additional lots; event date unknown.",
+      "context_en": "[O] MEDD reported that seven turtles associated with two Facebook sale posts were recovered in a joint Analamanga enforcement action; three people are under investigation. [T] Global Initiative analysis and TRAFFIC reporting document online trade and reptile-trafficking prosecutions in Madagascar. [T] Studies of online chelonian trade contextualize the modality without establishing links between networks. [T] Species-level IUCN/CITES/CMS status is unresolved; do not assume A. radiata.",
+      "route_audit_note_en": "No confirmed trafficking route.",
+      "references_text_en": "[O] https://www.environnement.mg/actualites/redd-analamanga-trafic-de-tortues-sur-facebook-sept-specimens-recuperes-a-la-suite-dune-operation-de-controle/ ; [T] https://globalinitiative.net/analysis/illegal-online-trade-in-reptiles-from-madagascar/ ; [T] https://www.traffic.org/site/assets/files/28032/wildlife_crime_court_cases_in_madagascar-full.pdf ; [T] https://doi.org/10.1038/s41598-026-65026-1 ; [T] https://cites.org/eng/app/appendices.php?gtranslate=ru ; [T] https://www.cms.int/sites/default/files/basic_page_documents/revised-appendices_cop15_e.pdf",
+      "title_es": "MEDD recupera siete tortugas vinculadas a ofertas online en Analamanga",
+      "location_label_es": "Región de Analamanga (Avaradrano/Atsimondrano)",
+      "fauna_label_es": "Reptiles",
+      "taxon_text_es": "Testudines; especie no divulgada",
+      "modal_label_es": "Ofertas en línea; recuperación",
+      "quantity_label_es": "7 tortugas",
+      "quantity_note_es": "Dos anuncios, no dos lotes adicionales; fecha desconocida. Registro informativo, excluido de los totales confirmados.",
+      "geographic_note_es": "Referencia regional de Analamanga; ubicación exacta no divulgada.",
+      "card_text_es": "MEDD recupera siete tortugas vinculadas a ofertas online en Analamanga. Dos anuncios, no dos lotes adicionales; fecha desconocida.",
+      "context_es": "[O] El MEDD informó la recuperación de siete tortugas vinculadas a dos publicaciones de venta en Facebook durante una acción conjunta en Analamanga; tres personas están investigadas. [T] La Global Initiative y TRAFFIC documentan comercio digital y causas por tráfico de reptiles en Madagascar. [T] Estudios sobre el comercio en línea de quelonios contextualizan la modalidad sin vincular redes. [T] No se pueden atribuir categorías específicas de UICN/CITES/CMS; no presumir A. radiata.",
+      "route_audit_note_es": "Ninguna ruta de tráfico confirmada.",
+      "references_text_es": "[O] https://www.environnement.mg/actualites/redd-analamanga-trafic-de-tortues-sur-facebook-sept-specimens-recuperes-a-la-suite-dune-operation-de-controle/ ; [T] https://globalinitiative.net/analysis/illegal-online-trade-in-reptiles-from-madagascar/ ; [T] https://www.traffic.org/site/assets/files/28032/wildlife_crime_court_cases_in_madagascar-full.pdf ; [T] https://doi.org/10.1038/s41598-026-65026-1 ; [T] https://cites.org/eng/app/appendices.php?gtranslate=ru ; [T] https://www.cms.int/sites/default/files/basic_page_documents/revised-appendices_cop15_e.pdf",
+      "occurred_at": null,
+      "occurred_at_precision": "unknown"
+    },
+    {
+      "id": "tgh-20261217-id-bakauheni-415-birds",
+      "tgh_record_id": "TG-H-20261217-AS-ID-LAMPUNG415BIRDS-001",
+      "status": "VALIDATED",
+      "country": "Indonésia",
+      "country_code": "ID",
+      "region": "Ásia",
+      "event_date": "2026-12-17",
+      "event_end_date": null,
+      "event_date_precision": "day",
+      "publication_date": "2026-12-17",
+      "publication_date_precision": "day",
+      "date_role": "event_and_publication",
+      "coordinates": {
+        "lat": -5.86923,
+        "lon": 105.75481
+      },
+      "coordinate_precision": "locality_generalized",
+      "georeference_method": "documented_locality_reference",
+      "georeference_source": "https://mapcarta.com/35845364",
+      "is_exact_seizure_position": false,
+      "fauna_groups_aggregated": [
+        "Aves"
+      ],
+      "modal_primary": "Rodoviário — caminhão interceptado no porto",
+      "quantity_count": 415,
+      "quantity_kind": "animals",
+      "quantity_qualifier": "exact",
+      "quantity_by_group": {
+        "Aves": 415
+      },
+      "quantity_unassigned": 0,
+      "aggregate_operation": false,
+      "exclude_from_totals": true,
+      "trafficking_evidence_level": "DOCUMENTED_IRREGULAR_TRANSPORT_TRADE_UNCONFIRMED",
+      "route_audit_status": "REPORTED_DISPATCH_AND_INTENDED_DESTINATION_NOT_DRAWN",
+      "source_label": "lampung.idntimes.com",
+      "source_url": "https://lampung.idntimes.com/news/lampung/415-burung-ilegal-disita-dari-truk-di-bakauheni-ada-yang-dilindungi-00-5h6fh-7rhcy1",
+      "taxon_text": "415 aves; 59 nacionais protegidas e 356 reportadas não protegidas; 36 cucak ijo, 20 sepah raja, 2 cucak ranting; 1 protegida não discriminada",
+      "localization_schema_version": 1,
+      "case_context_status": "PT_EN_ES_OSINT_REVIEWED",
+      "source_reconciliation_status": "TG_H_PUBLICATION_AUDIT_2026_12_18",
+      "ingestion_batch": "TG-H-2026-12-18-GLOBAL-USER-PUBLICATION-APPROVED",
+      "image_url": null,
+      "image_source_url": null,
+      "image_status": "NOT_VALIDATED",
+      "species_conservation_review": {
+        "review_date": "2026-12-18",
+        "records": [
+          {
+            "id": "TG-H-20261217-AS-ID-LAMPUNG415BIRDS-001",
+            "taxon": "Chloropsis spp. (cucak ijo)",
+            "quantity": "36",
+            "identification": "Nome vernacular ambíguo; cf. C. sonnerati",
+            "iucn": "EN para C. sonnerati, somente condicional",
+            "iucn_source": "https://www.gbif.org/taxon/5Y9JQ",
+            "cites": "Não atribuível ao lote sem identificação",
+            "cites_source": "https://cites.org/eng/app/appendices.php",
+            "cms": "Sem listagem encontrada para Chloropsis; identificação condicional",
+            "cms_source": "https://www.cms.int/sites/default/files/basic_page_documents/revised-appendices_cop15_e.pdf",
+            "caveats": "Cucak ijo pode referir-se a mais de uma espécie; sem laudo."
+          },
+          {
+            "id": "TG-H-20261217-AS-ID-LAMPUNG415BIRDS-001",
+            "taxon": "cf. Aethopyga siparaja (sepah raja)",
+            "quantity": "20",
+            "identification": "Vernacular; candidata não confirmada",
+            "iucn": "LC 2025, se confirmado",
+            "iucn_source": "https://datazone.birdlife.org/species/factsheet/crimson-sunbird-aethopyga-siparaja",
+            "cites": "Não atribuível ao lote sem identificação",
+            "cites_source": "https://cites.org/eng/app/appendices.php",
+            "cms": "Sem listagem encontrada para Aethopyga siparaja; identificação condicional",
+            "cms_source": "https://www.cms.int/sites/default/files/basic_page_documents/revised-appendices_cop15_e.pdf",
+            "caveats": "Não confundir proteção nacional e listagem internacional."
+          },
+          {
+            "id": "TG-H-20261217-AS-ID-LAMPUNG415BIRDS-001",
+            "taxon": "Cucak ranting (possível Chloropsis spp.)",
+            "quantity": "2",
+            "identification": "Vernacular ambíguo",
+            "iucn": "INDETERMINADO — sem espécie confirmada",
+            "iucn_source": null,
+            "cites": "INDETERMINADO — sem espécie confirmada",
+            "cites_source": null,
+            "cms": "INDETERMINADO — sem espécie confirmada",
+            "cms_source": null,
+            "caveats": "Sem equivalência taxonômica inequívoca."
+          },
+          {
+            "id": "TG-H-20261217-AS-ID-LAMPUNG415BIRDS-001",
+            "taxon": "Aves protegidas não discriminadas",
+            "quantity": "1 residual (59−58)",
+            "identification": "Diferença aritmética, não espécie",
+            "iucn": "INDETERMINADO — sem espécie confirmada",
+            "iucn_source": null,
+            "cites": "INDETERMINADO — sem espécie confirmada",
+            "cites_source": null,
+            "cms": "INDETERMINADO — sem espécie confirmada",
+            "cms_source": null,
+            "caveats": "Não acrescentar ao total; inconsistência da descrição."
+          },
+          {
+            "id": "TG-H-20261217-AS-ID-LAMPUNG415BIRDS-001",
+            "taxon": "Aves não protegidas nacionalmente segundo fontes",
+            "quantity": "356",
+            "identification": "Sem espécie",
+            "iucn": "INDETERMINADO — sem espécie confirmada",
+            "iucn_source": null,
+            "cites": "INDETERMINADO — sem espécie confirmada",
+            "cites_source": null,
+            "cms": "INDETERMINADO — sem espécie confirmada",
+            "cms_source": null,
+            "caveats": "Proteção nacional não equivale a status internacional; 59+356=415."
+          }
+        ],
+        "policy": "Conservation statuses retain uncertainty and use the listing effective at the event date. No conversion of mass to animals."
+      },
+      "context_references": [
+        {
+          "id": "O",
+          "type": "case_source",
+          "label": "[O]",
+          "url": "https://lampung.rilis.id/Hukum/Berita/ratusan-burung-tanpa-dokumen-diamankan-kskp-FlVQ"
+        },
+        {
+          "id": "O",
+          "type": "case_source",
+          "label": "[O]",
+          "url": "https://web.lintaslampung.com/polisi-amankan-415-burung-tanpa-dokumen-di-pelabuhan-bakauheni/"
+        },
+        {
+          "id": "O",
+          "type": "case_source",
+          "label": "[O]",
+          "url": "https://lampung.idntimes.com/news/lampung/415-burung-ilegal-disita-dari-truk-di-bakauheni-ada-yang-dilindungi-00-5h6fh-7rhcy1"
+        },
+        {
+          "id": "T",
+          "type": "technical_reference",
+          "label": "[T]",
+          "url": "https://doi.org/10.1016/j.gecco.2026.e04193"
+        },
+        {
+          "id": "T",
+          "type": "technical_reference",
+          "label": "[T]",
+          "url": "https://www.gbif.org/taxon/5Y9JQ"
+        },
+        {
+          "id": "T",
+          "type": "technical_reference",
+          "label": "[T]",
+          "url": "https://cites.org/eng/app/appendices.php"
+        },
+        {
+          "id": "T",
+          "type": "technical_reference",
+          "label": "[T]",
+          "url": "https://www.cms.int/sites/default/files/basic_page_documents/revised-appendices_cop15_e.pdf"
+        },
+        {
+          "id": "T",
+          "type": "technical_reference",
+          "label": "[T]",
+          "url": "https://datazone.birdlife.org/species/factsheet/crimson-sunbird-aethopyga-siparaja"
+        }
+      ],
+      "context_evidence_audit": {
+        "review_date": "2026-12-18",
+        "categories_present": [
+          "O",
+          "T"
+        ],
+        "no_forced_references": true,
+        "no_route_inference": true,
+        "trade_not_proven": true,
+        "source_case_notes": "Duas fontes locais convergentes; não confundir proteção nacional com CITES e sem inferir venda. Classificação igual ao lote informativo de 03/12.",
+        "deduplication": "Canonical manifest (1913 records) and relevant monthly directory lists compared; similar localities/distinct dates checked. Not full semantic audit."
+      },
+      "quantity_alive": 415,
+      "reported_dispatch": "Panjang, Bandar Lampung",
+      "declared_destination": "Cikupa, Tangerang, Banten",
+      "title_pt": "Polícia intercepta 415 aves sem documentos em Bakauheni",
+      "location_label_pt": "Entrada do porto Bakauheni",
+      "fauna_label_pt": "Aves",
+      "taxon_text_pt": "415 aves; 59 nacionais protegidas e 356 reportadas não protegidas; 36 cucak ijo, 20 sepah raja, 2 cucak ranting; 1 protegida não discriminada",
+      "modal_label_pt": "Rodoviário — caminhão interceptado no porto",
+      "quantity_label_pt": "415 indivíduos (59+356; subtotais identificados somam 58)",
+      "quantity_note_pt": "59 protegidas nacionalmente, 356 reportadas não protegidas; só 58 protegidas discriminadas; sem venda comprovada. Registro informativo, fora dos totais confirmados.",
+      "geographic_note_pt": "Referência aproximada da localidade documentada, não posição exata da apreensão.",
+      "card_text_pt": "Polícia intercepta 415 aves sem documentos em Bakauheni. 59 protegidas nacionalmente, 356 reportadas não protegidas; só 58 protegidas discriminadas; sem venda comprovada.",
+      "context_pt": "[O] A polícia interceptou remessa de 415 aves sem documentação; a fonte registra expedição e entrega pretendida e informa soltura posterior. [T] Estudo de Kalimantan Ocidental mostra redução da oferta aberta de aves protegidas após fiscalização associada à sensibilização de comerciantes; não prova venda no lote de Lampung. [T] Nomes populares não bastam para vincular IUCN/CITES/CMS; a diferença de uma ave protegida precisa ser esclarecida.",
+      "route_audit_note_pt": "Expedição relatada em Panjang, entrega pretendida em Cikupa; interceptação Bakauheni. Sem chegada confirmada.",
+      "references_text_pt": "[O] https://lampung.rilis.id/Hukum/Berita/ratusan-burung-tanpa-dokumen-diamankan-kskp-FlVQ ; [O] https://web.lintaslampung.com/polisi-amankan-415-burung-tanpa-dokumen-di-pelabuhan-bakauheni/ ; [O] https://lampung.idntimes.com/news/lampung/415-burung-ilegal-disita-dari-truk-di-bakauheni-ada-yang-dilindungi-00-5h6fh-7rhcy1 ; [T] https://doi.org/10.1016/j.gecco.2026.e04193 ; [T] https://www.gbif.org/taxon/5Y9JQ ; [T] https://cites.org/eng/app/appendices.php ; [T] https://www.cms.int/sites/default/files/basic_page_documents/revised-appendices_cop15_e.pdf ; [T] https://datazone.birdlife.org/species/factsheet/crimson-sunbird-aethopyga-siparaja",
+      "title_en": "Police intercept 415 undocumented birds at Bakauheni",
+      "location_label_en": "Bakauheni port, South Lampung",
+      "fauna_label_en": "Birds",
+      "taxon_text_en": "Birds; 36 cucak ijo, 20 sepah raja, 2 cucak ranting; others not itemized",
+      "modal_label_en": "Undocumented road transport",
+      "quantity_label_en": "415 birds",
+      "quantity_note_en": "59 nationally protected, 356 reported unprotected; only 58 protected birds itemized. Sale unconfirmed. Informational record, excluded from confirmed totals.",
+      "geographic_note_en": "Approximate reference for reported locality, not exact seizure position.",
+      "card_text_en": "Police intercept 415 undocumented birds at Bakauheni. 59 nationally protected, 356 reported unprotected; only 58 protected birds itemized. Sale unconfirmed.",
+      "context_en": "[O] Police intercepted 415 undocumented birds; sources describe dispatch and intended delivery and report subsequent release. [T] A West Kalimantan study documents reduced open availability of protected birds after combining enforcement and trader outreach; it does not establish sale of the Lampung lot. [T] Vernacular names do not establish IUCN/CITES/CMS listings; the one-bird discrepancy needs clarification.",
+      "route_audit_note_en": "Reported dispatch in Panjang, intended delivery in Cikupa; intercepted at Bakauheni. No arrival confirmed.",
+      "references_text_en": "[O] https://lampung.rilis.id/Hukum/Berita/ratusan-burung-tanpa-dokumen-diamankan-kskp-FlVQ ; [O] https://web.lintaslampung.com/polisi-amankan-415-burung-tanpa-dokumen-di-pelabuhan-bakauheni/ ; [O] https://lampung.idntimes.com/news/lampung/415-burung-ilegal-disita-dari-truk-di-bakauheni-ada-yang-dilindungi-00-5h6fh-7rhcy1 ; [T] https://doi.org/10.1016/j.gecco.2026.e04193 ; [T] https://www.gbif.org/taxon/5Y9JQ ; [T] https://cites.org/eng/app/appendices.php ; [T] https://www.cms.int/sites/default/files/basic_page_documents/revised-appendices_cop15_e.pdf ; [T] https://datazone.birdlife.org/species/factsheet/crimson-sunbird-aethopyga-siparaja",
+      "title_es": "Policía intercepta 415 aves sin documentación en Bakauheni",
+      "location_label_es": "Puerto Bakauheni, Lampung del Sur",
+      "fauna_label_es": "Aves",
+      "taxon_text_es": "Aves; 36 cucak ijo, 20 sepah raja, 2 cucak ranting; demás sin discriminar",
+      "modal_label_es": "Transporte terrestre irregular",
+      "quantity_label_es": "415 aves",
+      "quantity_note_es": "59 protegidas nacionalmente, 356 no protegidas según fuentes; 58 protegidas desglosadas. Venta no confirmada. Registro informativo, excluido de los totales confirmados.",
+      "geographic_note_es": "Referencia aproximada de localidad documentada, no posición exacta del decomiso.",
+      "card_text_es": "Policía intercepta 415 aves sin documentación en Bakauheni. 59 protegidas nacionalmente, 356 no protegidas según fuentes; 58 protegidas desglosadas. Venta no confirmada.",
+      "context_es": "[O] La policía interceptó 415 aves sin documentos; las fuentes describen expedición y entrega prevista y reportan su liberación posterior. [T] Un estudio de Kalimantan Occidental documenta menor oferta abierta de aves protegidas tras combinar fiscalización y sensibilización de comerciantes; no demuestra venta del lote de Lampung. [T] Nombres vernáculos no confirman UICN/CITES/CMS; falta aclarar la discrepancia de un ave.",
+      "route_audit_note_es": "Expedición declarada en Panjang, entrega prevista en Cikupa; interceptación Bakauheni. Llegada no confirmada.",
+      "references_text_es": "[O] https://lampung.rilis.id/Hukum/Berita/ratusan-burung-tanpa-dokumen-diamankan-kskp-FlVQ ; [O] https://web.lintaslampung.com/polisi-amankan-415-burung-tanpa-dokumen-di-pelabuhan-bakauheni/ ; [O] https://lampung.idntimes.com/news/lampung/415-burung-ilegal-disita-dari-truk-di-bakauheni-ada-yang-dilindungi-00-5h6fh-7rhcy1 ; [T] https://doi.org/10.1016/j.gecco.2026.e04193 ; [T] https://www.gbif.org/taxon/5Y9JQ ; [T] https://cites.org/eng/app/appendices.php ; [T] https://www.cms.int/sites/default/files/basic_page_documents/revised-appendices_cop15_e.pdf ; [T] https://datazone.birdlife.org/species/factsheet/crimson-sunbird-aethopyga-siparaja",
+      "occurred_at": "2026-12-17T00:00:00Z",
+      "occurred_at_precision": "day"
+    },
+    {
+      "id": "tgh-20261217-in-chirang-two-elephant-tusks",
+      "tgh_record_id": "TG-H-20261217-AS-IN-AS-CHIRANG-IVORY-001",
+      "status": "VALIDATED",
+      "country": "Índia",
+      "country_code": "IN",
+      "region": "Ásia",
+      "event_date": "2026-12-17",
+      "event_end_date": null,
+      "event_date_precision": "day",
+      "publication_date": "2026-12-18",
+      "publication_date_precision": "day",
+      "date_role": "event_confirmed_publication_separate",
+      "coordinates": {
+        "lat": 26.63355,
+        "lon": 90.38401
+      },
+      "coordinate_precision": "area_reference_generalized",
+      "georeference_method": "documented_locality_reference",
+      "georeference_source": "https://mapcarta.com/14862590",
+      "is_exact_seizure_position": false,
+      "fauna_groups_aggregated": [
+        "Mamíferos",
+        "Répteis"
+      ],
+      "modal_primary": "Recuperação policial; comércio ilícito de marfim investigado",
+      "quantity_count": 2,
+      "quantity_kind": "wildlife_items",
+      "quantity_qualifier": "exact",
+      "quantity_by_group": {
+        "Mamíferos": 2
+      },
+      "quantity_unassigned": 0,
+      "aggregate_operation": false,
+      "exclude_from_totals": false,
+      "trafficking_evidence_level": "DIRECT_TRADE_OR_DOCUMENTED_IRREGULAR_TRANSPORT",
+      "route_audit_status": "NO_GEOGRAPHIC_ROUTE_DOCUMENTED",
+      "source_label": "easternlens.com",
+      "source_url": "https://easternlens.com/northeast-india/assam/baksa-elephant-poaching-case-tusks-recovered/",
+      "taxon_text": "2 presas de elefante asiático presumido (Elephas maximus); partes de porco-espinho e varano-de-bengala reportadas na investigação, sem quantidade",
+      "localization_schema_version": 1,
+      "case_context_status": "PT_EN_ES_OSINT_REVIEWED",
+      "source_reconciliation_status": "TG_H_PUBLICATION_AUDIT_2026_12_18",
+      "ingestion_batch": "TG-H-2026-12-18-GLOBAL-USER-PUBLICATION-APPROVED",
+      "image_url": null,
+      "image_source_url": null,
+      "image_status": "NOT_VALIDATED",
+      "species_conservation_review": {
+        "review_date": "2026-12-18",
+        "records": [
+          {
+            "id": "TG-H-20261217-AS-IN-AS-CHIRANG-IVORY-001",
+            "taxon": "Elephas maximus; cf. E. m. indicus",
+            "quantity": "2 presas, 1 elefante",
+            "identification": "Vernacular e contexto geográfico; subespécie presumida",
+            "iucn": "EN",
+            "iucn_source": "https://cites.org/eng/prog/terrestrial_fauna/elephants",
+            "cites": "I",
+            "cites_source": "https://cites.org/eng/prog/terrestrial_fauna/elephants",
+            "cms": "I — E. m. indicus (condicional)",
+            "cms_source": "https://www.cms.int/sites/default/files/basic_page_documents/revised-appendices_cop15_e.pdf",
+            "caveats": "Recuperação das duas presas de um elefante; subespécie não confirmada."
+          },
+          {
+            "id": "TG-H-20261217-AS-IN-AS-CHIRANG-IVORY-001",
+            "taxon": "cf. Varanus bengalensis",
+            "quantity": "partes; número desconhecido",
+            "identification": "Vernacular Bengal monitor, identificação reportada",
+            "iucn": "NT (2018)",
+            "iucn_source": "https://iucn-mlsg.org/species/central-asian-species/varanus-bengalensis/",
+            "cites": "I",
+            "cites_source": "https://iucn-mlsg.org/species/central-asian-species/varanus-bengalensis/",
+            "cms": "Não localizado na lista vigente",
+            "cms_source": "https://www.cms.int/sites/default/files/basic_page_documents/revised-appendices_cop15_e.pdf",
+            "caveats": "Partes de diligência anterior, sem contagem adicional neste evento."
+          },
+          {
+            "id": "TG-H-20261217-AS-IN-AS-CHIRANG-IVORY-001",
+            "taxon": "Hystricidae (porco-espinho)",
+            "quantity": "unhas sem quantidade",
+            "identification": "NÃO IDENTIFICADO",
+            "iucn": "INDETERMINADO — sem espécie confirmada",
+            "iucn_source": null,
+            "cites": "INDETERMINADO — sem espécie confirmada",
+            "cites_source": null,
+            "cms": "INDETERMINADO — sem espécie confirmada",
+            "cms_source": null,
+            "caveats": "Partes reportadas em investigação, não converter em indivíduos."
+          }
+        ],
+        "policy": "Conservation statuses retain uncertainty and use the listing effective at the event date. No conversion of mass to animals."
+      },
+      "context_references": [
+        {
+          "id": "O",
+          "type": "case_source",
+          "label": "[O]",
+          "url": "https://m.nenow.in/article/bhutan/bhutan-connection-emerges-in-assam-elephant-poaching-investigation-five-arrested/556063/amp"
+        },
+        {
+          "id": "O",
+          "type": "case_source",
+          "label": "[O]",
+          "url": "https://hubnetwork.in/assam-elephant-poaching-case-exposes-cross-border-tusk-trade-link-with-bhutan/"
+        },
+        {
+          "id": "O",
+          "type": "case_source",
+          "label": "[O]",
+          "url": "https://easternlens.com/northeast-india/assam/baksa-elephant-poaching-case-tusks-recovered/"
+        },
+        {
+          "id": "T",
+          "type": "technical_reference",
+          "label": "[T]",
+          "url": "https://cites.org/eng/prog/terrestrial_fauna/elephants"
+        },
+        {
+          "id": "T",
+          "type": "technical_reference",
+          "label": "[T]",
+          "url": "https://www.cms.int/sites/default/files/basic_page_documents/revised-appendices_cop15_e.pdf"
+        },
+        {
+          "id": "T",
+          "type": "technical_reference",
+          "label": "[T]",
+          "url": "https://iucn-mlsg.org/species/central-asian-species/varanus-bengalensis/"
+        }
+      ],
+      "context_evidence_audit": {
+        "review_date": "2026-12-18",
+        "categories_present": [
+          "O",
+          "T"
+        ],
+        "no_forced_references": true,
+        "no_route_inference": true,
+        "trade_not_proven": false,
+        "source_case_notes": "Data do abate alegada anterior à janela; contabilizar somente recuperação de 17/12. Não duplicar a prisão reportada em 17/12 sobre Manas.",
+        "deduplication": "Canonical manifest (1913 records) and relevant monthly directory lists compared; similar localities/distinct dates checked. Not full semantic audit."
+      },
+      "title_pt": "Polícia recupera duas presas em investigação de comércio de marfim em Assam",
+      "location_label_pt": "No. 4 Bongaon, área de Runikhatta, Chirang (recuperação); Dihira PRF, Baksa (carcaça)",
+      "fauna_label_pt": "Mamíferos e répteis",
+      "taxon_text_pt": "2 presas de elefante asiático presumido (Elephas maximus); partes de porco-espinho e varano-de-bengala reportadas na investigação, sem quantidade",
+      "modal_label_pt": "Recuperação policial; comércio ilícito de marfim investigado",
+      "quantity_label_pt": "2 presas; não indivíduos",
+      "quantity_note_pt": "Duas presas associadas a um elefante; elo com Butão alegado.",
+      "geographic_note_pt": "Referência da área de Runikhatta, não posição do imóvel nem carcaça.",
+      "card_text_pt": "Polícia recupera duas presas em investigação de comércio de marfim em Assam. Duas presas associadas a um elefante; elo com Butão alegado.",
+      "context_pt": "[O] O encadeamento de intermediários e o relato de pagamento tornam este flagrante de recuperação diferente de mero registro de caça. O elo butanês permanece alegado; a recuperação ocorreu em Assam. [T] Elephas maximus: EN, CITES I; CMS I para E. m. indicus. As presas referem-se a um único elefante.",
+      "route_audit_note_pt": "Nenhuma rota de tráfico confirmada.",
+      "references_text_pt": "[O] https://m.nenow.in/article/bhutan/bhutan-connection-emerges-in-assam-elephant-poaching-investigation-five-arrested/556063/amp ; [O] https://hubnetwork.in/assam-elephant-poaching-case-exposes-cross-border-tusk-trade-link-with-bhutan/ ; [O] https://easternlens.com/northeast-india/assam/baksa-elephant-poaching-case-tusks-recovered/ ; [T] https://cites.org/eng/prog/terrestrial_fauna/elephants ; [T] https://www.cms.int/sites/default/files/basic_page_documents/revised-appendices_cop15_e.pdf ; [T] https://iucn-mlsg.org/species/central-asian-species/varanus-bengalensis/",
+      "title_en": "Police recover two tusks in Assam ivory trade investigation",
+      "location_label_en": "No. 4 Bongaon, Runikhatta area, Chirang, Assam",
+      "fauna_label_en": "Mammals and reptiles",
+      "taxon_text_en": "Presumed Elephas maximus; porcupine and monitor parts reported",
+      "modal_label_en": "Recovery and trade investigation",
+      "quantity_label_en": "2 tusks; other parts unquantified",
+      "quantity_note_en": "Both tusks relate to one elephant; alleged Bhutan link.",
+      "geographic_note_en": "Runikhatta-area reference, not property or carcass position.",
+      "card_text_en": "Police recover two tusks in Assam ivory trade investigation. Both tusks relate to one elephant; alleged Bhutan link.",
+      "context_en": "[O] The alleged chain of intermediaries and reported payment distinguish this recovery from a poaching-only record. The Bhutan link remains alleged; recovery was in Assam. [T] Elephas maximus: EN, CITES I; CMS I for E. m. indicus. Both tusks relate to one elephant.",
+      "route_audit_note_en": "No confirmed trafficking route.",
+      "references_text_en": "[O] https://m.nenow.in/article/bhutan/bhutan-connection-emerges-in-assam-elephant-poaching-investigation-five-arrested/556063/amp ; [O] https://hubnetwork.in/assam-elephant-poaching-case-exposes-cross-border-tusk-trade-link-with-bhutan/ ; [O] https://easternlens.com/northeast-india/assam/baksa-elephant-poaching-case-tusks-recovered/ ; [T] https://cites.org/eng/prog/terrestrial_fauna/elephants ; [T] https://www.cms.int/sites/default/files/basic_page_documents/revised-appendices_cop15_e.pdf ; [T] https://iucn-mlsg.org/species/central-asian-species/varanus-bengalensis/",
+      "title_es": "Policía recupera dos colmillos en investigación de comercio de marfil en Assam",
+      "location_label_es": "No. 4 Bongaon, zona de Runikhatta, Chirang, Assam",
+      "fauna_label_es": "Mamíferos y reptiles",
+      "taxon_text_es": "Elephas maximus presumido; partes de puercoespín y varano citadas",
+      "modal_label_es": "Recuperación y comercio investigado",
+      "quantity_label_es": "2 colmillos; otras partes sin cantidad",
+      "quantity_note_es": "Ambos colmillos se vinculan a un elefante; vínculo con Bután alegado.",
+      "geographic_note_es": "Referencia de zona de Runikhatta, no ubicación del inmueble ni carcasa.",
+      "card_text_es": "Policía recupera dos colmillos en investigación de comercio de marfil en Assam. Ambos colmillos se vinculan a un elefante; vínculo con Bután alegado.",
+      "context_es": "[O] La cadena de intermediarios y el pago descrito distinguen esta recuperación de un mero caso de caza. El vínculo con Bután sigue siendo una hipótesis; la recuperación ocurrió en Assam. [T] Elephas maximus: EN, CITES I; CMS I para E. m. indicus. Ambos colmillos corresponden a un elefante.",
+      "route_audit_note_es": "Ninguna ruta de tráfico confirmada.",
+      "references_text_es": "[O] https://m.nenow.in/article/bhutan/bhutan-connection-emerges-in-assam-elephant-poaching-investigation-five-arrested/556063/amp ; [O] https://hubnetwork.in/assam-elephant-poaching-case-exposes-cross-border-tusk-trade-link-with-bhutan/ ; [O] https://easternlens.com/northeast-india/assam/baksa-elephant-poaching-case-tusks-recovered/ ; [T] https://cites.org/eng/prog/terrestrial_fauna/elephants ; [T] https://www.cms.int/sites/default/files/basic_page_documents/revised-appendices_cop15_e.pdf ; [T] https://iucn-mlsg.org/species/central-asian-species/varanus-bengalensis/",
+      "occurred_at": "2026-12-17T00:00:00Z",
+      "occurred_at_precision": "day"
+    },
+    {
+      "id": "tgh-20261217-in-muzaffarpur-suspected-hyena-skin",
+      "tgh_record_id": "TG-H-20261217-AS-IN-BR-MUZAFFARPUR-HYENA-001",
+      "status": "VALIDATED",
+      "country": "Índia",
+      "country_code": "IN",
+      "region": "Ásia",
+      "event_date": "2026-12-17",
+      "event_end_date": null,
+      "event_date_precision": "day",
+      "publication_date": "2026-12-18",
+      "publication_date_precision": "day",
+      "date_role": "event_confirmed_publication_separate",
+      "coordinates": {
+        "lat": 26.12259,
+        "lon": 85.39055
+      },
+      "coordinate_precision": "locality_generalized",
+      "georeference_method": "documented_locality_reference",
+      "georeference_source": "https://www.geonames.org/1262330",
+      "is_exact_seizure_position": false,
+      "fauna_groups_aggregated": [
+        "Mamíferos"
+      ],
+      "modal_primary": "Negociação presencial",
+      "quantity_count": 1,
+      "quantity_kind": "wildlife_items",
+      "quantity_qualifier": "minimum",
+      "quantity_by_group": {
+        "Mamíferos": 1
+      },
+      "quantity_unassigned": 0,
+      "aggregate_operation": false,
+      "exclude_from_totals": true,
+      "trafficking_evidence_level": "SUSPECTED_TRAFFICKING_PRODUCT_IDENTIFICATION_PENDING",
+      "route_audit_status": "NO_GEOGRAPHIC_ROUTE_DOCUMENTED",
+      "source_label": "www.livehindustan.com",
+      "source_url": "https://www.livehindustan.com/bihar/muzaffarpur/muzaffarpur-wildlife-trafficking-two-arrested-with-hyena-skin-and-marine-remains-201797537662569.html",
+      "taxon_text": "1 pele atribuída a hiena (Hyaenidae); 2–3 tipos de restos marinhos, quantidade não informada",
+      "localization_schema_version": 1,
+      "case_context_status": "PT_EN_ES_OSINT_REVIEWED",
+      "source_reconciliation_status": "TG_H_PUBLICATION_AUDIT_2026_12_18",
+      "ingestion_batch": "TG-H-2026-12-18-GLOBAL-USER-PUBLICATION-APPROVED",
+      "image_url": null,
+      "image_source_url": null,
+      "image_status": "NOT_VALIDATED",
+      "species_conservation_review": {
+        "review_date": "2026-12-18",
+        "records": [
+          {
+            "id": "TG-H-20261217-AS-IN-BR-MUZAFFARPUR-HYENA-001",
+            "taxon": "Hyaenidae; cf. Hyaena hyaena",
+            "quantity": "1 pele",
+            "identification": "CONDICIONAL — pele atribuída a hiena; laudo pendente",
+            "iucn": "NT se H. hyaena",
+            "iucn_source": "https://www.cms.int/sites/default/files/document/2026-12/ACI%20species%20conservation%20status%20-%20Striped%20Hyaena.pdf#page=7",
+            "cites": "II se H. hyaena — CoP20",
+            "cites_source": "https://www.cms.int/sites/default/files/document/2026-12/ACI%20species%20conservation%20status%20-%20Striped%20Hyaena.pdf#page=7",
+            "cms": "I e II se H. hyaena — CoP15",
+            "cms_source": "https://www.cms.int/sites/default/files/basic_page_documents/revised-appendices_cop15_e.pdf",
+            "caveats": "Não aplicar status de forma definitiva sem identificação. Fonte CITES-CMS de 07–10/12/2026."
+          },
+          {
+            "id": "TG-H-20261217-AS-IN-BR-MUZAFFARPUR-HYENA-001",
+            "taxon": "Restos de fauna marinha indeterminados",
+            "quantity": "2–3 tipos, não quantidade",
+            "identification": "NÃO IDENTIFICADO",
+            "iucn": "INDETERMINADO — sem espécie confirmada",
+            "iucn_source": null,
+            "cites": "INDETERMINADO — sem espécie confirmada",
+            "cites_source": null,
+            "cms": "INDETERMINADO — sem espécie confirmada",
+            "cms_source": null,
+            "caveats": "Itens semelhantes a pérolas não comprovam táxon."
+          }
+        ],
+        "policy": "Conservation statuses retain uncertainty and use the listing effective at the event date. No conversion of mass to animals."
+      },
+      "context_references": [
+        {
+          "id": "O",
+          "type": "case_source",
+          "label": "[O]",
+          "url": "https://www.livehindustan.com/bihar/muzaffarpur/muzaffarpur-wildlife-trafficking-two-arrested-with-hyena-skin-and-marine-remains-201797537662569.html"
+        },
+        {
+          "id": "T",
+          "type": "technical_reference",
+          "label": "[T]",
+          "url": "https://www.cms.int/sites/default/files/document/2026-12/ACI%20species%20conservation%20status%20-%20Striped%20Hyaena.pdf#page=7"
+        },
+        {
+          "id": "T",
+          "type": "technical_reference",
+          "label": "[T]",
+          "url": "https://www.cms.int/sites/default/files/basic_page_documents/revised-appendices_cop15_e.pdf"
+        }
+      ],
+      "context_evidence_audit": {
+        "review_date": "2026-12-18",
+        "categories_present": [
+          "O",
+          "T"
+        ],
+        "no_forced_references": true,
+        "no_route_inference": true,
+        "trade_not_proven": false,
+        "source_case_notes": "Notícia local na íntegra; 17/12 é quinta-feira anterior a 18/12. Fonte secundária única; identificação requer exame, não inferir trânsito por estado de residência.",
+        "deduplication": "Canonical manifest (1913 records) and relevant monthly directory lists compared; similar localities/distinct dates checked. Not full semantic audit."
+      },
+      "title_pt": "Agentes apreendem pele atribuída a hiena e restos marinhos em Muzaffarpur",
+      "location_label_pt": "Hotel em Bhagwanpur, Muzaffarpur",
+      "fauna_label_pt": "Mamíferos; fauna marinha indeterminada",
+      "taxon_text_pt": "1 pele atribuída a hiena (Hyaenidae); 2–3 tipos de restos marinhos, quantidade não informada",
+      "modal_label_pt": "Negociação presencial",
+      "quantity_label_pt": "1 pele; outros itens sem contagem",
+      "quantity_note_pt": "Identificação pericial pendente; tipos de restos não são quantidade. Registro informativo, fora dos totais confirmados.",
+      "geographic_note_pt": "Referência aproximada da localidade documentada, não posição exata da apreensão.",
+      "card_text_pt": "Agentes apreendem pele atribuída a hiena e restos marinhos em Muzaffarpur. Identificação pericial pendente; tipos de restos não são quantidade.",
+      "context_pt": "[O] A fiscalização descreve a negociação entre fornecedor e comprador e apura a natureza e procedência dos produtos. [T] Caso a pele seja de Hyaena hyaena, a listagem vigente é NT, CITES II (CoP20) e CMS I/II (CoP15); não atribuir confirmação taxonômica ou finalidade aos restos marinhos.",
+      "route_audit_note_pt": "Nenhuma rota de tráfico confirmada.",
+      "references_text_pt": "[O] https://www.livehindustan.com/bihar/muzaffarpur/muzaffarpur-wildlife-trafficking-two-arrested-with-hyena-skin-and-marine-remains-201797537662569.html ; [T] https://www.cms.int/sites/default/files/document/2026-12/ACI%20species%20conservation%20status%20-%20Striped%20Hyaena.pdf#page=7 ; [T] https://www.cms.int/sites/default/files/basic_page_documents/revised-appendices_cop15_e.pdf",
+      "title_en": "Officers seize suspected hyena skin and marine remains in Muzaffarpur",
+      "location_label_en": "Bhagwanpur, Muzaffarpur, Bihar",
+      "fauna_label_en": "Mammals; unidentified marine fauna",
+      "taxon_text_en": "Hyaenidae; cf. Hyaena hyaena; unidentified marine remains",
+      "modal_label_en": "In-person trade under investigation",
+      "quantity_label_en": "1 skin; other remains uncounted",
+      "quantity_note_en": "Forensic ID pending; types of remains are not item counts. Informational record, excluded from confirmed totals.",
+      "geographic_note_en": "Approximate reference for reported locality, not exact seizure position.",
+      "card_text_en": "Officers seize suspected hyena skin and marine remains in Muzaffarpur. Forensic ID pending; types of remains are not item counts.",
+      "context_en": "[O] Forest officials describe a supplier-to-buyer transaction and are investigating the nature and source of the products. [T] If the skin is Hyaena hyaena, current listings are NT, CITES II (CoP20) and CMS I/II (CoP15); the taxon and end use of marine remains are unconfirmed.",
+      "route_audit_note_en": "No confirmed trafficking route.",
+      "references_text_en": "[O] https://www.livehindustan.com/bihar/muzaffarpur/muzaffarpur-wildlife-trafficking-two-arrested-with-hyena-skin-and-marine-remains-201797537662569.html ; [T] https://www.cms.int/sites/default/files/document/2026-12/ACI%20species%20conservation%20status%20-%20Striped%20Hyaena.pdf#page=7 ; [T] https://www.cms.int/sites/default/files/basic_page_documents/revised-appendices_cop15_e.pdf",
+      "title_es": "Agentes decomisan piel atribuida a hiena y restos marinos en Muzaffarpur",
+      "location_label_es": "Bhagwanpur, Muzaffarpur, Bihar",
+      "fauna_label_es": "Mamíferos; fauna marina indeterminada",
+      "taxon_text_es": "Hyaenidae; cf. Hyaena hyaena; restos marinos sin identificar",
+      "modal_label_es": "Negociación presencial investigada",
+      "quantity_label_es": "1 piel; otros restos sin conteo",
+      "quantity_note_es": "Peritaje pendiente; tipos de restos no son cantidad. Registro informativo, excluido de los totales confirmados.",
+      "geographic_note_es": "Referencia aproximada de localidad documentada, no posición exacta del decomiso.",
+      "card_text_es": "Agentes decomisan piel atribuida a hiena y restos marinos en Muzaffarpur. Peritaje pendiente; tipos de restos no son cantidad.",
+      "context_es": "[O] La autoridad forestal describe una negociación entre proveedor y comprador e investiga naturaleza y procedencia de los productos. [T] Si la piel es Hyaena hyaena, las listas vigentes son NT, CITES II (CoP20) y CMS I/II (CoP15); no se confirma el taxón ni el uso final de los restos marinos.",
+      "route_audit_note_es": "Ninguna ruta de tráfico confirmada.",
+      "references_text_es": "[O] https://www.livehindustan.com/bihar/muzaffarpur/muzaffarpur-wildlife-trafficking-two-arrested-with-hyena-skin-and-marine-remains-201797537662569.html ; [T] https://www.cms.int/sites/default/files/document/2026-12/ACI%20species%20conservation%20status%20-%20Striped%20Hyaena.pdf#page=7 ; [T] https://www.cms.int/sites/default/files/basic_page_documents/revised-appendices_cop15_e.pdf",
+      "occurred_at": "2026-12-17T00:00:00Z",
+      "occurred_at_precision": "day"
+    },
+    {
+      "id": "tgh-20261217-ke-magarini-14-ivory-pieces",
+      "tgh_record_id": "TG-H-20261217-AF-KE-MAGARINI53KGIVORY-001",
+      "status": "VALIDATED",
+      "country": "Quênia",
+      "country_code": "KE",
+      "region": "África",
+      "event_date": null,
+      "event_end_date": null,
+      "event_date_precision": "unknown",
+      "publication_date": "2026-12-17",
+      "publication_date_precision": "day",
+      "date_role": "publication_only_event_day_unconfirmed",
+      "coordinates": {
+        "lat": -2.9167,
+        "lon": 40.0833
+      },
+      "coordinate_precision": "locality_generalized",
+      "georeference_method": "documented_locality_reference",
+      "georeference_source": "https://mapcarta.com/12722448",
+      "is_exact_seizure_position": false,
+      "fauna_groups_aggregated": [
+        "Mamíferos"
+      ],
+      "modal_primary": "Posse e operação de inteligência; meio de transporte não publicado",
+      "quantity_count": 14,
+      "quantity_kind": "wildlife_items",
+      "quantity_qualifier": "exact",
+      "quantity_by_group": {
+        "Mamíferos": 14
+      },
+      "quantity_unassigned": 0,
+      "aggregate_operation": false,
+      "exclude_from_totals": true,
+      "trafficking_evidence_level": "DIRECT_TRADE_OR_DOCUMENTED_IRREGULAR_TRANSPORT",
+      "route_audit_status": "NO_GEOGRAPHIC_ROUTE_DOCUMENTED",
+      "source_label": "biglife.org",
+      "source_url": "https://biglife.org/program-updates/big-life-news/keeping-the-coast-clear-of-ivory",
+      "taxon_text": "Elephantidae — marfim; Loxodonta spp. provável, espécie/população sem laudo",
+      "localization_schema_version": 1,
+      "case_context_status": "PT_EN_ES_OSINT_REVIEWED",
+      "source_reconciliation_status": "TG_H_PUBLICATION_AUDIT_2026_12_18",
+      "ingestion_batch": "TG-H-2026-12-18-GLOBAL-USER-PUBLICATION-APPROVED",
+      "image_url": null,
+      "image_source_url": null,
+      "image_status": "NOT_VALIDATED",
+      "species_conservation_review": {
+        "review_date": "2026-12-18",
+        "records": [
+          {
+            "id": "TG-H-20261217-AF-KE-MAGARINI53KGIVORY-001",
+            "taxon": "Elephantidae; Loxodonta spp. provável",
+            "quantity": "14 peças = 53,3 kg",
+            "identification": "Marfim sem laudo",
+            "iucn": "EN (L. africana) / CR (L. cyclotis), se confirmados",
+            "iucn_source": "https://iucn.org/news/species/202103/african-elephant-species-now-endangered-and-critically-endangered-iucn-red-list",
+            "cites": "I/II — depende da espécie, população e anotação; população queniana I",
+            "cites_source": "https://cites.org/eng/prog/terrestrial_fauna/elephants",
+            "cms": "II para Loxodonta spp.",
+            "cms_source": "https://www.cms.int/species/loxodonta-africana ; https://www.cms.int/species/loxodonta-cyclotis",
+            "caveats": "Espécie/população/origem não demonstrada; não converter peças/massa em animais."
+          }
+        ],
+        "policy": "Conservation statuses retain uncertainty and use the listing effective at the event date. No conversion of mass to animals."
+      },
+      "context_references": [
+        {
+          "id": "O",
+          "type": "case_source",
+          "label": "[O]",
+          "url": "https://biglife.org/program-updates/big-life-news/keeping-the-coast-clear-of-ivory"
+        },
+        {
+          "id": "O",
+          "type": "case_source",
+          "label": "[O]",
+          "url": "https://biglife.org/program-updates/big-life-news"
+        },
+        {
+          "id": "T",
+          "type": "technical_reference",
+          "label": "[T]",
+          "url": "https://doi.org/10.3389/fevo.2025.1533703"
+        },
+        {
+          "id": "T",
+          "type": "technical_reference",
+          "label": "[T]",
+          "url": "https://iucn.org/news/species/202103/african-elephant-species-now-endangered-and-critically-endangered-iucn-red-list"
+        },
+        {
+          "id": "T",
+          "type": "technical_reference",
+          "label": "[T]",
+          "url": "https://cites.org/eng/prog/terrestrial_fauna/elephants"
+        },
+        {
+          "id": "T",
+          "type": "technical_reference",
+          "label": "[T]",
+          "url": "https://www.cms.int/species/loxodonta-africana"
+        },
+        {
+          "id": "T",
+          "type": "technical_reference",
+          "label": "[T]",
+          "url": "https://www.cms.int/species/loxodonta-cyclotis"
+        }
+      ],
+      "context_evidence_audit": {
+        "review_date": "2026-12-18",
+        "categories_present": [
+          "O",
+          "T"
+        ],
+        "no_forced_references": true,
+        "no_route_inference": true,
+        "trade_not_proven": false,
+        "source_case_notes": "18/12 — íntegra indexada e confirmação no índice ativo da entidade participante; sem reportagem local independente recuperada. Não somar balanços anuais da Big Life.",
+        "deduplication": "Canonical manifest (1913 records) and relevant monthly directory lists compared; similar localities/distinct dates checked. Not full semantic audit."
+      },
+      "quantity_mass_kg": 53.3,
+      "title_pt": "KWS recupera 14 peças de marfim (53,3 kg) em Magarini",
+      "location_label_pt": "Magarini, condado de Kilifi",
+      "fauna_label_pt": "Mamíferos",
+      "taxon_text_pt": "Elephantidae — marfim; Loxodonta spp. provável, espécie/população sem laudo",
+      "modal_label_pt": "Posse e operação de inteligência; meio de transporte não publicado",
+      "quantity_label_pt": "14 peças de presa; 53,3 kg",
+      "quantity_note_pt": "Mesmo lote, não número de elefantes; ação na semana anterior à divulgação. Registro informativo, fora dos totais confirmados.",
+      "geographic_note_pt": "Referência aproximada da localidade documentada, não posição exata da apreensão.",
+      "card_text_pt": "KWS recupera 14 peças de marfim (53,3 kg) em Magarini. Mesmo lote, não número de elefantes; ação na semana anterior à divulgação.",
+      "context_pt": "[O] Big Life anunciou em 17/12 a apreensão de 14 peças de presa (53,3 kg) por KWS em Magarini, na semana anterior. [O] A ONG ressalta que marfim pode ser recuperado de animais mortos anteriormente, portanto não comprova caça recente. [T] Pesquisa sobre isótopos estáveis de marfim demonstra valor da verificação de proveniência; neste lote não há laudo de origem. [T] Elefantes africanos EN/CR conforme espécie, CITES I/II conforme espécie/população (a população queniana é I), CMS II; não atribuir espécie ou população sem exame.",
+      "route_audit_note_pt": "Nenhuma rota de tráfico confirmada.",
+      "references_text_pt": "[O] https://biglife.org/program-updates/big-life-news/keeping-the-coast-clear-of-ivory ; [O] https://biglife.org/program-updates/big-life-news ; [T] https://doi.org/10.3389/fevo.2025.1533703 ; [T] https://iucn.org/news/species/202103/african-elephant-species-now-endangered-and-critically-endangered-iucn-red-list ; [T] https://cites.org/eng/prog/terrestrial_fauna/elephants ; [T] https://www.cms.int/species/loxodonta-africana ; [T] https://www.cms.int/species/loxodonta-cyclotis",
+      "title_en": "KWS recovers 14 pieces of ivory weighing 53.3 kg in Magarini",
+      "location_label_en": "Magarini, Kilifi",
+      "fauna_label_en": "Mammals",
+      "taxon_text_en": "Elephantidae; ivory, species unresolved",
+      "modal_label_en": "Possession and trafficking investigation",
+      "quantity_label_en": "14 tusk pieces; 53.3 kg",
+      "quantity_note_en": "Same lot, not elephant counts; action in preceding week. Informational record, excluded from confirmed totals.",
+      "geographic_note_en": "Approximate reference for reported locality, not exact seizure position.",
+      "card_text_en": "KWS recovers 14 pieces of ivory weighing 53.3 kg in Magarini. Same lot, not elephant counts; action in preceding week.",
+      "context_en": "[O] Big Life reported on 17 December that KWS seized 14 ivory pieces (53.3 kg) in Magarini the previous week. [O] The NGO notes ivory can come from earlier natural deaths, so this seizure does not establish recent poaching. [T] Research on ivory stable isotopes highlights the value of provenance testing; no origin test is reported for this lot. [T] African elephants EN/CR by species, CITES I/II by species/population (Kenyan population I), CMS II; specimen origin and species unresolved.",
+      "route_audit_note_en": "No confirmed trafficking route.",
+      "references_text_en": "[O] https://biglife.org/program-updates/big-life-news/keeping-the-coast-clear-of-ivory ; [O] https://biglife.org/program-updates/big-life-news ; [T] https://doi.org/10.3389/fevo.2025.1533703 ; [T] https://iucn.org/news/species/202103/african-elephant-species-now-endangered-and-critically-endangered-iucn-red-list ; [T] https://cites.org/eng/prog/terrestrial_fauna/elephants ; [T] https://www.cms.int/species/loxodonta-africana ; [T] https://www.cms.int/species/loxodonta-cyclotis",
+      "title_es": "KWS recupera 14 piezas de marfil, 53,3 kg, en Magarini",
+      "location_label_es": "Magarini, Kilifi",
+      "fauna_label_es": "Mamíferos",
+      "taxon_text_es": "Elephantidae; marfil, especie indeterminada",
+      "modal_label_es": "Posesión e investigación de tráfico",
+      "quantity_label_es": "14 piezas de colmillo; 53,3 kg",
+      "quantity_note_es": "Mismo lote, no número de elefantes; acción en semana anterior. Registro informativo, excluido de los totales confirmados.",
+      "geographic_note_es": "Referencia aproximada de localidad documentada, no posición exacta del decomiso.",
+      "card_text_es": "KWS recupera 14 piezas de marfil, 53,3 kg, en Magarini. Mismo lote, no número de elefantes; acción en semana anterior.",
+      "context_es": "[O] Big Life anunció el 17/12 el decomiso por KWS de 14 piezas de marfil (53,3 kg) en Magarini durante la semana anterior. [O] La ONG advierte que el marfil puede proceder de muertes naturales anteriores; no demuestra caza reciente. [T] La investigación sobre isótopos del marfil destaca la utilidad de analizar procedencia; no hay informe de origen del lote. [T] Elefantes africanos EN/CR según especie, CITES I/II según población (población keniana I), CMS II; especie y origen no confirmados.",
+      "route_audit_note_es": "Ninguna ruta de tráfico confirmada.",
+      "references_text_es": "[O] https://biglife.org/program-updates/big-life-news/keeping-the-coast-clear-of-ivory ; [O] https://biglife.org/program-updates/big-life-news ; [T] https://doi.org/10.3389/fevo.2025.1533703 ; [T] https://iucn.org/news/species/202103/african-elephant-species-now-endangered-and-critically-endangered-iucn-red-list ; [T] https://cites.org/eng/prog/terrestrial_fauna/elephants ; [T] https://www.cms.int/species/loxodonta-africana ; [T] https://www.cms.int/species/loxodonta-cyclotis",
+      "occurred_at": null,
+      "occurred_at_precision": "unknown"
+    },
+    {
+      "id": "tgh-20261218-in-varanasi-cantt-170-turtles",
+      "tgh_record_id": "TG-H-20261218-AS-IN-UP-VARANASI170TURTLES-001",
+      "status": "VALIDATED",
+      "country": "Índia",
+      "country_code": "IN",
+      "region": "Ásia",
+      "event_date": "2026-12-18",
+      "event_end_date": null,
+      "event_date_precision": "day",
+      "publication_date": "2026-12-18",
+      "publication_date_precision": "day",
+      "date_role": "event_and_publication",
+      "coordinates": {
+        "lat": 25.32694,
+        "lon": 82.98639
+      },
+      "coordinate_precision": "locality_generalized",
+      "georeference_method": "documented_locality_reference",
+      "georeference_source": "https://en.wikipedia.org/wiki/Varanasi_Junction_railway_station",
+      "is_exact_seizure_position": false,
+      "fauna_groups_aggregated": [
+        "Répteis"
+      ],
+      "modal_primary": "Ferroviário (interceptação na estação)",
+      "quantity_count": 170,
+      "quantity_kind": "animals",
+      "quantity_qualifier": "exact",
+      "quantity_by_group": {
+        "Répteis": 170
+      },
+      "quantity_unassigned": 0,
+      "aggregate_operation": false,
+      "exclude_from_totals": false,
+      "trafficking_evidence_level": "DIRECT_TRADE_OR_DOCUMENTED_IRREGULAR_TRANSPORT",
+      "route_audit_status": "INTENDED_DESTINATION_ONLY",
+      "source_label": "www.subahsamachar.com",
+      "source_url": "https://www.subahsamachar.com/news/detail/turtle-smuggling-racket-busted-at-varanasi-cantt-station-170-turtles-recovered-2026-12-18/790804",
+      "taxon_text": "Quelônios vivos, sem espécie divulgada",
+      "localization_schema_version": 1,
+      "case_context_status": "PT_EN_ES_OSINT_REVIEWED",
+      "source_reconciliation_status": "TG_H_PUBLICATION_AUDIT_2026_12_18",
+      "ingestion_batch": "TG-H-2026-12-18-GLOBAL-USER-PUBLICATION-APPROVED",
+      "image_url": null,
+      "image_source_url": null,
+      "image_status": "NOT_VALIDATED",
+      "species_conservation_review": {
+        "review_date": "2026-12-18",
+        "records": [
+          {
+            "id": "TG-H-20261218-AS-IN-UP-VARANASI170TURTLES-001",
+            "taxon": "Testudines",
+            "quantity": "170 vivos",
+            "identification": "NÃO IDENTIFICADO",
+            "iucn": "INDETERMINADO — sem espécie confirmada",
+            "iucn_source": null,
+            "cites": "INDETERMINADO — sem espécie confirmada",
+            "cites_source": null,
+            "cms": "INDETERMINADO — sem espécie confirmada",
+            "cms_source": null,
+            "caveats": "Não inferir espécie por destino."
+          }
+        ],
+        "policy": "Conservation statuses retain uncertainty and use the listing effective at the event date. No conversion of mass to animals."
+      },
+      "context_references": [
+        {
+          "id": "O",
+          "type": "case_source",
+          "label": "[O]",
+          "url": "https://www.amarujala.com/video/uttar-pradesh/varanasi/video-turtle-smuggling-racket-busted-at-varanasi-cantt-station-170-turtles-recovered-2026-12-18"
+        },
+        {
+          "id": "O",
+          "type": "case_source",
+          "label": "[O]",
+          "url": "https://www.varanasilive.com/news/detail/video-turtle-smuggling-racket-busted-at-varanasi-cantt-station-170-turtles-recovered-2026-12-18/790807"
+        },
+        {
+          "id": "O",
+          "type": "case_source",
+          "label": "[O]",
+          "url": "https://www.subahsamachar.com/news/detail/turtle-smuggling-racket-busted-at-varanasi-cantt-station-170-turtles-recovered-2026-12-18/790804"
+        }
+      ],
+      "context_evidence_audit": {
+        "review_date": "2026-12-18",
+        "categories_present": [
+          "O"
+        ],
+        "no_forced_references": true,
+        "no_route_inference": true,
+        "trade_not_proven": false,
+        "source_case_notes": "Notícia local com relato completo indexado; segunda publicação pode reproduzir mesma notícia; não estimar espécie ou rota internacional.",
+        "deduplication": "Canonical manifest (1913 records) and relevant monthly directory lists compared; similar localities/distinct dates checked. Not full semantic audit."
+      },
+      "quantity_alive": 170,
+      "declared_destination": "West Bengal, India",
+      "title_pt": "Forças ferroviárias recuperam 170 quelônios vivos em Varanasi Cantt",
+      "location_label_pt": "Estação ferroviária Varanasi Cantt",
+      "fauna_label_pt": "Répteis",
+      "taxon_text_pt": "Quelônios vivos, sem espécie divulgada",
+      "modal_label_pt": "Ferroviário (interceptação na estação)",
+      "quantity_label_pt": "170 indivíduos vivos",
+      "quantity_note_pt": "Bengala Ocidental é destino pretendido, sem chegada confirmada.",
+      "geographic_note_pt": "Referência aproximada da localidade documentada, não posição exata da apreensão.",
+      "card_text_pt": "Forças ferroviárias recuperam 170 quelônios vivos em Varanasi Cantt. Bengala Ocidental é destino pretendido, sem chegada confirmada.",
+      "context_pt": "[O] A ação conjunta de polícia ferroviária e inteligência encontrou 170 quelônios vivos em seis sacos; a notícia aponta envio pretendido a Bengala Ocidental. A cifra estimada pela autoridade não equivale a pagamento. [T] IUCN, CITES e CMS dependem da identificação do lote, ainda ausente.",
+      "route_audit_note_pt": "Destino pretendido em Bengala Ocidental, não chegada; origem desconhecida.",
+      "references_text_pt": "[O] https://www.amarujala.com/video/uttar-pradesh/varanasi/video-turtle-smuggling-racket-busted-at-varanasi-cantt-station-170-turtles-recovered-2026-12-18 ; [O] https://www.varanasilive.com/news/detail/video-turtle-smuggling-racket-busted-at-varanasi-cantt-station-170-turtles-recovered-2026-12-18/790807 ; [O] https://www.subahsamachar.com/news/detail/turtle-smuggling-racket-busted-at-varanasi-cantt-station-170-turtles-recovered-2026-12-18/790804",
+      "title_en": "Railway enforcement recovers 170 live turtles at Varanasi Cantt",
+      "location_label_en": "Varanasi Cantt railway station",
+      "fauna_label_en": "Reptiles",
+      "taxon_text_en": "Testudines; species undisclosed",
+      "modal_label_en": "Rail — concealed shipment",
+      "quantity_label_en": "170 live turtles",
+      "quantity_note_en": "West Bengal intended destination, arrival not confirmed.",
+      "geographic_note_en": "Approximate reference for reported locality, not exact seizure position.",
+      "card_text_en": "Railway enforcement recovers 170 live turtles at Varanasi Cantt. West Bengal intended destination, arrival not confirmed.",
+      "context_en": "[O] Joint railway enforcement and intelligence recovered 170 live turtles in six sacks; the news report indicates intended shipment to West Bengal. The estimated value is not evidence of payment. [T] IUCN, CITES and CMS depend on identification of the lot, which is not yet available.",
+      "route_audit_note_en": "Intended West Bengal destination, not arrival; origin unknown.",
+      "references_text_en": "[O] https://www.amarujala.com/video/uttar-pradesh/varanasi/video-turtle-smuggling-racket-busted-at-varanasi-cantt-station-170-turtles-recovered-2026-12-18 ; [O] https://www.varanasilive.com/news/detail/video-turtle-smuggling-racket-busted-at-varanasi-cantt-station-170-turtles-recovered-2026-12-18/790807 ; [O] https://www.subahsamachar.com/news/detail/turtle-smuggling-racket-busted-at-varanasi-cantt-station-170-turtles-recovered-2026-12-18/790804",
+      "title_es": "Fuerzas ferroviarias recuperan 170 tortugas vivas en Varanasi Cantt",
+      "location_label_es": "Estación ferroviaria Varanasi Cantt",
+      "fauna_label_es": "Reptiles",
+      "taxon_text_es": "Testudines; especie no divulgada",
+      "modal_label_es": "Ferroviario — envío clandestino",
+      "quantity_label_es": "170 tortugas vivas",
+      "quantity_note_es": "Bengala Occidental destino previsto, llegada no confirmada.",
+      "geographic_note_es": "Referencia aproximada de localidad documentada, no posición exacta del decomiso.",
+      "card_text_es": "Fuerzas ferroviarias recuperan 170 tortugas vivas en Varanasi Cantt. Bengala Occidental destino previsto, llegada no confirmada.",
+      "context_es": "[O] La actuación conjunta ferroviaria y de inteligencia recuperó 170 tortugas vivas en seis sacos; la noticia indica envío previsto a Bengala Occidental. La valoración estimada no equivale a pago. [T] UICN, CITES y CMS dependen de la identificación del lote, aún ausente.",
+      "route_audit_note_es": "Destino previsto en Bengala Occidental, no llegada; origen desconocido.",
+      "references_text_es": "[O] https://www.amarujala.com/video/uttar-pradesh/varanasi/video-turtle-smuggling-racket-busted-at-varanasi-cantt-station-170-turtles-recovered-2026-12-18 ; [O] https://www.varanasilive.com/news/detail/video-turtle-smuggling-racket-busted-at-varanasi-cantt-station-170-turtles-recovered-2026-12-18/790807 ; [O] https://www.subahsamachar.com/news/detail/turtle-smuggling-racket-busted-at-varanasi-cantt-station-170-turtles-recovered-2026-12-18/790804",
+      "occurred_at": "2026-12-18T00:00:00Z",
+      "occurred_at_precision": "day"
     }
   ]
 }

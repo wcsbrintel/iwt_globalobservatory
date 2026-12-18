@@ -2,7 +2,7 @@
   "store_schema": 1,
   "source_file": "cases.json",
   "source_sha256": "a55bb9b4069ee6071a859cc47f4ee410a4c8325eac53ba5937b24af433f1d349",
-  "record_count": 1913,
+  "record_count": 1927,
   "top_level": "object",
   "records_key": "cases",
   "passthrough": {
@@ -2453,7 +2453,21 @@
     "2026/05/tg-h-inv-20260501-br-sp-rj-guarulhos-mico.json",
     "2026/12/tgh-20261209-cn-shenzhen-futian-four-ball-pythons.json",
     "2026/12/tgh-20261210-br-registro-10-wildlife-craft-items.json",
-    "2026/12/tgh-20261212-eg-cairo-67-live-snakes-dubai.json"
+    "2026/12/tgh-20261212-eg-cairo-67-live-snakes-dubai.json",
+    "2026/05/tgh-20260501-br-varzea-grande-465kg-fish.json",
+    "2026/05/tgh-20260505-br-nova-xavantina-25-songbirds.json",
+    "2026/12/tgh-20261202-za-langebaan-288-lobster-tails.json",
+    "2026/12/tgh-20261204-br-angra-22t-sardines.json",
+    "2026/12/tgh-20261204-dz-boudouaou-goldfinch-market.json",
+    "2026/12/tgh-20261204-sz-zandondo-one-python.json",
+    "2026/12/tgh-20261210-br-itumbiara-14-birds.json",
+    "2026/12/tgh-20261215-in-pusad-one-live-pangolin.json",
+    "2026/12/tgh-20261215-mg-analamanga-seven-turtles.json",
+    "2026/12/tgh-20261217-id-bakauheni-415-birds.json",
+    "2026/12/tgh-20261217-in-chirang-two-elephant-tusks.json",
+    "2026/12/tgh-20261217-in-muzaffarpur-suspected-hyena-skin.json",
+    "2026/12/tgh-20261217-ke-magarini-14-ivory-pieces.json",
+    "2026/12/tgh-20261218-in-varanasi-cantt-170-turtles.json"
   ],
-  "compiled_sha256": "5920aac81876c7d43f51d429103087df097015cc90da1e603ff4cb98adcfa69e"
+  "compiled_sha256": "c820b0b3142d9baa1a7803be65eb7a668192c272bc936dcdb408bfa0e5084c31"
 }
