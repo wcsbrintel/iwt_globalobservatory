@@ -1,0 +1,153 @@
+{
+  "id": "tgh-20261204-sz-zandondo-one-python",
+  "tgh_record_id": "TG-H-20261204-AF-SZ-ZANDONDO1PYTHON-001",
+  "status": "VALIDATED",
+  "country": "Eswatini",
+  "country_code": "SZ",
+  "region": "África",
+  "event_date": "2026-12-04",
+  "event_end_date": null,
+  "event_date_precision": "day",
+  "publication_date": "2026-12-05",
+  "publication_date_precision": "day",
+  "date_role": "event_confirmed_publication_separate",
+  "coordinates": {
+    "lat": -26.23975,
+    "lon": 31.58273
+  },
+  "coordinate_precision": "area_reference_generalized",
+  "georeference_method": "documented_locality_reference",
+  "georeference_source": "https://mapcarta.com/14215596",
+  "is_exact_seizure_position": false,
+  "fauna_groups_aggregated": [
+    "Répteis"
+  ],
+  "modal_primary": "Oferta online e posse em imóvel",
+  "quantity_count": 1,
+  "quantity_kind": "animals",
+  "quantity_qualifier": "exact",
+  "quantity_by_group": {
+    "Répteis": 1
+  },
+  "quantity_unassigned": 0,
+  "aggregate_operation": false,
+  "exclude_from_totals": false,
+  "trafficking_evidence_level": "DIRECT_TRADE_OR_DOCUMENTED_IRREGULAR_TRANSPORT",
+  "route_audit_status": "NO_GEOGRAPHIC_ROUTE_DOCUMENTED",
+  "source_label": "eswatinipositivenews.online",
+  "source_url": "https://eswatinipositivenews.online/timshele-over-skinned-python-sale/",
+  "taxon_text": "Pythonidae spp. (cf. Python natalensis, não confirmado)",
+  "localization_schema_version": 1,
+  "case_context_status": "PT_EN_ES_OSINT_REVIEWED",
+  "source_reconciliation_status": "TG_H_PUBLICATION_AUDIT_2026_12_18",
+  "ingestion_batch": "TG-H-2026-12-18-GLOBAL-USER-PUBLICATION-APPROVED",
+  "image_url": null,
+  "image_source_url": null,
+  "image_status": "NOT_VALIDATED",
+  "species_conservation_review": {
+    "review_date": "2026-12-18",
+    "records": [
+      {
+        "id": "TG-H-20261204-AF-SZ-ZANDONDO1PYTHON-001",
+        "taxon": "Pythonidae; cf. Python natalensis",
+        "quantity": "1 morto/esfolado",
+        "identification": "Nome comum; cf. por distribuição, não laudo",
+        "iucn": "LC (2021) se P. natalensis confirmada",
+        "iucn_source": "https://doi.org/10.2305/IUCN.UK.2021-2.RLTS.T13300560A13300564.en ; https://www.ewade.co.sz/wp-content/uploads/2026/02/MNWAP-1B-ESIA_ESMP.pdf#page=133",
+        "cites": "II para P. natalensis, se confirmado",
+        "cites_source": "https://biodiversityadvisor.sanbi.org/search/detail/81238",
+        "cms": "Não localizado na listagem consultada para P. natalensis",
+        "cms_source": "https://www.cms.int/sites/default/files/basic_page_documents/revised-appendices_cop15_e.pdf",
+        "caveats": "Não aplicar a toda família automaticamente."
+      }
+    ],
+    "policy": "Conservation statuses retain uncertainty and use the listing effective at the event date. No conversion of mass to animals."
+  },
+  "context_references": [
+    {
+      "id": "O",
+      "type": "case_source",
+      "label": "[O]",
+      "url": "https://eswatinipositivenews.online/timshele-over-skinned-python-sale/"
+    },
+    {
+      "id": "O",
+      "type": "case_source",
+      "label": "[O]",
+      "url": "https://fliphtml5.com/xoczu/qnua/"
+    },
+    {
+      "id": "T",
+      "type": "technical_reference",
+      "label": "[T]",
+      "url": "https://www.ewade.co.sz/wp-content/uploads/2026/02/MNWAP-1B-ESIA_ESMP.pdf#page=133"
+    },
+    {
+      "id": "T",
+      "type": "technical_reference",
+      "label": "[T]",
+      "url": "https://doi.org/10.2305/IUCN.UK.2021-2.RLTS.T13300560A13300564.en"
+    },
+    {
+      "id": "T",
+      "type": "technical_reference",
+      "label": "[T]",
+      "url": "https://biodiversityadvisor.sanbi.org/search/detail/81238"
+    },
+    {
+      "id": "T",
+      "type": "technical_reference",
+      "label": "[T]",
+      "url": "https://www.cms.int/sites/default/files/basic_page_documents/revised-appendices_cop15_e.pdf"
+    }
+  ],
+  "context_evidence_audit": {
+    "review_date": "2026-12-18",
+    "categories_present": [
+      "O",
+      "T"
+    ],
+    "no_forced_references": true,
+    "no_route_inference": true,
+    "trade_not_proven": false,
+    "source_case_notes": "18/12 — duas fontes locais, data e indício de oferta; identificação condicional, sem itinerário, comprador ou operação internacional.",
+    "deduplication": "Canonical manifest (1913 records) and relevant monthly directory lists compared; similar localities/distinct dates checked. Not full semantic audit."
+  },
+  "quantity_dead": 1,
+  "title_pt": "Polícia recupera píton morta após denúncia de anúncio de venda em Zandondo",
+  "location_label_pt": "Zandondo — área de atuação da polícia de Mliba",
+  "fauna_label_pt": "Répteis",
+  "taxon_text_pt": "Pythonidae spp. (cf. Python natalensis, não confirmado)",
+  "modal_label_pt": "Oferta online e posse em imóvel",
+  "quantity_label_pt": "1 espécime morto/esfolado",
+  "quantity_note_pt": "Um espécime; identificação da espécie pendente.",
+  "geographic_note_pt": "Referência de Mliba; posição exata em Zandondo desconhecida.",
+  "card_text_pt": "Polícia recupera píton morta após denúncia de anúncio de venda em Zandondo. Um espécime; identificação da espécie pendente.",
+  "context_pt": "[O] Em Zandondo, polícia de Mliba apreendeu uma píton morta e esfolada após denúncia de anúncio para compradores em rede social. O jornal Eswatini Observer corroborou a data e local. [T] O documento ambiental de Eswatini identifica P. natalensis como espécie nativa protegida e fornece contexto, mas não confirma o exemplar. [T] P. natalensis, se confirmado, LC (2021), CITES II e sem listagem CMS encontrada; outros pitonídeos podem ter proteção diferente. Não inferir motivação comercial específica.",
+  "route_audit_note_pt": "Nenhuma rota de tráfico confirmada.",
+  "references_text_pt": "[O] https://eswatinipositivenews.online/timshele-over-skinned-python-sale/ ; [O] https://fliphtml5.com/xoczu/qnua/ ; [T] https://www.ewade.co.sz/wp-content/uploads/2026/02/MNWAP-1B-ESIA_ESMP.pdf#page=133 ; [T] https://doi.org/10.2305/IUCN.UK.2021-2.RLTS.T13300560A13300564.en ; [T] https://biodiversityadvisor.sanbi.org/search/detail/81238 ; [T] https://www.cms.int/sites/default/files/basic_page_documents/revised-appendices_cop15_e.pdf",
+  "title_en": "Police recover dead python after reported sale advertisement in Zandondo",
+  "location_label_en": "Zandondo, Mliba area, Manzini",
+  "fauna_label_en": "Reptiles",
+  "taxon_text_en": "Pythonidae; cf. Python natalensis, unconfirmed",
+  "modal_label_en": "Online offer and possession",
+  "quantity_label_en": "1 dead, skinned python",
+  "quantity_note_en": "One specimen; species pending.",
+  "geographic_note_en": "Mliba reference; exact Zandondo position unknown.",
+  "card_text_en": "Police recover dead python after reported sale advertisement in Zandondo. One specimen; species pending.",
+  "context_en": "[O] At Zandondo, Mliba police recovered a dead, skinned python after a reported social-media sale advertisement. Eswatini Observer corroborated the date and place. [T] Eswatini environmental documentation identifies P. natalensis as native and protected, but does not identify this specimen. [T] If P. natalensis is confirmed, LC (2021), CITES II and no CMS listing found; other pythons may have different protection. Do not infer a particular end use.",
+  "route_audit_note_en": "No confirmed trafficking route.",
+  "references_text_en": "[O] https://eswatinipositivenews.online/timshele-over-skinned-python-sale/ ; [O] https://fliphtml5.com/xoczu/qnua/ ; [T] https://www.ewade.co.sz/wp-content/uploads/2026/02/MNWAP-1B-ESIA_ESMP.pdf#page=133 ; [T] https://doi.org/10.2305/IUCN.UK.2021-2.RLTS.T13300560A13300564.en ; [T] https://biodiversityadvisor.sanbi.org/search/detail/81238 ; [T] https://www.cms.int/sites/default/files/basic_page_documents/revised-appendices_cop15_e.pdf",
+  "title_es": "Policía recupera pitón muerta tras denuncia de anuncio de venta en Zandondo",
+  "location_label_es": "Zandondo, zona de Mliba, Manzini",
+  "fauna_label_es": "Reptiles",
+  "taxon_text_es": "Pythonidae; cf. Python natalensis, sin confirmar",
+  "modal_label_es": "Oferta en línea y posesión",
+  "quantity_label_es": "1 pitón muerta y desollada",
+  "quantity_note_es": "Un ejemplar; especie pendiente.",
+  "geographic_note_es": "Referencia de Mliba; ubicación exacta de Zandondo desconocida.",
+  "card_text_es": "Policía recupera pitón muerta tras denuncia de anuncio de venta en Zandondo. Un ejemplar; especie pendiente.",
+  "context_es": "[O] En Zandondo, la policía de Mliba recuperó una pitón muerta y desollada tras una denuncia por anuncio de venta en redes sociales. Eswatini Observer corroboró fecha y lugar. [T] Documentación ambiental de Eswatini identifica P. natalensis como nativa y protegida, sin identificar el ejemplar. [T] Si se confirma P. natalensis, LC (2021), CITES II y sin listado CMS encontrado; otras pitones pueden tener protección distinta. No inferir el uso final.",
+  "route_audit_note_es": "Ninguna ruta de tráfico confirmada.",
+  "references_text_es": "[O] https://eswatinipositivenews.online/timshele-over-skinned-python-sale/ ; [O] https://fliphtml5.com/xoczu/qnua/ ; [T] https://www.ewade.co.sz/wp-content/uploads/2026/02/MNWAP-1B-ESIA_ESMP.pdf#page=133 ; [T] https://doi.org/10.2305/IUCN.UK.2021-2.RLTS.T13300560A13300564.en ; [T] https://biodiversityadvisor.sanbi.org/search/detail/81238 ; [T] https://www.cms.int/sites/default/files/basic_page_documents/revised-appendices_cop15_e.pdf"
+}

@@ -1,0 +1,159 @@
+{
+  "id": "tgh-20261217-ke-magarini-14-ivory-pieces",
+  "tgh_record_id": "TG-H-20261217-AF-KE-MAGARINI53KGIVORY-001",
+  "status": "VALIDATED",
+  "country": "Quênia",
+  "country_code": "KE",
+  "region": "África",
+  "event_date": null,
+  "event_end_date": null,
+  "event_date_precision": "unknown",
+  "publication_date": "2026-12-17",
+  "publication_date_precision": "day",
+  "date_role": "publication_only_event_day_unconfirmed",
+  "coordinates": {
+    "lat": -2.9167,
+    "lon": 40.0833
+  },
+  "coordinate_precision": "locality_generalized",
+  "georeference_method": "documented_locality_reference",
+  "georeference_source": "https://mapcarta.com/12722448",
+  "is_exact_seizure_position": false,
+  "fauna_groups_aggregated": [
+    "Mamíferos"
+  ],
+  "modal_primary": "Posse e operação de inteligência; meio de transporte não publicado",
+  "quantity_count": 14,
+  "quantity_kind": "wildlife_items",
+  "quantity_qualifier": "exact",
+  "quantity_by_group": {
+    "Mamíferos": 14
+  },
+  "quantity_unassigned": 0,
+  "aggregate_operation": false,
+  "exclude_from_totals": true,
+  "trafficking_evidence_level": "DIRECT_TRADE_OR_DOCUMENTED_IRREGULAR_TRANSPORT",
+  "route_audit_status": "NO_GEOGRAPHIC_ROUTE_DOCUMENTED",
+  "source_label": "biglife.org",
+  "source_url": "https://biglife.org/program-updates/big-life-news/keeping-the-coast-clear-of-ivory",
+  "taxon_text": "Elephantidae — marfim; Loxodonta spp. provável, espécie/população sem laudo",
+  "localization_schema_version": 1,
+  "case_context_status": "PT_EN_ES_OSINT_REVIEWED",
+  "source_reconciliation_status": "TG_H_PUBLICATION_AUDIT_2026_12_18",
+  "ingestion_batch": "TG-H-2026-12-18-GLOBAL-USER-PUBLICATION-APPROVED",
+  "image_url": null,
+  "image_source_url": null,
+  "image_status": "NOT_VALIDATED",
+  "species_conservation_review": {
+    "review_date": "2026-12-18",
+    "records": [
+      {
+        "id": "TG-H-20261217-AF-KE-MAGARINI53KGIVORY-001",
+        "taxon": "Elephantidae; Loxodonta spp. provável",
+        "quantity": "14 peças = 53,3 kg",
+        "identification": "Marfim sem laudo",
+        "iucn": "EN (L. africana) / CR (L. cyclotis), se confirmados",
+        "iucn_source": "https://iucn.org/news/species/202103/african-elephant-species-now-endangered-and-critically-endangered-iucn-red-list",
+        "cites": "I/II — depende da espécie, população e anotação; população queniana I",
+        "cites_source": "https://cites.org/eng/prog/terrestrial_fauna/elephants",
+        "cms": "II para Loxodonta spp.",
+        "cms_source": "https://www.cms.int/species/loxodonta-africana ; https://www.cms.int/species/loxodonta-cyclotis",
+        "caveats": "Espécie/população/origem não demonstrada; não converter peças/massa em animais."
+      }
+    ],
+    "policy": "Conservation statuses retain uncertainty and use the listing effective at the event date. No conversion of mass to animals."
+  },
+  "context_references": [
+    {
+      "id": "O",
+      "type": "case_source",
+      "label": "[O]",
+      "url": "https://biglife.org/program-updates/big-life-news/keeping-the-coast-clear-of-ivory"
+    },
+    {
+      "id": "O",
+      "type": "case_source",
+      "label": "[O]",
+      "url": "https://biglife.org/program-updates/big-life-news"
+    },
+    {
+      "id": "T",
+      "type": "technical_reference",
+      "label": "[T]",
+      "url": "https://doi.org/10.3389/fevo.2025.1533703"
+    },
+    {
+      "id": "T",
+      "type": "technical_reference",
+      "label": "[T]",
+      "url": "https://iucn.org/news/species/202103/african-elephant-species-now-endangered-and-critically-endangered-iucn-red-list"
+    },
+    {
+      "id": "T",
+      "type": "technical_reference",
+      "label": "[T]",
+      "url": "https://cites.org/eng/prog/terrestrial_fauna/elephants"
+    },
+    {
+      "id": "T",
+      "type": "technical_reference",
+      "label": "[T]",
+      "url": "https://www.cms.int/species/loxodonta-africana"
+    },
+    {
+      "id": "T",
+      "type": "technical_reference",
+      "label": "[T]",
+      "url": "https://www.cms.int/species/loxodonta-cyclotis"
+    }
+  ],
+  "context_evidence_audit": {
+    "review_date": "2026-12-18",
+    "categories_present": [
+      "O",
+      "T"
+    ],
+    "no_forced_references": true,
+    "no_route_inference": true,
+    "trade_not_proven": false,
+    "source_case_notes": "18/12 — íntegra indexada e confirmação no índice ativo da entidade participante; sem reportagem local independente recuperada. Não somar balanços anuais da Big Life.",
+    "deduplication": "Canonical manifest (1913 records) and relevant monthly directory lists compared; similar localities/distinct dates checked. Not full semantic audit."
+  },
+  "quantity_mass_kg": 53.3,
+  "title_pt": "KWS recupera 14 peças de marfim (53,3 kg) em Magarini",
+  "location_label_pt": "Magarini, condado de Kilifi",
+  "fauna_label_pt": "Mamíferos",
+  "taxon_text_pt": "Elephantidae — marfim; Loxodonta spp. provável, espécie/população sem laudo",
+  "modal_label_pt": "Posse e operação de inteligência; meio de transporte não publicado",
+  "quantity_label_pt": "14 peças de presa; 53,3 kg",
+  "quantity_note_pt": "Mesmo lote, não número de elefantes; ação na semana anterior à divulgação. Registro informativo, fora dos totais confirmados.",
+  "geographic_note_pt": "Referência aproximada da localidade documentada, não posição exata da apreensão.",
+  "card_text_pt": "KWS recupera 14 peças de marfim (53,3 kg) em Magarini. Mesmo lote, não número de elefantes; ação na semana anterior à divulgação.",
+  "context_pt": "[O] Big Life anunciou em 17/12 a apreensão de 14 peças de presa (53,3 kg) por KWS em Magarini, na semana anterior. [O] A ONG ressalta que marfim pode ser recuperado de animais mortos anteriormente, portanto não comprova caça recente. [T] Pesquisa sobre isótopos estáveis de marfim demonstra valor da verificação de proveniência; neste lote não há laudo de origem. [T] Elefantes africanos EN/CR conforme espécie, CITES I/II conforme espécie/população (a população queniana é I), CMS II; não atribuir espécie ou população sem exame.",
+  "route_audit_note_pt": "Nenhuma rota de tráfico confirmada.",
+  "references_text_pt": "[O] https://biglife.org/program-updates/big-life-news/keeping-the-coast-clear-of-ivory ; [O] https://biglife.org/program-updates/big-life-news ; [T] https://doi.org/10.3389/fevo.2025.1533703 ; [T] https://iucn.org/news/species/202103/african-elephant-species-now-endangered-and-critically-endangered-iucn-red-list ; [T] https://cites.org/eng/prog/terrestrial_fauna/elephants ; [T] https://www.cms.int/species/loxodonta-africana ; [T] https://www.cms.int/species/loxodonta-cyclotis",
+  "title_en": "KWS recovers 14 pieces of ivory weighing 53.3 kg in Magarini",
+  "location_label_en": "Magarini, Kilifi",
+  "fauna_label_en": "Mammals",
+  "taxon_text_en": "Elephantidae; ivory, species unresolved",
+  "modal_label_en": "Possession and trafficking investigation",
+  "quantity_label_en": "14 tusk pieces; 53.3 kg",
+  "quantity_note_en": "Same lot, not elephant counts; action in preceding week. Informational record, excluded from confirmed totals.",
+  "geographic_note_en": "Approximate reference for reported locality, not exact seizure position.",
+  "card_text_en": "KWS recovers 14 pieces of ivory weighing 53.3 kg in Magarini. Same lot, not elephant counts; action in preceding week.",
+  "context_en": "[O] Big Life reported on 17 December that KWS seized 14 ivory pieces (53.3 kg) in Magarini the previous week. [O] The NGO notes ivory can come from earlier natural deaths, so this seizure does not establish recent poaching. [T] Research on ivory stable isotopes highlights the value of provenance testing; no origin test is reported for this lot. [T] African elephants EN/CR by species, CITES I/II by species/population (Kenyan population I), CMS II; specimen origin and species unresolved.",
+  "route_audit_note_en": "No confirmed trafficking route.",
+  "references_text_en": "[O] https://biglife.org/program-updates/big-life-news/keeping-the-coast-clear-of-ivory ; [O] https://biglife.org/program-updates/big-life-news ; [T] https://doi.org/10.3389/fevo.2025.1533703 ; [T] https://iucn.org/news/species/202103/african-elephant-species-now-endangered-and-critically-endangered-iucn-red-list ; [T] https://cites.org/eng/prog/terrestrial_fauna/elephants ; [T] https://www.cms.int/species/loxodonta-africana ; [T] https://www.cms.int/species/loxodonta-cyclotis",
+  "title_es": "KWS recupera 14 piezas de marfil, 53,3 kg, en Magarini",
+  "location_label_es": "Magarini, Kilifi",
+  "fauna_label_es": "Mamíferos",
+  "taxon_text_es": "Elephantidae; marfil, especie indeterminada",
+  "modal_label_es": "Posesión e investigación de tráfico",
+  "quantity_label_es": "14 piezas de colmillo; 53,3 kg",
+  "quantity_note_es": "Mismo lote, no número de elefantes; acción en semana anterior. Registro informativo, excluido de los totales confirmados.",
+  "geographic_note_es": "Referencia aproximada de localidad documentada, no posición exacta del decomiso.",
+  "card_text_es": "KWS recupera 14 piezas de marfil, 53,3 kg, en Magarini. Mismo lote, no número de elefantes; acción en semana anterior.",
+  "context_es": "[O] Big Life anunció el 17/12 el decomiso por KWS de 14 piezas de marfil (53,3 kg) en Magarini durante la semana anterior. [O] La ONG advierte que el marfil puede proceder de muertes naturales anteriores; no demuestra caza reciente. [T] La investigación sobre isótopos del marfil destaca la utilidad de analizar procedencia; no hay informe de origen del lote. [T] Elefantes africanos EN/CR según especie, CITES I/II según población (población keniana I), CMS II; especie y origen no confirmados.",
+  "route_audit_note_es": "Ninguna ruta de tráfico confirmada.",
+  "references_text_es": "[O] https://biglife.org/program-updates/big-life-news/keeping-the-coast-clear-of-ivory ; [O] https://biglife.org/program-updates/big-life-news ; [T] https://doi.org/10.3389/fevo.2025.1533703 ; [T] https://iucn.org/news/species/202103/african-elephant-species-now-endangered-and-critically-endangered-iucn-red-list ; [T] https://cites.org/eng/prog/terrestrial_fauna/elephants ; [T] https://www.cms.int/species/loxodonta-africana ; [T] https://www.cms.int/species/loxodonta-cyclotis"
+}

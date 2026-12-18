@@ -1,0 +1,219 @@
+{
+  "id": "tgh-20261217-id-bakauheni-415-birds",
+  "tgh_record_id": "TG-H-20261217-AS-ID-LAMPUNG415BIRDS-001",
+  "status": "VALIDATED",
+  "country": "Indonésia",
+  "country_code": "ID",
+  "region": "Ásia",
+  "event_date": "2026-12-17",
+  "event_end_date": null,
+  "event_date_precision": "day",
+  "publication_date": "2026-12-17",
+  "publication_date_precision": "day",
+  "date_role": "event_and_publication",
+  "coordinates": {
+    "lat": -5.86923,
+    "lon": 105.75481
+  },
+  "coordinate_precision": "locality_generalized",
+  "georeference_method": "documented_locality_reference",
+  "georeference_source": "https://mapcarta.com/35845364",
+  "is_exact_seizure_position": false,
+  "fauna_groups_aggregated": [
+    "Aves"
+  ],
+  "modal_primary": "Rodoviário — caminhão interceptado no porto",
+  "quantity_count": 415,
+  "quantity_kind": "animals",
+  "quantity_qualifier": "exact",
+  "quantity_by_group": {
+    "Aves": 415
+  },
+  "quantity_unassigned": 0,
+  "aggregate_operation": false,
+  "exclude_from_totals": true,
+  "trafficking_evidence_level": "DOCUMENTED_IRREGULAR_TRANSPORT_TRADE_UNCONFIRMED",
+  "route_audit_status": "REPORTED_DISPATCH_AND_INTENDED_DESTINATION_NOT_DRAWN",
+  "source_label": "lampung.idntimes.com",
+  "source_url": "https://lampung.idntimes.com/news/lampung/415-burung-ilegal-disita-dari-truk-di-bakauheni-ada-yang-dilindungi-00-5h6fh-7rhcy1",
+  "taxon_text": "415 aves; 59 nacionais protegidas e 356 reportadas não protegidas; 36 cucak ijo, 20 sepah raja, 2 cucak ranting; 1 protegida não discriminada",
+  "localization_schema_version": 1,
+  "case_context_status": "PT_EN_ES_OSINT_REVIEWED",
+  "source_reconciliation_status": "TG_H_PUBLICATION_AUDIT_2026_12_18",
+  "ingestion_batch": "TG-H-2026-12-18-GLOBAL-USER-PUBLICATION-APPROVED",
+  "image_url": null,
+  "image_source_url": null,
+  "image_status": "NOT_VALIDATED",
+  "species_conservation_review": {
+    "review_date": "2026-12-18",
+    "records": [
+      {
+        "id": "TG-H-20261217-AS-ID-LAMPUNG415BIRDS-001",
+        "taxon": "Chloropsis spp. (cucak ijo)",
+        "quantity": "36",
+        "identification": "Nome vernacular ambíguo; cf. C. sonnerati",
+        "iucn": "EN para C. sonnerati, somente condicional",
+        "iucn_source": "https://www.gbif.org/taxon/5Y9JQ",
+        "cites": "Não atribuível ao lote sem identificação",
+        "cites_source": "https://cites.org/eng/app/appendices.php",
+        "cms": "Sem listagem encontrada para Chloropsis; identificação condicional",
+        "cms_source": "https://www.cms.int/sites/default/files/basic_page_documents/revised-appendices_cop15_e.pdf",
+        "caveats": "Cucak ijo pode referir-se a mais de uma espécie; sem laudo."
+      },
+      {
+        "id": "TG-H-20261217-AS-ID-LAMPUNG415BIRDS-001",
+        "taxon": "cf. Aethopyga siparaja (sepah raja)",
+        "quantity": "20",
+        "identification": "Vernacular; candidata não confirmada",
+        "iucn": "LC 2025, se confirmado",
+        "iucn_source": "https://datazone.birdlife.org/species/factsheet/crimson-sunbird-aethopyga-siparaja",
+        "cites": "Não atribuível ao lote sem identificação",
+        "cites_source": "https://cites.org/eng/app/appendices.php",
+        "cms": "Sem listagem encontrada para Aethopyga siparaja; identificação condicional",
+        "cms_source": "https://www.cms.int/sites/default/files/basic_page_documents/revised-appendices_cop15_e.pdf",
+        "caveats": "Não confundir proteção nacional e listagem internacional."
+      },
+      {
+        "id": "TG-H-20261217-AS-ID-LAMPUNG415BIRDS-001",
+        "taxon": "Cucak ranting (possível Chloropsis spp.)",
+        "quantity": "2",
+        "identification": "Vernacular ambíguo",
+        "iucn": "INDETERMINADO — sem espécie confirmada",
+        "iucn_source": null,
+        "cites": "INDETERMINADO — sem espécie confirmada",
+        "cites_source": null,
+        "cms": "INDETERMINADO — sem espécie confirmada",
+        "cms_source": null,
+        "caveats": "Sem equivalência taxonômica inequívoca."
+      },
+      {
+        "id": "TG-H-20261217-AS-ID-LAMPUNG415BIRDS-001",
+        "taxon": "Aves protegidas não discriminadas",
+        "quantity": "1 residual (59−58)",
+        "identification": "Diferença aritmética, não espécie",
+        "iucn": "INDETERMINADO — sem espécie confirmada",
+        "iucn_source": null,
+        "cites": "INDETERMINADO — sem espécie confirmada",
+        "cites_source": null,
+        "cms": "INDETERMINADO — sem espécie confirmada",
+        "cms_source": null,
+        "caveats": "Não acrescentar ao total; inconsistência da descrição."
+      },
+      {
+        "id": "TG-H-20261217-AS-ID-LAMPUNG415BIRDS-001",
+        "taxon": "Aves não protegidas nacionalmente segundo fontes",
+        "quantity": "356",
+        "identification": "Sem espécie",
+        "iucn": "INDETERMINADO — sem espécie confirmada",
+        "iucn_source": null,
+        "cites": "INDETERMINADO — sem espécie confirmada",
+        "cites_source": null,
+        "cms": "INDETERMINADO — sem espécie confirmada",
+        "cms_source": null,
+        "caveats": "Proteção nacional não equivale a status internacional; 59+356=415."
+      }
+    ],
+    "policy": "Conservation statuses retain uncertainty and use the listing effective at the event date. No conversion of mass to animals."
+  },
+  "context_references": [
+    {
+      "id": "O",
+      "type": "case_source",
+      "label": "[O]",
+      "url": "https://lampung.rilis.id/Hukum/Berita/ratusan-burung-tanpa-dokumen-diamankan-kskp-FlVQ"
+    },
+    {
+      "id": "O",
+      "type": "case_source",
+      "label": "[O]",
+      "url": "https://web.lintaslampung.com/polisi-amankan-415-burung-tanpa-dokumen-di-pelabuhan-bakauheni/"
+    },
+    {
+      "id": "O",
+      "type": "case_source",
+      "label": "[O]",
+      "url": "https://lampung.idntimes.com/news/lampung/415-burung-ilegal-disita-dari-truk-di-bakauheni-ada-yang-dilindungi-00-5h6fh-7rhcy1"
+    },
+    {
+      "id": "T",
+      "type": "technical_reference",
+      "label": "[T]",
+      "url": "https://doi.org/10.1016/j.gecco.2026.e04193"
+    },
+    {
+      "id": "T",
+      "type": "technical_reference",
+      "label": "[T]",
+      "url": "https://www.gbif.org/taxon/5Y9JQ"
+    },
+    {
+      "id": "T",
+      "type": "technical_reference",
+      "label": "[T]",
+      "url": "https://cites.org/eng/app/appendices.php"
+    },
+    {
+      "id": "T",
+      "type": "technical_reference",
+      "label": "[T]",
+      "url": "https://www.cms.int/sites/default/files/basic_page_documents/revised-appendices_cop15_e.pdf"
+    },
+    {
+      "id": "T",
+      "type": "technical_reference",
+      "label": "[T]",
+      "url": "https://datazone.birdlife.org/species/factsheet/crimson-sunbird-aethopyga-siparaja"
+    }
+  ],
+  "context_evidence_audit": {
+    "review_date": "2026-12-18",
+    "categories_present": [
+      "O",
+      "T"
+    ],
+    "no_forced_references": true,
+    "no_route_inference": true,
+    "trade_not_proven": true,
+    "source_case_notes": "Duas fontes locais convergentes; não confundir proteção nacional com CITES e sem inferir venda. Classificação igual ao lote informativo de 03/12.",
+    "deduplication": "Canonical manifest (1913 records) and relevant monthly directory lists compared; similar localities/distinct dates checked. Not full semantic audit."
+  },
+  "quantity_alive": 415,
+  "reported_dispatch": "Panjang, Bandar Lampung",
+  "declared_destination": "Cikupa, Tangerang, Banten",
+  "title_pt": "Polícia intercepta 415 aves sem documentos em Bakauheni",
+  "location_label_pt": "Entrada do porto Bakauheni",
+  "fauna_label_pt": "Aves",
+  "taxon_text_pt": "415 aves; 59 nacionais protegidas e 356 reportadas não protegidas; 36 cucak ijo, 20 sepah raja, 2 cucak ranting; 1 protegida não discriminada",
+  "modal_label_pt": "Rodoviário — caminhão interceptado no porto",
+  "quantity_label_pt": "415 indivíduos (59+356; subtotais identificados somam 58)",
+  "quantity_note_pt": "59 protegidas nacionalmente, 356 reportadas não protegidas; só 58 protegidas discriminadas; sem venda comprovada. Registro informativo, fora dos totais confirmados.",
+  "geographic_note_pt": "Referência aproximada da localidade documentada, não posição exata da apreensão.",
+  "card_text_pt": "Polícia intercepta 415 aves sem documentos em Bakauheni. 59 protegidas nacionalmente, 356 reportadas não protegidas; só 58 protegidas discriminadas; sem venda comprovada.",
+  "context_pt": "[O] A polícia interceptou remessa de 415 aves sem documentação; a fonte registra expedição e entrega pretendida e informa soltura posterior. [T] Estudo de Kalimantan Ocidental mostra redução da oferta aberta de aves protegidas após fiscalização associada à sensibilização de comerciantes; não prova venda no lote de Lampung. [T] Nomes populares não bastam para vincular IUCN/CITES/CMS; a diferença de uma ave protegida precisa ser esclarecida.",
+  "route_audit_note_pt": "Expedição relatada em Panjang, entrega pretendida em Cikupa; interceptação Bakauheni. Sem chegada confirmada.",
+  "references_text_pt": "[O] https://lampung.rilis.id/Hukum/Berita/ratusan-burung-tanpa-dokumen-diamankan-kskp-FlVQ ; [O] https://web.lintaslampung.com/polisi-amankan-415-burung-tanpa-dokumen-di-pelabuhan-bakauheni/ ; [O] https://lampung.idntimes.com/news/lampung/415-burung-ilegal-disita-dari-truk-di-bakauheni-ada-yang-dilindungi-00-5h6fh-7rhcy1 ; [T] https://doi.org/10.1016/j.gecco.2026.e04193 ; [T] https://www.gbif.org/taxon/5Y9JQ ; [T] https://cites.org/eng/app/appendices.php ; [T] https://www.cms.int/sites/default/files/basic_page_documents/revised-appendices_cop15_e.pdf ; [T] https://datazone.birdlife.org/species/factsheet/crimson-sunbird-aethopyga-siparaja",
+  "title_en": "Police intercept 415 undocumented birds at Bakauheni",
+  "location_label_en": "Bakauheni port, South Lampung",
+  "fauna_label_en": "Birds",
+  "taxon_text_en": "Birds; 36 cucak ijo, 20 sepah raja, 2 cucak ranting; others not itemized",
+  "modal_label_en": "Undocumented road transport",
+  "quantity_label_en": "415 birds",
+  "quantity_note_en": "59 nationally protected, 356 reported unprotected; only 58 protected birds itemized. Sale unconfirmed. Informational record, excluded from confirmed totals.",
+  "geographic_note_en": "Approximate reference for reported locality, not exact seizure position.",
+  "card_text_en": "Police intercept 415 undocumented birds at Bakauheni. 59 nationally protected, 356 reported unprotected; only 58 protected birds itemized. Sale unconfirmed.",
+  "context_en": "[O] Police intercepted 415 undocumented birds; sources describe dispatch and intended delivery and report subsequent release. [T] A West Kalimantan study documents reduced open availability of protected birds after combining enforcement and trader outreach; it does not establish sale of the Lampung lot. [T] Vernacular names do not establish IUCN/CITES/CMS listings; the one-bird discrepancy needs clarification.",
+  "route_audit_note_en": "Reported dispatch in Panjang, intended delivery in Cikupa; intercepted at Bakauheni. No arrival confirmed.",
+  "references_text_en": "[O] https://lampung.rilis.id/Hukum/Berita/ratusan-burung-tanpa-dokumen-diamankan-kskp-FlVQ ; [O] https://web.lintaslampung.com/polisi-amankan-415-burung-tanpa-dokumen-di-pelabuhan-bakauheni/ ; [O] https://lampung.idntimes.com/news/lampung/415-burung-ilegal-disita-dari-truk-di-bakauheni-ada-yang-dilindungi-00-5h6fh-7rhcy1 ; [T] https://doi.org/10.1016/j.gecco.2026.e04193 ; [T] https://www.gbif.org/taxon/5Y9JQ ; [T] https://cites.org/eng/app/appendices.php ; [T] https://www.cms.int/sites/default/files/basic_page_documents/revised-appendices_cop15_e.pdf ; [T] https://datazone.birdlife.org/species/factsheet/crimson-sunbird-aethopyga-siparaja",
+  "title_es": "Policía intercepta 415 aves sin documentación en Bakauheni",
+  "location_label_es": "Puerto Bakauheni, Lampung del Sur",
+  "fauna_label_es": "Aves",
+  "taxon_text_es": "Aves; 36 cucak ijo, 20 sepah raja, 2 cucak ranting; demás sin discriminar",
+  "modal_label_es": "Transporte terrestre irregular",
+  "quantity_label_es": "415 aves",
+  "quantity_note_es": "59 protegidas nacionalmente, 356 no protegidas según fuentes; 58 protegidas desglosadas. Venta no confirmada. Registro informativo, excluido de los totales confirmados.",
+  "geographic_note_es": "Referencia aproximada de localidad documentada, no posición exacta del decomiso.",
+  "card_text_es": "Policía intercepta 415 aves sin documentación en Bakauheni. 59 protegidas nacionalmente, 356 no protegidas según fuentes; 58 protegidas desglosadas. Venta no confirmada.",
+  "context_es": "[O] La policía interceptó 415 aves sin documentos; las fuentes describen expedición y entrega prevista y reportan su liberación posterior. [T] Un estudio de Kalimantan Occidental documenta menor oferta abierta de aves protegidas tras combinar fiscalización y sensibilización de comerciantes; no demuestra venta del lote de Lampung. [T] Nombres vernáculos no confirman UICN/CITES/CMS; falta aclarar la discrepancia de un ave.",
+  "route_audit_note_es": "Expedición declarada en Panjang, entrega prevista en Cikupa; interceptación Bakauheni. Llegada no confirmada.",
+  "references_text_es": "[O] https://lampung.rilis.id/Hukum/Berita/ratusan-burung-tanpa-dokumen-diamankan-kskp-FlVQ ; [O] https://web.lintaslampung.com/polisi-amankan-415-burung-tanpa-dokumen-di-pelabuhan-bakauheni/ ; [O] https://lampung.idntimes.com/news/lampung/415-burung-ilegal-disita-dari-truk-di-bakauheni-ada-yang-dilindungi-00-5h6fh-7rhcy1 ; [T] https://doi.org/10.1016/j.gecco.2026.e04193 ; [T] https://www.gbif.org/taxon/5Y9JQ ; [T] https://cites.org/eng/app/appendices.php ; [T] https://www.cms.int/sites/default/files/basic_page_documents/revised-appendices_cop15_e.pdf ; [T] https://datazone.birdlife.org/species/factsheet/crimson-sunbird-aethopyga-siparaja"
+}

@@ -1,0 +1,150 @@
+{
+  "id": "tgh-20261204-dz-boudouaou-goldfinch-market",
+  "tgh_record_id": "TG-H-20261204-AF-DZ-BOUDOUAOU-GOLDFINCH-001",
+  "status": "VALIDATED",
+  "country": "Argélia",
+  "country_code": "DZ",
+  "region": "África",
+  "event_date": "2026-12-04",
+  "event_end_date": null,
+  "event_date_precision": "day",
+  "publication_date": "2026-12-06",
+  "publication_date_precision": "day",
+  "date_role": "event_confirmed_publication_separate",
+  "coordinates": {
+    "lat": 36.72735,
+    "lon": 3.40995
+  },
+  "coordinate_precision": "locality_generalized",
+  "georeference_method": "documented_locality_reference",
+  "georeference_source": "https://www.geonames.org/2503229/boudouaou.html",
+  "is_exact_seizure_position": false,
+  "fauna_groups_aggregated": [
+    "Aves"
+  ],
+  "modal_primary": "Comércio presencial — mercado",
+  "quantity_count": null,
+  "quantity_kind": "unknown",
+  "quantity_qualifier": "unknown",
+  "quantity_by_group": {},
+  "quantity_unassigned": 0,
+  "aggregate_operation": false,
+  "exclude_from_totals": true,
+  "trafficking_evidence_level": "DIRECT_TRADE_OR_DOCUMENTED_IRREGULAR_TRANSPORT",
+  "route_audit_status": "NO_GEOGRAPHIC_ROUTE_DOCUMENTED",
+  "source_label": "lecourrier-dalgerie.com",
+  "source_url": "https://lecourrier-dalgerie.com/coup-de-filet-contre-la-vente-illicite-du-chardonneret-au-marche-hebdomadaire-de-boudouaou/",
+  "taxon_text": "Chardonnerets; provável pintassilgo-europeu (Carduelis carduelis), sem identificação científica explícita",
+  "localization_schema_version": 1,
+  "case_context_status": "PT_EN_ES_OSINT_REVIEWED",
+  "source_reconciliation_status": "TG_H_PUBLICATION_AUDIT_2026_12_18",
+  "ingestion_batch": "TG-H-2026-12-18-GLOBAL-USER-PUBLICATION-APPROVED",
+  "image_url": null,
+  "image_source_url": null,
+  "image_status": "NOT_VALIDATED",
+  "species_conservation_review": {
+    "review_date": "2026-12-18",
+    "records": [
+      {
+        "id": "TG-H-20261204-AF-DZ-BOUDOUAOU-GOLDFINCH-001",
+        "taxon": "Carduelis carduelis (provável; chardonneret)",
+        "quantity": "Aves; número não divulgado",
+        "identification": "Nome vernacular em fonte local; identificação científica condicional",
+        "iucn": "LC (global; BirdLife) ",
+        "iucn_source": "https://datazone.birdlife.org/species/factsheet/european-goldfinch-carduelis-carduelis",
+        "cites": "III — somente população da Ucrânia; origem não divulgada; não atribuir ao lote argelino",
+        "cites_source": "https://eur-lex.europa.eu/legal-content/EN/TXT/PDF/?uri=CELEX%3A32026R1383 ; https://cites.org/sites/default/files/notifications/E-Notif-2021-026-R1.pdf",
+        "cms": "Não listado nos apêndices consultados",
+        "cms_source": "https://www.cms.int/sites/default/files/basic_page_documents/revised-appendices_cop15_e.pdf",
+        "caveats": "Proteção nacional referida pela fonte; espécie provável; não é prova de origem ucraniana."
+      }
+    ],
+    "policy": "Conservation statuses retain uncertainty and use the listing effective at the event date. No conversion of mass to animals."
+  },
+  "context_references": [
+    {
+      "id": "O",
+      "type": "case_source",
+      "label": "[O]",
+      "url": "https://lecourrier-dalgerie.com/coup-de-filet-contre-la-vente-illicite-du-chardonneret-au-marche-hebdomadaire-de-boudouaou/"
+    },
+    {
+      "id": "T",
+      "type": "technical_reference",
+      "label": "[T]",
+      "url": "https://doi.org/10.1016/j.jnc.2026.127303"
+    },
+    {
+      "id": "T",
+      "type": "technical_reference",
+      "label": "[T]",
+      "url": "https://datazone.birdlife.org/species/factsheet/european-goldfinch-carduelis-carduelis"
+    },
+    {
+      "id": "T",
+      "type": "technical_reference",
+      "label": "[T]",
+      "url": "https://eur-lex.europa.eu/legal-content/EN/TXT/PDF/?uri=CELEX%3A32026R1383"
+    },
+    {
+      "id": "T",
+      "type": "technical_reference",
+      "label": "[T]",
+      "url": "https://www.cms.int/sites/default/files/basic_page_documents/revised-appendices_cop15_e.pdf"
+    },
+    {
+      "id": "T",
+      "type": "technical_reference",
+      "label": "[T]",
+      "url": "https://cites.org/sites/default/files/notifications/E-Notif-2021-026-R1.pdf"
+    }
+  ],
+  "context_evidence_audit": {
+    "review_date": "2026-12-18",
+    "categories_present": [
+      "O",
+      "T"
+    ],
+    "no_forced_references": true,
+    "no_route_inference": true,
+    "trade_not_proven": false,
+    "source_case_notes": "Uma fonte jornalística detalhada; a edição impressa é a mesma fonte, não corroboração independente. Espécie condicional; nenhuma quantidade ou rota inferida.",
+    "deduplication": "Canonical manifest (1913 records) and relevant monthly directory lists compared; similar localities/distinct dates checked. Not full semantic audit."
+  },
+  "title_pt": "Fiscalização apreende pintassilgos vendidos ilicitamente no mercado de Boudouaou",
+  "location_label_pt": "Mercado semanal de Boudouaou",
+  "fauna_label_pt": "Aves",
+  "taxon_text_pt": "Chardonnerets; provável pintassilgo-europeu (Carduelis carduelis), sem identificação científica explícita",
+  "modal_label_pt": "Comércio presencial — mercado",
+  "quantity_label_pt": "Quantidade não informada",
+  "quantity_note_pt": "Sem inventário ou estimativa; identificação provisória. Registro informativo, fora dos totais confirmados.",
+  "geographic_note_pt": "Referência aproximada da localidade documentada, não posição exata da apreensão.",
+  "card_text_pt": "Fiscalização apreende pintassilgos vendidos ilicitamente no mercado de Boudouaou. Sem inventário ou estimativa; identificação provisória.",
+  "context_pt": "[O] Autoridade florestal e parceiros fiscalizaram a venda ilícita de chardonnerets em mercado, apreenderam aves e iniciaram procedimentos legais. [T] Estudo regional de 2026 associa pressão de captura e demanda por aves de canto à redução da distribuição de pintassilgos na Argélia; contexto externo ao repositório científico, não prova de origem ou rede específica. [T] C. carduelis é identificação provável pelo nome popular, IUCN LC global; CITES III somente população da Ucrânia; CMS sem listagem encontrada nos apêndices atuais. Sem quantificar indivíduos.",
+  "route_audit_note_pt": "Nenhuma rota de tráfico confirmada.",
+  "references_text_pt": "[O] https://lecourrier-dalgerie.com/coup-de-filet-contre-la-vente-illicite-du-chardonneret-au-marche-hebdomadaire-de-boudouaou/ ; [T] https://doi.org/10.1016/j.jnc.2026.127303 ; [T] https://datazone.birdlife.org/species/factsheet/european-goldfinch-carduelis-carduelis ; [T] https://eur-lex.europa.eu/legal-content/EN/TXT/PDF/?uri=CELEX%3A32026R1383 ; [T] https://www.cms.int/sites/default/files/basic_page_documents/revised-appendices_cop15_e.pdf ; [T] https://cites.org/sites/default/files/notifications/E-Notif-2021-026-R1.pdf",
+  "title_en": "Enforcement seizes goldfinches sold unlawfully at Boudouaou market",
+  "location_label_en": "Weekly market, Boudouaou",
+  "fauna_label_en": "Birds",
+  "taxon_text_en": "Goldfinches; cf. Carduelis carduelis",
+  "modal_label_en": "In-person market trade",
+  "quantity_label_en": "Number of birds not disclosed",
+  "quantity_note_en": "No inventory or estimate; provisional identification. Informational record, excluded from confirmed totals.",
+  "geographic_note_en": "Approximate reference for reported locality, not exact seizure position.",
+  "card_text_en": "Enforcement seizes goldfinches sold unlawfully at Boudouaou market. No inventory or estimate; provisional identification.",
+  "context_en": "[O] Forestry authorities and partners inspected unlawful goldfinch sales at a market, seized birds and started legal proceedings. [T] A 2026 regional study links capture pressure and demand for songbirds with range contraction in Algeria; external scientific context, not proof of case-specific origin or network. [T] C. carduelis is probable from the vernacular name, globally LC; CITES III only the Ukrainian population; no CMS listing found in current appendices. No specimen count.",
+  "route_audit_note_en": "No confirmed trafficking route.",
+  "references_text_en": "[O] https://lecourrier-dalgerie.com/coup-de-filet-contre-la-vente-illicite-du-chardonneret-au-marche-hebdomadaire-de-boudouaou/ ; [T] https://doi.org/10.1016/j.jnc.2026.127303 ; [T] https://datazone.birdlife.org/species/factsheet/european-goldfinch-carduelis-carduelis ; [T] https://eur-lex.europa.eu/legal-content/EN/TXT/PDF/?uri=CELEX%3A32026R1383 ; [T] https://www.cms.int/sites/default/files/basic_page_documents/revised-appendices_cop15_e.pdf ; [T] https://cites.org/sites/default/files/notifications/E-Notif-2021-026-R1.pdf",
+  "title_es": "Fiscalización decomisa jilgueros vendidos ilícitamente en Boudouaou",
+  "location_label_es": "Mercado semanal, Boudouaou",
+  "fauna_label_es": "Aves",
+  "taxon_text_es": "Jilgueros; cf. Carduelis carduelis",
+  "modal_label_es": "Comercio presencial en mercado",
+  "quantity_label_es": "Número de aves no divulgado",
+  "quantity_note_es": "Sin inventario ni estimación; identificación provisional. Registro informativo, excluido de los totales confirmados.",
+  "geographic_note_es": "Referencia aproximada de localidad documentada, no posición exacta del decomiso.",
+  "card_text_es": "Fiscalización decomisa jilgueros vendidos ilícitamente en Boudouaou. Sin inventario ni estimación; identificación provisional.",
+  "context_es": "[O] La autoridad forestal y sus socios fiscalizaron la venta ilícita de jilgueros en un mercado, decomisaron aves e iniciaron procedimientos legales. [T] Un estudio regional de 2026 vincula la presión de captura y demanda de aves cantoras con la reducción de la distribución en Argelia; contexto científico externo, no demuestra origen ni red del caso. [T] C. carduelis es probable por el nombre común, LC global; CITES III solo población ucraniana; sin inscripción CMS encontrada en apéndices vigentes. Sin cantidad.",
+  "route_audit_note_es": "Ninguna ruta de tráfico confirmada.",
+  "references_text_es": "[O] https://lecourrier-dalgerie.com/coup-de-filet-contre-la-vente-illicite-du-chardonneret-au-marche-hebdomadaire-de-boudouaou/ ; [T] https://doi.org/10.1016/j.jnc.2026.127303 ; [T] https://datazone.birdlife.org/species/factsheet/european-goldfinch-carduelis-carduelis ; [T] https://eur-lex.europa.eu/legal-content/EN/TXT/PDF/?uri=CELEX%3A32026R1383 ; [T] https://www.cms.int/sites/default/files/basic_page_documents/revised-appendices_cop15_e.pdf ; [T] https://cites.org/sites/default/files/notifications/E-Notif-2021-026-R1.pdf"
+}

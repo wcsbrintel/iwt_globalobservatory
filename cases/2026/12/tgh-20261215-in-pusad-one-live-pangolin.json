@@ -1,0 +1,147 @@
+{
+  "id": "tgh-20261215-in-pusad-one-live-pangolin",
+  "tgh_record_id": "TG-H-20261215-AS-IN-MH-PUSAD-PANGOLIN-001",
+  "status": "VALIDATED",
+  "country": "Índia",
+  "country_code": "IN",
+  "region": "Ásia",
+  "event_date": "2026-12-15",
+  "event_end_date": null,
+  "event_date_precision": "day",
+  "publication_date": "2026-12-17",
+  "publication_date_precision": "day",
+  "date_role": "event_confirmed_publication_separate",
+  "coordinates": {
+    "lat": 19.9081,
+    "lon": 77.5707
+  },
+  "coordinate_precision": "locality_generalized",
+  "georeference_method": "documented_locality_reference",
+  "georeference_source": "https://mapcarta.com/pt/14863986",
+  "is_exact_seizure_position": false,
+  "fauna_groups_aggregated": [
+    "Mamíferos"
+  ],
+  "modal_primary": "Operação policial/florestal",
+  "quantity_count": 1,
+  "quantity_kind": "animals",
+  "quantity_qualifier": "exact",
+  "quantity_by_group": {
+    "Mamíferos": 1
+  },
+  "quantity_unassigned": 0,
+  "aggregate_operation": false,
+  "exclude_from_totals": false,
+  "trafficking_evidence_level": "DIRECT_TRADE_OR_DOCUMENTED_IRREGULAR_TRANSPORT",
+  "route_audit_status": "NO_GEOGRAPHIC_ROUTE_DOCUMENTED",
+  "source_label": "www.loksatta.com",
+  "source_url": "https://www.loksatta.com/nagpur/wccb-mumbai-and-pusad-forest-officials-bust-pangolin-smuggling-in-yavatmal-amy-95-6327451/",
+  "taxon_text": "Pangolim (Manidae; espécie não confirmada)",
+  "localization_schema_version": 1,
+  "case_context_status": "PT_EN_ES_OSINT_REVIEWED",
+  "source_reconciliation_status": "TG_H_PUBLICATION_AUDIT_2026_12_18",
+  "ingestion_batch": "TG-H-2026-12-18-GLOBAL-USER-PUBLICATION-APPROVED",
+  "image_url": null,
+  "image_source_url": null,
+  "image_status": "NOT_VALIDATED",
+  "species_conservation_review": {
+    "review_date": "2026-12-18",
+    "records": [
+      {
+        "id": "TG-H-20261215-AS-IN-MH-PUSAD-PANGOLIN-001",
+        "taxon": "Manidae",
+        "quantity": "1 indivíduo vivo",
+        "identification": "Família reportada; espécie não informada",
+        "iucn": "Indeterminado; EN/CR/VU variam por espécie",
+        "iucn_source": "https://avs.nparks.gov.sg/wildlife/wildlife-trade/wildlife-forensics/fauna-identification/pangolins/",
+        "cites": "I — toda Manidae",
+        "cites_source": "https://avs.nparks.gov.sg/wildlife/wildlife-trade/wildlife-forensics/fauna-identification/pangolins/",
+        "cms": "Não localizado na lista vigente",
+        "cms_source": "https://www.cms.int/sites/default/files/basic_page_documents/revised-appendices_cop15_e.pdf",
+        "caveats": "Não inferir espécie a partir de local; candidatos asiáticos M. crassicaudata EN e M. pentadactyla CR."
+      }
+    ],
+    "policy": "Conservation statuses retain uncertainty and use the listing effective at the event date. No conversion of mass to animals."
+  },
+  "context_references": [
+    {
+      "id": "O",
+      "type": "case_source",
+      "label": "[O]",
+      "url": "https://www.loksatta.com/nagpur/wccb-mumbai-and-pusad-forest-officials-bust-pangolin-smuggling-in-yavatmal-amy-95-6327451/"
+    },
+    {
+      "id": "O",
+      "type": "case_source",
+      "label": "[O]",
+      "url": "https://www.bhaskarhindi.com/city/yavatmal/yavatmal-pusad-news-pangolin-ki-taskari-karte-11-aaropi-girftar-ek-jeevit-vanyaprani-mukt-karaya-1408110"
+    },
+    {
+      "id": "T",
+      "type": "technical_reference",
+      "label": "[T]",
+      "url": "https://www.traffic.org/publications/reports/indias-pangolins-in-illegal-wildlife-trade-2023/"
+    },
+    {
+      "id": "T",
+      "type": "technical_reference",
+      "label": "[T]",
+      "url": "https://avs.nparks.gov.sg/wildlife/wildlife-trade/wildlife-forensics/fauna-identification/pangolins/"
+    },
+    {
+      "id": "T",
+      "type": "technical_reference",
+      "label": "[T]",
+      "url": "https://www.cms.int/sites/default/files/basic_page_documents/revised-appendices_cop15_e.pdf"
+    }
+  ],
+  "context_evidence_audit": {
+    "review_date": "2026-12-18",
+    "categories_present": [
+      "O",
+      "T"
+    ],
+    "no_forced_references": true,
+    "no_route_inference": true,
+    "trade_not_proven": false,
+    "source_case_notes": "Duas notícias locais em idiomas distintos; suspeita de articulação internacional não é rota nem venda concluída.",
+    "deduplication": "Canonical manifest (1913 records) and relevant monthly directory lists compared; similar localities/distinct dates checked. Not full semantic audit."
+  },
+  "quantity_alive": 1,
+  "title_pt": "Operação conjunta recupera um pangolim vivo em Pusad",
+  "location_label_pt": "Jyotinagar, área de Ghatodi, Pusad",
+  "fauna_label_pt": "Mamíferos",
+  "taxon_text_pt": "Pangolim (Manidae; espécie não confirmada)",
+  "modal_label_pt": "Operação policial/florestal",
+  "quantity_label_pt": "1 indivíduo vivo",
+  "quantity_note_pt": "Onze suspeitos, um animal.",
+  "geographic_note_pt": "Referência aproximada da localidade documentada, não posição exata da apreensão.",
+  "card_text_pt": "Operação conjunta recupera um pangolim vivo em Pusad. Onze suspeitos, um animal.",
+  "context_pt": "[O] Operação do WCCB e agentes de Pusad retirou um pangolim vivo de uma rede suspeita; procedência, comprador e preço permanecem sob investigação. [T] TRAFFIC/WWF-India documentaram 342 episódios de apreensão de pangolins em 2018–2022. Não prova ligação com rede interestadual ou internacional. Manidae: CITES I; IUCN por espécie indeterminada (M. crassicaudata EN, M. pentadactyla CR, condicionais); sem CMS encontrada.",
+  "route_audit_note_pt": "Nenhuma rota de tráfico confirmada.",
+  "references_text_pt": "[O] https://www.loksatta.com/nagpur/wccb-mumbai-and-pusad-forest-officials-bust-pangolin-smuggling-in-yavatmal-amy-95-6327451/ ; [O] https://www.bhaskarhindi.com/city/yavatmal/yavatmal-pusad-news-pangolin-ki-taskari-karte-11-aaropi-girftar-ek-jeevit-vanyaprani-mukt-karaya-1408110 ; [T] https://www.traffic.org/publications/reports/indias-pangolins-in-illegal-wildlife-trade-2023/ ; [T] https://avs.nparks.gov.sg/wildlife/wildlife-trade/wildlife-forensics/fauna-identification/pangolins/ ; [T] https://www.cms.int/sites/default/files/basic_page_documents/revised-appendices_cop15_e.pdf",
+  "title_en": "Joint operation recovers one live pangolin in Pusad",
+  "location_label_en": "Jyotinagar, Ghatodi, Pusad",
+  "fauna_label_en": "Mammals",
+  "taxon_text_en": "Manidae; species unconfirmed",
+  "modal_label_en": "Anti-trafficking operation",
+  "quantity_label_en": "1 live pangolin",
+  "quantity_note_en": "Eleven suspects, one animal.",
+  "geographic_note_en": "Approximate reference for reported locality, not exact seizure position.",
+  "card_text_en": "Joint operation recovers one live pangolin in Pusad. Eleven suspects, one animal.",
+  "context_en": "[O] WCCB and Pusad officers recovered one live pangolin from a suspected network; source, buyer and price remain under investigation. [T] TRAFFIC/WWF-India documented 342 pangolin seizure incidents in 2018–2022. This does not establish an interstate or international link. Manidae: CITES I; species-level IUCN unresolved (M. crassicaudata EN, M. pentadactyla CR if confirmed); no CMS listing found.",
+  "route_audit_note_en": "No confirmed trafficking route.",
+  "references_text_en": "[O] https://www.loksatta.com/nagpur/wccb-mumbai-and-pusad-forest-officials-bust-pangolin-smuggling-in-yavatmal-amy-95-6327451/ ; [O] https://www.bhaskarhindi.com/city/yavatmal/yavatmal-pusad-news-pangolin-ki-taskari-karte-11-aaropi-girftar-ek-jeevit-vanyaprani-mukt-karaya-1408110 ; [T] https://www.traffic.org/publications/reports/indias-pangolins-in-illegal-wildlife-trade-2023/ ; [T] https://avs.nparks.gov.sg/wildlife/wildlife-trade/wildlife-forensics/fauna-identification/pangolins/ ; [T] https://www.cms.int/sites/default/files/basic_page_documents/revised-appendices_cop15_e.pdf",
+  "title_es": "Operación conjunta recupera un pangolín vivo en Pusad",
+  "location_label_es": "Jyotinagar, Ghatodi, Pusad",
+  "fauna_label_es": "Mamíferos",
+  "taxon_text_es": "Manidae; especie no confirmada",
+  "modal_label_es": "Operación contra tráfico",
+  "quantity_label_es": "1 pangolín vivo",
+  "quantity_note_es": "Once sospechosos, un animal.",
+  "geographic_note_es": "Referencia aproximada de localidad documentada, no posición exacta del decomiso.",
+  "card_text_es": "Operación conjunta recupera un pangolín vivo en Pusad. Once sospechosos, un animal.",
+  "context_es": "[O] WCCB y agentes de Pusad recuperaron un pangolín vivo de una presunta red; procedencia, comprador y precio siguen bajo investigación. [T] TRAFFIC/WWF-India documentaron 342 decomisos de pangolines en 2018–2022. No demuestra vínculo interestatal o internacional. Manidae: CITES I; UICN por especie indeterminada (M. crassicaudata EN, M. pentadactyla CR, condicionales); sin listado CMS encontrado.",
+  "route_audit_note_es": "Ninguna ruta de tráfico confirmada.",
+  "references_text_es": "[O] https://www.loksatta.com/nagpur/wccb-mumbai-and-pusad-forest-officials-bust-pangolin-smuggling-in-yavatmal-amy-95-6327451/ ; [O] https://www.bhaskarhindi.com/city/yavatmal/yavatmal-pusad-news-pangolin-ki-taskari-karte-11-aaropi-girftar-ek-jeevit-vanyaprani-mukt-karaya-1408110 ; [T] https://www.traffic.org/publications/reports/indias-pangolins-in-illegal-wildlife-trade-2023/ ; [T] https://avs.nparks.gov.sg/wildlife/wildlife-trade/wildlife-forensics/fauna-identification/pangolins/ ; [T] https://www.cms.int/sites/default/files/basic_page_documents/revised-appendices_cop15_e.pdf"
+}

@@ -1,0 +1,184 @@
+{
+  "id": "tgh-20260505-br-nova-xavantina-25-songbirds",
+  "tgh_record_id": "TG-H-20260505-BR-MT-NOVAXAVANTINA-25AVES-001",
+  "status": "VALIDATED",
+  "country": "Brasil",
+  "country_code": "BR",
+  "region": "Américas",
+  "event_date": "2026-05-05",
+  "event_end_date": null,
+  "event_date_precision": "day",
+  "publication_date": "2026-05-06",
+  "publication_date_precision": "day",
+  "date_role": "event_confirmed_publication_separate",
+  "coordinates": {
+    "lat": -14.69753,
+    "lon": -52.34921
+  },
+  "coordinate_precision": "locality_generalized",
+  "georeference_method": "documented_locality_reference",
+  "georeference_source": "https://geoftp.ibge.gov.br/informacoes_sobre_posicionamento_geodesico/rbmc/relatorio/Descritivo_MTNX.pdf#page=1",
+  "is_exact_seizure_position": false,
+  "fauna_groups_aggregated": [
+    "Aves"
+  ],
+  "modal_primary": "Cativeiro irregular; suspeita de fraude documental",
+  "quantity_count": 25,
+  "quantity_kind": "animals",
+  "quantity_qualifier": "exact",
+  "quantity_by_group": {
+    "Aves": 25
+  },
+  "quantity_unassigned": 0,
+  "aggregate_operation": false,
+  "exclude_from_totals": true,
+  "trafficking_evidence_level": "SUSPECTED_DOCUMENT_FRAUD_TRADE_UNCONFIRMED",
+  "route_audit_status": "NO_GEOGRAPHIC_ROUTE_DOCUMENTED",
+  "source_label": "www.pm.mt.gov.br",
+  "source_url": "https://www.pm.mt.gov.br/web/pjc/w/pol%C3%ADcia-civil-apreende-25-aves-silvestres-em-opera%C3%A7%C3%A3o-contra-o-tr%C3%A1fico-de-fauna-em-nova-xavantina",
+  "taxon_text": "Bicudos (provável Sporophila maximiliani) e curiós (provável S. angolensis)",
+  "localization_schema_version": 1,
+  "case_context_status": "PT_EN_ES_OSINT_REVIEWED",
+  "source_reconciliation_status": "TG_H_PUBLICATION_AUDIT_2026_12_18",
+  "ingestion_batch": "TG-H-2026-12-18-GLOBAL-USER-PUBLICATION-APPROVED",
+  "image_url": null,
+  "image_source_url": null,
+  "image_status": "NOT_VALIDATED",
+  "species_conservation_review": {
+    "review_date": "2026-12-18",
+    "records": [
+      {
+        "id": "TG-H-20260505-BR-MT-NOVAXAVANTINA-25AVES-001",
+        "taxon": "Bicudo — Sporophila maximiliani",
+        "quantity": "Parte de 25; sem divisão",
+        "identification": "Hipótese pelo nome popular e contexto regional, não laudo",
+        "iucn": "EN global (2017)",
+        "iucn_source": "https://datazone.birdlife.org/species/factsheet/great-billed-seed-finch-sporophila-maximiliani",
+        "cites": "I (desde 05/03/2026)",
+        "cites_source": "https://www.fws.gov/sites/default/files/documents/2026-01/ole-public-bulletin-cites-cop20-amendments-to-appendices-i-and-ii-pb-26-001-01_13_2026.pdf#page=3",
+        "cms": "Não listado em maio",
+        "cms_source": "https://www.cms.int/sites/default/files/uploads/revised-appendices_cop14_e.pdf",
+        "caveats": "CR nacional; não confundir com EN global. "
+      },
+      {
+        "id": "TG-H-20260505-BR-MT-NOVAXAVANTINA-25AVES-001",
+        "taxon": "Curió — Sporophila angolensis",
+        "quantity": "Parte de 25; sem divisão",
+        "identification": "Hipótese pelo nome popular e contexto regional, não laudo",
+        "iucn": "LC global",
+        "iucn_source": "https://datazone.birdlife.org/species/factsheet/chestnut-bellied-seed-finch-sporophila-angolensis",
+        "cites": "II (desde 05/03/2026)",
+        "cites_source": "https://www.fws.gov/sites/default/files/documents/2026-01/ole-public-bulletin-cites-cop20-amendments-to-appendices-i-and-ii-pb-26-001-01_13_2026.pdf#page=3",
+        "cms": "Não listado em maio",
+        "cms_source": "https://www.cms.int/sites/default/files/uploads/revised-appendices_cop14_e.pdf",
+        "caveats": "Não dividir o total de 25. "
+      }
+    ],
+    "policy": "Conservation statuses retain uncertainty and use the listing effective at the event date. No conversion of mass to animals."
+  },
+  "context_references": [
+    {
+      "id": "O",
+      "type": "case_source",
+      "label": "[O]",
+      "url": "https://www.pm.mt.gov.br/web/pjc/w/pol%C3%ADcia-civil-apreende-25-aves-silvestres-em-opera%C3%A7%C3%A3o-contra-o-tr%C3%A1fico-de-fauna-em-nova-xavantina"
+    },
+    {
+      "id": "O",
+      "type": "case_source",
+      "label": "[O]",
+      "url": "https://primeirapagina.com.br/seguranca/video-25-bicudos-e-curios-sao-resgatados-em-gaiolas-de-cativeiro-irregular/"
+    },
+    {
+      "id": "O",
+      "type": "case_source",
+      "label": "[O]",
+      "url": "https://aguaboanews.com.br/noticias/exibir.asp?id=46153&noticia=operacao-contra-o-trafico-de-fauna-resulta-na-apreensao-de-25-aves-silvestres-em-nova-xavantina"
+    },
+    {
+      "id": "T",
+      "type": "technical_reference",
+      "label": "[T]",
+      "url": "https://www.gov.br/ibama/pt-br/assuntos/noticias/2026/passaros-canoros-brasileiros-ameacados-de-extincao-ganham-protecao-especial/"
+    },
+    {
+      "id": "T",
+      "type": "technical_reference",
+      "label": "[T]",
+      "url": "https://www.fws.gov/sites/default/files/documents/2026-01/ole-public-bulletin-cites-cop20-amendments-to-appendices-i-and-ii-pb-26-001-01_13_2026.pdf#page=3"
+    },
+    {
+      "id": "T",
+      "type": "technical_reference",
+      "label": "[T]",
+      "url": "https://link.springer.com/article/10.1186/s13002-020-00365-5"
+    },
+    {
+      "id": "T",
+      "type": "technical_reference",
+      "label": "[T]",
+      "url": "https://datazone.birdlife.org/species/factsheet/great-billed-seed-finch-sporophila-maximiliani"
+    },
+    {
+      "id": "T",
+      "type": "technical_reference",
+      "label": "[T]",
+      "url": "https://datazone.birdlife.org/species/factsheet/chestnut-bellied-seed-finch-sporophila-angolensis"
+    },
+    {
+      "id": "T",
+      "type": "technical_reference",
+      "label": "[T]",
+      "url": "https://www.cms.int/sites/default/files/uploads/revised-appendices_cop14_e.pdf"
+    }
+  ],
+  "context_evidence_audit": {
+    "review_date": "2026-12-18",
+    "categories_present": [
+      "O",
+      "T"
+    ],
+    "no_forced_references": true,
+    "no_route_inference": true,
+    "trade_not_proven": true,
+    "source_case_notes": "Comunicado oficial e jornais locais; reprodução de nota não implica fonte independente. Suspeita ainda investigativa. IUCN global ≠ lista nacional.",
+    "deduplication": "Canonical manifest (1913 records) and relevant monthly directory lists compared; similar localities/distinct dates checked. Not full semantic audit."
+  },
+  "quantity_alive": 25,
+  "title_pt": "Operação Canto da Liberdade apreende 25 bicudos e curiós em Nova Xavantina",
+  "location_label_pt": "Nova Xavantina",
+  "fauna_label_pt": "Aves",
+  "taxon_text_pt": "Bicudos (provável Sporophila maximiliani) e curiós (provável S. angolensis)",
+  "modal_label_pt": "Cativeiro irregular; suspeita de fraude documental",
+  "quantity_label_pt": "25 aves vivas; sem desagregação",
+  "quantity_note_pt": "Lote único, sem divisão por espécie ou venda comprovada. Registro informativo, fora dos totais confirmados.",
+  "geographic_note_pt": "Referência aproximada da localidade documentada, não posição exata da apreensão.",
+  "card_text_pt": "Operação Canto da Liberdade apreende 25 bicudos e curiós em Nova Xavantina. Lote único, sem divisão por espécie ou venda comprovada.",
+  "context_pt": "[O] PC/IBAMA/PMA apreenderam 25 bicudos e curiós de cativeiro irregular. A investigação aponta possível fraude de anilhas e registros para dar aparência lícita à circulação e comércio; responsáveis não localizados. [T] IBAMA identifica captura ilegal e demanda pelo canto como ameaças; bicudo CR nacional, EN global; CITES I para S. maximiliani e II para S. angolensis desde 05/03/2026; curió LC global. [T] Estudo sobre uso/comércio de aves no Nordeste contextualiza demanda por aves de canto, não prova cadeia local. [T] Identificações condicionais; nenhum dos dois listado na CMS em maio. Sem origem/destino.",
+  "route_audit_note_pt": "Nenhuma rota de tráfico confirmada.",
+  "references_text_pt": "[O] https://www.pm.mt.gov.br/web/pjc/w/pol%C3%ADcia-civil-apreende-25-aves-silvestres-em-opera%C3%A7%C3%A3o-contra-o-tr%C3%A1fico-de-fauna-em-nova-xavantina ; [O] https://primeirapagina.com.br/seguranca/video-25-bicudos-e-curios-sao-resgatados-em-gaiolas-de-cativeiro-irregular/ ; [O] https://aguaboanews.com.br/noticias/exibir.asp?id=46153&noticia=operacao-contra-o-trafico-de-fauna-resulta-na-apreensao-de-25-aves-silvestres-em-nova-xavantina ; [T] https://www.gov.br/ibama/pt-br/assuntos/noticias/2026/passaros-canoros-brasileiros-ameacados-de-extincao-ganham-protecao-especial/ ; [T] https://www.fws.gov/sites/default/files/documents/2026-01/ole-public-bulletin-cites-cop20-amendments-to-appendices-i-and-ii-pb-26-001-01_13_2026.pdf#page=3 ; [T] https://link.springer.com/article/10.1186/s13002-020-00365-5 ; [T] https://datazone.birdlife.org/species/factsheet/great-billed-seed-finch-sporophila-maximiliani ; [T] https://datazone.birdlife.org/species/factsheet/chestnut-bellied-seed-finch-sporophila-angolensis ; [T] https://www.cms.int/sites/default/files/uploads/revised-appendices_cop14_e.pdf",
+  "title_en": "Canto da Liberdade operation seizes 25 seed-finches in Nova Xavantina",
+  "location_label_en": "Nova Xavantina, Mato Grosso",
+  "fauna_label_en": "Birds",
+  "taxon_text_en": "Great-billed and chestnut-bellied seed-finches — cf. Sporophila maximiliani and S. angolensis",
+  "modal_label_en": "Unlawful captivity; suspected documentation fraud",
+  "quantity_label_en": "25 live birds",
+  "quantity_note_en": "Single lot, no species breakdown or proven sale. Informational record, excluded from confirmed totals.",
+  "geographic_note_en": "Approximate reference for reported locality, not exact seizure position.",
+  "card_text_en": "Canto da Liberdade operation seizes 25 seed-finches in Nova Xavantina. Single lot, no species breakdown or proven sale.",
+  "context_en": "[O] Joint raid seized 25 irregularly captive seed-finches; investigators suspect ring and registry fraud intended to legitimize circulation and trade; owners not located. [T] IBAMA identifies illegal capture and songbird demand as threats; great-billed seed-finch nationally CR, globally EN, CITES I; chestnut-bellied seed-finch globally LC, CITES II, both effective 5 March 2026. [T] Northeast Brazil bird-use/trade study is background only, not local chain evidence. [T] Taxonomy provisional; neither CMS-listed in May. No origin/destination.",
+  "route_audit_note_en": "No confirmed trafficking route.",
+  "references_text_en": "[O] https://www.pm.mt.gov.br/web/pjc/w/pol%C3%ADcia-civil-apreende-25-aves-silvestres-em-opera%C3%A7%C3%A3o-contra-o-tr%C3%A1fico-de-fauna-em-nova-xavantina ; [O] https://primeirapagina.com.br/seguranca/video-25-bicudos-e-curios-sao-resgatados-em-gaiolas-de-cativeiro-irregular/ ; [O] https://aguaboanews.com.br/noticias/exibir.asp?id=46153&noticia=operacao-contra-o-trafico-de-fauna-resulta-na-apreensao-de-25-aves-silvestres-em-nova-xavantina ; [T] https://www.gov.br/ibama/pt-br/assuntos/noticias/2026/passaros-canoros-brasileiros-ameacados-de-extincao-ganham-protecao-especial/ ; [T] https://www.fws.gov/sites/default/files/documents/2026-01/ole-public-bulletin-cites-cop20-amendments-to-appendices-i-and-ii-pb-26-001-01_13_2026.pdf#page=3 ; [T] https://link.springer.com/article/10.1186/s13002-020-00365-5 ; [T] https://datazone.birdlife.org/species/factsheet/great-billed-seed-finch-sporophila-maximiliani ; [T] https://datazone.birdlife.org/species/factsheet/chestnut-bellied-seed-finch-sporophila-angolensis ; [T] https://www.cms.int/sites/default/files/uploads/revised-appendices_cop14_e.pdf",
+  "title_es": "Operación Canto da Liberdade decomisa 25 semilleros en Nova Xavantina",
+  "location_label_es": "Nova Xavantina, Mato Grosso",
+  "fauna_label_es": "Aves",
+  "taxon_text_es": "Bicudos y curiós — cf. Sporophila maximiliani y S. angolensis",
+  "modal_label_es": "Cautiverio irregular; presunto fraude documental",
+  "quantity_label_es": "25 aves vivas",
+  "quantity_note_es": "Lote único, sin desglose por especie ni venta probada. Registro informativo, excluido de los totales confirmados.",
+  "geographic_note_es": "Referencia aproximada de localidad documentada, no posición exacta del decomiso.",
+  "card_text_es": "Operación Canto da Liberdade decomisa 25 semilleros en Nova Xavantina. Lote único, sin desglose por especie ni venta probada.",
+  "context_es": "[O] Operación conjunta incautó 25 semilleros en cautiverio irregular; se investiga posible fraude de anillas y registros para aparentar circulación y comercio legal; responsables no localizados. [T] IBAMA identifica captura ilegal y demanda de aves canoras; bicudo CR nacional, EN global, CITES I; curió LC global, CITES II, vigentes desde 05/03/2026. [T] Estudio de uso/comercio de aves del Nordeste brasileño solo como contexto, no prueba de cadena local. [T] Taxonomía provisional; ninguno listado por CMS en mayo. Sin origen/destino.",
+  "route_audit_note_es": "Ninguna ruta de tráfico confirmada.",
+  "references_text_es": "[O] https://www.pm.mt.gov.br/web/pjc/w/pol%C3%ADcia-civil-apreende-25-aves-silvestres-em-opera%C3%A7%C3%A3o-contra-o-tr%C3%A1fico-de-fauna-em-nova-xavantina ; [O] https://primeirapagina.com.br/seguranca/video-25-bicudos-e-curios-sao-resgatados-em-gaiolas-de-cativeiro-irregular/ ; [O] https://aguaboanews.com.br/noticias/exibir.asp?id=46153&noticia=operacao-contra-o-trafico-de-fauna-resulta-na-apreensao-de-25-aves-silvestres-em-nova-xavantina ; [T] https://www.gov.br/ibama/pt-br/assuntos/noticias/2026/passaros-canoros-brasileiros-ameacados-de-extincao-ganham-protecao-especial/ ; [T] https://www.fws.gov/sites/default/files/documents/2026-01/ole-public-bulletin-cites-cop20-amendments-to-appendices-i-and-ii-pb-26-001-01_13_2026.pdf#page=3 ; [T] https://link.springer.com/article/10.1186/s13002-020-00365-5 ; [T] https://datazone.birdlife.org/species/factsheet/great-billed-seed-finch-sporophila-maximiliani ; [T] https://datazone.birdlife.org/species/factsheet/chestnut-bellied-seed-finch-sporophila-angolensis ; [T] https://www.cms.int/sites/default/files/uploads/revised-appendices_cop14_e.pdf"
+}

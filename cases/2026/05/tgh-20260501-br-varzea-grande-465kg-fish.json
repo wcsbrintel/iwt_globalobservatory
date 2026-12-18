@@ -1,0 +1,296 @@
+{
+  "id": "tgh-20260501-br-varzea-grande-465kg-fish",
+  "tgh_record_id": "TG-H-20260501-BR-MT-VARZEAGRANDE-465KG-001",
+  "status": "VALIDATED",
+  "country": "Brasil",
+  "country_code": "BR",
+  "region": "Américas",
+  "event_date": "2026-05-01",
+  "event_end_date": null,
+  "event_date_precision": "day",
+  "publication_date": "2026-05-02",
+  "publication_date_precision": "day",
+  "date_role": "event_confirmed_publication_separate",
+  "coordinates": {
+    "lat": -15.64667,
+    "lon": -56.1325
+  },
+  "coordinate_precision": "locality_generalized",
+  "georeference_method": "documented_locality_reference",
+  "georeference_source": "https://www.geonames.org/3445451/varzea-grande.html",
+  "is_exact_seizure_position": false,
+  "fauna_groups_aggregated": [
+    "Peixes"
+  ],
+  "modal_primary": "Rodoviário — transporte de pescado",
+  "quantity_count": null,
+  "quantity_kind": "product_mass_kg",
+  "quantity_qualifier": "exact",
+  "quantity_by_group": {},
+  "quantity_unassigned": 0,
+  "aggregate_operation": false,
+  "exclude_from_totals": true,
+  "trafficking_evidence_level": "DOCUMENTED_IRREGULAR_TRANSPORT_TRADE_UNCONFIRMED",
+  "route_audit_status": "NO_GEOGRAPHIC_ROUTE_DOCUMENTED",
+  "source_label": "noticiaexata.com.br",
+  "source_url": "https://noticiaexata.com.br/policia/policia-militar-ambiental-apreende-quase-465-kg-de-pescado-irregular-e-recupera-veiculo-com-registro-de-roubo/",
+  "taxon_text": "Pintado, jaú, cachara, corimba, pacu e piranha",
+  "localization_schema_version": 1,
+  "case_context_status": "PT_EN_ES_OSINT_REVIEWED",
+  "source_reconciliation_status": "TG_H_PUBLICATION_AUDIT_2026_12_18",
+  "ingestion_batch": "TG-H-2026-12-18-GLOBAL-USER-PUBLICATION-APPROVED",
+  "image_url": null,
+  "image_source_url": null,
+  "image_status": "NOT_VALIDATED",
+  "species_conservation_review": {
+    "review_date": "2026-12-18",
+    "records": [
+      {
+        "id": "TG-H-20260501-BR-MT-VARZEAGRANDE-465KG-001",
+        "taxon": "Pintado — Pseudoplatystoma corruscans",
+        "quantity": "51 peças; 397,26 kg",
+        "identification": "Hipótese pelo nome popular e contexto regional, não laudo",
+        "iucn": "NT global (2020)",
+        "iucn_source": "https://www.fishbase.se/Fieldguide/FieldGuideSummary.php?c_code=032&genusname=Pseudoplatystoma&speciesname=corruscans",
+        "cites": "Não listado",
+        "cites_source": "https://eur-lex.europa.eu/eli/reg/2026/1383/oj/eng/pdf",
+        "cms": "Não listado em maio; II desde 27/06/2026",
+        "cms_source": "https://www.cms.int/sites/default/files/uploads/revised-appendices_cop14_e.pdf ; https://www.cms.int/sites/default/files/basic_page_documents/revised-appendices_cop15_e.pdf",
+        "caveats": "Não retroagir CMS; identificação vernacular. "
+      },
+      {
+        "id": "TG-H-20260501-BR-MT-VARZEAGRANDE-465KG-001",
+        "taxon": "Jaú — Zungaro jahu",
+        "quantity": "5 peças; 47,52 kg",
+        "identification": "Hipótese pelo nome popular e contexto regional, não laudo",
+        "iucn": "NT global",
+        "iucn_source": "https://www.fishbase.se/Fieldguide/FieldGuideSummary.php?c_code=076&genusname=Zungaro&speciesname=jahu",
+        "cites": "Não listado",
+        "cites_source": "https://eur-lex.europa.eu/eli/reg/2026/1383/oj/eng/pdf",
+        "cms": "Não listado em maio",
+        "cms_source": "https://www.cms.int/sites/default/files/uploads/revised-appendices_cop14_e.pdf",
+        "caveats": "Pode referir-se a Z. zungaro em outra bacia; origem não comprovada. "
+      },
+      {
+        "id": "TG-H-20260501-BR-MT-VARZEAGRANDE-465KG-001",
+        "taxon": "Cachara — Pseudoplatystoma reticulatum",
+        "quantity": "3 peças; 14,93 kg",
+        "identification": "Hipótese pelo nome popular e contexto regional, não laudo",
+        "iucn": "LC global (2020)",
+        "iucn_source": "https://fishbase.org/FieldGuide/FieldGuideSummary.php?GenusName=Pseudoplatystoma&SpeciesName=reticulatum&print=&sps=",
+        "cites": "Não listado",
+        "cites_source": "https://eur-lex.europa.eu/eli/reg/2026/1383/oj/eng/pdf",
+        "cms": "Não listado em maio",
+        "cms_source": "https://www.cms.int/sites/default/files/uploads/revised-appendices_cop14_e.pdf",
+        "caveats": "Hipótese regional; sem laudo. "
+      },
+      {
+        "id": "TG-H-20260501-BR-MT-VARZEAGRANDE-465KG-001",
+        "taxon": "Corimba — Prochilodus lineatus",
+        "quantity": "6 peças; 3,29 kg",
+        "identification": "Hipótese pelo nome popular e contexto regional, não laudo",
+        "iucn": "LC global (2020)",
+        "iucn_source": "https://www.fishbase.net.br/FieldGuide/FieldGuideSummary.php?GenusName=Prochilodus&SpeciesName=lineatus&pda=1&sps=",
+        "cites": "Não listado",
+        "cites_source": "https://eur-lex.europa.eu/eli/reg/2026/1383/oj/eng/pdf",
+        "cms": "Não listado em maio",
+        "cms_source": "https://www.cms.int/sites/default/files/uploads/revised-appendices_cop14_e.pdf",
+        "caveats": "Nome popular variável conforme bacia; confirmar. "
+      },
+      {
+        "id": "TG-H-20260501-BR-MT-VARZEAGRANDE-465KG-001",
+        "taxon": "Pacu — Piaractus mesopotamicus",
+        "quantity": "1 peça; peso não informado",
+        "identification": "Hipótese pelo nome popular e contexto regional, não laudo",
+        "iucn": "NT global (2020)",
+        "iucn_source": "https://www.fishbase.se/FieldGuide/FieldGuideSummary.php?c_code=076&genusname=Piaractus&speciesname=mesopotamicus",
+        "cites": "Não listado",
+        "cites_source": "https://eur-lex.europa.eu/eli/reg/2026/1383/oj/eng/pdf",
+        "cms": "Não listado em maio",
+        "cms_source": "https://www.cms.int/sites/default/files/uploads/revised-appendices_cop14_e.pdf",
+        "caveats": "Nome popular não é diagnóstico. "
+      },
+      {
+        "id": "TG-H-20260501-BR-MT-VARZEAGRANDE-465KG-001",
+        "taxon": "Piranha — indet.",
+        "quantity": "1 peça; 0,36 kg",
+        "identification": "Identificação insuficiente / nome vernacular",
+        "iucn": "Indeterminado",
+        "iucn_source": null,
+        "cites": "Indeterminado",
+        "cites_source": null,
+        "cms": "Indeterminado",
+        "cms_source": null,
+        "caveats": "Sem extrapolar espécie ou quantidade. "
+      }
+    ],
+    "policy": "Conservation statuses retain uncertainty and use the listing effective at the event date. No conversion of mass to animals."
+  },
+  "context_references": [
+    {
+      "id": "O",
+      "type": "case_source",
+      "label": "[O]",
+      "url": "https://noticiaexata.com.br/policia/policia-militar-ambiental-apreende-quase-465-kg-de-pescado-irregular-e-recupera-veiculo-com-registro-de-roubo/"
+    },
+    {
+      "id": "O",
+      "type": "case_source",
+      "label": "[O]",
+      "url": "https://www.olhardireto.com.br/noticias/policia-militar-apreende-465-quilos-de-pescado-ilegal-e-prende-homem-em-varzea-grande"
+    },
+    {
+      "id": "O",
+      "type": "case_source",
+      "label": "[O]",
+      "url": "https://www.vgnoticias.com.br/policia/homem-e-preso-com-cerca-de-465-kg-de-peixe-ilegal-em-vg/145775"
+    },
+    {
+      "id": "T",
+      "type": "technical_reference",
+      "label": "[T]",
+      "url": "https://sema.mt.gov.br/site/index.php/pesca/category/497-pesca-profissional"
+    },
+    {
+      "id": "T",
+      "type": "technical_reference",
+      "label": "[T]",
+      "url": "https://www.cms.int/sites/default/files/document/2026-03/cms_cop15_inf.30.2.17_additional-information_spotted%20sorubim.pdf#page=1"
+    },
+    {
+      "id": "T",
+      "type": "technical_reference",
+      "label": "[T]",
+      "url": "https://sema.mt.gov.br/site/phocadownload/CEPESCA/Lei%20da%20PESCA%209096_2009%20e%20suas%20alteraoes.pdf#page=15"
+    },
+    {
+      "id": "T",
+      "type": "technical_reference",
+      "label": "[T]",
+      "url": "https://www.cms.int/sites/default/files/uploads/revised-appendices_cop14_e.pdf"
+    },
+    {
+      "id": "T",
+      "type": "technical_reference",
+      "label": "[T]",
+      "url": "https://www.cms.int/sites/default/files/basic_page_documents/revised-appendices_cop15_e.pdf"
+    },
+    {
+      "id": "T",
+      "type": "technical_reference",
+      "label": "[T]",
+      "url": "https://eur-lex.europa.eu/eli/reg/2026/1383/oj/eng/pdf"
+    },
+    {
+      "id": "T",
+      "type": "technical_reference",
+      "label": "[T]",
+      "url": "https://www.fishbase.se/Fieldguide/FieldGuideSummary.php?c_code=032&genusname=Pseudoplatystoma&speciesname=corruscans"
+    },
+    {
+      "id": "T",
+      "type": "technical_reference",
+      "label": "[T]",
+      "url": "https://www.fishbase.se/Fieldguide/FieldGuideSummary.php?c_code=076&genusname=Zungaro&speciesname=jahu"
+    },
+    {
+      "id": "T",
+      "type": "technical_reference",
+      "label": "[T]",
+      "url": "https://fishbase.org/FieldGuide/FieldGuideSummary.php?GenusName=Pseudoplatystoma&SpeciesName=reticulatum&print=&sps="
+    },
+    {
+      "id": "T",
+      "type": "technical_reference",
+      "label": "[T]",
+      "url": "https://www.fishbase.net.br/FieldGuide/FieldGuideSummary.php?GenusName=Prochilodus&SpeciesName=lineatus&pda=1&sps="
+    },
+    {
+      "id": "T",
+      "type": "technical_reference",
+      "label": "[T]",
+      "url": "https://www.fishbase.se/FieldGuide/FieldGuideSummary.php?c_code=076&genusname=Piaractus&speciesname=mesopotamicus"
+    }
+  ],
+  "context_evidence_audit": {
+    "review_date": "2026-12-18",
+    "categories_present": [
+      "O",
+      "T"
+    ],
+    "no_forced_references": true,
+    "no_route_inference": true,
+    "trade_not_proven": true,
+    "source_case_notes": "Fontes locais convergentes, base policial comum; não inferir rede/comércio nem origem. Peças ≠ indivíduos. IUCN por hipótese taxonômica.",
+    "deduplication": "Canonical manifest (1913 records) and relevant monthly directory lists compared; similar localities/distinct dates checked. Not full semantic audit."
+  },
+  "quantity_mass_kg": 464.98,
+  "quantity_mass_qualifier": "exact",
+  "quantity_components": [
+    {
+      "taxon": "pintado",
+      "pieces": 51,
+      "mass_kg": 397.26
+    },
+    {
+      "taxon": "jaú",
+      "pieces": 5,
+      "mass_kg": 47.52
+    },
+    {
+      "taxon": "cachara",
+      "pieces": 3,
+      "mass_kg": 14.93
+    },
+    {
+      "taxon": "corimba",
+      "pieces": 6,
+      "mass_kg": 3.29
+    },
+    {
+      "taxon": "pacu",
+      "pieces": 1
+    },
+    {
+      "taxon": "piranha",
+      "pieces": 1,
+      "mass_kg": 0.36
+    }
+  ],
+  "title_pt": "Polícia apreende 464,98 kg de pescado transportado irregularmente em Várzea Grande",
+  "location_label_pt": "Várzea Grande",
+  "fauna_label_pt": "Peixes",
+  "taxon_text_pt": "Pintado, jaú, cachara, corimba, pacu e piranha",
+  "modal_label_pt": "Rodoviário — transporte de pescado",
+  "quantity_label_pt": "464,98 kg de pescado",
+  "quantity_note_pt": "67 peças, não indivíduos; massas por espécie incompletas; venda não demonstrada. Registro informativo, fora dos totais confirmados.",
+  "geographic_note_pt": "Referência aproximada da localidade documentada, não posição exata da apreensão.",
+  "card_text_pt": "Polícia apreende 464,98 kg de pescado transportado irregularmente em Várzea Grande. 67 peças, não indivíduos; massas por espécie incompletas; venda não demonstrada.",
+  "context_pt": "[O] Fiscalização da PM Ambiental apreendeu 464,98 kg de pescado irregular e deteve um homem; a imprensa local relata veículo roubado e placa adulterada. A escala e o transporte são indícios de circulação; nenhuma venda ou destino comprovados. [T] Restrições estaduais de transporte/armazenamento de grupos de peixes (SEMA-MT); lista regulatória não equivale à ameaça global. Documento científico/institucional da CMS CoP15 contextualiza migração do pintado e pressões sobre populações; sua entrada no Ap. II somente em 27/06/2026, não vigente na data. [T] Pintado P. corruscans NT, jaú Z. jahu NT e pacu P. mesopotamicus NT são hipóteses taxonômicas, cachara P. reticulatum LC, corimba P. lineatus LC; piranha indeterminada. Sem rota.",
+  "route_audit_note_pt": "Nenhuma rota de tráfico confirmada.",
+  "references_text_pt": "[O] https://noticiaexata.com.br/policia/policia-militar-ambiental-apreende-quase-465-kg-de-pescado-irregular-e-recupera-veiculo-com-registro-de-roubo/ ; [O] https://www.olhardireto.com.br/noticias/policia-militar-apreende-465-quilos-de-pescado-ilegal-e-prende-homem-em-varzea-grande ; [O] https://www.vgnoticias.com.br/policia/homem-e-preso-com-cerca-de-465-kg-de-peixe-ilegal-em-vg/145775 ; [T] https://sema.mt.gov.br/site/index.php/pesca/category/497-pesca-profissional ; [T] https://www.cms.int/sites/default/files/document/2026-03/cms_cop15_inf.30.2.17_additional-information_spotted%20sorubim.pdf#page=1 ; [T] https://sema.mt.gov.br/site/phocadownload/CEPESCA/Lei%20da%20PESCA%209096_2009%20e%20suas%20alteraoes.pdf#page=15 ; [T] https://www.cms.int/sites/default/files/uploads/revised-appendices_cop14_e.pdf ; [T] https://www.cms.int/sites/default/files/basic_page_documents/revised-appendices_cop15_e.pdf ; [T] https://eur-lex.europa.eu/eli/reg/2026/1383/oj/eng/pdf ; [T] https://www.fishbase.se/Fieldguide/FieldGuideSummary.php?c_code=032&genusname=Pseudoplatystoma&speciesname=corruscans ; [T] https://www.fishbase.se/Fieldguide/FieldGuideSummary.php?c_code=076&genusname=Zungaro&speciesname=jahu ; [T] https://fishbase.org/FieldGuide/FieldGuideSummary.php?GenusName=Pseudoplatystoma&SpeciesName=reticulatum&print=&sps= ; [T] https://www.fishbase.net.br/FieldGuide/FieldGuideSummary.php?GenusName=Prochilodus&SpeciesName=lineatus&pda=1&sps= ; [T] https://www.fishbase.se/FieldGuide/FieldGuideSummary.php?c_code=076&genusname=Piaractus&speciesname=mesopotamicus",
+  "title_en": "Police seize 464.98 kg of illegally transported fish in Várzea Grande",
+  "location_label_en": "Várzea Grande, Mato Grosso",
+  "fauna_label_en": "Fish",
+  "taxon_text_en": "Pintado, jaú, cachara, corimba, pacu and piranha; vernacular names",
+  "modal_label_en": "Unlawful road transport",
+  "quantity_label_en": "464.98 kg of fish",
+  "quantity_note_en": "67 pieces, not individuals; incomplete weights; sale unproven. Informational record, excluded from confirmed totals.",
+  "geographic_note_en": "Approximate reference for reported locality, not exact seizure position.",
+  "card_text_en": "Police seize 464.98 kg of illegally transported fish in Várzea Grande. 67 pieces, not individuals; incomplete weights; sale unproven.",
+  "context_en": "[O] Environmental police seized 464.98 kg of unlawfully transported fish and detained one man; local press reports a stolen vehicle with altered plates. Scale and transport indicate possible circulation, not proven sale or destination. [T] State restrictions on fish transport/storage and CMS CoP15 scientific information contextualize pressure on migratory spotted sorubim; its Appendix II listing only took effect 27 June 2026, not in May. [T] Probable P. corruscans, Z. jahu and P. mesopotamicus NT, P. reticulatum and P. lineatus LC; piranha unresolved. No route.",
+  "route_audit_note_en": "No confirmed trafficking route.",
+  "references_text_en": "[O] https://noticiaexata.com.br/policia/policia-militar-ambiental-apreende-quase-465-kg-de-pescado-irregular-e-recupera-veiculo-com-registro-de-roubo/ ; [O] https://www.olhardireto.com.br/noticias/policia-militar-apreende-465-quilos-de-pescado-ilegal-e-prende-homem-em-varzea-grande ; [O] https://www.vgnoticias.com.br/policia/homem-e-preso-com-cerca-de-465-kg-de-peixe-ilegal-em-vg/145775 ; [T] https://sema.mt.gov.br/site/index.php/pesca/category/497-pesca-profissional ; [T] https://www.cms.int/sites/default/files/document/2026-03/cms_cop15_inf.30.2.17_additional-information_spotted%20sorubim.pdf#page=1 ; [T] https://sema.mt.gov.br/site/phocadownload/CEPESCA/Lei%20da%20PESCA%209096_2009%20e%20suas%20alteraoes.pdf#page=15 ; [T] https://www.cms.int/sites/default/files/uploads/revised-appendices_cop14_e.pdf ; [T] https://www.cms.int/sites/default/files/basic_page_documents/revised-appendices_cop15_e.pdf ; [T] https://eur-lex.europa.eu/eli/reg/2026/1383/oj/eng/pdf ; [T] https://www.fishbase.se/Fieldguide/FieldGuideSummary.php?c_code=032&genusname=Pseudoplatystoma&speciesname=corruscans ; [T] https://www.fishbase.se/Fieldguide/FieldGuideSummary.php?c_code=076&genusname=Zungaro&speciesname=jahu ; [T] https://fishbase.org/FieldGuide/FieldGuideSummary.php?GenusName=Pseudoplatystoma&SpeciesName=reticulatum&print=&sps= ; [T] https://www.fishbase.net.br/FieldGuide/FieldGuideSummary.php?GenusName=Prochilodus&SpeciesName=lineatus&pda=1&sps= ; [T] https://www.fishbase.se/FieldGuide/FieldGuideSummary.php?c_code=076&genusname=Piaractus&speciesname=mesopotamicus",
+  "title_es": "Policía decomisa 464,98 kg de pescado transportado irregularmente en Várzea Grande",
+  "location_label_es": "Várzea Grande, Mato Grosso",
+  "fauna_label_es": "Peces",
+  "taxon_text_es": "Pintado, jaú, cachara, corimba, pacú y piraña; nombres vernáculos",
+  "modal_label_es": "Transporte terrestre irregular",
+  "quantity_label_es": "464,98 kg de pescado",
+  "quantity_note_es": "67 piezas, no individuos; pesos incompletos; venta no probada. Registro informativo, excluido de los totales confirmados.",
+  "geographic_note_es": "Referencia aproximada de localidad documentada, no posición exacta del decomiso.",
+  "card_text_es": "Policía decomisa 464,98 kg de pescado transportado irregularmente en Várzea Grande. 67 piezas, no individuos; pesos incompletos; venta no probada.",
+  "context_es": "[O] Policía ambiental incautó 464,98 kg de pescado transportado irregularmente y detuvo a un hombre; prensa local informa vehículo robado y placa alterada. Escala y transporte indican posible circulación, no venta ni destino demostrado. [T] Restricciones estatales al transporte/almacenamiento y documento científico de CMS CoP15 contextualizan presiones sobre pintado migratorio; Apéndice II solo vigente desde 27/06/2026, no en mayo. [T] Probables P. corruscans, Z. jahu, P. mesopotamicus NT, P. reticulatum y P. lineatus LC; piraña indeterminada. Sin ruta.",
+  "route_audit_note_es": "Ninguna ruta de tráfico confirmada.",
+  "references_text_es": "[O] https://noticiaexata.com.br/policia/policia-militar-ambiental-apreende-quase-465-kg-de-pescado-irregular-e-recupera-veiculo-com-registro-de-roubo/ ; [O] https://www.olhardireto.com.br/noticias/policia-militar-apreende-465-quilos-de-pescado-ilegal-e-prende-homem-em-varzea-grande ; [O] https://www.vgnoticias.com.br/policia/homem-e-preso-com-cerca-de-465-kg-de-peixe-ilegal-em-vg/145775 ; [T] https://sema.mt.gov.br/site/index.php/pesca/category/497-pesca-profissional ; [T] https://www.cms.int/sites/default/files/document/2026-03/cms_cop15_inf.30.2.17_additional-information_spotted%20sorubim.pdf#page=1 ; [T] https://sema.mt.gov.br/site/phocadownload/CEPESCA/Lei%20da%20PESCA%209096_2009%20e%20suas%20alteraoes.pdf#page=15 ; [T] https://www.cms.int/sites/default/files/uploads/revised-appendices_cop14_e.pdf ; [T] https://www.cms.int/sites/default/files/basic_page_documents/revised-appendices_cop15_e.pdf ; [T] https://eur-lex.europa.eu/eli/reg/2026/1383/oj/eng/pdf ; [T] https://www.fishbase.se/Fieldguide/FieldGuideSummary.php?c_code=032&genusname=Pseudoplatystoma&speciesname=corruscans ; [T] https://www.fishbase.se/Fieldguide/FieldGuideSummary.php?c_code=076&genusname=Zungaro&speciesname=jahu ; [T] https://fishbase.org/FieldGuide/FieldGuideSummary.php?GenusName=Pseudoplatystoma&SpeciesName=reticulatum&print=&sps= ; [T] https://www.fishbase.net.br/FieldGuide/FieldGuideSummary.php?GenusName=Prochilodus&SpeciesName=lineatus&pda=1&sps= ; [T] https://www.fishbase.se/FieldGuide/FieldGuideSummary.php?c_code=076&genusname=Piaractus&speciesname=mesopotamicus"
+}

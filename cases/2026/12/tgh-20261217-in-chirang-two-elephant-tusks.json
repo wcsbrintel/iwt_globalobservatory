@@ -1,0 +1,179 @@
+{
+  "id": "tgh-20261217-in-chirang-two-elephant-tusks",
+  "tgh_record_id": "TG-H-20261217-AS-IN-AS-CHIRANG-IVORY-001",
+  "status": "VALIDATED",
+  "country": "Índia",
+  "country_code": "IN",
+  "region": "Ásia",
+  "event_date": "2026-12-17",
+  "event_end_date": null,
+  "event_date_precision": "day",
+  "publication_date": "2026-12-18",
+  "publication_date_precision": "day",
+  "date_role": "event_confirmed_publication_separate",
+  "coordinates": {
+    "lat": 26.63355,
+    "lon": 90.38401
+  },
+  "coordinate_precision": "area_reference_generalized",
+  "georeference_method": "documented_locality_reference",
+  "georeference_source": "https://mapcarta.com/14862590",
+  "is_exact_seizure_position": false,
+  "fauna_groups_aggregated": [
+    "Mamíferos",
+    "Répteis"
+  ],
+  "modal_primary": "Recuperação policial; comércio ilícito de marfim investigado",
+  "quantity_count": 2,
+  "quantity_kind": "wildlife_items",
+  "quantity_qualifier": "exact",
+  "quantity_by_group": {
+    "Mamíferos": 2
+  },
+  "quantity_unassigned": 0,
+  "aggregate_operation": false,
+  "exclude_from_totals": false,
+  "trafficking_evidence_level": "DIRECT_TRADE_OR_DOCUMENTED_IRREGULAR_TRANSPORT",
+  "route_audit_status": "NO_GEOGRAPHIC_ROUTE_DOCUMENTED",
+  "source_label": "easternlens.com",
+  "source_url": "https://easternlens.com/northeast-india/assam/baksa-elephant-poaching-case-tusks-recovered/",
+  "taxon_text": "2 presas de elefante asiático presumido (Elephas maximus); partes de porco-espinho e varano-de-bengala reportadas na investigação, sem quantidade",
+  "localization_schema_version": 1,
+  "case_context_status": "PT_EN_ES_OSINT_REVIEWED",
+  "source_reconciliation_status": "TG_H_PUBLICATION_AUDIT_2026_12_18",
+  "ingestion_batch": "TG-H-2026-12-18-GLOBAL-USER-PUBLICATION-APPROVED",
+  "image_url": null,
+  "image_source_url": null,
+  "image_status": "NOT_VALIDATED",
+  "species_conservation_review": {
+    "review_date": "2026-12-18",
+    "records": [
+      {
+        "id": "TG-H-20261217-AS-IN-AS-CHIRANG-IVORY-001",
+        "taxon": "Elephas maximus; cf. E. m. indicus",
+        "quantity": "2 presas, 1 elefante",
+        "identification": "Vernacular e contexto geográfico; subespécie presumida",
+        "iucn": "EN",
+        "iucn_source": "https://cites.org/eng/prog/terrestrial_fauna/elephants",
+        "cites": "I",
+        "cites_source": "https://cites.org/eng/prog/terrestrial_fauna/elephants",
+        "cms": "I — E. m. indicus (condicional)",
+        "cms_source": "https://www.cms.int/sites/default/files/basic_page_documents/revised-appendices_cop15_e.pdf",
+        "caveats": "Recuperação das duas presas de um elefante; subespécie não confirmada."
+      },
+      {
+        "id": "TG-H-20261217-AS-IN-AS-CHIRANG-IVORY-001",
+        "taxon": "cf. Varanus bengalensis",
+        "quantity": "partes; número desconhecido",
+        "identification": "Vernacular Bengal monitor, identificação reportada",
+        "iucn": "NT (2018)",
+        "iucn_source": "https://iucn-mlsg.org/species/central-asian-species/varanus-bengalensis/",
+        "cites": "I",
+        "cites_source": "https://iucn-mlsg.org/species/central-asian-species/varanus-bengalensis/",
+        "cms": "Não localizado na lista vigente",
+        "cms_source": "https://www.cms.int/sites/default/files/basic_page_documents/revised-appendices_cop15_e.pdf",
+        "caveats": "Partes de diligência anterior, sem contagem adicional neste evento."
+      },
+      {
+        "id": "TG-H-20261217-AS-IN-AS-CHIRANG-IVORY-001",
+        "taxon": "Hystricidae (porco-espinho)",
+        "quantity": "unhas sem quantidade",
+        "identification": "NÃO IDENTIFICADO",
+        "iucn": "INDETERMINADO — sem espécie confirmada",
+        "iucn_source": null,
+        "cites": "INDETERMINADO — sem espécie confirmada",
+        "cites_source": null,
+        "cms": "INDETERMINADO — sem espécie confirmada",
+        "cms_source": null,
+        "caveats": "Partes reportadas em investigação, não converter em indivíduos."
+      }
+    ],
+    "policy": "Conservation statuses retain uncertainty and use the listing effective at the event date. No conversion of mass to animals."
+  },
+  "context_references": [
+    {
+      "id": "O",
+      "type": "case_source",
+      "label": "[O]",
+      "url": "https://m.nenow.in/article/bhutan/bhutan-connection-emerges-in-assam-elephant-poaching-investigation-five-arrested/556063/amp"
+    },
+    {
+      "id": "O",
+      "type": "case_source",
+      "label": "[O]",
+      "url": "https://hubnetwork.in/assam-elephant-poaching-case-exposes-cross-border-tusk-trade-link-with-bhutan/"
+    },
+    {
+      "id": "O",
+      "type": "case_source",
+      "label": "[O]",
+      "url": "https://easternlens.com/northeast-india/assam/baksa-elephant-poaching-case-tusks-recovered/"
+    },
+    {
+      "id": "T",
+      "type": "technical_reference",
+      "label": "[T]",
+      "url": "https://cites.org/eng/prog/terrestrial_fauna/elephants"
+    },
+    {
+      "id": "T",
+      "type": "technical_reference",
+      "label": "[T]",
+      "url": "https://www.cms.int/sites/default/files/basic_page_documents/revised-appendices_cop15_e.pdf"
+    },
+    {
+      "id": "T",
+      "type": "technical_reference",
+      "label": "[T]",
+      "url": "https://iucn-mlsg.org/species/central-asian-species/varanus-bengalensis/"
+    }
+  ],
+  "context_evidence_audit": {
+    "review_date": "2026-12-18",
+    "categories_present": [
+      "O",
+      "T"
+    ],
+    "no_forced_references": true,
+    "no_route_inference": true,
+    "trade_not_proven": false,
+    "source_case_notes": "Data do abate alegada anterior à janela; contabilizar somente recuperação de 17/12. Não duplicar a prisão reportada em 17/12 sobre Manas.",
+    "deduplication": "Canonical manifest (1913 records) and relevant monthly directory lists compared; similar localities/distinct dates checked. Not full semantic audit."
+  },
+  "title_pt": "Polícia recupera duas presas em investigação de comércio de marfim em Assam",
+  "location_label_pt": "No. 4 Bongaon, área de Runikhatta, Chirang (recuperação); Dihira PRF, Baksa (carcaça)",
+  "fauna_label_pt": "Mamíferos e répteis",
+  "taxon_text_pt": "2 presas de elefante asiático presumido (Elephas maximus); partes de porco-espinho e varano-de-bengala reportadas na investigação, sem quantidade",
+  "modal_label_pt": "Recuperação policial; comércio ilícito de marfim investigado",
+  "quantity_label_pt": "2 presas; não indivíduos",
+  "quantity_note_pt": "Duas presas associadas a um elefante; elo com Butão alegado.",
+  "geographic_note_pt": "Referência da área de Runikhatta, não posição do imóvel nem carcaça.",
+  "card_text_pt": "Polícia recupera duas presas em investigação de comércio de marfim em Assam. Duas presas associadas a um elefante; elo com Butão alegado.",
+  "context_pt": "[O] O encadeamento de intermediários e o relato de pagamento tornam este flagrante de recuperação diferente de mero registro de caça. O elo butanês permanece alegado; a recuperação ocorreu em Assam. [T] Elephas maximus: EN, CITES I; CMS I para E. m. indicus. As presas referem-se a um único elefante.",
+  "route_audit_note_pt": "Nenhuma rota de tráfico confirmada.",
+  "references_text_pt": "[O] https://m.nenow.in/article/bhutan/bhutan-connection-emerges-in-assam-elephant-poaching-investigation-five-arrested/556063/amp ; [O] https://hubnetwork.in/assam-elephant-poaching-case-exposes-cross-border-tusk-trade-link-with-bhutan/ ; [O] https://easternlens.com/northeast-india/assam/baksa-elephant-poaching-case-tusks-recovered/ ; [T] https://cites.org/eng/prog/terrestrial_fauna/elephants ; [T] https://www.cms.int/sites/default/files/basic_page_documents/revised-appendices_cop15_e.pdf ; [T] https://iucn-mlsg.org/species/central-asian-species/varanus-bengalensis/",
+  "title_en": "Police recover two tusks in Assam ivory trade investigation",
+  "location_label_en": "No. 4 Bongaon, Runikhatta area, Chirang, Assam",
+  "fauna_label_en": "Mammals and reptiles",
+  "taxon_text_en": "Presumed Elephas maximus; porcupine and monitor parts reported",
+  "modal_label_en": "Recovery and trade investigation",
+  "quantity_label_en": "2 tusks; other parts unquantified",
+  "quantity_note_en": "Both tusks relate to one elephant; alleged Bhutan link.",
+  "geographic_note_en": "Runikhatta-area reference, not property or carcass position.",
+  "card_text_en": "Police recover two tusks in Assam ivory trade investigation. Both tusks relate to one elephant; alleged Bhutan link.",
+  "context_en": "[O] The alleged chain of intermediaries and reported payment distinguish this recovery from a poaching-only record. The Bhutan link remains alleged; recovery was in Assam. [T] Elephas maximus: EN, CITES I; CMS I for E. m. indicus. Both tusks relate to one elephant.",
+  "route_audit_note_en": "No confirmed trafficking route.",
+  "references_text_en": "[O] https://m.nenow.in/article/bhutan/bhutan-connection-emerges-in-assam-elephant-poaching-investigation-five-arrested/556063/amp ; [O] https://hubnetwork.in/assam-elephant-poaching-case-exposes-cross-border-tusk-trade-link-with-bhutan/ ; [O] https://easternlens.com/northeast-india/assam/baksa-elephant-poaching-case-tusks-recovered/ ; [T] https://cites.org/eng/prog/terrestrial_fauna/elephants ; [T] https://www.cms.int/sites/default/files/basic_page_documents/revised-appendices_cop15_e.pdf ; [T] https://iucn-mlsg.org/species/central-asian-species/varanus-bengalensis/",
+  "title_es": "Policía recupera dos colmillos en investigación de comercio de marfil en Assam",
+  "location_label_es": "No. 4 Bongaon, zona de Runikhatta, Chirang, Assam",
+  "fauna_label_es": "Mamíferos y reptiles",
+  "taxon_text_es": "Elephas maximus presumido; partes de puercoespín y varano citadas",
+  "modal_label_es": "Recuperación y comercio investigado",
+  "quantity_label_es": "2 colmillos; otras partes sin cantidad",
+  "quantity_note_es": "Ambos colmillos se vinculan a un elefante; vínculo con Bután alegado.",
+  "geographic_note_es": "Referencia de zona de Runikhatta, no ubicación del inmueble ni carcasa.",
+  "card_text_es": "Policía recupera dos colmillos en investigación de comercio de marfil en Assam. Ambos colmillos se vinculan a un elefante; vínculo con Bután alegado.",
+  "context_es": "[O] La cadena de intermediarios y el pago descrito distinguen esta recuperación de un mero caso de caza. El vínculo con Bután sigue siendo una hipótesis; la recuperación ocurrió en Assam. [T] Elephas maximus: EN, CITES I; CMS I para E. m. indicus. Ambos colmillos corresponden a un elefante.",
+  "route_audit_note_es": "Ninguna ruta de tráfico confirmada.",
+  "references_text_es": "[O] https://m.nenow.in/article/bhutan/bhutan-connection-emerges-in-assam-elephant-poaching-investigation-five-arrested/556063/amp ; [O] https://hubnetwork.in/assam-elephant-poaching-case-exposes-cross-border-tusk-trade-link-with-bhutan/ ; [O] https://easternlens.com/northeast-india/assam/baksa-elephant-poaching-case-tusks-recovered/ ; [T] https://cites.org/eng/prog/terrestrial_fauna/elephants ; [T] https://www.cms.int/sites/default/files/basic_page_documents/revised-appendices_cop15_e.pdf ; [T] https://iucn-mlsg.org/species/central-asian-species/varanus-bengalensis/"
+}

@@ -1,0 +1,164 @@
+{
+  "id": "tgh-20261202-za-langebaan-288-lobster-tails",
+  "tgh_record_id": "TG-H-20261202-AF-ZA-LANGEBAAN288LOBSTER-001",
+  "status": "VALIDATED",
+  "country": "África do Sul",
+  "country_code": "ZA",
+  "region": "África",
+  "event_date": "2026-12-02",
+  "event_end_date": null,
+  "event_date_precision": "day",
+  "publication_date": "2026-12-10",
+  "publication_date_precision": "day",
+  "date_role": "event_confirmed_publication_separate",
+  "coordinates": {
+    "lat": -33.0907,
+    "lon": 18.0349
+  },
+  "coordinate_precision": "locality_generalized",
+  "georeference_method": "documented_locality_reference",
+  "georeference_source": "https://mapcarta.com/pt/Langebaan",
+  "is_exact_seizure_position": false,
+  "fauna_groups_aggregated": [
+    "Crustáceos"
+  ],
+  "modal_primary": "Transporte terrestre suspeito de pescado ilícito",
+  "quantity_count": 288,
+  "quantity_kind": "wildlife_items",
+  "quantity_qualifier": "exact",
+  "quantity_by_group": {
+    "Crustáceos": 288
+  },
+  "quantity_unassigned": 0,
+  "aggregate_operation": false,
+  "exclude_from_totals": true,
+  "trafficking_evidence_level": "DOCUMENTED_IRREGULAR_TRANSPORT_TRADE_UNCONFIRMED",
+  "route_audit_status": "NO_GEOGRAPHIC_ROUTE_DOCUMENTED",
+  "source_label": "www.gov.za",
+  "source_url": "https://www.gov.za/news/media-statements/forestry-fisheries-and-environment-confirms-arrest-two-suspects-langebaan-288",
+  "taxon_text": "West Coast Rock Lobster — Jasus lalandii (nome específico comercial reconhecido)",
+  "localization_schema_version": 1,
+  "case_context_status": "PT_EN_ES_OSINT_REVIEWED",
+  "source_reconciliation_status": "TG_H_PUBLICATION_AUDIT_2026_12_18",
+  "ingestion_batch": "TG-H-2026-12-18-GLOBAL-USER-PUBLICATION-APPROVED",
+  "image_url": null,
+  "image_source_url": null,
+  "image_status": "NOT_VALIDATED",
+  "species_conservation_review": {
+    "review_date": "2026-12-18",
+    "records": [
+      {
+        "id": "TG-H-20261202-AF-ZA-LANGEBAAN288LOBSTER-001",
+        "taxon": "Jasus lalandii",
+        "quantity": "288 caudas; 241 fêmeas dentro do total",
+        "identification": "Nome comum específico, corroborado pelo DFFE (relatório da pescaria)",
+        "iucn": "LC, 03/12/2009",
+        "iucn_source": "https://sealifebase.org/FieldGuide/FieldGuideSummary.php?GenusName=Jasus&SpeciesName=lalandii&pda=&sps=",
+        "cites": "Não localizado; acesso direto lista CITES limitado",
+        "cites_source": "https://cites.org/eng/app/appendices.php?gtranslate=ru",
+        "cms": "Não localizado na listagem consultada",
+        "cms_source": "https://www.cms.int/sites/default/files/basic_page_documents/revised-appendices_cop15_e.pdf",
+        "caveats": "IUCN global não reflete necessariamente redução de estoque regional."
+      }
+    ],
+    "policy": "Conservation statuses retain uncertainty and use the listing effective at the event date. No conversion of mass to animals."
+  },
+  "context_references": [
+    {
+      "id": "O",
+      "type": "case_source",
+      "label": "[O]",
+      "url": "https://www.gov.za/news/media-statements/forestry-fisheries-and-environment-confirms-arrest-two-suspects-langebaan-288"
+    },
+    {
+      "id": "O",
+      "type": "case_source",
+      "label": "[O]",
+      "url": "https://novanews.co.za/weslander/lobster-seizures-expose-scale-of-west-coast-poaching-threat/"
+    },
+    {
+      "id": "O",
+      "type": "case_source",
+      "label": "[O]",
+      "url": "https://www.citizen.co.za/news/two-suspects-arrested-in-langebaan-after-288-undersized-lobster-tails-seized/"
+    },
+    {
+      "id": "T",
+      "type": "technical_reference",
+      "label": "[T]",
+      "url": "https://www.scielo.org.za/scielo.php?pid=S1991-38772020000100005&script=sci_arttext"
+    },
+    {
+      "id": "T",
+      "type": "technical_reference",
+      "label": "[T]",
+      "url": "https://www.dffe.gov.za/sites/default/files/reports/wcrl2021.2022fishingseasonCAF_MLRAspecialreport.pdf"
+    },
+    {
+      "id": "T",
+      "type": "technical_reference",
+      "label": "[T]",
+      "url": "https://sealifebase.org/FieldGuide/FieldGuideSummary.php?GenusName=Jasus&SpeciesName=lalandii&pda=&sps="
+    },
+    {
+      "id": "T",
+      "type": "technical_reference",
+      "label": "[T]",
+      "url": "https://cites.org/eng/app/appendices.php?gtranslate=ru"
+    },
+    {
+      "id": "T",
+      "type": "technical_reference",
+      "label": "[T]",
+      "url": "https://www.cms.int/sites/default/files/basic_page_documents/revised-appendices_cop15_e.pdf"
+    }
+  ],
+  "context_evidence_audit": {
+    "review_date": "2026-12-18",
+    "categories_present": [
+      "O",
+      "T"
+    ],
+    "no_forced_references": true,
+    "no_route_inference": true,
+    "trade_not_proven": true,
+    "source_case_notes": "18/12 — órgão e imprensa local, data operacional confirmada. Categoria LC global é antiga; legalidade independente da IUCN. Acesso direto lista CITES limitado; registrar ausência de listagem localizada, não afirmar verificação exaustiva.",
+    "deduplication": "Canonical manifest (1913 records) and relevant monthly directory lists compared; similar localities/distinct dates checked. Not full semantic audit."
+  },
+  "title_pt": "DFFE apreende 288 caudas de lagosta-da-costa-oeste abaixo do tamanho permitido em Langebaan",
+  "location_label_pt": "Langebaan, West Coast",
+  "fauna_label_pt": "Crustáceos",
+  "taxon_text_pt": "West Coast Rock Lobster — Jasus lalandii (nome específico comercial reconhecido)",
+  "modal_label_pt": "Transporte terrestre suspeito de pescado ilícito",
+  "quantity_label_pt": "288 caudas (241 de fêmeas, subconjunto)",
+  "quantity_note_pt": "241 caudas de fêmeas são subconjunto; venda ou comprador não comprovados. Registro informativo, fora dos totais confirmados.",
+  "geographic_note_pt": "Referência aproximada da localidade documentada, não posição exata da apreensão.",
+  "card_text_pt": "DFFE apreende 288 caudas de lagosta-da-costa-oeste abaixo do tamanho permitido em Langebaan. 241 caudas de fêmeas são subconjunto; venda ou comprador não comprovados.",
+  "context_pt": "[O] DFFE confirmou 288 caudas de lagosta abaixo do tamanho permitido, 241 oriundas de fêmeas cujos ovos haviam sido removidos, e apreensão do veículo supostamente usado no transporte irregular. [T] Estudos sobre pesca ilícita e avaliação da pescaria DFFE documentam pressão sobre J. lalandii e riscos à recuperação do estoque. [T] IUCN LC (2009; não equivale a estoque local saudável); não localizada listagem CITES/CMS. Não inferir exportação ou comprador.",
+  "route_audit_note_pt": "Nenhuma rota de tráfico confirmada.",
+  "references_text_pt": "[O] https://www.gov.za/news/media-statements/forestry-fisheries-and-environment-confirms-arrest-two-suspects-langebaan-288 ; [O] https://novanews.co.za/weslander/lobster-seizures-expose-scale-of-west-coast-poaching-threat/ ; [O] https://www.citizen.co.za/news/two-suspects-arrested-in-langebaan-after-288-undersized-lobster-tails-seized/ ; [T] https://www.scielo.org.za/scielo.php?pid=S1991-38772020000100005&script=sci_arttext ; [T] https://www.dffe.gov.za/sites/default/files/reports/wcrl2021.2022fishingseasonCAF_MLRAspecialreport.pdf ; [T] https://sealifebase.org/FieldGuide/FieldGuideSummary.php?GenusName=Jasus&SpeciesName=lalandii&pda=&sps= ; [T] https://cites.org/eng/app/appendices.php?gtranslate=ru ; [T] https://www.cms.int/sites/default/files/basic_page_documents/revised-appendices_cop15_e.pdf",
+  "title_en": "DFFE seizes 288 undersized West Coast rock lobster tails in Langebaan",
+  "location_label_en": "Langebaan, Western Cape",
+  "fauna_label_en": "Crustaceans",
+  "taxon_text_en": "West Coast rock lobster — Jasus lalandii",
+  "modal_label_en": "Unlawful seafood transport",
+  "quantity_label_en": "288 tails",
+  "quantity_note_en": "241 female tails are a subset; no sale or buyer proven. Informational record, excluded from confirmed totals.",
+  "geographic_note_en": "Approximate reference for reported locality, not exact seizure position.",
+  "card_text_en": "DFFE seizes 288 undersized West Coast rock lobster tails in Langebaan. 241 female tails are a subset; no sale or buyer proven.",
+  "context_en": "[O] DFFE confirmed 288 undersized lobster tails, including 241 from females whose eggs had been removed, and seizure of the vehicle allegedly used for illicit transport. [T] Studies of illegal fishing and DFFE fishery assessment document pressure on J. lalandii and depletion risks. [T] IUCN LC (2009; not equivalent to healthy local stocks); CITES/CMS listing not located. No inferred export or buyer.",
+  "route_audit_note_en": "No confirmed trafficking route.",
+  "references_text_en": "[O] https://www.gov.za/news/media-statements/forestry-fisheries-and-environment-confirms-arrest-two-suspects-langebaan-288 ; [O] https://novanews.co.za/weslander/lobster-seizures-expose-scale-of-west-coast-poaching-threat/ ; [O] https://www.citizen.co.za/news/two-suspects-arrested-in-langebaan-after-288-undersized-lobster-tails-seized/ ; [T] https://www.scielo.org.za/scielo.php?pid=S1991-38772020000100005&script=sci_arttext ; [T] https://www.dffe.gov.za/sites/default/files/reports/wcrl2021.2022fishingseasonCAF_MLRAspecialreport.pdf ; [T] https://sealifebase.org/FieldGuide/FieldGuideSummary.php?GenusName=Jasus&SpeciesName=lalandii&pda=&sps= ; [T] https://cites.org/eng/app/appendices.php?gtranslate=ru ; [T] https://www.cms.int/sites/default/files/basic_page_documents/revised-appendices_cop15_e.pdf",
+  "title_es": "DFFE decomisa 288 colas de langosta de talla inferior a la permitida en Langebaan",
+  "location_label_es": "Langebaan, Cabo Occidental",
+  "fauna_label_es": "Crustáceos",
+  "taxon_text_es": "Langosta de la costa occidental — Jasus lalandii",
+  "modal_label_es": "Transporte irregular de pescado",
+  "quantity_label_es": "288 colas",
+  "quantity_note_es": "241 de hembras son subconjunto; venta o comprador no probados. Registro informativo, excluido de los totales confirmados.",
+  "geographic_note_es": "Referencia aproximada de localidad documentada, no posición exacta del decomiso.",
+  "card_text_es": "DFFE decomisa 288 colas de langosta de talla inferior a la permitida en Langebaan. 241 de hembras son subconjunto; venta o comprador no probados.",
+  "context_es": "[O] DFFE confirmó 288 colas de langosta por debajo de la talla permitida, incluidas 241 de hembras cuyos huevos habían sido retirados, y el decomiso del vehículo supuestamente empleado en transporte irregular. [T] Estudios de pesca ilegal y evaluación de la pesquería DFFE documentan presión sobre J. lalandii y riesgos de agotamiento. [T] UICN LC (2009; no equivale a stock local saludable); no se localizó inclusión CITES/CMS. No inferir exportación ni comprador.",
+  "route_audit_note_es": "Ninguna ruta de tráfico confirmada.",
+  "references_text_es": "[O] https://www.gov.za/news/media-statements/forestry-fisheries-and-environment-confirms-arrest-two-suspects-langebaan-288 ; [O] https://novanews.co.za/weslander/lobster-seizures-expose-scale-of-west-coast-poaching-threat/ ; [O] https://www.citizen.co.za/news/two-suspects-arrested-in-langebaan-after-288-undersized-lobster-tails-seized/ ; [T] https://www.scielo.org.za/scielo.php?pid=S1991-38772020000100005&script=sci_arttext ; [T] https://www.dffe.gov.za/sites/default/files/reports/wcrl2021.2022fishingseasonCAF_MLRAspecialreport.pdf ; [T] https://sealifebase.org/FieldGuide/FieldGuideSummary.php?GenusName=Jasus&SpeciesName=lalandii&pda=&sps= ; [T] https://cites.org/eng/app/appendices.php?gtranslate=ru ; [T] https://www.cms.int/sites/default/files/basic_page_documents/revised-appendices_cop15_e.pdf"
+}

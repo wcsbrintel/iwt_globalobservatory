@@ -1,0 +1,152 @@
+{
+  "id": "tgh-20261204-br-angra-22t-sardines",
+  "tgh_record_id": "TG-H-20261204-AM-BR-RJ-ANGRA22TSARDINE-001",
+  "status": "VALIDATED",
+  "country": "Brasil",
+  "country_code": "BR",
+  "region": "Américas",
+  "event_date": null,
+  "event_end_date": null,
+  "event_date_precision": "unknown",
+  "publication_date": "2026-12-04",
+  "publication_date_precision": "day",
+  "date_role": "publication_only_event_day_unconfirmed",
+  "coordinates": {
+    "lat": -23.007,
+    "lon": -44.318
+  },
+  "coordinate_precision": "locality_generalized",
+  "georeference_method": "documented_locality_reference",
+  "georeference_source": "https://ungegn.un.org/dashboard/cities/details?id=826",
+  "is_exact_seizure_position": false,
+  "fauna_groups_aggregated": [
+    "Peixes"
+  ],
+  "modal_primary": "Estoque e carga em caminhão",
+  "quantity_count": null,
+  "quantity_kind": "product_mass_kg",
+  "quantity_qualifier": "approximate",
+  "quantity_by_group": {},
+  "quantity_unassigned": 0,
+  "aggregate_operation": false,
+  "exclude_from_totals": true,
+  "trafficking_evidence_level": "DIRECT_TRADE_OR_DOCUMENTED_IRREGULAR_TRANSPORT",
+  "route_audit_status": "NO_GEOGRAPHIC_ROUTE_DOCUMENTED",
+  "source_label": "odia.ig.com.br",
+  "source_url": "https://odia.ig.com.br/angra-dos-reis/2026/12/7328685-fiscalizacao-flagrou-22-toneladas-de-pescado-durante-o-defeso.html",
+  "taxon_text": "Sardinha — identificação vulgar; cf. Sardinella brasiliensis a confirmar",
+  "localization_schema_version": 1,
+  "case_context_status": "PT_EN_ES_OSINT_REVIEWED",
+  "source_reconciliation_status": "TG_H_PUBLICATION_AUDIT_2026_12_18",
+  "ingestion_batch": "TG-H-2026-12-18-GLOBAL-USER-PUBLICATION-APPROVED",
+  "image_url": null,
+  "image_source_url": null,
+  "image_status": "NOT_VALIDATED",
+  "species_conservation_review": {
+    "review_date": "2026-12-18",
+    "records": [
+      {
+        "id": "TG-H-20261204-AM-BR-RJ-ANGRA22TSARDINE-001",
+        "taxon": "Sardinha; cf. Sardinella brasiliensis",
+        "quantity": "22 t (lote total)",
+        "identification": "Nome vulgar, sem inventário",
+        "iucn": "DD (2017), somente se S. brasiliensis confirmada",
+        "iucn_source": "https://www.fishbase.se/FieldGuide/FieldGuideSummary.php?c_code=558&genusname=Sardinella&speciesname=brasiliensis",
+        "cites": "Não localizado para táxon provável",
+        "cites_source": "https://eur-lex.europa.eu/eli/reg/2026/1383/oj/eng/pdf",
+        "cms": "Não localizado para táxon provável",
+        "cms_source": "https://www.cms.int/sites/default/files/basic_page_documents/revised-appendices_cop15_e.pdf",
+        "caveats": "Não aplicar status a todo lote sem laudo; quantidade em massa."
+      }
+    ],
+    "policy": "Conservation statuses retain uncertainty and use the listing effective at the event date. No conversion of mass to animals."
+  },
+  "context_references": [
+    {
+      "id": "O",
+      "type": "case_source",
+      "label": "[O]",
+      "url": "https://odia.ig.com.br/angra-dos-reis/2026/12/7328685-fiscalizacao-flagrou-22-toneladas-de-pescado-durante-o-defeso.html"
+    },
+    {
+      "id": "O",
+      "type": "case_source",
+      "label": "[O]",
+      "url": "https://leiaaqui.com.br/2026/12/04/carga-de-22-toneladas-de-sardinha-e-apreendida-e-suspeitos-sao-detidos-em-angra-dos-reis/"
+    },
+    {
+      "id": "O",
+      "type": "case_source",
+      "label": "[O]",
+      "url": "https://angranews.com.br/2026/12/08/ibama-apreende-22-toneladas-de-sardinha-em-angra/"
+    },
+    {
+      "id": "T",
+      "type": "technical_reference",
+      "label": "[T]",
+      "url": "https://www.fishbase.se/FieldGuide/FieldGuideSummary.php?c_code=558&genusname=Sardinella&speciesname=brasiliensis"
+    },
+    {
+      "id": "T",
+      "type": "technical_reference",
+      "label": "[T]",
+      "url": "https://eur-lex.europa.eu/eli/reg/2026/1383/oj/eng/pdf"
+    },
+    {
+      "id": "T",
+      "type": "technical_reference",
+      "label": "[T]",
+      "url": "https://www.cms.int/sites/default/files/basic_page_documents/revised-appendices_cop15_e.pdf"
+    }
+  ],
+  "context_evidence_audit": {
+    "review_date": "2026-12-18",
+    "categories_present": [
+      "O",
+      "T"
+    ],
+    "no_forced_references": true,
+    "no_route_inference": true,
+    "trade_not_proven": false,
+    "source_case_notes": "18/12/2026 — fontes locais coincidentes; data, taxonomia e proveniência de captura não confirmadas. Classificação como suspeita documentada de comércio, não condenação.",
+    "deduplication": "Canonical manifest (1913 records) and relevant monthly directory lists compared; similar localities/distinct dates checked. Not full semantic audit."
+  },
+  "quantity_mass_kg": 22000,
+  "quantity_mass_qualifier": "approximate",
+  "title_pt": "Ibama apreende cerca de 22 toneladas de sardinha durante defeso em Angra dos Reis",
+  "location_label_pt": "Angra dos Reis",
+  "fauna_label_pt": "Peixes",
+  "taxon_text_pt": "Sardinha — identificação vulgar; cf. Sardinella brasiliensis a confirmar",
+  "modal_label_pt": "Estoque e carga em caminhão",
+  "quantity_label_pt": "Cerca de 22 toneladas de pescado",
+  "quantity_note_pt": "14 t congeladas mais 8 t frescas; massa, não indivíduos; data do fato desconhecida. Registro informativo, fora dos totais confirmados.",
+  "geographic_note_pt": "Referência aproximada da localidade documentada, não posição exata da apreensão.",
+  "card_text_pt": "Ibama apreende cerca de 22 toneladas de sardinha durante defeso em Angra dos Reis. 14 t congeladas mais 8 t frescas; massa, não indivíduos; data do fato desconhecida.",
+  "context_pt": "[O] A imprensa local relata apreensão pelo Ibama de 14 t congeladas e 8 t frescas, durante o defeso, com apuração pela PF. A regulação sazonal da pesca protege o ciclo reprodutivo; o caso documenta suspeita de comércio irregular, não necessariamente captura na data da apreensão. [T] Sardinha é nome genérico; se S. brasiliensis for confirmada, consta DD (2017); sem listagem CITES/CMS encontrada para esse táxon provável. Não extrapolar a outras sardinhas.",
+  "route_audit_note_pt": "Nenhuma rota de tráfico confirmada.",
+  "references_text_pt": "[O] https://odia.ig.com.br/angra-dos-reis/2026/12/7328685-fiscalizacao-flagrou-22-toneladas-de-pescado-durante-o-defeso.html ; [O] https://leiaaqui.com.br/2026/12/04/carga-de-22-toneladas-de-sardinha-e-apreendida-e-suspeitos-sao-detidos-em-angra-dos-reis/ ; [O] https://angranews.com.br/2026/12/08/ibama-apreende-22-toneladas-de-sardinha-em-angra/ ; [T] https://www.fishbase.se/FieldGuide/FieldGuideSummary.php?c_code=558&genusname=Sardinella&speciesname=brasiliensis ; [T] https://eur-lex.europa.eu/eli/reg/2026/1383/oj/eng/pdf ; [T] https://www.cms.int/sites/default/files/basic_page_documents/revised-appendices_cop15_e.pdf",
+  "title_en": "Ibama seizes approximately 22 tonnes of sardines in Angra dos Reis",
+  "location_label_en": "Angra dos Reis, Rio de Janeiro",
+  "fauna_label_en": "Fish",
+  "taxon_text_en": "Sardines; cf. Sardinella brasiliensis, provisional",
+  "modal_label_en": "Storage and transport; suspected trade",
+  "quantity_label_en": "Approximately 22 tonnes of fish",
+  "quantity_note_en": "14 t frozen and 8 t fresh; mass, not individuals. Event date unknown. Informational record, excluded from confirmed totals.",
+  "geographic_note_en": "Approximate reference for reported locality, not exact seizure position.",
+  "card_text_en": "Ibama seizes approximately 22 tonnes of sardines in Angra dos Reis. 14 t frozen and 8 t fresh; mass, not individuals. Event date unknown.",
+  "context_en": "[O] Local reports describe Ibama seizing 14 t of frozen and 8 t of fresh sardines during the closed season, with federal police investigation. Seasonal regulation protects reproductive cycles; the alleged illegal trade does not establish the capture date. [T] Sardine is a generic name; if S. brasiliensis is confirmed, DD (2017) applies; no CITES/CMS listing found for that probable taxon. Do not extrapolate to other sardines.",
+  "route_audit_note_en": "No confirmed trafficking route.",
+  "references_text_en": "[O] https://odia.ig.com.br/angra-dos-reis/2026/12/7328685-fiscalizacao-flagrou-22-toneladas-de-pescado-durante-o-defeso.html ; [O] https://leiaaqui.com.br/2026/12/04/carga-de-22-toneladas-de-sardinha-e-apreendida-e-suspeitos-sao-detidos-em-angra-dos-reis/ ; [O] https://angranews.com.br/2026/12/08/ibama-apreende-22-toneladas-de-sardinha-em-angra/ ; [T] https://www.fishbase.se/FieldGuide/FieldGuideSummary.php?c_code=558&genusname=Sardinella&speciesname=brasiliensis ; [T] https://eur-lex.europa.eu/eli/reg/2026/1383/oj/eng/pdf ; [T] https://www.cms.int/sites/default/files/basic_page_documents/revised-appendices_cop15_e.pdf",
+  "title_es": "Ibama decomisa unas 22 toneladas de sardina en Angra dos Reis",
+  "location_label_es": "Angra dos Reis, Río de Janeiro",
+  "fauna_label_es": "Peces",
+  "taxon_text_es": "Sardina; cf. Sardinella brasiliensis, provisional",
+  "modal_label_es": "Almacenamiento y transporte; comercio investigado",
+  "quantity_label_es": "Alrededor de 22 t de pescado",
+  "quantity_note_es": "14 t congeladas y 8 t frescas; masa, no individuos. Fecha desconocida. Registro informativo, excluido de los totales confirmados.",
+  "geographic_note_es": "Referencia aproximada de localidad documentada, no posición exacta del decomiso.",
+  "card_text_es": "Ibama decomisa unas 22 toneladas de sardina en Angra dos Reis. 14 t congeladas y 8 t frescas; masa, no individuos. Fecha desconocida.",
+  "context_es": "[O] La prensa local relata el decomiso por Ibama de 14 t congeladas y 8 t frescas durante la veda, con investigación de la policía federal. La regulación estacional protege la reproducción; el comercio presuntamente irregular no establece la fecha de captura. [T] Sardina es un nombre genérico; si se confirma S. brasiliensis corresponde DD (2017); no se localizó inclusión CITES/CMS para ese taxón probable. No extrapolar a otras sardinas.",
+  "route_audit_note_es": "Ninguna ruta de tráfico confirmada.",
+  "references_text_es": "[O] https://odia.ig.com.br/angra-dos-reis/2026/12/7328685-fiscalizacao-flagrou-22-toneladas-de-pescado-durante-o-defeso.html ; [O] https://leiaaqui.com.br/2026/12/04/carga-de-22-toneladas-de-sardinha-e-apreendida-e-suspeitos-sao-detidos-em-angra-dos-reis/ ; [O] https://angranews.com.br/2026/12/08/ibama-apreende-22-toneladas-de-sardinha-em-angra/ ; [T] https://www.fishbase.se/FieldGuide/FieldGuideSummary.php?c_code=558&genusname=Sardinella&speciesname=brasiliensis ; [T] https://eur-lex.europa.eu/eli/reg/2026/1383/oj/eng/pdf ; [T] https://www.cms.int/sites/default/files/basic_page_documents/revised-appendices_cop15_e.pdf"
+}

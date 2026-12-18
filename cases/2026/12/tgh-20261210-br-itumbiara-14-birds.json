@@ -1,0 +1,197 @@
+{
+  "id": "tgh-20261210-br-itumbiara-14-birds",
+  "tgh_record_id": "TG-H-20261210-AM-BR-GO-ITUMBIARA14BIRDS-001",
+  "status": "VALIDATED",
+  "country": "Brasil",
+  "country_code": "BR",
+  "region": "Américas",
+  "event_date": "2026-12-10",
+  "event_end_date": null,
+  "event_date_precision": "day",
+  "publication_date": "2026-12-12",
+  "publication_date_precision": "day",
+  "date_role": "event_confirmed_publication_separate",
+  "coordinates": {
+    "lat": -18.3295,
+    "lon": -49.4418
+  },
+  "coordinate_precision": "locality_generalized",
+  "georeference_method": "documented_locality_reference",
+  "georeference_source": "https://mapcarta.com/pt/24993680",
+  "is_exact_seizure_position": false,
+  "fauna_groups_aggregated": [
+    "Aves"
+  ],
+  "modal_primary": "Veículo / guarda e comércio",
+  "quantity_count": 14,
+  "quantity_kind": "animals",
+  "quantity_qualifier": "exact",
+  "quantity_by_group": {
+    "Aves": 14
+  },
+  "quantity_unassigned": 0,
+  "aggregate_operation": false,
+  "exclude_from_totals": false,
+  "trafficking_evidence_level": "DIRECT_TRADE_OR_DOCUMENTED_IRREGULAR_TRANSPORT",
+  "route_audit_status": "NO_GEOGRAPHIC_ROUTE_DOCUMENTED",
+  "source_label": "www.gynnoticias.com.br",
+  "source_url": "https://www.gynnoticias.com.br/policia/homem-e-preso-suspeito-de-comercio-irregular-de-aves-silvestres-em-itumbiara/6427",
+  "taxon_text": "2 azulões (cf. Cyanoloxia brissonii); 3 trinca-ferros (cf. Saltator similis); 9 canários-da-terra-peruanos (cf. Sicalis flaveola; subespécie incerta)",
+  "localization_schema_version": 1,
+  "case_context_status": "PT_EN_ES_OSINT_REVIEWED",
+  "source_reconciliation_status": "TG_H_PUBLICATION_AUDIT_2026_12_18",
+  "ingestion_batch": "TG-H-2026-12-18-GLOBAL-USER-PUBLICATION-APPROVED",
+  "image_url": null,
+  "image_source_url": null,
+  "image_status": "NOT_VALIDATED",
+  "species_conservation_review": {
+    "review_date": "2026-12-18",
+    "records": [
+      {
+        "id": "TG-H-20261210-AM-BR-GO-ITUMBIARA14BIRDS-001",
+        "taxon": "cf. Cyanoloxia brissonii (azulão)",
+        "quantity": "2",
+        "identification": "Nome vulgar; cf.",
+        "iucn": "LC (se confirmado)",
+        "iucn_source": "https://datazone.birdlife.org/species/factsheet/ultramarine-grosbeak-cyanoloxia-brissonii",
+        "cites": "Não localizado para táxon provável",
+        "cites_source": "https://eur-lex.europa.eu/eli/reg/2026/1383/oj/eng/pdf",
+        "cms": "Não localizado para táxon provável",
+        "cms_source": "https://www.cms.int/sites/default/files/basic_page_documents/revised-appendices_cop15_e.pdf",
+        "caveats": "Correspondência nominal provável; confirmar espécie."
+      },
+      {
+        "id": "TG-H-20261210-AM-BR-GO-ITUMBIARA14BIRDS-001",
+        "taxon": "cf. Saltator similis (trinca-ferro)",
+        "quantity": "3",
+        "identification": "Nome vulgar; cf.",
+        "iucn": "LC (se confirmado)",
+        "iucn_source": "https://datazone.birdlife.org/species/factsheet/green-winged-saltator-saltator-similis",
+        "cites": "Não localizado para táxon provável",
+        "cites_source": "https://eur-lex.europa.eu/eli/reg/2026/1383/oj/eng/pdf",
+        "cms": "Não localizado para táxon provável",
+        "cms_source": "https://www.cms.int/sites/default/files/basic_page_documents/revised-appendices_cop15_e.pdf",
+        "caveats": "Confirmar espécie; dois teriam sido negociados."
+      },
+      {
+        "id": "TG-H-20261210-AM-BR-GO-ITUMBIARA14BIRDS-001",
+        "taxon": "cf. Sicalis flaveola (canário-da-terra-peruano)",
+        "quantity": "9",
+        "identification": "Nome vulgar; subespécie não confirmada",
+        "iucn": "LC (se confirmado)",
+        "iucn_source": "https://datazone.birdlife.org/species/factsheet/saffron-finch-sicalis-flaveola",
+        "cites": "Não localizado para táxon provável",
+        "cites_source": "https://eur-lex.europa.eu/eli/reg/2026/1383/oj/eng/pdf",
+        "cms": "Não localizado para táxon provável",
+        "cms_source": "https://www.cms.int/sites/default/files/basic_page_documents/revised-appendices_cop15_e.pdf",
+        "caveats": "Não inferir origem peruana pelo nome do animal."
+      }
+    ],
+    "policy": "Conservation statuses retain uncertainty and use the listing effective at the event date. No conversion of mass to animals."
+  },
+  "context_references": [
+    {
+      "id": "O",
+      "type": "case_source",
+      "label": "[O]",
+      "url": "https://www.gynnoticias.com.br/policia/homem-e-preso-suspeito-de-comercio-irregular-de-aves-silvestres-em-itumbiara/6427"
+    },
+    {
+      "id": "O",
+      "type": "case_source",
+      "label": "[O]",
+      "url": "https://jornalogoias.com.br/policia/homem-e-preso-em-itumbiara-por-suspeita-de-comercio-ilegal-de-aves-silvestres/"
+    },
+    {
+      "id": "T",
+      "type": "technical_reference",
+      "label": "[T]",
+      "url": "https://doi.org/10.1017/S095927091200010X"
+    },
+    {
+      "id": "T",
+      "type": "technical_reference",
+      "label": "[T]",
+      "url": "https://doi.org/10.1016/j.biocon.2012.02.009"
+    },
+    {
+      "id": "T",
+      "type": "technical_reference",
+      "label": "[T]",
+      "url": "https://datazone.birdlife.org/species/factsheet/ultramarine-grosbeak-cyanoloxia-brissonii"
+    },
+    {
+      "id": "T",
+      "type": "technical_reference",
+      "label": "[T]",
+      "url": "https://datazone.birdlife.org/species/factsheet/green-winged-saltator-saltator-similis"
+    },
+    {
+      "id": "T",
+      "type": "technical_reference",
+      "label": "[T]",
+      "url": "https://datazone.birdlife.org/species/factsheet/saffron-finch-sicalis-flaveola"
+    },
+    {
+      "id": "T",
+      "type": "technical_reference",
+      "label": "[T]",
+      "url": "https://eur-lex.europa.eu/eli/reg/2026/1383/oj/eng/pdf"
+    },
+    {
+      "id": "T",
+      "type": "technical_reference",
+      "label": "[T]",
+      "url": "https://www.cms.int/sites/default/files/basic_page_documents/revised-appendices_cop15_e.pdf"
+    }
+  ],
+  "context_evidence_audit": {
+    "review_date": "2026-12-18",
+    "categories_present": [
+      "O",
+      "T"
+    ],
+    "no_forced_references": true,
+    "no_route_inference": true,
+    "trade_not_proven": false,
+    "source_case_notes": "18/12/2026 — cruzamento de fontes locais, unidade, indício comercial, datas e táxons; nomes científicos condicionais; sem imputar rota.",
+    "deduplication": "Canonical manifest (1913 records) and relevant monthly directory lists compared; similar localities/distinct dates checked. Not full semantic audit."
+  },
+  "quantity_alive": 14,
+  "title_pt": "Polícia apreende 14 aves silvestres em investigação de comércio em Itumbiara",
+  "location_label_pt": "Itumbiara",
+  "fauna_label_pt": "Aves",
+  "taxon_text_pt": "2 azulões (cf. Cyanoloxia brissonii); 3 trinca-ferros (cf. Saltator similis); 9 canários-da-terra-peruanos (cf. Sicalis flaveola; subespécie incerta)",
+  "modal_label_pt": "Veículo / guarda e comércio",
+  "quantity_label_pt": "14 aves vivas; 37 gaiolas separadamente",
+  "quantity_note_pt": "37 gaiolas separadas; duas negociações anteriores relatadas não constituem aves adicionais.",
+  "geographic_note_pt": "Referência aproximada da localidade documentada, não posição exata da apreensão.",
+  "card_text_pt": "Polícia apreende 14 aves silvestres em investigação de comércio em Itumbiara. 37 gaiolas separadas; duas negociações anteriores relatadas não constituem aves adicionais.",
+  "context_pt": "[O] Polícia relatou 14 aves e 37 gaiolas; dois trinca-ferros já teriam sido negociados para revenda. A declaração de aquisição em SP não comprova origem de captura. [T] Estudos do comércio brasileiro de aves documentam demanda de passeriformes para cativeiro; isso contextualiza, mas não prova vínculo com outras redes. [T] Os três táxons prováveis são LC; CITES/CMS sem listagem nominal localizada para os táxons prováveis. Aves devem ser identificadas por especialista.",
+  "route_audit_note_pt": "Nenhuma rota de tráfico confirmada.",
+  "references_text_pt": "[O] https://www.gynnoticias.com.br/policia/homem-e-preso-suspeito-de-comercio-irregular-de-aves-silvestres-em-itumbiara/6427 ; [O] https://jornalogoias.com.br/policia/homem-e-preso-em-itumbiara-por-suspeita-de-comercio-ilegal-de-aves-silvestres/ ; [T] https://doi.org/10.1017/S095927091200010X ; [T] https://doi.org/10.1016/j.biocon.2012.02.009 ; [T] https://datazone.birdlife.org/species/factsheet/ultramarine-grosbeak-cyanoloxia-brissonii ; [T] https://datazone.birdlife.org/species/factsheet/green-winged-saltator-saltator-similis ; [T] https://datazone.birdlife.org/species/factsheet/saffron-finch-sicalis-flaveola ; [T] https://eur-lex.europa.eu/eli/reg/2026/1383/oj/eng/pdf ; [T] https://www.cms.int/sites/default/files/basic_page_documents/revised-appendices_cop15_e.pdf",
+  "title_en": "Police seize 14 wild birds in Itumbiara trade investigation",
+  "location_label_en": "Itumbiara, Goiás",
+  "fauna_label_en": "Birds",
+  "taxon_text_en": "2 grosbeaks, 3 saltators, 9 saffron finches; provisional IDs",
+  "modal_label_en": "Transport and suspected trade",
+  "quantity_label_en": "14 live birds",
+  "quantity_note_en": "37 cages separately; do not add two earlier reported transactions.",
+  "geographic_note_en": "Approximate reference for reported locality, not exact seizure position.",
+  "card_text_en": "Police seize 14 wild birds in Itumbiara trade investigation. 37 cages separately; do not add two earlier reported transactions.",
+  "context_en": "[O] Police reported 14 birds and 37 cages; two saltators had reportedly been negotiated for resale. The reported purchase in São Paulo does not establish capture origin. [T] Studies of Brazilian bird trade document demand for captive passerines, but do not establish connections with other networks. [T] All three probable taxa are LC; no CITES/CMS listing found for those probable taxa. Expert identification is needed.",
+  "route_audit_note_en": "No confirmed trafficking route.",
+  "references_text_en": "[O] https://www.gynnoticias.com.br/policia/homem-e-preso-suspeito-de-comercio-irregular-de-aves-silvestres-em-itumbiara/6427 ; [O] https://jornalogoias.com.br/policia/homem-e-preso-em-itumbiara-por-suspeita-de-comercio-ilegal-de-aves-silvestres/ ; [T] https://doi.org/10.1017/S095927091200010X ; [T] https://doi.org/10.1016/j.biocon.2012.02.009 ; [T] https://datazone.birdlife.org/species/factsheet/ultramarine-grosbeak-cyanoloxia-brissonii ; [T] https://datazone.birdlife.org/species/factsheet/green-winged-saltator-saltator-similis ; [T] https://datazone.birdlife.org/species/factsheet/saffron-finch-sicalis-flaveola ; [T] https://eur-lex.europa.eu/eli/reg/2026/1383/oj/eng/pdf ; [T] https://www.cms.int/sites/default/files/basic_page_documents/revised-appendices_cop15_e.pdf",
+  "title_es": "Policía decomisa 14 aves silvestres en investigación de comercio en Itumbiara",
+  "location_label_es": "Itumbiara, Goiás",
+  "fauna_label_es": "Aves",
+  "taxon_text_es": "2 azulones, 3 saltadores, 9 canarios de tierra peruanos; identificación provisional",
+  "modal_label_es": "Transporte y comercio investigado",
+  "quantity_label_es": "14 aves vivas",
+  "quantity_note_es": "37 jaulas por separado; no sumar las dos negociaciones previas.",
+  "geographic_note_es": "Referencia aproximada de localidad documentada, no posición exacta del decomiso.",
+  "card_text_es": "Policía decomisa 14 aves silvestres en investigación de comercio en Itumbiara. 37 jaulas por separado; no sumar las dos negociaciones previas.",
+  "context_es": "[O] La policía informó 14 aves y 37 jaulas; dos saltadores habrían sido negociados para reventa. La compra declarada en São Paulo no demuestra el origen de captura. [T] Estudios del comercio brasileño de aves documentan demanda de paseriformes cautivos, sin demostrar vínculos con otras redes. [T] Los tres taxones probables son LC; no se localizó inclusión CITES/CMS para ellos. Se requiere identificación experta.",
+  "route_audit_note_es": "Ninguna ruta de tráfico confirmada.",
+  "references_text_es": "[O] https://www.gynnoticias.com.br/policia/homem-e-preso-suspeito-de-comercio-irregular-de-aves-silvestres-em-itumbiara/6427 ; [O] https://jornalogoias.com.br/policia/homem-e-preso-em-itumbiara-por-suspeita-de-comercio-ilegal-de-aves-silvestres/ ; [T] https://doi.org/10.1017/S095927091200010X ; [T] https://doi.org/10.1016/j.biocon.2012.02.009 ; [T] https://datazone.birdlife.org/species/factsheet/ultramarine-grosbeak-cyanoloxia-brissonii ; [T] https://datazone.birdlife.org/species/factsheet/green-winged-saltator-saltator-similis ; [T] https://datazone.birdlife.org/species/factsheet/saffron-finch-sicalis-flaveola ; [T] https://eur-lex.europa.eu/eli/reg/2026/1383/oj/eng/pdf ; [T] https://www.cms.int/sites/default/files/basic_page_documents/revised-appendices_cop15_e.pdf"
+}

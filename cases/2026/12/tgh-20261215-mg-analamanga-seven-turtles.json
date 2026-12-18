@@ -1,0 +1,152 @@
+{
+  "id": "tgh-20261215-mg-analamanga-seven-turtles",
+  "tgh_record_id": "TG-H-20261215-AF-MG-ANALAMANGA7TORTOISES-001",
+  "status": "VALIDATED",
+  "country": "Madagascar",
+  "country_code": "MG",
+  "region": "África",
+  "event_date": null,
+  "event_end_date": null,
+  "event_date_precision": "unknown",
+  "publication_date": "2026-12-15",
+  "publication_date_precision": "day",
+  "date_role": "publication_only_event_day_unconfirmed",
+  "coordinates": {
+    "lat": -18.45,
+    "lon": 47.5
+  },
+  "coordinate_precision": "regional_reference_generalized",
+  "georeference_method": "documented_locality_reference",
+  "georeference_source": "https://www.geonames.org/7670856/analamanga.html",
+  "is_exact_seizure_position": false,
+  "fauna_groups_aggregated": [
+    "Répteis"
+  ],
+  "modal_primary": "Ofertas online e recuperação em operação de fiscalização",
+  "quantity_count": 7,
+  "quantity_kind": "animals",
+  "quantity_qualifier": "exact",
+  "quantity_by_group": {
+    "Répteis": 7
+  },
+  "quantity_unassigned": 0,
+  "aggregate_operation": false,
+  "exclude_from_totals": true,
+  "trafficking_evidence_level": "DIRECT_TRADE_OR_DOCUMENTED_IRREGULAR_TRANSPORT",
+  "route_audit_status": "NO_GEOGRAPHIC_ROUTE_DOCUMENTED",
+  "source_label": "www.environnement.mg",
+  "source_url": "https://www.environnement.mg/actualites/redd-analamanga-trafic-de-tortues-sur-facebook-sept-specimens-recuperes-a-la-suite-dune-operation-de-controle/",
+  "taxon_text": "Tartarugas (Testudines spp.); espécie não divulgada",
+  "localization_schema_version": 1,
+  "case_context_status": "PT_EN_ES_OSINT_REVIEWED",
+  "source_reconciliation_status": "TG_H_PUBLICATION_AUDIT_2026_12_18",
+  "ingestion_batch": "TG-H-2026-12-18-GLOBAL-USER-PUBLICATION-APPROVED",
+  "image_url": null,
+  "image_source_url": null,
+  "image_status": "NOT_VALIDATED",
+  "species_conservation_review": {
+    "review_date": "2026-12-18",
+    "records": [
+      {
+        "id": "TG-H-20261215-AF-MG-ANALAMANGA7TORTOISES-001",
+        "taxon": "Testudines spp.",
+        "quantity": "7",
+        "identification": "Tartarugas, sem identificação científica",
+        "iucn": "Indeterminado — identificação insuficiente",
+        "iucn_source": null,
+        "cites": "Indeterminado — identificação insuficiente; CITES conforme espécie",
+        "cites_source": "https://cites.org/eng/app/appendices.php?gtranslate=ru",
+        "cms": "Indeterminado — identificação insuficiente",
+        "cms_source": "https://www.cms.int/sites/default/files/basic_page_documents/revised-appendices_cop15_e.pdf",
+        "caveats": "Nenhuma atribuição específica; não presumir tartaruga-radiada."
+      }
+    ],
+    "policy": "Conservation statuses retain uncertainty and use the listing effective at the event date. No conversion of mass to animals."
+  },
+  "context_references": [
+    {
+      "id": "O",
+      "type": "case_source",
+      "label": "[O]",
+      "url": "https://www.environnement.mg/actualites/redd-analamanga-trafic-de-tortues-sur-facebook-sept-specimens-recuperes-a-la-suite-dune-operation-de-controle/"
+    },
+    {
+      "id": "T",
+      "type": "technical_reference",
+      "label": "[T]",
+      "url": "https://globalinitiative.net/analysis/illegal-online-trade-in-reptiles-from-madagascar/"
+    },
+    {
+      "id": "T",
+      "type": "technical_reference",
+      "label": "[T]",
+      "url": "https://www.traffic.org/site/assets/files/28032/wildlife_crime_court_cases_in_madagascar-full.pdf"
+    },
+    {
+      "id": "T",
+      "type": "technical_reference",
+      "label": "[T]",
+      "url": "https://doi.org/10.1038/s41598-026-65026-1"
+    },
+    {
+      "id": "T",
+      "type": "technical_reference",
+      "label": "[T]",
+      "url": "https://cites.org/eng/app/appendices.php?gtranslate=ru"
+    },
+    {
+      "id": "T",
+      "type": "technical_reference",
+      "label": "[T]",
+      "url": "https://www.cms.int/sites/default/files/basic_page_documents/revised-appendices_cop15_e.pdf"
+    }
+  ],
+  "context_evidence_audit": {
+    "review_date": "2026-12-18",
+    "categories_present": [
+      "O",
+      "T"
+    ],
+    "no_forced_references": true,
+    "no_route_inference": true,
+    "trade_not_proven": false,
+    "source_case_notes": "18/12 — comunicado oficial aberto e lido; dois anúncios sem alocação de exemplares. Data de publicação substituta e identificação insuficiente.",
+    "deduplication": "Canonical manifest (1913 records) and relevant monthly directory lists compared; similar localities/distinct dates checked. Not full semantic audit."
+  },
+  "title_pt": "MEDD recupera sete tartarugas associadas a ofertas de venda online em Analamanga",
+  "location_label_pt": "Região de Analamanga — ação conjunta de Avaradrano/Atsimondrano; endereço não divulgado",
+  "fauna_label_pt": "Répteis",
+  "taxon_text_pt": "Tartarugas (Testudines spp.); espécie não divulgada",
+  "modal_label_pt": "Ofertas online e recuperação em operação de fiscalização",
+  "quantity_label_pt": "7 espécimes recuperados",
+  "quantity_note_pt": "Dois anúncios, não dois lotes adicionais; data do fato desconhecida. Registro informativo, fora dos totais confirmados.",
+  "geographic_note_pt": "Referência regional de Analamanga; local exato não divulgado.",
+  "card_text_pt": "MEDD recupera sete tartarugas associadas a ofertas de venda online em Analamanga. Dois anúncios, não dois lotes adicionais; data do fato desconhecida.",
+  "context_pt": "[O] O MEDD comunicou recuperação de sete tartarugas associadas a duas publicações de venda no Facebook, em ação conjunta dos serviços de Analamanga; três pessoas estão sob investigação. [T] A análise da Global Initiative e relatório TRAFFIC documentam a relevância do comércio digital e de processos por tráfico de répteis em Madagascar. [T] Estudos de comércio online de quelônios ajudam a interpretar a modalidade, sem estabelecer vínculo entre redes. [T] Identificação insuficiente para IUCN, CITES e CMS específicos; não presumir A. radiata.",
+  "route_audit_note_pt": "Nenhuma rota de tráfico confirmada.",
+  "references_text_pt": "[O] https://www.environnement.mg/actualites/redd-analamanga-trafic-de-tortues-sur-facebook-sept-specimens-recuperes-a-la-suite-dune-operation-de-controle/ ; [T] https://globalinitiative.net/analysis/illegal-online-trade-in-reptiles-from-madagascar/ ; [T] https://www.traffic.org/site/assets/files/28032/wildlife_crime_court_cases_in_madagascar-full.pdf ; [T] https://doi.org/10.1038/s41598-026-65026-1 ; [T] https://cites.org/eng/app/appendices.php?gtranslate=ru ; [T] https://www.cms.int/sites/default/files/basic_page_documents/revised-appendices_cop15_e.pdf",
+  "title_en": "MEDD recovers seven turtles associated with online sale offers in Analamanga",
+  "location_label_en": "Analamanga Region (Avaradrano/Atsimondrano)",
+  "fauna_label_en": "Reptiles",
+  "taxon_text_en": "Testudines; species undisclosed",
+  "modal_label_en": "Online sale offers; recovery",
+  "quantity_label_en": "7 turtles",
+  "quantity_note_en": "Two advertisements, not two additional lots; event date unknown. Informational record, excluded from confirmed totals.",
+  "geographic_note_en": "Analamanga regional reference; exact site undisclosed.",
+  "card_text_en": "MEDD recovers seven turtles associated with online sale offers in Analamanga. Two advertisements, not two additional lots; event date unknown.",
+  "context_en": "[O] MEDD reported that seven turtles associated with two Facebook sale posts were recovered in a joint Analamanga enforcement action; three people are under investigation. [T] Global Initiative analysis and TRAFFIC reporting document online trade and reptile-trafficking prosecutions in Madagascar. [T] Studies of online chelonian trade contextualize the modality without establishing links between networks. [T] Species-level IUCN/CITES/CMS status is unresolved; do not assume A. radiata.",
+  "route_audit_note_en": "No confirmed trafficking route.",
+  "references_text_en": "[O] https://www.environnement.mg/actualites/redd-analamanga-trafic-de-tortues-sur-facebook-sept-specimens-recuperes-a-la-suite-dune-operation-de-controle/ ; [T] https://globalinitiative.net/analysis/illegal-online-trade-in-reptiles-from-madagascar/ ; [T] https://www.traffic.org/site/assets/files/28032/wildlife_crime_court_cases_in_madagascar-full.pdf ; [T] https://doi.org/10.1038/s41598-026-65026-1 ; [T] https://cites.org/eng/app/appendices.php?gtranslate=ru ; [T] https://www.cms.int/sites/default/files/basic_page_documents/revised-appendices_cop15_e.pdf",
+  "title_es": "MEDD recupera siete tortugas vinculadas a ofertas online en Analamanga",
+  "location_label_es": "Región de Analamanga (Avaradrano/Atsimondrano)",
+  "fauna_label_es": "Reptiles",
+  "taxon_text_es": "Testudines; especie no divulgada",
+  "modal_label_es": "Ofertas en línea; recuperación",
+  "quantity_label_es": "7 tortugas",
+  "quantity_note_es": "Dos anuncios, no dos lotes adicionales; fecha desconocida. Registro informativo, excluido de los totales confirmados.",
+  "geographic_note_es": "Referencia regional de Analamanga; ubicación exacta no divulgada.",
+  "card_text_es": "MEDD recupera siete tortugas vinculadas a ofertas online en Analamanga. Dos anuncios, no dos lotes adicionales; fecha desconocida.",
+  "context_es": "[O] El MEDD informó la recuperación de siete tortugas vinculadas a dos publicaciones de venta en Facebook durante una acción conjunta en Analamanga; tres personas están investigadas. [T] La Global Initiative y TRAFFIC documentan comercio digital y causas por tráfico de reptiles en Madagascar. [T] Estudios sobre el comercio en línea de quelonios contextualizan la modalidad sin vincular redes. [T] No se pueden atribuir categorías específicas de UICN/CITES/CMS; no presumir A. radiata.",
+  "route_audit_note_es": "Ninguna ruta de tráfico confirmada.",
+  "references_text_es": "[O] https://www.environnement.mg/actualites/redd-analamanga-trafic-de-tortues-sur-facebook-sept-specimens-recuperes-a-la-suite-dune-operation-de-controle/ ; [T] https://globalinitiative.net/analysis/illegal-online-trade-in-reptiles-from-madagascar/ ; [T] https://www.traffic.org/site/assets/files/28032/wildlife_crime_court_cases_in_madagascar-full.pdf ; [T] https://doi.org/10.1038/s41598-026-65026-1 ; [T] https://cites.org/eng/app/appendices.php?gtranslate=ru ; [T] https://www.cms.int/sites/default/files/basic_page_documents/revised-appendices_cop15_e.pdf"
+}

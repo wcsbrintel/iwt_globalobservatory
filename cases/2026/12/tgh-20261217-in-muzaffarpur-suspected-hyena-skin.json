@@ -1,0 +1,147 @@
+{
+  "id": "tgh-20261217-in-muzaffarpur-suspected-hyena-skin",
+  "tgh_record_id": "TG-H-20261217-AS-IN-BR-MUZAFFARPUR-HYENA-001",
+  "status": "VALIDATED",
+  "country": "Índia",
+  "country_code": "IN",
+  "region": "Ásia",
+  "event_date": "2026-12-17",
+  "event_end_date": null,
+  "event_date_precision": "day",
+  "publication_date": "2026-12-18",
+  "publication_date_precision": "day",
+  "date_role": "event_confirmed_publication_separate",
+  "coordinates": {
+    "lat": 26.12259,
+    "lon": 85.39055
+  },
+  "coordinate_precision": "locality_generalized",
+  "georeference_method": "documented_locality_reference",
+  "georeference_source": "https://www.geonames.org/1262330",
+  "is_exact_seizure_position": false,
+  "fauna_groups_aggregated": [
+    "Mamíferos"
+  ],
+  "modal_primary": "Negociação presencial",
+  "quantity_count": 1,
+  "quantity_kind": "wildlife_items",
+  "quantity_qualifier": "minimum",
+  "quantity_by_group": {
+    "Mamíferos": 1
+  },
+  "quantity_unassigned": 0,
+  "aggregate_operation": false,
+  "exclude_from_totals": true,
+  "trafficking_evidence_level": "SUSPECTED_TRAFFICKING_PRODUCT_IDENTIFICATION_PENDING",
+  "route_audit_status": "NO_GEOGRAPHIC_ROUTE_DOCUMENTED",
+  "source_label": "www.livehindustan.com",
+  "source_url": "https://www.livehindustan.com/bihar/muzaffarpur/muzaffarpur-wildlife-trafficking-two-arrested-with-hyena-skin-and-marine-remains-201797537662569.html",
+  "taxon_text": "1 pele atribuída a hiena (Hyaenidae); 2–3 tipos de restos marinhos, quantidade não informada",
+  "localization_schema_version": 1,
+  "case_context_status": "PT_EN_ES_OSINT_REVIEWED",
+  "source_reconciliation_status": "TG_H_PUBLICATION_AUDIT_2026_12_18",
+  "ingestion_batch": "TG-H-2026-12-18-GLOBAL-USER-PUBLICATION-APPROVED",
+  "image_url": null,
+  "image_source_url": null,
+  "image_status": "NOT_VALIDATED",
+  "species_conservation_review": {
+    "review_date": "2026-12-18",
+    "records": [
+      {
+        "id": "TG-H-20261217-AS-IN-BR-MUZAFFARPUR-HYENA-001",
+        "taxon": "Hyaenidae; cf. Hyaena hyaena",
+        "quantity": "1 pele",
+        "identification": "CONDICIONAL — pele atribuída a hiena; laudo pendente",
+        "iucn": "NT se H. hyaena",
+        "iucn_source": "https://www.cms.int/sites/default/files/document/2026-12/ACI%20species%20conservation%20status%20-%20Striped%20Hyaena.pdf#page=7",
+        "cites": "II se H. hyaena — CoP20",
+        "cites_source": "https://www.cms.int/sites/default/files/document/2026-12/ACI%20species%20conservation%20status%20-%20Striped%20Hyaena.pdf#page=7",
+        "cms": "I e II se H. hyaena — CoP15",
+        "cms_source": "https://www.cms.int/sites/default/files/basic_page_documents/revised-appendices_cop15_e.pdf",
+        "caveats": "Não aplicar status de forma definitiva sem identificação. Fonte CITES-CMS de 07–10/12/2026."
+      },
+      {
+        "id": "TG-H-20261217-AS-IN-BR-MUZAFFARPUR-HYENA-001",
+        "taxon": "Restos de fauna marinha indeterminados",
+        "quantity": "2–3 tipos, não quantidade",
+        "identification": "NÃO IDENTIFICADO",
+        "iucn": "INDETERMINADO — sem espécie confirmada",
+        "iucn_source": null,
+        "cites": "INDETERMINADO — sem espécie confirmada",
+        "cites_source": null,
+        "cms": "INDETERMINADO — sem espécie confirmada",
+        "cms_source": null,
+        "caveats": "Itens semelhantes a pérolas não comprovam táxon."
+      }
+    ],
+    "policy": "Conservation statuses retain uncertainty and use the listing effective at the event date. No conversion of mass to animals."
+  },
+  "context_references": [
+    {
+      "id": "O",
+      "type": "case_source",
+      "label": "[O]",
+      "url": "https://www.livehindustan.com/bihar/muzaffarpur/muzaffarpur-wildlife-trafficking-two-arrested-with-hyena-skin-and-marine-remains-201797537662569.html"
+    },
+    {
+      "id": "T",
+      "type": "technical_reference",
+      "label": "[T]",
+      "url": "https://www.cms.int/sites/default/files/document/2026-12/ACI%20species%20conservation%20status%20-%20Striped%20Hyaena.pdf#page=7"
+    },
+    {
+      "id": "T",
+      "type": "technical_reference",
+      "label": "[T]",
+      "url": "https://www.cms.int/sites/default/files/basic_page_documents/revised-appendices_cop15_e.pdf"
+    }
+  ],
+  "context_evidence_audit": {
+    "review_date": "2026-12-18",
+    "categories_present": [
+      "O",
+      "T"
+    ],
+    "no_forced_references": true,
+    "no_route_inference": true,
+    "trade_not_proven": false,
+    "source_case_notes": "Notícia local na íntegra; 17/12 é quinta-feira anterior a 18/12. Fonte secundária única; identificação requer exame, não inferir trânsito por estado de residência.",
+    "deduplication": "Canonical manifest (1913 records) and relevant monthly directory lists compared; similar localities/distinct dates checked. Not full semantic audit."
+  },
+  "title_pt": "Agentes apreendem pele atribuída a hiena e restos marinhos em Muzaffarpur",
+  "location_label_pt": "Hotel em Bhagwanpur, Muzaffarpur",
+  "fauna_label_pt": "Mamíferos; fauna marinha indeterminada",
+  "taxon_text_pt": "1 pele atribuída a hiena (Hyaenidae); 2–3 tipos de restos marinhos, quantidade não informada",
+  "modal_label_pt": "Negociação presencial",
+  "quantity_label_pt": "1 pele; outros itens sem contagem",
+  "quantity_note_pt": "Identificação pericial pendente; tipos de restos não são quantidade. Registro informativo, fora dos totais confirmados.",
+  "geographic_note_pt": "Referência aproximada da localidade documentada, não posição exata da apreensão.",
+  "card_text_pt": "Agentes apreendem pele atribuída a hiena e restos marinhos em Muzaffarpur. Identificação pericial pendente; tipos de restos não são quantidade.",
+  "context_pt": "[O] A fiscalização descreve a negociação entre fornecedor e comprador e apura a natureza e procedência dos produtos. [T] Caso a pele seja de Hyaena hyaena, a listagem vigente é NT, CITES II (CoP20) e CMS I/II (CoP15); não atribuir confirmação taxonômica ou finalidade aos restos marinhos.",
+  "route_audit_note_pt": "Nenhuma rota de tráfico confirmada.",
+  "references_text_pt": "[O] https://www.livehindustan.com/bihar/muzaffarpur/muzaffarpur-wildlife-trafficking-two-arrested-with-hyena-skin-and-marine-remains-201797537662569.html ; [T] https://www.cms.int/sites/default/files/document/2026-12/ACI%20species%20conservation%20status%20-%20Striped%20Hyaena.pdf#page=7 ; [T] https://www.cms.int/sites/default/files/basic_page_documents/revised-appendices_cop15_e.pdf",
+  "title_en": "Officers seize suspected hyena skin and marine remains in Muzaffarpur",
+  "location_label_en": "Bhagwanpur, Muzaffarpur, Bihar",
+  "fauna_label_en": "Mammals; unidentified marine fauna",
+  "taxon_text_en": "Hyaenidae; cf. Hyaena hyaena; unidentified marine remains",
+  "modal_label_en": "In-person trade under investigation",
+  "quantity_label_en": "1 skin; other remains uncounted",
+  "quantity_note_en": "Forensic ID pending; types of remains are not item counts. Informational record, excluded from confirmed totals.",
+  "geographic_note_en": "Approximate reference for reported locality, not exact seizure position.",
+  "card_text_en": "Officers seize suspected hyena skin and marine remains in Muzaffarpur. Forensic ID pending; types of remains are not item counts.",
+  "context_en": "[O] Forest officials describe a supplier-to-buyer transaction and are investigating the nature and source of the products. [T] If the skin is Hyaena hyaena, current listings are NT, CITES II (CoP20) and CMS I/II (CoP15); the taxon and end use of marine remains are unconfirmed.",
+  "route_audit_note_en": "No confirmed trafficking route.",
+  "references_text_en": "[O] https://www.livehindustan.com/bihar/muzaffarpur/muzaffarpur-wildlife-trafficking-two-arrested-with-hyena-skin-and-marine-remains-201797537662569.html ; [T] https://www.cms.int/sites/default/files/document/2026-12/ACI%20species%20conservation%20status%20-%20Striped%20Hyaena.pdf#page=7 ; [T] https://www.cms.int/sites/default/files/basic_page_documents/revised-appendices_cop15_e.pdf",
+  "title_es": "Agentes decomisan piel atribuida a hiena y restos marinos en Muzaffarpur",
+  "location_label_es": "Bhagwanpur, Muzaffarpur, Bihar",
+  "fauna_label_es": "Mamíferos; fauna marina indeterminada",
+  "taxon_text_es": "Hyaenidae; cf. Hyaena hyaena; restos marinos sin identificar",
+  "modal_label_es": "Negociación presencial investigada",
+  "quantity_label_es": "1 piel; otros restos sin conteo",
+  "quantity_note_es": "Peritaje pendiente; tipos de restos no son cantidad. Registro informativo, excluido de los totales confirmados.",
+  "geographic_note_es": "Referencia aproximada de localidad documentada, no posición exacta del decomiso.",
+  "card_text_es": "Agentes decomisan piel atribuida a hiena y restos marinos en Muzaffarpur. Peritaje pendiente; tipos de restos no son cantidad.",
+  "context_es": "[O] La autoridad forestal describe una negociación entre proveedor y comprador e investiga naturaleza y procedencia de los productos. [T] Si la piel es Hyaena hyaena, las listas vigentes son NT, CITES II (CoP20) y CMS I/II (CoP15); no se confirma el taxón ni el uso final de los restos marinos.",
+  "route_audit_note_es": "Ninguna ruta de tráfico confirmada.",
+  "references_text_es": "[O] https://www.livehindustan.com/bihar/muzaffarpur/muzaffarpur-wildlife-trafficking-two-arrested-with-hyena-skin-and-marine-remains-201797537662569.html ; [T] https://www.cms.int/sites/default/files/document/2026-12/ACI%20species%20conservation%20status%20-%20Striped%20Hyaena.pdf#page=7 ; [T] https://www.cms.int/sites/default/files/basic_page_documents/revised-appendices_cop15_e.pdf"
+}

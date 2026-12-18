@@ -1,0 +1,135 @@
+{
+  "id": "tgh-20261218-in-varanasi-cantt-170-turtles",
+  "tgh_record_id": "TG-H-20261218-AS-IN-UP-VARANASI170TURTLES-001",
+  "status": "VALIDATED",
+  "country": "Índia",
+  "country_code": "IN",
+  "region": "Ásia",
+  "event_date": "2026-12-18",
+  "event_end_date": null,
+  "event_date_precision": "day",
+  "publication_date": "2026-12-18",
+  "publication_date_precision": "day",
+  "date_role": "event_and_publication",
+  "coordinates": {
+    "lat": 25.32694,
+    "lon": 82.98639
+  },
+  "coordinate_precision": "locality_generalized",
+  "georeference_method": "documented_locality_reference",
+  "georeference_source": "https://en.wikipedia.org/wiki/Varanasi_Junction_railway_station",
+  "is_exact_seizure_position": false,
+  "fauna_groups_aggregated": [
+    "Répteis"
+  ],
+  "modal_primary": "Ferroviário (interceptação na estação)",
+  "quantity_count": 170,
+  "quantity_kind": "animals",
+  "quantity_qualifier": "exact",
+  "quantity_by_group": {
+    "Répteis": 170
+  },
+  "quantity_unassigned": 0,
+  "aggregate_operation": false,
+  "exclude_from_totals": false,
+  "trafficking_evidence_level": "DIRECT_TRADE_OR_DOCUMENTED_IRREGULAR_TRANSPORT",
+  "route_audit_status": "INTENDED_DESTINATION_ONLY",
+  "source_label": "www.subahsamachar.com",
+  "source_url": "https://www.subahsamachar.com/news/detail/turtle-smuggling-racket-busted-at-varanasi-cantt-station-170-turtles-recovered-2026-12-18/790804",
+  "taxon_text": "Quelônios vivos, sem espécie divulgada",
+  "localization_schema_version": 1,
+  "case_context_status": "PT_EN_ES_OSINT_REVIEWED",
+  "source_reconciliation_status": "TG_H_PUBLICATION_AUDIT_2026_12_18",
+  "ingestion_batch": "TG-H-2026-12-18-GLOBAL-USER-PUBLICATION-APPROVED",
+  "image_url": null,
+  "image_source_url": null,
+  "image_status": "NOT_VALIDATED",
+  "species_conservation_review": {
+    "review_date": "2026-12-18",
+    "records": [
+      {
+        "id": "TG-H-20261218-AS-IN-UP-VARANASI170TURTLES-001",
+        "taxon": "Testudines",
+        "quantity": "170 vivos",
+        "identification": "NÃO IDENTIFICADO",
+        "iucn": "INDETERMINADO — sem espécie confirmada",
+        "iucn_source": null,
+        "cites": "INDETERMINADO — sem espécie confirmada",
+        "cites_source": null,
+        "cms": "INDETERMINADO — sem espécie confirmada",
+        "cms_source": null,
+        "caveats": "Não inferir espécie por destino."
+      }
+    ],
+    "policy": "Conservation statuses retain uncertainty and use the listing effective at the event date. No conversion of mass to animals."
+  },
+  "context_references": [
+    {
+      "id": "O",
+      "type": "case_source",
+      "label": "[O]",
+      "url": "https://www.amarujala.com/video/uttar-pradesh/varanasi/video-turtle-smuggling-racket-busted-at-varanasi-cantt-station-170-turtles-recovered-2026-12-18"
+    },
+    {
+      "id": "O",
+      "type": "case_source",
+      "label": "[O]",
+      "url": "https://www.varanasilive.com/news/detail/video-turtle-smuggling-racket-busted-at-varanasi-cantt-station-170-turtles-recovered-2026-12-18/790807"
+    },
+    {
+      "id": "O",
+      "type": "case_source",
+      "label": "[O]",
+      "url": "https://www.subahsamachar.com/news/detail/turtle-smuggling-racket-busted-at-varanasi-cantt-station-170-turtles-recovered-2026-12-18/790804"
+    }
+  ],
+  "context_evidence_audit": {
+    "review_date": "2026-12-18",
+    "categories_present": [
+      "O"
+    ],
+    "no_forced_references": true,
+    "no_route_inference": true,
+    "trade_not_proven": false,
+    "source_case_notes": "Notícia local com relato completo indexado; segunda publicação pode reproduzir mesma notícia; não estimar espécie ou rota internacional.",
+    "deduplication": "Canonical manifest (1913 records) and relevant monthly directory lists compared; similar localities/distinct dates checked. Not full semantic audit."
+  },
+  "quantity_alive": 170,
+  "declared_destination": "West Bengal, India",
+  "title_pt": "Forças ferroviárias recuperam 170 quelônios vivos em Varanasi Cantt",
+  "location_label_pt": "Estação ferroviária Varanasi Cantt",
+  "fauna_label_pt": "Répteis",
+  "taxon_text_pt": "Quelônios vivos, sem espécie divulgada",
+  "modal_label_pt": "Ferroviário (interceptação na estação)",
+  "quantity_label_pt": "170 indivíduos vivos",
+  "quantity_note_pt": "Bengala Ocidental é destino pretendido, sem chegada confirmada.",
+  "geographic_note_pt": "Referência aproximada da localidade documentada, não posição exata da apreensão.",
+  "card_text_pt": "Forças ferroviárias recuperam 170 quelônios vivos em Varanasi Cantt. Bengala Ocidental é destino pretendido, sem chegada confirmada.",
+  "context_pt": "[O] A ação conjunta de polícia ferroviária e inteligência encontrou 170 quelônios vivos em seis sacos; a notícia aponta envio pretendido a Bengala Ocidental. A cifra estimada pela autoridade não equivale a pagamento. [T] IUCN, CITES e CMS dependem da identificação do lote, ainda ausente.",
+  "route_audit_note_pt": "Destino pretendido em Bengala Ocidental, não chegada; origem desconhecida.",
+  "references_text_pt": "[O] https://www.amarujala.com/video/uttar-pradesh/varanasi/video-turtle-smuggling-racket-busted-at-varanasi-cantt-station-170-turtles-recovered-2026-12-18 ; [O] https://www.varanasilive.com/news/detail/video-turtle-smuggling-racket-busted-at-varanasi-cantt-station-170-turtles-recovered-2026-12-18/790807 ; [O] https://www.subahsamachar.com/news/detail/turtle-smuggling-racket-busted-at-varanasi-cantt-station-170-turtles-recovered-2026-12-18/790804",
+  "title_en": "Railway enforcement recovers 170 live turtles at Varanasi Cantt",
+  "location_label_en": "Varanasi Cantt railway station",
+  "fauna_label_en": "Reptiles",
+  "taxon_text_en": "Testudines; species undisclosed",
+  "modal_label_en": "Rail — concealed shipment",
+  "quantity_label_en": "170 live turtles",
+  "quantity_note_en": "West Bengal intended destination, arrival not confirmed.",
+  "geographic_note_en": "Approximate reference for reported locality, not exact seizure position.",
+  "card_text_en": "Railway enforcement recovers 170 live turtles at Varanasi Cantt. West Bengal intended destination, arrival not confirmed.",
+  "context_en": "[O] Joint railway enforcement and intelligence recovered 170 live turtles in six sacks; the news report indicates intended shipment to West Bengal. The estimated value is not evidence of payment. [T] IUCN, CITES and CMS depend on identification of the lot, which is not yet available.",
+  "route_audit_note_en": "Intended West Bengal destination, not arrival; origin unknown.",
+  "references_text_en": "[O] https://www.amarujala.com/video/uttar-pradesh/varanasi/video-turtle-smuggling-racket-busted-at-varanasi-cantt-station-170-turtles-recovered-2026-12-18 ; [O] https://www.varanasilive.com/news/detail/video-turtle-smuggling-racket-busted-at-varanasi-cantt-station-170-turtles-recovered-2026-12-18/790807 ; [O] https://www.subahsamachar.com/news/detail/turtle-smuggling-racket-busted-at-varanasi-cantt-station-170-turtles-recovered-2026-12-18/790804",
+  "title_es": "Fuerzas ferroviarias recuperan 170 tortugas vivas en Varanasi Cantt",
+  "location_label_es": "Estación ferroviaria Varanasi Cantt",
+  "fauna_label_es": "Reptiles",
+  "taxon_text_es": "Testudines; especie no divulgada",
+  "modal_label_es": "Ferroviario — envío clandestino",
+  "quantity_label_es": "170 tortugas vivas",
+  "quantity_note_es": "Bengala Occidental destino previsto, llegada no confirmada.",
+  "geographic_note_es": "Referencia aproximada de localidad documentada, no posición exacta del decomiso.",
+  "card_text_es": "Fuerzas ferroviarias recuperan 170 tortugas vivas en Varanasi Cantt. Bengala Occidental destino previsto, llegada no confirmada.",
+  "context_es": "[O] La actuación conjunta ferroviaria y de inteligencia recuperó 170 tortugas vivas en seis sacos; la noticia indica envío previsto a Bengala Occidental. La valoración estimada no equivale a pago. [T] UICN, CITES y CMS dependen de la identificación del lote, aún ausente.",
+  "route_audit_note_es": "Destino previsto en Bengala Occidental, no llegada; origen desconocido.",
+  "references_text_es": "[O] https://www.amarujala.com/video/uttar-pradesh/varanasi/video-turtle-smuggling-racket-busted-at-varanasi-cantt-station-170-turtles-recovered-2026-12-18 ; [O] https://www.varanasilive.com/news/detail/video-turtle-smuggling-racket-busted-at-varanasi-cantt-station-170-turtles-recovered-2026-12-18/790807 ; [O] https://www.subahsamachar.com/news/detail/turtle-smuggling-racket-busted-at-varanasi-cantt-station-170-turtles-recovered-2026-12-18/790804"
+}
