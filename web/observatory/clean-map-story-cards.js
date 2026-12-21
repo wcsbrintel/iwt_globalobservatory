@@ -13,7 +13,7 @@ window.CleanMapStoryCards=(()=>{
   return (records||[]).filter(e=>isGeo(e)&&countable(e)&&e.id!=null);
  }
  // Record identity is independent of the marker's coordinates and the statistical totals.
- const source=e=>e.sourceType==='ibama'?'ibama':'osint';
+ const source=e=>e.sourceType==='mci'?'mci':e.sourceType==='ibama'?'ibama':'osint';
  const recordKey=e=>source(e)+':'+String(e.id);
  function createRotation(){
   const served=new Map();let turn=0,last=null;
@@ -45,6 +45,7 @@ window.CleanMapStoryCards=(()=>{
  function format(e,r={},lang='en'){
   const t=words[lang]||words.en;
   if(e.sourceType==='ibama')return formatIbama(e,lang);
+  if(e.sourceType==='mci')return window.ObservatoryMCI.mini(e,lang);
   return {
    kicker:t.kicker+' · OSINT',
    title:String(r.title||r.city||e.city||r.country||e.country||''),
@@ -94,7 +95,7 @@ window.CleanMapStoryCards=(()=>{
    publicationDate:root.querySelector('#cleanMapStoryPublicationDate'),
    description:root.querySelector('#cleanMapStoryDescription'),
    fauna:root.querySelector('#cleanMapStoryFauna'),
-   quantity:root.querySelector('#cleanMapStoryQuantity')
+   quantity:root.querySelector('#cleanMapStoryQuantity'),link:root.querySelector('#cleanMapStorySource')
   };
   let map=null,active=null,timer=0,delay=0,running=false;
   let visible=false;const rotation=createRotation();
@@ -142,7 +143,7 @@ window.CleanMapStoryCards=(()=>{
   }
   function fill(e){
    const r=getRecord(e),d=format(e,r,getLang());
-   root.dataset.source=e.sourceType==='ibama'?'ibama':'osint';
+   root.dataset.source=source(e);
    nodes.kicker.textContent=d.kicker;
    const names=e.sourceType==='ibama'?(e.taxonEntries||[]).map(x=>x.name):[...String(e.taxon_text||r.taxon||'').matchAll(/\*([A-Z][a-z]+(?: [a-z][a-z-]+){0,2})\*/g)].map(x=>x[1]);
    const sci=value=>window.ScientificText.html(value,names);
@@ -154,6 +155,7 @@ window.CleanMapStoryCards=(()=>{
    nodes.fauna.innerHTML=sci(d.fauna);
    nodes.quantity.innerHTML=sci(d.quantity);
    for(const key of ['publicationDate','description','fauna','quantity'])nodes[key].hidden=!d[key];
+    if(nodes.link){nodes.link.hidden=!d.link;if(d.link){nodes.link.href=d.link;nodes.link.textContent=d.linkLabel+' ↗';}else{nodes.link.removeAttribute('href');nodes.link.textContent='';}}
    card.setAttribute('aria-label',d.aria+': '+d.title);
   }
   function choose(){
@@ -172,8 +174,10 @@ window.CleanMapStoryCards=(()=>{
    delay=setTimeout(()=>{delay=0;choose();},320);
   }
   function onMove(){updateGeometry();}
-  card.addEventListener('click',e=>{
-   e.stopPropagation();
+  card.addEventListener('keydown',e=>{if(e.target===card&&(e.key==='Enter'||e.key===' ')){e.preventDefault();if(running&&active&&visible)onOpen(active.id,active);}});
+   card.addEventListener('click',e=>{
+    if(e.target.closest?.('a')){e.stopPropagation();return;}
+    e.stopPropagation();
    if(running&&active&&visible)onOpen(active.id,active);
   });
   function stop(){

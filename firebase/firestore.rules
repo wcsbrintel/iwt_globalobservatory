@@ -140,6 +140,20 @@ service cloud.firestore {
       && request.resource.data.createdAt == request.time;
     allow update, delete: if false;
   }
+  // MCI is visible ONLY to the existing administrator. No public or approved-user read.
+  match /mci_profiles/{id} {
+   function validMciProfile() {
+    let p = request.resource.data;
+    return id.matches('^MCI-[0-9]{3,8}$')
+     && p.keys().hasOnly(['payload','updated_at','updated_by'])
+     && p.keys().hasAll(['payload','updated_at','updated_by'])
+     && p.payload is string && p.payload.size() > 1 && p.payload.size() <= 24000
+     && p.updated_at == request.time && p.updated_by == request.auth.uid;
+   }
+   allow get, list: if administrator();
+   allow create, update: if administrator() && validMciProfile();
+   allow delete: if false;
+  }
   match /{document=**}{allow read,write: if false;}
  }
 }

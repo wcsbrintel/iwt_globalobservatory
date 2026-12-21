@@ -102,6 +102,18 @@ try {
  await test("other contributor cannot read author's status history",getDoc(doc(bob.firestore(),"submissions","alice-001","history","01")),false);
  await test("author cannot forge status history",setDoc(doc(alice.firestore(),"submissions","alice-001","history","02"),{status:"closed",note:"No",created_at:serverTimestamp(),actor_uid:"alice"}),false);
  await test("noninstitutional flagged admin cannot forge history",setDoc(doc(rogue.firestore(),"submissions","alice-001","history","03"),{status:"closed",note:"No",created_at:serverTimestamp(),actor_uid:"rogue"}),false);
+ // Administrator-only MCI; ordinary approved accounts cannot read or enumerate.
+ const mci={payload:JSON.stringify({id:"MCI-001",company:"Fictitious business"}),updated_at:serverTimestamp(),updated_by:"admin"};
+ await test("MCI administrator may create profile",setDoc(doc(admin.firestore(),"mci_profiles","MCI-001"),mci),true);
+ await test("MCI administrator can read profile",getDoc(doc(admin.firestore(),"mci_profiles","MCI-001")),true);
+ await test("MCI administrator can list profiles",getDocs(collection(admin.firestore(),"mci_profiles")),true);
+ await test("MCI approved nonadministrator denied direct read",getDoc(doc(alice.firestore(),"mci_profiles","MCI-001")),false);
+ await test("MCI approved nonadministrator denied list",getDocs(collection(alice.firestore(),"mci_profiles")),false);
+ await test("MCI anonymous denied read",getDoc(doc(anon.firestore(),"mci_profiles","MCI-001")),false);
+ await test("MCI unapproved denied read",getDoc(doc(pending.firestore(),"mci_profiles","MCI-001")),false);
+ await test("MCI accidental admin flag denied read",getDoc(doc(rogue.firestore(),"mci_profiles","MCI-001")),false);
+ await test("MCI nonadministrator denied write",setDoc(doc(alice.firestore(),"mci_profiles","MCI-002"),{...mci,updated_by:"alice"}),false);
+ await test("MCI administrator payload schema enforced",setDoc(doc(admin.firestore(),"mci_profiles","MCI-002"),{...mci,unexpected:true}),false);
  const owner=await getDoc(doc(alice.firestore(),"submissions","alice-001"));
  assert.equal(owner.data().status,"triage");
  console.log("All "+count+" Firestore security rule assertions passed.");
