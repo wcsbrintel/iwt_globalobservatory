@@ -1,0 +1,153 @@
+{
+  "id": "tgh-20231023-ar-santa-ana-iguanas-spiders",
+  "tgh_record_id": "TG-H-TF-20231023-AR-SANTAANA-IGUANAS-001",
+  "status": "VALIDATED",
+  "country": "Argentina",
+  "country_code": "AR",
+  "region": "Américas",
+  "event_date": "2023-10-23",
+  "event_end_date": null,
+  "event_date_precision": "day",
+  "publication_date": "2023-10-24",
+  "publication_date_precision": "day",
+  "date_role": "event_confirmed_publication_separate",
+  "coordinates": {
+    "lat": -27.36924,
+    "lon": -55.58167
+  },
+  "coordinate_precision": "locality_generalized",
+  "georeference_method": "documented_locality_reference",
+  "georeference_source": "https://www.geonames.org/3428455/santa-ana.html",
+  "georeference_reference": "https://www.geonames.org/3428455/santa-ana.html",
+  "is_exact_seizure_position": false,
+  "fauna_groups_aggregated": [
+    "Répteis",
+    "Invertebrados"
+  ],
+  "modal_primary": "Terrestre — transporte interprovincial",
+  "quantity_count": 19,
+  "quantity_kind": "animals",
+  "quantity_qualifier": "exact",
+  "quantity_by_group": {
+    "Répteis": 16,
+    "Invertebrados": 3
+  },
+  "quantity_unassigned": 0,
+  "aggregate_operation": false,
+  "exclude_from_totals": false,
+  "trafficking_evidence_level": "DIRECT_TRADE_OR_DOCUMENTED_IRREGULAR_TRANSPORT",
+  "route_audit_status": "DOCUMENTED_ROUTE_REGISTERED",
+  "source_label": "www.argentina.gob.ar",
+  "source_url": "https://www.argentina.gob.ar/node/405698",
+  "taxon_text": "Iguanas indet. (16); Araneae indet. (3)",
+  "localization_schema_version": 1,
+  "case_context_status": "PT_EN_ES_OSINT_REVIEWED",
+  "source_reconciliation_status": "TG_H_PUBLICATION_AUDIT_2026_12_24",
+  "ingestion_batch": "TG-H-2026-12-24-USER-PUBLICATION-APPROVED",
+  "image_url": null,
+  "image_source_url": null,
+  "image_status": "NOT_VALIDATED",
+  "species_conservation_review": {
+    "review_date": "2026-12-24",
+    "records": [
+      {
+        "id": "TG-H-TF-20231023-AR-SANTAANA-IGUANAS-001",
+        "taxon": "Iguanas indet.",
+        "quantity": "16",
+        "identification": "Identificação em nível de grupo",
+        "iucn": null,
+        "iucn_source": null,
+        "cites": null,
+        "cites_source": null,
+        "cms": null,
+        "cms_source": null,
+        "caveats": "Não assumir Iguana iguana. CMS não conclusivo nesta rodada; sem inferência de ausência."
+      },
+      {
+        "id": "TG-H-TF-20231023-AR-SANTAANA-IGUANAS-001",
+        "taxon": "Araneae indet.",
+        "quantity": "3",
+        "identification": "Grupo; espécie não confirmada",
+        "iucn": null,
+        "iucn_source": null,
+        "cites": null,
+        "cites_source": null,
+        "cms": null,
+        "cms_source": null,
+        "caveats": "Não assumir Theraphosidae ou gênero. CMS não conclusivo nesta rodada; sem inferência de ausência."
+      }
+    ],
+    "policy": "Only source-supported taxon identification and documented conservation statuses; conditional or unresolved classifications remain marked. No backdated listing without evidence."
+  },
+  "context_references": [
+    {
+      "id": "O",
+      "type": "case_source",
+      "label": "[O]",
+      "url": "https://www.argentina.gob.ar/node/405698"
+    },
+    {
+      "id": "O",
+      "type": "case_source",
+      "label": "[O]",
+      "url": "https://www.primeraedicion.com.ar/nota/100749192/incautaron-iguanas-y-aranas-exoticas-dentro-de-un-colectivo-de-pasajeros-sobre-la-ruta-12/"
+    },
+    {
+      "id": "I",
+      "type": "institutional_reference",
+      "label": "[I]",
+      "url": "https://programs.wcs.org/Portals/144/WCS_Estrategia_Regional_Trafico_Cono_Sur_2025-2030_ESP_pdf.pdf#page=11"
+    }
+  ],
+  "context_evidence_audit": {
+    "review_date": "2026-12-24",
+    "categories_present": [
+      "O",
+      "I"
+    ],
+    "no_forced_references": true,
+    "no_route_inference": true,
+    "trade_not_proven": false,
+    "source_case_notes": "Corredor ampliado; origem brasileira não validada; contagem por grupo preservada.",
+    "deduplication": "Date and locality compared with 1927 canonical entries, cases.json blob 22ce2bc096821f79b4a1735d07ca3aaa99f628c5 (2026-12-24)."
+  },
+  "quantity_alive": 19,
+  "reported_dispatch": "Puerto Iguazú (partida do ônibus; origem biológica desconhecida)",
+  "declared_destination": "Resistencia, Chaco (destino do ônibus)",
+  "title_pt": "Interceptação de iguanas e aranhas em ônibus interprovincial",
+  "location_label_pt": "Santa Ana — corredor de Puerto Iguazú",
+  "fauna_label_pt": "Répteis / Invertebrados",
+  "taxon_text_pt": "Iguanas indet. (16); Araneae indet. (3)",
+  "modal_label_pt": "Terrestre — transporte interprovincial",
+  "quantity_label_pt": "19 animais (16 iguanas, 3 aranhas)",
+  "quantity_note_pt": "Itinerário do ônibus, não origem de captura ou entrega comercial.",
+  "geographic_note_pt": "Referência generalizada da localidade documentada, não posição exata da apreensão.",
+  "card_text_pt": "Interceptação de iguanas e aranhas em ônibus interprovincial. Itinerário do ônibus, não origem de captura ou entrega comercial.",
+  "context_pt": "[O] Gendarmería interceptou 16 iguanas e três aranhas transportadas irregularmente em ônibus que seguia de Puerto Iguazú a Resistencia, no ponto de fiscalização de Santa Ana. A procedência amazônica/brasileira foi aventada, não confirmada. Itinerário do veículo não comprova origem biológica ou destino final de comércio. [I] A Estratégia Regional da WCS para o Cone Sul (2025–2030) inclui oferta, armazenamento e transporte irregulares no escopo do tráfico; contexto regional, sem estabelecer ligação com outros casos.",
+  "route_audit_note_pt": "Puerto Iguazú → Resistencia (itinerário do ônibus, interceptação em Santa Ana); Brasil relatado como hipótese",
+  "references_text_pt": "[O] https://www.argentina.gob.ar/node/405698 ; [O] https://www.primeraedicion.com.ar/nota/100749192/incautaron-iguanas-y-aranas-exoticas-dentro-de-un-colectivo-de-pasajeros-sobre-la-ruta-12/ ; [I] https://programs.wcs.org/Portals/144/WCS_Estrategia_Regional_Trafico_Cono_Sur_2025-2030_ESP_pdf.pdf#page=11",
+  "title_en": "Gendarmerie intercepts 16 iguanas and three spiders in an interprovincial bus",
+  "location_label_en": "Santa Ana, Misiones",
+  "fauna_label_en": "Reptiles / Invertebrates",
+  "taxon_text_en": "Unidentified iguanas (16); Araneae indet. (3)",
+  "modal_label_en": "Land — bus",
+  "quantity_label_en": "19 animals (16 iguanas, 3 spiders)",
+  "quantity_note_en": "Bus itinerary, not capture origin or commercial delivery.",
+  "geographic_note_en": "Generalized reference for documented locality, not exact seizure position.",
+  "card_text_en": "Gendarmerie intercepts 16 iguanas and three spiders in an interprovincial bus. Bus itinerary, not capture origin or commercial delivery.",
+  "context_en": "[O] Gendarmería intercepted 16 iguanas and three spiders transported irregularly on a bus from Puerto Iguazú to Resistencia, at Santa Ana. Amazonian/Brazilian provenance was suggested, not confirmed. The bus itinerary does not establish biological origin or final commercial destination. [I] WCS's Southern Cone Regional Strategy (2025–2030) addresses unlawful sale, storage and transport; regional context, not linkage to other cases.",
+  "route_audit_note_en": "Puerto Iguazú to Santa Ana, intercepted bus segment; Resistencia planned destination.",
+  "references_text_en": "[O] https://www.argentina.gob.ar/node/405698 ; [O] https://www.primeraedicion.com.ar/nota/100749192/incautaron-iguanas-y-aranas-exoticas-dentro-de-un-colectivo-de-pasajeros-sobre-la-ruta-12/ ; [I] https://programs.wcs.org/Portals/144/WCS_Estrategia_Regional_Trafico_Cono_Sur_2025-2030_ESP_pdf.pdf#page=11",
+  "title_es": "Gendarmería intercepta 16 iguanas y tres arañas en colectivo interprovincial",
+  "location_label_es": "Santa Ana, Misiones",
+  "fauna_label_es": "Reptiles / Invertebrados",
+  "taxon_text_es": "Iguanas indet. (16); Araneae indet. (3)",
+  "modal_label_es": "Terrestre — colectivo",
+  "quantity_label_es": "19 animales (16 iguanas, 3 arañas)",
+  "quantity_note_es": "Itinerario del colectivo, no origen de captura ni entrega comercial.",
+  "geographic_note_es": "Referencia generalizada de la localidad documentada, no posición exacta del decomiso.",
+  "card_text_es": "Gendarmería intercepta 16 iguanas y tres arañas en colectivo interprovincial. Itinerario del colectivo, no origen de captura ni entrega comercial.",
+  "context_es": "[O] Gendarmería interceptó 16 iguanas y tres arañas transportadas irregularmente en un colectivo de Puerto Iguazú a Resistencia, en Santa Ana. Se sugirió procedencia amazónica/brasileña, sin confirmación. El itinerario del vehículo no prueba origen biológico ni destino comercial final. [I] La Estrategia Regional de WCS para el Cono Sur (2025–2030) aborda oferta, almacenamiento y transporte irregulares; contexto regional, sin vincular otros casos.",
+  "route_audit_note_es": "Puerto Iguazú a Santa Ana, tramo del colectivo interceptado; Resistencia destino previsto.",
+  "references_text_es": "[O] https://www.argentina.gob.ar/node/405698 ; [O] https://www.primeraedicion.com.ar/nota/100749192/incautaron-iguanas-y-aranas-exoticas-dentro-de-un-colectivo-de-pasajeros-sobre-la-ruta-12/ ; [I] https://programs.wcs.org/Portals/144/WCS_Estrategia_Regional_Trafico_Cono_Sur_2025-2030_ESP_pdf.pdf#page=11"
+}

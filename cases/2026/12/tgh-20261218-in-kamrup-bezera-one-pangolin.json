@@ -1,0 +1,136 @@
+{
+  "id": "tgh-20261218-in-kamrup-bezera-one-pangolin",
+  "tgh_record_id": "TG-H-20261218-AS-IN-KAMRUP1PANGOLIM-001",
+  "status": "VALIDATED",
+  "country": "Índia",
+  "country_code": "IN",
+  "region": "Ásia",
+  "event_date": "2026-12-18",
+  "event_end_date": null,
+  "event_date_precision": "day",
+  "publication_date": "2026-12-19",
+  "publication_date_precision": "day",
+  "date_role": "event_confirmed_publication_separate",
+  "coordinates": {
+    "lat": 26.38942,
+    "lon": 91.80243
+  },
+  "coordinate_precision": "locality_generalized",
+  "georeference_method": "documented_locality_reference",
+  "georeference_source": "https://www.geonames.org/postal-codes/1409824",
+  "georeference_reference": "https://www.geonames.org/postal-codes/1409824",
+  "is_exact_seizure_position": false,
+  "fauna_groups_aggregated": [
+    "Mamíferos"
+  ],
+  "modal_primary": "Comércio ilegal — interceptação terrestre (transporte não caracterizado)",
+  "quantity_count": 1,
+  "quantity_kind": "animals",
+  "quantity_qualifier": "exact",
+  "quantity_by_group": {
+    "Mamíferos": 1
+  },
+  "quantity_unassigned": 0,
+  "aggregate_operation": false,
+  "exclude_from_totals": false,
+  "trafficking_evidence_level": "DIRECT_TRADE_OR_DOCUMENTED_IRREGULAR_TRANSPORT",
+  "route_audit_status": "NO_GEOGRAPHIC_ROUTE_DOCUMENTED",
+  "source_label": "www.indiatodayne.in",
+  "source_url": "https://www.indiatodayne.in//assam/story/assam-forest-officials-rescue-pangolin-in-kamrup-suspected-wildlife-trafficker-intercepted-1489605-2026-12-19",
+  "taxon_text": "Manidae indet. (pangolim)",
+  "localization_schema_version": 1,
+  "case_context_status": "PT_EN_ES_OSINT_REVIEWED",
+  "source_reconciliation_status": "TG_H_PUBLICATION_AUDIT_2026_12_24",
+  "ingestion_batch": "TG-H-2026-12-24-USER-PUBLICATION-APPROVED",
+  "image_url": null,
+  "image_source_url": null,
+  "image_status": "NOT_VALIDATED",
+  "species_conservation_review": {
+    "review_date": "2026-12-24",
+    "records": [
+      {
+        "id": "TG-H-20261218-AS-IN-KAMRUP1PANGOLIM-001",
+        "taxon": "Manidae indet.",
+        "quantity": "1",
+        "identification": "Família; espécie não confirmada",
+        "iucn": null,
+        "iucn_source": null,
+        "cites": "I — oito espécies viventes",
+        "cites_source": "https://cites.org/sites/default/files/eng/com/sc/74/E-SC74-73.pdf",
+        "cms": null,
+        "cms_source": null,
+        "caveats": "CITES abrange as oito espécies, IUCN/CMS espécie-específicos não atribuídos."
+      }
+    ],
+    "policy": "Only source-supported taxon identification and documented conservation statuses; conditional or unresolved classifications remain marked. No backdated listing without evidence."
+  },
+  "context_references": [
+    {
+      "id": "O",
+      "type": "case_source",
+      "label": "[O]",
+      "url": "https://www.indiatodayne.in//assam/story/assam-forest-officials-rescue-pangolin-in-kamrup-suspected-wildlife-trafficker-intercepted-1489605-2026-12-19"
+    },
+    {
+      "id": "O",
+      "type": "case_source",
+      "label": "[O]",
+      "url": "https://timesofindia.indiatimes.com/city/guwahati/rs-50-lakh-pangolin-sale-bid-foiled-1-arrested/articleshow/136903213.cms"
+    },
+    {
+      "id": "S",
+      "type": "scientific_reference",
+      "label": "[S]",
+      "url": "https://doi.org/10.3897/natureconservation.30.27379"
+    }
+  ],
+  "context_evidence_audit": {
+    "review_date": "2026-12-24",
+    "categories_present": [
+      "O",
+      "S"
+    ],
+    "no_forced_references": true,
+    "no_route_inference": true,
+    "trade_not_proven": false,
+    "source_case_notes": "Fonte principal atribui o relato ao ministro florestal; intenção internacional preliminar; não georreferenciar rota de tráfico sem origem e destino confirmados.",
+    "deduplication": "Date and locality compared with 1927 canonical entries, cases.json blob 22ce2bc096821f79b4a1735d07ca3aaa99f628c5 (2026-12-24)."
+  },
+  "quantity_alive": 1,
+  "title_pt": "Resgatado pangolim em investigação de comércio ilegal em Assam",
+  "location_label_pt": "Bezera, distrito de Kamrup",
+  "fauna_label_pt": "Mamíferos",
+  "taxon_text_pt": "Manidae indet. (pangolim)",
+  "modal_label_pt": "Comércio ilegal — interceptação terrestre (transporte não caracterizado)",
+  "quantity_label_pt": "1 pangolim vivo",
+  "quantity_note_pt": "Tentativa de venda atribuída ao suspeito; espécie e destino internacional não comprovados.",
+  "geographic_note_pt": "Referência generalizada da localidade documentada, não posição exata da apreensão.",
+  "card_text_pt": "Resgatado pangolim em investigação de comércio ilegal em Assam. Tentativa de venda atribuída ao suspeito; espécie e destino internacional não comprovados.",
+  "context_pt": "[O] Agentes florestais de Kamrup East resgataram um pangolim em Bezera em 18/12 e interceptaram um suspeito. Segundo o ministro florestal de Assam, informações preliminares indicam que buscava compradores internacionais antes de tentar vender o animal em Guwahati. Não se comprovou destino internacional. [S] Pesquisa de 2018 em Assam documenta comercialização de escamas por intermédio de compradores urbanos; não vincula a ocorrência a essas redes.",
+  "route_audit_note_pt": "Sem rota geográfica confirmada.",
+  "references_text_pt": "[O] https://www.indiatodayne.in//assam/story/assam-forest-officials-rescue-pangolin-in-kamrup-suspected-wildlife-trafficker-intercepted-1489605-2026-12-19 ; [O] https://timesofindia.indiatimes.com/city/guwahati/rs-50-lakh-pangolin-sale-bid-foiled-1-arrested/articleshow/136903213.cms ; [S] https://doi.org/10.3897/natureconservation.30.27379",
+  "title_en": "Forest officials rescue one pangolin in a suspected sale attempt in Kamrup",
+  "location_label_en": "Bezera, Kamrup district",
+  "fauna_label_en": "Mammals",
+  "taxon_text_en": "Manidae indet. (pangolin)",
+  "modal_label_en": "Suspected illegal sale — interception",
+  "quantity_label_en": "1 live pangolin",
+  "quantity_note_en": "Attempted sale attributed to suspect; species and international destination unconfirmed.",
+  "geographic_note_en": "Generalized reference for documented locality, not exact seizure position.",
+  "card_text_en": "Forest officials rescue one pangolin in a suspected sale attempt in Kamrup. Attempted sale attributed to suspect; species and international destination unconfirmed.",
+  "context_en": "[O] Kamrup East forest personnel rescued a pangolin in Bezera on 18 December and intercepted a suspect. According to Assam's forest minister, preliminary information suggests the suspect had looked for international buyers before trying to sell it in Guwahati. No international destination was established. [S] A 2018 Assam study documented scale trading through urban middlemen; it does not connect this incident with those networks.",
+  "route_audit_note_en": "No confirmed geographic route.",
+  "references_text_en": "[O] https://www.indiatodayne.in//assam/story/assam-forest-officials-rescue-pangolin-in-kamrup-suspected-wildlife-trafficker-intercepted-1489605-2026-12-19 ; [O] https://timesofindia.indiatimes.com/city/guwahati/rs-50-lakh-pangolin-sale-bid-foiled-1-arrested/articleshow/136903213.cms ; [S] https://doi.org/10.3897/natureconservation.30.27379",
+  "title_es": "Agentes forestales rescatan un pangolín en investigación de intento de venta en Kamrup",
+  "location_label_es": "Bezera, distrito de Kamrup",
+  "fauna_label_es": "Mamíferos",
+  "taxon_text_es": "Manidae indet. (pangolín)",
+  "modal_label_es": "Presunta venta ilegal — interceptación",
+  "quantity_label_es": "1 pangolín vivo",
+  "quantity_note_es": "Intento de venta atribuido al sospechoso; especie y destino internacional no confirmados.",
+  "geographic_note_es": "Referencia generalizada de la localidad documentada, no posición exacta del decomiso.",
+  "card_text_es": "Agentes forestales rescatan un pangolín en investigación de intento de venta en Kamrup. Intento de venta atribuido al sospechoso; especie y destino internacional no confirmados.",
+  "context_es": "[O] Agentes forestales de Kamrup East rescataron un pangolín en Bezera el 18/12 e interceptaron a un sospechoso. Según el ministro forestal de Assam, información preliminar indica que buscó compradores internacionales antes de intentar venderlo en Guwahati. No se confirmó un destino internacional. [S] Un estudio de 2018 en Assam documentó el comercio de escamas mediante intermediarios urbanos; no relaciona el caso con esas redes.",
+  "route_audit_note_es": "Sin ruta geográfica confirmada.",
+  "references_text_es": "[O] https://www.indiatodayne.in//assam/story/assam-forest-officials-rescue-pangolin-in-kamrup-suspected-wildlife-trafficker-intercepted-1489605-2026-12-19 ; [O] https://timesofindia.indiatimes.com/city/guwahati/rs-50-lakh-pangolin-sale-bid-foiled-1-arrested/articleshow/136903213.cms ; [S] https://doi.org/10.3897/natureconservation.30.27379"
+}

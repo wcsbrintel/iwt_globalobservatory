@@ -1,0 +1,142 @@
+{
+  "id": "tgh-20221220-ar-montecarlo-28-parakeets",
+  "tgh_record_id": "TG-H-TF-20221220-AR-MONTECARLO-COTORRAS-001",
+  "status": "VALIDATED",
+  "country": "Argentina",
+  "country_code": "AR",
+  "region": "Américas",
+  "event_date": "2022-12-20",
+  "event_end_date": null,
+  "event_date_precision": "inferred_day",
+  "publication_date": "2022-12-21",
+  "publication_date_precision": "day",
+  "date_role": "inferred_event_day_publication_separate",
+  "coordinates": {
+    "lat": -26.653,
+    "lon": -54.5419
+  },
+  "coordinate_precision": "locality_generalized",
+  "georeference_method": "documented_locality_reference",
+  "georeference_source": "https://wiki.openstreetmap.org/wiki/Montecarlo_%28Misiones%29",
+  "georeference_reference": "https://wiki.openstreetmap.org/wiki/Montecarlo_%28Misiones%29",
+  "is_exact_seizure_position": false,
+  "fauna_groups_aggregated": [
+    "Aves"
+  ],
+  "modal_primary": "Comércio presencial",
+  "quantity_count": 28,
+  "quantity_kind": "animals",
+  "quantity_qualifier": "exact",
+  "quantity_by_group": {
+    "Aves": 28
+  },
+  "quantity_unassigned": 0,
+  "aggregate_operation": false,
+  "exclude_from_totals": false,
+  "trafficking_evidence_level": "DIRECT_TRADE_OR_DOCUMENTED_IRREGULAR_TRANSPORT",
+  "route_audit_status": "NO_GEOGRAPHIC_ROUTE_DOCUMENTED",
+  "source_label": "www.stopenlinea.com.ar",
+  "source_url": "https://www.stopenlinea.com.ar/noticias/2022/12/21/72527-rescataron-aves-autoctonas-y-detuvieron-a-dos-personas",
+  "taxon_text": "cf. *Myiopsitta monachus* (nome vernacular)",
+  "localization_schema_version": 1,
+  "case_context_status": "PT_EN_ES_OSINT_REVIEWED",
+  "source_reconciliation_status": "TG_H_PUBLICATION_AUDIT_2026_12_24",
+  "ingestion_batch": "TG-H-2026-12-24-USER-PUBLICATION-APPROVED",
+  "image_url": null,
+  "image_source_url": null,
+  "image_status": "NOT_VALIDATED",
+  "species_conservation_review": {
+    "review_date": "2026-12-24",
+    "records": [
+      {
+        "id": "TG-H-TF-20221220-AR-MONTECARLO-COTORRAS-001",
+        "taxon": "Myiopsitta monachus",
+        "quantity": "28",
+        "identification": "Cotorra argentina / caturrita; identificação vernacular",
+        "iucn": "LC (fonte secundária; confirmar versão)",
+        "iucn_source": "https://www.vanaqua.org/explore/animals/monk-parakeet/",
+        "cites": "II",
+        "cites_source": "https://cites.org/sites/default/files/eng/resources/pub/checklist11/CITES_species_index.pdf#page=196",
+        "cms": null,
+        "cms_source": null,
+        "caveats": "Aplicação à espécie condicionada à confirmação taxonômica. CMS não conclusivo nesta rodada; sem inferência de ausência."
+      }
+    ],
+    "policy": "Only source-supported taxon identification and documented conservation statuses; conditional or unresolved classifications remain marked. No backdated listing without evidence."
+  },
+  "context_references": [
+    {
+      "id": "O",
+      "type": "case_source",
+      "label": "[O]",
+      "url": "https://www.stopenlinea.com.ar/noticias/2022/12/21/72527-rescataron-aves-autoctonas-y-detuvieron-a-dos-personas"
+    },
+    {
+      "id": "O",
+      "type": "case_source",
+      "label": "[O]",
+      "url": "https://www.primeraedicion.com.ar/nota/100663885/rescatan-cotorras-que-eran-ofrecidas-en-el-mercado-negro/"
+    },
+    {
+      "id": "O",
+      "type": "case_source",
+      "label": "[O]",
+      "url": "https://www.h2foz.com.br/fronteira/policia-argentina-resgata-passaros-que-seriam-traficados-na-fronteira/"
+    },
+    {
+      "id": "I",
+      "type": "institutional_reference",
+      "label": "[I]",
+      "url": "https://programs.wcs.org/Portals/144/WCS_Estrategia_Regional_Trafico_Cono_Sur_2025-2030_ESP_pdf.pdf#page=11"
+    }
+  ],
+  "context_evidence_audit": {
+    "review_date": "2026-12-24",
+    "categories_present": [
+      "O",
+      "I"
+    ],
+    "no_forced_references": true,
+    "no_route_inference": true,
+    "trade_not_proven": false,
+    "source_case_notes": "Data de terça-feira consistentemente inferida do artigo de 21/12; não confundir com republicação posterior.",
+    "deduplication": "Date and locality compared with 1927 canonical entries, cases.json blob 22ce2bc096821f79b4a1735d07ca3aaa99f628c5 (2026-12-24)."
+  },
+  "quantity_alive": 28,
+  "title_pt": "Resgate de 28 cotorras oferecidas à venda",
+  "location_label_pt": "Montecarlo",
+  "fauna_label_pt": "Aves",
+  "taxon_text_pt": "cf. *Myiopsitta monachus* (nome vernacular)",
+  "modal_label_pt": "Comércio presencial",
+  "quantity_label_pt": "28 aves vivas",
+  "quantity_note_pt": "Data inferida da terça-feira referida na publicação de 21/12; sem trânsito internacional comprovado.",
+  "geographic_note_pt": "Referência generalizada da localidade documentada, não posição exata da apreensão.",
+  "card_text_pt": "Resgate de 28 cotorras oferecidas à venda. Data inferida da terça-feira referida na publicação de 21/12; sem trânsito internacional comprovado.",
+  "context_pt": "[O] Polícia de Misiones recuperou 28 cotorras enjauladas oferecidas à venda em Montecarlo na terça-feira, 20/12. A imprensa local confirmou a oferta de aves autóctones. Município do corredor regional, sem prova de trânsito internacional. [I] A Estratégia Regional da WCS para o Cone Sul (2025–2030) inclui oferta, armazenamento e transporte irregulares no escopo do tráfico; contexto regional, sem estabelecer ligação com outros casos.",
+  "route_audit_note_pt": "Sem rota geográfica confirmada.",
+  "references_text_pt": "[O] https://www.stopenlinea.com.ar/noticias/2022/12/21/72527-rescataron-aves-autoctonas-y-detuvieron-a-dos-personas ; [O] https://www.primeraedicion.com.ar/nota/100663885/rescatan-cotorras-que-eran-ofrecidas-en-el-mercado-negro/ ; [O] https://www.h2foz.com.br/fronteira/policia-argentina-resgata-passaros-que-seriam-traficados-na-fronteira/ ; [I] https://programs.wcs.org/Portals/144/WCS_Estrategia_Regional_Trafico_Cono_Sur_2025-2030_ESP_pdf.pdf#page=11",
+  "title_en": "Police recover 28 parakeets offered for sale in Montecarlo",
+  "location_label_en": "Montecarlo, Misiones",
+  "fauna_label_en": "Birds",
+  "taxon_text_en": "cf. *Myiopsitta monachus* (vernacular name)",
+  "modal_label_en": "In-person trade",
+  "quantity_label_en": "28 live birds",
+  "quantity_note_en": "Day inferred from Tuesday in 21 December reporting; no international transit established.",
+  "geographic_note_en": "Generalized reference for documented locality, not exact seizure position.",
+  "card_text_en": "Police recover 28 parakeets offered for sale in Montecarlo. Day inferred from Tuesday in 21 December reporting; no international transit established.",
+  "context_en": "[O] Misiones Police recovered 28 caged monk parakeets offered for sale in Montecarlo on Tuesday, 20 December. Local reporting confirmed the sale offer. Regional corridor municipality; no evidence of international transit. [I] WCS's Southern Cone Regional Strategy (2025–2030) addresses unlawful sale, storage and transport; regional context, not linkage to other cases.",
+  "route_audit_note_en": "No confirmed geographic route.",
+  "references_text_en": "[O] https://www.stopenlinea.com.ar/noticias/2022/12/21/72527-rescataron-aves-autoctonas-y-detuvieron-a-dos-personas ; [O] https://www.primeraedicion.com.ar/nota/100663885/rescatan-cotorras-que-eran-ofrecidas-en-el-mercado-negro/ ; [O] https://www.h2foz.com.br/fronteira/policia-argentina-resgata-passaros-que-seriam-traficados-na-fronteira/ ; [I] https://programs.wcs.org/Portals/144/WCS_Estrategia_Regional_Trafico_Cono_Sur_2025-2030_ESP_pdf.pdf#page=11",
+  "title_es": "Policía rescata 28 cotorras ofrecidas a la venta en Montecarlo",
+  "location_label_es": "Montecarlo, Misiones",
+  "fauna_label_es": "Aves",
+  "taxon_text_es": "cf. *Myiopsitta monachus* (nombre vernáculo)",
+  "modal_label_es": "Comercio presencial",
+  "quantity_label_es": "28 aves vivas",
+  "quantity_note_es": "Día inferido del martes referido en la publicación del 21/12; sin tránsito internacional demostrado.",
+  "geographic_note_es": "Referencia generalizada de la localidad documentada, no posición exacta del decomiso.",
+  "card_text_es": "Policía rescata 28 cotorras ofrecidas a la venta en Montecarlo. Día inferido del martes referido en la publicación del 21/12; sin tránsito internacional demostrado.",
+  "context_es": "[O] La Policía de Misiones recuperó 28 cotorras enjauladas ofrecidas a la venta en Montecarlo el martes 20/12. La prensa local confirmó la oferta de aves autóctonas. Localidad del corredor regional, sin evidencia de tránsito internacional. [I] La Estrategia Regional de WCS para el Cono Sur (2025–2030) aborda oferta, almacenamiento y transporte irregulares; contexto regional, sin vincular otros casos.",
+  "route_audit_note_es": "Sin ruta geográfica confirmada.",
+  "references_text_es": "[O] https://www.stopenlinea.com.ar/noticias/2022/12/21/72527-rescataron-aves-autoctonas-y-detuvieron-a-dos-personas ; [O] https://www.primeraedicion.com.ar/nota/100663885/rescatan-cotorras-que-eran-ofrecidas-en-el-mercado-negro/ ; [O] https://www.h2foz.com.br/fronteira/policia-argentina-resgata-passaros-que-seriam-traficados-na-fronteira/ ; [I] https://programs.wcs.org/Portals/144/WCS_Estrategia_Regional_Trafico_Cono_Sur_2025-2030_ESP_pdf.pdf#page=11"
+}

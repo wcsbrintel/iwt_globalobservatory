@@ -1,0 +1,183 @@
+{
+  "id": "tgh-20251018-br-foz-iguacu-herpetos-24-reptiles",
+  "tgh_record_id": "TG-H-TF-20251018-BR-FOZ-HERPETOS24-001",
+  "status": "VALIDATED",
+  "country": "Brasil",
+  "country_code": "BR",
+  "region": "Américas",
+  "event_date": "2025-10-18",
+  "event_end_date": null,
+  "event_date_precision": "day",
+  "publication_date": "2025-10-20",
+  "publication_date_precision": "day",
+  "date_role": "event_confirmed_publication_separate",
+  "coordinates": {
+    "lat": -25.509,
+    "lon": -54.599
+  },
+  "coordinate_precision": "border_context_generalized",
+  "georeference_method": "documented_locality_reference",
+  "georeference_source": "https://github.com/wcsbrintel/iwt_globalobservatory/blob/main/cases.json",
+  "georeference_reference": "canonical bridge reference: 2026-08-14__foz-do-iguacu-pr-eight-birds",
+  "is_exact_seizure_position": false,
+  "fauna_groups_aggregated": [
+    "Répteis"
+  ],
+  "modal_primary": "Terrestre — travessia internacional",
+  "quantity_count": 24,
+  "quantity_kind": "animals",
+  "quantity_qualifier": "exact",
+  "quantity_by_group": {
+    "Répteis": 24
+  },
+  "quantity_unassigned": 0,
+  "aggregate_operation": false,
+  "exclude_from_totals": false,
+  "trafficking_evidence_level": "DIRECT_TRADE_OR_DOCUMENTED_IRREGULAR_TRANSPORT",
+  "route_audit_status": "DOCUMENTED_ROUTE_REGISTERED",
+  "source_label": "www.gov.br",
+  "source_url": "https://www.gov.br/pf/pt-br/assuntos/noticias/2026/12/pf-deflagra-operacao-de-combate-ao-trafico-internacional-de-animais-silvestres-e-exoticos",
+  "taxon_text": "10 geckos de crista, 12 crocodilianos, 1 sucuri, 1 píton; sem identificação pericial",
+  "localization_schema_version": 1,
+  "case_context_status": "PT_EN_ES_OSINT_REVIEWED",
+  "source_reconciliation_status": "TG_H_PUBLICATION_AUDIT_2026_12_24",
+  "ingestion_batch": "TG-H-2026-12-24-USER-PUBLICATION-APPROVED",
+  "image_url": null,
+  "image_source_url": null,
+  "image_status": "NOT_VALIDATED",
+  "species_conservation_review": {
+    "review_date": "2026-12-24",
+    "records": [
+      {
+        "id": "TG-H-TF-20251018-BR-FOZ-HERPETOS24-001",
+        "taxon": "Lagartixas-de-crista indet.",
+        "quantity": "10",
+        "identification": "Nome comum; espécie a confirmar",
+        "iucn": null,
+        "iucn_source": null,
+        "cites": null,
+        "cites_source": null,
+        "cms": null,
+        "cms_source": null,
+        "caveats": "Sem laudo pericial. CMS não conclusivo nesta rodada; sem inferência de ausência."
+      },
+      {
+        "id": "TG-H-TF-20251018-BR-FOZ-HERPETOS24-001",
+        "taxon": "Crocodylia indet.",
+        "quantity": "12",
+        "identification": "Jacarés; espécie não confirmada",
+        "iucn": null,
+        "iucn_source": null,
+        "cites": "I/II (grupo; apêndice específico depende identificação)",
+        "cites_source": "https://cites.org/eng/app/appendices.php?gtranslate=ru",
+        "cms": null,
+        "cms_source": null,
+        "caveats": "Não atribuir apêndice único a todos os jacarés. CMS não conclusivo nesta rodada; sem inferência de ausência."
+      },
+      {
+        "id": "TG-H-TF-20251018-BR-FOZ-HERPETOS24-001",
+        "taxon": "Eunectes sp. (sucuri)",
+        "quantity": "1",
+        "identification": "Nome comum; gênero indicativo; espécie não confirmada",
+        "iucn": null,
+        "iucn_source": null,
+        "cites": null,
+        "cites_source": null,
+        "cms": null,
+        "cms_source": null,
+        "caveats": "Não inferir espécie. CMS não conclusivo nesta rodada; sem inferência de ausência."
+      },
+      {
+        "id": "TG-H-TF-20251018-BR-FOZ-HERPETOS24-001",
+        "taxon": "Pythonidae indet.",
+        "quantity": "1",
+        "identification": "Píton; espécie não confirmada",
+        "iucn": null,
+        "iucn_source": null,
+        "cites": null,
+        "cites_source": null,
+        "cms": null,
+        "cms_source": null,
+        "caveats": "Não inferir espécie. CMS não conclusivo nesta rodada; sem inferência de ausência."
+      }
+    ],
+    "policy": "Only source-supported taxon identification and documented conservation statuses; conditional or unresolved classifications remain marked. No backdated listing without evidence."
+  },
+  "context_references": [
+    {
+      "id": "O",
+      "type": "case_source",
+      "label": "[O]",
+      "url": "https://www.gov.br/pf/pt-br/assuntos/noticias/2026/12/pf-deflagra-operacao-de-combate-ao-trafico-internacional-de-animais-silvestres-e-exoticos"
+    },
+    {
+      "id": "O",
+      "type": "case_source",
+      "label": "[O]",
+      "url": "https://www.abc.com.py/este/2025/10/20/incautan-anaconda-lagartos-y-yacares-durante-control-fronterizo-en-foz-de-yguazu/"
+    },
+    {
+      "id": "O",
+      "type": "case_source",
+      "label": "[O]",
+      "url": "https://www.canalrural.com.br/seguranca/video-jacares-cobras-e-lagartixas-sao-apreendidos-na-fronteira-entre-brasil-e-paraguai"
+    },
+    {
+      "id": "I",
+      "type": "institutional_reference",
+      "label": "[I]",
+      "url": "https://programs.wcs.org/Portals/144/WCS_Estrategia_Regional_Trafico_Cono_Sur_2025-2030_ESP_pdf.pdf#page=11"
+    }
+  ],
+  "context_evidence_audit": {
+    "review_date": "2026-12-24",
+    "categories_present": [
+      "O",
+      "I"
+    ],
+    "no_forced_references": true,
+    "no_route_inference": true,
+    "trade_not_proven": false,
+    "source_case_notes": "Vincular TG-H-AUDIT-20261215-AM-BR-PR-SP-HERPETOS-001; não duplicar em 2026. Sem identificação científica pericial por exemplar.",
+    "deduplication": "Date and locality compared with 1927 canonical entries, cases.json blob 22ce2bc096821f79b4a1735d07ca3aaa99f628c5 (2026-12-24)."
+  },
+  "quantity_alive": 24,
+  "reported_dispatch": "Paraguai (procedência relatada; extração desconhecida)",
+  "declared_destination": "São Paulo (destino declarado, não alcançado)",
+  "title_pt": "Apreensão de 24 répteis que originou a Operação Herpetos",
+  "location_label_pt": "Foz do Iguaçu — Ponte Internacional da Amizade",
+  "fauna_label_pt": "Répteis",
+  "taxon_text_pt": "10 geckos de crista, 12 crocodilianos, 1 sucuri, 1 píton; sem identificação pericial",
+  "modal_label_pt": "Terrestre — travessia internacional",
+  "quantity_label_pt": "24 répteis vivos",
+  "quantity_note_pt": "Apreensão de 2025; operação de 2026 não é novo lote.",
+  "geographic_note_pt": "Referência generalizada da localidade documentada, não posição exata da apreensão.",
+  "card_text_pt": "Apreensão de 24 répteis que originou a Operação Herpetos. Apreensão de 2025; operação de 2026 não é novo lote.",
+  "context_pt": "[O] A apreensão de 18/10/2025 na fronteira, com 24 répteis, originou a investigação Herpetos, conforme PF em 15/12/2026. O deslocamento a partir do Paraguai foi documentado; São Paulo foi indicado como destino. A operação posterior apreendeu evidências, não novo lote de fauna. A pessoa abordada declarou aquisição no Paraguai e intenção de revenda no Brasil. [I] A Estratégia Regional da WCS para o Cone Sul (2025–2030) inclui oferta, armazenamento e transporte irregulares no escopo do tráfico; contexto regional, sem estabelecer ligação com outros casos.",
+  "route_audit_note_pt": "Paraguai → Foz do Iguaçu (interceptação documentada); São Paulo, destino declarado",
+  "references_text_pt": "[O] https://www.gov.br/pf/pt-br/assuntos/noticias/2026/12/pf-deflagra-operacao-de-combate-ao-trafico-internacional-de-animais-silvestres-e-exoticos ; [O] https://www.abc.com.py/este/2025/10/20/incautan-anaconda-lagartos-y-yacares-durante-control-fronterizo-en-foz-de-yguazu/ ; [O] https://www.canalrural.com.br/seguranca/video-jacares-cobras-e-lagartixas-sao-apreendidos-na-fronteira-entre-brasil-e-paraguai ; [I] https://programs.wcs.org/Portals/144/WCS_Estrategia_Regional_Trafico_Cono_Sur_2025-2030_ESP_pdf.pdf#page=11",
+  "title_en": "Border seizure of 24 reptiles leads to Operation Herpetos",
+  "location_label_en": "Friendship International Bridge, Foz do Iguaçu",
+  "fauna_label_en": "Reptiles",
+  "taxon_text_en": "10 crested geckos, 12 crocodilians, 1 anaconda, 1 python; no specimen-level identification",
+  "modal_label_en": "Land — international crossing",
+  "quantity_label_en": "24 live reptiles",
+  "quantity_note_en": "2025 seizure; 2026 operation is not a new wildlife batch.",
+  "geographic_note_en": "Generalized reference for documented locality, not exact seizure position.",
+  "card_text_en": "Border seizure of 24 reptiles leads to Operation Herpetos. 2025 seizure; 2026 operation is not a new wildlife batch.",
+  "context_en": "[O] The 18 October 2025 border seizure of 24 reptiles led to the Herpetos investigation, as reported by Federal Police on 15 December 2026. Movement from Paraguay was documented; São Paulo was reported as the intended destination. The later operation seized evidence, not another wildlife batch. The person intercepted reported purchase in Paraguay and intended resale in Brazil. [I] WCS's Southern Cone Regional Strategy (2025–2030) addresses unlawful sale, storage and transport; regional context, not linkage to other cases.",
+  "route_audit_note_en": "Paraguayan side to Foz do Iguaçu, documented crossing; São Paulo intended, not reached.",
+  "references_text_en": "[O] https://www.gov.br/pf/pt-br/assuntos/noticias/2026/12/pf-deflagra-operacao-de-combate-ao-trafico-internacional-de-animais-silvestres-e-exoticos ; [O] https://www.abc.com.py/este/2025/10/20/incautan-anaconda-lagartos-y-yacares-durante-control-fronterizo-en-foz-de-yguazu/ ; [O] https://www.canalrural.com.br/seguranca/video-jacares-cobras-e-lagartixas-sao-apreendidos-na-fronteira-entre-brasil-e-paraguai ; [I] https://programs.wcs.org/Portals/144/WCS_Estrategia_Regional_Trafico_Cono_Sur_2025-2030_ESP_pdf.pdf#page=11",
+  "title_es": "Incautación fronteriza de 24 reptiles origina Operación Herpetos",
+  "location_label_es": "Puente Internacional de la Amistad, Foz do Iguaçu",
+  "fauna_label_es": "Reptiles",
+  "taxon_text_es": "10 geckos crestados, 12 crocodilianos, 1 anaconda, 1 pitón; sin identificación pericial",
+  "modal_label_es": "Terrestre — cruce internacional",
+  "quantity_label_es": "24 reptiles vivos",
+  "quantity_note_es": "Incautación de 2025; operación de 2026 no es otro lote.",
+  "geographic_note_es": "Referencia generalizada de la localidad documentada, no posición exacta del decomiso.",
+  "card_text_es": "Incautación fronteriza de 24 reptiles origina Operación Herpetos. Incautación de 2025; operación de 2026 no es otro lote.",
+  "context_es": "[O] La incautación fronteriza de 24 reptiles el 18/10/2025 originó la investigación Herpetos, según la PF el 15/12/2026. Se documentó el desplazamiento desde Paraguay; se indicó São Paulo como destino. La operación posterior incautó evidencias, no otro lote de fauna. La persona interceptada declaró compra en Paraguay e intención de reventa en Brasil. [I] La Estrategia Regional de WCS para el Cono Sur (2025–2030) aborda oferta, almacenamiento y transporte irregulares; contexto regional, sin vincular otros casos.",
+  "route_audit_note_es": "Lado paraguayo a Foz do Iguaçu, cruce documentado; São Paulo previsto, no alcanzado.",
+  "references_text_es": "[O] https://www.gov.br/pf/pt-br/assuntos/noticias/2026/12/pf-deflagra-operacao-de-combate-ao-trafico-internacional-de-animais-silvestres-e-exoticos ; [O] https://www.abc.com.py/este/2025/10/20/incautan-anaconda-lagartos-y-yacares-durante-control-fronterizo-en-foz-de-yguazu/ ; [O] https://www.canalrural.com.br/seguranca/video-jacares-cobras-e-lagartixas-sao-apreendidos-na-fronteira-entre-brasil-e-paraguai ; [I] https://programs.wcs.org/Portals/144/WCS_Estrategia_Regional_Trafico_Cono_Sur_2025-2030_ESP_pdf.pdf#page=11"
+}

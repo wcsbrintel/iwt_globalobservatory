@@ -1,0 +1,131 @@
+{
+  "id": "tgh-20261219-bo-cochabamba-18-armadillo-rattles",
+  "tgh_record_id": "TG-H-20261219-AM-BO-COCHABAMBA18MATRACAS-001",
+  "status": "VALIDATED",
+  "country": "Bolívia",
+  "country_code": "BO",
+  "region": "Américas",
+  "event_date": "2026-12-19",
+  "event_end_date": null,
+  "event_date_precision": "day",
+  "publication_date": "2026-12-19",
+  "publication_date_precision": "day",
+  "date_role": "event_confirmed_publication_separate",
+  "coordinates": {
+    "lat": -17.42083,
+    "lon": -66.17694
+  },
+  "coordinate_precision": "airport_reference",
+  "georeference_method": "documented_locality_reference",
+  "georeference_source": "https://en.wikipedia.org/wiki/Jorge_Wilstermann_International_Airport",
+  "georeference_reference": "https://en.wikipedia.org/wiki/Jorge_Wilstermann_International_Airport",
+  "is_exact_seizure_position": false,
+  "fauna_groups_aggregated": [
+    "Mamíferos"
+  ],
+  "modal_primary": "Aéreo — bagagem de passageiro",
+  "quantity_count": 18,
+  "quantity_kind": "wildlife_product_pieces",
+  "quantity_qualifier": "exact",
+  "quantity_by_group": {
+    "Mamíferos": 18
+  },
+  "quantity_unassigned": 0,
+  "aggregate_operation": false,
+  "exclude_from_totals": false,
+  "trafficking_evidence_level": "DIRECT_TRADE_OR_DOCUMENTED_IRREGULAR_TRANSPORT",
+  "route_audit_status": "DOCUMENTED_ROUTE_REGISTERED",
+  "source_label": "www.reduno.com.bo",
+  "source_url": "https://www.reduno.com.bo/noticias/intentaba-viajar-a-milan-con-18-matracas-de-quirquincho-fue-aprehendida-en-cochabamba-20261219204218",
+  "taxon_text": "Cingulata indet. (matracas de carapaça)",
+  "localization_schema_version": 1,
+  "case_context_status": "PT_EN_ES_OSINT_REVIEWED",
+  "source_reconciliation_status": "TG_H_PUBLICATION_AUDIT_2026_12_24",
+  "ingestion_batch": "TG-H-2026-12-24-USER-PUBLICATION-APPROVED",
+  "image_url": null,
+  "image_source_url": null,
+  "image_status": "NOT_VALIDATED",
+  "species_conservation_review": {
+    "review_date": "2026-12-24",
+    "records": [
+      {
+        "id": "TG-H-20261219-AM-BO-COCHABAMBA18MATRACAS-001",
+        "taxon": "Cingulata indet. (quirquincho)",
+        "quantity": "18",
+        "identification": "Nome vernacular; 18 peças, não animais",
+        "iucn": null,
+        "iucn_source": null,
+        "cites": null,
+        "cites_source": null,
+        "cms": null,
+        "cms_source": null,
+        "caveats": "Lei 1424/2022 menciona Chaetophractus nationi; não confirma espécie dos objetos. Não atribuir status específico até identificação."
+      }
+    ],
+    "policy": "Only source-supported taxon identification and documented conservation statuses; conditional or unresolved classifications remain marked. No backdated listing without evidence."
+  },
+  "context_references": [
+    {
+      "id": "O",
+      "type": "case_source",
+      "label": "[O]",
+      "url": "https://www.reduno.com.bo/noticias/intentaba-viajar-a-milan-con-18-matracas-de-quirquincho-fue-aprehendida-en-cochabamba-20261219204218"
+    },
+    {
+      "id": "O",
+      "type": "case_source",
+      "label": "[O]",
+      "url": "https://lapatria.bo/actualidad/seguridad/incautan-matracas-quirquincho-aeropuerto-cochabamba/"
+    }
+  ],
+  "context_evidence_audit": {
+    "review_date": "2026-12-24",
+    "categories_present": [
+      "O"
+    ],
+    "no_forced_references": true,
+    "no_route_inference": true,
+    "trade_not_proven": false,
+    "source_case_notes": "Fontes jornalísticas baseadas no relatório policial; confirmação taxonômica e origem dos derivados pendentes.",
+    "deduplication": "Date and locality compared with 1927 canonical entries, cases.json blob 22ce2bc096821f79b4a1735d07ca3aaa99f628c5 (2026-12-24)."
+  },
+  "quantity_pieces": 18,
+  "reported_dispatch": "Bolívia, Cochabamba (origem do deslocamento, não da extração)",
+  "declared_destination": "Itália, Milão",
+  "title_pt": "Apreendidas 18 matracas de tatu em tentativa de envio aéreo para Milão",
+  "location_label_pt": "Cochabamba, aeroporto internacional Jorge Wilstermann",
+  "fauna_label_pt": "Mamíferos",
+  "taxon_text_pt": "Cingulata indet. (matracas de carapaça)",
+  "modal_label_pt": "Aéreo — bagagem de passageiro",
+  "quantity_label_pt": "18 matracas",
+  "quantity_note_pt": "18 peças, não número de animais; destino pretendido.",
+  "geographic_note_pt": "Referência generalizada da localidade documentada, não posição exata da apreensão.",
+  "card_text_pt": "Apreendidas 18 matracas de tatu em tentativa de envio aéreo para Milão. 18 peças, não número de animais; destino pretendido.",
+  "context_pt": "[O] Em 19/12, a FELCDA apreendeu 18 matracas fabricadas com carapaças de quirquincho em bagagem no aeroporto de Cochabamba. A passageira pretendia viajar a Milão, Itália. O valor informado foi aproximadamente Bs 9.000; houve investigação por tráfico ilegal de fauna. [O] Origem de extração e escalas não informadas.",
+  "route_audit_note_pt": "Cochabamba (BO) → Milão (IT); destino pretendido explicitamente reportado; sem escalas confirmadas.",
+  "references_text_pt": "[O] https://www.reduno.com.bo/noticias/intentaba-viajar-a-milan-con-18-matracas-de-quirquincho-fue-aprehendida-en-cochabamba-20261219204218 ; [O] https://lapatria.bo/actualidad/seguridad/incautan-matracas-quirquincho-aeropuerto-cochabamba/",
+  "title_en": "Authorities seize 18 armadillo-shell rattles bound for Milan",
+  "location_label_en": "Jorge Wilstermann International Airport, Cochabamba",
+  "fauna_label_en": "Mammals",
+  "taxon_text_en": "Cingulata indet. (shell rattles)",
+  "modal_label_en": "Air — passenger baggage",
+  "quantity_label_en": "18 rattles",
+  "quantity_note_en": "18 objects, not number of animals; intended destination.",
+  "geographic_note_en": "Generalized reference for documented locality, not exact seizure position.",
+  "card_text_en": "Authorities seize 18 armadillo-shell rattles bound for Milan. 18 objects, not number of animals; intended destination.",
+  "context_en": "[O] On 19 December, FELCDA seized 18 rattles made from armadillo shells in passenger baggage at Cochabamba airport. The passenger intended to travel to Milan, Italy. The reported value was about BOB 9,000; an illegal wildlife trafficking investigation followed. [O] Extraction origin and connections were not reported.",
+  "route_audit_note_en": "Cochabamba to Milan, intended destination; arrival not confirmed.",
+  "references_text_en": "[O] https://www.reduno.com.bo/noticias/intentaba-viajar-a-milan-con-18-matracas-de-quirquincho-fue-aprehendida-en-cochabamba-20261219204218 ; [O] https://lapatria.bo/actualidad/seguridad/incautan-matracas-quirquincho-aeropuerto-cochabamba/",
+  "title_es": "Autoridades incautan 18 matracas de quirquincho con destino a Milán",
+  "location_label_es": "Aeropuerto Internacional Jorge Wilstermann, Cochabamba",
+  "fauna_label_es": "Mamíferos",
+  "taxon_text_es": "Cingulata indet. (matracas de caparazón)",
+  "modal_label_es": "Aéreo — equipaje de pasajera",
+  "quantity_label_es": "18 matracas",
+  "quantity_note_es": "18 piezas, no número de animales; destino previsto.",
+  "geographic_note_es": "Referencia generalizada de la localidad documentada, no posición exacta del decomiso.",
+  "card_text_es": "Autoridades incautan 18 matracas de quirquincho con destino a Milán. 18 piezas, no número de animales; destino previsto.",
+  "context_es": "[O] El 19/12, la FELCDA incautó 18 matracas elaboradas con caparazones de quirquincho en equipaje en el aeropuerto de Cochabamba. La pasajera pretendía viajar a Milán, Italia. El valor estimado fue de Bs 9.000; se investigó el tráfico ilegal de fauna. [O] No se informó el origen de extracción ni las escalas.",
+  "route_audit_note_es": "Cochabamba a Milán, destino previsto; sin llegada confirmada.",
+  "references_text_es": "[O] https://www.reduno.com.bo/noticias/intentaba-viajar-a-milan-con-18-matracas-de-quirquincho-fue-aprehendida-en-cochabamba-20261219204218 ; [O] https://lapatria.bo/actualidad/seguridad/incautan-matracas-quirquincho-aeropuerto-cochabamba/"
+}

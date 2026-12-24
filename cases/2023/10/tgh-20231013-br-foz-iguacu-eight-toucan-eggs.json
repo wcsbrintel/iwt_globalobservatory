@@ -1,0 +1,144 @@
+{
+  "id": "tgh-20231013-br-foz-iguacu-eight-toucan-eggs",
+  "tgh_record_id": "TG-H-TF-20231013-BR-FOZ-OVOS-TUCANO-001",
+  "status": "VALIDATED",
+  "country": "Brasil",
+  "country_code": "BR",
+  "region": "Américas",
+  "event_date": "2023-10-13",
+  "event_end_date": null,
+  "event_date_precision": "day",
+  "publication_date": "2023-10-18",
+  "publication_date_precision": "day",
+  "date_role": "event_confirmed_publication_separate",
+  "coordinates": {
+    "lat": -25.600278,
+    "lon": -54.485
+  },
+  "coordinate_precision": "airport_reference",
+  "georeference_method": "documented_locality_reference",
+  "georeference_source": "https://github.com/wcsbrintel/iwt_globalobservatory/blob/main/cases.json",
+  "georeference_reference": "canonical airport reference: tgh-20261105-001-federal-police-intercept-47-wild-bird",
+  "is_exact_seizure_position": false,
+  "fauna_groups_aggregated": [
+    "Aves"
+  ],
+  "modal_primary": "Aéreo — tentativa de embarque",
+  "quantity_count": 8,
+  "quantity_kind": "wildlife_items",
+  "quantity_qualifier": "exact",
+  "quantity_by_group": {
+    "Aves": 8
+  },
+  "quantity_unassigned": 0,
+  "aggregate_operation": false,
+  "exclude_from_totals": false,
+  "trafficking_evidence_level": "DIRECT_TRADE_OR_DOCUMENTED_IRREGULAR_TRANSPORT",
+  "route_audit_status": "DOCUMENTED_ROUTE_REGISTERED",
+  "source_label": "www.gov.br",
+  "source_url": "https://www.gov.br/pf/pt-br/assuntos/noticias/2023/10/pf-apreende-ovos-de-especie-nao-identificada-em-foz-do-iguacu",
+  "taxon_text": "*Ramphastos toco* (identificação posterior)",
+  "localization_schema_version": 1,
+  "case_context_status": "PT_EN_ES_OSINT_REVIEWED",
+  "source_reconciliation_status": "TG_H_PUBLICATION_AUDIT_2026_12_24",
+  "ingestion_batch": "TG-H-2026-12-24-USER-PUBLICATION-APPROVED",
+  "image_url": null,
+  "image_source_url": null,
+  "image_status": "NOT_VALIDATED",
+  "species_conservation_review": {
+    "review_date": "2026-12-24",
+    "records": [
+      {
+        "id": "TG-H-TF-20231013-BR-FOZ-OVOS-TUCANO-001",
+        "taxon": "Ramphastos toco",
+        "quantity": "8 ovos",
+        "identification": "Identificação posterior como tucano-toco",
+        "iucn": "LC; avaliação 2025",
+        "iucn_source": "https://datazone.birdlife.org/species/factsheet/toco-toucan-ramphastos-toco",
+        "cites": "II",
+        "cites_source": "https://cites.org/esp/gallery/species/bird/toco_toucan.html",
+        "cms": null,
+        "cms_source": null,
+        "caveats": "7 intactos + 1 quebrado; seis eclosões não são itens adicionais. CMS não conclusivo nesta rodada; sem inferência de ausência."
+      }
+    ],
+    "policy": "Only source-supported taxon identification and documented conservation statuses; conditional or unresolved classifications remain marked. No backdated listing without evidence."
+  },
+  "context_references": [
+    {
+      "id": "O",
+      "type": "case_source",
+      "label": "[O]",
+      "url": "https://www.gov.br/pf/pt-br/assuntos/noticias/2023/10/pf-apreende-ovos-de-especie-nao-identificada-em-foz-do-iguacu"
+    },
+    {
+      "id": "O",
+      "type": "case_source",
+      "label": "[O]",
+      "url": "https://www.h2foz.com.br/meio-ambiente/apreensao-ovos-tucano-aeroporto-foz-do-iguacu/"
+    },
+    {
+      "id": "O",
+      "type": "case_source",
+      "label": "[O]",
+      "url": "https://foz.portaldacidade.com/noticias/policial/justica-marca-audiencia-de-mulher-flagrada-no-aeroporto-com-ovos-de-tucano-no-sutia-4426"
+    },
+    {
+      "id": "I",
+      "type": "institutional_reference",
+      "label": "[I]",
+      "url": "https://programs.wcs.org/Portals/144/WCS_Estrategia_Regional_Trafico_Cono_Sur_2025-2030_ESP_pdf.pdf#page=11"
+    }
+  ],
+  "context_evidence_audit": {
+    "review_date": "2026-12-24",
+    "categories_present": [
+      "O",
+      "I"
+    ],
+    "no_forced_references": true,
+    "no_route_inference": true,
+    "trade_not_proven": false,
+    "source_case_notes": "7 intactos + 1 quebrado; não contar filhotes adicionais nem notícia judicial de 2026.",
+    "deduplication": "Date and locality compared with 1927 canonical entries, cases.json blob 22ce2bc096821f79b4a1735d07ca3aaa99f628c5 (2026-12-24)."
+  },
+  "quantity_eggs": 8,
+  "reported_dispatch": "Ciudad del Este (compra alegada na denúncia; origem biológica não demonstrada)",
+  "declared_destination": "Assunção, Paraguai (voo pretendido)",
+  "title_pt": "Ovos de tucano-toco interceptados antes de voo internacional",
+  "location_label_pt": "Aeroporto Internacional de Foz do Iguaçu",
+  "fauna_label_pt": "Aves",
+  "taxon_text_pt": "*Ramphastos toco* (identificação posterior)",
+  "modal_label_pt": "Aéreo — tentativa de embarque",
+  "quantity_label_pt": "8 ovos (7 intactos, 1 quebrado)",
+  "quantity_note_pt": "Ovos, não animais adicionais; eclosões e sobrevivência posteriores não somadas.",
+  "geographic_note_pt": "Referência generalizada da localidade documentada, não posição exata da apreensão.",
+  "card_text_pt": "Ovos de tucano-toco interceptados antes de voo internacional. Ovos, não animais adicionais; eclosões e sobrevivência posteriores não somadas.",
+  "context_pt": "[O] PF interceptou ovos de ave no aeroporto em 13/10 antes de voo para Assunção. A cifra inicial de sete excluía um ovo quebrado; cobertura contemporânea e judicial posterior contabiliza oito, identificados como tucano-toco. Seis eclodiram e cinco sobreviveram, sem constituir nova ocorrência. Segundo denúncia, aquisição em Ciudad del Este; alegação não comprova origem da fauna. [I] A Estratégia Regional da WCS para o Cone Sul (2025–2030) inclui oferta, armazenamento e transporte irregulares no escopo do tráfico; contexto regional, sem estabelecer ligação com outros casos.",
+  "route_audit_note_pt": "Foz do Iguaçu → Assunção, itinerário pretendido; aquisição em CDE alegada, não confirmada",
+  "references_text_pt": "[O] https://www.gov.br/pf/pt-br/assuntos/noticias/2023/10/pf-apreende-ovos-de-especie-nao-identificada-em-foz-do-iguacu ; [O] https://www.h2foz.com.br/meio-ambiente/apreensao-ovos-tucano-aeroporto-foz-do-iguacu/ ; [O] https://foz.portaldacidade.com/noticias/policial/justica-marca-audiencia-de-mulher-flagrada-no-aeroporto-com-ovos-de-tucano-no-sutia-4426 ; [I] https://programs.wcs.org/Portals/144/WCS_Estrategia_Regional_Trafico_Cono_Sur_2025-2030_ESP_pdf.pdf#page=11",
+  "title_en": "Federal Police intercept eight toucan eggs before intended international flight",
+  "location_label_en": "Foz do Iguaçu International Airport",
+  "fauna_label_en": "Birds",
+  "taxon_text_en": "*Ramphastos toco* (later identification)",
+  "modal_label_en": "Air — attempted boarding",
+  "quantity_label_en": "8 eggs (7 intact, 1 broken)",
+  "quantity_note_en": "Eggs, not additional animals; later hatchings and survival are not added.",
+  "geographic_note_en": "Generalized reference for documented locality, not exact seizure position.",
+  "card_text_en": "Federal Police intercept eight toucan eggs before intended international flight. Eggs, not additional animals; later hatchings and survival are not added.",
+  "context_en": "[O] Federal Police intercepted bird eggs at the airport on 13 October before an Asunción flight. The initial seven excluded one broken egg; contemporary and later court reporting counted eight, subsequently identified as toco toucan eggs. Six hatched and five survived, not a new occurrence. An allegation of acquisition in Ciudad del Este does not establish biological origin. [I] WCS's Southern Cone Regional Strategy (2025–2030) addresses unlawful sale, storage and transport; regional context, not linkage to other cases.",
+  "route_audit_note_en": "Foz do Iguaçu to Asunción, intended flight; acquisition in Ciudad del Este alleged.",
+  "references_text_en": "[O] https://www.gov.br/pf/pt-br/assuntos/noticias/2023/10/pf-apreende-ovos-de-especie-nao-identificada-em-foz-do-iguacu ; [O] https://www.h2foz.com.br/meio-ambiente/apreensao-ovos-tucano-aeroporto-foz-do-iguacu/ ; [O] https://foz.portaldacidade.com/noticias/policial/justica-marca-audiencia-de-mulher-flagrada-no-aeroporto-com-ovos-de-tucano-no-sutia-4426 ; [I] https://programs.wcs.org/Portals/144/WCS_Estrategia_Regional_Trafico_Cono_Sur_2025-2030_ESP_pdf.pdf#page=11",
+  "title_es": "Policía Federal intercepta ocho huevos de tucán antes de vuelo internacional previsto",
+  "location_label_es": "Aeropuerto Internacional de Foz do Iguaçu",
+  "fauna_label_es": "Aves",
+  "taxon_text_es": "*Ramphastos toco* (identificación posterior)",
+  "modal_label_es": "Aéreo — intento de embarque",
+  "quantity_label_es": "8 huevos (7 intactos, 1 roto)",
+  "quantity_note_es": "Huevos, no animales adicionales; no sumar eclosiones o supervivencia posteriores.",
+  "geographic_note_es": "Referencia generalizada de la localidad documentada, no posición exacta del decomiso.",
+  "card_text_es": "Policía Federal intercepta ocho huevos de tucán antes de vuelo internacional previsto. Huevos, no animales adicionales; no sumar eclosiones o supervivencia posteriores.",
+  "context_es": "[O] La PF interceptó huevos de ave en el aeropuerto el 13/10 antes de un vuelo a Asunción. El recuento inicial de siete excluía un huevo roto; cobertura contemporánea y judicial posterior contabilizó ocho, identificados como tucán toco. Seis eclosionaron y cinco sobrevivieron, sin constituir otro hecho. La compra en Ciudad del Este alegada en la denuncia no prueba origen biológico. [I] La Estrategia Regional de WCS para el Cono Sur (2025–2030) aborda oferta, almacenamiento y transporte irregulares; contexto regional, sin vincular otros casos.",
+  "route_audit_note_es": "Foz do Iguaçu a Asunción, vuelo previsto; adquisición en Ciudad del Este alegada.",
+  "references_text_es": "[O] https://www.gov.br/pf/pt-br/assuntos/noticias/2023/10/pf-apreende-ovos-de-especie-nao-identificada-em-foz-do-iguacu ; [O] https://www.h2foz.com.br/meio-ambiente/apreensao-ovos-tucano-aeroporto-foz-do-iguacu/ ; [O] https://foz.portaldacidade.com/noticias/policial/justica-marca-audiencia-de-mulher-flagrada-no-aeroporto-com-ovos-de-tucano-no-sutia-4426 ; [I] https://programs.wcs.org/Portals/144/WCS_Estrategia_Regional_Trafico_Cono_Sur_2025-2030_ESP_pdf.pdf#page=11"
+}

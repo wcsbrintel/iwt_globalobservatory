@@ -1,0 +1,143 @@
+{
+  "id": "tgh-20261216-in-bengaluru-27-antlers",
+  "tgh_record_id": "TG-H-20261216-AS-IN-KA-BENGALURU27ANTLERS-001",
+  "status": "VALIDATED",
+  "country": "Índia",
+  "country_code": "IN",
+  "region": "Ásia",
+  "event_date": "2026-12-16",
+  "event_end_date": null,
+  "event_date_precision": "day_reported",
+  "publication_date": "2026-12-22",
+  "publication_date_precision": "day",
+  "date_role": "event_confirmed_publication_separate",
+  "coordinates": {
+    "lat": 12.95814,
+    "lon": 77.51876
+  },
+  "coordinate_precision": "locality_generalized",
+  "georeference_method": "documented_locality_reference",
+  "georeference_source": "https://en.wikipedia.org/wiki/Nagarbhavi",
+  "georeference_reference": "https://en.wikipedia.org/wiki/Nagarbhavi",
+  "is_exact_seizure_position": false,
+  "fauna_groups_aggregated": [
+    "Mamíferos"
+  ],
+  "modal_primary": "Terrestre — transporte relatado; modo preciso desconhecido",
+  "quantity_count": 27,
+  "quantity_kind": "wildlife_product_pieces",
+  "quantity_qualifier": "exact",
+  "quantity_by_group": {
+    "Mamíferos": 27
+  },
+  "quantity_unassigned": 0,
+  "aggregate_operation": false,
+  "exclude_from_totals": false,
+  "trafficking_evidence_level": "DIRECT_TRADE_OR_DOCUMENTED_IRREGULAR_TRANSPORT",
+  "route_audit_status": "DOCUMENTED_ROUTE_REGISTERED",
+  "source_label": "timesofindia.indiatimes.com",
+  "source_url": "https://timesofindia.indiatimes.com/city/bengaluru/2-men-arrested-27-deer-antlers-seized-in-wildlife-raid/articleshow/136960333.cms",
+  "taxon_text": "Cervidae indet. (galhadas)",
+  "localization_schema_version": 1,
+  "case_context_status": "PT_EN_ES_OSINT_REVIEWED",
+  "source_reconciliation_status": "TG_H_PUBLICATION_AUDIT_2026_12_24",
+  "ingestion_batch": "TG-H-2026-12-24-USER-PUBLICATION-APPROVED",
+  "image_url": null,
+  "image_source_url": null,
+  "image_status": "NOT_VALIDATED",
+  "species_conservation_review": {
+    "review_date": "2026-12-24",
+    "records": [
+      {
+        "id": "TG-H-20261216-AS-IN-KA-BENGALURU27ANTLERS-001",
+        "taxon": "Cervidae indet.",
+        "quantity": "27",
+        "identification": "Família; derivados: 24 galhadas separadas + 3 associadas a crânios",
+        "iucn": null,
+        "iucn_source": null,
+        "cites": null,
+        "cites_source": null,
+        "cms": null,
+        "cms_source": null,
+        "caveats": "Não atribuir categoria de espécie nem converter peças em número de cervídeos."
+      }
+    ],
+    "policy": "Only source-supported taxon identification and documented conservation statuses; conditional or unresolved classifications remain marked. No backdated listing without evidence."
+  },
+  "context_references": [
+    {
+      "id": "O",
+      "type": "case_source",
+      "label": "[O]",
+      "url": "https://timesofindia.indiatimes.com/city/bengaluru/2-men-arrested-27-deer-antlers-seized-in-wildlife-raid/articleshow/136960333.cms"
+    },
+    {
+      "id": "O",
+      "type": "case_source",
+      "label": "[O]",
+      "url": "https://theprint.in/india/bengaluru-police-seize-27-deer-antlers-worth-rs-80-85-lakh-two-arrested/3133686/?amp="
+    },
+    {
+      "id": "O",
+      "type": "case_source",
+      "label": "[O]",
+      "url": "https://tv9kannada.com/karnataka/bengaluru-wildlife-raid-two-arrested-27-deer-antlers-seized-worth-rs-85-lakh-1276352.html"
+    },
+    {
+      "id": "O",
+      "type": "case_source",
+      "label": "[O]",
+      "url": "https://www.siasat.com/two-chikkamagaluru-men-held-with-27-deer-antlers-in-bengaluru-3606449/"
+    }
+  ],
+  "context_evidence_audit": {
+    "review_date": "2026-12-24",
+    "categories_present": [
+      "O"
+    ],
+    "no_forced_references": true,
+    "no_route_inference": true,
+    "trade_not_proven": false,
+    "source_case_notes": "Data 16/12 respaldada por TOI e data de registro PTI, divergência de Siasat assinalada. 27 derivados, não converter em animais. Origem/destino conforme depoimento atribuído, sem inferir trajeto exato.",
+    "deduplication": "Date and locality compared with 1927 canonical entries, cases.json blob 22ce2bc096821f79b4a1735d07ca3aaa99f628c5 (2026-12-24)."
+  },
+  "quantity_pieces": 27,
+  "reported_dispatch": "Floresta em Chikkamagaluru, segundo relato dos suspeitos",
+  "declared_destination": "Bengaluru — venda pretendida",
+  "title_pt": "Polícia apreende 27 galhadas de cervídeos em investigação de tentativa de venda em Bengaluru",
+  "location_label_pt": "Nagarabhavi, Bengaluru",
+  "fauna_label_pt": "Mamíferos",
+  "taxon_text_pt": "Cervidae indet. (galhadas)",
+  "modal_label_pt": "Terrestre — transporte relatado; modo preciso desconhecido",
+  "quantity_label_pt": "27 galhadas (24 separadas, 3 com crânio)",
+  "quantity_note_pt": "Peças, não indivíduos. Data divergente; 16/12 segundo registro policial referido.",
+  "geographic_note_pt": "Referência generalizada da localidade documentada, não posição exata da apreensão.",
+  "card_text_pt": "Polícia apreende 27 galhadas de cervídeos em investigação de tentativa de venda em Bengaluru. Peças, não indivíduos. Data divergente; 16/12 segundo registro policial referido.",
+  "context_pt": "[O] A polícia de Bengaluru informou que dois suspeitos foram detidos em Nagarabhavi em 16/12 com 27 galhadas de cervídeos (24 separadas e três associadas a crânios). Segundo relato policial, os suspeitos disseram ter coletado o material em floresta de Chikkamagaluru e levado a Bengaluru para venda; aparelhos associados ao contato com potenciais compradores também foram apreendidos. Não há comprovação de transação consumada ou número de animais. Publicações de 22–23/12 divergem quanto ao dia da detenção; registro policial de 16/12 dá suporte à data adotada. Espécie não informada.",
+  "route_audit_note_pt": "Chikkamagaluru → Bengaluru (deslocamento relatado à polícia; não verificado de modo independente; sem estrada/escala inferida)",
+  "references_text_pt": "[O] https://timesofindia.indiatimes.com/city/bengaluru/2-men-arrested-27-deer-antlers-seized-in-wildlife-raid/articleshow/136960333.cms ; [O] https://theprint.in/india/bengaluru-police-seize-27-deer-antlers-worth-rs-80-85-lakh-two-arrested/3133686/?amp= ; [O] https://tv9kannada.com/karnataka/bengaluru-wildlife-raid-two-arrested-27-deer-antlers-seized-worth-rs-85-lakh-1276352.html ; [O] https://www.siasat.com/two-chikkamagaluru-men-held-with-27-deer-antlers-in-bengaluru-3606449/",
+  "title_en": "Police seize 27 deer antlers in Bengaluru sale investigation",
+  "location_label_en": "Nagarabhavi, Bengaluru",
+  "fauna_label_en": "Mammals",
+  "taxon_text_en": "Cervidae indet. (antlers)",
+  "modal_label_en": "Land — reported transport",
+  "quantity_label_en": "27 antlers (24 separate, 3 with skull)",
+  "quantity_note_en": "Pieces, not animals. Date differs among reports; 16 December per reported police record.",
+  "geographic_note_en": "Generalized reference for documented locality, not exact seizure position.",
+  "card_text_en": "Police seize 27 deer antlers in Bengaluru sale investigation. Pieces, not animals. Date differs among reports; 16 December per reported police record.",
+  "context_en": "[O] Bengaluru police reported that two suspects were detained in Nagarabhavi on 16 December with 27 deer antlers (24 separate and three associated with skulls). Police said the suspects reported collecting the material in a Chikkamagaluru forest and bringing it to Bengaluru for sale; devices associated with contacting potential buyers were also seized. No completed transaction or number of animals was established. Reports published on 22–23 December differ on the detention date; the 16 December case registration supports the adopted date. Species not disclosed.",
+  "route_audit_note_en": "Chikkamagaluru to Bengaluru, movement attributed to suspects; exact forest and roads unknown.",
+  "references_text_en": "[O] https://timesofindia.indiatimes.com/city/bengaluru/2-men-arrested-27-deer-antlers-seized-in-wildlife-raid/articleshow/136960333.cms ; [O] https://theprint.in/india/bengaluru-police-seize-27-deer-antlers-worth-rs-80-85-lakh-two-arrested/3133686/?amp= ; [O] https://tv9kannada.com/karnataka/bengaluru-wildlife-raid-two-arrested-27-deer-antlers-seized-worth-rs-85-lakh-1276352.html ; [O] https://www.siasat.com/two-chikkamagaluru-men-held-with-27-deer-antlers-in-bengaluru-3606449/",
+  "title_es": "Policía decomisa 27 astas de cérvidos en investigación de venta en Bengaluru",
+  "location_label_es": "Nagarabhavi, Bengaluru",
+  "fauna_label_es": "Mamíferos",
+  "taxon_text_es": "Cervidae indet. (astas)",
+  "modal_label_es": "Terrestre — transporte relatado",
+  "quantity_label_es": "27 astas (24 separadas, 3 con cráneo)",
+  "quantity_note_es": "Piezas, no individuos. Fecha divergente; 16/12 según registro policial referido.",
+  "geographic_note_es": "Referencia generalizada de la localidad documentada, no posición exacta del decomiso.",
+  "card_text_es": "Policía decomisa 27 astas de cérvidos en investigación de venta en Bengaluru. Piezas, no individuos. Fecha divergente; 16/12 según registro policial referido.",
+  "context_es": "[O] La policía de Bengaluru informó que dos sospechosos fueron detenidos en Nagarabhavi el 16/12 con 27 astas de cérvidos (24 separadas y tres asociadas a cráneos). Según la policía, declararon haber recolectado el material en un bosque de Chikkamagaluru y llevado a Bengaluru para venderlo; también se incautaron dispositivos asociados al contacto con posibles compradores. No se comprobó transacción consumada ni número de animales. Noticias del 22–23/12 discrepan sobre la fecha; el registro del caso del 16/12 respalda la fecha adoptada. Especie no informada.",
+  "route_audit_note_es": "Chikkamagaluru a Bengaluru, desplazamiento atribuido a sospechosos; bosque y vías desconocidos.",
+  "references_text_es": "[O] https://timesofindia.indiatimes.com/city/bengaluru/2-men-arrested-27-deer-antlers-seized-in-wildlife-raid/articleshow/136960333.cms ; [O] https://theprint.in/india/bengaluru-police-seize-27-deer-antlers-worth-rs-80-85-lakh-two-arrested/3133686/?amp= ; [O] https://tv9kannada.com/karnataka/bengaluru-wildlife-raid-two-arrested-27-deer-antlers-seized-worth-rs-85-lakh-1276352.html ; [O] https://www.siasat.com/two-chikkamagaluru-men-held-with-27-deer-antlers-in-bengaluru-3606449/"
+}

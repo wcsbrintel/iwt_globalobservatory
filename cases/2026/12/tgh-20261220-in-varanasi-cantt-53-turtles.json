@@ -1,0 +1,141 @@
+{
+  "id": "tgh-20261220-in-varanasi-cantt-53-turtles",
+  "tgh_record_id": "TG-H-20261220-AS-IN-UP-VARANASI53TURTLES-001",
+  "status": "VALIDATED",
+  "country": "Índia",
+  "country_code": "IN",
+  "region": "Ásia",
+  "event_date": "2026-12-20",
+  "event_end_date": null,
+  "event_date_precision": "day",
+  "publication_date": "2026-12-20",
+  "publication_date_precision": "day",
+  "date_role": "event_confirmed_publication_separate",
+  "coordinates": {
+    "lat": 25.32694,
+    "lon": 82.98639
+  },
+  "coordinate_precision": "locality_generalized",
+  "georeference_method": "documented_locality_reference",
+  "georeference_source": "https://en.wikipedia.org/wiki/Varanasi_Junction_railway_station",
+  "georeference_reference": "https://en.wikipedia.org/wiki/Varanasi_Junction_railway_station",
+  "is_exact_seizure_position": false,
+  "fauna_groups_aggregated": [
+    "Répteis"
+  ],
+  "modal_primary": "Ferroviário — apreensão em estação; embarque não comprovado",
+  "quantity_count": 53,
+  "quantity_kind": "animals",
+  "quantity_qualifier": "exact",
+  "quantity_by_group": {
+    "Répteis": 53
+  },
+  "quantity_unassigned": 0,
+  "aggregate_operation": false,
+  "exclude_from_totals": false,
+  "trafficking_evidence_level": "DIRECT_TRADE_OR_DOCUMENTED_IRREGULAR_TRANSPORT",
+  "route_audit_status": "NO_GEOGRAPHIC_ROUTE_DOCUMENTED",
+  "source_label": "jansandeshtimes.in",
+  "source_url": "https://jansandeshtimes.in/varanasi-53-turtles-recovered-at-cantt-station/",
+  "taxon_text": "cf. *Nilssonia gangetica* (identificação não pericial)",
+  "localization_schema_version": 1,
+  "case_context_status": "PT_EN_ES_OSINT_REVIEWED",
+  "source_reconciliation_status": "TG_H_PUBLICATION_AUDIT_2026_12_24",
+  "ingestion_batch": "TG-H-2026-12-24-USER-PUBLICATION-APPROVED",
+  "image_url": null,
+  "image_source_url": null,
+  "image_status": "NOT_VALIDATED",
+  "species_conservation_review": {
+    "review_date": "2026-12-24",
+    "records": [
+      {
+        "id": "TG-H-20261220-AS-IN-UP-VARANASI53TURTLES-001",
+        "taxon": "Nilssonia gangetica (cf.)",
+        "quantity": "53",
+        "identification": "Nome comum compatível; identificação individual pendente.",
+        "iucn": "EN (condicional)",
+        "iucn_source": "https://iucn-tftsg.org/cbftt/species-accounts/nilssonia-gangetica-138/",
+        "cites": "I (condicional)",
+        "cites_source": "https://v1.wii.gov.in/nmcg/priority-species/reptiles/ganges-soft-shell-turtle",
+        "cms": null,
+        "cms_source": null,
+        "caveats": "Status das espécies de referência, não comprovação da identificação do lote."
+      }
+    ],
+    "policy": "Only source-supported taxon identification and documented conservation statuses; conditional or unresolved classifications remain marked. No backdated listing without evidence."
+  },
+  "context_references": [
+    {
+      "id": "O",
+      "type": "case_source",
+      "label": "[O]",
+      "url": "https://jansandeshtimes.in/varanasi-53-turtles-recovered-at-cantt-station/"
+    },
+    {
+      "id": "O",
+      "type": "case_source",
+      "label": "[O]",
+      "url": "https://newsbucket.in/2026/12/varanasi-cantt-station-53-turtles/"
+    },
+    {
+      "id": "O",
+      "type": "case_source",
+      "label": "[O]",
+      "url": "https://bharatsamachartv.in/varanasi-railway-station-53-softshell-turtles-recovered-worth-5-30-lakh-grp-rpf-cib-joint-action/"
+    },
+    {
+      "id": "O",
+      "type": "case_source",
+      "label": "[O]",
+      "url": "https://www.indiatoday.in/india/uttar-pradesh/story/varanasi-turtle-seizure-53-protected-reptiles-recovered-ahead-of-pm-modi-visit-3065577-2026-12-21"
+    }
+  ],
+  "context_evidence_audit": {
+    "review_date": "2026-12-24",
+    "categories_present": [
+      "O"
+    ],
+    "no_forced_references": true,
+    "no_route_inference": true,
+    "trade_not_proven": false,
+    "source_case_notes": "Data e distinção validadas em fontes hindi. 53 não é correção de 170. Status de conservação específico é condicional à identificação.",
+    "deduplication": "Date and locality compared with 1927 canonical entries, cases.json blob 22ce2bc096821f79b4a1735d07ca3aaa99f628c5 (2026-12-24)."
+  },
+  "quantity_alive": 53,
+  "title_pt": "Segundo lote de quelônios: autoridades recuperam 53 tartarugas na estação Varanasi Cantt",
+  "location_label_pt": "Estação Varanasi Cantt",
+  "fauna_label_pt": "Répteis",
+  "taxon_text_pt": "cf. *Nilssonia gangetica* (identificação não pericial)",
+  "modal_label_pt": "Ferroviário — apreensão em estação; embarque não comprovado",
+  "quantity_label_pt": "53 quelônios vivos",
+  "quantity_note_pt": "Lote distinto dos 170 do dia 18; identificação condicional.",
+  "geographic_note_pt": "Referência generalizada da localidade documentada, não posição exata da apreensão.",
+  "card_text_pt": "Segundo lote de quelônios: autoridades recuperam 53 tartarugas na estação Varanasi Cantt. Lote distinto dos 170 do dia 18; identificação condicional.",
+  "context_pt": "[O] Em 20/12, operação conjunta de autoridades ferroviárias recuperou 53 quelônios vivos na estação Varanasi Cantt. As fontes em hindi descrevem uma segunda ação em dois dias, distinta dos 170 apreendidos em 18/12. A imprensa identifica os animais pelo nome Indian softshell turtle, compatível com Nilssonia gangetica, e informa suspeita de remessa à Bengala Ocidental; não há rota comprovada.",
+  "route_audit_note_pt": "Sem rota geográfica confirmada.",
+  "references_text_pt": "[O] https://jansandeshtimes.in/varanasi-53-turtles-recovered-at-cantt-station/ ; [O] https://newsbucket.in/2026/12/varanasi-cantt-station-53-turtles/ ; [O] https://bharatsamachartv.in/varanasi-railway-station-53-softshell-turtles-recovered-worth-5-30-lakh-grp-rpf-cib-joint-action/ ; [O] https://www.indiatoday.in/india/uttar-pradesh/story/varanasi-turtle-seizure-53-protected-reptiles-recovered-ahead-of-pm-modi-visit-3065577-2026-12-21",
+  "title_en": "Railway authorities recover 53 live turtles in a separate Varanasi Cantt operation",
+  "location_label_en": "Varanasi Cantt railway station",
+  "fauna_label_en": "Reptiles",
+  "taxon_text_en": "cf. *Nilssonia gangetica* (not individually confirmed)",
+  "modal_label_en": "Rail — station interception",
+  "quantity_label_en": "53 live turtles",
+  "quantity_note_en": "Separate from 170 recovered on 18 December; conditional identification.",
+  "geographic_note_en": "Generalized reference for documented locality, not exact seizure position.",
+  "card_text_en": "Railway authorities recover 53 live turtles in a separate Varanasi Cantt operation. Separate from 170 recovered on 18 December; conditional identification.",
+  "context_en": "[O] On 20 December, a joint railway enforcement operation recovered 53 live turtles at Varanasi Cantt station. Hindi reports describe a second operation in two days, distinct from the 170 seized on 18 December. Reporting identifies them by the common name Indian softshell turtle, consistent with Nilssonia gangetica, and mentions a suspected shipment to West Bengal; no route was established.",
+  "route_audit_note_en": "No confirmed geographic route.",
+  "references_text_en": "[O] https://jansandeshtimes.in/varanasi-53-turtles-recovered-at-cantt-station/ ; [O] https://newsbucket.in/2026/12/varanasi-cantt-station-53-turtles/ ; [O] https://bharatsamachartv.in/varanasi-railway-station-53-softshell-turtles-recovered-worth-5-30-lakh-grp-rpf-cib-joint-action/ ; [O] https://www.indiatoday.in/india/uttar-pradesh/story/varanasi-turtle-seizure-53-protected-reptiles-recovered-ahead-of-pm-modi-visit-3065577-2026-12-21",
+  "title_es": "Autoridades ferroviarias recuperan 53 quelonios vivos en otro operativo en Varanasi Cantt",
+  "location_label_es": "Estación ferroviaria Varanasi Cantt",
+  "fauna_label_es": "Reptiles",
+  "taxon_text_es": "cf. *Nilssonia gangetica* (sin confirmación pericial)",
+  "modal_label_es": "Ferroviario — interceptación en estación",
+  "quantity_label_es": "53 quelonios vivos",
+  "quantity_note_es": "Lote distinto de los 170 del 18/12; identificación condicional.",
+  "geographic_note_es": "Referencia generalizada de la localidad documentada, no posición exacta del decomiso.",
+  "card_text_es": "Autoridades ferroviarias recuperan 53 quelonios vivos en otro operativo en Varanasi Cantt. Lote distinto de los 170 del 18/12; identificación condicional.",
+  "context_es": "[O] El 20/12, autoridades ferroviarias recuperaron 53 quelonios vivos en la estación Varanasi Cantt. Fuentes en hindi describen un segundo operativo en dos días, distinto de los 170 incautados el 18/12. El nombre común Indian softshell turtle es compatible con Nilssonia gangetica; se sospechaba un envío a Bengala Occidental, sin ruta demostrada.",
+  "route_audit_note_es": "Sin ruta geográfica confirmada.",
+  "references_text_es": "[O] https://jansandeshtimes.in/varanasi-53-turtles-recovered-at-cantt-station/ ; [O] https://newsbucket.in/2026/12/varanasi-cantt-station-53-turtles/ ; [O] https://bharatsamachartv.in/varanasi-railway-station-53-softshell-turtles-recovered-worth-5-30-lakh-grp-rpf-cib-joint-action/ ; [O] https://www.indiatoday.in/india/uttar-pradesh/story/varanasi-turtle-seizure-53-protected-reptiles-recovered-ahead-of-pm-modi-visit-3065577-2026-12-21"
+}

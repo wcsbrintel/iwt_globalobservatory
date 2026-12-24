@@ -1,0 +1,149 @@
+{
+  "id": "tgh-20261222-in-bareilly-110-turtles",
+  "tgh_record_id": "TG-H-20261222-AS-IN-UP-BAREILLY110TURTLES-001",
+  "status": "VALIDATED",
+  "country": "Índia",
+  "country_code": "IN",
+  "region": "Ásia",
+  "event_date": "2026-12-22",
+  "event_end_date": null,
+  "event_date_precision": "day",
+  "publication_date": "2026-12-22",
+  "publication_date_precision": "day",
+  "date_role": "event_confirmed_publication_separate",
+  "coordinates": {
+    "lat": 28.36678,
+    "lon": 79.43167
+  },
+  "coordinate_precision": "locality_generalized",
+  "georeference_method": "documented_locality_reference",
+  "georeference_source": "https://www.geonames.org/1277013/bareilly.html",
+  "georeference_reference": "https://www.geonames.org/1277013/bareilly.html",
+  "is_exact_seizure_position": false,
+  "fauna_groups_aggregated": [
+    "Répteis"
+  ],
+  "modal_primary": "Terrestre — transporte em bolsa; meio específico não informado",
+  "quantity_count": 110,
+  "quantity_kind": "animals",
+  "quantity_qualifier": "exact",
+  "quantity_by_group": {
+    "Répteis": 110
+  },
+  "quantity_unassigned": 0,
+  "aggregate_operation": false,
+  "exclude_from_totals": false,
+  "trafficking_evidence_level": "DIRECT_TRADE_OR_DOCUMENTED_IRREGULAR_TRANSPORT",
+  "route_audit_status": "NO_GEOGRAPHIC_ROUTE_DOCUMENTED",
+  "source_label": "www.amarujala.com",
+  "source_url": "https://www.amarujala.com/uttar-pradesh/bareilly/accused-caught-with-rare-turtles-bareilly-news-c-4-bly1015-1030605-2026-12-23",
+  "taxon_text": "Testudines indet.",
+  "localization_schema_version": 1,
+  "case_context_status": "PT_EN_ES_OSINT_REVIEWED",
+  "source_reconciliation_status": "TG_H_PUBLICATION_AUDIT_2026_12_24",
+  "ingestion_batch": "TG-H-2026-12-24-USER-PUBLICATION-APPROVED",
+  "image_url": null,
+  "image_source_url": null,
+  "image_status": "NOT_VALIDATED",
+  "species_conservation_review": {
+    "review_date": "2026-12-24",
+    "records": [
+      {
+        "id": "TG-H-20261222-AS-IN-UP-BAREILLY110TURTLES-001",
+        "taxon": "Testudines indet.",
+        "quantity": "110",
+        "identification": "Táxon superior; fonte não identifica espécies",
+        "iucn": null,
+        "iucn_source": null,
+        "cites": null,
+        "cites_source": null,
+        "cms": null,
+        "cms_source": null,
+        "caveats": "Não atribuir CITES, CMS ou categoria IUCN sem espécie. Identificação/taxonomia a confirmar."
+      }
+    ],
+    "policy": "Only source-supported taxon identification and documented conservation statuses; conditional or unresolved classifications remain marked. No backdated listing without evidence."
+  },
+  "context_references": [
+    {
+      "id": "O",
+      "type": "case_source",
+      "label": "[O]",
+      "url": "https://www.amarujala.com/uttar-pradesh/bareilly/accused-caught-with-rare-turtles-bareilly-news-c-4-bly1015-1030605-2026-12-23"
+    },
+    {
+      "id": "O",
+      "type": "case_source",
+      "label": "[O]",
+      "url": "https://timesofindia.indiatimes.com/city/bareilly/110-banned-turtles-meant-for-delhi-market-seized-in-bareilly-1-held/amp_articleshow/136958485.cms"
+    },
+    {
+      "id": "O",
+      "type": "case_source",
+      "label": "[O]",
+      "url": "https://www.livehindustan.com/uttar-pradesh/bareily/110-rare-turtles-rescued-in-bareilly-wildlife-trafficking-crackdown-201797972357190.html"
+    },
+    {
+      "id": "S",
+      "type": "scientific_reference",
+      "label": "[S]",
+      "url": "https://doi.org/10.1016/j.biocon.2017.01.023"
+    },
+    {
+      "id": "T",
+      "type": "technical_reference",
+      "label": "[T]",
+      "url": "https://dri.nic.in/writereaddata/smug2025/files/basic-html/page112.html"
+    }
+  ],
+  "context_evidence_audit": {
+    "review_date": "2026-12-24",
+    "categories_present": [
+      "O",
+      "S",
+      "T"
+    ],
+    "no_forced_references": true,
+    "no_route_inference": true,
+    "trade_not_proven": false,
+    "source_case_notes": "Duas fontes convergem sobre apreensão; terceiro relato acrescenta destino divergente. Espécies não atribuídas, sem rota inferida.",
+    "deduplication": "Date and locality compared with 1927 canonical entries, cases.json blob 22ce2bc096821f79b4a1735d07ca3aaa99f628c5 (2026-12-24)."
+  },
+  "quantity_alive": 110,
+  "title_pt": "Agentes florestais apreendem 110 quelônios vivos em investigação de comércio ilegal em Bareilly",
+  "location_label_pt": "Bareilly, proximidades da estação rodoviária Satellite",
+  "fauna_label_pt": "Répteis",
+  "taxon_text_pt": "Testudines indet.",
+  "modal_label_pt": "Terrestre — transporte em bolsa; meio específico não informado",
+  "quantity_label_pt": "110 quelônios vivos",
+  "quantity_note_pt": "Destinos divergentes; espécie não informada.",
+  "geographic_note_pt": "Referência generalizada da localidade documentada, não posição exata da apreensão.",
+  "card_text_pt": "Agentes florestais apreendem 110 quelônios vivos em investigação de comércio ilegal em Bareilly. Destinos divergentes; espécie não informada.",
+  "context_pt": "[O] Em 22/12, agentes florestais com apoio da People For Animals encontraram 110 quelônios vivos em Bareilly e detiveram um suspeito. Segundo a imprensa local, ele alegou comercialização habitual; os relatos divergem entre venda em Bareilly, histórico de vendas em Delhi e destino em Yamunanagar. Amar Ujala informa soltura no rio Ramganga. Espécies não divulgadas. [S] Estudo de 223 apreensões indianas entre 2011–2015 identificou comércio de quelônios em escala nacional e internacional; não vincula este lote a uma rede específica. [T] O relatório DRI 2024–25 identifica tráfico de quelônios como preocupação nacional; não comprova destino desta carga.",
+  "route_audit_note_pt": "Sem rota geográfica confirmada.",
+  "references_text_pt": "[O] https://www.amarujala.com/uttar-pradesh/bareilly/accused-caught-with-rare-turtles-bareilly-news-c-4-bly1015-1030605-2026-12-23 ; [O] https://timesofindia.indiatimes.com/city/bareilly/110-banned-turtles-meant-for-delhi-market-seized-in-bareilly-1-held/amp_articleshow/136958485.cms ; [O] https://www.livehindustan.com/uttar-pradesh/bareily/110-rare-turtles-rescued-in-bareilly-wildlife-trafficking-crackdown-201797972357190.html ; [S] https://doi.org/10.1016/j.biocon.2017.01.023 ; [T] https://dri.nic.in/writereaddata/smug2025/files/basic-html/page112.html",
+  "title_en": "Forest officials seize 110 live turtles in Bareilly",
+  "location_label_en": "Near Satellite bus station, Bareilly",
+  "fauna_label_en": "Reptiles",
+  "taxon_text_en": "Testudines indet.",
+  "modal_label_en": "Land — transport in bag",
+  "quantity_label_en": "110 live turtles",
+  "quantity_note_en": "Conflicting destinations; species undisclosed.",
+  "geographic_note_en": "Generalized reference for documented locality, not exact seizure position.",
+  "card_text_en": "Forest officials seize 110 live turtles in Bareilly. Conflicting destinations; species undisclosed.",
+  "context_en": "[O] On 22 December, forest officials with People For Animals found 110 live turtles in Bareilly and detained a suspect. Local reports attribute habitual trading to him but differ over sale in Bareilly, past Delhi sales and an intended Yamunanagar destination. Amar Ujala reports release into the Ramganga River. Species were not disclosed. [S] A study of 223 Indian seizures in 2011–2015 documented domestic and international turtle trade, not a link between this shipment and any specific network. [T] DRI's 2024–25 report identifies turtle trafficking as a national concern; it establishes no destination for this shipment.",
+  "route_audit_note_en": "No confirmed geographic route.",
+  "references_text_en": "[O] https://www.amarujala.com/uttar-pradesh/bareilly/accused-caught-with-rare-turtles-bareilly-news-c-4-bly1015-1030605-2026-12-23 ; [O] https://timesofindia.indiatimes.com/city/bareilly/110-banned-turtles-meant-for-delhi-market-seized-in-bareilly-1-held/amp_articleshow/136958485.cms ; [O] https://www.livehindustan.com/uttar-pradesh/bareily/110-rare-turtles-rescued-in-bareilly-wildlife-trafficking-crackdown-201797972357190.html ; [S] https://doi.org/10.1016/j.biocon.2017.01.023 ; [T] https://dri.nic.in/writereaddata/smug2025/files/basic-html/page112.html",
+  "title_es": "Agentes forestales decomisan 110 quelonios vivos en Bareilly",
+  "location_label_es": "Cercanías de la estación de autobuses Satellite, Bareilly",
+  "fauna_label_es": "Reptiles",
+  "taxon_text_es": "Testudines indet.",
+  "modal_label_es": "Terrestre — transporte en bolsa",
+  "quantity_label_es": "110 quelonios vivos",
+  "quantity_note_es": "Destinos divergentes; especie no divulgada.",
+  "geographic_note_es": "Referencia generalizada de la localidad documentada, no posición exacta del decomiso.",
+  "card_text_es": "Agentes forestales decomisan 110 quelonios vivos en Bareilly. Destinos divergentes; especie no divulgada.",
+  "context_es": "[O] El 22/12, funcionarios forestales con People For Animals encontraron 110 quelonios vivos en Bareilly y detuvieron a un sospechoso. Los medios le atribuyen comercio habitual, pero discrepan entre venta en Bareilly, ventas anteriores en Delhi y destino previsto en Yamunanagar. Amar Ujala informa liberación en el río Ramganga. No se divulgaron las especies. [S] Un estudio de 223 incautaciones indias en 2011–2015 documentó comercio interno e internacional de quelonios; no vincula esta carga con una red específica. [T] El informe DRI 2024–25 identifica tráfico de quelonios como preocupación nacional; no demuestra el destino de esta carga.",
+  "route_audit_note_es": "Sin ruta geográfica confirmada.",
+  "references_text_es": "[O] https://www.amarujala.com/uttar-pradesh/bareilly/accused-caught-with-rare-turtles-bareilly-news-c-4-bly1015-1030605-2026-12-23 ; [O] https://timesofindia.indiatimes.com/city/bareilly/110-banned-turtles-meant-for-delhi-market-seized-in-bareilly-1-held/amp_articleshow/136958485.cms ; [O] https://www.livehindustan.com/uttar-pradesh/bareily/110-rare-turtles-rescued-in-bareilly-wildlife-trafficking-crackdown-201797972357190.html ; [S] https://doi.org/10.1016/j.biocon.2017.01.023 ; [T] https://dri.nic.in/writereaddata/smug2025/files/basic-html/page112.html"
+}

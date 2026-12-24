@@ -1,0 +1,136 @@
+{
+  "id": "tgh-20261219-br-maceio-jacintinho-22-birds",
+  "tgh_record_id": "TG-H-20261219-20-AM-BR-AL-MACEIO22AVES-001",
+  "status": "VALIDATED",
+  "country": "Brasil",
+  "country_code": "BR",
+  "region": "Américas",
+  "event_date": "2026-12-19",
+  "event_end_date": "2026-12-20",
+  "event_date_precision": "range",
+  "publication_date": "2026-12-20",
+  "publication_date_precision": "day",
+  "date_role": "event_range_publication_separate",
+  "coordinates": {
+    "lat": -9.66599,
+    "lon": -35.735
+  },
+  "coordinate_precision": "locality_generalized",
+  "georeference_method": "documented_locality_reference",
+  "georeference_source": "https://github.com/wcsbrintel/iwt_globalobservatory/blob/main/cases.json",
+  "georeference_reference": "canonical locality: tg-h-eleg-20260503-br-al-maceio-passarolivre",
+  "is_exact_seizure_position": false,
+  "fauna_groups_aggregated": [
+    "Aves"
+  ],
+  "modal_primary": "Comércio presencial — feira livre",
+  "quantity_count": 22,
+  "quantity_kind": "animals",
+  "quantity_qualifier": "exact",
+  "quantity_by_group": {
+    "Aves": 22
+  },
+  "quantity_unassigned": 0,
+  "aggregate_operation": false,
+  "exclude_from_totals": false,
+  "trafficking_evidence_level": "DIRECT_TRADE_OR_DOCUMENTED_IRREGULAR_TRANSPORT",
+  "route_audit_status": "NO_GEOGRAPHIC_ROUTE_DOCUMENTED",
+  "source_label": "seguranca.al.gov.br",
+  "source_url": "https://seguranca.al.gov.br/?noticia=policia-militar-apreende-60-gaiolas-com-animais-silvestres-durante-acoes-de-fiscalizacao-em-arapiraca-e-maceio",
+  "taxon_text": "Aves vivas, espécies não divulgadas",
+  "localization_schema_version": 1,
+  "case_context_status": "PT_EN_ES_OSINT_REVIEWED",
+  "source_reconciliation_status": "TG_H_PUBLICATION_AUDIT_2026_12_24",
+  "ingestion_batch": "TG-H-2026-12-24-USER-PUBLICATION-APPROVED",
+  "image_url": null,
+  "image_source_url": null,
+  "image_status": "NOT_VALIDATED",
+  "species_conservation_review": {
+    "review_date": "2026-12-24",
+    "records": [
+      {
+        "id": "TG-H-20261219-20-AM-BR-AL-MACEIO22AVES-001",
+        "taxon": "Aves indet.",
+        "quantity": "22",
+        "identification": "Grupo apenas",
+        "iucn": null,
+        "iucn_source": null,
+        "cites": null,
+        "cites_source": null,
+        "cms": null,
+        "cms_source": null,
+        "caveats": "Não atribuir status por espécie sem identificação."
+      }
+    ],
+    "policy": "Only source-supported taxon identification and documented conservation statuses; conditional or unresolved classifications remain marked. No backdated listing without evidence."
+  },
+  "context_references": [
+    {
+      "id": "O",
+      "type": "case_source",
+      "label": "[O]",
+      "url": "https://seguranca.al.gov.br/?noticia=policia-militar-apreende-60-gaiolas-com-animais-silvestres-durante-acoes-de-fiscalizacao-em-arapiraca-e-maceio"
+    },
+    {
+      "id": "O",
+      "type": "case_source",
+      "label": "[O]",
+      "url": "https://www.gazetadealagoas.com.br/cidades/966660/pm-apreende-60-passaros-silvestres-e-prende-tres-suspeitos-de-trafico-de-animais"
+    },
+    {
+      "id": "S",
+      "type": "scientific_reference",
+      "label": "[S]",
+      "url": "https://doi.org/10.1016/j.biocon.2012.02.009"
+    }
+  ],
+  "context_evidence_audit": {
+    "review_date": "2026-12-24",
+    "categories_present": [
+      "O",
+      "S"
+    ],
+    "no_forced_references": true,
+    "no_route_inference": true,
+    "trade_not_proven": false,
+    "source_case_notes": "Quantidade isolada na fonte oficial; não duplicar balanço nem atribuir prisão ao caso de Maceió.",
+    "deduplication": "Date and locality compared with 1927 canonical entries, cases.json blob 22ce2bc096821f79b4a1735d07ca3aaa99f628c5 (2026-12-24)."
+  },
+  "quantity_alive": 22,
+  "title_pt": "PM apreende 22 aves silvestres expostas à venda em feira do Jacintinho, Maceió",
+  "location_label_pt": "Feira livre, bairro Jacintinho, Maceió",
+  "fauna_label_pt": "Aves",
+  "taxon_text_pt": "Aves vivas, espécies não divulgadas",
+  "modal_label_pt": "Comércio presencial — feira livre",
+  "quantity_label_pt": "22 aves vivas",
+  "quantity_note_pt": "Dia individual não informado; lote distinto de Arapiraca.",
+  "geographic_note_pt": "Referência generalizada da localidade documentada, não posição exata da apreensão.",
+  "card_text_pt": "PM apreende 22 aves silvestres expostas à venda em feira do Jacintinho, Maceió. Dia individual não informado; lote distinto de Arapiraca.",
+  "context_pt": "[O] Durante fiscalização de 19–20/12, policiais encontraram 22 aves engaioladas oferecidas em feira livre no Jacintinho. Não localizaram o responsável; os animais seguiram ao CETAS. [S] Pesquisa em feiras brasileiras documenta a função de mercados presenciais na demanda por aves silvestres; essa evidência não identifica o vendedor, espécie ou origem deste lote. [O] Sem rota comprovada.",
+  "route_audit_note_pt": "Sem rota geográfica confirmada.",
+  "references_text_pt": "[O] https://seguranca.al.gov.br/?noticia=policia-militar-apreende-60-gaiolas-com-animais-silvestres-durante-acoes-de-fiscalizacao-em-arapiraca-e-maceio ; [O] https://www.gazetadealagoas.com.br/cidades/966660/pm-apreende-60-passaros-silvestres-e-prende-tres-suspeitos-de-trafico-de-animais ; [S] https://doi.org/10.1016/j.biocon.2012.02.009",
+  "title_en": "Police seize 22 birds offered for sale at a Maceió street market",
+  "location_label_en": "Jacintinho street market, Maceió",
+  "fauna_label_en": "Birds",
+  "taxon_text_en": "Live birds, species undisclosed",
+  "modal_label_en": "In-person market trade",
+  "quantity_label_en": "22 live birds",
+  "quantity_note_en": "Exact day unavailable; separate lot from Arapiraca.",
+  "geographic_note_en": "Generalized reference for documented locality, not exact seizure position.",
+  "card_text_en": "Police seize 22 birds offered for sale at a Maceió street market. Exact day unavailable; separate lot from Arapiraca.",
+  "context_en": "[O] In inspections on 19–20 December, police found 22 caged birds offered for sale at Jacintinho's street market. No owner was located; birds were transferred to a wildlife screening centre. [S] Research on Brazilian street markets documents their role in wild-bird demand, but does not establish the seller, species or origin of this lot. [O] No verified route.",
+  "route_audit_note_en": "No confirmed geographic route.",
+  "references_text_en": "[O] https://seguranca.al.gov.br/?noticia=policia-militar-apreende-60-gaiolas-com-animais-silvestres-durante-acoes-de-fiscalizacao-em-arapiraca-e-maceio ; [O] https://www.gazetadealagoas.com.br/cidades/966660/pm-apreende-60-passaros-silvestres-e-prende-tres-suspeitos-de-trafico-de-animais ; [S] https://doi.org/10.1016/j.biocon.2012.02.009",
+  "title_es": "Policía decomisa 22 aves ofrecidas en una feria de Maceió",
+  "location_label_es": "Feria de Jacintinho, Maceió",
+  "fauna_label_es": "Aves",
+  "taxon_text_es": "Aves vivas, especies no divulgadas",
+  "modal_label_es": "Comercio presencial en feria",
+  "quantity_label_es": "22 aves vivas",
+  "quantity_note_es": "Día individual no divulgado; lote distinto de Arapiraca.",
+  "geographic_note_es": "Referencia generalizada de la localidad documentada, no posición exacta del decomiso.",
+  "card_text_es": "Policía decomisa 22 aves ofrecidas en una feria de Maceió. Día individual no divulgado; lote distinto de Arapiraca.",
+  "context_es": "[O] Durante fiscalizaciones del 19–20 de diciembre, la policía encontró 22 aves enjauladas ofrecidas en una feria de Jacintinho. No se identificó al responsable; las aves fueron llevadas al CETAS. [S] Una investigación sobre ferias brasileñas documenta su papel en la demanda de aves silvestres, sin identificar vendedor, especies u origen de este lote. [O] Sin ruta demostrada.",
+  "route_audit_note_es": "Sin ruta geográfica confirmada.",
+  "references_text_es": "[O] https://seguranca.al.gov.br/?noticia=policia-militar-apreende-60-gaiolas-com-animais-silvestres-durante-acoes-de-fiscalizacao-em-arapiraca-e-maceio ; [O] https://www.gazetadealagoas.com.br/cidades/966660/pm-apreende-60-passaros-silvestres-e-prende-tres-suspeitos-de-trafico-de-animais ; [S] https://doi.org/10.1016/j.biocon.2012.02.009"
+}

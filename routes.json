@@ -1,6 +1,6 @@
 {
   "schema_version": "1.0",
-  "updated_at": "2026-12-17",
+  "updated_at": "2026-12-24",
   "audited_through": "2026-10-28",
   "base_rule": "Render only movements or corridors explicitly documented in a source or explicitly attributed in the case record. Never infer an origin, destination, intermediate stop, direction, or criminal linkage from species range, nationality, geography, or contextual/historical material.",
   "rendering": {
@@ -15981,6 +15981,272 @@
       "evidence_es": "Dubái → El Cairo es el tramo de vuelo documentado, no origen biológico ni destino final; Dubái representado por referencia urbana, aeropuerto de partida sin precisar.",
       "source_label": "Al-Shorouk",
       "source_url": "https://www.shorouknews.com/news/view.aspx?cdate=12122026&id=967c12f7-92f5-4945-b69c-3d40ad63b5e5",
+      "geometry_is_schematic": true,
+      "route_scope": "documented_partial_movement"
+    },
+    {
+      "id": "tgh-20261222-br-florianopolis-hunting-trophies-r01",
+      "event_match": {
+        "event_id": "tgh-20261222-br-florianopolis-hunting-trophies"
+      },
+      "status": "DOCUMENTED_BROAD",
+      "route_type": "documented_movement",
+      "direction": "forward",
+      "line_style": "solid",
+      "label_pt": "África do Sul → Florianópolis",
+      "label_en": "South Africa → Florianópolis",
+      "label_es": "Sudáfrica → Florianópolis",
+      "segments": [
+        {
+          "from": {
+            "name": "África do Sul — aeroporto de origem não informado",
+            "country": "África do Sul",
+            "lat": -30.5595,
+            "lon": 22.9375,
+            "precision": "country_centroid_generalized"
+          },
+          "to": {
+            "name": "Aeroporto Internacional de Florianópolis",
+            "country": "Brasil",
+            "lat": -27.67028,
+            "lon": -48.5525,
+            "precision": "airport_reference"
+          }
+        }
+      ],
+      "evidence_pt": "Proveniência sul-africana das quatro remessas confirmada pelo Ibama. O centroide nacional não indica aeroporto nem local de caça.",
+      "evidence_en": "Ibama confirms South African provenance of the four consignments. Country centroid is not a departure airport or hunting location.",
+      "evidence_es": "Ibama confirma procedencia sudafricana de los cuatro envíos. Centroide nacional no representa aeropuerto ni lugar de caza.",
+      "source_label": "www.gov.br",
+      "source_url": "https://www.gov.br/ibama/pt-br/assuntos/noticias/2026/ibama-apreende-trofeus-de-caca-importados-da-africa-do-sul-e-aplica-r-54-5-mil-em-multas",
+      "geometry_is_schematic": true,
+      "route_scope": "documented_country_origin"
+    },
+    {
+      "id": "tgh-20261219-bo-cochabamba-18-armadillo-rattles-r01",
+      "event_match": {
+        "event_id": "tgh-20261219-bo-cochabamba-18-armadillo-rattles"
+      },
+      "status": "DOCUMENTED",
+      "route_type": "planned_movement",
+      "direction": "forward",
+      "line_style": "solid",
+      "label_pt": "Cochabamba → Milão (pretendido)",
+      "label_en": "Cochabamba → Milan (intended)",
+      "label_es": "Cochabamba → Milán (previsto)",
+      "segments": [
+        {
+          "from": {
+            "name": "Aeroporto Jorge Wilstermann, Cochabamba",
+            "country": "Bolívia",
+            "lat": -17.42083,
+            "lon": -66.17694,
+            "precision": "airport_reference"
+          },
+          "to": {
+            "name": "Milão — destino pretendido",
+            "country": "Itália",
+            "lat": 45.46427,
+            "lon": 9.18951,
+            "precision": "city_generalized"
+          }
+        }
+      ],
+      "evidence_pt": "Interceptação no aeroporto antes da viagem pretendida a Milão; escalas e origem biológica desconhecidas.",
+      "evidence_en": "Intercepted at the airport before intended travel to Milan; connections and biological origin unknown.",
+      "evidence_es": "Interceptación en aeropuerto antes del viaje previsto a Milán; escalas y origen biológico desconocidos.",
+      "source_label": "www.reduno.com.bo",
+      "source_url": "https://www.reduno.com.bo/noticias/intentaba-viajar-a-milan-con-18-matracas-de-quirquincho-fue-aprehendida-en-cochabamba-20261219204218",
+      "geometry_is_schematic": true,
+      "route_scope": "intended_destination_only"
+    },
+    {
+      "id": "tgh-20261216-in-bengaluru-27-antlers-r01",
+      "event_match": {
+        "event_id": "tgh-20261216-in-bengaluru-27-antlers"
+      },
+      "status": "DOCUMENTED_BROAD",
+      "route_type": "documented_movement",
+      "direction": "forward",
+      "line_style": "solid",
+      "label_pt": "Chikkamagaluru → Bengaluru (declarado)",
+      "label_en": "Chikkamagaluru → Bengaluru (declared)",
+      "label_es": "Chikkamagaluru → Bengaluru (declarado)",
+      "segments": [
+        {
+          "from": {
+            "name": "Distrito de Chikkamagaluru — floresta não individualizada",
+            "country": "Índia",
+            "lat": 13.49,
+            "lon": 75.73,
+            "precision": "district_generalized"
+          },
+          "to": {
+            "name": "Nagarabhavi, Bengaluru",
+            "country": "Índia",
+            "lat": 12.95814,
+            "lon": 77.51876,
+            "precision": "locality_generalized"
+          }
+        }
+      ],
+      "evidence_pt": "Deslocamento declarado pelos suspeitos, conforme polícia; distrito generalizado, sem estrada ou bosque específico confirmado.",
+      "evidence_en": "Movement declared by suspects according to police; generalized district, no specific road or forest confirmed.",
+      "evidence_es": "Desplazamiento declarado por sospechosos según policía; distrito generalizado, sin vía ni bosque concreto confirmado.",
+      "source_label": "timesofindia.indiatimes.com",
+      "source_url": "https://timesofindia.indiatimes.com/city/bengaluru/2-men-arrested-27-deer-antlers-seized-in-wildlife-raid/articleshow/136960333.cms",
+      "geometry_is_schematic": true,
+      "route_scope": "attributed_partial_movement"
+    },
+    {
+      "id": "tgh-20231013-br-foz-iguacu-eight-toucan-eggs-r01",
+      "event_match": {
+        "event_id": "tgh-20231013-br-foz-iguacu-eight-toucan-eggs"
+      },
+      "status": "DOCUMENTED",
+      "route_type": "planned_movement",
+      "direction": "forward",
+      "line_style": "solid",
+      "label_pt": "Foz do Iguaçu → Assunção (pretendido)",
+      "label_en": "Foz do Iguaçu → Asunción (intended)",
+      "label_es": "Foz do Iguaçu → Asunción (previsto)",
+      "segments": [
+        {
+          "from": {
+            "name": "Aeroporto Internacional de Foz do Iguaçu",
+            "country": "Brasil",
+            "lat": -25.600278,
+            "lon": -54.485,
+            "precision": "airport_reference"
+          },
+          "to": {
+            "name": "Assunção — destino pretendido",
+            "country": "Paraguai",
+            "lat": -25.2637,
+            "lon": -57.5759,
+            "precision": "city_generalized"
+          }
+        }
+      ],
+      "evidence_pt": "Embarque pretendido para Assunção interrompido no aeroporto. A aquisição de ovos em Ciudad del Este é alegação, não origem comprovada.",
+      "evidence_en": "Intended boarding for Asunción interrupted at the airport. Acquisition in Ciudad del Este is an allegation, not established origin.",
+      "evidence_es": "Embarque previsto para Asunción interrumpido en el aeropuerto. Adquisición en Ciudad del Este alegada, no origen comprobado.",
+      "source_label": "www.gov.br",
+      "source_url": "https://www.gov.br/pf/pt-br/assuntos/noticias/2023/10/pf-apreende-ovos-de-especie-nao-identificada-em-foz-do-iguacu",
+      "geometry_is_schematic": true,
+      "route_scope": "intended_destination_only"
+    },
+    {
+      "id": "tgh-20231023-ar-santa-ana-iguanas-spiders-r01",
+      "event_match": {
+        "event_id": "tgh-20231023-ar-santa-ana-iguanas-spiders"
+      },
+      "status": "DOCUMENTED",
+      "route_type": "documented_movement",
+      "direction": "forward",
+      "line_style": "solid",
+      "label_pt": "Puerto Iguazú → Santa Ana (ônibus para Resistencia)",
+      "label_en": "Puerto Iguazú → Santa Ana (bus bound for Resistencia)",
+      "label_es": "Puerto Iguazú → Santa Ana (colectivo rumbo a Resistencia)",
+      "segments": [
+        {
+          "from": {
+            "name": "Puerto Iguazú",
+            "country": "Argentina",
+            "lat": -25.6,
+            "lon": -54.57,
+            "precision": "city_generalized"
+          },
+          "to": {
+            "name": "Santa Ana, Misiones",
+            "country": "Argentina",
+            "lat": -27.36924,
+            "lon": -55.58167,
+            "precision": "locality_generalized"
+          }
+        }
+      ],
+      "evidence_pt": "Ônibus partiu de Puerto Iguazú para Resistencia e foi interceptado em Santa Ana; somente trecho até a interceptação, não origem biológica.",
+      "evidence_en": "Bus departed Puerto Iguazú for Resistencia and was intercepted in Santa Ana; only travel to interception shown, not biological origin.",
+      "evidence_es": "Colectivo salió de Puerto Iguazú rumbo a Resistencia e interceptado en Santa Ana; solo tramo hasta interceptación, no origen biológico.",
+      "source_label": "www.argentina.gob.ar",
+      "source_url": "https://www.argentina.gob.ar/node/405698",
+      "geometry_is_schematic": true,
+      "route_scope": "documented_partial_movement"
+    },
+    {
+      "id": "tgh-20251018-br-foz-iguacu-herpetos-24-reptiles-r01",
+      "event_match": {
+        "event_id": "tgh-20251018-br-foz-iguacu-herpetos-24-reptiles"
+      },
+      "status": "DOCUMENTED",
+      "route_type": "documented_movement",
+      "direction": "forward",
+      "line_style": "solid",
+      "label_pt": "Paraguai → Foz do Iguaçu (travessia; São Paulo pretendido)",
+      "label_en": "Paraguay → Foz do Iguaçu (crossing; São Paulo intended)",
+      "label_es": "Paraguay → Foz do Iguaçu (cruce; São Paulo previsto)",
+      "segments": [
+        {
+          "from": {
+            "name": "Lado paraguaio da Ponte Internacional da Amizade",
+            "country": "Paraguai",
+            "lat": -25.51,
+            "lon": -54.605,
+            "precision": "border_context_generalized"
+          },
+          "to": {
+            "name": "Ponte Internacional da Amizade, Foz do Iguaçu",
+            "country": "Brasil",
+            "lat": -25.509,
+            "lon": -54.599,
+            "precision": "border_context_generalized"
+          }
+        }
+      ],
+      "evidence_pt": "Apreensão fronteiriça de 18/10/2025; procedência paraguaia documentada. São Paulo declarado, não alcançado; sem inferência de rota interna.",
+      "evidence_en": "Border seizure on 18 October 2025; Paraguayan provenance documented. São Paulo declared, not reached; no inferred domestic route.",
+      "evidence_es": "Incautación fronteriza del 18/10/2025; procedencia paraguaya documentada. São Paulo declarado, no alcanzado; sin inferir ruta interna.",
+      "source_label": "www.gov.br",
+      "source_url": "https://www.gov.br/pf/pt-br/assuntos/noticias/2026/12/pf-deflagra-operacao-de-combate-ao-trafico-internacional-de-animais-silvestres-e-exoticos",
+      "geometry_is_schematic": true,
+      "route_scope": "documented_partial_movement"
+    },
+    {
+      "id": "tgh-20251117-br-foz-iguacu-three-parrots-r01",
+      "event_match": {
+        "event_id": "tgh-20251117-br-foz-iguacu-three-parrots"
+      },
+      "status": "DOCUMENTED",
+      "route_type": "documented_movement",
+      "direction": "forward",
+      "line_style": "solid",
+      "label_pt": "Paraguai → Foz do Iguaçu (travessia)",
+      "label_en": "Paraguay → Foz do Iguaçu (crossing)",
+      "label_es": "Paraguay → Foz do Iguaçu (cruce)",
+      "segments": [
+        {
+          "from": {
+            "name": "Lado paraguaio da Ponte Internacional da Amizade",
+            "country": "Paraguai",
+            "lat": -25.51,
+            "lon": -54.605,
+            "precision": "border_context_generalized"
+          },
+          "to": {
+            "name": "Ponte Internacional da Amizade, Foz do Iguaçu",
+            "country": "Brasil",
+            "lat": -25.509,
+            "lon": -54.599,
+            "precision": "border_context_generalized"
+          }
+        }
+      ],
+      "evidence_pt": "Travessia documentada; sem confirmação de extração, venda ou destino final.",
+      "evidence_en": "Documented crossing; capture, sale and final destination unconfirmed.",
+      "evidence_es": "Cruce documentado; extracción, venta y destino final no confirmados.",
+      "source_label": "www.h2foz.com.br",
+      "source_url": "https://www.h2foz.com.br/seguranca-publica/papagaios-verdadeiros-sao-resgatados-pela-receita-federal-na-fronteira-com-o-paraguai/",
       "geometry_is_schematic": true,
       "route_scope": "documented_partial_movement"
     }

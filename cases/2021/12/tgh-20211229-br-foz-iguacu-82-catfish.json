@@ -1,0 +1,136 @@
+{
+  "id": "tgh-20211229-br-foz-iguacu-82-catfish",
+  "tgh_record_id": "TG-H-TF-20211229-BR-FOZ-SURUBIM-001",
+  "status": "VALIDATED",
+  "country": "Brasil",
+  "country_code": "BR",
+  "region": "Américas",
+  "event_date": "2021-12-29",
+  "event_end_date": null,
+  "event_date_precision": "day",
+  "publication_date": "2021-12-29",
+  "publication_date_precision": "day",
+  "date_role": "event_confirmed_publication_separate",
+  "coordinates": {
+    "lat": -25.5453,
+    "lon": -54.5882
+  },
+  "coordinate_precision": "locality_generalized",
+  "georeference_method": "documented_locality_reference",
+  "georeference_source": "https://github.com/wcsbrintel/iwt_globalobservatory/blob/main/cases.json",
+  "georeference_reference": "canonical locality: 1991-1992__foz-do-iguacu-five-golden-headed-lion-tamarins",
+  "is_exact_seizure_position": false,
+  "fauna_groups_aggregated": [
+    "Peixes"
+  ],
+  "modal_primary": "Comércio / armazenamento comercial",
+  "quantity_count": 82,
+  "quantity_kind": "animals",
+  "quantity_qualifier": "exact",
+  "quantity_by_group": {
+    "Peixes": 82
+  },
+  "quantity_unassigned": 0,
+  "aggregate_operation": false,
+  "exclude_from_totals": false,
+  "trafficking_evidence_level": "DIRECT_TRADE_OR_DOCUMENTED_IRREGULAR_TRANSPORT",
+  "route_audit_status": "NO_GEOGRAPHIC_ROUTE_DOCUMENTED",
+  "source_label": "www.gov.br",
+  "source_url": "https://www.gov.br/icmbio/pt-br/assuntos/biodiversidade/pan/pan-iguacu/boletins/2022/2022-pan-baixo-iguacu-boletim-4.pdf#page=3",
+  "taxon_text": "*Steindachneridion melanodermatum*",
+  "localization_schema_version": 1,
+  "case_context_status": "PT_EN_ES_OSINT_REVIEWED",
+  "source_reconciliation_status": "TG_H_PUBLICATION_AUDIT_2026_12_24",
+  "ingestion_batch": "TG-H-2026-12-24-USER-PUBLICATION-APPROVED",
+  "image_url": null,
+  "image_source_url": null,
+  "image_status": "NOT_VALIDATED",
+  "species_conservation_review": {
+    "review_date": "2026-12-24",
+    "records": [
+      {
+        "id": "TG-H-TF-20211229-BR-FOZ-SURUBIM-001",
+        "taxon": "Steindachneridion melanodermatum",
+        "quantity": "82; 194 kg",
+        "identification": "Espécie expressa por ICMBio; medidas do mesmo lote",
+        "iucn": "EN; avaliação 07/11/2018 (IUCN 2025-2 via FishBase)",
+        "iucn_source": "https://www.fishbase.org/summary/62703",
+        "cites": null,
+        "cites_source": null,
+        "cms": null,
+        "cms_source": null,
+        "caveats": "Confirmar diretamente na IUCN; ICMBio confirma espécie ameaçada no PAN. CMS não conclusivo nesta rodada; sem inferência de ausência."
+      }
+    ],
+    "policy": "Only source-supported taxon identification and documented conservation statuses; conditional or unresolved classifications remain marked. No backdated listing without evidence."
+  },
+  "context_references": [
+    {
+      "id": "O",
+      "type": "case_source",
+      "label": "[O]",
+      "url": "https://www.gov.br/icmbio/pt-br/assuntos/biodiversidade/pan/pan-iguacu/boletins/2022/2022-pan-baixo-iguacu-boletim-4.pdf#page=3"
+    },
+    {
+      "id": "O",
+      "type": "case_source",
+      "label": "[O]",
+      "url": "https://www.radioculturafoz.com.br/2021/12/29/policia-federal-apreende-quase-200kg-de-peixe-oriundo-de-pesca-ilegal-no-porto-meira/"
+    },
+    {
+      "id": "T",
+      "type": "technical_reference",
+      "label": "[T]",
+      "url": "https://www.gov.br/icmbio/pt-br/assuntos/biodiversidade/pan/pan-paraiba-do-sul/2-ciclo/produtos/2026-pan-paraiba-do-sul-avaliacao-de-manejo-ex-situ-acao-3-7.pdf#page=49"
+    }
+  ],
+  "context_evidence_audit": {
+    "review_date": "2026-12-24",
+    "categories_present": [
+      "O",
+      "T"
+    ],
+    "no_forced_references": true,
+    "no_route_inference": true,
+    "trade_not_proven": false,
+    "source_case_notes": "194 kg e 82 peixes são medidas do mesmo lote. Excluir produtos domésticos; não somar 82 a 194.",
+    "deduplication": "Date and locality compared with 1927 canonical entries, cases.json blob 22ce2bc096821f79b4a1735d07ca3aaa99f628c5 (2026-12-24)."
+  },
+  "quantity_mass_kg": 194,
+  "title_pt": "Apreensão de surubins-do-iguaçu em supermercado",
+  "location_label_pt": "Foz do Iguaçu — Porto Meira",
+  "fauna_label_pt": "Peixes",
+  "taxon_text_pt": "*Steindachneridion melanodermatum*",
+  "modal_label_pt": "Comércio / armazenamento comercial",
+  "quantity_label_pt": "82 peixes (194 kg, mesmo lote)",
+  "quantity_note_pt": "Quantidade e massa do mesmo lote; não somar.",
+  "geographic_note_pt": "Referência generalizada da localidade documentada, não posição exata da apreensão.",
+  "card_text_pt": "Apreensão de surubins-do-iguaçu em supermercado. Quantidade e massa do mesmo lote; não somar.",
+  "context_pt": "[O] ICMBio, IBAMA e PF apreenderam 82 surubins-do-iguaçu em depósito de supermercado; a imprensa registrou 194 kg e o boletim oficial arredondou para cerca de 200 kg. O estoque de origem ilegal estava em estabelecimento comercial. Não se conhece local exato de extração ou percurso. [T] A avaliação técnica do ICMBio registra fragmentação do habitat e pressão pesqueira adicional sobre a população reduzida; não estabelece a origem deste lote.",
+  "route_audit_note_pt": "Sem rota geográfica confirmada.",
+  "references_text_pt": "[O] https://www.gov.br/icmbio/pt-br/assuntos/biodiversidade/pan/pan-iguacu/boletins/2022/2022-pan-baixo-iguacu-boletim-4.pdf#page=3 ; [O] https://www.radioculturafoz.com.br/2021/12/29/policia-federal-apreende-quase-200kg-de-peixe-oriundo-de-pesca-ilegal-no-porto-meira/ ; [T] https://www.gov.br/icmbio/pt-br/assuntos/biodiversidade/pan/pan-paraiba-do-sul/2-ciclo/produtos/2026-pan-paraiba-do-sul-avaliacao-de-manejo-ex-situ-acao-3-7.pdf#page=49",
+  "title_en": "Authorities seize 82 Iguaçu catfish at supermarket storage site",
+  "location_label_en": "Porto Meira, Foz do Iguaçu",
+  "fauna_label_en": "Fish",
+  "taxon_text_en": "*Steindachneridion melanodermatum*",
+  "modal_label_en": "Commercial storage",
+  "quantity_label_en": "82 fish (194 kg, same lot)",
+  "quantity_note_en": "Count and mass refer to the same lot; do not add.",
+  "geographic_note_en": "Generalized reference for documented locality, not exact seizure position.",
+  "card_text_en": "Authorities seize 82 Iguaçu catfish at supermarket storage site. Count and mass refer to the same lot; do not add.",
+  "context_en": "[O] ICMBio, IBAMA and Federal Police seized 82 Iguaçu catfish at a supermarket storage facility; local reporting recorded 194 kg, rounded to approximately 200 kg in the official bulletin. Illegally sourced fish were in commercial stock. Exact extraction site and route unknown. [T] ICMBio's technical assessment identifies habitat fragmentation and additional fishing pressure on the reduced population; it does not establish the origin of this lot.",
+  "route_audit_note_en": "No confirmed geographic route.",
+  "references_text_en": "[O] https://www.gov.br/icmbio/pt-br/assuntos/biodiversidade/pan/pan-iguacu/boletins/2022/2022-pan-baixo-iguacu-boletim-4.pdf#page=3 ; [O] https://www.radioculturafoz.com.br/2021/12/29/policia-federal-apreende-quase-200kg-de-peixe-oriundo-de-pesca-ilegal-no-porto-meira/ ; [T] https://www.gov.br/icmbio/pt-br/assuntos/biodiversidade/pan/pan-paraiba-do-sul/2-ciclo/produtos/2026-pan-paraiba-do-sul-avaliacao-de-manejo-ex-situ-acao-3-7.pdf#page=49",
+  "title_es": "Autoridades decomisan 82 surubíes del Iguazú en depósito de supermercado",
+  "location_label_es": "Porto Meira, Foz do Iguaçu",
+  "fauna_label_es": "Peces",
+  "taxon_text_es": "*Steindachneridion melanodermatum*",
+  "modal_label_es": "Almacenamiento comercial",
+  "quantity_label_es": "82 peces (194 kg, mismo lote)",
+  "quantity_note_es": "Cantidad y masa del mismo lote; no sumar.",
+  "geographic_note_es": "Referencia generalizada de la localidad documentada, no posición exacta del decomiso.",
+  "card_text_es": "Autoridades decomisan 82 surubíes del Iguazú en depósito de supermercado. Cantidad y masa del mismo lote; no sumar.",
+  "context_es": "[O] ICMBio, IBAMA y la PF decomisaron 82 surubíes del Iguazú en el depósito de un supermercado; la prensa registró 194 kg y el boletín oficial cerca de 200 kg. Pescado de origen ilegal en un establecimiento comercial. Sin punto exacto de extracción ni ruta. [T] La evaluación técnica del ICMBio identifica fragmentación del hábitat y presión pesquera adicional sobre la población reducida; no establece el origen del lote.",
+  "route_audit_note_es": "Sin ruta geográfica confirmada.",
+  "references_text_es": "[O] https://www.gov.br/icmbio/pt-br/assuntos/biodiversidade/pan/pan-iguacu/boletins/2022/2022-pan-baixo-iguacu-boletim-4.pdf#page=3 ; [O] https://www.radioculturafoz.com.br/2021/12/29/policia-federal-apreende-quase-200kg-de-peixe-oriundo-de-pesca-ilegal-no-porto-meira/ ; [T] https://www.gov.br/icmbio/pt-br/assuntos/biodiversidade/pan/pan-paraiba-do-sul/2-ciclo/produtos/2026-pan-paraiba-do-sul-avaliacao-de-manejo-ex-situ-acao-3-7.pdf#page=49"
+}
