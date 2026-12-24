@@ -1,0 +1,135 @@
+{
+  "id": "tgh-20261216-ng-oyo-three-pangolins",
+  "tgh_record_id": "TG-H-20261216-AF-NG-OYO3PANGOLINS-001",
+  "status": "VALIDATED",
+  "country": "Nigéria",
+  "country_code": "NG",
+  "region": "África",
+  "event_date": "2026-12-16",
+  "event_end_date": null,
+  "event_date_precision": "day",
+  "publication_date": "2026-12-19",
+  "publication_date_precision": "day",
+  "date_role": "event_date_publication_separate",
+  "coordinates": {
+    "lat": 7.5333,
+    "lon": 3.4167
+  },
+  "coordinate_precision": "locality_generalized",
+  "georeference_method": "documented_locality_reference",
+  "georeference_source": "https://mapcarta.com/Eruwa",
+  "georeference_reference": "Eruwa, generalized reference for reported corridor",
+  "is_exact_seizure_position": false,
+  "fauna_groups_aggregated": [
+    "Mamíferos"
+  ],
+  "modal_primary": "Interceptação terrestre",
+  "quantity_count": 3,
+  "quantity_kind": "animals",
+  "quantity_qualifier": "exact",
+  "quantity_by_group": {
+    "Mamíferos": 3
+  },
+  "quantity_unassigned": 0,
+  "aggregate_operation": false,
+  "exclude_from_totals": true,
+  "trafficking_evidence_level": "INFORMATIONAL_ENFORCEMENT_NO_SPECIFIC_TRADE_PROVEN",
+  "route_audit_status": "NO_GEOGRAPHIC_ROUTE_DOCUMENTED",
+  "source_label": "punchng.com",
+  "source_url": "https://punchng.com/customs-rescue-nine-trafficked-pangolins/",
+  "taxon_text": "Manidae indet.",
+  "localization_schema_version": 1,
+  "case_context_status": "PT_EN_ES_OSINT_REVIEWED",
+  "source_reconciliation_status": "TG_H_PENDING_RESOLUTION_2026_12_24",
+  "ingestion_batch": "TG-H-2026-12-24-PENDING-RESOLUTION",
+  "image_url": null,
+  "image_source_url": null,
+  "image_status": "NOT_VALIDATED",
+  "species_conservation_review": {
+    "review_date": "2026-12-24",
+    "records": [
+      {
+        "id": "TG-H-20261216-AF-NG-OYO3PANGOLINS-001",
+        "taxon": "Manidae indet.",
+        "quantity": "3",
+        "identification": "Família; espécie não informada",
+        "iucn": null,
+        "iucn_source": null,
+        "cites": "I — oito espécies viventes",
+        "cites_source": "https://cites.org/sites/default/files/eng/com/sc/74/E-SC74-73.pdf",
+        "cms": null,
+        "cms_source": null,
+        "caveats": "IUCN/CMS dependem da espécie; não inferir táxon a partir da localidade."
+      }
+    ],
+    "policy": "Source-supported taxon and conservation status only; conditional or unresolved classifications remain marked. No backdated listing without evidence."
+  },
+  "context_references": [
+    {
+      "id": "O",
+      "type": "case_source",
+      "label": "[O]",
+      "url": "https://punchng.com/customs-rescue-nine-trafficked-pangolins/"
+    },
+    {
+      "id": "O",
+      "type": "case_source",
+      "label": "[O]",
+      "url": "https://thenationonlineng.net/customs-rescues-nine-live-pangolins-in-two-operations/"
+    },
+    {
+      "id": "O",
+      "type": "case_source",
+      "label": "[O]",
+      "url": "https://guardian.ng/news/nigeria/metro/customs-fou-a-hands-over-nine-rescued-pangolins-to-conservation-group/"
+    }
+  ],
+  "context_evidence_audit": {
+    "review_date": "2026-12-24",
+    "categories_present": [
+      "O"
+    ],
+    "no_forced_references": true,
+    "no_route_inference": true,
+    "trade_not_proven": true,
+    "source_case_notes": "Três em 16/12; seis em Igbora em 06/12 não agregados. Nexo comercial não individualizado.",
+    "deduplication": "Date/locality compared against 1943 canonical records (cases.json 1ce92957769a1d5ff9f833c094cd04ae1d286f2b); no match. Incomplete date compared by available month/reference locality, not definitive day-level deduplication."
+  },
+  "quantity_alive": 3,
+  "title_pt": "Alfândega resgata três pangolins em Oyo",
+  "location_label_pt": "Eruwa–Iganna, Oyo",
+  "fauna_label_pt": "Mamíferos",
+  "taxon_text_pt": "Manidae indet.",
+  "modal_label_pt": "Interceptação terrestre",
+  "quantity_label_pt": "3 pangolins vivos",
+  "quantity_note_pt": "Três em 16/12; seis em Igbora em 06/12 não agregados. Nexo comercial não individualizado.",
+  "geographic_note_pt": "Referência generalizada da localidade documentada, não posição exata da apreensão.",
+  "card_text_pt": "Alfândega resgata três pangolins em Oyo. Três em 16/12; seis em Igbora em 06/12 não agregados. Nexo comercial não individualizado.",
+  "context_pt": "[O] Em 16/12, a Nigeria Customs Service interceptou três pangolins vivos no eixo Eruwa–Iganna, Oyo, em ação orientada por inteligência; foram entregues a organização de conservação no mesmo dia. A comunicação de 19–20/12 inclui também seis pangolins de uma ação em Igbora de 06/12, que não pertencem a esta janela. [O] Espécie, origem, comprador, destino e modalidade de transporte não individualizados. Ficha informativa, fora dos totais de tráfico confirmado até revisão.",
+  "route_audit_note_pt": "Sem rota geográfica confirmada.",
+  "references_text_pt": "[O] https://punchng.com/customs-rescue-nine-trafficked-pangolins/ ; [O] https://thenationonlineng.net/customs-rescues-nine-live-pangolins-in-two-operations/ ; [O] https://guardian.ng/news/nigeria/metro/customs-fou-a-hands-over-nine-rescued-pangolins-to-conservation-group/",
+  "title_en": "Customs rescue three pangolins in Oyo",
+  "location_label_en": "Eruwa–Iganna, Oyo",
+  "fauna_label_en": "Mammals",
+  "taxon_text_en": "Manidae indet.",
+  "modal_label_en": "Land interception",
+  "quantity_label_en": "3 live pangolins",
+  "quantity_note_en": "Three on 16 December; six in Igbora on 6 December excluded. Specific trade link not documented.",
+  "geographic_note_en": "Generalized locality reference, not exact seizure position.",
+  "card_text_en": "Customs rescue three pangolins in Oyo. Three on 16 December; six in Igbora on 6 December excluded. Specific trade link not documented.",
+  "context_en": "[O] On 16 December, the Nigeria Customs Service intercepted three live pangolins along the Eruwa–Iganna axis in Oyo in an intelligence-led operation; they were transferred to a conservation organization the same day. The 19–20 December communication also covers six pangolins intercepted at Igbora on 6 December, outside this window. [O] Species, origin, buyer, destination and transport mode were not specified. Informational record, outside confirmed trafficking totals pending review.",
+  "route_audit_note_en": "No confirmed geographic route.",
+  "references_text_en": "[O] https://punchng.com/customs-rescue-nine-trafficked-pangolins/ ; [O] https://thenationonlineng.net/customs-rescues-nine-live-pangolins-in-two-operations/ ; [O] https://guardian.ng/news/nigeria/metro/customs-fou-a-hands-over-nine-rescued-pangolins-to-conservation-group/",
+  "title_es": "Aduana rescata tres pangolines en Oyo",
+  "location_label_es": "Eruwa–Iganna, Oyo",
+  "fauna_label_es": "Mamíferos",
+  "taxon_text_es": "Manidae indet.",
+  "modal_label_es": "Interceptación terrestre",
+  "quantity_label_es": "3 pangolines vivos",
+  "quantity_note_es": "Tres el 16/12; seis en Igbora el 06/12 excluidos. Nexo comercial no individualizado.",
+  "geographic_note_es": "Referencia generalizada de la localidad, no posición exacta del decomiso.",
+  "card_text_es": "Aduana rescata tres pangolines en Oyo. Tres el 16/12; seis en Igbora el 06/12 excluidos. Nexo comercial no individualizado.",
+  "context_es": "[O] El 16/12, Nigeria Customs Service interceptó tres pangolines vivos en el eje Eruwa–Iganna, Oyo, en una operación basada en inteligencia; se entregaron a una organización de conservación el mismo día. La comunicación del 19–20/12 incluye también seis pangolines interceptados en Igbora el 06/12, fuera de esta ventana. [O] No se especificaron especie, origen, comprador, destino ni medio de transporte. Ficha informativa, fuera de los totales de tráfico confirmado hasta revisión.",
+  "route_audit_note_es": "Sin ruta geográfica confirmada.",
+  "references_text_es": "[O] https://punchng.com/customs-rescue-nine-trafficked-pangolins/ ; [O] https://thenationonlineng.net/customs-rescues-nine-live-pangolins-in-two-operations/ ; [O] https://guardian.ng/news/nigeria/metro/customs-fou-a-hands-over-nine-rescued-pangolins-to-conservation-group/"
+}

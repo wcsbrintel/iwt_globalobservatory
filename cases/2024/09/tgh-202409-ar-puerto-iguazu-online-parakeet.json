@@ -1,0 +1,133 @@
+{
+  "id": "tgh-202409-ar-puerto-iguazu-online-parakeet",
+  "tgh_record_id": "TG-H-TF-202409-AR-PUERTOIGUAZU-COTORRA-001",
+  "status": "VALIDATED",
+  "country": "Argentina",
+  "country_code": "AR",
+  "region": "Américas",
+  "event_date": null,
+  "event_end_date": null,
+  "event_date_precision": "month",
+  "publication_date": "2024-09-18",
+  "publication_date_precision": "day",
+  "date_role": "publication_reference_only",
+  "coordinates": {
+    "lat": -25.6,
+    "lon": -54.57
+  },
+  "coordinate_precision": "locality_generalized",
+  "georeference_method": "documented_locality_reference",
+  "georeference_source": "https://github.com/wcsbrintel/iwt_globalobservatory/blob/main/cases.json",
+  "georeference_reference": "canonical locality 2025-11-16__puerto-iguazu-4-aestiva",
+  "is_exact_seizure_position": false,
+  "fauna_groups_aggregated": [
+    "Aves"
+  ],
+  "modal_primary": "Comércio online",
+  "quantity_count": 1,
+  "quantity_kind": "animals",
+  "quantity_qualifier": "exact",
+  "quantity_by_group": {
+    "Aves": 1
+  },
+  "quantity_unassigned": 0,
+  "aggregate_operation": false,
+  "exclude_from_totals": true,
+  "trafficking_evidence_level": "DIRECT_TRADE_OR_DOCUMENTED_IRREGULAR_TRANSPORT",
+  "route_audit_status": "NO_GEOGRAPHIC_ROUTE_DOCUMENTED",
+  "source_label": "radioup.com.ar",
+  "source_url": "https://radioup.com.ar/misiones-rescataron-aves-autoctonas-en-misiones/",
+  "taxon_text": "Myiopsitta monachus (cf.)",
+  "localization_schema_version": 1,
+  "case_context_status": "PT_EN_ES_OSINT_REVIEWED",
+  "source_reconciliation_status": "TG_H_PENDING_RESOLUTION_2026_12_24",
+  "ingestion_batch": "TG-H-2026-12-24-PENDING-RESOLUTION",
+  "image_url": null,
+  "image_source_url": null,
+  "image_status": "NOT_VALIDATED",
+  "species_conservation_review": {
+    "review_date": "2026-12-24",
+    "records": [
+      {
+        "id": "TG-H-TF-202409-AR-PUERTOIGUAZU-COTORRA-001",
+        "taxon": "Myiopsitta monachus",
+        "quantity": "1",
+        "identification": "Cotorra argentina, vernacular",
+        "iucn": "LC (fonte secundária; confirmar versão)",
+        "iucn_source": "https://www.vanaqua.org/explore/animals/monk-parakeet/",
+        "cites": "II",
+        "cites_source": "https://cites.org/sites/default/files/eng/resources/pub/checklist11/CITES_species_index.pdf#page=196",
+        "cms": null,
+        "cms_source": null,
+        "caveats": "Vinculação à espécie condicionada à confirmação. CMS não conclusivo nesta rodada; sem inferência de ausência."
+      }
+    ],
+    "policy": "Source-supported taxon and conservation status only; conditional or unresolved classifications remain marked. No backdated listing without evidence."
+  },
+  "context_references": [
+    {
+      "id": "O",
+      "type": "case_source",
+      "label": "[O]",
+      "url": "https://radioup.com.ar/misiones-rescataron-aves-autoctonas-en-misiones/"
+    },
+    {
+      "id": "O",
+      "type": "case_source",
+      "label": "[O]",
+      "url": "https://comunicacion.misiones.gob.ar/aves-autoctonas-de-misiones-fueron-rescatadas-y-liberadas-por-policias-ambientales/"
+    }
+  ],
+  "context_evidence_audit": {
+    "review_date": "2026-12-24",
+    "categories_present": [
+      "O"
+    ],
+    "no_forced_references": true,
+    "no_route_inference": true,
+    "trade_not_proven": false,
+    "source_case_notes": "Primeira quinzena de setembro de 2024; dia não confirmado. Publicação em 18/09 não é data da ocorrência.",
+    "deduplication": "Date/locality compared against 1943 canonical records (cases.json 1ce92957769a1d5ff9f833c094cd04ae1d286f2b); no match. Incomplete date compared by available month/reference locality, not definitive day-level deduplication."
+  },
+  "supplementary_record": true,
+  "exclude_from_daily_series": true,
+  "event_date_window_end": "2024-09-15",
+  "event_date_month": "2024-09",
+  "quantity_alive": 1,
+  "title_pt": "Cotorra oferecida em rede social é resgatada em Puerto Iguazú",
+  "location_label_pt": "Puerto Iguazú, Misiones",
+  "fauna_label_pt": "Aves",
+  "taxon_text_pt": "Myiopsitta monachus (cf.)",
+  "modal_label_pt": "Comércio online",
+  "quantity_label_pt": "1 cotorra viva",
+  "quantity_note_pt": "Primeira quinzena de setembro de 2024; dia não confirmado. Publicação em 18/09 não é data da ocorrência.",
+  "geographic_note_pt": "Referência generalizada da localidade documentada, não posição exata da apreensão.",
+  "card_text_pt": "Cotorra oferecida em rede social é resgatada em Puerto Iguazú. Primeira quinzena de setembro de 2024; dia não confirmado. Publicação em 18/09 não é data da ocorrência.",
+  "context_pt": "[O] A imprensa local, com informação policial, relatou recuperação de uma cotorra em Puerto Iguazú após oferta em rede social e compra simulada. A fonte agrupa resgates de várias cidades; foi individualizado apenas o exemplar de Puerto Iguazú. Dia operacional não explicitado. Primeira quinzena de setembro de 2024; dia não confirmado. Publicação em 18/09 não é data da ocorrência.",
+  "route_audit_note_pt": "Sem rota geográfica confirmada.",
+  "references_text_pt": "[O] https://radioup.com.ar/misiones-rescataron-aves-autoctonas-en-misiones/ ; [O] https://comunicacion.misiones.gob.ar/aves-autoctonas-de-misiones-fueron-rescatadas-y-liberadas-por-policias-ambientales/",
+  "title_en": "Parakeet offered online rescued in Puerto Iguazú",
+  "location_label_en": "Puerto Iguazú, Misiones",
+  "fauna_label_en": "Birds",
+  "taxon_text_en": "Myiopsitta monachus (cf.)",
+  "modal_label_en": "Online trade",
+  "quantity_label_en": "1 live parakeet",
+  "quantity_note_en": "First half of September 2024; exact day unknown. September 18 publication is not the event date.",
+  "geographic_note_en": "Generalized locality reference, not exact seizure position.",
+  "card_text_en": "Parakeet offered online rescued in Puerto Iguazú. First half of September 2024; exact day unknown. September 18 publication is not the event date.",
+  "context_en": "[O] Local media, citing police information, reported recovery of one monk parakeet in Puerto Iguazú following an online offer and controlled purchase. Other rescues in the provincial bulletin are excluded; only the Puerto Iguazú bird is recorded. Exact operational day unspecified. First half of September 2024; exact day unknown. September 18 publication is not the event date.",
+  "route_audit_note_en": "No confirmed geographic route.",
+  "references_text_en": "[O] https://radioup.com.ar/misiones-rescataron-aves-autoctonas-en-misiones/ ; [O] https://comunicacion.misiones.gob.ar/aves-autoctonas-de-misiones-fueron-rescatadas-y-liberadas-por-policias-ambientales/",
+  "title_es": "Cotorra ofrecida en redes rescatada en Puerto Iguazú",
+  "location_label_es": "Puerto Iguazú, Misiones",
+  "fauna_label_es": "Aves",
+  "taxon_text_es": "Myiopsitta monachus (cf.)",
+  "modal_label_es": "Comercio en línea",
+  "quantity_label_es": "1 cotorra viva",
+  "quantity_note_es": "Primera quincena de septiembre de 2024; día desconocido. Publicación del 18/09 no es fecha del hecho.",
+  "geographic_note_es": "Referencia generalizada de la localidad, no posición exacta del decomiso.",
+  "card_text_es": "Cotorra ofrecida en redes rescatada en Puerto Iguazú. Primera quincena de septiembre de 2024; día desconocido. Publicación del 18/09 no es fecha del hecho.",
+  "context_es": "[O] La prensa local, con información policial, informó el rescate de una cotorra en Puerto Iguazú tras oferta en redes y compra simulada. El boletín agrupa hechos de varias localidades; se individualiza únicamente el ejemplar de Puerto Iguazú. Día operativo no explicitado. Primera quincena de septiembre de 2024; día desconocido. Publicación del 18/09 no es fecha del hecho.",
+  "route_audit_note_es": "Sin ruta geográfica confirmada.",
+  "references_text_es": "[O] https://radioup.com.ar/misiones-rescataron-aves-autoctonas-en-misiones/ ; [O] https://comunicacion.misiones.gob.ar/aves-autoctonas-de-misiones-fueron-rescatadas-y-liberadas-por-policias-ambientales/"
+}

@@ -1,0 +1,148 @@
+{
+  "id": "tgh-20261217-br-sertania-two-capybaras",
+  "tgh_record_id": "TG-H-20261217-AM-BR-PE-SERTANIA-CAPIVARAS-001",
+  "status": "VALIDATED",
+  "country": "Brasil",
+  "country_code": "BR",
+  "region": "Américas",
+  "event_date": "2026-12-17",
+  "event_end_date": null,
+  "event_date_precision": "day",
+  "publication_date": "2026-12-18",
+  "publication_date_precision": "day",
+  "date_role": "event_date_publication_separate",
+  "coordinates": {
+    "lat": -8.23236,
+    "lon": -37.32123
+  },
+  "coordinate_precision": "locality_generalized",
+  "georeference_method": "documented_locality_reference",
+  "georeference_source": "https://www.geonames.org/6320595/sertania.html",
+  "georeference_reference": "Sertânia, Pernambuco",
+  "is_exact_seizure_position": false,
+  "fauna_groups_aggregated": [
+    "Mamíferos"
+  ],
+  "modal_primary": "Rodoviário",
+  "quantity_count": 2,
+  "quantity_kind": "animals",
+  "quantity_qualifier": "exact",
+  "quantity_by_group": {
+    "Mamíferos": 2
+  },
+  "quantity_unassigned": 0,
+  "aggregate_operation": false,
+  "exclude_from_totals": true,
+  "trafficking_evidence_level": "INFORMATIONAL_ENFORCEMENT_NO_SPECIFIC_TRADE_PROVEN",
+  "route_audit_status": "DECLARED_ORIGIN_DESTINATION_NOT_CONFIRMED_NO_RENDER",
+  "source_label": "www.diariodepernambuco.com.br",
+  "source_url": "https://www.diariodepernambuco.com.br/amp/pernambuco/2026/12/11731913-dois-filhotes-de-capivara-sao-encontrados-em-porta-malas-de-carro-durante-fiscalizacao-na-br-232.html",
+  "taxon_text": "Capivara (cf. Hydrochoerus hydrochaeris); papagaio indeterminado não agregado",
+  "localization_schema_version": 1,
+  "case_context_status": "PT_EN_ES_OSINT_REVIEWED",
+  "source_reconciliation_status": "TG_H_PENDING_RESOLUTION_2026_12_24",
+  "ingestion_batch": "TG-H-2026-12-24-PENDING-RESOLUTION",
+  "image_url": null,
+  "image_source_url": null,
+  "image_status": "NOT_VALIDATED",
+  "species_conservation_review": {
+    "review_date": "2026-12-24",
+    "records": [
+      {
+        "id": "TG-H-20261217-AM-BR-PE-SERTANIA-CAPIVARAS-001",
+        "taxon": "Capivara — Hydrochoerus hydrochaeris (provável)",
+        "quantity": "2",
+        "identification": "Nome vernacular, identificação condicional",
+        "iucn": "LC somente se confirmada",
+        "iucn_source": "https://www.classic.mammaldiversity.org/taxon/1001209",
+        "cites": null,
+        "cites_source": null,
+        "cms": null,
+        "cms_source": null,
+        "caveats": "Não presumir CITES/CMS sem verificação específica; sem laudo."
+      },
+      {
+        "id": "TG-H-20261217-AM-BR-PE-SERTANIA-CAPIVARAS-001",
+        "taxon": "Papagaio — Psittaciformes indet.",
+        "quantity": "1 (irregularidade documental)",
+        "identification": "Nome vernacular; não há identificação de espécie",
+        "iucn": null,
+        "iucn_source": null,
+        "cites": null,
+        "cites_source": null,
+        "cms": null,
+        "cms_source": null,
+        "caveats": "Não somar como apreendido; não atribuir apêndice de espécie."
+      }
+    ],
+    "policy": "Source-supported taxon and conservation status only; conditional or unresolved classifications remain marked. No backdated listing without evidence."
+  },
+  "context_references": [
+    {
+      "id": "O",
+      "type": "case_source",
+      "label": "[O]",
+      "url": "https://www.diariodepernambuco.com.br/amp/pernambuco/2026/12/11731913-dois-filhotes-de-capivara-sao-encontrados-em-porta-malas-de-carro-durante-fiscalizacao-na-br-232.html"
+    },
+    {
+      "id": "O",
+      "type": "case_source",
+      "label": "[O]",
+      "url": "https://blogfolhadosertao.com.br/2026/12/prf-encontra-filhotes-de-capivara-sendo-transportados-sem-autorizacao-na-br-232-em-sertania/"
+    },
+    {
+      "id": "O",
+      "type": "case_source",
+      "label": "[O]",
+      "url": "https://francesnews.com.br/post/2026/12/18/50093-prf-encontra-filhotes-de-capivara-e-outros-animais-silvestres-transportados-irregularmente-em-sertania"
+    }
+  ],
+  "context_evidence_audit": {
+    "review_date": "2026-12-24",
+    "categories_present": [
+      "O"
+    ],
+    "no_forced_references": true,
+    "no_route_inference": true,
+    "trade_not_proven": true,
+    "source_case_notes": "Duas capivaras; papagaio com irregularidade documental não agregado. Pará e Alagoas declarados, destino não alcançado.",
+    "deduplication": "Date/locality compared against 1943 canonical records (cases.json 1ce92957769a1d5ff9f833c094cd04ae1d286f2b); no match. Incomplete date compared by available month/reference locality, not definitive day-level deduplication."
+  },
+  "quantity_alive": 2,
+  "title_pt": "PRF intercepta duas capivaras sem autorização de transporte em Sertânia",
+  "location_label_pt": "Sertânia, Pernambuco",
+  "fauna_label_pt": "Mamíferos",
+  "taxon_text_pt": "Capivara (cf. Hydrochoerus hydrochaeris); papagaio indeterminado não agregado",
+  "modal_label_pt": "Rodoviário",
+  "quantity_label_pt": "2 capivaras vivas",
+  "quantity_note_pt": "Duas capivaras; papagaio com irregularidade documental não agregado. Pará e Alagoas declarados, destino não alcançado.",
+  "geographic_note_pt": "Referência generalizada da localidade documentada, não posição exata da apreensão.",
+  "card_text_pt": "PRF intercepta duas capivaras sem autorização de transporte em Sertânia. Duas capivaras; papagaio com irregularidade documental não agregado. Pará e Alagoas declarados, destino não alcançado.",
+  "context_pt": "[O] Em 17/12, a PRF interceptou na BR-232 um veículo com seis animais, dos quais duas capivaras não tinham autorização de transporte. O papagaio apresentava irregularidade documental e de identificação. A motorista declarou saída do Pará e destino Alagoas. A CPRH foi acionada para acolher as capivaras; os ocupantes e animais foram levados à delegacia. [O] Não somar seis como carga integral ilícita; rota declarada, sem comprador.",
+  "route_audit_note_pt": "Pará → Sertânia → Alagoas (declarados; interceptação em Sertânia; destino não alcançado). Sem linha cartográfica confirmada.",
+  "references_text_pt": "[O] https://www.diariodepernambuco.com.br/amp/pernambuco/2026/12/11731913-dois-filhotes-de-capivara-sao-encontrados-em-porta-malas-de-carro-durante-fiscalizacao-na-br-232.html ; [O] https://blogfolhadosertao.com.br/2026/12/prf-encontra-filhotes-de-capivara-sendo-transportados-sem-autorizacao-na-br-232-em-sertania/ ; [O] https://francesnews.com.br/post/2026/12/18/50093-prf-encontra-filhotes-de-capivara-e-outros-animais-silvestres-transportados-irregularmente-em-sertania",
+  "title_en": "Highway police intercept two capybaras transported without authorization in Sertânia",
+  "location_label_en": "Sertânia, Pernambuco",
+  "fauna_label_en": "Mammals",
+  "taxon_text_en": "Capybara (cf. Hydrochoerus hydrochaeris); unidentified parrot not counted",
+  "modal_label_en": "Road transport",
+  "quantity_label_en": "2 live capybaras",
+  "quantity_note_en": "Two capybaras; parrot with documentation irregularities not counted. Pará and Alagoas declared, destination not reached.",
+  "geographic_note_en": "Generalized locality reference, not exact seizure position.",
+  "card_text_en": "Highway police intercept two capybaras transported without authorization in Sertânia. Two capybaras; parrot with documentation irregularities not counted. Pará and Alagoas declared, destination not reached.",
+  "context_en": "[O] On 17 December, federal highway police intercepted a vehicle on BR-232 carrying six animals; two juvenile capybaras lacked transport authorization, and the parrot had documentation/identification irregularities. The driver reported departure from Pará and intended destination Alagoas. CPRH was called to receive the capybaras. [O] Do not count all six as unlawful cargo; declared route, no buyer.",
+  "route_audit_note_en": "Pará → Sertânia → Alagoas (declared; interception in Sertânia; destination not reached). No confirmed map route.",
+  "references_text_en": "[O] https://www.diariodepernambuco.com.br/amp/pernambuco/2026/12/11731913-dois-filhotes-de-capivara-sao-encontrados-em-porta-malas-de-carro-durante-fiscalizacao-na-br-232.html ; [O] https://blogfolhadosertao.com.br/2026/12/prf-encontra-filhotes-de-capivara-sendo-transportados-sem-autorizacao-na-br-232-em-sertania/ ; [O] https://francesnews.com.br/post/2026/12/18/50093-prf-encontra-filhotes-de-capivara-e-outros-animais-silvestres-transportados-irregularmente-em-sertania",
+  "title_es": "Policía vial intercepta dos capibaras transportadas sin autorización en Sertânia",
+  "location_label_es": "Sertânia, Pernambuco",
+  "fauna_label_es": "Mamíferos",
+  "taxon_text_es": "Capibara (cf. Hydrochoerus hydrochaeris); loro indeterminado no agregado",
+  "modal_label_es": "Transporte terrestre",
+  "quantity_label_es": "2 capibaras vivas",
+  "quantity_note_es": "Dos capibaras; loro con irregularidad documental no agregado. Pará y Alagoas declarados, destino no alcanzado.",
+  "geographic_note_es": "Referencia generalizada de la localidad, no posición exacta del decomiso.",
+  "card_text_es": "Policía vial intercepta dos capibaras transportadas sin autorización en Sertânia. Dos capibaras; loro con irregularidad documental no agregado. Pará y Alagoas declarados, destino no alcanzado.",
+  "context_es": "[O] El 17 de diciembre, la PRF interceptó un vehículo en la BR-232 con seis animales; dos capibaras juveniles carecían de autorización de transporte y el loro presentaba irregularidades documentales y de identificación. La conductora declaró origen Pará y destino Alagoas. Se llamó a la CPRH para recibir las capibaras. [O] No contar los seis como carga ilícita; ruta declarada, comprador desconocido.",
+  "route_audit_note_es": "Pará → Sertânia → Alagoas (declarados; interceptación en Sertânia; destino no alcanzado). Sin ruta cartográfica confirmada.",
+  "references_text_es": "[O] https://www.diariodepernambuco.com.br/amp/pernambuco/2026/12/11731913-dois-filhotes-de-capivara-sao-encontrados-em-porta-malas-de-carro-durante-fiscalizacao-na-br-232.html ; [O] https://blogfolhadosertao.com.br/2026/12/prf-encontra-filhotes-de-capivara-sendo-transportados-sem-autorizacao-na-br-232-em-sertania/ ; [O] https://francesnews.com.br/post/2026/12/18/50093-prf-encontra-filhotes-de-capivara-e-outros-animais-silvestres-transportados-irregularmente-em-sertania"
+}

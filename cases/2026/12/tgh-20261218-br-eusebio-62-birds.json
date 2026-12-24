@@ -1,0 +1,142 @@
+{
+  "id": "tgh-20261218-br-eusebio-62-birds",
+  "tgh_record_id": "TG-H-20261218-AM-BR-CE-EUSEBIO62AVES-001",
+  "status": "VALIDATED",
+  "country": "Brasil",
+  "country_code": "BR",
+  "region": "Américas",
+  "event_date": "2026-12-18",
+  "event_end_date": null,
+  "event_date_precision": "day",
+  "publication_date": "2026-12-18",
+  "publication_date_precision": "day",
+  "date_role": "event_date_publication_separate",
+  "coordinates": {
+    "lat": -3.89,
+    "lon": -38.45056
+  },
+  "coordinate_precision": "locality_generalized",
+  "georeference_method": "documented_locality_reference",
+  "georeference_source": "https://www.geonames.org/3400558/eusebio.html",
+  "georeference_reference": "Eusébio, Ceará",
+  "is_exact_seizure_position": false,
+  "fauna_groups_aggregated": [
+    "Aves"
+  ],
+  "modal_primary": "Cativeiro irregular",
+  "quantity_count": 62,
+  "quantity_kind": "animals",
+  "quantity_qualifier": "exact",
+  "quantity_by_group": {
+    "Aves": 62
+  },
+  "quantity_unassigned": 0,
+  "aggregate_operation": false,
+  "exclude_from_totals": true,
+  "trafficking_evidence_level": "INFORMATIONAL_ENFORCEMENT_NO_SPECIFIC_TRADE_PROVEN",
+  "route_audit_status": "NO_GEOGRAPHIC_ROUTE_DOCUMENTED",
+  "source_label": "mpce.mp.br",
+  "source_url": "https://mpce.mp.br/com-apoio-do-mp-operacao-contra-trafico-de-animais-silvestres-resulta-na-prisao-de-tres-irmaos-no-eusebio/",
+  "taxon_text": "Aves silvestres; canários-da-terra e galos-de-campina mencionados, sem inventário",
+  "localization_schema_version": 1,
+  "case_context_status": "PT_EN_ES_OSINT_REVIEWED",
+  "source_reconciliation_status": "TG_H_PENDING_RESOLUTION_2026_12_24",
+  "ingestion_batch": "TG-H-2026-12-24-PENDING-RESOLUTION",
+  "image_url": null,
+  "image_source_url": null,
+  "image_status": "NOT_VALIDATED",
+  "species_conservation_review": {
+    "review_date": "2026-12-24",
+    "records": [
+      {
+        "id": "TG-H-20261218-AM-BR-CE-EUSEBIO62AVES-001",
+        "taxon": "Aves indet.",
+        "quantity": "62",
+        "identification": "Grupo apenas",
+        "iucn": null,
+        "iucn_source": null,
+        "cites": null,
+        "cites_source": null,
+        "cms": null,
+        "cms_source": null,
+        "caveats": "Espécies aguardam identificação técnica; sem status inferido."
+      }
+    ],
+    "policy": "Source-supported taxon and conservation status only; conditional or unresolved classifications remain marked. No backdated listing without evidence."
+  },
+  "context_references": [
+    {
+      "id": "O",
+      "type": "case_source",
+      "label": "[O]",
+      "url": "https://mpce.mp.br/com-apoio-do-mp-operacao-contra-trafico-de-animais-silvestres-resulta-na-prisao-de-tres-irmaos-no-eusebio/"
+    },
+    {
+      "id": "O",
+      "type": "case_source",
+      "label": "[O]",
+      "url": "https://www.policiacivil.ce.gov.br/2026/12/18/operacao-fauna-livre-pcce-resgata-62-passaros-e-prende-tres-suspeitos-de-trafico-de-animais-silvestres-em-eusebio/"
+    },
+    {
+      "id": "O",
+      "type": "case_source",
+      "label": "[O]",
+      "url": "https://www.ce.gov.br/sspds/2026/12/18/operacao-fauna-livre-pcce-resgata-62-passaros-e-prende-tres-suspeitos-de-trafico-de-animais-silvestres-em-eusebio/"
+    },
+    {
+      "id": "S",
+      "type": "scientific_reference",
+      "label": "[S]",
+      "url": "https://doi.org/10.1186/s13002-020-00365-5"
+    }
+  ],
+  "context_evidence_audit": {
+    "review_date": "2026-12-24",
+    "categories_present": [
+      "O",
+      "S"
+    ],
+    "no_forced_references": true,
+    "no_route_inference": true,
+    "trade_not_proven": true,
+    "source_case_notes": "MPCE confirma operação e 62 aves; não há oferta ou venda individualizada.",
+    "deduplication": "Date/locality compared against 1943 canonical records (cases.json 1ce92957769a1d5ff9f833c094cd04ae1d286f2b); no match. Incomplete date compared by available month/reference locality, not definitive day-level deduplication."
+  },
+  "quantity_alive": 62,
+  "title_pt": "Operação Fauna Livre XIII resgata 62 aves em Eusébio",
+  "location_label_pt": "Eusébio, Ceará",
+  "fauna_label_pt": "Aves",
+  "taxon_text_pt": "Aves silvestres; canários-da-terra e galos-de-campina mencionados, sem inventário",
+  "modal_label_pt": "Cativeiro irregular",
+  "quantity_label_pt": "62 aves vivas",
+  "quantity_note_pt": "MPCE confirma operação e 62 aves; não há oferta ou venda individualizada.",
+  "geographic_note_pt": "Referência generalizada da localidade documentada, não posição exata da apreensão.",
+  "card_text_pt": "Operação Fauna Livre XIII resgata 62 aves em Eusébio. MPCE confirma operação e 62 aves; não há oferta ou venda individualizada.",
+  "context_pt": "[O] PCCE/DPMA realizou a fase XIII da Fauna Livre em 18/12, cumpriu três buscas em Eusébio, resgatou 62 aves mantidas irregularmente e prendeu três suspeitos por tráfico e outra infração. MPCE confirma a ação e menciona canários-da-terra e galos-de-campina, sem inventário por espécie. [S] Estudo de 2020 documenta cadeia de comércio de aves canoras no Nordeste, não demonstra venda deste lote. [O] Sem fornecedor, comprador, rota ou inventário taxonômico individualizado. Informativo, fora de totais de comércio confirmado.",
+  "route_audit_note_pt": "Sem rota geográfica confirmada.",
+  "references_text_pt": "[O] https://mpce.mp.br/com-apoio-do-mp-operacao-contra-trafico-de-animais-silvestres-resulta-na-prisao-de-tres-irmaos-no-eusebio/ ; [O] https://www.policiacivil.ce.gov.br/2026/12/18/operacao-fauna-livre-pcce-resgata-62-passaros-e-prende-tres-suspeitos-de-trafico-de-animais-silvestres-em-eusebio/ ; [O] https://www.ce.gov.br/sspds/2026/12/18/operacao-fauna-livre-pcce-resgata-62-passaros-e-prende-tres-suspeitos-de-trafico-de-animais-silvestres-em-eusebio/ ; [S] https://doi.org/10.1186/s13002-020-00365-5",
+  "title_en": "Operation Fauna Livre XIII rescues 62 birds in Eusébio",
+  "location_label_en": "Eusébio, Ceará",
+  "fauna_label_en": "Birds",
+  "taxon_text_en": "Wild birds; saffron finches and red-cowled cardinals mentioned, no inventory",
+  "modal_label_en": "Unlawful captivity",
+  "quantity_label_en": "62 live birds",
+  "quantity_note_en": "MPCE confirms operation and 62 birds; no individual offer or sale documented.",
+  "geographic_note_en": "Generalized locality reference, not exact seizure position.",
+  "card_text_en": "Operation Fauna Livre XIII rescues 62 birds in Eusébio. MPCE confirms operation and 62 birds; no individual offer or sale documented.",
+  "context_en": "[O] On 18 December, Ceará civil police executed three searches in Eusébio in Operation Fauna Livre XIII, removed 62 unlawfully captive birds and detained three suspects for wildlife trafficking and another offence. MPCE confirms the operation and mentions saffron finches and red-cowled cardinals, without a full species inventory. [S] A 2020 study documents northeastern Brazilian songbird trade, not sales of this lot. [O] No supplier, buyer, route or individual taxonomic inventory disclosed. Informational, outside confirmed trade totals.",
+  "route_audit_note_en": "No confirmed geographic route.",
+  "references_text_en": "[O] https://mpce.mp.br/com-apoio-do-mp-operacao-contra-trafico-de-animais-silvestres-resulta-na-prisao-de-tres-irmaos-no-eusebio/ ; [O] https://www.policiacivil.ce.gov.br/2026/12/18/operacao-fauna-livre-pcce-resgata-62-passaros-e-prende-tres-suspeitos-de-trafico-de-animais-silvestres-em-eusebio/ ; [O] https://www.ce.gov.br/sspds/2026/12/18/operacao-fauna-livre-pcce-resgata-62-passaros-e-prende-tres-suspeitos-de-trafico-de-animais-silvestres-em-eusebio/ ; [S] https://doi.org/10.1186/s13002-020-00365-5",
+  "title_es": "Operación Fauna Livre XIII rescata 62 aves en Eusébio",
+  "location_label_es": "Eusébio, Ceará",
+  "fauna_label_es": "Aves",
+  "taxon_text_es": "Aves silvestres; canarios y cardenales mencionados, sin inventario",
+  "modal_label_es": "Cautiverio irregular",
+  "quantity_label_es": "62 aves vivas",
+  "quantity_note_es": "MPCE confirma operación y 62 aves; sin oferta ni venta individualizada.",
+  "geographic_note_es": "Referencia generalizada de la localidad, no posición exacta del decomiso.",
+  "card_text_es": "Operación Fauna Livre XIII rescata 62 aves en Eusébio. MPCE confirma operación y 62 aves; sin oferta ni venta individualizada.",
+  "context_es": "[O] El 18 de diciembre, la policía civil de Ceará ejecutó tres registros en Eusébio (Fauna Livre XIII), rescató 62 aves en cautiverio irregular y detuvo a tres sospechosos por tráfico y otra infracción. MPCE confirma el operativo y menciona canarios y cardenales, sin inventario por especie. [S] Un estudio de 2020 documenta comercio de aves canoras en el nordeste, sin demostrar venta de este lote. [O] Sin proveedor, comprador, ruta ni inventario taxonómico individualizado. Informativo, fuera de totales de comercio confirmado.",
+  "route_audit_note_es": "Sin ruta geográfica confirmada.",
+  "references_text_es": "[O] https://mpce.mp.br/com-apoio-do-mp-operacao-contra-trafico-de-animais-silvestres-resulta-na-prisao-de-tres-irmaos-no-eusebio/ ; [O] https://www.policiacivil.ce.gov.br/2026/12/18/operacao-fauna-livre-pcce-resgata-62-passaros-e-prende-tres-suspeitos-de-trafico-de-animais-silvestres-em-eusebio/ ; [O] https://www.ce.gov.br/sspds/2026/12/18/operacao-fauna-livre-pcce-resgata-62-passaros-e-prende-tres-suspeitos-de-trafico-de-animais-silvestres-em-eusebio/ ; [S] https://doi.org/10.1186/s13002-020-00365-5"
+}

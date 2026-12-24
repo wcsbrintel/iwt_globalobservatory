@@ -1,0 +1,143 @@
+{
+  "id": "tgh-20260513-ar-eldorado-two-tortoises",
+  "tgh_record_id": "TG-H-TF-20260513-AR-ELDORADO-TORTUGAS-001",
+  "status": "VALIDATED",
+  "country": "Argentina",
+  "country_code": "AR",
+  "region": "Américas",
+  "event_date": "2026-05-13",
+  "event_end_date": null,
+  "event_date_precision": "day",
+  "publication_date": "2026-05-13",
+  "publication_date_precision": "day",
+  "date_role": "event_date_publication_separate",
+  "coordinates": {
+    "lat": -26.4049,
+    "lon": -54.6262
+  },
+  "coordinate_precision": "locality_generalized",
+  "georeference_method": "documented_locality_reference",
+  "georeference_source": "https://mapcarta.com/es/19215026",
+  "georeference_reference": "Eldorado, Misiones",
+  "is_exact_seizure_position": false,
+  "fauna_groups_aggregated": [
+    "Répteis"
+  ],
+  "modal_primary": "Comércio online e presencial",
+  "quantity_count": 2,
+  "quantity_kind": "animals",
+  "quantity_qualifier": "exact",
+  "quantity_by_group": {
+    "Répteis": 2
+  },
+  "quantity_unassigned": 0,
+  "aggregate_operation": false,
+  "exclude_from_totals": false,
+  "trafficking_evidence_level": "DIRECT_TRADE_OR_DOCUMENTED_IRREGULAR_TRANSPORT",
+  "route_audit_status": "NO_GEOGRAPHIC_ROUTE_DOCUMENTED",
+  "source_label": "www.primeraedicion.com.ar",
+  "source_url": "https://www.primeraedicion.com.ar/nota/101104806/hallaron-tortugas-y-aves-exoticas-en-venta-y-las-rescataron-en-eldorado/",
+  "taxon_text": "Testudinidae; Chelonoidis chilensis e C. carbonarius reportadas, identificação sob questionamento",
+  "localization_schema_version": 1,
+  "case_context_status": "PT_EN_ES_OSINT_REVIEWED",
+  "source_reconciliation_status": "TG_H_PENDING_RESOLUTION_2026_12_24",
+  "ingestion_batch": "TG-H-2026-12-24-PENDING-RESOLUTION",
+  "image_url": null,
+  "image_source_url": null,
+  "image_status": "NOT_VALIDATED",
+  "species_conservation_review": {
+    "review_date": "2026-12-24",
+    "records": [
+      {
+        "id": "TG-H-TF-20260513-AR-ELDORADO-TORTUGAS-001",
+        "taxon": "Chelonoidis chilensis",
+        "quantity": "1 (relatado)",
+        "identification": "Identificação inicial, custódia/espécie em revisão",
+        "iucn": null,
+        "iucn_source": null,
+        "cites": "II",
+        "cites_source": "https://cites.org/sites/default/files/eng/resources/pub/checklist11/CITES_species_index.pdf#page=83",
+        "cms": null,
+        "cms_source": null,
+        "caveats": "Aplicação condicionada à identificação do espécime. CMS não conclusivo nesta rodada; sem inferência de ausência."
+      },
+      {
+        "id": "TG-H-TF-20260513-AR-ELDORADO-TORTUGAS-001",
+        "taxon": "Chelonoidis carbonarius",
+        "quantity": "1 (relatado)",
+        "identification": "Identificação inicial; grafia carbonaria na matéria",
+        "iucn": null,
+        "iucn_source": null,
+        "cites": "II",
+        "cites_source": "https://cites.org/sites/default/files/eng/cop/17/WorkingDocs/E-CoP17-81-01-A8.pdf#page=10",
+        "cms": null,
+        "cms_source": null,
+        "caveats": "Aplicação condicionada à identificação do espécime; registro exclui quatro calopsitas. CMS não conclusivo nesta rodada; sem inferência de ausência."
+      }
+    ],
+    "policy": "Source-supported taxon and conservation status only; conditional or unresolved classifications remain marked. No backdated listing without evidence."
+  },
+  "context_references": [
+    {
+      "id": "O",
+      "type": "case_source",
+      "label": "[O]",
+      "url": "https://www.primeraedicion.com.ar/nota/101104806/hallaron-tortugas-y-aves-exoticas-en-venta-y-las-rescataron-en-eldorado/"
+    },
+    {
+      "id": "O",
+      "type": "case_source",
+      "label": "[O]",
+      "url": "https://misionesonline.net/2026/05/29/ong-denuncia-presunto-cambio-de-una-tortuga-protegida-por-otra-especie/"
+    }
+  ],
+  "context_evidence_audit": {
+    "review_date": "2026-12-24",
+    "categories_present": [
+      "O"
+    ],
+    "no_forced_references": true,
+    "no_route_inference": true,
+    "trade_not_proven": false,
+    "source_case_notes": "Dois quelônios confirmados no evento; identificação/custódia de um questionada em denúncia posterior, não confirmada. Quatro calopsitas excluídas.",
+    "deduplication": "Date/locality compared against 1943 canonical records (cases.json 1ce92957769a1d5ff9f833c094cd04ae1d286f2b); no match. Incomplete date compared by available month/reference locality, not definitive day-level deduplication."
+  },
+  "quantity_alive": 2,
+  "excluded_inventory_count": 4,
+  "title_pt": "Duas tartarugas terrestres oferecidas em comércio de Eldorado",
+  "location_label_pt": "Eldorado, Misiones",
+  "fauna_label_pt": "Répteis",
+  "taxon_text_pt": "Testudinidae; Chelonoidis chilensis e C. carbonarius reportadas, identificação sob questionamento",
+  "modal_label_pt": "Comércio online e presencial",
+  "quantity_label_pt": "2 quelônios vivos",
+  "quantity_note_pt": "Dois quelônios confirmados no evento; identificação/custódia de um questionada em denúncia posterior, não confirmada. Quatro calopsitas excluídas.",
+  "geographic_note_pt": "Referência generalizada da localidade documentada, não posição exata da apreensão.",
+  "card_text_pt": "Duas tartarugas terrestres oferecidas em comércio de Eldorado. Dois quelônios confirmados no evento; identificação/custódia de um questionada em denúncia posterior, não confirmada. Quatro calopsitas excluídas.",
+  "context_pt": "[O] Polícia recuperou duas tartarugas terrestres comercializadas online por um estabelecimento. Notícia inicial informou C. chilensis e C. carbonarius; denúncia posterior questionou a identificação/custódia de um exemplar. Quatro calopsitas exóticas também foram recuperadas, separadas do total de fauna silvestre por falta de comprovação de origem/irregularidade específica. Dois quelônios confirmados no evento; identificação/custódia de um questionada em denúncia posterior, não confirmada. Quatro calopsitas excluídas.",
+  "route_audit_note_pt": "Sem rota geográfica confirmada.",
+  "references_text_pt": "[O] https://www.primeraedicion.com.ar/nota/101104806/hallaron-tortugas-y-aves-exoticas-en-venta-y-las-rescataron-en-eldorado/ ; [O] https://misionesonline.net/2026/05/29/ong-denuncia-presunto-cambio-de-una-tortuga-protegida-por-otra-especie/",
+  "title_en": "Two tortoises offered for sale in Eldorado",
+  "location_label_en": "Eldorado, Misiones",
+  "fauna_label_en": "Reptiles",
+  "taxon_text_en": "Testudinidae; Chelonoidis chilensis and C. carbonarius reported, identification disputed",
+  "modal_label_en": "Online and in-person trade",
+  "quantity_label_en": "2 live tortoises",
+  "quantity_note_en": "Two tortoises confirmed in event; identification/custody of one challenged in a later complaint, not established. Four cockatiels excluded.",
+  "geographic_note_en": "Generalized locality reference, not exact seizure position.",
+  "card_text_en": "Two tortoises offered for sale in Eldorado. Two tortoises confirmed in event; identification/custody of one challenged in a later complaint, not established. Four cockatiels excluded.",
+  "context_en": "[O] Police recovered two tortoises offered online by a business. Initial reporting identified C. chilensis and C. carbonarius; a later complaint questioned identification/custody of one specimen. Four exotic cockatiels also recovered are excluded from the wildlife count pending evidence of origin or specific irregularity. Two tortoises confirmed in event; identification/custody of one challenged in a later complaint, not established. Four cockatiels excluded.",
+  "route_audit_note_en": "No confirmed geographic route.",
+  "references_text_en": "[O] https://www.primeraedicion.com.ar/nota/101104806/hallaron-tortugas-y-aves-exoticas-en-venta-y-las-rescataron-en-eldorado/ ; [O] https://misionesonline.net/2026/05/29/ong-denuncia-presunto-cambio-de-una-tortuga-protegida-por-otra-especie/",
+  "title_es": "Dos tortugas terrestres ofrecidas en comercio de Eldorado",
+  "location_label_es": "Eldorado, Misiones",
+  "fauna_label_es": "Reptiles",
+  "taxon_text_es": "Testudinidae; Chelonoidis chilensis y C. carbonarius reportadas, identificación cuestionada",
+  "modal_label_es": "Comercio en línea y presencial",
+  "quantity_label_es": "2 quelonios vivos",
+  "quantity_note_es": "Dos quelonios confirmados; identificación/custodia de uno cuestionada en denuncia posterior, no comprobada. Cuatro ninfas excluidas.",
+  "geographic_note_es": "Referencia generalizada de la localidad, no posición exacta del decomiso.",
+  "card_text_es": "Dos tortugas terrestres ofrecidas en comercio de Eldorado. Dos quelonios confirmados; identificación/custodia de uno cuestionada en denuncia posterior, no comprobada. Cuatro ninfas excluidas.",
+  "context_es": "[O] La policía recuperó dos tortugas terrestres ofrecidas en línea por un comercio. La noticia inicial identificó C. chilensis y C. carbonarius; una denuncia posterior cuestionó identificación/custodia de un ejemplar. Cuatro ninfas exóticas rescatadas se excluyen del conteo de fauna silvestre mientras no se acredite origen o irregularidad específica. Dos quelonios confirmados; identificación/custodia de uno cuestionada en denuncia posterior, no comprobada. Cuatro ninfas excluidas.",
+  "route_audit_note_es": "Sin ruta geográfica confirmada.",
+  "references_text_es": "[O] https://www.primeraedicion.com.ar/nota/101104806/hallaron-tortugas-y-aves-exoticas-en-venta-y-las-rescataron-en-eldorado/ ; [O] https://misionesonline.net/2026/05/29/ong-denuncia-presunto-cambio-de-una-tortuga-protegida-por-otra-especie/"
+}

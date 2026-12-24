@@ -1,0 +1,135 @@
+{
+  "id": "tgh-20261220-pe-miraflores-squirrel-monkey",
+  "tgh_record_id": "TG-H-20261220-AM-PE-LIM-MIRAFLORESMONKEY-001",
+  "status": "VALIDATED",
+  "country": "Peru",
+  "country_code": "PE",
+  "region": "Américas",
+  "event_date": "2026-12-20",
+  "event_end_date": null,
+  "event_date_precision": "day",
+  "publication_date": "2026-12-21",
+  "publication_date_precision": "day",
+  "date_role": "event_date_publication_separate",
+  "coordinates": {
+    "lat": -12.11427,
+    "lon": -77.03939
+  },
+  "coordinate_precision": "locality_generalized",
+  "georeference_method": "documented_locality_reference",
+  "georeference_source": "https://www.geonames.org/6941793/miraflores.html",
+  "georeference_reference": "Miraflores, Lima",
+  "is_exact_seizure_position": false,
+  "fauna_groups_aggregated": [
+    "Mamíferos"
+  ],
+  "modal_primary": "Resgate urbano",
+  "quantity_count": 1,
+  "quantity_kind": "animals",
+  "quantity_qualifier": "exact",
+  "quantity_by_group": {
+    "Mamíferos": 1
+  },
+  "quantity_unassigned": 0,
+  "aggregate_operation": false,
+  "exclude_from_totals": true,
+  "trafficking_evidence_level": "INFORMATIONAL_ENFORCEMENT_NO_SPECIFIC_TRADE_PROVEN",
+  "route_audit_status": "NO_GEOGRAPHIC_ROUTE_DOCUMENTED",
+  "source_label": "es.linkedin.com",
+  "source_url": "https://es.linkedin.com/posts/servicio-nacional-forestal-y-de-fauna-silvestre_lo%C3%BAltimo-notecompresundelito-activity-7540549727033937920-OjiP",
+  "taxon_text": "Saimiri sp. (cf.)",
+  "localization_schema_version": 1,
+  "case_context_status": "PT_EN_ES_OSINT_REVIEWED",
+  "source_reconciliation_status": "TG_H_PENDING_RESOLUTION_2026_12_24",
+  "ingestion_batch": "TG-H-2026-12-24-PENDING-RESOLUTION",
+  "image_url": null,
+  "image_source_url": null,
+  "image_status": "NOT_VALIDATED",
+  "species_conservation_review": {
+    "review_date": "2026-12-24",
+    "records": [
+      {
+        "id": "TG-H-20261220-AM-PE-LIM-MIRAFLORESMONKEY-001",
+        "taxon": "Saimiri sp. (cf.)",
+        "quantity": "1",
+        "identification": "Nome comum mono fraile; gênero compatível, espécie pendente.",
+        "iucn": null,
+        "iucn_source": null,
+        "cites": null,
+        "cites_source": null,
+        "cms": null,
+        "cms_source": null,
+        "caveats": "Não atribuir categoria específica."
+      }
+    ],
+    "policy": "Source-supported taxon and conservation status only; conditional or unresolved classifications remain marked. No backdated listing without evidence."
+  },
+  "context_references": [
+    {
+      "id": "O",
+      "type": "case_source",
+      "label": "[O]",
+      "url": "https://es.linkedin.com/posts/servicio-nacional-forestal-y-de-fauna-silvestre_lo%C3%BAltimo-notecompresundelito-activity-7540549727033937920-OjiP"
+    },
+    {
+      "id": "O",
+      "type": "case_source",
+      "label": "[O]",
+      "url": "https://rpp.pe/lima/actualidad/rescatan-a-mono-fraile-que-deambulaba-por-viviendas-de-miraflores-era-victima-del-trafico-de-fauna-silvestre-noticia-1723749"
+    },
+    {
+      "id": "O",
+      "type": "case_source",
+      "label": "[O]",
+      "url": "https://cdn.rpp.pe/rotafono/mascotas/miraflores-serfor-rescata-a-monito-que-deambulaba-en-casas-de-vecinos-noticia-1723791"
+    }
+  ],
+  "context_evidence_audit": {
+    "review_date": "2026-12-24",
+    "categories_present": [
+      "O"
+    ],
+    "no_forced_references": true,
+    "no_route_inference": true,
+    "trade_not_proven": true,
+    "source_case_notes": "SERFOR confirma condição reportada de vítima; data da recuperação, não da extração ou comércio.",
+    "deduplication": "Date/locality compared against 1943 canonical records (cases.json 1ce92957769a1d5ff9f833c094cd04ae1d286f2b); no match. Incomplete date compared by available month/reference locality, not definitive day-level deduplication."
+  },
+  "quantity_alive": 1,
+  "title_pt": "SERFOR recupera primata apontado como vítima de tráfico em Miraflores",
+  "location_label_pt": "Miraflores, Lima",
+  "fauna_label_pt": "Mamíferos",
+  "taxon_text_pt": "Saimiri sp. (cf.)",
+  "modal_label_pt": "Resgate urbano",
+  "quantity_label_pt": "1 primata vivo",
+  "quantity_note_pt": "SERFOR confirma condição reportada de vítima; data da recuperação, não da extração ou comércio.",
+  "geographic_note_pt": "Referência generalizada da localidade documentada, não posição exata da apreensão.",
+  "card_text_pt": "SERFOR recupera primata apontado como vítima de tráfico em Miraflores. SERFOR confirma condição reportada de vítima; data da recuperação, não da extração ou comércio.",
+  "context_pt": "[O] SERFOR recuperou em Miraflores uma fêmea juvenil de mono fraile que circulava em residências e foi apontada pela autoridade como vítima do tráfico de fauna. Relato de participante situa a recuperação no domingo, 20/12; notícia publicada em 21/12. Não se sabe quando ocorreu a extração ou o comércio, nem origem e destino. Identificação em nível de gênero é compatível com o nome comum, não confirmação de espécie. Registro informativo; excluir dos totais de tráfico confirmado. [O] Publicação institucional do SERFOR confirma a recuperação.",
+  "route_audit_note_pt": "Sem rota geográfica confirmada.",
+  "references_text_pt": "[O] https://es.linkedin.com/posts/servicio-nacional-forestal-y-de-fauna-silvestre_lo%C3%BAltimo-notecompresundelito-activity-7540549727033937920-OjiP ; [O] https://rpp.pe/lima/actualidad/rescatan-a-mono-fraile-que-deambulaba-por-viviendas-de-miraflores-era-victima-del-trafico-de-fauna-silvestre-noticia-1723749 ; [O] https://cdn.rpp.pe/rotafono/mascotas/miraflores-serfor-rescata-a-monito-que-deambulaba-en-casas-de-vecinos-noticia-1723791",
+  "title_en": "SERFOR rescues primate described as a trafficking victim in Miraflores",
+  "location_label_en": "Miraflores, Lima",
+  "fauna_label_en": "Mammals",
+  "taxon_text_en": "Saimiri sp. (cf.)",
+  "modal_label_en": "Urban rescue",
+  "quantity_label_en": "1 live primate",
+  "quantity_note_en": "SERFOR confirms reported victim status; date refers to recovery, not extraction or sale.",
+  "geographic_note_en": "Generalized locality reference, not exact seizure position.",
+  "card_text_en": "SERFOR rescues primate described as a trafficking victim in Miraflores. SERFOR confirms reported victim status; date refers to recovery, not extraction or sale.",
+  "context_en": "[O] SERFOR recovered a juvenile female squirrel monkey wandering around homes in Miraflores, described by the authority as a wildlife trafficking victim. A participant places the recovery on Sunday, 20 December; reporting was published on 21 December. Extraction or sale dates, origin and destination are unknown. Genus-level identification is consistent with the common name, not species confirmation. Informational record; exclude from confirmed trafficking totals. [O] SERFOR's institutional post confirms the recovery.",
+  "route_audit_note_en": "No confirmed geographic route.",
+  "references_text_en": "[O] https://es.linkedin.com/posts/servicio-nacional-forestal-y-de-fauna-silvestre_lo%C3%BAltimo-notecompresundelito-activity-7540549727033937920-OjiP ; [O] https://rpp.pe/lima/actualidad/rescatan-a-mono-fraile-que-deambulaba-por-viviendas-de-miraflores-era-victima-del-trafico-de-fauna-silvestre-noticia-1723749 ; [O] https://cdn.rpp.pe/rotafono/mascotas/miraflores-serfor-rescata-a-monito-que-deambulaba-en-casas-de-vecinos-noticia-1723791",
+  "title_es": "SERFOR rescata primate señalado como víctima de tráfico en Miraflores",
+  "location_label_es": "Miraflores, Lima",
+  "fauna_label_es": "Mamíferos",
+  "taxon_text_es": "Saimiri sp. (cf.)",
+  "modal_label_es": "Rescate urbano",
+  "quantity_label_es": "1 primate vivo",
+  "quantity_note_es": "SERFOR confirma condición reportada de víctima; fecha del rescate, no de extracción o venta.",
+  "geographic_note_es": "Referencia generalizada de la localidad, no posición exacta del decomiso.",
+  "card_text_es": "SERFOR rescata primate señalado como víctima de tráfico en Miraflores. SERFOR confirma condición reportada de víctima; fecha del rescate, no de extracción o venta.",
+  "context_es": "[O] SERFOR recuperó en Miraflores una hembra juvenil de mono fraile que deambulaba por viviendas y fue señalada por la autoridad como víctima del tráfico de fauna. El relato de un participante sitúa la recuperación el domingo 20/12; noticia del 21/12. No se conocen fecha de extracción/comercio, origen ni destino. El género es compatible con el nombre común, no confirmación de especie. Ficha informativa; excluir de los totales de tráfico confirmado. [O] La publicación institucional del SERFOR confirma el rescate.",
+  "route_audit_note_es": "Sin ruta geográfica confirmada.",
+  "references_text_es": "[O] https://es.linkedin.com/posts/servicio-nacional-forestal-y-de-fauna-silvestre_lo%C3%BAltimo-notecompresundelito-activity-7540549727033937920-OjiP ; [O] https://rpp.pe/lima/actualidad/rescatan-a-mono-fraile-que-deambulaba-por-viviendas-de-miraflores-era-victima-del-trafico-de-fauna-silvestre-noticia-1723749 ; [O] https://cdn.rpp.pe/rotafono/mascotas/miraflores-serfor-rescata-a-monito-que-deambulaba-en-casas-de-vecinos-noticia-1723791"
+}
