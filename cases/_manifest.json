@@ -2,7 +2,7 @@
   "store_schema": 1,
   "source_file": "cases.json",
   "source_sha256": "a55bb9b4069ee6071a859cc47f4ee410a4c8325eac53ba5937b24af433f1d349",
-  "record_count": 1943,
+  "record_count": 1955,
   "top_level": "object",
   "records_key": "cases",
   "passthrough": {
@@ -2483,7 +2483,19 @@
     "2026/12/tgh-20261219-br-maceio-jacintinho-22-birds.json",
     "2026/12/tgh-20261220-in-varanasi-cantt-53-turtles.json",
     "2026/12/tgh-20261222-br-florianopolis-hunting-trophies.json",
-    "2026/12/tgh-20261222-in-bareilly-110-turtles.json"
+    "2026/12/tgh-20261222-in-bareilly-110-turtles.json",
+    "2024/09/tgh-202409-ar-puerto-iguazu-online-parakeet.json",
+    "2024/12/tgh-202412-py-hernandarias-fish-shop.json",
+    "2025/11/tgh-20251111-py-ciudad-del-este-14-parrot-chicks.json",
+    "2026/03/tgh-202603-ar-puerto-iguazu-online-turtle.json",
+    "2026/05/tgh-20260513-ar-eldorado-two-tortoises.json",
+    "2026/12/tgh-20261216-ng-oyo-three-pangolins.json",
+    "2026/12/tgh-20261217-br-sertania-two-capybaras.json",
+    "2026/12/tgh-20261218-br-eusebio-62-birds.json",
+    "2026/12/tgh-20261219-ar-jose-c-paz-fair-40-wildlife.json",
+    "2026/12/tgh-20261219-br-simoes-filho-59-birds.json",
+    "2026/12/tgh-20261220-pe-miraflores-squirrel-monkey.json",
+    "2026/12/tgh-20261221-ng-idiroko-mixed-wildlife.json"
   ],
-  "compiled_sha256": "cec435846addb6fd0a11a1c413a174bcb761fc45e42635ac2f6069da899483bc"
+  "compiled_sha256": "f5d370948edd217c9dade8d199b403d9a0c417f1b700c5870122084eb80c3564"
 }
