@@ -2,7 +2,7 @@
   "store_schema": 1,
   "source_file": "cases.json",
   "source_sha256": "a55bb9b4069ee6071a859cc47f4ee410a4c8325eac53ba5937b24af433f1d349",
-  "record_count": 1927,
+  "record_count": 1943,
   "top_level": "object",
   "records_key": "cases",
   "passthrough": {
@@ -2467,7 +2467,23 @@
     "2026/12/tgh-20261217-in-chirang-two-elephant-tusks.json",
     "2026/12/tgh-20261217-in-muzaffarpur-suspected-hyena-skin.json",
     "2026/12/tgh-20261217-ke-magarini-14-ivory-pieces.json",
-    "2026/12/tgh-20261218-in-varanasi-cantt-170-turtles.json"
+    "2026/12/tgh-20261218-in-varanasi-cantt-170-turtles.json",
+    "2020/11/tgh-20201105-py-presidente-franco-fish-market.json",
+    "2021/10/tgh-20211014-br-capitao-leonidas-marques-ten-parrot-chicks.json",
+    "2021/12/tgh-20211229-br-foz-iguacu-82-catfish.json",
+    "2022/12/tgh-20221220-ar-montecarlo-28-parakeets.json",
+    "2023/10/tgh-20231013-br-foz-iguacu-eight-toucan-eggs.json",
+    "2023/10/tgh-20231023-ar-santa-ana-iguanas-spiders.json",
+    "2025/10/tgh-20251018-br-foz-iguacu-herpetos-24-reptiles.json",
+    "2025/11/tgh-20251117-br-foz-iguacu-three-parrots.json",
+    "2026/12/tgh-20261216-in-bengaluru-27-antlers.json",
+    "2026/12/tgh-20261218-in-kamrup-bezera-one-pangolin.json",
+    "2026/12/tgh-20261219-bo-cochabamba-18-armadillo-rattles.json",
+    "2026/12/tgh-20261219-br-arapiraca-38-birds.json",
+    "2026/12/tgh-20261219-br-maceio-jacintinho-22-birds.json",
+    "2026/12/tgh-20261220-in-varanasi-cantt-53-turtles.json",
+    "2026/12/tgh-20261222-br-florianopolis-hunting-trophies.json",
+    "2026/12/tgh-20261222-in-bareilly-110-turtles.json"
   ],
-  "compiled_sha256": "15d41e9ba732b05aa3273357eca0ce19dde16db2db95776fcc7ca89687f8b355"
+  "compiled_sha256": "cec435846addb6fd0a11a1c413a174bcb761fc45e42635ac2f6069da899483bc"
 }
